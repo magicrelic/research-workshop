@@ -95,7 +95,7 @@
     return view.items.filter(matches);
   }
   function facetLabel(col) {
-    const state=states.get(currentView.id),selected=state.filters[col.key]||[],count=col.type==="year"?Number(Boolean(state.ranges[col.key])):currentView.dataset==="applications"&&col.key==="region"?regionSelections(selected).length:selected.length;
+    const state=states.get(currentView.id),selected=state.filters[col.key]||[],count=col.type==="year"?Number(Boolean(state.ranges[col.key])):filterSelections(col.key,selected).length;
     return `${esc(col.label)}${count?`<span class="facet-selection-count">${count}</span>`:""}${col.type&&state.sort!=="default"?`<span class="sort-selection" aria-hidden="true">${state.sort==="ascending"?"↑":"↓"}</span>`:""}`;
   }
   function filterHeader(col) {
@@ -173,6 +173,20 @@
   function hierarchyKind(key) {
     return currentView.kind==="awards"&&key==="group"?"award":currentView.dataset==="applications"&&key==="region"?"region":"";
   }
+  function awardSelections(values) {
+    const selected=new Set(values);
+    return D.awardFields.flatMap(award=>{
+      const chosen=award.fields.filter(field=>selected.has(field.id));
+      if(!chosen.length)return [];
+      return chosen.length===award.fields.length
+        ?[{label:award.name,values:award.fields.map(field=>field.id)}]
+        :chosen.map(field=>({label:field.id,values:[field.id]}));
+    });
+  }
+  function filterSelections(key,values) {
+    const kind=hierarchyKind(key);
+    return kind==="award"?awardSelections(values):kind==="region"?regionSelections(values):values.map(value=>({label:value,values:[value]}));
+  }
   function regionValues(node) {
     return [...node.values,...node.children.flatMap(child=>child.values)];
   }
@@ -197,11 +211,11 @@
       const values=[...new Set([...own,...children.flatMap(child=>child.values)])];
       return values.length?{...node,children,values}:null;
     };
-    const items=filtered(currentView,activeFacet.key),regionGroups=kind==="region"?new Map(D.applicationRegions.flatMap(root=>[[root.id,regionValues(root)],...root.children.map(child=>[child.id,child.values])])):null;let index=0;
+    const items=filtered(currentView,activeFacet.key),groups=kind==="award"?new Map(D.awardFields.map(award=>[award.name,award.fields.map(field=>field.id)])):new Map(D.applicationRegions.flatMap(root=>[[root.id,regionValues(root)],...root.children.map(child=>[child.id,child.values])]));let index=0;
     const render=(node,depth=0)=>{
       const values=new Set(node.values),count=items.filter(item=>valuesOf(item,activeFacet.key).some(value=>values.has(value))).length;
       if(!(kind==="region"&&depth===0)&&!node.children.length&&node.values.length===1)return `<label class="facet-option"><input type="checkbox" value="${esc(node.values[0])}"${chosen.has(node.values[0])?" checked":""}><span class="facet-option-label">${esc(node.label)}</span><span class="facet-option-count" aria-label="${count} 条记录">${count}</span></label>`;
-      activeFacet.groups.set(node.id,kind==="region"?regionGroups.get(node.id):node.values);
+      activeFacet.groups.set(node.id,groups.get(node.id));
       const open=!!query||activeFacet.expanded.has(node.id),id=`${kind}-fields-${index++}`;
       const toggle=node.children.length?`<button type="button" class="facet-${kind}-toggle" data-${kind}-expand="${esc(node.id)}" aria-label="展开或收起${esc(node.label)}" aria-expanded="${open}" aria-controls="${id}"></button>`:kind==="region"&&depth===0?'<span class="facet-region-toggle-slot" aria-hidden="true"></span>':"";
       const children=node.children.length?`<div class="facet-${kind}-children" id="${id}"${open?"":" hidden"}>${node.children.map(child=>render(child,depth+1)).join("")}</div>`:"";
@@ -274,8 +288,7 @@
     };
     for(const col of currentView.columns) {
       const selected=state.filters[col.key]||[];
-      if(currentView.dataset==="applications"&&col.key==="region")for(const group of regionSelections(selected))addChip(col.key,group.values,`${col.label}：${group.label}`);
-      else for(const value of selected)addChip(col.key,[value],`${col.label}：${value}`);
+      for(const group of filterSelections(col.key,selected))addChip(col.key,group.values,`${col.label}：${group.label}`);
       const range=state.ranges[col.key];
       if(range)addChip(col.key,[],`${col.label}：${range[0]===range[1]?range[0]:range.join("–")}`,true);
     }
