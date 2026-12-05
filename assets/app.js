@@ -8,7 +8,7 @@
   const original = (url, label="原文") => /^https?:\/\//.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : "";
   const withoutTitle = html => html.replace(/^<h1>.*?<\/h1>\s*/s, "");
   const sources = new Map(), researchNodes = new Map();
-  const chunks = new Map(), viewLoads = new Map(), hydrated = new WeakSet();
+  const chunks = new Map(), viewLoads = new Map(), searchIndexes = new Map(), hydrated = new WeakSet();
   const unpack = data => data.rows.map(row=>Object.fromEntries(data.fields.flatMap((key,i)=>row[i]===null?[]:[[key,row[i]]])));
   function loadChunk(name) {
     if(chunks.has(name))return chunks.get(name);
@@ -172,6 +172,21 @@
     states.set("programmes",selected.state);
   }
 
+  function prepareSearch(view) {
+    if(view.dataset!=="programmes"||!states.get(view.id).query.trim())return "ready";
+    const mode=view.mode,name=D.views[view.id].modes[mode].search;
+    if(!searchIndexes.has(name)){
+      const index={status:"loading"};searchIndexes.set(name,index);
+      const items=view.items;
+      loadChunk(name).then(records=>{
+        for(const item of items)item.search+=" "+String(records[item.id]||"").normalize("NFKC").toLocaleLowerCase();
+        index.status="ready";
+      }).catch(error=>{index.status="error";console.error(error);}).then(()=>{
+        if(currentView===view&&view.mode===mode&&states.get(view.id).query.trim()&&$("#list-rows"))updateRows();
+      });
+    }
+    return searchIndexes.get(name).status;
+  }
   function filtered(view,omit="") {
     const state=states.get(view.id),words=state.query.normalize("NFKC").trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     const matches=item=>words.every(word=>item.search.includes(word))&&Object.entries(state.filters).every(([key,selected])=>key===omit||!selected.length||selected.some(value=>valuesOf(item,key).includes(value)))&&Object.entries(state.ranges).every(([key,[from,to]])=>key===omit||yearSpans(item,key).some(([start,end])=>end>=from&&start<=to));
@@ -384,24 +399,27 @@
       return `<li><h2 id="navigation-${esc(tab.id)}" class="navigation-group-title">${esc(tab.label)}</h2><ul class="navigation-children" aria-labelledby="navigation-${esc(tab.id)}">${[{...tab,label:tab.overviewLabel},...tab.children].map(child=>`<li>${link(child,child.label,tab.kind==="catalog"&&child.id!=="programmes"?`${D.views[child.id].count}${child.countUnit}`:"")}</li>`).join("")}</ul></li>`;
     }).join("")}</ul>`;
   }
-  function renderList(view) {
-    closeFacet();
-    renderNavigation(view);
-    researchObserver.disconnect();
+  function pageHeading(view) {
     const parent=D.config.tabs.find(tab=>tab.id===(view.parent||view.id));
     const title=parent.children?.length&&view.id===parent.id?parent.overviewLabel:view.label;
     const context=parent.children?.length?`<span class="page-parent">${esc(parent.label)}</span><span class="page-divider" aria-hidden="true">/</span>`:"";
-    const state=states.get(view.id);
+    return `<div class="page-heading">${context}<h1 id="view-title">${esc(title)}</h1></div>`;
+  }
+  function programmeNavigation(mode) {
+    return `<nav class="programme-modes" aria-label="重点专项资料类型">${[['guides','指南与通知'],['projects','项目与课题']].map(([key,label])=>`<a href="#programmes${key==='projects'?'?mode=projects':''}"${mode===key?' aria-current="page"':''}>${label}<span>${D.views.programmes.modes[key].count}${key==="guides"?"条":"项"}</span></a>`).join("")}</nav>`;
+  }
+  function showLoading(view,mode) {
+    main.innerHTML=pageHeading(view)+(view.dataset==="programmes"?programmeNavigation(mode):"")+'<p class="loading" role="status">正在加载…</p>';
+  }
+  function renderList(view) {
+    closeFacet();renderNavigation(view);researchObserver.disconnect();
+    const heading=pageHeading(view),state=states.get(view.id);
     if(view.kind==="research") {
-      renderResearch(view,`<div class="page-heading">${context}<h1 id="view-title">${esc(title)}</h1></div>`);
+      renderResearch(view,heading);
       return;
     }
-    main.innerHTML=`<div class="page-heading">${context}<h1 id="view-title">${esc(title)}</h1></div><div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div>`;
-    if(view.dataset==="programmes"){
-      const navigation=document.createElement("nav");navigation.className="programme-modes";navigation.setAttribute("aria-label","重点专项资料类型");
-      navigation.innerHTML=[['guides','指南与通知'],['projects','项目与课题']].map(([mode,label])=>`<a href="#programmes${mode==='projects'?'?mode=projects':''}"${view.mode===mode?' aria-current="page"':''}>${label}<span>${D.views[view.id].modes[mode].count}${mode==="guides"?"条":"项"}</span></a>`).join("");
-      $(".toolbar").before(navigation);
-    }
+    main.innerHTML=heading+`<div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div>`;
+    if(view.dataset==="programmes")$(".toolbar").insertAdjacentHTML("beforebegin",programmeNavigation(view.mode));
     const summary=document.createElement("div");summary.id="filter-summary";summary.className="filter-summary";summary.hidden=true;
     summary.innerHTML='<div id="active-filters" role="group" aria-label="已选筛选条件"><button id="reset-filters" class="quiet" type="button">重置筛选</button></div>';
     $("#list-scroll").before(summary);
@@ -418,11 +436,11 @@
       updateRows();
       main.querySelector(`[data-facet="${key}"]`).focus({preventScroll:true});
     });
-    updateRows();$("#list-scroll").scrollTop=state.scroll;
+    updateRows(true,state.scroll);
     $("#list-scroll").addEventListener("scroll",event=>{state.scroll=event.target.scrollTop;positionFacet();},{passive:true});
   }
-  function updateRows(refreshFacet=true) {
-    const view=currentView,state=states.get(view.id),items=filtered(view),timeCol=view.columns.find(col=>col.type);
+  function updateRows(refreshFacet=true,scroll=null) {
+    const view=currentView,state=states.get(view.id),searchStatus=prepareSearch(view),items=filtered(view),timeCol=view.columns.find(col=>col.type);
     if(timeCol) {
       if(state.sort!=="default") {
         const value=item=>{const values=timeCol.type==="year"?yearSpans(item,timeCol.key).flat():valuesOf(item,timeCol.key).filter(Boolean);return values.length?(timeCol.type==="year"?Math.max(...values):values[0]):null;};
@@ -433,7 +451,12 @@
       }
       main.querySelector(`[data-facet="${timeCol.key}"]`).closest("th").setAttribute("aria-sort",state.sort==="default"?"none":state.sort);
     }
-    $("#result-count").textContent=`${items.length} / ${view.items.length} ${view.countUnit||"项"}`;$("#clear-search").hidden=!states.get(view.id).query;
+    $("#result-count").textContent=searchStatus==="loading"?"正在搜索…":searchStatus==="error"?"搜索加载失败":`${items.length} / ${view.items.length} ${view.countUnit||"项"}`;
+    if(searchStatus==="error"){
+      const retry=document.createElement("button");retry.type="button";retry.className="quiet";retry.textContent="重试";
+      retry.addEventListener("click",()=>{searchIndexes.delete(D.views[view.id].modes[view.mode].search);updateRows();});$("#result-count").append(" ",retry);
+    }
+    $("#clear-search").hidden=!state.query;
     main.querySelectorAll("[data-facet]").forEach(trigger=>{
       const col=view.columns.find(col=>col.key===trigger.dataset.facet),selected=Boolean(state.filters[col.key]?.length||state.ranges[col.key]);
       trigger.innerHTML=facetLabel(col);trigger.classList.toggle("active",selected||Boolean(col.type&&state.sort!=="default"));
@@ -441,8 +464,29 @@
     });
     syncFacetActions();
     renderFilterChips();
-    $("#list-rows").innerHTML=items.length?items.map(item=>`<tr data-entry="${esc(item.id)}">${view.columns.map(col=>`<td class="cell-${col.key}">${col.render?col.render(item):esc(item[col.key])}</td>`).join("")}</tr>`).join(""):`<tr><td colspan="${view.columns.length}" class="empty-state"><strong>没有匹配的条目</strong></td></tr>`;
+    renderRows(view,items,scroll);
     if(activeFacet&&refreshFacet)renderFacetOptions();
+  }
+
+  let rowSequence=0;
+  function renderRows(view,items,scroll) {
+    const sequence=++rowSequence,body=$("#list-rows"),scroller=$("#list-scroll");
+    let restore=scroll;
+    const cancelRestore=()=>{restore=null;};
+    const cleanup=()=>{scroller.removeEventListener("wheel",cancelRestore);scroller.removeEventListener("pointerdown",cancelRestore);};
+    if(scroll>0){scroller.addEventListener("wheel",cancelRestore,{passive:true});scroller.addEventListener("pointerdown",cancelRestore,{passive:true});}
+    body.replaceChildren();body.removeAttribute("aria-busy");body.closest("table").setAttribute("aria-rowcount",String(items.length+1));
+    if(!items.length){body.innerHTML=`<tr><td colspan="${view.columns.length}" class="empty-state"><strong>没有匹配的条目</strong></td></tr>`;return;}
+    let offset=0;
+    body.setAttribute("aria-busy","true");
+    const append=()=>{
+      if(sequence!==rowSequence||!body.isConnected){cleanup();return;}
+      const batch=items.slice(offset,offset+120);offset+=batch.length;
+      body.insertAdjacentHTML("beforeend",batch.map(item=>`<tr data-entry="${esc(item.id)}">${view.columns.map(col=>`<td class="cell-${col.key}">${col.render?col.render(item):esc(item[col.key])}</td>`).join("")}</tr>`).join(""));
+      if(restore!==null){scroller.scrollTop=restore;if(scroller.scrollTop===restore)restore=null;}
+      if(offset<items.length)requestAnimationFrame(append);else {body.removeAttribute("aria-busy");cleanup();}
+    };
+    append();
   }
 
   function researchPath(id) {
@@ -672,10 +716,15 @@
     currentView=views.get(D.routes[path])||views.values().next().value;
     const view=currentView;
     renderNavigation(view);
-    if(!view.items)main.innerHTML='<p class="loading" role="status">正在加载…</p>';
+    let mode=view.dataset==="programmes"?(params.get("mode")==="projects"?"projects":"guides"):undefined;
+    if(view.dataset==="programmes"?!view.modes?.[mode]:!view.items)showLoading(view,mode);
     main.setAttribute("aria-busy","true");
     try {
-      const mode=view.dataset==="programmes"?(params.has("item")?await programmeMode(params.get("item")):params.get("mode")==="projects"?"projects":"guides"):undefined;
+      if(view.dataset==="programmes"&&params.has("item")){
+        mode=await programmeMode(params.get("item"));
+        if(sequence!==navigationSequence)return;
+        if(!view.modes?.[mode])showLoading(view,mode);
+      }
       await ensureView(view.id,mode);
       if(sequence!==navigationSequence)return;
       if(view.dataset==="programmes")setProgrammeMode(mode);
@@ -686,7 +735,8 @@
     } catch(error) {
       if(sequence!==navigationSequence)return;
       console.error(error);
-      main.innerHTML='<p class="loading" role="status">加载失败</p><button class="quiet" id="retry-view" type="button">重试</button>';
+      showLoading(view,mode);$("main .loading").textContent="加载失败";
+      main.insertAdjacentHTML("beforeend",'<button class="quiet" id="retry-view" type="button">重试</button>');
       $("#retry-view").addEventListener("click",render);
     } finally {if(sequence===navigationSequence)main.removeAttribute("aria-busy");}
   }

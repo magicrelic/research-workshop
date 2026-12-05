@@ -24,7 +24,12 @@ def build_site_data(out, config, awards, award_fields, application_regions,
 
     def write(name, payload):
         # Stable paths survive routine Pages redeploys; the query hash invalidates only changed content.
-        data = "window.RESEARCH_CHUNKS[" + compact(name) + "]=" + compact(payload) + ";\n"
+        registration = "window.RESEARCH_CHUNKS[" + compact(name) + "]="
+        if "unitNames" in payload:
+            # Expand the shared name table before registering the usual list payload.
+            data = "(()=>{const data=" + compact(payload) + ";const i=data.fields.indexOf('organizations');for(const row of data.rows)row[i]=row[i].map(n=>({name:data.unitNames[n]}));delete data.unitNames;" + registration + "data;})();\n"
+        else:
+            data = registration + compact(payload) + ";\n"
         (directory / (name + ".js")).write_text(data, encoding="utf-8")
         manifest["resources"][name] = hashlib.sha256(data.encode()).hexdigest()[:12]
         return name
@@ -38,7 +43,7 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             return [text for item in value for text in texts(item)]
         return [str(value)] if value is not None else []
 
-    def split_records(view, records, fields, buckets=64):
+    def split_records(view, records, fields, buckets=64, search=None):
         bodies = defaultdict(dict)
         id_key = "序号" if view["kind"] == "awards" else "id"
 
@@ -55,10 +60,20 @@ def build_site_data(out, config, awards, award_fields, application_regions,
                 extra = [raw.get(key, "") for key in ["技术创新点（来源归纳）", "应用及科学影响（公开披露）"]]
             else:
                 extra = list(dict.fromkeys(texts({key: value for key, value in raw.items() if key not in fields and key != "members"})))
-            item["_searchExtra"] = " ".join(extra)
-            if "members" in raw:
+            if search is None:
+                item["_searchExtra"] = " ".join(extra)
+            else:
+                organization_metadata = [{key: value for key, value in organization.items() if key != "name"} for organization in raw.get("organizations", [])]
+                search[identifier] = " ".join(dict.fromkeys([*extra, *texts(organization_metadata)]))
+                if "organizations" in item:
+                    item["organizations"] = [{"name": organization["name"]} for organization in item["organizations"]]
+            if raw.get("members"):
                 item["members"] = [listing(child) for child in raw["members"]]
-                item["_searchExtra"] += " " + " ".join(texts(raw["members"]))
+                child_text = " " + " ".join(texts(raw["members"]))
+                if search is None:
+                    item["_searchExtra"] += child_text
+                else:
+                    search[identifier] += child_text
             return item
 
         result = [listing(raw) for raw in records]
@@ -99,8 +114,23 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             modes = {}
             for mode in ["guides", "projects"]:
                 selected = [raw for raw in records if raw["record_kind"] == mode]
-                payload = split_records({**view, "id": identifier + "-" + mode}, selected, catalog_fields["programmes"])
-                modes[mode] = {"count": len(selected), "resource": write("list-" + identifier + "-" + mode, payload)}
+                search = {}
+                payload = split_records({**view, "id": identifier + "-" + mode}, selected, catalog_fields["programmes"], search=search)
+                names, lookup = [], {}
+                organization_column = payload["fields"].index("organizations")
+                for row in payload["rows"]:
+                    indices = []
+                    for organization in row[organization_column]:
+                        name = organization["name"]
+                        if name not in lookup:
+                            lookup[name] = len(names)
+                            names.append(name)
+                        indices.append(lookup[name])
+                    row[organization_column] = indices
+                if names:
+                    payload["unitNames"] = names
+                modes[mode] = {"count": len(selected), "resource": write("list-" + identifier + "-" + mode, payload),
+                               "search": write("search-" + identifier + "-" + mode, search)}
             manifest["views"][identifier] = {"count": len(records), "resource": modes["guides"]["resource"], "modes": modes,
                                              "index": write("index-" + identifier, {raw["id"]: raw["record_kind"] for raw in records})}
             continue
