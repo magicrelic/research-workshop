@@ -17,6 +17,22 @@ ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
 
 
+AWARD_PUBLIC_COLUMNS = ['序号', '奖种', '评审组参考名（2023）', '最新编号检索归类（分析）', '奖励年度', '等级', '原始获奖编号', '正式项目名称', '领域分类', '完整主要完成人（顺序）', '完整单位名单', '单位口径', '技术创新点（来源归纳）', '应用及科学影响（公开披露）', '技术应用资料发布主体', '技术应用资料日期', '技术应用资料类型', '历史名称说明', '正式目录', '技术应用来源']
+
+
+def read_awards(path):
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        return [{key: row[key] for key in AWARD_PUBLIC_COLUMNS} for row in csv.DictReader(f)]
+
+
+def sync_awards(source):
+    rows = read_awards(source)
+    with (CONTENT / "awards.csv").open("w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=AWARD_PUBLIC_COLUMNS, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
 def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -234,7 +250,7 @@ def sync(source):
             records = source_items([{key: item[key] for key in fields} for item in items], html)
         write_json(CONTENT / (dataset + ".json"), records)
     CONTENT.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(awards / "三大奖专题项目详表-20261205.csv", CONTENT / "awards.csv")
+    sync_awards(awards / "三大奖专题项目详表-20261205.csv")
     shutil.copyfile(awards / "数据/两级领域分类-20261205.json", CONTENT / "award-fields.json")
     shutil.copyfile(applications / "数据/应用地区分类.json", CONTENT / "application-regions.json")
 
@@ -282,8 +298,7 @@ def build():
         for item in items:
             if not item["category"] or not item["summary"] or not item["html"]:
                 raise ValueError(f"Missing standalone source content: {name}/{item['id']}")
-    with (CONTENT / "awards.csv").open(encoding="utf-8-sig", newline="") as f:
-        awards = list(csv.DictReader(f))
+    awards = read_awards(CONTENT / "awards.csv")
     award_fields = read_json(CONTENT / "award-fields.json")
     industry_fields = {field["name"] for award in award_fields for field in award["fields"]}
     for item in catalogs["carriers"]:
@@ -312,8 +327,6 @@ def build():
         codes = item["最新编号检索归类（分析）"].split("／")
         if not set(codes).issubset(field_lookup[pair]["codes"]):
             raise ValueError(f"Award code/name mismatch: {item['序号']} {codes} {pair}")
-        for field in ["证据适用范围", "资料覆盖", "关联状态", "对应依据"]:
-            item.pop(field, None)
         for field in ["技术创新点（来源归纳）", "应用及科学影响（公开披露）"]:
             validate_public_copy(f"awards/{item['序号']}/{field}", item[field])
     documents = {}
