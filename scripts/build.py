@@ -167,7 +167,7 @@ def sync(source):
             for item in items
         ])
     CONTENT.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(awards / "跨领域历年国家科技奖励清单-20261204.csv", CONTENT / "awards.csv")
+    shutil.copyfile(awards / "三大奖专题项目详表-20261205.csv", CONTENT / "awards.csv")
 
 
 def build():
@@ -251,7 +251,7 @@ def build():
         index = index.replace(f"assets/{asset}", f"assets/{asset}?v={version}")
     (out / "index.html").write_text(index, encoding="utf-8")
     (out / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
-    print(json.dumps({"awards": len(awards), "papers": len(papers), "notes": sum(bool(p["note"]) for p in papers), "sources": {name: len(items) for name, items in source_sets.items()}, "themes": dict(Counter(r["主题组（分析）"] for r in awards)), "output": str(out)}, ensure_ascii=False))
+    print(json.dumps({"awards": len(awards), "papers": len(papers), "notes": sum(bool(p["note"]) for p in papers), "sources": {name: len(items) for name, items in source_sets.items()}, "domains": dict(Counter(r["领域分类"] for r in awards)), "output": str(out)}, ensure_ascii=False))
 
 
 if __name__ == "__main__":

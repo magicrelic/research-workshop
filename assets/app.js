@@ -49,8 +49,8 @@
     let items, columns, placeholder, entries;
     const actions=tab.document?`<button class="quiet" data-document="${esc(tab.document)}">结论</button>`:"";
     if (tab.kind === "awards") {
-      items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],subtitle:`${raw["项目编号"]}　${raw["等级"]}`,year:raw["奖励年度"],group:raw["主题组（分析）"],people:peopleNames(raw["完整主要完成人（顺序）"]),units:[...new Set(roster(raw["完整单位名单"]))],kind:raw["奖种"],raw,search:Object.values(raw).join(" ")}));
-      columns=[column("year","年度",7,true),column("title","正式项目名称",29,false,item=>titleCell(item)),column("group","主题组",15,true),column("people","完成人",18,true,item=>entityCell(item.people,3,"人")),column("units","单位",19,true,item=>entityCell(item.units,2,"家")),column("kind","奖种",12,true)];
+      items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],subtitle:`${raw["原始获奖编号"]}　${raw["等级"]}`,year:raw["奖励年度"],group:raw["领域分类"],people:peopleNames(raw["完整主要完成人（顺序）"]),units:[...new Set(roster(raw["完整单位名单"]))],kind:raw["奖种"],raw,search:Object.values(raw).join(" ")}));
+      columns=[column("year","年度",7,true),column("title","正式项目名称",35,false,item=>titleCell(item)),column("group","领域分类",18,true),column("people","完成人",19,true,item=>entityCell(item.people,3,"人")),column("units","单位",21,true,item=>entityCell(item.units,2,"家"))];
       placeholder="搜索项目、人员、单位或技术关键词";
     } else if (tab.kind === "research") {
       items=D.research.map(raw=>({...raw,group:raw.type,search:JSON.stringify(raw)}));
@@ -209,7 +209,7 @@
     let title=item.title,body,links="";
     if(view.kind==="awards") {
       const urls=text=>[...new Set(text.match(/https?:\/\/[^\s；;]+/g)||[])];
-      body=`<p class="publication">${esc(item.year)} 年度　${esc(item.kind)}　${esc(raw["等级"])}　${esc(raw["项目编号"])}</p>`+section("技术创新点",raw["技术创新点（来源归纳）"])+section("应用及科学影响（公开披露）",raw["应用及科学影响（公开披露）"])+(raw["证据适用范围"]?`<p class="scope-note">${esc(raw["证据适用范围"])}</p>`:"")+`<div class="detail-grid">${section("主要完成人（正式顺序）",raw["完整主要完成人（顺序）"])}${section(raw["单位口径"],raw["完整单位名单"])}</div>`+section("资料发布主体与日期",[raw["技术应用资料发布主体"],raw["技术应用资料日期"],raw["技术应用资料类型"]].filter(Boolean).join("；"))+section("历史名称说明",raw["历史名称说明"]);
+      body=`<p class="publication">${esc(item.year)} 年度　${esc(item.kind)}　${esc(raw["等级"])}　${esc(raw["原始获奖编号"])}</p>`+section("技术创新点",raw["技术创新点（来源归纳）"])+section("应用及科学影响（公开披露）",raw["应用及科学影响（公开披露）"])+(raw["证据适用范围"]?`<p class="scope-note">${esc(raw["证据适用范围"])}</p>`:"")+`<div class="detail-grid">${section("主要完成人（正式顺序）",raw["完整主要完成人（顺序）"])}${section(raw["单位口径"],raw["完整单位名单"])}</div>`+section("领域分类依据",[raw["对应类型"],raw["对应依据"]].join("；"))+section("资料发布主体与日期",[raw["技术应用资料发布主体"],raw["技术应用资料日期"],raw["技术应用资料类型"]].filter(Boolean).join("；"))+section("历史名称说明",raw["历史名称说明"]);
       if(!raw["技术创新点（来源归纳）"])body+='<p class="scope-note">本条已收录正式授奖名录，技术应用资料尚未收录。</p>';
       links=urls(raw["正式目录"]).map(url=>original(url,"正式授奖目录")).join("")+urls(raw["技术应用来源"]).map((url,i)=>original(url,`技术应用来源 ${i+1}`)).join("");
     } else if(view.kind==="papers") {
