@@ -13,7 +13,6 @@
   const timeTypes = {year:"year",years:"year",date:"date"};
   const column = (key, label, width, filter=false, render=null) => ({key,label,width,filter:filter&&!timeTypes[key],render,type:timeTypes[key]||""});
   const publisherCell = names => names.length>3?`${esc(names.slice(0,2).join("、"))}<span class="publisher-count">等${names.length}部门</span>`:esc(names.join("、"));
-  const carrierBatch = item => `${item.carrier_type}；${item.batch}`;
   const carrierUnits = (item,detail=false) => item.unit_groups.map(group=>`<p class="carrier-unit-group">${detail&&group.name?`<strong>${esc(group.name)}</strong><br>`:""}${esc(group.units)}</p>`).join("");
   const valuesOf = (item,key) => item[key]==null?[]:Array.isArray(item[key])?item[key]:[item[key]];
   const yearSpans = (item,key) => valuesOf(item,key).flatMap(value=>{
@@ -76,9 +75,8 @@
         columns=[column("topics","主责部门 / 单位",13,true,item=>esc(item.department)),column("types","包含任务类型",12,true,item=>esc(item.category)),column("title","专项与任务",29,false,item=>titleCell(item)),column("coverage","关联指南与项目课题",23),column("years","年度",9,true,item=>esc(item.years.join("、"))),column("status","状态",14,true)];
         placeholder="搜索专项、课题、单位、负责人、编号或任务内容";
       } else {
-        for(const item of items)item.carrier_batch=carrierBatch(item);
-        columns=[column("department","部门",12,true),column("year","年份",7,true),column("carrier_batch","载体类型与批次",23,true),column("title","重点布局方向",27,false,item=>titleCell(item)),column("unit_groups","依托单位",31,false,item=>carrierUnits(item))];
-        placeholder="搜索官方方向、依托单位、部门、年份或批次";
+        columns=[column("department","部门",11,true),column("year","年份",6,true),column("domains","领域",14,true,item=>item.domains.map(esc).join("<br>")),column("carrier_type","载体类型",17,true),column("title","重点布局方向",25,false,item=>titleCell(item)),column("unit_groups","依托单位",27,false,item=>carrierUnits(item))];
+        placeholder="搜索官方方向、依托单位、领域、部门、年份或类型";
       }
     } else {
       const doc=D.documents[tab.document],parts=doc.sections.length?doc.sections:[{title:doc.title,html:withoutTitle(doc.html)}];
@@ -159,7 +157,7 @@
       renderAwardFieldOptions(counts,selected,query);positionFacet();return;
     }
     const options=[...new Set(currentView.items.flatMap(item=>valuesOf(item,key)))].filter(value=>(counts.has(value)||selected.includes(value))&&value.normalize("NFKC").toLocaleLowerCase().includes(query));
-    if(currentView.dataset==="applications"&&key==="group") {
+    if((currentView.dataset==="applications"&&key==="group")||(currentView.dataset==="carriers"&&key==="domains")) {
       const order=new Map(D.awardFields.flatMap(award=>award.fields).map((field,i)=>[field.name,i]));
       options.sort((a,b)=>order.get(a)-order.get(b));
     } else if(currentView.dataset==="applications"&&key==="scope") {
@@ -418,7 +416,7 @@
       if(raw.members?.length)body+=`<section class="detail-section"><h3>配套部署</h3><ul class="related-list">${raw.members.map(member=>`<li><button data-related-view="${view.id}" data-related-id="${esc(member.id)}">${esc(member.title)}</button><span>${esc(member.summary)}</span></li>`).join("")}</ul></section>`;
       body+=sourceSection(raw.evidence,raw.page);
     } else if(view.kind==="catalog"&&view.dataset==="carriers") {
-      const fields=[["部门",raw.department],["年份",raw.year],["载体类型与批次",carrierBatch(raw)]];
+      const fields=[["部门",raw.department],["年份",raw.year],["领域",raw.domains.join("、")],["载体类型",raw.carrier_type],["批次",raw.batch]];
       body=`<dl class="policy-meta carrier-meta">${fields.map(([label,value])=>`<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`).join("")}<div><dt>依托单位</dt><dd>${carrierUnits(raw,true)}</dd></div></dl>`;
       body+=sourceSection(raw.evidence,raw.page);
     } else if(view.kind==="catalog") {

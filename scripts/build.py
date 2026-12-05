@@ -252,6 +252,9 @@ def build():
         awards = list(csv.DictReader(f))
     award_fields = read_json(CONTENT / "award-fields.json")
     industry_fields = {field["name"] for award in award_fields for field in award["fields"]}
+    for item in catalogs["carriers"]:
+        if not isinstance(item.get("domains"), list) or any(not isinstance(name, str) or name not in industry_fields for name in item["domains"]) or len(item["domains"]) != len(set(item["domains"])):
+            raise ValueError(f"Invalid carrier domains: {item['id']}")
     for item in source_sets["applications"]:
         if not item["domains"] or not set(item["domains"]).issubset(industry_fields):
             raise ValueError(f"Unknown industry domain: {item['id']}")

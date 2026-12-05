@@ -6313,7 +6313,8 @@
           "url": "https://www.nmgdj.gov.cn/fccommon/Home/detail?cid=15746072&detail_type=1&site_id=75",
           "published": "2026-09"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-28623782eb5b06",
@@ -6334,6 +6335,9 @@
           "url": "https://www.ycit.edu.cn/info/1021/107827.htm",
           "published": "2026-04-03"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -6355,6 +6359,9 @@
           "url": "https://klgb.xauat.edu.cn/info/1013/5865.htm",
           "published": "2026-09-30"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -6376,6 +6383,9 @@
           "url": "https://www.cctc.cn/xwzx/qydt/2026/250431.shtml",
           "published": "2026-05-20"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -6402,6 +6412,10 @@
           "url": "https://www.ecust.edu.cn/2026/0611/c734a200907/page.htm",
           "published": "2026-06-12"
         }
+      ],
+      "domains": [
+        "先进制造",
+        "计算机与自动控制"
       ]
     },
     {
@@ -6423,7 +6437,8 @@
           "url": "https://nmgqq.com.cn/shuzishizhi/nianjian/neimengguniajian/2023juan/kexuejishu/2024-11-20/429932.html",
           "published": "2024-11-20"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-dc14444fe039e5",
@@ -6444,6 +6459,9 @@
           "url": "https://sichuan.scol.com.cn/ggxw/202508/83104972.html",
           "published": "2025-08-20"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -6465,6 +6483,9 @@
           "url": "https://www.jstz.gov.cn/magazine/haiwaihwmt/2023041203.pdf",
           "published": "2023-02-18"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -6486,6 +6507,9 @@
           "url": "https://www.wuhan.gov.cn/sy/whyw/202206/t20220626_1994137.shtml",
           "published": "2022-06-26"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -6507,6 +6531,9 @@
           "url": "https://www.wuhan.gov.cn/sy/whyw/202206/t20220626_1994137.shtml",
           "published": "2022-06-26"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -6527,6 +6554,9 @@
           "title": "国家新型显示技术创新中心组织机构",
           "url": "https://www.nctid.com/zzjg1.html"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -6548,7 +6578,8 @@
           "url": "https://epaper.cqrb.cn/cqrb/2021-03/29/005/content_rb_281347.htm",
           "published": "2021-03-29"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-973c2d96d84822",
@@ -6569,7 +6600,8 @@
           "url": "http://kjt.hunan.gov.cn/xxgk/gzdt/kjkx/202407/t20240711_33353268.html",
           "published": "2024-07-11"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-22fc1eab237758",
@@ -6590,6 +6622,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号1"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -6611,6 +6646,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号2"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -6632,6 +6670,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号3"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -6653,6 +6694,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号4"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -6674,6 +6718,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号5"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -6695,6 +6742,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号6"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -6716,6 +6766,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号7"
         }
+      ],
+      "domains": [
+        "水利"
       ]
     },
     {
@@ -6737,7 +6790,8 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号8"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-1b0d6f7b0cbbca",
@@ -6758,6 +6812,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号9"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -6779,6 +6836,10 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号10"
         }
+      ],
+      "domains": [
+        "水利",
+        "生态环境"
       ]
     },
     {
@@ -6800,6 +6861,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号11"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -6821,6 +6885,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号12"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -6842,6 +6909,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号13"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -6863,6 +6933,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号14"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -6884,6 +6957,10 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号15"
         }
+      ],
+      "domains": [
+        "水利",
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -6905,6 +6982,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号16"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -6926,6 +7006,10 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号17"
         }
+      ],
+      "domains": [
+        "工程技术科学",
+        "交通运输"
       ]
     },
     {
@@ -6947,6 +7031,10 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号18"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -6968,6 +7056,10 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号19"
         }
+      ],
+      "domains": [
+        "工程技术科学",
+        "交通运输"
       ]
     },
     {
@@ -6989,6 +7081,10 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号20"
         }
+      ],
+      "domains": [
+        "水利",
+        "生态环境"
       ]
     },
     {
@@ -7010,6 +7106,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号21"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7031,6 +7130,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号22"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7052,6 +7154,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号23"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7073,7 +7178,8 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号24"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-b6323c4599e6d7",
@@ -7094,7 +7200,8 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号25"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-2474bbd5fa65a4",
@@ -7115,6 +7222,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号26"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -7136,6 +7246,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号27"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7157,6 +7270,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号28"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -7178,6 +7294,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号29"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7199,6 +7318,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号30"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7220,6 +7342,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号31"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7241,6 +7366,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号32"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7262,6 +7390,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号33"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -7283,6 +7414,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号34"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -7304,6 +7438,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号35"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -7325,6 +7462,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号36"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -7346,6 +7486,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号37"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -7367,6 +7510,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号38"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -7388,6 +7534,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号39"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7409,6 +7558,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号40"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -7430,6 +7582,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号41"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -7451,6 +7606,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号42"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -7472,6 +7630,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号43"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -7493,6 +7654,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号44"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -7514,6 +7678,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号45"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -7535,6 +7702,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号46"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -7556,6 +7726,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号47"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7577,6 +7750,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号48"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7598,6 +7774,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号49"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7619,6 +7798,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号50"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7640,6 +7822,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号51"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7661,6 +7846,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号52"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7682,6 +7870,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号53"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7703,6 +7894,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号54"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7724,6 +7918,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号55"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7745,6 +7942,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号56"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7766,6 +7966,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号57"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7787,6 +7990,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号58"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -7808,6 +8014,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号59"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7829,6 +8038,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号60"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7850,6 +8062,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号61"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7871,6 +8086,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号62"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7892,6 +8110,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号63"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7913,6 +8134,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号64"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -7934,6 +8158,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号65"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -7955,6 +8182,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号66"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7976,6 +8206,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号67"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -7997,6 +8230,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号68"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -8018,6 +8254,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2021/202110/t20211011_177210.html",
           "locator": "国科发基〔2021〕295号 附件原序号69"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -8043,7 +8282,8 @@
           "url": "https://www.tj.gov.cn/sy/tjxw/202310/t20231023_6436579.html",
           "published": "2023-10-23"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-e498e84d78c04d",
@@ -8065,7 +8305,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号21"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-405352533e9b8b",
@@ -8087,7 +8328,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号22"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-fb61be3b03999e",
@@ -8109,7 +8351,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号23"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-6fb8384cda06d4",
@@ -8131,7 +8374,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号24"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-0d859eb621f163",
@@ -8153,7 +8397,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号25"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-2b81399b40aa9b",
@@ -8175,7 +8420,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号26"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-f4251c5ab31789",
@@ -8197,7 +8443,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号27"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-0920c1a923e49e",
@@ -8219,7 +8466,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号28"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-0b8ddae7ca2114",
@@ -8241,7 +8489,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号29"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-d794b85470d2e3",
@@ -8263,7 +8512,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号30"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-5bfc27418314e0",
@@ -8285,7 +8535,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号31"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-c91587b533ef98",
@@ -8307,7 +8558,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号32"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-5ca551d6e80cf6",
@@ -8329,7 +8581,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号33"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-08a0a83346d46e",
@@ -8351,7 +8604,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号34"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-fc6f892dfb1bc4",
@@ -8373,7 +8627,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号35"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-d0af29d1fdd6ea",
@@ -8395,7 +8650,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号36"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-ebefecb3a96ca0",
@@ -8417,7 +8673,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号37"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-915255b806d3e6",
@@ -8439,7 +8696,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号38"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-87093454cb6fbe",
@@ -8461,7 +8719,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号39"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-a16d05bb82fc2d",
@@ -8483,7 +8742,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号40"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-5b30d1dfcb7f00",
@@ -8505,6 +8765,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号41"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -8527,6 +8790,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号42"
         }
+      ],
+      "domains": [
+        "标准计量与文体科技"
       ]
     },
     {
@@ -8549,7 +8815,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号43"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-63e6997588733c",
@@ -8571,7 +8838,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号44"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-fb6857153d1d58",
@@ -8593,7 +8861,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号45"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-0231290f830501",
@@ -8615,7 +8884,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号46"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-e25baa3a11af08",
@@ -8637,7 +8907,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号47"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-9ed21cc7fd524b",
@@ -8659,7 +8930,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号48"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-d6d7273e542a48",
@@ -8681,7 +8953,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号49"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-d31d17c7c7c67f",
@@ -8703,7 +8976,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号50"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-034161b4cf0486",
@@ -8725,7 +8999,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号1"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-fc48fcf61c8db8",
@@ -8747,7 +9022,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号2"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-08fb2d553464ea",
@@ -8769,7 +9045,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号3"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-dad5d6e641e78d",
@@ -8791,7 +9068,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号4"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-97933e56f5517c",
@@ -8813,7 +9091,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号5"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-77fcd200cf2531",
@@ -8835,6 +9114,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号6"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -8857,6 +9139,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号7"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -8879,6 +9164,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号8"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -8901,6 +9189,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号9"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -8923,6 +9214,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号10"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -8945,6 +9239,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号11"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -8967,6 +9264,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号12"
         }
+      ],
+      "domains": [
+        "标准计量与文体科技"
       ]
     },
     {
@@ -8989,6 +9289,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号13"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -9011,7 +9314,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号14"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-f5021fa1b064bb",
@@ -9033,7 +9337,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号15"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-e79b12ab33f2d1",
@@ -9055,7 +9360,8 @@
           "published": "2019-06-10",
           "locator": "附件原序号16"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-11f7b3619486bd",
@@ -9077,6 +9383,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号17"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9099,6 +9408,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号18"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -9121,6 +9433,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号19"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -9143,6 +9458,9 @@
           "published": "2019-06-10",
           "locator": "附件原序号20"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -9165,6 +9483,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号1"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9187,6 +9508,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号2"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9209,6 +9533,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号3"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9231,6 +9558,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号4"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9253,6 +9583,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号5"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9275,6 +9608,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号6"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9297,6 +9633,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号7"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9319,6 +9658,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号8"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9341,6 +9683,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号9"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9363,6 +9708,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号10"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9385,6 +9733,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号11"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9407,6 +9758,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号12"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9429,6 +9783,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号13"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9451,6 +9808,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号14"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9473,6 +9833,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号15"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9495,6 +9858,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号16"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -9517,6 +9883,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号17"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -9539,6 +9908,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号18"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -9561,6 +9933,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号19"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -9583,6 +9958,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号20"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -9605,6 +9983,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号21"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -9627,6 +10008,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号22"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -9649,6 +10033,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号23"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -9671,6 +10058,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号24"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -9693,6 +10083,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号25"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9715,6 +10108,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号26"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9737,6 +10133,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号27"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9759,6 +10158,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号28"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9781,6 +10183,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号29"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9803,6 +10208,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号30"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9825,6 +10233,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号31"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9847,6 +10258,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号32"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9869,6 +10283,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号33"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9891,6 +10308,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号34"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9913,6 +10333,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号35"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9935,6 +10358,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号36"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9957,6 +10383,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号37"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -9979,6 +10408,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号38"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10001,6 +10433,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号39"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10023,6 +10458,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号40"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10045,6 +10483,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号41"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10067,6 +10508,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号42"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10089,6 +10533,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号43"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10111,6 +10558,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号44"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10133,6 +10583,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号45"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10155,6 +10608,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号46"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10177,6 +10633,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号47"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10199,6 +10658,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号48"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10221,6 +10683,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号49"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10243,6 +10708,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号50"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10265,6 +10733,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号51"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10287,6 +10758,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号52"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10309,7 +10783,8 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号53"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-22a2af32256ee7",
@@ -10331,6 +10806,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号54"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -10353,6 +10831,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号55"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -10375,6 +10856,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号56"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -10397,6 +10881,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号57"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -10419,6 +10906,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号58"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -10441,6 +10931,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号59"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -10463,6 +10956,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号60"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -10485,6 +10981,10 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号61"
         }
+      ],
+      "domains": [
+        "地球科学",
+        "电子与科学仪器"
       ]
     },
     {
@@ -10507,6 +11007,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号62"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -10529,6 +11032,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号63"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -10551,6 +11057,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号64"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -10573,6 +11082,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号65"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -10595,6 +11107,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号66"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -10617,6 +11132,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号67"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -10639,6 +11157,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号68"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10661,6 +11182,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号69"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10683,6 +11207,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号70"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10705,6 +11232,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号71"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10727,6 +11257,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号72"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10749,6 +11282,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号73"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10771,6 +11307,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号74"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10793,6 +11332,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号75"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10815,6 +11357,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号76"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10837,6 +11382,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号77"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10859,6 +11407,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号78"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10881,6 +11432,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号79"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10903,6 +11457,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号80"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -10925,6 +11482,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号81"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10947,6 +11507,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号82"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10969,6 +11532,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号83"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -10991,6 +11557,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号84"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -11013,6 +11582,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号85"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -11035,6 +11607,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号86"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -11057,6 +11632,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号87"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -11079,6 +11657,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号88"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -11101,6 +11682,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号89"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -11123,7 +11707,8 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号90"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-9ee690e3fd81fd",
@@ -11145,6 +11730,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号91"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -11167,6 +11755,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号92"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -11189,6 +11780,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号93"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -11211,6 +11805,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号94"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -11233,6 +11830,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号95"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -11255,6 +11855,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号96"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -11277,6 +11880,9 @@
           "published": "2019-07-01",
           "locator": "国科发基〔2019〕218号 附件原序号97"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -11299,7 +11905,8 @@
           "published": "2017-11-23",
           "locator": "附件原序号1"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-5cd427f880da1b",
@@ -11321,6 +11928,9 @@
           "published": "2017-11-23",
           "locator": "附件原序号2"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -11343,7 +11953,8 @@
           "published": "2017-11-23",
           "locator": "附件原序号3"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-80abd9fc9b42f3",
@@ -11365,6 +11976,9 @@
           "published": "2017-11-23",
           "locator": "附件原序号4"
         }
+      ],
+      "domains": [
+        "信息科学"
       ]
     },
     {
@@ -11387,6 +12001,9 @@
           "published": "2017-11-23",
           "locator": "附件原序号5"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -11409,7 +12026,8 @@
           "published": "2017-11-23",
           "locator": "附件原序号6"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-d7731a63b977a1",
@@ -11430,6 +12048,9 @@
           "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/qtwj/qtwj2016/201609/t20160912_127613.html",
           "published": "2016-09-12"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -11458,6 +12079,10 @@
           "published": "2026-10-10",
           "locator": "PDF第1页；原序号1"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11486,6 +12111,10 @@
           "published": "2026-10-10",
           "locator": "PDF第1页；原序号2"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11514,6 +12143,10 @@
           "published": "2026-10-10",
           "locator": "PDF第1页；原序号3"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11542,6 +12175,9 @@
           "published": "2026-10-10",
           "locator": "PDF第1页；原序号4"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -11570,6 +12206,9 @@
           "published": "2026-10-10",
           "locator": "PDF第1页；原序号5"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -11602,6 +12241,10 @@
           "published": "2026-10-10",
           "locator": "PDF第1页；原序号6、7"
         }
+      ],
+      "domains": [
+        "能源与动力",
+        "交通运输"
       ]
     },
     {
@@ -11630,6 +12273,10 @@
           "published": "2026-10-10",
           "locator": "PDF第2页；原序号8"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -11658,6 +12305,9 @@
           "published": "2026-10-10",
           "locator": "PDF第2页；原序号9"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -11694,6 +12344,9 @@
           "published": "2026-10-10",
           "locator": "PDF第2页；原序号10、11、12"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -11711,6 +12364,10 @@
           "published": "2026-08-13",
           "locator": "PDF第1页；原方向1"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11728,6 +12385,10 @@
           "published": "2026-08-13",
           "locator": "PDF第2页；原方向2"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11745,6 +12406,10 @@
           "published": "2026-08-13",
           "locator": "PDF第3页；原方向3"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11762,6 +12427,10 @@
           "published": "2026-08-13",
           "locator": "PDF第4页；原方向4"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11779,6 +12448,10 @@
           "published": "2026-08-13",
           "locator": "PDF第5页；原方向5"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11796,6 +12469,10 @@
           "published": "2026-08-13",
           "locator": "PDF第6页；原方向6"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11813,6 +12490,10 @@
           "published": "2026-08-13",
           "locator": "PDF第7页；原方向7"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11830,6 +12511,10 @@
           "published": "2026-08-13",
           "locator": "PDF第8页；原方向8"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11847,6 +12532,10 @@
           "published": "2026-08-13",
           "locator": "PDF第9页；原方向9"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -11864,6 +12553,10 @@
           "published": "2026-08-13",
           "locator": "PDF第10页；原方向10"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "生态环境"
       ]
     },
     {
@@ -11881,6 +12574,10 @@
           "published": "2026-08-13",
           "locator": "PDF第10页；原方向11"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "生态环境"
       ]
     },
     {
@@ -11898,6 +12595,10 @@
           "published": "2026-08-13",
           "locator": "PDF第11页；原方向12"
         }
+      ],
+      "domains": [
+        "能源与动力",
+        "交通运输"
       ]
     },
     {
@@ -11915,6 +12616,10 @@
           "published": "2026-08-13",
           "locator": "PDF第12页；原方向13"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11932,6 +12637,10 @@
           "published": "2026-08-13",
           "locator": "PDF第13页；原方向14"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11949,6 +12658,10 @@
           "published": "2026-08-13",
           "locator": "PDF第14页；原方向15"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11966,6 +12679,10 @@
           "published": "2026-08-13",
           "locator": "PDF第15页；原方向16"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -11983,6 +12700,10 @@
           "published": "2026-08-13",
           "locator": "PDF第16页；原方向17"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -12000,6 +12721,10 @@
           "published": "2026-08-13",
           "locator": "PDF第17页；原方向18"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -12017,6 +12742,10 @@
           "published": "2026-08-13",
           "locator": "PDF第18页；原方向19"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -12034,6 +12763,10 @@
           "published": "2026-08-13",
           "locator": "PDF第18页；原方向20"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12051,6 +12784,10 @@
           "published": "2026-08-13",
           "locator": "PDF第19页；原方向21"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -12068,6 +12805,10 @@
           "published": "2026-08-13",
           "locator": "PDF第20页；原方向22"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -12085,6 +12826,10 @@
           "published": "2026-08-13",
           "locator": "PDF第21页；原方向23"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -12102,6 +12847,10 @@
           "published": "2026-08-13",
           "locator": "PDF第22页；原方向24"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -12119,6 +12868,10 @@
           "published": "2026-08-13",
           "locator": "PDF第24页；原方向25"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -12136,6 +12889,9 @@
           "published": "2026-08-13",
           "locator": "PDF第25页；原方向26"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12153,6 +12909,9 @@
           "published": "2026-08-13",
           "locator": "PDF第26页；原方向27"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12170,6 +12929,10 @@
           "published": "2026-08-13",
           "locator": "PDF第27页；原方向28"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -12187,6 +12950,10 @@
           "published": "2026-08-13",
           "locator": "PDF第28页；原方向29"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12204,6 +12971,9 @@
           "published": "2026-08-13",
           "locator": "PDF第29页；原方向30"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12221,6 +12991,9 @@
           "published": "2026-08-13",
           "locator": "PDF第30页；原方向31"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12238,6 +13011,9 @@
           "published": "2026-08-13",
           "locator": "PDF第31页；原方向32"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12255,6 +13031,10 @@
           "published": "2026-08-13",
           "locator": "PDF第32页；原方向33"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12272,6 +13052,10 @@
           "published": "2026-08-13",
           "locator": "PDF第33页；原方向34"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "生态环境"
       ]
     },
     {
@@ -12289,6 +13073,9 @@
           "published": "2026-08-13",
           "locator": "PDF第34页；原方向35"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12306,6 +13093,9 @@
           "published": "2026-08-13",
           "locator": "PDF第35页；原方向36"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12323,6 +13113,10 @@
           "published": "2026-08-13",
           "locator": "PDF第36页；原方向37"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12340,6 +13134,10 @@
           "published": "2026-08-13",
           "locator": "PDF第37页；原方向38"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12357,6 +13155,9 @@
           "published": "2026-08-13",
           "locator": "PDF第38页；原方向39"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12374,6 +13175,9 @@
           "published": "2026-08-13",
           "locator": "PDF第39页；原方向40"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12391,6 +13195,10 @@
           "published": "2026-08-13",
           "locator": "PDF第40页；原方向41"
         }
+      ],
+      "domains": [
+        "能源与动力",
+        "交通运输"
       ]
     },
     {
@@ -12408,6 +13216,10 @@
           "published": "2026-08-13",
           "locator": "PDF第41页；原方向42"
         }
+      ],
+      "domains": [
+        "能源与动力",
+        "交通运输"
       ]
     },
     {
@@ -12425,6 +13237,10 @@
           "published": "2026-08-13",
           "locator": "PDF第42页；原方向43"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -12442,6 +13258,10 @@
           "published": "2026-08-13",
           "locator": "PDF第43页；原方向44"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "标准计量与文体科技"
       ]
     },
     {
@@ -12459,6 +13279,9 @@
           "published": "2026-08-13",
           "locator": "PDF第44页；原方向45"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12476,6 +13299,10 @@
           "published": "2026-08-13",
           "locator": "PDF第46页；原方向46"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -12493,6 +13320,9 @@
           "published": "2026-08-13",
           "locator": "PDF第47页；原方向47"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12510,6 +13340,9 @@
           "published": "2026-08-13",
           "locator": "PDF第48页；原方向48"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12527,6 +13360,9 @@
           "published": "2026-08-13",
           "locator": "PDF第49页；原方向49"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12544,6 +13380,10 @@
           "published": "2026-08-13",
           "locator": "PDF第50页；原方向50"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12561,6 +13401,10 @@
           "published": "2026-08-13",
           "locator": "PDF第51页；原方向51"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12578,6 +13422,10 @@
           "published": "2026-08-13",
           "locator": "PDF第52页；原方向52"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -12595,6 +13443,10 @@
           "published": "2026-08-13",
           "locator": "PDF第53页；原方向53"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12612,6 +13464,9 @@
           "published": "2026-08-13",
           "locator": "PDF第54页；原方向54"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12629,6 +13484,9 @@
           "published": "2026-08-13",
           "locator": "PDF第55页；原方向55"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12646,6 +13504,10 @@
           "published": "2026-08-13",
           "locator": "PDF第56页；原方向56"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12663,6 +13525,10 @@
           "published": "2026-08-13",
           "locator": "PDF第57页；原方向57"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12680,6 +13546,9 @@
           "published": "2026-08-13",
           "locator": "PDF第58页；原方向58"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12697,6 +13566,10 @@
           "published": "2026-08-13",
           "locator": "PDF第59页；原方向59"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12714,6 +13587,9 @@
           "published": "2026-08-13",
           "locator": "PDF第61页；原方向60"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12731,6 +13607,10 @@
           "published": "2026-08-13",
           "locator": "PDF第62页；原方向61"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12748,6 +13628,9 @@
           "published": "2026-08-13",
           "locator": "PDF第63页；原方向62"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12765,6 +13648,10 @@
           "published": "2026-08-13",
           "locator": "PDF第64页；原方向63"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "标准计量与文体科技"
       ]
     },
     {
@@ -12792,6 +13679,10 @@
           "url": "https://www.csust.edu.cn/info/1299/23134.htm",
           "published": "2026-11-05"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -12820,6 +13711,10 @@
           "published": "2026-10-10",
           "locator": "PDF第1页；原序号1"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "生态环境"
       ]
     },
     {
@@ -12847,6 +13742,10 @@
           "url": "https://www.csust.edu.cn/info/1299/23134.htm",
           "published": "2026-11-05"
         }
+      ],
+      "domains": [
+        "能源与动力",
+        "交通运输"
       ]
     },
     {
@@ -12883,6 +13782,10 @@
           "published": "2026-10-10",
           "locator": "PDF第1页；原序号2、3、4"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12911,6 +13814,10 @@
           "published": "2026-10-10",
           "locator": "PDF第1页；原序号5"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12939,6 +13846,9 @@
           "published": "2026-10-10",
           "locator": "PDF第1页；原序号6"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -12967,6 +13877,10 @@
           "published": "2026-10-10",
           "locator": "PDF第1页；原序号7"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -12999,6 +13913,10 @@
           "published": "2026-10-10",
           "locator": "PDF第1页；原序号8、9"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -13016,6 +13934,10 @@
           "published": "2026-08-13",
           "locator": "PDF第1页；原方向1"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13033,6 +13955,10 @@
           "published": "2026-08-13",
           "locator": "PDF第2页；原方向2"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "生态环境"
       ]
     },
     {
@@ -13050,6 +13976,10 @@
           "published": "2026-08-13",
           "locator": "PDF第3页；原方向3"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13067,6 +13997,10 @@
           "published": "2026-08-13",
           "locator": "PDF第3页；原方向4"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13084,6 +14018,10 @@
           "published": "2026-08-13",
           "locator": "PDF第4页；原方向5"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13101,6 +14039,10 @@
           "published": "2026-08-13",
           "locator": "PDF第5页；原方向6"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -13118,6 +14060,10 @@
           "published": "2026-08-13",
           "locator": "PDF第6页；原方向7"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13135,6 +14081,10 @@
           "published": "2026-08-13",
           "locator": "PDF第7页；原方向8"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13152,6 +14102,10 @@
           "published": "2026-08-13",
           "locator": "PDF第8页；原方向9"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -13169,6 +14123,10 @@
           "published": "2026-08-13",
           "locator": "PDF第10页；原方向10"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13186,6 +14144,10 @@
           "published": "2026-08-13",
           "locator": "PDF第11页；原方向11"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13203,6 +14165,10 @@
           "published": "2026-08-13",
           "locator": "PDF第12页；原方向12"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -13220,6 +14186,10 @@
           "published": "2026-08-13",
           "locator": "PDF第12页；原方向13"
         }
+      ],
+      "domains": [
+        "水利",
+        "交通运输"
       ]
     },
     {
@@ -13237,6 +14207,10 @@
           "published": "2026-08-13",
           "locator": "PDF第13页；原方向14"
         }
+      ],
+      "domains": [
+        "水利",
+        "交通运输"
       ]
     },
     {
@@ -13254,6 +14228,10 @@
           "published": "2026-08-13",
           "locator": "PDF第14页；原方向15"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13271,6 +14249,10 @@
           "published": "2026-08-13",
           "locator": "PDF第16页；原方向16"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13288,6 +14270,10 @@
           "published": "2026-08-13",
           "locator": "PDF第17页；原方向17"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13305,6 +14291,9 @@
           "published": "2026-08-13",
           "locator": "PDF第18页；原方向18"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -13322,6 +14311,10 @@
           "published": "2026-08-13",
           "locator": "PDF第19页；原方向19"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -13339,6 +14332,10 @@
           "published": "2026-08-13",
           "locator": "PDF第20页；原方向20"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -13356,6 +14353,10 @@
           "published": "2026-08-13",
           "locator": "PDF第21页；原方向21"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "生态环境"
       ]
     },
     {
@@ -13373,6 +14374,9 @@
           "published": "2026-08-13",
           "locator": "PDF第22页；原方向22"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -13390,6 +14394,10 @@
           "published": "2026-08-13",
           "locator": "PDF第23页；原方向23"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -13407,6 +14415,10 @@
           "published": "2026-08-13",
           "locator": "PDF第24页；原方向24"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -13424,6 +14436,10 @@
           "published": "2026-08-13",
           "locator": "PDF第25页；原方向25"
         }
+      ],
+      "domains": [
+        "能源与动力",
+        "交通运输"
       ]
     },
     {
@@ -13441,6 +14457,10 @@
           "published": "2026-08-13",
           "locator": "PDF第26页；原方向26"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "生态环境"
       ]
     },
     {
@@ -13458,6 +14478,10 @@
           "published": "2026-08-13",
           "locator": "PDF第27页；原方向27"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -13475,6 +14499,10 @@
           "published": "2026-08-13",
           "locator": "PDF第28页；原方向28"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -13492,6 +14520,9 @@
           "published": "2026-08-13",
           "locator": "PDF第29页；原方向29"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -13509,6 +14540,9 @@
           "published": "2026-08-13",
           "locator": "PDF第30页；原方向30"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -13526,6 +14560,10 @@
           "published": "2026-08-13",
           "locator": "PDF第31页；原方向31"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -13543,6 +14581,9 @@
           "published": "2026-08-13",
           "locator": "PDF第32页；原方向32"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -13560,6 +14601,9 @@
           "published": "2026-08-13",
           "locator": "PDF第33页；原方向33"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -13577,6 +14621,9 @@
           "published": "2026-08-13",
           "locator": "PDF第34页；原方向34"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -13594,6 +14641,9 @@
           "published": "2026-08-13",
           "locator": "PDF第35页；原方向35"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -13611,6 +14661,10 @@
           "published": "2026-08-13",
           "locator": "PDF第36页；原方向36"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "生态环境"
       ]
     },
     {
@@ -13628,6 +14682,10 @@
           "published": "2026-08-13",
           "locator": "PDF第37页；原方向37"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "生态环境"
       ]
     },
     {
@@ -13645,6 +14703,9 @@
           "published": "2026-08-13",
           "locator": "PDF第38页；原方向38"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -13662,6 +14723,9 @@
           "published": "2026-08-13",
           "locator": "PDF第40页；原方向39"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -13679,6 +14743,10 @@
           "published": "2026-08-13",
           "locator": "PDF第41页；原方向40"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -13696,6 +14764,10 @@
           "published": "2026-08-13",
           "locator": "PDF第42页；原方向41"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -13713,6 +14785,10 @@
           "published": "2026-08-13",
           "locator": "PDF第43页；原方向42"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -13730,6 +14806,10 @@
           "published": "2026-08-13",
           "locator": "PDF第44页；原方向43"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -13747,6 +14827,10 @@
           "published": "2026-08-13",
           "locator": "PDF第45页；原方向44"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "标准计量与文体科技"
       ]
     },
     {
@@ -13764,6 +14848,10 @@
           "published": "2026-08-13",
           "locator": "PDF第1页；原方向1"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13781,6 +14869,10 @@
           "published": "2026-08-13",
           "locator": "PDF第2页；原方向2"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13798,6 +14890,10 @@
           "published": "2026-08-13",
           "locator": "PDF第3页；原方向3"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "生态环境"
       ]
     },
     {
@@ -13815,6 +14911,10 @@
           "published": "2026-08-13",
           "locator": "PDF第4页；原方向4"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13832,6 +14932,10 @@
           "published": "2026-08-13",
           "locator": "PDF第5页；原方向5"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13849,6 +14953,10 @@
           "published": "2026-08-13",
           "locator": "PDF第6页；原方向6"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13866,6 +14974,10 @@
           "published": "2026-08-13",
           "locator": "PDF第7页；原方向7"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13883,6 +14995,10 @@
           "published": "2026-08-13",
           "locator": "PDF第9页；原方向8"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13900,6 +15016,10 @@
           "published": "2026-08-13",
           "locator": "PDF第10页；原方向9"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13917,6 +15037,10 @@
           "published": "2026-08-13",
           "locator": "PDF第11页；原方向10"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13934,6 +15058,10 @@
           "published": "2026-08-13",
           "locator": "PDF第12页；原方向11"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13951,6 +15079,10 @@
           "published": "2026-08-13",
           "locator": "PDF第13页；原方向12"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13968,6 +15100,10 @@
           "published": "2026-08-13",
           "locator": "PDF第14页；原方向13"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -13985,6 +15121,10 @@
           "published": "2026-08-13",
           "locator": "PDF第15页；原方向14"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14002,6 +15142,10 @@
           "published": "2026-08-13",
           "locator": "PDF第16页；原方向15"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14019,6 +15163,9 @@
           "published": "2026-08-13",
           "locator": "PDF第17页；原方向16"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14036,6 +15183,10 @@
           "published": "2026-08-13",
           "locator": "PDF第17页；原方向17"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14053,6 +15204,10 @@
           "published": "2026-08-13",
           "locator": "PDF第18页；原方向18"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14070,6 +15225,10 @@
           "published": "2026-08-13",
           "locator": "PDF第19页；原方向19"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14087,6 +15246,10 @@
           "published": "2026-08-13",
           "locator": "PDF第20页；原方向20"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14104,6 +15267,10 @@
           "published": "2026-08-13",
           "locator": "PDF第21页；原方向21"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14121,6 +15288,10 @@
           "published": "2026-08-13",
           "locator": "PDF第22页；原方向22"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14138,6 +15309,10 @@
           "published": "2026-08-13",
           "locator": "PDF第23页；原方向23"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14155,6 +15330,9 @@
           "published": "2026-08-13",
           "locator": "PDF第24页；原方向24"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14172,6 +15350,9 @@
           "published": "2026-08-13",
           "locator": "PDF第25页；原方向25"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14189,6 +15370,9 @@
           "published": "2026-08-13",
           "locator": "PDF第26页；原方向26"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14206,6 +15390,10 @@
           "published": "2026-08-13",
           "locator": "PDF第27页；原方向27"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14223,6 +15411,9 @@
           "published": "2026-08-13",
           "locator": "PDF第28页；原方向28"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14240,6 +15431,9 @@
           "published": "2026-08-13",
           "locator": "PDF第29页；原方向29"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14257,6 +15451,9 @@
           "published": "2026-08-13",
           "locator": "PDF第30页；原方向30"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14274,6 +15471,9 @@
           "published": "2026-08-13",
           "locator": "PDF第31页；原方向31"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14291,6 +15491,9 @@
           "published": "2026-08-13",
           "locator": "PDF第32页；原方向32"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14308,6 +15511,10 @@
           "published": "2026-08-13",
           "locator": "PDF第34页；原方向33"
         }
+      ],
+      "domains": [
+        "水利",
+        "交通运输"
       ]
     },
     {
@@ -14325,6 +15532,10 @@
           "published": "2026-08-13",
           "locator": "PDF第35页；原方向34"
         }
+      ],
+      "domains": [
+        "水利",
+        "交通运输"
       ]
     },
     {
@@ -14342,6 +15553,10 @@
           "published": "2026-08-13",
           "locator": "PDF第36页；原方向35"
         }
+      ],
+      "domains": [
+        "水利",
+        "交通运输"
       ]
     },
     {
@@ -14359,6 +15574,10 @@
           "published": "2026-08-13",
           "locator": "PDF第38页；原方向36"
         }
+      ],
+      "domains": [
+        "水利",
+        "交通运输"
       ]
     },
     {
@@ -14376,6 +15595,10 @@
           "published": "2026-08-13",
           "locator": "PDF第39页；原方向37"
         }
+      ],
+      "domains": [
+        "水利",
+        "交通运输"
       ]
     },
     {
@@ -14393,6 +15616,10 @@
           "published": "2026-08-13",
           "locator": "PDF第40页；原方向38"
         }
+      ],
+      "domains": [
+        "水利",
+        "交通运输"
       ]
     },
     {
@@ -14410,6 +15637,10 @@
           "published": "2026-08-13",
           "locator": "PDF第41页；原方向39"
         }
+      ],
+      "domains": [
+        "水利",
+        "交通运输"
       ]
     },
     {
@@ -14427,6 +15658,9 @@
           "published": "2026-08-13",
           "locator": "PDF第42页；原方向40"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14444,6 +15678,10 @@
           "published": "2026-08-13",
           "locator": "PDF第44页；原方向41"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14461,6 +15699,10 @@
           "published": "2026-08-13",
           "locator": "PDF第45页；原方向42"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14478,6 +15720,10 @@
           "published": "2025-12-31",
           "locator": "PDF第22页；原方向2"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14495,6 +15741,10 @@
           "published": "2025-12-31",
           "locator": "PDF第23页；原方向3"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -14512,6 +15762,10 @@
           "published": "2025-12-31",
           "locator": "PDF第25页；原方向5"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14529,6 +15783,10 @@
           "published": "2025-12-31",
           "locator": "PDF第26页；原方向6"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14546,6 +15804,10 @@
           "published": "2025-12-31",
           "locator": "PDF第31页；原方向11"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "标准计量与文体科技"
       ]
     },
     {
@@ -14563,6 +15825,10 @@
           "published": "2025-12-31",
           "locator": "PDF第32页；原方向12"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -14580,6 +15846,9 @@
           "published": "2025-12-31",
           "locator": "PDF第33页；原方向13"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14597,6 +15866,9 @@
           "published": "2025-12-31",
           "locator": "PDF第36页；原方向16"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14614,6 +15886,10 @@
           "published": "2025-12-31",
           "locator": "PDF第37页；原方向17"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -14631,6 +15907,10 @@
           "published": "2025-12-31",
           "locator": "PDF第38页；原方向18"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -14648,6 +15928,10 @@
           "published": "2025-12-31",
           "locator": "PDF第39页；原方向19"
         }
+      ],
+      "domains": [
+        "交通运输",
+        "网络与通信"
       ]
     },
     {
@@ -14665,6 +15949,9 @@
           "published": "2025-12-31",
           "locator": "PDF第1页；原方向1"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14682,6 +15969,10 @@
           "published": "2025-12-31",
           "locator": "PDF第2页；原方向2"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -14699,6 +15990,10 @@
           "published": "2025-12-31",
           "locator": "PDF第4页；原方向4"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14716,6 +16011,10 @@
           "published": "2025-12-31",
           "locator": "PDF第5页；原方向5"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -14733,6 +16032,10 @@
           "published": "2025-12-31",
           "locator": "PDF第6页；原方向6"
         }
+      ],
+      "domains": [
+        "水利",
+        "交通运输"
       ]
     },
     {
@@ -14750,6 +16053,9 @@
           "published": "2025-12-31",
           "locator": "PDF第7页；原方向7"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14767,6 +16073,10 @@
           "published": "2025-12-31",
           "locator": "PDF第9页；原方向9"
         }
+      ],
+      "domains": [
+        "水利",
+        "交通运输"
       ]
     },
     {
@@ -14784,6 +16094,9 @@
           "published": "2025-12-31",
           "locator": "PDF第12页；原方向12"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -14801,6 +16114,10 @@
           "published": "2025-12-31",
           "locator": "PDF第13页；原方向13"
         }
+      ],
+      "domains": [
+        "能源与动力",
+        "交通运输"
       ]
     },
     {
@@ -14818,6 +16135,10 @@
           "published": "2025-12-31",
           "locator": "PDF第14页；原方向14"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -14835,6 +16156,10 @@
           "published": "2025-12-31",
           "locator": "PDF第16页；原方向16"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -14852,6 +16177,10 @@
           "published": "2025-12-31",
           "locator": "PDF第20页；原方向20"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -14869,6 +16198,9 @@
           "published": "2026-11-11",
           "locator": "二、推进自然资源领域人工智能中试平台建设"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -14886,6 +16218,9 @@
           "published": "2026-11-11",
           "locator": "二、推进自然资源领域人工智能中试平台建设"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -14903,6 +16238,9 @@
           "published": "2026-11-11",
           "locator": "二、推进自然资源领域人工智能中试平台建设"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -14920,6 +16258,9 @@
           "published": "2026-11-11",
           "locator": "二、推进自然资源领域人工智能中试平台建设"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -14937,6 +16278,9 @@
           "published": "2026-11-11",
           "locator": "二、推进自然资源领域人工智能中试平台建设"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -14959,6 +16303,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号1"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -14981,6 +16328,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号2"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -15003,6 +16353,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号3"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -15025,6 +16378,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号4"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -15047,6 +16403,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号5"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -15069,6 +16428,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号6"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -15091,6 +16453,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号7"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -15113,6 +16478,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号8"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -15135,6 +16503,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号9"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -15157,6 +16528,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号10"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -15179,6 +16553,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号11"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -15201,6 +16578,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号12"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -15223,6 +16603,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号13"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -15245,6 +16628,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号14"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -15267,6 +16653,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号15"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15289,6 +16678,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号16"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -15311,6 +16703,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号17"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -15333,6 +16728,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号18"
         }
+      ],
+      "domains": [
+        "水利"
       ]
     },
     {
@@ -15355,6 +16753,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号19"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -15377,6 +16778,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号20"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15399,6 +16803,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号21"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15421,6 +16828,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号22"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15443,6 +16853,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号23"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -15465,6 +16878,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号24"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15487,6 +16903,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号25"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15509,6 +16928,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号26"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -15531,6 +16953,10 @@
           "published": "2023-07-21",
           "locator": "附件原序号27"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "土木建筑"
       ]
     },
     {
@@ -15553,6 +16979,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号28"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -15575,6 +17004,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号29"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -15597,6 +17029,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号30"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -15619,6 +17054,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号31"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -15641,6 +17079,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号32"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15663,6 +17104,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号33"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -15685,6 +17129,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号34"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15707,6 +17154,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号35"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -15729,6 +17179,10 @@
           "published": "2023-07-21",
           "locator": "附件原序号36"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -15751,6 +17205,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号37"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15773,6 +17230,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号38"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15795,6 +17255,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号39"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -15817,6 +17280,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号40"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -15839,6 +17305,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号41"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15861,6 +17330,10 @@
           "published": "2023-07-21",
           "locator": "附件原序号42"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -15883,6 +17356,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号43"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15905,6 +17381,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号44"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15927,6 +17406,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号45"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -15949,6 +17431,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号46"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -15971,6 +17456,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号47"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -15993,6 +17481,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号48"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -16015,6 +17506,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号49"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -16037,6 +17531,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号50"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -16059,6 +17556,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号51"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -16081,6 +17581,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号52"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -16103,6 +17606,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号53"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -16125,6 +17631,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号54"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -16147,6 +17656,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号55"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -16169,6 +17681,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号56"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -16191,6 +17706,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号57"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -16213,6 +17731,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号58"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -16235,6 +17756,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号59"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -16257,6 +17781,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号60"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -16279,6 +17806,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号61"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -16301,6 +17831,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号62"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -16323,6 +17856,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号63"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -16345,6 +17881,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号64"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -16367,6 +17906,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号65"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -16389,6 +17931,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号66"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -16411,6 +17956,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号67"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -16433,6 +17981,9 @@
           "published": "2023-07-21",
           "locator": "附件原序号68"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -16460,6 +18011,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -16487,6 +18041,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -16514,6 +18071,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -16541,6 +18101,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "标准计量与文体科技"
       ]
     },
     {
@@ -16568,6 +18131,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "工程技术科学"
       ]
     },
     {
@@ -16595,6 +18161,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -16622,6 +18191,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -16649,6 +18221,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -16676,6 +18252,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -16703,6 +18282,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -16730,6 +18312,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "能源"
       ]
     },
     {
@@ -16757,6 +18342,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "力学"
       ]
     },
     {
@@ -16784,6 +18372,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -16811,6 +18402,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -16838,6 +18432,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -16865,6 +18462,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -16892,6 +18493,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -16919,6 +18523,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -16946,6 +18553,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -16973,6 +18583,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -17000,6 +18613,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17027,6 +18643,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -17054,6 +18673,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17081,6 +18703,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -17108,6 +18733,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -17135,6 +18763,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -17162,6 +18793,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17189,6 +18823,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -17216,6 +18853,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17243,6 +18883,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "标准计量与文体科技"
       ]
     },
     {
@@ -17270,6 +18914,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17297,6 +18944,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17324,6 +18974,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "土木建筑"
       ]
     },
     {
@@ -17351,6 +19005,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -17378,6 +19035,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17405,6 +19065,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -17432,6 +19095,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "地球科学",
+        "网络与通信"
       ]
     },
     {
@@ -17459,6 +19126,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -17486,6 +19157,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -17513,6 +19188,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17540,6 +19218,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17567,6 +19248,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -17594,6 +19279,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17621,6 +19309,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -17648,6 +19339,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -17675,6 +19370,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17702,6 +19400,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境",
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -17729,6 +19431,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -17756,6 +19461,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -17783,6 +19491,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202208/t20220804_92179.html",
           "published": "2022-08-04"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17810,6 +19521,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "能源"
       ]
     },
     {
@@ -17837,6 +19551,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -17864,6 +19581,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -17891,6 +19612,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17918,6 +19642,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -17945,6 +19672,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -17972,6 +19702,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -17999,6 +19733,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -18026,6 +19763,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -18053,6 +19793,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -18080,6 +19823,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -18107,6 +19854,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -18134,6 +19884,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -18161,6 +19914,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -18188,6 +19944,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -18215,6 +19974,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -18242,6 +20004,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -18269,6 +20034,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -18296,6 +20064,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -18323,6 +20094,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -18350,6 +20124,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -18377,6 +20154,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -18404,6 +20184,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -18431,6 +20214,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -18458,6 +20244,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -18485,6 +20274,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -18512,6 +20304,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -18539,6 +20335,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -18566,6 +20365,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -18593,6 +20395,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -18620,6 +20425,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -18647,6 +20456,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -18674,6 +20486,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -18701,6 +20517,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "生态环境"
       ]
     },
     {
@@ -18728,6 +20548,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -18755,6 +20578,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "能源"
       ]
     },
     {
@@ -18782,6 +20608,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -18809,6 +20638,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -18836,6 +20668,10 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境",
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -18863,6 +20699,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -18890,6 +20729,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -18917,6 +20759,9 @@
           "url": "https://www.ncsti.gov.cn/kjdt/tzgg/202108/t20210801_37796.html",
           "published": "2021-08-01"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -18939,6 +20784,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号1"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -18961,6 +20809,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号2"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -18983,6 +20834,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号3"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -19005,6 +20859,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号4"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -19027,6 +20884,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号5"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -19049,6 +20909,10 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号6"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "土木建筑"
       ]
     },
     {
@@ -19071,6 +20935,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号7"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -19097,6 +20964,9 @@
           "published": "2020-06",
           "locator": "原序号8、34"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -19119,6 +20989,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号9"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -19141,6 +21014,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号10"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -19163,6 +21039,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号11"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -19185,6 +21064,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号12"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -19207,6 +21089,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号13"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -19229,6 +21114,10 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号14"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "标准计量与文体科技"
       ]
     },
     {
@@ -19251,6 +21140,10 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号15"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -19273,6 +21166,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号16"
         }
+      ],
+      "domains": [
+        "标准计量与文体科技"
       ]
     },
     {
@@ -19295,6 +21191,10 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号17"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -19317,6 +21217,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号18"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -19339,6 +21242,10 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号19"
         }
+      ],
+      "domains": [
+        "生态环境",
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -19361,6 +21268,10 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号20"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -19383,6 +21294,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号21"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -19405,6 +21319,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号22"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -19427,6 +21344,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号23"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -19449,6 +21369,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号24"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -19471,6 +21394,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号25"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -19493,6 +21419,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号26"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -19515,6 +21444,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号27"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -19537,6 +21469,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号28"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -19559,6 +21494,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号29"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -19581,6 +21519,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号30"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -19603,6 +21544,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号31"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -19625,6 +21569,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号32"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -19647,6 +21594,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号33"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -19669,6 +21619,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号35"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -19691,6 +21644,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号36"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -19713,6 +21669,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号1"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -19735,6 +21694,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号2"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -19757,6 +21719,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号3"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -19779,6 +21744,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号4"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -19801,6 +21769,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号5"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -19823,6 +21794,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号6"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -19845,6 +21819,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号7"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -19867,6 +21844,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号8"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -19889,6 +21869,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号9"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -19911,6 +21894,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号10"
         }
+      ],
+      "domains": [
+        "水利"
       ]
     },
     {
@@ -19933,6 +21919,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号11"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -19955,6 +21944,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号12"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -19977,6 +21969,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号13"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -19999,6 +21994,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号14"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -20021,6 +22019,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号15"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -20043,6 +22044,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号16"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -20065,6 +22069,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号17"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -20087,6 +22094,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号18"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -20109,6 +22119,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号19"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -20131,6 +22144,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号20"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -20153,6 +22169,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号21"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -20175,6 +22194,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号22"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -20197,6 +22219,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号23"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -20219,6 +22244,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号24"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -20241,6 +22269,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号25"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -20263,6 +22294,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号26"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -20285,6 +22319,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号27"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -20307,6 +22344,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号28"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -20329,6 +22369,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号29"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -20351,6 +22394,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号30"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -20373,6 +22419,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号31"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -20395,6 +22444,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号32"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -20417,6 +22469,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号33"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -20439,6 +22494,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号34"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -20461,6 +22519,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号35"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -20483,6 +22544,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号36"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -20505,6 +22569,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号37"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -20527,6 +22594,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号38"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -20549,6 +22619,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号39"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -20571,6 +22644,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号40"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -20593,6 +22669,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号41"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -20615,6 +22694,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号42"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -20637,6 +22719,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号43"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -20659,6 +22744,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号44"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -20681,6 +22769,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号45"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -20703,6 +22794,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号46"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -20725,6 +22819,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号47"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -20747,6 +22844,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号48"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -20769,6 +22869,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号49"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -20791,6 +22894,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号50"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -20813,6 +22919,10 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号51"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "土木建筑"
       ]
     },
     {
@@ -20835,6 +22945,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号52"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -20857,6 +22970,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号53"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -20879,6 +22995,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号54"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -20901,6 +23020,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号55"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -20923,6 +23045,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号56"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -20945,6 +23070,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号57"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -20967,6 +23095,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号58"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -20989,6 +23120,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号59"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -21011,6 +23145,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号60"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -21033,6 +23170,10 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号61"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -21055,6 +23196,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号62"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -21077,6 +23221,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号63"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -21099,6 +23246,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号64"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -21121,6 +23271,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号65"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -21143,6 +23296,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号66"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -21165,6 +23321,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号67"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -21187,6 +23346,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号68"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -21209,6 +23371,10 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号69"
         }
+      ],
+      "domains": [
+        "国土资源",
+        "计算机与自动控制"
       ]
     },
     {
@@ -21231,6 +23397,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号70"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -21253,6 +23422,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号71"
         }
+      ],
+      "domains": [
+        "地球科学"
       ]
     },
     {
@@ -21275,6 +23447,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号72"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -21297,6 +23472,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号73"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -21319,6 +23497,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号74"
         }
+      ],
+      "domains": [
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -21341,6 +23522,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号75"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -21363,6 +23547,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号76"
         }
+      ],
+      "domains": [
+        "资源勘探调查"
       ]
     },
     {
@@ -21385,6 +23572,9 @@
           "published": "2020-06",
           "locator": "自然资办发〔2020〕3号 附件原序号77"
         }
+      ],
+      "domains": [
+        "国土资源"
       ]
     },
     {
@@ -21407,6 +23597,9 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号1"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21429,6 +23622,10 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号2"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "生态环境"
       ]
     },
     {
@@ -21451,6 +23648,10 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号3"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "土木建筑"
       ]
     },
     {
@@ -21473,6 +23674,10 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号4"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "生态环境"
       ]
     },
     {
@@ -21495,6 +23700,10 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号5"
         }
+      ],
+      "domains": [
+        "能源与动力",
+        "土木建筑"
       ]
     },
     {
@@ -21517,6 +23726,9 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号6"
         }
+      ],
+      "domains": [
+        "水利"
       ]
     },
     {
@@ -21539,6 +23751,10 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号7"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "生态环境"
       ]
     },
     {
@@ -21561,6 +23777,9 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号8"
         }
+      ],
+      "domains": [
+        "标准计量与文体科技"
       ]
     },
     {
@@ -21583,6 +23802,9 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号9"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -21600,6 +23822,9 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号1"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21617,6 +23842,10 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号2"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "气候变化与自然灾害监测"
       ]
     },
     {
@@ -21634,6 +23863,9 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号3"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21651,6 +23883,9 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号4"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21668,6 +23903,9 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号5"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21685,6 +23923,10 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号6"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "交通运输"
       ]
     },
     {
@@ -21702,6 +23944,9 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号7"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21719,6 +23964,9 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号8"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21736,6 +23984,9 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号9"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21753,6 +24004,9 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号10"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21770,6 +24024,9 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号11"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21787,6 +24044,9 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号12"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21804,6 +24064,10 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号13"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "标准计量与文体科技"
       ]
     },
     {
@@ -21821,6 +24085,10 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号14"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "土木建筑"
       ]
     },
     {
@@ -21838,6 +24106,9 @@
           "published": "2024-09-10",
           "locator": "PDF第4页；原序号15"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21860,6 +24131,9 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号1"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21882,6 +24156,9 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号2"
         }
+      ],
+      "domains": [
+        "土木建筑"
       ]
     },
     {
@@ -21904,6 +24181,10 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号3"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "土木建筑"
       ]
     },
     {
@@ -21926,6 +24207,10 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号4"
         }
+      ],
+      "domains": [
+        "土木建筑",
+        "标准计量与文体科技"
       ]
     },
     {
@@ -21948,6 +24233,10 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号5"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "土木建筑"
       ]
     },
     {
@@ -21970,6 +24259,10 @@
           "published": "2024-03-18",
           "locator": "建办标函〔2024〕92号 附件原序号6"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "土木建筑"
       ]
     },
     {
@@ -21992,6 +24285,9 @@
           "published": "2026-10-10",
           "locator": "工信厅规函〔2026〕471号 附件原序号1"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -22018,7 +24314,8 @@
           "published": "2026-10-10",
           "locator": "原序号1、22"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-502ab4f10269c5",
@@ -22044,7 +24341,8 @@
           "published": "2026-10-10",
           "locator": "原序号1、21"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-b173debc8b0858",
@@ -22118,6 +24416,9 @@
           "published": "2026-10-10",
           "locator": "原序号2、6、8、9、12、13、14、15、16、18、19、22、23、25"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -22152,6 +24453,9 @@
           "published": "2026-10-10",
           "locator": "原序号3、7、14、23"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -22198,6 +24502,9 @@
           "published": "2026-10-10",
           "locator": "原序号3、4、8、9、11、13、14"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -22224,6 +24531,10 @@
           "published": "2026-10-10",
           "locator": "原序号3、6"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -22254,6 +24565,9 @@
           "published": "2026-10-10",
           "locator": "原序号4、11、16"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -22300,6 +24614,10 @@
           "published": "2026-10-10",
           "locator": "原序号4、13、15、16、18、20、21"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -22338,6 +24656,9 @@
           "published": "2026-10-10",
           "locator": "原序号5、7、12、22、24"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -22368,6 +24689,9 @@
           "published": "2026-10-10",
           "locator": "原序号7、17、25"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -22390,6 +24714,10 @@
           "published": "2026-10-10",
           "locator": "工信厅规函〔2026〕471号 附件原序号8"
         }
+      ],
+      "domains": [
+        "先进制造",
+        "土木建筑"
       ]
     },
     {
@@ -22412,6 +24740,9 @@
           "published": "2026-10-10",
           "locator": "工信厅规函〔2026〕471号 附件原序号9"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -22438,6 +24769,9 @@
           "published": "2026-10-10",
           "locator": "原序号10、23"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -22483,6 +24817,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号1、2、3、4、5、6、7"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -22508,6 +24845,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号8、9"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -22533,6 +24873,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号10、11"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -22558,6 +24901,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号12、13"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -22595,6 +24941,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号14、15、16、17、18"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -22632,6 +24981,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号19、20、21、22、23"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -22657,6 +25009,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号24、25"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -22682,6 +25037,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号26、27"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -22711,6 +25069,10 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号28、29、30"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "计算机与自动控制"
       ]
     },
     {
@@ -22736,6 +25098,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号31、32"
         }
+      ],
+      "domains": [
+        "电子与科学仪器"
       ]
     },
     {
@@ -22769,6 +25134,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号33、34、35、36"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -22806,6 +25174,10 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号37、38、39、40、41"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -22831,6 +25203,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号42、43"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -22856,6 +25231,10 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号44、45"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -22881,7 +25260,8 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号46、47"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-a4b34103a857e6",
@@ -22910,6 +25290,10 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号48、49、50"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "生态环境"
       ]
     },
     {
@@ -22947,6 +25331,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号51、52、53、54、55"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -22968,6 +25355,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "附件原序号56"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -23005,6 +25395,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号57、58、59、60、61"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -23026,7 +25419,8 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "附件原序号62"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-21224ce1d8016f",
@@ -23083,7 +25477,8 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号63、64、65、66、67、68、69、70、71、72"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-c7a71678366d3e",
@@ -23120,7 +25515,8 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号73、74、75、76、77"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-17355d8255e8ee",
@@ -23169,6 +25565,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号78、79、80、81、82、83、84、85"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -23194,6 +25593,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号86、87"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -23215,6 +25617,10 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "附件原序号88"
         }
+      ],
+      "domains": [
+        "电子信息",
+        "能源与动力"
       ]
     },
     {
@@ -23236,6 +25642,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "附件原序号89"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -23257,6 +25666,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "附件原序号90"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -23282,6 +25694,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号91、92"
         }
+      ],
+      "domains": [
+        "网络与通信"
       ]
     },
     {
@@ -23307,6 +25722,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号93、94"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -23332,6 +25750,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号95、96"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -23353,6 +25774,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "附件原序号97"
         }
+      ],
+      "domains": [
+        "信息科学"
       ]
     },
     {
@@ -23382,6 +25806,9 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号98、99、100"
         }
+      ],
+      "domains": [
+        "能源"
       ]
     },
     {
@@ -23415,7 +25842,8 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
           "locator": "原序号101、102、103、104"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-66783fe6c172b7",
@@ -23465,6 +25893,9 @@
           "published": "2026-05",
           "locator": "原序号1、2、3、4、5、6、7、8"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -23491,6 +25922,9 @@
           "published": "2026-05",
           "locator": "原序号9、10"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -23525,6 +25959,9 @@
           "published": "2026-05",
           "locator": "原序号11、12、13、14"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -23575,6 +26012,9 @@
           "published": "2026-05",
           "locator": "原序号15、16、17、18、19、20、21、22"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -23609,6 +26049,9 @@
           "published": "2026-05",
           "locator": "原序号23、24、25、26"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -23639,6 +26082,9 @@
           "published": "2026-05",
           "locator": "原序号27、28、29"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -23673,6 +26119,9 @@
           "published": "2026-05",
           "locator": "原序号30、31、32、33"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -23703,6 +26152,10 @@
           "published": "2026-05",
           "locator": "原序号34、35、36"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "计算机与自动控制"
       ]
     },
     {
@@ -23733,6 +26186,9 @@
           "published": "2026-05",
           "locator": "原序号37、38、39"
         }
+      ],
+      "domains": [
+        "电子与科学仪器"
       ]
     },
     {
@@ -23763,6 +26219,9 @@
           "published": "2026-05",
           "locator": "原序号40、41、42"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -23801,6 +26260,10 @@
           "published": "2026-05",
           "locator": "原序号43、44、45、46、47"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -23835,6 +26298,9 @@
           "published": "2026-05",
           "locator": "原序号48、49、50、51"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -23857,6 +26323,10 @@
           "published": "2026-05",
           "locator": "附件原序号52"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -23879,7 +26349,8 @@
           "published": "2026-05",
           "locator": "附件原序号53"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-d095fa43b0b6e6",
@@ -23905,6 +26376,10 @@
           "published": "2026-05",
           "locator": "原序号54、55"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "生态环境"
       ]
     },
     {
@@ -23939,6 +26414,9 @@
           "published": "2026-05",
           "locator": "原序号56、57、58、59"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -23965,6 +26443,9 @@
           "published": "2026-05",
           "locator": "原序号60、61"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -24007,6 +26488,9 @@
           "published": "2026-05",
           "locator": "原序号62、63、64、65、66、67"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -24061,7 +26545,8 @@
           "published": "2026-05",
           "locator": "原序号68、69、70、71、72、73、74、75、76"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-def671ad1d914a",
@@ -24111,7 +26596,8 @@
           "published": "2026-05",
           "locator": "原序号77、78、79、80、81、82、83、84"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-fd63da7d825354",
@@ -24153,6 +26639,9 @@
           "published": "2026-05",
           "locator": "原序号85、86、87、88、89、90"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -24183,6 +26672,9 @@
           "published": "2026-05",
           "locator": "原序号91、92、93"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -24221,6 +26713,10 @@
           "published": "2026-05",
           "locator": "原序号94、95、96、97、98"
         }
+      ],
+      "domains": [
+        "电子信息",
+        "能源与动力"
       ]
     },
     {
@@ -24243,6 +26739,9 @@
           "published": "2026-05",
           "locator": "附件原序号99"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -24265,6 +26764,9 @@
           "published": "2026-05",
           "locator": "附件原序号100"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -24287,6 +26789,10 @@
           "published": "2026-05",
           "locator": "附件原序号101"
         }
+      ],
+      "domains": [
+        "电子信息",
+        "计算机与自动控制"
       ]
     },
     {
@@ -24313,6 +26819,9 @@
           "published": "2026-05",
           "locator": "原序号102、103"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -24335,6 +26844,10 @@
           "published": "2026-05",
           "locator": "附件原序号104"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "计算机与自动控制"
       ]
     },
     {
@@ -24357,6 +26870,10 @@
           "published": "2026-05",
           "locator": "附件原序号105"
         }
+      ],
+      "domains": [
+        "电子信息",
+        "网络与通信"
       ]
     },
     {
@@ -24379,6 +26896,9 @@
           "published": "2026-05",
           "locator": "附件原序号106"
         }
+      ],
+      "domains": [
+        "信息科学"
       ]
     },
     {
@@ -24409,6 +26929,9 @@
           "published": "2026-05",
           "locator": "原序号107、108、109"
         }
+      ],
+      "domains": [
+        "能源"
       ]
     },
     {
@@ -24435,7 +26958,8 @@
           "published": "2026-05",
           "locator": "原序号110、111"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-3d84427c6c144d",
@@ -24452,6 +26976,9 @@
           "published": "2025-11",
           "locator": "PDF第1页；原序号1"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -24469,6 +26996,9 @@
           "published": "2025-11",
           "locator": "PDF第1页；原序号2"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -24486,6 +27016,9 @@
           "published": "2025-11",
           "locator": "PDF第1页；原序号3"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -24503,6 +27036,9 @@
           "published": "2025-11",
           "locator": "PDF第1页；原序号4"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -24520,6 +27056,9 @@
           "published": "2025-11",
           "locator": "PDF第2页；原序号5"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -24537,6 +27076,9 @@
           "published": "2025-11",
           "locator": "PDF第2页；原序号6"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -24554,6 +27096,9 @@
           "published": "2025-11",
           "locator": "PDF第2页；原序号7"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -24571,6 +27116,9 @@
           "published": "2025-11",
           "locator": "PDF第2页；原序号8"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -24588,6 +27136,10 @@
           "published": "2025-11",
           "locator": "PDF第2页；原序号9"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "计算机与自动控制"
       ]
     },
     {
@@ -24605,6 +27157,9 @@
           "published": "2025-11",
           "locator": "PDF第3页；原序号10"
         }
+      ],
+      "domains": [
+        "电子与科学仪器"
       ]
     },
     {
@@ -24622,6 +27177,9 @@
           "published": "2025-11",
           "locator": "PDF第3页；原序号11"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -24639,6 +27197,10 @@
           "published": "2025-11",
           "locator": "PDF第3页；原序号12"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -24656,6 +27218,9 @@
           "published": "2025-11",
           "locator": "PDF第3页；原序号13"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -24673,6 +27238,10 @@
           "published": "2025-11",
           "locator": "PDF第4页；原序号14"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -24690,7 +27259,8 @@
           "published": "2025-11",
           "locator": "PDF第4页；原序号15"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-f0f0fa130e0fd0",
@@ -24707,6 +27277,10 @@
           "published": "2025-11",
           "locator": "PDF第4页；原序号16"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "生态环境"
       ]
     },
     {
@@ -24724,6 +27298,9 @@
           "published": "2025-11",
           "locator": "PDF第4页；原序号17"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -24741,6 +27318,9 @@
           "published": "2025-11",
           "locator": "PDF第4页；原序号18"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -24758,6 +27338,9 @@
           "published": "2025-11",
           "locator": "PDF第5页；原序号19"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -24775,7 +27358,8 @@
           "published": "2025-11",
           "locator": "PDF第5页；原序号20"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-9f5c36ac86e38f",
@@ -24792,7 +27376,8 @@
           "published": "2025-11",
           "locator": "PDF第5页；原序号21"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-ded7dcd8afc393",
@@ -24809,6 +27394,9 @@
           "published": "2025-11",
           "locator": "PDF第5页；原序号22"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -24826,6 +27414,9 @@
           "published": "2025-11",
           "locator": "PDF第5页；原序号23"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -24843,6 +27434,10 @@
           "published": "2025-11",
           "locator": "PDF第6页；原序号24"
         }
+      ],
+      "domains": [
+        "电子信息",
+        "能源与动力"
       ]
     },
     {
@@ -24860,6 +27455,9 @@
           "published": "2025-11",
           "locator": "PDF第6页；原序号25"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -24877,6 +27475,9 @@
           "published": "2025-11",
           "locator": "PDF第6页；原序号26"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -24894,6 +27495,9 @@
           "published": "2025-11",
           "locator": "PDF第6页；原序号27"
         }
+      ],
+      "domains": [
+        "网络与通信"
       ]
     },
     {
@@ -24911,6 +27515,9 @@
           "published": "2025-11",
           "locator": "PDF第7页；原序号28"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -24928,6 +27535,9 @@
           "published": "2025-11",
           "locator": "PDF第7页；原序号29"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -24945,6 +27555,9 @@
           "published": "2025-11",
           "locator": "PDF第7页；原序号30"
         }
+      ],
+      "domains": [
+        "网络与通信"
       ]
     },
     {
@@ -24962,6 +27575,10 @@
           "published": "2025-11",
           "locator": "PDF第7页；原序号31"
         }
+      ],
+      "domains": [
+        "电子信息",
+        "计算机与自动控制"
       ]
     },
     {
@@ -24979,6 +27596,9 @@
           "published": "2025-11",
           "locator": "PDF第8页；原序号32"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -24996,6 +27616,9 @@
           "published": "2025-11",
           "locator": "PDF第8页；原序号33"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -25013,6 +27636,10 @@
           "published": "2025-11",
           "locator": "PDF第8页；原序号34"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "计算机与自动控制"
       ]
     },
     {
@@ -25030,6 +27657,10 @@
           "published": "2025-11",
           "locator": "PDF第8页；原序号35"
         }
+      ],
+      "domains": [
+        "电子信息",
+        "网络与通信"
       ]
     },
     {
@@ -25047,6 +27678,9 @@
           "published": "2025-11",
           "locator": "PDF第9页；原序号36"
         }
+      ],
+      "domains": [
+        "信息科学"
       ]
     },
     {
@@ -25064,6 +27698,9 @@
           "published": "2025-11",
           "locator": "PDF第9页；原序号37"
         }
+      ],
+      "domains": [
+        "能源"
       ]
     },
     {
@@ -25106,7 +27743,8 @@
           "published": "2025-09-28",
           "locator": "原序号1、2、9、12、32、51"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-3420b4abfe1d25",
@@ -25136,7 +27774,8 @@
           "published": "2025-09-28",
           "locator": "原序号1、25、42"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-a6c71be6509976",
@@ -25206,6 +27845,9 @@
           "published": "2025-09-28",
           "locator": "原序号1、4、5、12、14、34、36、37、39、45、58、59、60"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -25292,6 +27934,10 @@
           "published": "2025-09-28",
           "locator": "原序号2、3、4、8、13、20、23、25、26、27、30、33、36、41、46、47、53"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -25398,6 +28044,9 @@
           "published": "2025-09-28",
           "locator": "原序号2、9、11、12、13、16、19、20、23、26、31、35、37、38、39、40、41、47、50、51、52、61"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -25472,6 +28121,9 @@
           "published": "2025-09-28",
           "locator": "原序号4、20、22、30、35、41、44、47、49、51、52、54、56、57"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -25498,6 +28150,10 @@
           "published": "2025-09-28",
           "locator": "原序号6、46"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -25532,6 +28188,9 @@
           "published": "2025-09-28",
           "locator": "原序号7、15、34、57"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -25582,6 +28241,9 @@
           "published": "2025-09-28",
           "locator": "原序号10、13、15、18、21、29、54、60"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -25624,6 +28286,9 @@
           "published": "2025-09-28",
           "locator": "原序号15、16、17、55、57、62"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -25666,6 +28331,9 @@
           "published": "2025-09-28",
           "locator": "原序号23、26、31、32、34、52"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -25696,6 +28364,9 @@
           "published": "2025-09-28",
           "locator": "原序号24、25、32"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -25726,6 +28397,10 @@
           "published": "2025-09-28",
           "locator": "原序号28、29、31"
         }
+      ],
+      "domains": [
+        "先进制造",
+        "土木建筑"
       ]
     },
     {
@@ -25760,6 +28435,9 @@
           "published": "2025-09-28",
           "locator": "原序号29、43、48、60"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -25878,6 +28556,9 @@
           "published": "2025-05",
           "locator": "原序号1、2、3、4、5、6、7、8、9、10、11、12、13、14、15、16、17、18、19、20、21、22、23、24、25"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -25928,6 +28609,9 @@
           "published": "2025-05",
           "locator": "原序号26、27、28、29、30、31、32、33"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -26002,6 +28686,9 @@
           "published": "2025-05",
           "locator": "原序号34、35、36、37、38、39、40、41、42、43、44、45、46、47"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -26088,6 +28775,9 @@
           "published": "2025-05",
           "locator": "原序号48、49、50、51、52、53、54、55、56、57、58、59、60、61、62、63、64"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -26166,6 +28856,9 @@
           "published": "2025-05",
           "locator": "原序号65、66、67、68、69、70、71、72、73、74、75、76、77、78、79"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -26316,7 +29009,8 @@
           "published": "2025-05",
           "locator": "原序号80、81、82、83、84、85、86、87、88、89、90、91、92、93、94、95、96、97、98、99、100、101、102、103、104、105、106、107、108、109、110、111、112"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-4c910a00d1dd70",
@@ -26362,7 +29056,8 @@
           "published": "2025-05",
           "locator": "原序号113、114、115、116、117、118、119"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-439612f5e2ece8",
@@ -26404,6 +29099,9 @@
           "published": "2025-05",
           "locator": "原序号120、121、122、123、124、125"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -26486,6 +29184,9 @@
           "published": "2025-05",
           "locator": "原序号126、127、128、129、130、131、132、133、134、135、136、137、138、139、140、141"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -26516,6 +29217,10 @@
           "published": "2025-05",
           "locator": "原序号142、143、144"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -26562,6 +29267,9 @@
           "published": "2025-05",
           "locator": "原序号145、146、147、148、149、150、151"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -26604,6 +29312,9 @@
           "published": "2025-05",
           "locator": "原序号152、153、154、155、156、157"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -26634,6 +29345,9 @@
           "published": "2025-05",
           "locator": "原序号158、159、160"
         }
+      ],
+      "domains": [
+        "交通运输"
       ]
     },
     {
@@ -26668,6 +29382,9 @@
           "published": "2025-05",
           "locator": "原序号161、162、163、164"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -26702,6 +29419,10 @@
           "published": "2025-05",
           "locator": "原序号165、166、167、168"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "计算机与自动控制"
       ]
     },
     {
@@ -26756,6 +29477,9 @@
           "published": "2025-05",
           "locator": "原序号169、170、171、172、173、174、175、176、177"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -26790,6 +29514,10 @@
           "published": "2025-05",
           "locator": "原序号178、179、180、181"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -26812,6 +29540,9 @@
           "published": "2025-05",
           "locator": "附件原序号182"
         }
+      ],
+      "domains": [
+        "机械与制造"
       ]
     },
     {
@@ -26858,6 +29589,10 @@
           "published": "2025-05",
           "locator": "原序号183、184、185、186、187、188、189"
         }
+      ],
+      "domains": [
+        "机械与制造",
+        "交通运输"
       ]
     },
     {
@@ -26892,7 +29627,8 @@
           "published": "2025-05",
           "locator": "原序号190、191、192、193"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-cad0c3a850ba71",
@@ -26942,6 +29678,9 @@
           "published": "2025-05",
           "locator": "原序号194、195、196、197、198、199、200、201"
         }
+      ],
+      "domains": [
+        "电子与科学仪器"
       ]
     },
     {
@@ -26964,6 +29703,9 @@
           "published": "2025-05",
           "locator": "附件原序号202"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -27022,6 +29764,9 @@
           "published": "2025-05",
           "locator": "原序号203、204、205、206、207、208、209、210、211、212"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -27052,6 +29797,9 @@
           "published": "2025-05",
           "locator": "原序号213、214、215"
         }
+      ],
+      "domains": [
+        "网络与通信"
       ]
     },
     {
@@ -27074,6 +29822,9 @@
           "published": "2025-05",
           "locator": "附件原序号216"
         }
+      ],
+      "domains": [
+        "网络与通信"
       ]
     },
     {
@@ -27104,6 +29855,9 @@
           "published": "2025-05",
           "locator": "原序号217、218、219"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -27134,6 +29888,9 @@
           "published": "2025-05",
           "locator": "原序号220、221、222"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -27156,6 +29913,10 @@
           "published": "2025-05",
           "locator": "附件原序号223"
         }
+      ],
+      "domains": [
+        "电子信息",
+        "网络与通信"
       ]
     },
     {
@@ -27182,6 +29943,9 @@
           "published": "2025-05",
           "locator": "原序号224、225"
         }
+      ],
+      "domains": [
+        "信息科学"
       ]
     },
     {
@@ -27220,6 +29984,9 @@
           "published": "2025-05",
           "locator": "原序号226、227、228、229、230"
         }
+      ],
+      "domains": [
+        "能源"
       ]
     },
     {
@@ -27246,6 +30013,9 @@
           "published": "2025-05",
           "locator": "原序号231、232"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -27272,7 +30042,8 @@
           "published": "2025-05",
           "locator": "原序号233、234"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-c503ef5e14dbac",
@@ -27294,6 +30065,9 @@
           "published": "2025-05",
           "locator": "附件原序号235"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -27340,7 +30114,8 @@
           "published": "2025-05",
           "locator": "原序号236、237、238、239、240、241、242"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-490ba8e6dd6aed",
@@ -27374,6 +30149,9 @@
           "published": "2025-05-07",
           "locator": "名单原序号23"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -27394,6 +30172,9 @@
           "title": "微纳制造创新中心",
           "url": "https://kyy.nwpu.edu.cn/info/1012/31871.htm"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -27414,6 +30195,9 @@
           "title": "国家高性能膜材料创新中心批复",
           "url": "https://cqt.njtech.edu.cn/info/1012/45784.htm"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -27434,7 +30218,8 @@
           "title": "国家现代中药创新中心升级",
           "url": "https://www.tjutcm.edu.cn/info/1047/2136.htm"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-3bdace70424624",
@@ -27456,6 +30241,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号1"
         }
+      ],
+      "domains": [
+        "力学"
       ]
     },
     {
@@ -27478,6 +30266,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号2"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -27500,6 +30291,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号3"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -27522,6 +30316,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号4"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -27544,6 +30341,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号5"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -27566,6 +30366,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号6"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -27588,7 +30391,8 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号7"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-e266b498e09a3d",
@@ -27610,6 +30414,10 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号8"
         }
+      ],
+      "domains": [
+        "电子信息",
+        "先进制造"
       ]
     },
     {
@@ -27632,6 +30440,10 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号9"
         }
+      ],
+      "domains": [
+        "计算机与自动控制",
+        "交通运输"
       ]
     },
     {
@@ -27654,6 +30466,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号10"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -27676,6 +30491,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号11"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -27698,6 +30516,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号12"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -27720,6 +30541,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号13"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -27742,6 +30566,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号14"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -27764,6 +30591,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号15"
         }
+      ],
+      "domains": [
+        "力学"
       ]
     },
     {
@@ -27786,6 +30616,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号16"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -27808,6 +30641,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号17"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -27830,6 +30666,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号18"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -27852,6 +30691,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号19"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -27874,6 +30716,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号20"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -27896,6 +30741,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号21"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -27918,6 +30766,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号22"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -27940,6 +30791,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号23"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -27962,6 +30816,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号24"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -27984,6 +30841,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号25"
         }
+      ],
+      "domains": [
+        "能源与动力"
       ]
     },
     {
@@ -28006,6 +30866,10 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号26"
         }
+      ],
+      "domains": [
+        "先进制造",
+        "交通运输"
       ]
     },
     {
@@ -28028,6 +30892,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号27"
         }
+      ],
+      "domains": [
+        "生态环境"
       ]
     },
     {
@@ -28050,6 +30917,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号28"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -28072,6 +30942,9 @@
           "published": "2023-01-16",
           "locator": "工信部科〔2022〕185号 附件原序号29"
         }
+      ],
+      "domains": [
+        "计算机与自动控制"
       ]
     },
     {
@@ -28093,6 +30966,9 @@
           "url": "https://www.miit.gov.cn/xwdt/gxdt/sjdt/art/2022/art_d005b7fb4a4e4647b42c754d874591fc.html",
           "published": "2022-11-07"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -28114,6 +30990,9 @@
           "url": "https://www.miit.gov.cn/xwdt/gxdt/sjdt/art/2022/art_d005b7fb4a4e4647b42c754d874591fc.html",
           "published": "2022-11-07"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -28135,6 +31014,9 @@
           "url": "https://www.miit.gov.cn/xwdt/gxdt/sjdt/art/2022/art_d005b7fb4a4e4647b42c754d874591fc.html",
           "published": "2022-11-07"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -28156,6 +31038,9 @@
           "url": "https://www.miit.gov.cn/xwdt/gxdt/sjdt/art/2021/art_28d7657cbf6a47758224bc0203929b03.html",
           "published": "2021-11-09"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -28177,6 +31062,9 @@
           "url": "https://www.miit.gov.cn/xwdt/gxdt/sjdt/art/2021/art_28d7657cbf6a47758224bc0203929b03.html",
           "published": "2021-11-09"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -28198,6 +31086,10 @@
           "url": "https://www.miit.gov.cn/xwdt/gxdt/sjdt/art/2021/art_28d7657cbf6a47758224bc0203929b03.html",
           "published": "2021-11-09"
         }
+      ],
+      "domains": [
+        "先进制造",
+        "计算机与自动控制"
       ]
     },
     {
@@ -28219,6 +31111,9 @@
           "url": "https://www.miit.gov.cn/xwdt/gxdt/sjdt/art/2021/art_28d7657cbf6a47758224bc0203929b03.html",
           "published": "2021-11-09"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -28240,7 +31135,8 @@
           "url": "https://wap.miit.gov.cn/jgsj/kjs/jscx/art/2020/art_c5bf63b5893b4a8fa1d26347af8dd67d.html",
           "published": "2020-05-06"
         }
-      ]
+      ],
+      "domains": []
     },
     {
       "id": "carrier-c0b44144ba7c3d",
@@ -28261,6 +31157,9 @@
           "url": "https://wap.miit.gov.cn/jgsj/kjs/jscx/art/2020/art_c5bf63b5893b4a8fa1d26347af8dd67d.html",
           "published": "2020-05-06"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -28281,6 +31180,9 @@
           "title": "稀土功能材料创新中心",
           "url": "https://www.miit.gov.cn/jgsj/kjs/jscx/art/2020/art_87a15699224d427095c6b40f8a64265f.html"
         }
+      ],
+      "domains": [
+        "先进制造"
       ]
     },
     {
@@ -28301,6 +31203,9 @@
           "title": "国家集成电路与智能传感器创新中心批复",
           "url": "https://gxj.xuchang.gov.cn/xxh/20180705/713f8c2d-34a8-4361-bb6e-b30b2d7b953f.html"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     },
     {
@@ -28321,6 +31226,9 @@
           "title": "国家集成电路与智能传感器创新中心批复",
           "url": "https://gxj.xuchang.gov.cn/xxh/20180705/713f8c2d-34a8-4361-bb6e-b30b2d7b953f.html"
         }
+      ],
+      "domains": [
+        "电子信息"
       ]
     }
   ]
