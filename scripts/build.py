@@ -206,7 +206,7 @@ def sync(source):
     strategy = source / "部委战略方向"
     strategy_data = read_json(strategy / "数据/在线条目.json")
     projects = read_json(strategy / "数据/国家科研项目清单.json")
-    strategy_data["programmes"] = read_json(strategy / "数据/重点专项指南与通知.json") + [item for item in projects if item.get("category") != "示范项目"]
+    strategy_data["programmes"] = read_json(strategy / "数据/重点专项指南与通知.json") + [item for item in projects if item.get("category") == "项目"]
     strategy_data["engineering"] = read_json(strategy / "数据/工程示范官方条目.json")
     write_json(CONTENT / "strategy.json", strategy_data)
     targets = {}
@@ -280,7 +280,7 @@ def build():
     project_records = [item for item in catalogs["programmes"] if item.get("record_kind") == "projects"]
     project_codes = {item["code"]: item for item in project_records if item.get("code")}
     if len(project_codes) != sum(bool(item.get("code")) for item in project_records):
-        raise ValueError("Duplicate project or task code")
+        raise ValueError("Duplicate project code")
     for item in catalogs["programmes"]:
         for evidence in item["evidence"]:
             if not all(evidence.get(key) for key in ["source_type", "publisher", "content_type", "access"]):
@@ -302,24 +302,19 @@ def build():
             continue
         if item.get("record_kind") != "projects":
             raise ValueError(f"Missing programme record kind: {item['id']}")
-        if item.get("members") or item.get("category") not in {"项目", "课题", "示范项目"}:
+        if item.get("members") or item.get("category") != "项目":
             raise ValueError(f"Invalid official project record: {item['id']}")
-        if not all(item.get(key) for key in ["department", "year", "specialty", "status", "organizations"]):
+        if not all(item.get(key) for key in ["department", "year", "programme", "status", "organizations"]):
             raise ValueError(f"Missing official project fields: {item['id']}")
         organizations = item["organizations"]
         if [org["order"] for org in organizations] != list(range(1, len(organizations) + 1)) or len({org["name"] for org in organizations}) != len(organizations):
             raise ValueError(f"Invalid project organization order: {item['id']}")
-        if item["category"] == "课题":
-            if item.get("task_structure") == "独立课题":
-                if item.get("programme") != "部门委托研究" or item.get("parent_code") or item.get("parent_title"):
-                    raise ValueError(f"Invalid independent commissioned task: {item['id']}")
-            else:
-                parent = project_codes.get(item.get("parent_code"))
-                if not parent or parent["category"] != "项目" or item.get("parent_title") != parent["title"] or item["specialty"] != parent["specialty"]:
-                    raise ValueError(f"Invalid parent project: {item['id']}")
+        official_hosts = {"www.cae.cn", "www.nbsdc.cn", "www.nstrs.cn"}
+        if not any((urlsplit(e["url"]).hostname or "").endswith(".gov.cn") or urlsplit(e["url"]).hostname in official_hosts for e in item["evidence"]):
+            raise ValueError(f"Project lacks government or national archive evidence: {item['id']}")
         for evidence in item["evidence"]:
             host = urlsplit(evidence["url"]).hostname or ""
-            if not host.endswith(".gov.cn") and host not in {"www.cae.cn", "www.nsfc.gov.cn", "www.nbsdc.cn", "www.nstrs.cn"}:
+            if not host.endswith(".gov.cn") and host not in {"www.cae.cn", "www.nsfc.gov.cn", "www.nbsdc.cn", "www.nstrs.cn", "static.cninfo.com.cn"}:
                 raise ValueError(f"Non-government project source: {item['id']} {host}")
     for item in catalogs["engineering"]:
         if not all(item.get(key) for key in ["department", "year", "programme", "category", "title", "status"]):

@@ -138,8 +138,8 @@
         placeholder="搜索政策、发布部门、年份或部署内容";
       } else if(tab.dataset==="programmes") {
         for(const item of items)item.units=item.organizations.map(organization=>organization.name);
-        columns=[column("department","部门",12,true),column("year","年份",7,true),column("specialty","专项",21,true),column("title","项目／课题",33,false,item=>`${titleCell(item)}<span class="award-code">${esc(item.category)}${item.code?` · ${esc(item.code)}`:""}</span>`),column("units","单位",27,true,item=>entityCell(item.units,2,"家"))];
-        placeholder="搜索项目、课题、专项、承担或参与单位、编号";
+        columns=[column("department","部门",12,true),column("year","年份",7,true),column("specialty","专项",21,true),column("title","项目",33,false,item=>`${titleCell(item)}${item.code?`<span class="award-code">${esc(item.code)}</span>`:""}`),column("units","单位",27,true,item=>entityCell(item.units,2,"家"))];
+        placeholder="搜索项目、专项、承担或参与单位、编号";
       } else if(tab.dataset==="engineering") {
         for(const item of items)item.units=item.organizations.map(organization=>organization.name);
         columns=[column("issuers","发布主体",10,true,item=>publisherCell(item.issuers)),column("year","年份",6,true),column("category","类型",12,true),column("programme","工程体系",20,true),column("title","项目／地区",25,false,item=>titleCell(item)),column("regions","地区",10,true,item=>item.regions.map(esc).join("<br>")),column("units","单位",17,true,item=>entityCell(item.units,2,"家"))];
@@ -406,7 +406,7 @@
     return `<div class="page-heading">${context}<h1 id="view-title">${esc(title)}</h1></div>`;
   }
   function programmeNavigation(mode) {
-    return `<nav class="programme-modes" aria-label="重点专项资料类型">${[['guides','指南与通知'],['projects','项目与课题']].map(([key,label])=>`<a href="#programmes${key==='projects'?'?mode=projects':''}"${mode===key?' aria-current="page"':''}>${label}<span>${D.views.programmes.modes[key].count}${key==="guides"?"条":"项"}</span></a>`).join("")}</nav>`;
+    return `<nav class="programme-modes" aria-label="重点专项资料类型">${[['guides','指南与通知'],['projects','项目']].map(([key,label])=>`<a href="#programmes${key==='projects'?'?mode=projects':''}"${mode===key?' aria-current="page"':''}>${label}<span>${D.views.programmes.modes[key].count}${key==="guides"?"条":"项"}</span></a>`).join("")}</nav>`;
   }
   function showLoading(view,mode) {
     main.innerHTML=pageHeading(view)+(view.dataset==="programmes"?programmeNavigation(mode):"")+'<p class="loading" role="status">正在加载…</p>';
@@ -569,14 +569,14 @@
     return `<li>${original(url,entry.title)}${entry.published?` · ${esc(entry.published)}`:""}${entry.locator?` · ${esc(entry.locator)}`:""}</li>`;
   }).join("")}</ul></section>`:"";
   function programmeSources(raw) {
-    const headings=raw.record_kind==="guides"?["通知正文","指南附件","配套附件","组织推荐通知"]:["公布通知","项目名单附件","项目登记","科技报告"];
+    const headings=raw.record_kind==="guides"?["通知正文","指南附件","配套附件","组织推荐通知"]:[...new Set(raw.evidence.map(entry=>entry.content_type))];
     let body=headings.map(heading=>{
       const entries=raw.evidence.filter(entry=>entry.content_type===heading);
       if(!entries.length)return "";
       return `<section class="detail-section"><h3>${esc(heading)}</h3><ul>${entries.map(entry=>{
         const url=entry.page&&/\.pdf(?:[?#]|$)/i.test(entry.url)?`${entry.url.split("#")[0]}#page=${entry.page}`:entry.url;
         const format=/\.pdf(?:[?#]|$)/i.test(entry.url)?"PDF":/\.xls(?:[?#]|$)/i.test(entry.url)?"Excel":"";
-        const metadata=[entry.source_type,entry.publisher,format,entry.access!=="公开"?entry.access:"",entry.published,entry.locator].filter(Boolean);
+        const metadata=[entry.source_type,entry.publisher,format,entry.access!=="公开"?entry.access:"",entry.published,entry.document_no,entry.locator].filter(Boolean);
         return `<li>${original(url,entry.title)}<p>${metadata.map(esc).join(" · ")}</p></li>`;
       }).join("")}</ul></section>`;
     }).join("");
@@ -619,15 +619,9 @@
       if(raw.original_text)body+=`<section class="detail-section"><h3>指南原文</h3><p>${esc(raw.original_text).replace(/\n\s*\n/g,"</p><p>")}</p></section>`;
       body+=programmeSources(raw);
     } else if(view.kind==="catalog"&&view.dataset==="programmes") {
-      const fields=[["部门",raw.department],["年份",raw.year],["计划类别",raw.programme],["专项",raw.specialty],["任务层级",raw.task_structure||raw.category],["状态",raw.status],["项目／课题编号",raw.code],["专业管理机构",raw.managing_agency],["负责人",raw.lead],["实施周期",raw.period],["中央财政经费",raw.amount]];
+      const fields=[["部门",raw.department],["年份",raw.year],["计划类别",raw.programme],["专项",raw.specialty],["状态",raw.status],["项目编号",raw.code],["专业管理机构",raw.managing_agency],["负责人",raw.lead],["实施周期",raw.period],["中央财政经费",raw.amount]];
       body=`<dl class="policy-meta">${fields.filter(([,value])=>value).map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>`;
       body+=`<section class="detail-section"><h3>单位</h3><ol>${raw.organizations.map(organization=>`<li>${esc(organization.name)}${organization.role?`（${esc(organization.role)}）`:""}</li>`).join("")}</ol></section>`;
-      if(raw.parent_title){
-        const parent=[...view.entries.values()].find(record=>record.code&&record.code===raw.parent_code);
-        body+=`<section class="detail-section"><h3>所属项目</h3>${parent?`<button class="quiet" data-related-view="${esc(view.id)}" data-related-id="${esc(parent.id)}">${esc(parent.title)}</button>`:esc(raw.parent_title)}${raw.parent_code?`<p>${esc(raw.parent_code)}</p>`:""}</section>`;
-      }
-      const children=[...view.entries.values()].filter(record=>raw.code&&record.parent_code===raw.code);
-      if(children.length)body+=`<section class="detail-section"><h3>下设课题</h3><ol>${children.map(record=>`<li><button class="quiet" data-related-view="${esc(view.id)}" data-related-id="${esc(record.id)}">${esc(record.title)}</button>${record.code?`<p>${esc(record.code)}</p>`:""}</li>`).join("")}</ol></section>`;
       body+=programmeSources(raw);
     } else if(view.kind==="catalog"&&view.dataset==="engineering") {
       const fields=[["发布主体",raw.issuers.join("、")],["年度",raw.year],["发布日期",raw.date],["工程体系",raw.programme],["类型",raw.category],["批次",raw.batch],["状态",raw.status],["地区",raw.regions.join("、")],["实施周期",raw.period],["申报时间",raw.application_deadline]];
