@@ -20,7 +20,8 @@
   let currentView, currentCard=null, anchor=null, cardStack=[];
   let activeFacet=null;
 
-  for (const tab of D.config.tabs) {
+  const allTabs=D.config.tabs.flatMap(tab=>[tab,...(tab.children||[]).map(child=>({...child,parent:tab.id}))]);
+  for (const tab of allTabs) {
     let items, columns, hint, placeholder, actions="";
     if (tab.kind === "awards") {
       items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],subtitle:`${raw["项目编号"]}　${raw["等级"]}`,year:raw["奖励年度"],group:raw["主题组（分析）"],people:peopleNames(raw["完整主要完成人（顺序）"]),units:[...new Set(roster(raw["完整单位名单"]))],kind:raw["奖种"],raw,search:Object.values(raw).join(" ")}));
@@ -116,6 +117,12 @@
     closeFacet();
     const state=states.get(view.id);
     main.innerHTML=`<h1 class="sr-only">${esc(view.label)}</h1><div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p><div class="toolbar-actions"><button class="quiet" id="reset-filters">重置筛选</button>${view.actions}</div></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(view,col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div><p class="list-note">${esc(view.hint)}</p>`;
+    const parent=D.config.tabs.find(tab=>tab.id===(view.parent||view.id));
+    if(parent.children?.length) {
+      const nav=document.createElement("nav");nav.className="subtabs";nav.setAttribute("aria-label",`${parent.label}内容`);
+      nav.innerHTML=[{id:parent.id,label:"研究主线与问题"},...parent.children].map(tab=>`<a class="subtab" href="#${tab.id}"${tab.id===view.id?' aria-current="page"':""}>${esc(tab.label)}</a>`).join("");
+      main.prepend(nav);
+    }
     $("#search").addEventListener("input",event=>{state.query=event.target.value;updateRows();});
     $("#clear-search").addEventListener("click",()=>{state.query="";$("#search").value="";updateRows();$("#search").focus();});
     main.querySelectorAll("[data-filter]").forEach(select=>select.addEventListener("change",()=>{state.filters[select.dataset.filter]=select.value?[select.value]:[];select.classList.toggle("active",Boolean(select.value));updateRows();}));
@@ -226,11 +233,11 @@
   function render() {
     if(detail.open)closeCard();
     const [path,query=""]=location.hash.slice(1).split("?"),params=new URLSearchParams(query),docId=path.startsWith("doc/")?path.slice(4):null;
-    const paper=docId?D.papers.find(p=>p.note===docId):null,docView=docId?[...views.values()].find(v=>paper?v.kind==="papers":v.document===docId):null;
+    const paper=docId?D.papers.find(p=>p.note===docId):null,docView=docId?[...views.values()].find(v=>paper?v.kind==="papers":v.document===docId||v.relatedDocuments?.includes(docId)):null;
     currentView=docView||views.get(path)||views.values().next().value;
     if(params.has("theme"))states.get(currentView.id).filters.group=[params.get("theme")];
     if(params.get("scope")==="notes")states.get(currentView.id).filters.scope=["关键章节精读"];
-    $("#tabs").innerHTML=[...views.values()].map(view=>`<a class="tab" href="#${view.id}"${view===currentView?' aria-current="page"':""}>${esc(view.label)}<small>${view.items.length}</small></a>`).join("");
+    $("#tabs").innerHTML=D.config.tabs.map(tab=>`<a class="tab" href="#${tab.id}"${tab.id===(currentView.parent||currentView.id)?' aria-current="page"':""}>${esc(tab.label)}</a>`).join("");
     document.title=`${currentView.label} | ${D.config.title}`;renderList(currentView);
     if(docId)openDocument(docId);else if(params.has("item")&&currentView.items.some(item=>item.id===params.get("item")))openCard({type:"item",view:currentView.id,id:params.get("item")});
   }

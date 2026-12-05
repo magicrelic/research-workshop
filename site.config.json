@@ -1,11 +1,16 @@
 {
   "title": "科研与产品方向研讨",
-  "subtitle": "跨领域前沿、产业实践与国家科技奖励",
-  "cutoff": "2026-12-04",
+  "subtitle": "国家科技奖励、部委战略方向、跨领域前沿研究",
+  "cutoff": "2026-12-05",
   "tabs": [
-    {"id": "awards", "label": "国奖检索", "kind": "awards"},
-    {"id": "research", "label": "前沿研究", "kind": "research", "document": "research"},
-    {"id": "papers", "label": "论文与精读", "kind": "papers"},
-    {"id": "industry", "label": "产业观察", "kind": "industry"}
+    {"id": "awards", "label": "国奖调研", "kind": "awards"},
+    {"id": "layout", "label": "部委战略方向", "kind": "article", "document": "layout", "relatedDocuments": [
+      "strategy-national", "strategy-most", "strategy-mot", "strategy-mnr", "strategy-mohurd", "strategy-miit",
+      "strategy-projects", "strategy-pilots", "strategy-sources"
+    ]},
+    {"id": "research", "label": "前沿研究", "kind": "research", "document": "research", "children": [
+      {"id": "papers", "label": "论文与精读", "kind": "papers"},
+      {"id": "industry", "label": "产业观察", "kind": "industry", "document": "industry"}
+    ]}
   ]
 }

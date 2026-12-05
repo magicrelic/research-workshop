@@ -6,6 +6,7 @@ import hashlib
 import json
 import re
 import shutil
+import zipfile
 from collections import Counter
 from html import escape, unescape
 from pathlib import Path
@@ -79,15 +80,38 @@ def industry_items(items, html):
 
 
 def sync(source):
-    frontier = source / "06-前沿研究"
-    awards = source / "05-国奖调研"
+    frontier = source / "前沿研究"
+    awards = source / "国奖调研"
     papers = read_json(frontier / "数据/文献登记.json")
     industry = read_json(frontier / "数据/产业来源登记.json")
     docs = {
         "research": frontier / "跨领域前沿研究与产业观察.md",
         "industry": frontier / "产业/产业技术与运营证据比较.md",
+        "layout": source / "部委战略方向/README.md",
     }
+    strategy = source / "部委战略方向"
+    strategy_docs = {
+        "strategy-national": "国家十五五总纲.md",
+        "strategy-most": "科技部.md",
+        "strategy-mot": "交通运输部.md",
+        "strategy-mnr": "自然资源部.md",
+        "strategy-mohurd": "住房城乡建设部.md",
+        "strategy-miit": "工业和信息化部.md",
+        "strategy-projects": "项目与平台布局.md",
+        "strategy-pilots": "工信中试平台名单.md",
+        "strategy-sources": "政策文件与附件目录.md",
+    }
+    docs.update({key: strategy / name for key, name in strategy_docs.items()})
     targets = {}
+    strategy_downloads = CONTENT / "downloads/strategy"
+    strategy_downloads.mkdir(parents=True, exist_ok=True)
+    for path in [*sorted((strategy / "资料包").glob("*.zip")), *sorted(strategy.glob("*.csv"))]:
+        if path.suffix == ".zip":
+            with zipfile.ZipFile(path) as archive:
+                if archive.testzip():
+                    raise ValueError(f"Corrupted strategy archive: {path.name}")
+        shutil.copyfile(path, strategy_downloads / path.name)
+        targets[path.resolve()] = "downloads/strategy/" + path.name
     for p in papers:
         if p["note"]:
             docs[p["id"].lower()] = frontier / "精读" / p["note"]
@@ -156,16 +180,20 @@ def build():
     for item in research:
         if not set(item["sources"]).issubset(known_sources):
             raise ValueError(f"Unknown research source in {item['id']}")
-    ids = [tab["id"] for tab in config["tabs"]]
+    tabs = [view for tab in config["tabs"] for view in [tab, *tab.get("children", [])]]
+    ids = [tab["id"] for tab in tabs]
     if len(set(ids)) != len(ids):
         raise ValueError("Duplicate tab id")
-    for tab in config["tabs"]:
+    for tab in tabs:
         if not re.fullmatch(r"[a-z][a-z0-9-]*", tab["id"]):
             raise ValueError(f"Invalid tab id: {tab['id']}")
         if tab["kind"] not in {"awards", "research", "article", "papers", "industry"}:
             raise ValueError(f"Unknown tab kind: {tab['kind']}")
         if tab["kind"] == "article" and tab["document"] not in documents:
             raise ValueError(f"Missing document for tab {tab['id']}")
+        for related in tab.get("relatedDocuments", []):
+            if related not in documents:
+                raise ValueError(f"Missing related document for tab {tab['id']}: {related}")
     for p in papers:
         if p["note"] and p["note"] not in documents:
             raise ValueError(f"Missing paper note: {p['id']}")

@@ -32,9 +32,11 @@ h1,h2,h3,p { margin:0; }
 .tabs { display:flex; gap:28px; overflow:auto; scrollbar-width:thin; }
 .tab { display:flex; align-items:center; gap:8px; padding:11px 0 10px; border-bottom:2px solid transparent; text-decoration:none; color:var(--muted); white-space:nowrap; font-size:.9375rem; }
 .tab[aria-current=page] { color:var(--blue); border-color:var(--blue); font-weight:650; }
-.tab small { font-size:.75rem; font-weight:400; color:var(--muted); font-variant-numeric:tabular-nums; }
 main { display:flex; flex:1; min-height:0; flex-direction:column; padding:0 32px; }
 main:focus { outline:none; }
+.subtabs { display:flex; flex:none; gap:20px; padding-top:14px; overflow:auto; }
+.subtab { padding:4px 0; color:var(--muted); text-decoration:none; white-space:nowrap; font-size:.875rem; }
+.subtab[aria-current=page] { color:var(--blue); font-weight:650; text-decoration:underline; text-underline-offset:6px; }
 .toolbar { display:flex; align-items:center; gap:20px; flex:none; padding:17px 0; }
 .search-box { display:flex; align-items:center; gap:10px; width:min(560px,48%); min-height:42px; padding:0 12px; border:1px solid var(--line); border-radius:5px; }
 .search-box:focus-within { border-color:var(--blue); }
@@ -153,7 +155,6 @@ main:focus { outline:none; }
   .header-date { font-size:.75rem; max-width:88px; text-align:right; line-height:1.6; }
   .tabs { gap:21px; }
   .tab { padding:9px 0; font-size:.875rem; gap:6px; }
-  .tab small { font-size:.6875rem; }
   .toolbar { padding:12px 0; gap:8px 12px; }
   .search-box { flex-basis:100%; min-width:0; }
   .search-box input { font-size:1rem; }
@@ -163,6 +164,7 @@ main:focus { outline:none; }
   .toolbar-actions { margin-left:auto; gap:0; }
   .toolbar-actions .quiet { font-size:.8125rem; padding:5px 7px; }
   .catalog-table { min-width:1000px; }
+  .article-table { min-width:0; }
   .catalog-table td { padding:16px 12px; }
   .list-note { font-size:.75rem; padding-block:7px; }
   .site-footer { display:none; }
