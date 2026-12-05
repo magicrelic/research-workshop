@@ -11,24 +11,8 @@
     "id": "I02",
     "title": "Gemini Robotics 2.5",
     "date": "2026-11-10",
-    "evidence_type": "官方研究发布与概念验证",
+    "evidence_type": "官方研究发布；技术能力部分",
     "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-    "reading": "原始发布正文"
-  },
-  {
-    "id": "I03",
-    "title": "Siemens Erlangen 工厂",
-    "date": "2026-10-19",
-    "evidence_type": "工厂内测试与企业发布",
-    "url": "https://press.siemens.com/global/en/pressrelease/siemens-partners-nvidia-advance-ai-driven-autonomous-factories",
-    "reading": "原始发布正文"
-  },
-  {
-    "id": "I04",
-    "title": "华为与南钢元冶案例",
-    "date": "2026-10-27",
-    "evidence_type": "供应商应用披露",
-    "url": "https://www.huawei.com/cn/news/2026/10/nisco-yuanye-steelmodel",
     "reading": "原始发布正文"
   },
   {
@@ -45,14 +29,6 @@
     "date": "2025-07-30",
     "evidence_type": "官方研究与数据发布",
     "url": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/",
-    "reading": "原始发布正文"
-  },
-  {
-    "id": "I07",
-    "title": "Waymo Safety Impact",
-    "date": "数据截至2026-06",
-    "evidence_type": "运营方统计",
-    "url": "https://waymo.com/safety/impact/",
     "reading": "原始发布正文"
   },
   {
@@ -78,5 +54,37 @@
     "evidence_type": "官方摘要；关联P09",
     "url": "https://ai.meta.com/research/publications/v-jepa-2-self-supervised-video-models-enable-understanding-prediction-and-planning/",
     "reading": "官方摘要"
+  },
+  {
+    "id": "I11",
+    "title": "OpenAI：Learning to reason with LLMs",
+    "date": "2024-09-12",
+    "evidence_type": "官方研究发布；强化学习与推理计算扩展",
+    "url": "https://openai.com/index/learning-to-reason-with-llms/",
+    "reading": "官方发布正文；关联技术论文待精读"
+  },
+  {
+    "id": "I12",
+    "title": "Anthropic：Tracing the thoughts of a large language model",
+    "date": "2025-03-27",
+    "evidence_type": "官方研究发布；机制可解释性",
+    "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+    "reading": "官方发布正文；关联技术论文待精读"
+  },
+  {
+    "id": "I13",
+    "title": "Waymo EMMA：端到端多模态驾驶研究",
+    "date": "2024",
+    "evidence_type": "官方研究摘要；多任务联合建模",
+    "url": "https://waymo.com/research/emma/",
+    "reading": "官方研究摘要"
+  },
+  {
+    "id": "I14",
+    "title": "Waymo World Model：动作可控的多传感器生成",
+    "date": "2026-02-06",
+    "evidence_type": "官方技术披露；生成式驾驶仿真",
+    "url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
+    "reading": "官方发布正文；关联技术论文待精读"
   }
 ]

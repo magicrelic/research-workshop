@@ -120,18 +120,6 @@
     "note": ""
   },
   {
-    "id": "R11",
-    "title": "A review of smart integrated energy systems towards industrial carbon neutrality: Opportunity and challenge",
-    "year": 2026,
-    "venue": "npj Thermal Science and Engineering",
-    "type": "Review",
-    "doi": "10.1038/s44435-025-00003-0",
-    "url": "https://doi.org/10.1038/s44435-025-00003-0",
-    "topic": "综合能源与工业",
-    "reading": "期刊网页关键章节",
-    "note": "r11"
-  },
-  {
     "id": "R12",
     "title": "How foundation models will revolutionize robot swarms",
     "year": 2026,
@@ -226,18 +214,6 @@
     "topic": "人类行为与科学发现",
     "reading": "期刊正文关键章节；公开稿对照",
     "note": "p06"
-  },
-  {
-    "id": "P07",
-    "title": "AI data centres as grid-interactive assets",
-    "year": 2026,
-    "venue": "Nature Energy",
-    "type": "Article（在线发表于2025-12-05）",
-    "doi": "10.1038/s41560-025-01927-1",
-    "url": "https://doi.org/10.1038/s41560-025-01927-1",
-    "topic": "能源与计算",
-    "reading": "官方摘要与题录；未取得正文",
-    "note": ""
   },
   {
     "id": "P08",

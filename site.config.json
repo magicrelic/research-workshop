@@ -1,6 +1,6 @@
 {
-  "title": "科研与产品方向研讨",
-  "subtitle": "国家科技奖励、部委战略方向、跨领域前沿研究",
+  "title": "科研与产品方向",
+  "subtitle": "国奖回顾、部委战略、研究前沿、产业应用",
   "cutoff": "2026-12-05",
   "tabs": [
     {
@@ -60,7 +60,7 @@
     },
     {
       "id": "research",
-      "label": "前沿研究",
+      "label": "研究前沿",
       "kind": "research",
       "document": "research",
       "children": [
@@ -70,13 +70,34 @@
           "kind": "papers"
         },
         {
-          "id": "industry",
-          "label": "产业观察",
-          "kind": "industry",
-          "document": "industry"
+          "id": "breakthroughs",
+          "label": "企业技术突破",
+          "kind": "sources",
+          "dataset": "breakthroughs",
+          "document": "breakthroughs",
+          "itemLabel": "企业 / 研究",
+          "summaryLabel": "技术机制与能力",
+          "scope": "企业的模型、算法、训练、数据与评测突破。官方披露、技术论文与独立验证分别标注。",
+          "searchPlaceholder": "搜索企业、模型、方法、能力或研究正文",
+          "overviewButton": "企业技术突破综述"
         }
       ],
       "overviewLabel": "研究主线与问题"
+    },
+    {
+      "id": "applications",
+      "label": "产业应用",
+      "kind": "sources",
+      "dataset": "applications",
+      "document": "applications",
+      "relatedDocuments": [
+        "r11"
+      ],
+      "itemLabel": "项目 / 应用",
+      "summaryLabel": "应用与运行证据",
+      "scope": "客户项目、工程集成、部署效果与持续运营。企业披露、现场试验和运营方统计分别使用。",
+      "searchPlaceholder": "搜索项目、客户、应用任务、运行或证据类型",
+      "overviewButton": "应用与运营资料"
     }
   ],
   "routeAliases": {

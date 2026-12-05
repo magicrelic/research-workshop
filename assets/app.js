@@ -7,7 +7,7 @@
   const plain = html => {const node=document.createElement("div");node.innerHTML=html;return node.textContent;};
   const original = (url, label="原文") => /^https?:\/\//.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : "";
   const withoutTitle = html => html.replace(/^<h1>.*?<\/h1>\s*/s, "");
-  const sources = new Map([...D.papers, ...D.industry].map(item => [item.id, item]));
+  const sources = new Map([...D.papers, ...Object.values(D.sourceSets).flat()].map(item => [item.id, item]));
   const titleCell = (item, extra="") => `<button class="item-title ${extra}" data-open="${esc(item.id)}" aria-haspopup="dialog" aria-expanded="false">${esc(item.title)}</button>${item.subtitle?`<span class="subtitle">${esc(item.subtitle)}</span>`:""}`;
   const column = (key, label, width, filter=false, render=null) => ({key,label,width,filter,render});
   const valuesOf = (item,key) => Array.isArray(item[key])?item[key]:[item[key]];
@@ -47,11 +47,11 @@
       items=D.papers.map(raw=>({id:raw.id,title:raw.title,subtitle:raw.note?D.documents[raw.note].title:"",group:raw.topic,publication:raw.venue,year:String(raw.year),scope:raw.note?"关键章节精读":"摘要与正文片段",raw,search:Object.values(raw).join(" ")+" "+(raw.note?plain(D.documents[raw.note].html):"")}));
       columns=[column("group","研究主题",14,true),column("title","论文题名",38,false,item=>titleCell(item,"paper-title")),column("publication","期刊 / 类型",18,true,item=>`${esc(item.publication)}<span class="subtitle">${esc(item.raw.type)}</span>`),column("year","年份",8,true),column("scope","阅读范围",22,true,item=>`${esc(item.scope)}<span class="subtitle">${esc(item.raw.reading)}</span>`)];
       placeholder="搜索论文、主题、期刊、编号或精读正文";
-    } else if (tab.kind === "industry") {
-      items=D.industry.map(raw=>({id:raw.id,title:raw.title,group:raw.category,summary:raw.summary,scope:raw.evidence_type,date:raw.date,raw,search:Object.values(raw).join(" ")+" "+plain(raw.html)}));
-      columns=[column("group","领域",15,true),column("title","企业 / 技术与案例",23,false,item=>titleCell(item)),column("summary","技术与应用观察",32,false,item=>`<span class="summary-text">${esc(item.summary)}</span>`),column("scope","证据类型",18,true),column("date","资料日期",12)];
-      placeholder="搜索企业、模型、应用、证据类型或观察正文";
-      actions='<button class="quiet" data-document="industry">完整产业比较</button>';
+    } else if (tab.kind === "sources") {
+      items=D.sourceSets[tab.dataset].map(raw=>({id:raw.id,title:raw.title,group:raw.category,summary:raw.summary,scope:raw.evidence_type,date:raw.date,raw,search:Object.values(raw).join(" ")+" "+plain(raw.html)}));
+      columns=[column("group","领域",15,true),column("title",tab.itemLabel,23,false,item=>titleCell(item)),column("summary",tab.summaryLabel,32,false,item=>`<span class="summary-text">${esc(item.summary)}</span>`),column("scope","证据类型",18,true),column("date","资料日期",12)];
+      placeholder=tab.searchPlaceholder;
+      actions=`<button class="quiet" data-document="${esc(tab.document)}">${esc(tab.overviewButton)}</button>`;
     } else if (tab.kind === "catalog") {
       entries=new Map(catalogRecords(D.catalogs[tab.dataset]).map(raw=>[raw.id,{...raw,group:raw.department,subtitle:raw.programme||raw.location||"",raw,search:JSON.stringify(raw)}]));
       items=D.catalogs[tab.dataset].map(raw=>entries.get(raw.id));
@@ -214,9 +214,9 @@
       links=original(raw.url,"论文原文");
     } else if(view.kind==="research") {
       body=item.html;
-      if(item.sources.length)body+=`<section class="detail-section"><h3>相关论文与产业资料</h3><ul class="related-list">${item.sources.map(id=>{const s=sources.get(id);return `<li><button data-source="${id}">${id}　${esc(s.title)}</button><span>${esc(s.topic||s.evidence_type)}</span></li>`;}).join("")}</ul></section>`;
+      if(item.sources.length)body+=`<section class="detail-section"><h3>相关论文与企业研究</h3><ul class="related-list">${item.sources.map(id=>{const s=sources.get(id);return `<li><button data-source="${id}">${id}　${esc(s.title)}</button><span>${esc(s.topic||s.evidence_type)}</span></li>`;}).join("")}</ul></section>`;
       links='<button class="quiet" data-document="research">完整研究综述</button>';
-    } else if(view.kind==="industry") {
+    } else if(view.kind==="sources") {
       body=`<p class="publication">${esc(raw.date)}　${esc(raw.evidence_type)}</p><article class="prose">${raw.html}</article>`;links=original(raw.url,"官方原文");
     } else if(view.kind==="catalog") {
       body=`<p class="publication">${esc(raw.department)}　${esc(raw.category)}　${esc(raw.year)}　${esc(raw.status)}</p>`+section("所属专项",raw.programme)+section("任务与研究内容",raw.summary)+section("指南指标（摘录）",raw.indicators)+section("组织或承担单位",raw.unit)+section("负责人或公开汇报人",raw.lead)+section("公开编号",raw.code)+section("年度口径",raw.year_basis)+section("执行期或申报窗口",raw.period)+section("经费及口径",raw.amount)+section("上下级任务关系",raw.parent)+section("申报与实施条件",raw.conditions)+(raw.note?`<p class="scope-note">${esc(raw.note)}</p>`:"")+`<section class="detail-section"><h3>来源与定位</h3><ul>${raw.evidence.map(e=>`<li>${original(e.url,e.title)}${e.published?` · ${esc(e.published)}`:""}${e.locator?` · ${esc(e.locator)}`:""}</li>`).join("")}</ul></section>`;
@@ -258,7 +258,7 @@
   }
   function openSource(id,trigger) {
     const source=sources.get(id);if(!source)return;
-    const kind=D.papers.includes(source)?"papers":"industry",view=[...views.values()].find(v=>v.kind===kind);openCard({type:"item",view:view.id,id},trigger);
+    const view=[...views.values()].find(v=>(v.kind==="papers"||v.kind==="sources")&&v.items.some(item=>item.id===id));openCard({type:"item",view:view.id,id},trigger);
   }
   function closeCard() { detail.close(); }
   detail.addEventListener("close",()=>{if(detail.open)return;document.body.classList.remove("dialog-open");cardStack=[];currentCard=null;if(anchor?.isConnected){anchor.setAttribute("aria-expanded","false");anchor.focus({preventScroll:true});}anchor=null;});
@@ -289,9 +289,9 @@
     if(params.has("theme"))states.get(currentView.id).filters.group=[params.get("theme")];
     if(params.get("scope")==="notes")states.get(currentView.id).filters.scope=["关键章节精读"];
     $("#tabs").innerHTML=D.config.tabs.map(tab=>`<a class="tab" href="#${tab.id}"${tab.id===(currentView.parent||currentView.id)?' aria-current="page"':""}>${esc(tab.label)}</a>`).join("");
-    document.title=`${currentView.label} | ${D.config.title}`;renderList(currentView);
+    renderList(currentView);
     if(docId)openDocument(docId);else if(params.has("item")&&(currentView.entries?.has(params.get("item"))||currentView.items.some(item=>item.id===params.get("item"))))openCard({type:"item",view:currentView.id,id:params.get("item")});
   }
-  $("#site-title").textContent=D.config.title;
+  document.title=D.config.title;$("#site-title").textContent=D.config.title;
   $(".skip-link").addEventListener("click",event=>{event.preventDefault();$("#search").focus();});window.addEventListener("hashchange",render);render();
 })();

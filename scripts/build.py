@@ -66,14 +66,14 @@ def research_items(text):
     return items
 
 
-def industry_items(items, html):
+def source_items(items, html):
     parts = sections(html, 3)
     groups = sections(html, 2)
     result = []
     for item in items:
         matched = [s for s in parts if item["url"] in unescape(s["html"])]
         if len(matched) != 1:
-            raise ValueError(f"Industry source needs one matching report section: {item['id']}")
+            raise ValueError(f"Source needs one matching report section: {item['id']}")
         part = matched[0]
         content = part["html"]
         related = [r for r in items if r["url"] in unescape(content)]
@@ -87,12 +87,21 @@ def industry_items(items, html):
 
 def sync(source):
     frontier = source / "前沿研究"
+    applications = source / "产业与工程应用"
     awards = source / "国奖调研"
     papers = read_json(frontier / "数据/文献登记.json")
-    industry = read_json(frontier / "数据/产业来源登记.json")
+    application_papers = read_json(applications / "数据/文献登记.json")
+    source_sets = {
+        "breakthroughs": read_json(frontier / "数据/企业技术突破登记.json"),
+        "applications": read_json(applications / "数据/应用来源登记.json") + [
+            p | {"date": str(p["year"]), "evidence_type": p["venue"] + "；" + p["type"]}
+            for p in application_papers
+        ],
+    }
     docs = {
-        "research": frontier / "跨领域前沿研究与产业观察.md",
-        "industry": frontier / "产业/产业技术与运营证据比较.md",
+        "research": frontier / "跨领域前沿研究综述.md",
+        "breakthroughs": frontier / "企业技术突破/企业技术突破比较.md",
+        "applications": applications / "应用与运营资料.md",
         "layout": source / "部委战略方向/README.md",
     }
     strategy = source / "部委战略方向"
@@ -122,10 +131,10 @@ def sync(source):
                     raise ValueError(f"Corrupted strategy archive: {path.name}")
         shutil.copyfile(path, strategy_downloads / path.name)
         targets[path.resolve()] = "downloads/strategy/" + path.name
-    for p in papers:
+    for p, owner in [(p, frontier) for p in papers] + [(p, applications) for p in application_papers]:
         if p["note"]:
-            docs[p["id"].lower()] = frontier / "精读" / p["note"]
-        paper_dir = frontier / "来源/论文" / p["id"]
+            docs[p["id"].lower()] = owner / "精读" / p["note"]
+        paper_dir = owner / "来源/论文" / p["id"]
         for original in paper_dir.rglob("*"):
             if original.is_file() and original.suffix.lower() in {".txt", ".xml", ".html", ".pdf"}:
                 targets[original.resolve()] = p["url"]
@@ -135,12 +144,14 @@ def sync(source):
                 origin = result.get("source", "")
                 if result.get("file") and isinstance(origin, str) and origin.startswith("https://"):
                     targets[(paper_dir / "PDFs" / Path(result["file"]).name).resolve()] = origin
-    for item in industry:
-        for a in item["archives"]:
-            targets[(frontier / a["path"]).resolve()] = item["url"]
+    for dataset, owner in [("breakthroughs", frontier), ("applications", applications)]:
+        for item in source_sets[dataset]:
+            for archive in item["archives"]:
+                targets[(owner / archive["path"]).resolve()] = item["url"]
     targets.update({path.resolve(): "#doc/" + key for key, path in docs.items()})
+    targets[(frontier / "README.md").resolve()] = "#research"
+    targets[(applications / "README.md").resolve()] = "#applications"
     targets[(frontier / "文献与来源总表.md").resolve()] = "#papers"
-    targets[(frontier / "产业/产业技术与运营证据比较.md").resolve()] = "#industry"
     for key, path in docs.items():
         def rewrite(match):
             label, url = match.group(1), match.group(2)
@@ -158,10 +169,11 @@ def sync(source):
         {k: p[k] for k in ["id", "title", "year", "venue", "type", "doi", "url", "topic", "reading"]}
         | {"note": p["id"].lower() if p["note"] else ""} for p in papers
     ])
-    write_json(CONTENT / "industry.json", [
-        {k: item[k] for k in ["id", "title", "date", "evidence_type", "url", "reading"]}
-        for item in industry
-    ])
+    for dataset, items in source_sets.items():
+        write_json(CONTENT / (dataset + ".json"), [
+            {k: item[k] for k in ["id", "title", "date", "evidence_type", "url", "reading"]}
+            for item in items
+        ])
     CONTENT.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(awards / "跨领域历年国家科技奖励清单-20261204.csv", CONTENT / "awards.csv")
     downloads = CONTENT / "downloads"
@@ -172,7 +184,10 @@ def sync(source):
 def build():
     config = read_json(ROOT / "site.config.json")
     papers = read_json(CONTENT / "papers.json")
-    industry = read_json(CONTENT / "industry.json")
+    source_sets = {
+        name: read_json(CONTENT / (name + ".json"))
+        for name in ["breakthroughs", "applications"]
+    }
     catalogs = read_json(CONTENT / "strategy.json")
     for name, items in catalogs.items():
         records = list(catalog_records(items))
@@ -193,8 +208,8 @@ def build():
         html = re.sub(r'<a href="(https?://[^"]+)"', r'<a target="_blank" rel="noopener noreferrer" href="\1"', html)
         documents[path.stem] = {"title": title[1], "html": html, "sections": sections(html, 2)}
     research = research_items((CONTENT / "documents/research.md").read_text(encoding="utf-8"))
-    industry = industry_items(industry, documents["industry"]["html"])
-    known_sources = {item["id"] for item in papers + industry}
+    source_sets = {name: source_items(items, documents[name]["html"]) for name, items in source_sets.items()}
+    known_sources = {item["id"] for item in papers + source_sets["breakthroughs"]}
     for item in research:
         if not set(item["sources"]).issubset(known_sources):
             raise ValueError(f"Unknown research source in {item['id']}")
@@ -205,8 +220,10 @@ def build():
     for tab in tabs:
         if not re.fullmatch(r"[a-z][a-z0-9-]*", tab["id"]):
             raise ValueError(f"Invalid tab id: {tab['id']}")
-        if tab["kind"] not in {"awards", "research", "article", "papers", "industry", "catalog"}:
+        if tab["kind"] not in {"awards", "research", "article", "papers", "sources", "catalog"}:
             raise ValueError(f"Unknown tab kind: {tab['kind']}")
+        if tab["kind"] == "sources" and tab["dataset"] not in source_sets:
+            raise ValueError(f"Missing source dataset: {tab['dataset']}")
         if tab["kind"] == "catalog" and tab["dataset"] not in catalogs:
             raise ValueError(f"Missing catalog: {tab['dataset']}")
         if tab.get("document") and tab["document"] not in documents:
@@ -237,7 +254,7 @@ def build():
         shutil.copyfile(ROOT / "assets" / name, out / "assets" / name)
     shutil.copytree(CONTENT / "downloads", out / "downloads")
     shutil.copyfile(CONTENT / "awards.csv", out / "downloads/awards.csv")
-    payload = {"config": config, "awards": awards, "research": research, "papers": papers, "industry": industry, "documents": documents, "catalogs": catalogs}
+    payload = {"config": config, "awards": awards, "research": research, "papers": papers, "sourceSets": source_sets, "documents": documents, "catalogs": catalogs}
     data = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     (out / "assets/data.js").write_text("window.RESEARCH_DATA=" + data + ";\n", encoding="utf-8")
     index = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -246,7 +263,7 @@ def build():
         index = index.replace(f"assets/{asset}", f"assets/{asset}?v={version}")
     (out / "index.html").write_text(index, encoding="utf-8")
     (out / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
-    print(json.dumps({"awards": len(awards), "papers": len(papers), "notes": sum(bool(p["note"]) for p in papers), "industry": len(industry), "themes": dict(Counter(r["主题组（分析）"] for r in awards)), "output": str(out)}, ensure_ascii=False))
+    print(json.dumps({"awards": len(awards), "papers": len(papers), "notes": sum(bool(p["note"]) for p in papers), "sources": {name: len(items) for name, items in source_sets.items()}, "themes": dict(Counter(r["主题组（分析）"] for r in awards)), "output": str(out)}, ensure_ascii=False))
 
 
 if __name__ == "__main__":

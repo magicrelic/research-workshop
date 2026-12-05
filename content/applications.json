@@ -1,0 +1,138 @@
+[
+  {
+    "id": "A01",
+    "title": "波士顿 Green Light：信号配时优化",
+    "date": "2025-06-17",
+    "evidence_type": "客户披露；委托第三方数据评估",
+    "url": "https://www.boston.gov/news/mayor-wu-announces-expansion-project-green-light-signal-optimization-program",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "A02",
+    "title": "San José：车载视觉道路巡检",
+    "date": "2025-09-29",
+    "evidence_type": "客户原始评测；客户试点进展披露",
+    "url": "https://www.sanjoseca.gov/home/showpublisheddocument/119937",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "I03",
+    "title": "Siemens Erlangen：生产规划与质检准备",
+    "date": "2026-10-19",
+    "evidence_type": "自有工厂应用与供应商联合发布",
+    "url": "https://press.siemens.com/global/en/pressrelease/siemens-partners-nvidia-advance-ai-driven-autonomous-factories",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "I04",
+    "title": "南钢元冶：工艺与能源生产决策",
+    "date": "2026-10-27",
+    "evidence_type": "客户可持续发展报告；供应商效果披露",
+    "url": "https://www.huawei.com/cn/news/2026/10/nisco-yuanye-steelmodel",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "A03",
+    "title": "BMW与Figure 02：焊接前钣金上料",
+    "date": "2026-09-21",
+    "evidence_type": "客户运行确认；供应商部署复盘",
+    "url": "https://www.bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "A04",
+    "title": "DHL与Stretch：货箱卸车",
+    "date": "2025-05-13",
+    "evidence_type": "客户部署披露；扩展合作备忘录",
+    "url": "https://group.dhl.com/en/media-relations/press-releases/2025/dhl-group-signs-mou-with-boston-dynamics-and-accelerates-cross-business-automation-strategy.html",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "A05",
+    "title": "GXO与Digit：料箱转运及RaaS",
+    "date": "2026-10-26",
+    "evidence_type": "客户与供应商联合运行及扩展披露",
+    "url": "https://investors.gxo.com/news-releases/news-release-details/gxo-and-agility-robotics-expand-partnership-accelerate",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "A09",
+    "title": "Mercedes-Benz与Apollo 2：生产线配套分拣",
+    "date": "2026-11-10",
+    "evidence_type": "研究方披露的客户现场概念验证",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "I07",
+    "title": "Waymo：无人驾驶出行运营安全",
+    "date": "数据截至2026-06",
+    "evidence_type": "运营方公开安全统计",
+    "url": "https://waymo.com/safety/impact/",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "A06",
+    "title": "Google数据中心：冷却自动控制",
+    "date": "2018-08-17",
+    "evidence_type": "运营方历史运行与控制机制披露",
+    "url": "https://deepmind.google/blog/safety-first-ai-for-autonomous-data-centre-cooling-and-industrial-control/",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "A07",
+    "title": "Northumbrian Water与FIDO：声学检漏",
+    "date": "2026-06-02",
+    "evidence_type": "客户现场试验效果；供应商案例",
+    "url": "https://nwl-newsroom.prgloo.com/news/ai-technology-helps-to-hunt-down-leaks",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "A11",
+    "title": "深圳供电局：机巢式输电巡检",
+    "date": "2025-01-02",
+    "evidence_type": "部署现场报道；公开效果披露",
+    "url": "https://finance.people.com.cn/n1/2025/0102/c1004-40393701.html",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "A08",
+    "title": "John Deere See & Spray：按需喷药",
+    "date": "2025-03-10",
+    "evidence_type": "供应商生产季汇总；大学田间试验与条件性经济测算",
+    "url": "https://www.uaex.uada.edu/media-resources/news/2025/march/03-10-2025-see-and-spray-research.aspx",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "A12",
+    "title": "Roy Hill与Epiroc：混合品牌无人矿卡",
+    "date": "2025年度报告（2026年发布）",
+    "evidence_type": "供应商年度报告",
+    "url": "https://reports.epirocgroup.com/media/ld4los1m/annual-and-sustainability-report-2025.pdf",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "A10",
+    "title": "MapBiomas：地球嵌入进入土地覆盖制图",
+    "date": "2026-05",
+    "evidence_type": "应用方方法报告；共享企业原始发布",
+    "url": "https://brasil.mapbiomas.org/wp-content/uploads/sites/4/2026/05/ATBD_Col3_10m_Atlantica_Forest_v1.pdf",
+    "reading": "原始应用发布正文或报告关键章节"
+  },
+  {
+    "id": "R11",
+    "title": "A review of smart integrated energy systems towards industrial carbon neutrality: Opportunity and challenge",
+    "date": "2026",
+    "evidence_type": "npj Thermal Science and Engineering；Review",
+    "url": "https://doi.org/10.1038/s44435-025-00003-0",
+    "reading": "期刊网页关键章节"
+  },
+  {
+    "id": "P07",
+    "title": "AI data centres as grid-interactive assets",
+    "date": "2026",
+    "evidence_type": "Nature Energy；Article（在线发表于2025-12-05）",
+    "url": "https://doi.org/10.1038/s41560-025-01927-1",
+    "reading": "官方摘要与题录；未取得正文"
+  }
+]
