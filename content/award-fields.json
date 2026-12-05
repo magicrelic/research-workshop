@@ -9,7 +9,26 @@
         "referenceName": "数学组",
         "codes": [
           "Z-101"
-        ]
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家自然科学奖／物理与天文学",
+        "name": "物理与天文学",
+        "referenceName": "物理与天文学组",
+        "codes": [
+          "Z-102"
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家自然科学奖／化学",
+        "name": "化学",
+        "referenceName": "化学组",
+        "codes": [
+          "Z-103"
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家自然科学奖／地球科学",
@@ -17,7 +36,26 @@
         "referenceName": "地球科学组",
         "codes": [
           "Z-104"
-        ]
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家自然科学奖／生物学",
+        "name": "生物学",
+        "referenceName": "生物学组",
+        "codes": [
+          "Z-105"
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家自然科学奖／基础医学",
+        "name": "基础医学",
+        "referenceName": "基础医学组",
+        "codes": [
+          "Z-106"
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家自然科学奖／信息科学",
@@ -25,7 +63,8 @@
         "referenceName": "信息科学组",
         "codes": [
           "Z-107"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家自然科学奖／材料科学",
@@ -33,7 +72,8 @@
         "referenceName": "材料科学组",
         "codes": [
           "Z-108"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家自然科学奖／工程技术科学",
@@ -41,7 +81,8 @@
         "referenceName": "工程技术科学组",
         "codes": [
           "Z-109"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家自然科学奖／力学",
@@ -49,7 +90,8 @@
         "referenceName": "力学组",
         "codes": [
           "Z-110"
-        ]
+        ],
+        "referenceYear": 2023
       }
     ]
   },
@@ -58,12 +100,40 @@
     "prefix": "F",
     "fields": [
       {
+        "id": "国家技术发明奖／农业",
+        "name": "农业",
+        "referenceName": "农业组",
+        "codes": [
+          "F-301"
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家技术发明奖／生物与医药",
+        "name": "生物与医药",
+        "referenceName": "生物与医药组",
+        "codes": [
+          "F-302"
+        ],
+        "referenceYear": 2023
+      },
+      {
         "id": "国家技术发明奖／国土资源",
         "name": "国土资源",
         "referenceName": "国土资源组",
         "codes": [
           "F-303"
-        ]
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家技术发明奖／生态环境",
+        "name": "生态环境",
+        "referenceName": "生态环境组",
+        "codes": [
+          "F-304"
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家技术发明奖／材料",
@@ -71,7 +141,8 @@
         "referenceName": "材料组",
         "codes": [
           "F-307"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家技术发明奖／电子信息",
@@ -80,7 +151,8 @@
         "codes": [
           "F-30901",
           "F-30902"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家技术发明奖／工程建设",
@@ -88,7 +160,17 @@
         "referenceName": "工程建设组",
         "codes": [
           "F-310"
-        ]
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家技术发明奖／化工与轻纺",
+        "name": "化工与轻纺",
+        "referenceName": "化工与轻纺组",
+        "codes": [
+          "F-311"
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家技术发明奖／先进制造",
@@ -96,7 +178,8 @@
         "referenceName": "先进制造组",
         "codes": [
           "F-312"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家技术发明奖／能源",
@@ -104,7 +187,8 @@
         "referenceName": "能源组",
         "codes": [
           "F-313"
-        ]
+        ],
+        "referenceYear": 2023
       }
     ]
   },
@@ -113,12 +197,22 @@
     "prefix": "J",
     "fields": [
       {
+        "id": "国家科学技术进步奖／企业技术创新工程",
+        "name": "企业技术创新工程",
+        "referenceName": "企业技术创新工程评审组",
+        "codes": [
+          "J-206"
+        ],
+        "referenceYear": 2011
+      },
+      {
         "id": "国家科学技术进步奖／非金属材料",
         "name": "非金属材料",
         "referenceName": "非金属材料组",
         "codes": [
           "J-214"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／金属材料",
@@ -126,7 +220,8 @@
         "referenceName": "金属材料组",
         "codes": [
           "J-215"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／机械与制造",
@@ -134,7 +229,8 @@
         "referenceName": "机械与制造组",
         "codes": [
           "J-216"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／能源与动力",
@@ -142,7 +238,8 @@
         "referenceName": "能源与动力组",
         "codes": [
           "J-217"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／电子与科学仪器",
@@ -150,7 +247,8 @@
         "referenceName": "电子与科学仪器组",
         "codes": [
           "J-219"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／计算机与自动控制",
@@ -158,7 +256,8 @@
         "referenceName": "计算机与自动控制组",
         "codes": [
           "J-220"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／土木建筑",
@@ -166,7 +265,8 @@
         "referenceName": "土木建筑组",
         "codes": [
           "J-221"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／水利",
@@ -174,7 +274,8 @@
         "referenceName": "水利组",
         "codes": [
           "J-222"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／交通运输",
@@ -182,7 +283,8 @@
         "referenceName": "交通运输组",
         "codes": [
           "J-223"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／标准计量与文体科技",
@@ -190,7 +292,8 @@
         "referenceName": "标准计量与文体科技组",
         "codes": [
           "J-230"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／生态环境",
@@ -198,7 +301,8 @@
         "referenceName": "生态环境组",
         "codes": [
           "J-231"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／气候变化与自然灾害监测",
@@ -206,7 +310,8 @@
         "referenceName": "气候变化与自然灾害监测组",
         "codes": [
           "J-232"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／内科与预防医学",
@@ -214,7 +319,8 @@
         "referenceName": "内科与预防医学组",
         "codes": [
           "J-233"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／药物与生物医学工程",
@@ -222,7 +328,8 @@
         "referenceName": "药物与生物医学工程组",
         "codes": [
           "J-235"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／网络与通信",
@@ -230,7 +337,8 @@
         "referenceName": "网络与通信组",
         "codes": [
           "J-236"
-        ]
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／资源勘探调查",
@@ -238,7 +346,8 @@
         "referenceName": "资源勘探调查组",
         "codes": [
           "J-256"
-        ]
+        ],
+        "referenceYear": 2023
       }
     ]
   }
