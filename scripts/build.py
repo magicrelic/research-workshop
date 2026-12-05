@@ -228,7 +228,7 @@ def build():
     with (CONTENT / "awards.csv").open(encoding="utf-8-sig", newline="") as f:
         awards = list(csv.DictReader(f))
     award_fields = read_json(CONTENT / "award-fields.json")
-    field_lookup = {(award["name"], field["name"]): field
+    field_lookup = {(award["name"], field["referenceName"]): field
                     for award in award_fields for field in award["fields"]}
     for item in awards:
         pair = item["奖种"], item["评审组参考名（2023）"]

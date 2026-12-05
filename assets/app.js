@@ -51,7 +51,7 @@
     let items, columns, placeholder, entries;
     const actions=tab.document?`<button class="quiet" data-document="${esc(tab.document)}">结论</button>`:"";
     if (tab.kind === "awards") {
-      items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],subtitle:`${raw["原始获奖编号"]}　${raw["等级"]}`,year:raw["奖励年度"],group:`${raw["奖种"]}／${raw["评审组参考名（2023）"]}`,domain:raw["评审组参考名（2023）"],domainCodes:raw["最新编号检索归类（分析）"],people:peopleNames(raw["完整主要完成人（顺序）"]),units:[...new Set(roster(raw["完整单位名单"]))],kind:raw["奖种"],raw,search:Object.values(raw).join(" ")}));
+      items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],subtitle:`${raw["原始获奖编号"]}　${raw["等级"]}`,year:raw["奖励年度"],group:raw["领域分类"],domain:raw["领域分类"].split("／")[1],domainCodes:raw["最新编号检索归类（分析）"],people:peopleNames(raw["完整主要完成人（顺序）"]),units:[...new Set(roster(raw["完整单位名单"]))],kind:raw["奖种"],raw,search:Object.values(raw).join(" ")}));
       columns=[column("year","年度",7,true),column("title","正式项目名称",35,false,item=>titleCell(item)),column("group","领域分类",18,true,item=>`<span class="award-parent-name">${esc(item.kind)}</span><span class="subtitle">${esc(item.domain)}（${esc(item.domainCodes)}）</span>`),column("people","完成人",19,true,item=>entityCell(item.people,3,"人")),column("units","单位",21,true,item=>entityCell(item.units,2,"家"))];
       placeholder="搜索项目、人员、单位或技术关键词";
     } else if (tab.kind === "research") {
