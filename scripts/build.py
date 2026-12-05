@@ -280,6 +280,14 @@ def build():
     if len(project_codes) != sum(bool(item.get("code")) for item in project_records):
         raise ValueError("Duplicate project or task code")
     for item in catalogs["programmes"]:
+        for evidence in item["evidence"]:
+            if not all(evidence.get(key) for key in ["source_type", "publisher", "content_type", "access"]):
+                raise ValueError(f"Missing programme source classification: {item['id']}")
+        if item.get("record_kind") == "guides" and item.get("category") == "指南发布通知":
+            if item.get("guide_access") not in {"公开附件", "需登录国科管系统查看"}:
+                raise ValueError(f"Missing guideline access: {item['id']}")
+            if item["guide_access"] == "需登录国科管系统查看" and not item.get("guide_attachments"):
+                raise ValueError(f"Missing restricted guideline annex names: {item['id']}")
         if item.get("record_kind") == "guides":
             if item.get("category") not in {"指南方向", "指南发布通知"} or item.get("members"):
                 raise ValueError(f"Invalid official guideline record: {item['id']}")

@@ -456,6 +456,21 @@
     const url=page&&/\.pdf(?:[?#]|$)/i.test(entry.url)?`${entry.url.split("#")[0]}#page=${page}`:entry.url;
     return `<li>${original(url,entry.title)}${entry.published?` · ${esc(entry.published)}`:""}${entry.locator?` · ${esc(entry.locator)}`:""}</li>`;
   }).join("")}</ul></section>`:"";
+  function programmeSources(raw) {
+    const headings=raw.record_kind==="guides"?["通知正文","指南附件","配套附件","组织推荐通知"]:["公布通知","项目名单附件","项目登记"];
+    let body=headings.map(heading=>{
+      const entries=raw.evidence.filter(entry=>entry.content_type===heading);
+      if(!entries.length)return "";
+      return `<section class="detail-section"><h3>${esc(heading)}</h3><ul>${entries.map(entry=>{
+        const url=entry.page&&/\.pdf(?:[?#]|$)/i.test(entry.url)?`${entry.url.split("#")[0]}#page=${entry.page}`:entry.url;
+        const format=/\.pdf(?:[?#]|$)/i.test(entry.url)?"PDF":/\.xls(?:[?#]|$)/i.test(entry.url)?"Excel":"";
+        const metadata=[entry.source_type,entry.publisher,format,entry.access!=="公开"?entry.access:"",entry.published,entry.locator].filter(Boolean);
+        return `<li>${original(url,entry.title)}<p>${metadata.map(esc).join(" · ")}</p></li>`;
+      }).join("")}</ul></section>`;
+    }).join("");
+    if(raw.guide_attachments?.length)body+=`<section class="detail-section"><h3>指南附件</h3><ul>${raw.guide_attachments.map(entry=>`<li>${entry.number?`附件${esc(entry.number)}：`:""}${esc(entry.title)}</li>`).join("")}</ul><p>${original("https://service.most.gov.cn/","国科管系统（需登录）")}</p></section>`;
+    return body;
+  }
   function cardContent(ref) {
     if(ref.type==="document") {
       const doc=D.documents[ref.id];return {title:doc.title,group:"专题文章",body:`<article class="prose">${withoutTitle(doc.html)}</article>`};
@@ -487,10 +502,10 @@
       if(raw.members?.length)body+=`<section class="detail-section"><h3>配套部署</h3><ul class="related-list">${raw.members.map(member=>`<li><button data-related-view="${view.id}" data-related-id="${esc(member.id)}">${esc(member.title)}</button><span>${esc(member.summary)}</span></li>`).join("")}</ul></section>`;
       body+=sourceSection(raw.evidence,raw.page);
     } else if(view.kind==="catalog"&&view.dataset==="programmes"&&raw.record_kind==="guides") {
-      const fields=[["部门",raw.department],["发布日期",raw.date],["计划类别",raw.programme],["专项",raw.specialty],["文件类型",raw.category],["指南条目",raw.guide_code]];
+      const fields=[["部门",raw.department],["发布日期",raw.date],["计划类别",raw.programme],["专项",raw.specialty],["文件类型",raw.category],["指南条目",raw.guide_code],["通知名称",raw.notice_title],["附件获取",raw.guide_attachments?.length?raw.guide_access:""]];
       body=`<dl class="policy-meta">${fields.filter(([,value])=>value).map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>`;
       if(raw.original_text)body+=`<section class="detail-section"><h3>指南原文</h3><p>${esc(raw.original_text).replace(/\n\s*\n/g,"</p><p>")}</p></section>`;
-      body+=sourceSection(raw.evidence,raw.page);
+      body+=programmeSources(raw);
     } else if(view.kind==="catalog"&&view.dataset==="programmes") {
       const fields=[["部门",raw.department],["年份",raw.year],["计划类别",raw.programme],["专项",raw.specialty],["任务层级",raw.category],["状态",raw.status],["项目／课题编号",raw.code],["专业管理机构",raw.managing_agency],["负责人",raw.lead],["实施周期",raw.period],["中央财政经费",raw.amount]];
       body=`<dl class="policy-meta">${fields.filter(([,value])=>value).map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>`;
@@ -501,7 +516,7 @@
       }
       const children=view.items.filter(record=>raw.code&&record.parent_code===raw.code);
       if(children.length)body+=`<section class="detail-section"><h3>下设课题</h3><ol>${children.map(record=>`<li><button class="quiet" data-related-view="${esc(view.id)}" data-related-id="${esc(record.id)}">${esc(record.title)}</button>${record.code?`<p>${esc(record.code)}</p>`:""}</li>`).join("")}</ol></section>`;
-      body+=sourceSection(raw.evidence,raw.page);
+      body+=programmeSources(raw);
     } else if(view.kind==="catalog"&&view.dataset==="engineering") {
       const fields=[["发布主体",raw.issuers.join("、")],["年度",raw.year],["发布日期",raw.date],["工程体系",raw.programme],["类型",raw.category],["批次",raw.batch],["状态",raw.status],["地区",raw.regions.join("、")],["实施周期",raw.period],["申报时间",raw.application_deadline]];
       body=`<dl class="policy-meta">${fields.filter(([,value])=>value).map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>`;
