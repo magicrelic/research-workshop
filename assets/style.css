@@ -28,7 +28,6 @@ h1,h2,h3,p { margin:0; }
 .brand-mark i { display:block; width:6px; height:15px; background:var(--blue); border-radius:2px; }
 .brand-mark i:nth-child(2) { height:24px; }
 .brand-mark i:nth-child(3) { height:19px; background:var(--teal); }
-.header-date { color:var(--muted); font-size:.8125rem; }
 .tabs { display:flex; gap:28px; overflow:auto; scrollbar-width:thin; }
 .tab { display:flex; align-items:center; gap:8px; padding:11px 0 10px; border-bottom:2px solid transparent; text-decoration:none; color:var(--muted); white-space:nowrap; font-size:.9375rem; }
 .tab[aria-current=page] { color:var(--blue); border-color:var(--blue); font-weight:650; }
@@ -74,7 +73,6 @@ main:focus { outline:none; }
 .facet-heading h2 { font-size:1rem; font-weight:600; }
 #facet-close { width:32px; height:32px; padding:0; font-size:24px; }
 #facet-search { flex:none; width:100%; padding:7px 10px; border:1px solid var(--line); border-radius:4px; font-size:.9375rem; }
-.facet-help { flex:none; padding:9px 0 6px; color:var(--muted); font-size:.8125rem; }
 .facet-options { min-height:0; overflow:auto; overscroll-behavior:contain; padding-right:4px; }
 .facet-option { display:flex; align-items:start; gap:9px; padding:7px 4px; cursor:pointer; font-size:.875rem; }
 .facet-option:hover { background:var(--wash); }
@@ -84,7 +82,6 @@ main:focus { outline:none; }
 .facet-empty { padding:18px 4px; color:var(--muted); font-size:.875rem; }
 .facet-footer { display:flex; justify-content:space-between; align-items:center; flex:none; gap:8px; padding-top:9px; margin-top:8px; border-top:1px solid var(--line); }
 .facet-footer .quiet { padding:5px 4px; }
-#facet-status { font-size:.8125rem; color:var(--muted); }
 .item-title { border:0; padding:0; background:transparent; font-size:1rem; font-weight:600; line-height:1.75; text-align:left; color:var(--ink); overflow-wrap:anywhere; }
 .item-title:hover { color:var(--blue); text-decoration:underline; text-underline-offset:4px; }
 .paper-title { font-family:var(--serif); font-size:1.0625rem; font-weight:500; line-height:1.55; }
@@ -98,8 +95,6 @@ main:focus { outline:none; }
 .empty-state { text-align:center; padding:48px 20px!important; color:var(--muted); }
 .empty-state strong { color:var(--ink); font-weight:600; }
 .empty-state p { margin-top:8px; }
-.list-note { flex:none; padding:9px 0 10px; font-size:.8125rem; line-height:1.65; color:var(--muted); }
-.site-footer { flex:none; display:flex; justify-content:space-between; gap:16px; padding:8px 32px 10px; background:var(--wash); color:var(--muted); font-size:.75rem; }
 .detail { width:min(960px,calc(100vw - 32px)); max-width:none; max-height:min(780px,calc(100dvh - 32px)); padding:0; margin:auto; overflow:hidden; color:var(--ink); background:var(--paper); border:1px solid #b6cbd9; border-radius:12px; box-shadow:0 14px 54px #18364a29,0 2px 7px #18364a12; }
 .detail[open] { display:flex; flex-direction:column; }
 .detail::backdrop { background:#15344650; }
@@ -151,14 +146,12 @@ main:focus { outline:none; }
   .toolbar { gap:12px; flex-wrap:wrap; }
   .search-box { flex:1; width:auto; min-width:280px; }
   .toolbar-actions { margin-left:0; }
-  .site-footer { padding-inline:22px; }
 }
 @media(max-width:640px) {
   .site-header,main { padding-inline:12px; }
   .header-inner { padding:13px 0 7px; gap:12px; }
   .brand { gap:8px; font-size:.9375rem; }
   .brand-mark { transform:scale(.8); width:23px; transform-origin:left center; }
-  .header-date { font-size:.75rem; max-width:88px; text-align:right; line-height:1.6; }
   .tabs { gap:21px; }
   .tab { padding:9px 0; font-size:.875rem; gap:6px; }
   .toolbar { padding:12px 0; gap:8px 12px; }
@@ -172,8 +165,6 @@ main:focus { outline:none; }
   .catalog-table { min-width:1000px; }
   .article-table { min-width:0; }
   .catalog-table td { padding:16px 12px; }
-  .list-note { font-size:.75rem; padding-block:7px; }
-  .site-footer { display:none; }
   .detail { width:100%; max-height:88dvh; margin:auto 0 0; border-radius:14px 14px 0 0; border-bottom:0; padding-bottom:env(safe-area-inset-bottom); }
   .detail-top { padding:10px 14px 6px 22px; font-size:.8125rem; }
   #close-detail { width:40px; height:40px; }
@@ -189,7 +180,7 @@ main:focus { outline:none; }
 }
 @media print {
   html,body { height:auto; overflow:visible; display:block; }
-  .site-header,.toolbar,.site-footer,.list-note,.detail-top,.detail-bottom,.facet-panel { display:none; }
+  .site-header,.toolbar,.detail-top,.detail-bottom,.facet-panel { display:none; }
   main { display:block; padding:0; }
   .table-scroll { overflow:visible; }
   .catalog-table { min-width:0; font-size:10px; }

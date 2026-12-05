@@ -7,7 +7,6 @@
   const plain = html => {const node=document.createElement("div");node.innerHTML=html;return node.textContent;};
   const original = (url, label="原文") => /^https?:\/\//.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : "";
   const withoutTitle = html => html.replace(/^<h1>.*?<\/h1>\s*/s, "");
-  const noteCount = D.papers.filter(p => p.note).length;
   const sources = new Map([...D.papers, ...D.industry].map(item => [item.id, item]));
   const titleCell = (item, extra="") => `<button class="item-title ${extra}" data-open="${esc(item.id)}" aria-haspopup="dialog" aria-expanded="false">${esc(item.title)}</button>${item.subtitle?`<span class="subtitle">${esc(item.subtitle)}</span>`:""}`;
   const column = (key, label, width, filter=false, render=null) => ({key,label,width,filter,render});
@@ -33,28 +32,24 @@
 
   const allTabs=D.config.tabs.flatMap(tab=>[tab,...(tab.children||[]).map(child=>({...child,parent:tab.id}))]);
   for (const tab of allTabs) {
-    let items, columns, hint, placeholder, entries, actions="";
+    let items, columns, placeholder, entries, actions="";
     if (tab.kind === "awards") {
       items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],subtitle:`${raw["项目编号"]}　${raw["等级"]}`,year:raw["奖励年度"],group:raw["主题组（分析）"],people:peopleNames(raw["完整主要完成人（顺序）"]),units:[...new Set(roster(raw["完整单位名单"]))],kind:raw["奖种"],raw,search:Object.values(raw).join(" ")}));
       columns=[column("year","年度",7,true),column("title","正式项目名称",29,false,item=>titleCell(item)),column("group","主题组",15,true),column("people","完成人",18,true,item=>entityCell(item.people,3,"人")),column("units","单位",19,true,item=>entityCell(item.units,2,"家")),column("kind","奖种",12,true)];
-      hint="完成人按公示姓名统计，同名未作身份消歧。单位涵盖全部完成或署名单位，署名顺序不代表授奖排名；主题组为分析分类。";
       placeholder="搜索项目、人员、单位或技术关键词";
       actions='<a class="quiet action-link" href="downloads/awards.xlsx" download>完整 Excel</a><button class="quiet" id="export-results">筛选 CSV</button>';
     } else if (tab.kind === "research") {
       items=D.research.map(raw=>({...raw,group:raw.type,search:JSON.stringify(raw)}));
       columns=[column("group","类型",11,true),column("title","研究主题",24,false,item=>titleCell(item)),column("summary","能力变化 / 可能贡献",25),column("question","研究问题 / 首要验证",27),column("evidence","证据入口",13,false,item=>sourceButtons(item.sources)||`<span class="muted">${esc(item.evidence)}</span>`)];
-      hint="9 条研究主线与 8 个待验证的研究问题；相关论文和产业资料可在卡片内继续展开。";
       placeholder="搜索研究主线、能力变化、研究问题或资料编号";
       actions='<button class="quiet" data-document="research">完整研究综述</button>';
     } else if (tab.kind === "papers") {
       items=D.papers.map(raw=>({id:raw.id,title:raw.title,subtitle:raw.note?D.documents[raw.note].title:"",group:raw.topic,publication:raw.venue,year:String(raw.year),scope:raw.note?"关键章节精读":"摘要与正文片段",raw,search:Object.values(raw).join(" ")+" "+(raw.note?plain(D.documents[raw.note].html):"")}));
       columns=[column("group","研究主题",14,true),column("title","论文题名",38,false,item=>titleCell(item,"paper-title")),column("publication","期刊 / 类型",18,true,item=>`${esc(item.publication)}<span class="subtitle">${esc(item.raw.type)}</span>`),column("year","年份",8,true),column("scope","阅读范围",22,true,item=>`${esc(item.scope)}<span class="subtitle">${esc(item.raw.reading)}</span>`)];
-      hint=`${D.papers.length} 项学术资料，其中 ${noteCount} 项有关键章节精读，另 ${D.papers.length-noteCount} 项为摘要或正文片段。`;
       placeholder="搜索论文、主题、期刊、编号或精读正文";
     } else if (tab.kind === "industry") {
       items=D.industry.map(raw=>({id:raw.id,title:raw.title,group:raw.category,summary:raw.summary,scope:raw.evidence_type,date:raw.date,raw,search:Object.values(raw).join(" ")+" "+plain(raw.html)}));
       columns=[column("group","领域",15,true),column("title","企业 / 技术与案例",23,false,item=>titleCell(item)),column("summary","技术与应用观察",32,false,item=>`<span class="summary-text">${esc(item.summary)}</span>`),column("scope","证据类型",18,true),column("date","资料日期",12)];
-      hint="分别使用企业技术发布、概念验证、供应商披露与运营统计，不直接合并为性能或经营排名。";
       placeholder="搜索企业、模型、应用、证据类型或观察正文";
       actions='<button class="quiet" data-document="industry">完整产业比较</button>';
     } else if (tab.kind === "catalog") {
@@ -62,22 +57,24 @@
       items=D.catalogs[tab.dataset].map(raw=>entries.get(raw.id));
       if(tab.dataset==="policies") {
         columns=[column("tier","发布层级",12,true),column("topics","国家 / 中央 / 部门",19,true,item=>esc(item.department)),column("title","政策与部署",40,false,item=>titleCell(item)),column("coverage","配套任务",17),column("date","发布日期",12)];
+        placeholder="搜索政策、发布部门、年份或部署内容";
       } else if(tab.dataset==="programmes") {
         columns=[column("topics","部门 / 关联领域",13,true,item=>esc(item.department)),column("types","包含任务类型",12,true,item=>esc(item.category)),column("title","专项与任务",29,false,item=>titleCell(item)),column("coverage","关联指南与项目课题",23),column("years","年度",9,true,item=>esc(item.years.join("、"))),column("status","状态",14,true)];
+        placeholder="搜索专项、课题、单位、负责人、编号或任务内容";
       } else {
         columns=[column("department","领域 / 部门",13,true),column("category","载体类型",13,true),column("title","科研载体名称",29,false,item=>titleCell(item)),column("unit","依托 / 建设单位",21,false,item=>`<span class="summary-text">${esc(item.unit)}</span>`),column("year","年度",8,true),column("status","建设状态",16,true)];
+        placeholder="搜索载体、单位、类型、地区或建设内容";
       }
-      hint=tab.scope;placeholder="搜索名称、专项、课题、单位、负责人、编号或任务内容";
       actions=`<button class="quiet" data-document="${esc(tab.document)}">${esc(tab.overviewButton)}</button>`;
       if(tab.download)actions+=`<a class="quiet action-link" href="downloads/strategy/${esc(tab.download)}" download>完整 CSV</a>`;
     } else {
       const doc=D.documents[tab.document],parts=doc.sections.length?doc.sections:[{title:doc.title,html:withoutTitle(doc.html)}];
       items=parts.map((part,i)=>({id:`section-${i+1}`,title:part.title,group:doc.title,summary:plain(part.html),raw:part,search:plain(part.html)+" "+part.title}));
       columns=[column("title","专题",30,false,item=>titleCell(item)),column("summary","内容",70,false,item=>`<span class="summary-text">${esc(item.summary)}</span>`)];
-      hint=doc.title;placeholder="搜索专题标题与正文";actions=`<button class="quiet" data-document="${esc(tab.document)}">完整文章</button>`;
+      placeholder="搜索专题标题与正文";actions=`<button class="quiet" data-document="${esc(tab.document)}">完整文章</button>`;
     }
     for(const item of items)item.search=(item.title+" "+item.search).normalize("NFKC").toLocaleLowerCase();
-    views.set(tab.id,{...tab,items,entries,columns,hint,placeholder,actions});states.set(tab.id,{query:"",filters:{},scroll:0});
+    views.set(tab.id,{...tab,items,entries,columns,placeholder,actions});states.set(tab.id,{query:"",filters:{},scroll:0});
   }
 
   function sourceButtons(ids) {
@@ -114,7 +111,6 @@
     const options=[...new Set(currentView.items.flatMap(item=>valuesOf(item,key)))].filter(value=>(counts.has(value)||selected.includes(value))&&value.normalize("NFKC").toLocaleLowerCase().includes(query));
     options.sort(key==="year"?(a,b)=>Number(b)-Number(a):(a,b)=>(counts.get(b)||0)-(counts.get(a)||0)||a.localeCompare(b,"zh-CN"));
     $("#facet-options").innerHTML=options.length?options.map(value=>`<label class="facet-option"><input type="checkbox" value="${esc(value)}"${selected.includes(value)?" checked":""}><span class="facet-option-label">${esc(value)}</span><span class="facet-option-count" aria-label="${counts.get(value)||0} 条记录">${counts.get(value)||0}</span></label>`).join(""):'<p class="facet-empty">没有匹配的选项</p>';
-    $("#facet-status").textContent=`${options.length} 个选项，已选 ${selected.length} 项`;
     positionFacet();
   }
   function openFacet(trigger) {
@@ -122,7 +118,6 @@
     closeFacet();activeFacet={key:trigger.dataset.facet,trigger};trigger.setAttribute("aria-expanded","true");
     const col=currentView.columns.find(col=>col.key===activeFacet.key);
     $("#facet-title").textContent=`筛选${col.label}`;$("#facet-search").value="";$("#facet-search").placeholder=`搜索${col.label}`;
-    $(".facet-help").textContent=currentView.dataset==="programmes"?"右侧为匹配的专项或任务组数，包含其下设任务；同列多选满足任一项。":`右侧为${currentView.kind==="awards"?"项目":"条目"}数；同列多选满足任一项。`;
     facetPanel.hidden=false;renderFacetOptions();$("#facet-search").focus({preventScroll:true});
   }
   $("#facet-search").addEventListener("input",renderFacetOptions);
@@ -131,7 +126,6 @@
     const state=states.get(currentView.id),key=activeFacet.key,selected=new Set(state.filters[key]||[]);
     if(checkbox.checked)selected.add(checkbox.value);else selected.delete(checkbox.value);
     state.filters[key]=[...selected];updateRows(false);
-    $("#facet-status").textContent=`${$("#facet-options").querySelectorAll("input").length} 个选项，已选 ${selected.size} 项`;
   });
   $("#facet-clear").addEventListener("click",()=>{states.get(currentView.id).filters[activeFacet.key]=[];updateRows();});
   $("#facet-close").addEventListener("click",()=>closeFacet(true));
@@ -150,7 +144,7 @@
   function renderList(view) {
     closeFacet();
     const state=states.get(view.id);
-    main.innerHTML=`<h1 class="sr-only">${esc(view.label)}</h1><div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p><div class="toolbar-actions"><button class="quiet" id="reset-filters">重置筛选</button>${view.actions}</div></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(view,col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div><p class="list-note">${esc(view.hint)}</p>`;
+    main.innerHTML=`<h1 class="sr-only">${esc(view.label)}</h1><div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p><div class="toolbar-actions"><button class="quiet" id="reset-filters">重置筛选</button>${view.actions}</div></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(view,col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div>`;
     const summary=document.createElement("div");summary.id="filter-summary";summary.className="filter-summary";summary.hidden=true;
     summary.innerHTML='<div id="active-filters" role="group" aria-label="已选筛选条件"></div><button id="clear-filters" class="quiet" type="button">清除筛选</button>';
     $("#list-scroll").before(summary);
@@ -298,6 +292,6 @@
     document.title=`${currentView.label} | ${D.config.title}`;renderList(currentView);
     if(docId)openDocument(docId);else if(params.has("item")&&(currentView.entries?.has(params.get("item"))||currentView.items.some(item=>item.id===params.get("item"))))openCard({type:"item",view:currentView.id,id:params.get("item")});
   }
-  $("#site-title").textContent=D.config.title;$("#cutoff").textContent=`资料截至 ${D.config.cutoff.replaceAll("-", ".")}`;
+  $("#site-title").textContent=D.config.title;
   $(".skip-link").addEventListener("click",event=>{event.preventDefault();$("#search").focus();});window.addEventListener("hashchange",render);render();
 })();
