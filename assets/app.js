@@ -15,15 +15,15 @@
     if(chunks.has(name))return chunks.get(name);
     const promise=new Promise((resolve,reject)=>{
       const script=document.createElement("script");let settled=false;
-      const finish=error=>{
+      const finish=async error=>{
         if(settled)return;settled=true;
         clearTimeout(timeout);script.onload=script.onerror=null;script.remove();
-        if(error){chunks.delete(name);reject(error);return;}
+        if(error){chunks.delete(name);if(await window.RESEARCH_REFRESH())return;reject(error);return;}
         const payload=window.RESEARCH_CHUNKS[name];delete window.RESEARCH_CHUNKS[name];
         if(payload===undefined){chunks.delete(name);reject(Error("Missing resource: "+name));}else resolve(payload);
       };
       const timeout=setTimeout(()=>finish(Error("Resource timed out: "+name)),30000);
-      script.src=`${D.dataPath}/${name}.js?v=${D.resources[name]}`;
+      script.src=`${D.dataPath}/${name}.${D.resources[name]}.js`;
       script.onload=()=>finish();script.onerror=()=>finish(Error("Unable to load: "+name));
       document.head.append(script);
     });

@@ -460,16 +460,32 @@ def build():
         shutil.rmtree(out)
     (out / "assets").mkdir(parents=True)
     asset_names = ["app.js", "style.css", "brand.svg"]
+    asset_versions = {}
     for name in asset_names:
-        shutil.copyfile(ROOT / "assets" / name, out / "assets" / name)
+        content = (ROOT / "assets" / name).read_bytes()
+        version = hashlib.sha256(content).hexdigest()[:12]
+        stem, extension = name.rsplit(".", 1)
+        asset_versions[name] = f"{stem}.{version}.{extension}"
+        (out / "assets" / asset_versions[name]).write_bytes(content)
     bootstrap = build_site_data(out, config, awards, award_fields, application_regions,
                                 research, papers, source_sets, documents, catalogs, plain)
     index = (ROOT / "index.html").read_text(encoding="utf-8")
+    revision = hashlib.sha256((compact(bootstrap) + compact(asset_versions) + index).encode()).hexdigest()[:12]
+    bootstrap["revision"] = revision
+    write_json(out / "assets/version.json", {"revision": revision})
+    # Old open pages request mutable v2 paths. Migrate those requests to the current page,
+    # rather than supplying a different schema to their already-loaded scripts.
+    redirect = "(()=>{const u=new URL(location.href);u.searchParams.set('v'," + compact(revision) + ");location.replace(u.href);})();\n"
+    (out / "assets/app.js").write_text(redirect, encoding="utf-8")
+    legacy_resources = set(bootstrap["resources"]) | {f"detail-engineering-{bucket}" for bucket in range(64)}
+    for name in sorted(legacy_resources):
+        (out / bootstrap["dataPath"] / (name + ".js")).write_text(redirect, encoding="utf-8")
+    for name in ["style.css", "brand.svg"]:
+        shutil.copyfile(ROOT / "assets" / name, out / "assets" / name)
     # Inline metadata only; preload the current route's list without requesting other tabs.
     index = index.replace("/* SITE_BOOTSTRAP */", "window.RESEARCH_DATA=" + compact(bootstrap).replace("<", "\\u003c") + ";")
-    for asset in asset_names:
-        version = hashlib.sha256((out / "assets" / asset).read_bytes()).hexdigest()[:12]
-        index = index.replace(f"assets/{asset}", f"assets/{asset}?v={version}")
+    for asset, filename in asset_versions.items():
+        index = index.replace(f"assets/{asset}", f"assets/{filename}")
     (out / "index.html").write_text(index, encoding="utf-8")
     (out / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
     print(json.dumps({"awards": len(awards), "papers": len(papers), "notes": sum(bool(p["note"]) for p in papers), "sources": {name: len(items) for name, items in source_sets.items()}, "domains": dict(Counter(r["领域分类"] for r in awards)), "output": str(out)}, ensure_ascii=False))
