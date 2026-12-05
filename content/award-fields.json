@@ -197,6 +197,51 @@
     "prefix": "J",
     "fields": [
       {
+        "id": "国家科学技术进步奖／种业",
+        "name": "种业",
+        "referenceName": "种业组",
+        "codes": [
+          "J-201"
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家科学技术进步奖／林草",
+        "name": "林草",
+        "referenceName": "林草组",
+        "codes": [
+          "J-202"
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家科学技术进步奖／健康养殖",
+        "name": "健康养殖",
+        "referenceName": "健康养殖组",
+        "codes": [
+          "J-203"
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家科学技术进步奖／科普",
+        "name": "科普",
+        "referenceName": "科普组",
+        "codes": [
+          "J-204"
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家科学技术进步奖／高技能人才技术创新",
+        "name": "高技能人才技术创新",
+        "referenceName": "高技能人才技术创新组",
+        "codes": [
+          "J-205"
+        ],
+        "referenceYear": 2023
+      },
+      {
         "id": "国家科学技术进步奖／企业技术创新工程",
         "name": "企业技术创新工程",
         "referenceName": "企业技术创新工程评审组",
@@ -204,6 +249,24 @@
           "J-206"
         ],
         "referenceYear": 2011
+      },
+      {
+        "id": "国家科学技术进步奖／创新团队",
+        "name": "创新团队",
+        "referenceName": "创新团队评审组",
+        "codes": [
+          "J-207"
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家科学技术进步奖／化工",
+        "name": "化工",
+        "referenceName": "化工组",
+        "codes": [
+          "J-213"
+        ],
+        "referenceYear": 2023
       },
       {
         "id": "国家科学技术进步奖／非金属材料",
@@ -323,6 +386,15 @@
         "referenceYear": 2023
       },
       {
+        "id": "国家科学技术进步奖／中医中药",
+        "name": "中医中药",
+        "referenceName": "中医中药组",
+        "codes": [
+          "J-234"
+        ],
+        "referenceYear": 2023
+      },
+      {
         "id": "国家科学技术进步奖／药物与生物医学工程",
         "name": "药物与生物医学工程",
         "referenceName": "药物与生物医学工程组",
@@ -341,11 +413,47 @@
         "referenceYear": 2023
       },
       {
+        "id": "国家科学技术进步奖／农艺与农业工程",
+        "name": "农艺与农业工程",
+        "referenceName": "农艺与农业工程组",
+        "codes": [
+          "J-251"
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家科学技术进步奖／外科与耳鼻咽喉颌",
+        "name": "外科与耳鼻咽喉颌",
+        "referenceName": "外科与耳鼻咽喉颌组",
+        "codes": [
+          "J-253"
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家科学技术进步奖／矿产与油气工程",
+        "name": "矿产与油气工程",
+        "referenceName": "矿产与油气工程组",
+        "codes": [
+          "J-255"
+        ],
+        "referenceYear": 2023
+      },
+      {
         "id": "国家科学技术进步奖／资源勘探调查",
         "name": "资源勘探调查",
         "referenceName": "资源勘探调查组",
         "codes": [
           "J-256"
+        ],
+        "referenceYear": 2023
+      },
+      {
+        "id": "国家科学技术进步奖／轻工纺织",
+        "name": "轻工纺织",
+        "referenceName": "轻工纺织组",
+        "codes": [
+          "J-257"
         ],
         "referenceYear": 2023
       }
