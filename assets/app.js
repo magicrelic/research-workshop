@@ -383,23 +383,26 @@
   }
 
   const section=(title,text)=>text?`<section class="detail-section"><h3>${esc(title)}</h3><p>${esc(text)}</p></section>`:"";
+  const sourceSection = (entries,page,heading="原文依据") => entries.length?`<section class="detail-section"><h3>${esc(heading)}</h3><ul>${entries.map(entry=>{
+    const url=page&&/\.pdf(?:[?#]|$)/i.test(entry.url)?`${entry.url.split("#")[0]}#page=${page}`:entry.url;
+    return `<li>${original(url,entry.title)}${entry.published?` · ${esc(entry.published)}`:""}${entry.locator?` · ${esc(entry.locator)}`:""}</li>`;
+  }).join("")}</ul></section>`:"";
   function cardContent(ref) {
     if(ref.type==="document") {
-      const doc=D.documents[ref.id];return {title:doc.title,group:"专题文章",body:`<article class="prose">${withoutTitle(doc.html)}</article>`,links:""};
+      const doc=D.documents[ref.id];return {title:doc.title,group:"专题文章",body:`<article class="prose">${withoutTitle(doc.html)}</article>`};
     }
     if(ref.type==="directory") {
-      const view=views.get(ref.view);return {title:view.label,group:"关联资料",body:`<ul class="related-list">${view.items.map(item=>`<li><button data-related-view="${view.id}" data-related-id="${esc(item.id)}">${esc(item.title)}</button><span>${esc(item.group)}</span></li>`).join("")}</ul>`,links:""};
+      const view=views.get(ref.view);return {title:view.label,group:"关联资料",body:`<ul class="related-list">${view.items.map(item=>`<li><button data-related-view="${view.id}" data-related-id="${esc(item.id)}">${esc(item.title)}</button><span>${esc(item.group)}</span></li>`).join("")}</ul>`};
     }
     const view=views.get(ref.view),item=view.kind==="catalog"?view.entries.get(ref.id):view.items.find(i=>i.id===ref.id),raw=item.raw;
-    let title=item.title,body,links="";
+    let title=item.title,body;
     if(view.kind==="awards") {
       const urls=text=>[...new Set(text.match(/https?:\/\/[^\s；;]+/g)||[])];
       body=`<p class="publication">${esc(item.year)} 年度　${esc(item.kind)}　${esc(raw["等级"])}　${esc(raw["原始获奖编号"])}</p>`+section("技术创新点",raw["技术创新点（来源归纳）"])+section("应用及科学影响（公开披露）",raw["应用及科学影响（公开披露）"])+`<div class="detail-grid">${section("主要完成人（正式顺序）",raw["完整主要完成人（顺序）"])}${section(raw["单位口径"],raw["完整单位名单"])}</div>`+section("领域编号",item.domainCodes)+section("资料发布主体与日期",[raw["技术应用资料发布主体"],raw["技术应用资料日期"],raw["技术应用资料类型"]].filter(Boolean).join("；"))+section("历史名称说明",raw["历史名称说明"]);
-      links=urls(raw["正式目录"]).map(url=>original(url,"正式授奖目录")).join("")+urls(raw["技术应用来源"]).map((url,i)=>original(url,`技术应用来源 ${i+1}`)).join("");
+      body+=sourceSection([...urls(raw["正式目录"]).map(url=>({url,title:"正式授奖目录"})),...urls(raw["技术应用来源"]).map((url,i)=>({url,title:`技术应用来源 ${i+1}`}))]);
     } else if(view.kind==="papers") {
       const doc=raw.note?D.documents[raw.note]:null;title=doc?.title||item.title;
-      body=(doc?`<p class="english-title">${esc(item.title)}</p>`:"")+`<p class="publication">${esc(raw.id)}　${esc(raw.venue)}，${esc(raw.year)}　${esc(raw.type)}</p>`+(doc?`<article class="prose">${withoutTitle(doc.html)}</article>`:section("研究主题",raw.topic));
-      links=original(raw.url,"论文原文");
+      body=doc?`<p class="english-title">${esc(item.title)}</p><article class="prose">${withoutTitle(doc.html)}</article>`:`<p class="publication">${esc(raw.id)}　${esc(raw.venue)}，${esc(raw.year)}　${esc(raw.type)}　${original(raw.url,"论文原文")}</p>`;
     } else if(view.kind==="research") {
       body=(item.status?section("阶段",item.status):"")+item.html;
       const relations=D.research.edges.filter(edge=>edge.from===item.id||edge.to===item.id);
@@ -407,39 +410,32 @@
       const citations=[...new Set([...item.sources,...relations.flatMap(edge=>edge.sources)])];
       body+=`<section class="detail-section"><h3>原始来源</h3><ul class="related-list">${citations.map(id=>{const s=sources.get(id);return `<li><button data-source="${id}">${esc(s.title)}</button><span>${esc(s.venue||s.evidence_type)} · ${esc(s.year||s.date)} · ${original(s.url,"原文")}</span></li>`;}).join("")}</ul></section>`;
     } else if(view.kind==="sources") {
-      body=view.dataset==="applications"?`<article class="prose industry-article">${raw.html}</article>`:`<p class="publication">${esc(raw.date)}　${esc(raw.evidence_type)}</p><article class="prose">${raw.html}</article>`;links=original(raw.url,"官方原文");
+      body=view.dataset==="applications"?`<article class="prose industry-article">${raw.html}</article>`:`<p class="publication">${esc(raw.date)}　${esc(raw.evidence_type)}</p><article class="prose">${raw.html}</article>`;
     } else if(view.kind==="catalog"&&view.dataset==="policies") {
       const fields=[["发布主体",raw.issuers.join("、")],["发布日期",raw.date],["文件类型",raw.category],["文号",raw.code]];
       body=`<dl class="policy-meta">${fields.map(([label,value])=>`<div><dt>${label}</dt><dd>${esc(value||"—")}</dd></div>`).join("")}</dl>`+section("政策要求",raw.summary||"—");
       if(raw.parentId&&view.entries.has(raw.parentId))body+=`<section class="detail-section"><h3>所属政策</h3><button class="quiet" data-related-view="${view.id}" data-related-id="${esc(raw.parentId)}">${esc(view.entries.get(raw.parentId).title)}</button></section>`;
       if(raw.members?.length)body+=`<section class="detail-section"><h3>配套部署</h3><ul class="related-list">${raw.members.map(member=>`<li><button data-related-view="${view.id}" data-related-id="${esc(member.id)}">${esc(member.title)}</button><span>${esc(member.summary)}</span></li>`).join("")}</ul></section>`;
-      body+=`<section class="detail-section"><h3>原文依据</h3><ul>${raw.evidence.map(e=>`<li>${original(e.url,e.title)}${e.published?` · ${esc(e.published)}`:""}${e.locator?` · ${esc(e.locator)}`:""}</li>`).join("")}</ul></section>`;
+      body+=sourceSection(raw.evidence,raw.page);
     } else if(view.kind==="catalog"&&view.dataset==="carriers") {
-      const fields=[["部门",raw.department],["年份",raw.year],["载体类型与批次",carrierBatch(raw)],["重点布局方向",raw.title]];
+      const fields=[["部门",raw.department],["年份",raw.year],["载体类型与批次",carrierBatch(raw)]];
       body=`<dl class="policy-meta carrier-meta">${fields.map(([label,value])=>`<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`).join("")}<div><dt>依托单位</dt><dd>${carrierUnits(raw,true)}</dd></div></dl>`;
-      body+=`<section class="detail-section"><h3>原文依据</h3><ul>${raw.evidence.map(e=>`<li>${original(e.url,e.title)}${e.published?` · ${esc(e.published)}`:""}${e.locator?` · ${esc(e.locator)}`:""}</li>`).join("")}</ul></section>`;
-      links="";
+      body+=sourceSection(raw.evidence,raw.page);
     } else if(view.kind==="catalog") {
-      body=`<p class="publication">${esc(raw.department)}　${esc(raw.category)}　${esc(raw.year)}　${esc(raw.status)}</p>`+section("发文主体",raw.issuer)+section("批准或认定部门",raw.approval_department)+section("主管或省级管理单位",raw.supervising_unit)+section("所属专项",raw.programme)+section("任务与研究内容",raw.summary)+section("指南指标（摘录）",raw.indicators)+section("组织或承担单位",raw.unit)+section("共建单位",raw.co_build_units)+section("专业管理机构",raw.managing_agency)+section("负责人或公开汇报人",raw.lead)+section("专家委员会主任",raw.expert_chair)+section("公开编号",raw.code)+section("执行期或申报窗口",raw.period)+section("经费",raw.amount)+section("上下级任务关系",raw.parent)+section("申报与实施条件",raw.conditions)+`<section class="detail-section"><h3>来源与定位</h3><ul>${raw.evidence.map(e=>`<li>${original(e.url,e.title)}${e.published?` · ${esc(e.published)}`:""}${e.locator?` · ${esc(e.locator)}`:""}</li>`).join("")}</ul></section>`;
+      body=`<p class="publication">${esc(raw.department)}　${esc(raw.category)}　${esc(raw.year)}　${esc(raw.status)}</p>`+section("发文主体",raw.issuer)+section("批准或认定部门",raw.approval_department)+section("主管或省级管理单位",raw.supervising_unit)+section("所属专项",raw.programme)+section("任务与研究内容",raw.summary)+section("指南指标（摘录）",raw.indicators)+section("组织或承担单位",raw.unit)+section("共建单位",raw.co_build_units)+section("专业管理机构",raw.managing_agency)+section("负责人或公开汇报人",raw.lead)+section("专家委员会主任",raw.expert_chair)+section("公开编号",raw.code)+section("执行期或申报窗口",raw.period)+section("经费",raw.amount)+section("上下级任务关系",raw.parent)+section("申报与实施条件",raw.conditions)+sourceSection(raw.evidence,raw.page,"来源与定位");
       if(raw.parentId&&view.entries.has(raw.parentId))body+=`<section class="detail-section"><h3>所属任务</h3><button class="quiet" data-related-view="${esc(view.id)}" data-related-id="${esc(raw.parentId)}">${esc(view.entries.get(raw.parentId).title)}</button></section>`;
       if(raw.members?.length)body+=`<section class="detail-section"><h3>指南与项目课题</h3><ul class="related-list">${raw.members.map(member=>`<li><button data-related-view="${esc(view.id)}" data-related-id="${esc(member.id)}">${esc(member.title)}</button><span>${esc(member.category)} · ${esc(member.year)} · ${esc(member.status)}${member.members?.length?` · ${esc(member.coverage)}`:""}</span></li>`).join("")}</ul></section>`;
-      links=raw.evidence.map(e=>original(e.url,"来源原文")).join("");
     } else {
       body=`<article class="prose">${raw.html}</article>`;
     }
-    return {title,group:view.dataset==="policies"?"战略政策":view.dataset==="applications"?item.group.join("\n"):item.group,body,links};
+    return {title,group:view.kind==="catalog"?(view.dataset==="policies"?"战略政策":view.label):view.dataset==="applications"?item.group.join("\n"):item.group,body};
   }
   function paintCard(ref, scroll=0) {
     if(ref.type==="item"&&ref.view==="research"){states.get("research").selected=ref.id;highlightResearch();}
     const card=cardContent(ref);$("#detail-group").textContent=card.group;
-    $("#detail-body").innerHTML=`<h2 id="detail-title" tabindex="-1">${esc(card.title)}</h2>${card.body}`;$("#detail-links").innerHTML=card.links;
-    $("#copy-status").textContent="";$("#copy-link").textContent="复制条目链接";$("#back-detail").hidden=cardStack.length===0;
+    $("#detail-body").innerHTML=`<h2 id="detail-title" tabindex="-1">${esc(card.title)}</h2>${card.body}`;
+    $("#back-detail").hidden=cardStack.length===0;
     detail.querySelectorAll(".prose table").forEach(table=>{const wrapper=document.createElement("div");wrapper.className="prose-table";table.before(wrapper);wrapper.append(table);});
-    const headings=[...detail.querySelectorAll(".prose > h2")];
-    if(headings.length>1) {
-      const nav=document.createElement("nav");nav.className="chapter-nav";nav.setAttribute("aria-label","卡片章节");
-      nav.innerHTML=headings.map((h,i)=>{h.id=`card-section-${i}`;h.tabIndex=-1;return `<button data-chapter="${h.id}">${esc(h.textContent)}</button>`;}).join("");headings[0].before(nav);
-    }
     $("#detail-body").scrollTop=scroll;if(!scroll)$("#detail-title").focus({preventScroll:true});
   }
   function openCard(ref, trigger) {
@@ -468,13 +464,11 @@
   const outside=event=>{const r=detail.getBoundingClientRect();return event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom;};
   detail.addEventListener("pointerdown",event=>{backdropPressed=event.target===detail&&outside(event);});
   detail.addEventListener("click",event=>{if(backdropPressed&&event.target===detail&&outside(event))closeCard();backdropPressed=false;});
-  $("#copy-link").addEventListener("click",async()=>{const url=new URL(location.href),ref=currentCard;url.hash=ref.type==="document"?`doc/${ref.id}`:ref.type==="directory"?ref.view:`${ref.view}?item=${encodeURIComponent(ref.id)}`;try{await navigator.clipboard.writeText(url.href);$("#copy-link").textContent="已复制";$("#copy-status").textContent="条目链接已复制";}catch{$("#copy-status").textContent="复制未完成，请重试";}});
 
   document.addEventListener("click",event=>{
     const facet=event.target.closest("[data-facet]");if(facet){openFacet(facet);return;}
     const source=event.target.closest("[data-source]");if(source){event.preventDefault();openSource(source.dataset.source,source);return;}
     const related=event.target.closest("[data-related-id]");if(related){openCard({type:"item",view:related.dataset.relatedView,id:related.dataset.relatedId},related);return;}
-    const chapter=event.target.closest("[data-chapter]");if(chapter){const target=document.getElementById(chapter.dataset.chapter);target.scrollIntoView({block:"start",behavior:"instant"});target.focus({preventScroll:true});return;}
     const link=event.target.closest('a[href^="#"]');
     if(link?.hash.startsWith("#doc/")){event.preventDefault();openDocument(link.hash.slice(5).split("?")[0],link);return;}
     if(link&&detail.contains(link)&&views.has(link.hash.slice(1))){event.preventDefault();const view=views.get(link.hash.slice(1));if(view.document)openDocument(view.document,link);else openCard({type:"directory",view:view.id},link);return;}

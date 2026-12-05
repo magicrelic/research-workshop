@@ -166,16 +166,6 @@ main:focus { outline:none; }
 .detail-section p { white-space:pre-line; }
 .detail-body p { line-height:1.9; overflow-wrap:anywhere; }
 .detail-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; }
-.detail-bottom { display:flex; align-items:center; flex-wrap:wrap; flex:none; gap:10px 18px; padding:13px 24px; border-top:1px solid var(--line); font-size:.875rem; }
-#detail-links { display:flex; flex-wrap:wrap; align-items:center; gap:10px 20px; margin-right:auto; }
-#detail-links a { text-decoration:none; }
-#detail-links a:hover { text-decoration:underline; }
-#copy-link { background:var(--wash); }
-#copy-status { width:100%; font-size:.8125rem; color:var(--muted); }
-#copy-status:empty { display:none; }
-.chapter-nav { display:flex; flex-wrap:wrap; gap:8px; padding:10px 0 15px; }
-.chapter-nav button { padding:5px 10px; border:1px solid var(--line); border-radius:4px; background:white; color:var(--blue); font-size:.8125rem; }
-.chapter-nav button:hover { background:var(--wash); }
 .related-list { list-style:none; padding:0; margin:16px 0; }
 .related-list li { padding:12px 0; border-bottom:1px solid var(--line); }
 .related-list button { padding:0; border:0; background:transparent; color:var(--blue); text-align:left; line-height:1.8; font-size:.9375rem; }
@@ -223,8 +213,6 @@ main:focus { outline:none; }
   .detail-body { padding:2px 22px 24px; }
   #detail-title { font-size:1.4375rem; }
   .detail-grid { grid-template-columns:1fr; gap:0; }
-  .detail-bottom { padding:13px 22px; font-size:.8125rem; }
-  #copy-link { font-size:.8125rem; }
 }
 @media(max-width:700px) {
   .frontier-headings,.frontier-lines { display:none; }
@@ -240,7 +228,7 @@ main:focus { outline:none; }
 }
 @media print {
   html,body { height:auto; overflow:visible; display:block; }
-  .site-header,.sidebar,.toolbar,.detail-top,.detail-bottom,.facet-panel { display:none; }
+  .site-header,.sidebar,.toolbar,.detail-top,.facet-panel { display:none; }
   .workspace { display:block; }
   main { display:block; padding:0; }
   .table-scroll { overflow:visible; }
