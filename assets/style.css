@@ -81,6 +81,7 @@ main:focus { outline:none; }
 .catalog-table tbody tr[data-entry] { cursor:pointer; }
 .catalog-table tbody tr[data-entry]:hover { background:#f8fbfd; }
 .catalog-table tbody tr:last-child td { border-bottom:0; }
+.engineering-batch { display:block; margin-top:6px; }
 .filter-summary { display:flex; align-items:center; flex:none; gap:8px; padding:8px 12px; border:1px solid var(--line); border-bottom:0; background:var(--wash); }
 #active-filters { display:flex; align-items:center; flex-wrap:wrap; min-width:0; gap:6px; }
 #reset-filters { margin-left:4px; }

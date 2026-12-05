@@ -52,7 +52,7 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             identifier = raw[id_key]
             bucket = int(hashlib.sha256(identifier.encode()).hexdigest()[:8], 16) % buckets
             body = {key: value for key, value in raw.items() if key != "members"}
-            if "members" in raw:
+            if "members" in raw and not raw.get("region_roster"):
                 body["members"] = raw["members"]
             bodies[bucket][identifier] = body
             item = {key: raw[key] for key in fields if key in raw}
@@ -117,7 +117,7 @@ def build_site_data(out, config, awards, award_fields, application_regions,
         "policies": ["id", "title", "department", "issuers", "date", "parentId"],
         "programmes": ["id", "title", "department", "year", "specialty", "record_kind", "category", "date", "organizations", "code", "parent_code", "parent_title"],
         "carriers": ["id", "title", "department", "year", "domains", "carrier_type", "unit_groups"],
-        "engineering": ["id", "title", "department", "issuers", "year", "category", "programme", "regions", "organizations"],
+        "engineering": ["id", "title", "department", "issuers", "year", "category", "programme", "batch", "status", "region_roster", "region_filter_values", "regions", "organizations"],
     }
     for view in tabs:
         identifier, kind = view["id"], view["kind"]

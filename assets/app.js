@@ -77,8 +77,10 @@
   const timeTypes = {year:"year",years:"year",date:"date"};
   const column = (key, label, width, filter=false, render=null) => ({key,label,width,filter:filter&&!timeTypes[key],render,type:timeTypes[key]||""});
   const publisherCell = names => names.length>3?`${esc(names.slice(0,2).join("、"))}<span class="publisher-count">等${names.length}部门</span>`:esc(names.join("、"));
+  const engineeringProgrammeCell = item => `${item.region_roster?titleCell({...item,title:item.programme}):esc(item.programme)}${item.batch?`<span class="engineering-batch">${esc(item.batch)}</span>`:""}`;
+  const engineeringTypeCell = item => `${esc(item.category)}${item.region_roster&&item.status.startsWith("绩效评价")?`<span class="engineering-batch">${esc(item.status)}</span>`:""}`;
   const carrierUnits = (item,detail=false) => item.unit_groups.map(group=>`<p class="carrier-unit-group">${detail&&group.name?`<strong>${esc(group.name)}</strong><br>`:""}${esc(group.units)}</p>`).join("");
-  const valuesOf = (item,key) => item[key]==null?[]:Array.isArray(item[key])?item[key]:[item[key]];
+  const valuesOf = (item,key) => key==="regions"&&item.region_roster?item.region_filter_values:item[key]==null?[]:Array.isArray(item[key])?item[key]:[item[key]];
   const yearSpans = (item,key) => valuesOf(item,key).flatMap(value=>{
     const match=String(value).match(/^(\d{4})(?:[—–-](\d{4}))?$/);
     return match?[[Number(match[1]),Number(match[2]||match[1])]]:[];
@@ -143,7 +145,7 @@
         placeholder="搜索项目、专项、承担或参与单位、编号";
       } else if(tab.dataset==="engineering") {
         for(const item of items)item.units=item.organizations.map(organization=>organization.name);
-        columns=[column("issuers","发布主体",10,true,item=>publisherCell(item.issuers)),column("year","年份",6,true),column("category","类型",12,true),column("programme","工程体系",20,true),column("title","项目／地区",25,false,item=>titleCell(item)),column("regions","地区",10,true,item=>item.regions.map(esc).join("<br>")),column("units","单位",17,true,item=>entityCell(item.units,2,"家"))];
+        columns=[column("issuers","发布主体",10,true,item=>publisherCell(item.issuers)),column("year","年份",6,true),column("category","类型",9,true,item=>engineeringTypeCell(item)),column("programme","工程体系",22,true,item=>engineeringProgrammeCell(item)),column("title","项目",23,false,item=>item.region_roster?"":titleCell(item)),column("regions","地区",16,true,item=>item.regions.map(esc).join("、")),column("units","单位",14,true,item=>entityCell(item.units,2,"家"))];
         placeholder="搜索工程、示范项目、试点地区、实施单位或批次";
       } else {
         columns=[column("department","部门",11,true),column("year","年份",6,true),column("domains","领域",14,true,item=>item.domains.map(esc).join("<br>")),column("carrier_type","载体类型",17,true),column("title","重点布局方向",25,false,item=>titleCell(item)),column("unit_groups","依托单位",27,false,item=>carrierUnits(item))];
@@ -661,9 +663,10 @@
       body+=`<section class="detail-section"><h3>单位</h3><ol>${raw.organizations.map(organization=>`<li>${esc(organization.name)}${organization.role?`（${esc(organization.role)}）`:""}</li>`).join("")}</ol></section>`;
       body+=programmeSources(raw);
     } else if(view.kind==="catalog"&&view.dataset==="engineering") {
-      const fields=[["发布主体",raw.issuers.join("、")],["年度",raw.year],["发布日期",raw.date],["工程体系",raw.programme],["类型",raw.category],["批次",raw.batch],["状态",raw.status],["地区",raw.regions.join("、")],["实施周期",raw.period],["申报时间",raw.application_deadline]];
+      const fields=[["发布主体",raw.issuers.join("、")],["年度",raw.year],["发布日期",raw.date],["工程体系",raw.title===raw.programme?"":raw.programme],["类型",raw.category],["批次",raw.batch],["状态",raw.status],["地区",raw.region_groups?"":raw.regions.join("、")],["实施周期",raw.period],["申报时间",raw.application_deadline]];
       body=`<dl class="policy-meta">${fields.filter(([,value])=>value).map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>`;
-      if(raw.organizations.length)body+=`<section class="detail-section"><h3>单位</h3><ol>${raw.organizations.map(organization=>`<li>${esc(organization.name)}${organization.role?`（${esc(organization.role)}）`:""}</li>`).join("")}</ol></section>`;
+      if(raw.region_groups)body+=`<section class="detail-section prose"><h3>地区及实施主体</h3><table><thead><tr><th>地区</th><th>实施主体</th></tr></thead><tbody>${raw.region_groups.map(group=>`<tr><td>${esc(group.region)}</td><td>${group.organizations.map(organization=>esc(organization.name)).join("<br>")}</td></tr>`).join("")}</tbody></table></section>`;
+      else if(raw.organizations.length)body+=`<section class="detail-section"><h3>单位</h3><ol>${raw.organizations.map(organization=>`<li>${esc(organization.name)}${organization.role?`（${esc(organization.role)}）`:""}</li>`).join("")}</ol></section>`;
       body+=section("任务内容",raw.summary)+section("建设目标",raw.targets)+section("推荐单位",raw.recommending_units)+sourceSection(raw.evidence);
     } else if(view.kind==="catalog"&&view.dataset==="carriers") {
       const fields=[["部门",raw.department],["年份",raw.year],["领域",raw.domains.join("、")],["载体类型",raw.carrier_type],["批次",raw.batch]];
