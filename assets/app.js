@@ -64,9 +64,9 @@
       placeholder="搜索论文、主题、期刊、编号或精读正文";
     } else if (tab.kind === "sources") {
       const industry=tab.dataset==="applications";
-      items=D.sourceSets[tab.dataset].map(raw=>({id:raw.id,title:raw.title,group:industry?raw.domains:raw.category,summary:raw.summary,scope:industry?raw.stage:raw.evidence_type,region:raw.region,date:raw.date,raw,search:Object.values(raw).join(" ")+" "+plain(raw.html)}));
+      items=D.sourceSets[tab.dataset].map(raw=>({id:raw.id,title:raw.title,group:industry?raw.domains:raw.category,summary:raw.summary,scope:industry?raw.stage:raw.evidence_type,region:industry?raw.locations:raw.region,date:raw.date,raw,search:Object.values(raw).join(" ")+" "+plain(raw.html)}));
       columns=industry
-        ?[column("group","领域",16,true,item=>esc(item.group.join("、"))),column("title",tab.itemLabel,25,false,item=>titleCell(item)),column("summary",tab.summaryLabel,35,false,item=>`<span class="summary-text">${esc(item.summary)}</span>`),column("region","地区",7,true),column("scope","阶段",9,true),column("date","最新进展",8)]
+        ?[column("group","领域",16,true,item=>item.group.map(esc).join("<br>")),column("title",tab.itemLabel,23,false,item=>titleCell(item)),column("summary",tab.summaryLabel,30,false,item=>`<span class="industry-conclusion">${esc(item.summary)}</span>`),column("region","应用地区",14,true,item=>item.region.length?item.region.map(esc).join("<br>"):"—"),column("scope","应用阶段",8,true),column("date","最新进展",9,false,item=>esc(item.date||"—"))]
         :[column("group","领域",15,true),column("title",tab.itemLabel,23,false,item=>titleCell(item)),column("summary",tab.summaryLabel,32,false,item=>`<span class="summary-text">${esc(item.summary)}</span>`),column("scope","资料类型",18,true),column("date","资料日期",12)];
       placeholder=tab.searchPlaceholder;
     } else if (tab.kind === "catalog") {
@@ -129,6 +129,9 @@
     if(currentView.dataset==="applications"&&key==="group") {
       const order=new Map(D.awardFields.flatMap(award=>award.fields).map((field,i)=>[field.name,i]));
       options.sort((a,b)=>order.get(a)-order.get(b));
+    } else if(currentView.dataset==="applications"&&key==="scope") {
+      const order=["研发验证","推广应用","规模应用"];
+      options.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
     } else options.sort(key==="year"?(a,b)=>Number(b)-Number(a):(a,b)=>(counts.get(b)||0)-(counts.get(a)||0)||a.localeCompare(b,"zh-CN"));
     $("#facet-options").innerHTML=options.length?options.map(value=>`<label class="facet-option"><input type="checkbox" value="${esc(value)}"${selected.includes(value)?" checked":""}><span class="facet-option-label">${esc(value)}</span><span class="facet-option-count" aria-label="${counts.get(value)||0} 条记录">${counts.get(value)||0}</span></label>`).join(""):'<p class="facet-empty">没有匹配的选项</p>';
     positionFacet();
@@ -350,8 +353,7 @@
       const citations=[...new Set([...item.sources,...relations.flatMap(edge=>edge.sources)])];
       body+=`<section class="detail-section"><h3>原始来源</h3><ul class="related-list">${citations.map(id=>{const s=sources.get(id);return `<li><button data-source="${id}">${esc(s.title)}</button><span>${esc(s.venue||s.evidence_type)} · ${esc(s.year||s.date)} · ${original(s.url,"原文")}</span></li>`;}).join("")}</ul></section>`;
     } else if(view.kind==="sources") {
-      const meta=view.dataset==="applications"?`${raw.country}　${raw.stage}　${raw.date}`:`${raw.date}　${raw.evidence_type}`;
-      body=`<p class="publication">${esc(meta)}</p><article class="prose">${raw.html}</article>`;links=original(raw.url,"官方原文");
+      body=view.dataset==="applications"?`<article class="prose industry-article">${raw.html}</article>`:`<p class="publication">${esc(raw.date)}　${esc(raw.evidence_type)}</p><article class="prose">${raw.html}</article>`;links=original(raw.url,"官方原文");
     } else if(view.kind==="catalog"&&view.dataset==="policies") {
       const fields=[["发布主体",raw.issuers.join("、")],["发布日期",raw.date],["文件类型",raw.category],["文号",raw.code]];
       body=`<dl class="policy-meta">${fields.map(([label,value])=>`<div><dt>${label}</dt><dd>${esc(value||"—")}</dd></div>`).join("")}</dl>`+section("政策要求",raw.summary||"—");
@@ -369,7 +371,7 @@
     } else {
       body=`<article class="prose">${raw.html}</article>`;
     }
-    return {title,group:view.dataset==="policies"?"战略政策":item.group,body,links};
+    return {title,group:view.dataset==="policies"?"战略政策":view.dataset==="applications"?item.group.join("\n"):item.group,body,links};
   }
   function paintCard(ref, scroll=0) {
     if(ref.type==="item"&&ref.view==="research"){states.get("research").selected=ref.id;highlightResearch();}

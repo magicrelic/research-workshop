@@ -121,9 +121,14 @@ def source_items(items, html):
         if len(related) > 1:
             content = "\n".join(p for p in re.findall(r"<p>.*?</p>", content, re.S) if item["url"] in unescape(p))
         group = next(g["title"] for g in groups if item["url"] in unescape(g["html"]))
-        summary = plain(re.search(r"<p>(.*?)</p>", content, re.S)[1])
+        summary = item["summary"] if "summary" in item else plain(re.search(r"<p>(.*?)</p>", content, re.S)[1])
         result.append(item | {"category": group, "summary": summary, "html": content})
     return result
+
+
+def industry_items(records, html):
+    fields = ["id", "title", "date", "url", "domains", "region", "locations", "organization", "operators", "stage", "summary"]
+    return source_items([{key: item[key] for key in fields} for item in records], html)
 
 
 def render_markdown(text):
@@ -198,11 +203,13 @@ def sync(source):
         | {"note": p["id"].lower() if p["note"] else ""} for p in papers
     ])
     for dataset, items in source_sets.items():
-        fields = (["id", "title", "date", "url", "reading", "domains", "region", "country", "organization", "stage"]
-                  if dataset == "applications" else ["id", "title", "date", "evidence_type", "url", "reading"])
-        records = [{k: item[k] for k in fields} for item in items]
         html = render_markdown(rewrite_links(reports[dataset], targets))
-        write_json(CONTENT / (dataset + ".json"), source_items(records, html))
+        if dataset == "applications":
+            records = industry_items(items, html)
+        else:
+            fields = ["id", "title", "date", "evidence_type", "url", "reading"]
+            records = source_items([{key: item[key] for key in fields} for item in items], html)
+        write_json(CONTENT / (dataset + ".json"), records)
     CONTENT.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(awards / "三大奖专题项目详表-20261205.csv", CONTENT / "awards.csv")
     shutil.copyfile(awards / "数据/两级领域分类-20261205.json", CONTENT / "award-fields.json")
@@ -245,8 +252,15 @@ def build():
     for item in source_sets["applications"]:
         if not item["domains"] or not set(item["domains"]).issubset(industry_fields):
             raise ValueError(f"Unknown industry domain: {item['id']}")
-        if item["region"] not in {"中国", "国际"} or not item["stage"]:
+        if item["region"] not in {"中国", "国际"} or item["stage"] not in {"研发验证", "推广应用", "规模应用"}:
             raise ValueError(f"Missing industry progress: {item['id']}")
+        if not isinstance(item["locations"], list) or not isinstance(item["operators"], list):
+            raise ValueError(f"Invalid industry application metadata: {item['id']}")
+        validate_public_copy(item["id"], item["html"] + item["summary"])
+        if not 15 <= len(item["summary"]) <= 90 or item["summary"] in plain(item["html"]):
+            raise ValueError(f"Industry conclusion needs independent synthesis: {item['id']}")
+        if any(label in item["html"] for label in ["企业与地区", "行业变化", "技术推进", "适用说明"]):
+            raise ValueError(f"Obsolete industry field: {item['id']}")
     field_lookup = {(award["name"], field["referenceName"]): field
                     for award in award_fields for field in award["fields"]}
     for item in awards:
