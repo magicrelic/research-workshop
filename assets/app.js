@@ -126,9 +126,9 @@
       placeholder="搜索论文、主题、期刊、编号或精读正文";
     } else if (tab.kind === "sources") {
       const industry=tab.dataset==="applications";
-      items=D.sourceSets[tab.dataset].map(raw=>({id:raw.id,title:raw.title,group:industry?raw.domains:raw.category,summary:raw.summary,scope:industry?raw.stage:raw.evidence_type,region:industry?raw.locations:raw.region,date:raw.date,raw,search:Object.values(raw).join(" ")}));
+      items=D.sourceSets[tab.dataset].map(raw=>({id:raw.id,title:raw.title,group:industry?raw.domains:raw.category,organization:industry?raw.organization.split("、"):[],summary:raw.summary,scope:industry?raw.stage:raw.evidence_type,region:industry?raw.locations:raw.region,date:raw.date,raw,search:Object.values(raw).join(" ")}));
       columns=industry
-        ?[column("group","领域",16,true,item=>item.group.map(esc).join("<br>")),column("title",tab.itemLabel,23,false,item=>titleCell(item)),column("summary",tab.summaryLabel,30,false,item=>`<span class="industry-conclusion">${esc(item.summary)}</span>`),column("region","应用地区",14,true,item=>item.region.length?item.region.map(esc).join("<br>"):"—"),column("scope","应用阶段",8,true),column("date","最新进展",9,false,item=>esc(item.date||"—"))]
+        ?[column("group","领域",12,true,item=>item.group.map(esc).join("<br>")),column("organization","企业",13,true,item=>item.organization.map(esc).join("<br>")),column("title",tab.itemLabel,21,false,item=>titleCell(item)),column("summary",tab.summaryLabel,25,false,item=>`<span class="industry-conclusion">${esc(item.summary)}</span>`),column("region","应用地区",12,true,item=>item.region.length?item.region.map(esc).join("<br>"):"—"),column("scope","应用阶段",8,true),column("date","最新进展",9,false,item=>esc(item.date||"—"))]
         :[column("group","领域",15,true),column("title",tab.itemLabel,23,false,item=>titleCell(item)),column("summary",tab.summaryLabel,32,false,item=>`<span class="summary-text">${esc(item.summary)}</span>`),column("scope","资料类型",18,true),column("date","资料日期",12)];
       placeholder=tab.searchPlaceholder;
     } else if (tab.kind === "catalog") {
