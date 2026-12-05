@@ -24,15 +24,15 @@ def build_site_data(out, config, awards, award_fields, application_regions,
                 "documents": {}, "sourceSets": {}, "catalogs": {}}
 
     def write(name, payload):
-        # Stable paths survive routine Pages redeploys; the query hash invalidates only changed content.
         registration = "window.RESEARCH_CHUNKS[" + compact(name) + "]="
         if "unitNames" in payload:
             # Expand the shared name table before registering the usual list payload.
             data = "(()=>{const data=" + compact(payload) + ";const i=data.fields.indexOf('organizations');for(const row of data.rows)row[i]=row[i].map(n=>({name:data.unitNames[n]}));delete data.unitNames;" + registration + "data;})();\n"
         else:
             data = registration + compact(payload) + ";\n"
-        (directory / (name + ".js")).write_text(data, encoding="utf-8")
-        manifest["resources"][name] = hashlib.sha256(data.encode()).hexdigest()[:12]
+        version = hashlib.sha256(data.encode()).hexdigest()[:12]
+        (directory / f"{name}.{version}.js").write_text(data, encoding="utf-8")
+        manifest["resources"][name] = version
         return name
 
     def texts(value):
