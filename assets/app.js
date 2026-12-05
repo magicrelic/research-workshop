@@ -104,7 +104,7 @@
   }
   function facetLabel(col) {
     const state=states.get(currentView.id),count=col.type==="year"?Number(Boolean(state.ranges[col.key])):(state.filters[col.key]||[]).length;
-    return `${esc(col.label)}${count?`<span class="facet-selection-count">${count}</span>`:""}${col.type&&state.sort!=="default"?`<span class="sort-selection">${state.sort==="ascending"?"正序":"倒序"}</span>`:""}`;
+    return `${esc(col.label)}${count?`<span class="facet-selection-count">${count}</span>`:""}${col.type&&state.sort!=="default"?`<span class="sort-selection" aria-hidden="true">${state.sort==="ascending"?"↑":"↓"}</span>`:""}`;
   }
   function filterHeader(col) {
     if(!col.filter&&!col.type)return esc(col.label);
