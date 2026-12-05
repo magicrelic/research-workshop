@@ -457,7 +457,7 @@
     return `<li>${original(url,entry.title)}${entry.published?` · ${esc(entry.published)}`:""}${entry.locator?` · ${esc(entry.locator)}`:""}</li>`;
   }).join("")}</ul></section>`:"";
   function programmeSources(raw) {
-    const headings=raw.record_kind==="guides"?["通知正文","指南附件","配套附件","组织推荐通知"]:["公布通知","项目名单附件","项目登记"];
+    const headings=raw.record_kind==="guides"?["通知正文","指南附件","配套附件","组织推荐通知"]:["公布通知","项目名单附件","项目登记","科技报告"];
     let body=headings.map(heading=>{
       const entries=raw.evidence.filter(entry=>entry.content_type===heading);
       if(!entries.length)return "";
@@ -507,7 +507,7 @@
       if(raw.original_text)body+=`<section class="detail-section"><h3>指南原文</h3><p>${esc(raw.original_text).replace(/\n\s*\n/g,"</p><p>")}</p></section>`;
       body+=programmeSources(raw);
     } else if(view.kind==="catalog"&&view.dataset==="programmes") {
-      const fields=[["部门",raw.department],["年份",raw.year],["计划类别",raw.programme],["专项",raw.specialty],["任务层级",raw.category],["状态",raw.status],["项目／课题编号",raw.code],["专业管理机构",raw.managing_agency],["负责人",raw.lead],["实施周期",raw.period],["中央财政经费",raw.amount]];
+      const fields=[["部门",raw.department],["年份",raw.year],["计划类别",raw.programme],["专项",raw.specialty],["任务层级",raw.task_structure||raw.category],["状态",raw.status],["项目／课题编号",raw.code],["专业管理机构",raw.managing_agency],["负责人",raw.lead],["实施周期",raw.period],["中央财政经费",raw.amount]];
       body=`<dl class="policy-meta">${fields.filter(([,value])=>value).map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>`;
       body+=`<section class="detail-section"><h3>单位</h3><ol>${raw.organizations.map(organization=>`<li>${esc(organization.name)}${organization.role?`（${esc(organization.role)}）`:""}</li>`).join("")}</ol></section>`;
       if(raw.parent_title){

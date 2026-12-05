@@ -308,12 +308,16 @@ def build():
         if [org["order"] for org in organizations] != list(range(1, len(organizations) + 1)) or len({org["name"] for org in organizations}) != len(organizations):
             raise ValueError(f"Invalid project organization order: {item['id']}")
         if item["category"] == "课题":
-            parent = project_codes.get(item.get("parent_code"))
-            if not parent or parent["category"] != "项目" or item.get("parent_title") != parent["title"] or item["specialty"] != parent["specialty"]:
-                raise ValueError(f"Invalid parent project: {item['id']}")
+            if item.get("task_structure") == "独立课题":
+                if item.get("programme") != "部门委托研究" or item.get("parent_code") or item.get("parent_title"):
+                    raise ValueError(f"Invalid independent commissioned task: {item['id']}")
+            else:
+                parent = project_codes.get(item.get("parent_code"))
+                if not parent or parent["category"] != "项目" or item.get("parent_title") != parent["title"] or item["specialty"] != parent["specialty"]:
+                    raise ValueError(f"Invalid parent project: {item['id']}")
         for evidence in item["evidence"]:
             host = urlsplit(evidence["url"]).hostname or ""
-            if not host.endswith(".gov.cn") and host not in {"www.cae.cn", "www.nsfc.gov.cn", "www.nbsdc.cn"}:
+            if not host.endswith(".gov.cn") and host not in {"www.cae.cn", "www.nsfc.gov.cn", "www.nbsdc.cn", "www.nstrs.cn"}:
                 raise ValueError(f"Non-government project source: {item['id']} {host}")
     for item in catalogs["engineering"]:
         if not all(item.get(key) for key in ["department", "year", "programme", "category", "title", "status"]):

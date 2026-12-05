@@ -44722,6 +44722,526 @@
       "guide_access": "公开附件"
     },
     {
+      "id": "task-miit-battery-2026-1",
+      "title": "生产者责任延伸制度在动力电池领域落地实施管理机制研究",
+      "department": "工业和信息化部",
+      "year": "2026",
+      "programme": "部门委托研究",
+      "specialty": "新能源汽车动力电池回收利用委托研究",
+      "category": "课题",
+      "task_structure": "独立课题",
+      "status": "承担单位已确定",
+      "code": "",
+      "date": "2026-11-24",
+      "sequence": 1,
+      "lead": "李重洋",
+      "organizations": [
+        {
+          "name": "中国资源循环集团电池有限公司",
+          "role": "承担单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "工业和信息化部节能与综合利用司关于2026年度研究课题入选单位的公告",
+          "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_8e4a09bcc87b4fc29b7e5ccc4d6512d3.html",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "承担单位入选公告",
+          "locator": "入选课题序号1",
+          "content_type": "公布通知",
+          "access": "公开",
+          "source_type": "部委发布",
+          "publisher": "工业和信息化部节能与综合利用司"
+        },
+        {
+          "title": "工业和信息化部节能与综合利用司2026年度研究课题入选单位名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/eae61bd2c4bd4a09b29fc20cd91c7e8f.pdf",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "课题承担单位名单",
+          "locator": "序号1",
+          "access": "访问受限",
+          "page": 1,
+          "content_type": "项目名单附件",
+          "source_type": "部委发布",
+          "publisher": "工业和信息化部节能与综合利用司"
+        },
+        {
+          "title": "工业和信息化部节能与综合利用司2026年度研究课题入选单位名单",
+          "url": "https://hunan.gov.cn/zqt/zcsd/202611/34111348/files/741159bc72f347e5a1ff298b77ed02a4.pdf",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "课题承担单位名单",
+          "locator": "第1页，序号1",
+          "page": 1,
+          "content_type": "项目名单附件",
+          "access": "公开",
+          "source_type": "政府转载",
+          "publisher": "湖南省人民政府"
+        }
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-miit-battery-2026-2",
+      "title": "动力电池再生材料使用比例提升路径和激励政策举措研究",
+      "department": "工业和信息化部",
+      "year": "2026",
+      "programme": "部门委托研究",
+      "specialty": "新能源汽车动力电池回收利用委托研究",
+      "category": "课题",
+      "task_structure": "独立课题",
+      "status": "承担单位已确定",
+      "code": "",
+      "date": "2026-11-24",
+      "sequence": 2,
+      "lead": "徐树杰",
+      "organizations": [
+        {
+          "name": "中汽数据（天津）有限公司",
+          "role": "承担单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "工业和信息化部节能与综合利用司关于2026年度研究课题入选单位的公告",
+          "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_8e4a09bcc87b4fc29b7e5ccc4d6512d3.html",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "承担单位入选公告",
+          "locator": "入选课题序号2",
+          "content_type": "公布通知",
+          "access": "公开",
+          "source_type": "部委发布",
+          "publisher": "工业和信息化部节能与综合利用司"
+        },
+        {
+          "title": "工业和信息化部节能与综合利用司2026年度研究课题入选单位名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/eae61bd2c4bd4a09b29fc20cd91c7e8f.pdf",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "课题承担单位名单",
+          "locator": "序号2",
+          "access": "访问受限",
+          "page": 1,
+          "content_type": "项目名单附件",
+          "source_type": "部委发布",
+          "publisher": "工业和信息化部节能与综合利用司"
+        },
+        {
+          "title": "工业和信息化部节能与综合利用司2026年度研究课题入选单位名单",
+          "url": "https://hunan.gov.cn/zqt/zcsd/202611/34111348/files/741159bc72f347e5a1ff298b77ed02a4.pdf",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "课题承担单位名单",
+          "locator": "第1页，序号2",
+          "page": 1,
+          "content_type": "项目名单附件",
+          "access": "公开",
+          "source_type": "政府转载",
+          "publisher": "湖南省人民政府"
+        }
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-miit-battery-2026-3",
+      "title": "碳中和背景下废旧动力电池回收利用降碳效果评估研究",
+      "department": "工业和信息化部",
+      "year": "2026",
+      "programme": "部门委托研究",
+      "specialty": "新能源汽车动力电池回收利用委托研究",
+      "category": "课题",
+      "task_structure": "独立课题",
+      "status": "承担单位已确定",
+      "code": "",
+      "date": "2026-11-24",
+      "sequence": 3,
+      "lead": "余碧莹",
+      "organizations": [
+        {
+          "name": "北京理工大学",
+          "role": "承担单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "工业和信息化部节能与综合利用司关于2026年度研究课题入选单位的公告",
+          "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_8e4a09bcc87b4fc29b7e5ccc4d6512d3.html",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "承担单位入选公告",
+          "locator": "入选课题序号3",
+          "content_type": "公布通知",
+          "access": "公开",
+          "source_type": "部委发布",
+          "publisher": "工业和信息化部节能与综合利用司"
+        },
+        {
+          "title": "工业和信息化部节能与综合利用司2026年度研究课题入选单位名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/eae61bd2c4bd4a09b29fc20cd91c7e8f.pdf",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "课题承担单位名单",
+          "locator": "序号3",
+          "access": "访问受限",
+          "page": 1,
+          "content_type": "项目名单附件",
+          "source_type": "部委发布",
+          "publisher": "工业和信息化部节能与综合利用司"
+        },
+        {
+          "title": "工业和信息化部节能与综合利用司2026年度研究课题入选单位名单",
+          "url": "https://hunan.gov.cn/zqt/zcsd/202611/34111348/files/741159bc72f347e5a1ff298b77ed02a4.pdf",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "课题承担单位名单",
+          "locator": "第1页，序号3",
+          "page": 1,
+          "content_type": "项目名单附件",
+          "access": "公开",
+          "source_type": "政府转载",
+          "publisher": "湖南省人民政府"
+        }
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-miit-battery-2026-4",
+      "title": "废旧动力电池资源跨境循环利用模式政策研究",
+      "department": "工业和信息化部",
+      "year": "2026",
+      "programme": "部门委托研究",
+      "specialty": "新能源汽车动力电池回收利用委托研究",
+      "category": "课题",
+      "task_structure": "独立课题",
+      "status": "承担单位已确定",
+      "code": "",
+      "date": "2026-11-24",
+      "sequence": 4,
+      "lead": "李金惠",
+      "organizations": [
+        {
+          "name": "清华大学",
+          "role": "承担单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "工业和信息化部节能与综合利用司关于2026年度研究课题入选单位的公告",
+          "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_8e4a09bcc87b4fc29b7e5ccc4d6512d3.html",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "承担单位入选公告",
+          "locator": "入选课题序号4",
+          "content_type": "公布通知",
+          "access": "公开",
+          "source_type": "部委发布",
+          "publisher": "工业和信息化部节能与综合利用司"
+        },
+        {
+          "title": "工业和信息化部节能与综合利用司2026年度研究课题入选单位名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/eae61bd2c4bd4a09b29fc20cd91c7e8f.pdf",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "课题承担单位名单",
+          "locator": "序号4",
+          "access": "访问受限",
+          "page": 1,
+          "content_type": "项目名单附件",
+          "source_type": "部委发布",
+          "publisher": "工业和信息化部节能与综合利用司"
+        },
+        {
+          "title": "工业和信息化部节能与综合利用司2026年度研究课题入选单位名单",
+          "url": "https://hunan.gov.cn/zqt/zcsd/202611/34111348/files/741159bc72f347e5a1ff298b77ed02a4.pdf",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "课题承担单位名单",
+          "locator": "第1页，序号4",
+          "page": 1,
+          "content_type": "项目名单附件",
+          "access": "公开",
+          "source_type": "政府转载",
+          "publisher": "湖南省人民政府"
+        }
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-miit-battery-2026-5",
+      "title": "废旧动力电池回收利用国内外数字化管理实践路径与政策研究",
+      "department": "工业和信息化部",
+      "year": "2026",
+      "programme": "部门委托研究",
+      "specialty": "新能源汽车动力电池回收利用委托研究",
+      "category": "课题",
+      "task_structure": "独立课题",
+      "status": "承担单位已确定",
+      "code": "",
+      "date": "2026-11-24",
+      "sequence": 5,
+      "lead": "余海军",
+      "organizations": [
+        {
+          "name": "广东邦普循环科技有限公司",
+          "role": "承担单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "工业和信息化部节能与综合利用司关于2026年度研究课题入选单位的公告",
+          "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_8e4a09bcc87b4fc29b7e5ccc4d6512d3.html",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "承担单位入选公告",
+          "locator": "入选课题序号5",
+          "content_type": "公布通知",
+          "access": "公开",
+          "source_type": "部委发布",
+          "publisher": "工业和信息化部节能与综合利用司"
+        },
+        {
+          "title": "工业和信息化部节能与综合利用司2026年度研究课题入选单位名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/eae61bd2c4bd4a09b29fc20cd91c7e8f.pdf",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "课题承担单位名单",
+          "locator": "序号5",
+          "access": "访问受限",
+          "page": 1,
+          "content_type": "项目名单附件",
+          "source_type": "部委发布",
+          "publisher": "工业和信息化部节能与综合利用司"
+        },
+        {
+          "title": "工业和信息化部节能与综合利用司2026年度研究课题入选单位名单",
+          "url": "https://hunan.gov.cn/zqt/zcsd/202611/34111348/files/741159bc72f347e5a1ff298b77ed02a4.pdf",
+          "issuer": "工业和信息化部节能与综合利用司",
+          "published": "2026-11-24",
+          "kind": "课题承担单位名单",
+          "locator": "第1页，序号5",
+          "page": 1,
+          "content_type": "项目名单附件",
+          "access": "公开",
+          "source_type": "政府转载",
+          "publisher": "湖南省人民政府"
+        }
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-nda-resources-2025-1",
+      "title": "数据产业生态建设研究",
+      "department": "国家数据局",
+      "year": "2025",
+      "programme": "部门委托研究",
+      "specialty": "数据资源课题委托研究",
+      "category": "课题",
+      "task_structure": "独立课题",
+      "status": "承担单位已确定",
+      "code": "",
+      "date": "2025-07-09",
+      "sequence": 1,
+      "lead": "李晓东",
+      "organizations": [
+        {
+          "name": "伏羲智库",
+          "role": "承担单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "国家数据局数据资源司2025年课题委托研究入选公告",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/0709/20250709195520900216412_pc.html",
+          "issuer": "国家数据局数据资源司",
+          "published": "2025-07-09",
+          "kind": "承担单位入选公告",
+          "locator": "入选课题序号1",
+          "content_type": "公布通知",
+          "access": "公开",
+          "source_type": "部委发布",
+          "publisher": "国家数据局数据资源司"
+        },
+        {
+          "title": "国家数据局数据资源司2025年课题委托研究入选名单",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/0709/ff808081-96b466bd-0197-ef0a277d-0da3.png",
+          "issuer": "国家数据局数据资源司",
+          "published": "2025-07-09",
+          "kind": "课题承担单位名单",
+          "locator": "序号1",
+          "access": "公开",
+          "content_type": "项目名单附件",
+          "source_type": "部委发布",
+          "publisher": "国家数据局数据资源司"
+        }
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-nda-resources-2025-2",
+      "title": "数据资源开发利用赋能企业转型升级效能评估研究",
+      "department": "国家数据局",
+      "year": "2025",
+      "programme": "部门委托研究",
+      "specialty": "数据资源课题委托研究",
+      "category": "课题",
+      "task_structure": "独立课题",
+      "status": "承担单位已确定",
+      "code": "",
+      "date": "2025-07-09",
+      "sequence": 2,
+      "lead": "赵刚",
+      "organizations": [
+        {
+          "name": "北京软件和信息服务业协会",
+          "role": "承担单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "国家数据局数据资源司2025年课题委托研究入选公告",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/0709/20250709195520900216412_pc.html",
+          "issuer": "国家数据局数据资源司",
+          "published": "2025-07-09",
+          "kind": "承担单位入选公告",
+          "locator": "入选课题序号2",
+          "content_type": "公布通知",
+          "access": "公开",
+          "source_type": "部委发布",
+          "publisher": "国家数据局数据资源司"
+        },
+        {
+          "title": "国家数据局数据资源司2025年课题委托研究入选名单",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/0709/ff808081-96b466bd-0197-ef0a277d-0da3.png",
+          "issuer": "国家数据局数据资源司",
+          "published": "2025-07-09",
+          "kind": "课题承担单位名单",
+          "locator": "序号2",
+          "access": "公开",
+          "content_type": "项目名单附件",
+          "source_type": "部委发布",
+          "publisher": "国家数据局数据资源司"
+        }
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-nda-resources-2025-3",
+      "title": "公共数据资源开发利用成效评估体系构建与应用研究",
+      "department": "国家数据局",
+      "year": "2025",
+      "programme": "部门委托研究",
+      "specialty": "数据资源课题委托研究",
+      "category": "课题",
+      "task_structure": "独立课题",
+      "status": "承担单位已确定",
+      "code": "",
+      "date": "2025-07-09",
+      "sequence": 3,
+      "lead": "吴志刚",
+      "organizations": [
+        {
+          "name": "中国软件评测中心（工业和信息化部软件与集成电路促进中心）",
+          "role": "承担单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "国家数据局数据资源司2025年课题委托研究入选公告",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/0709/20250709195520900216412_pc.html",
+          "issuer": "国家数据局数据资源司",
+          "published": "2025-07-09",
+          "kind": "承担单位入选公告",
+          "locator": "入选课题序号3",
+          "content_type": "公布通知",
+          "access": "公开",
+          "source_type": "部委发布",
+          "publisher": "国家数据局数据资源司"
+        },
+        {
+          "title": "国家数据局数据资源司2025年课题委托研究入选名单",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/0709/ff808081-96b466bd-0197-ef0a277d-0da3.png",
+          "issuer": "国家数据局数据资源司",
+          "published": "2025-07-09",
+          "kind": "课题承担单位名单",
+          "locator": "序号3",
+          "access": "公开",
+          "content_type": "项目名单附件",
+          "source_type": "部委发布",
+          "publisher": "国家数据局数据资源司"
+        }
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-nda-resources-2025-4",
+      "title": "人工智能背景下公共数据开放的原则与机制研究",
+      "department": "国家数据局",
+      "year": "2025",
+      "programme": "部门委托研究",
+      "specialty": "数据资源课题委托研究",
+      "category": "课题",
+      "task_structure": "独立课题",
+      "status": "承担单位已确定",
+      "code": "",
+      "date": "2025-07-09",
+      "sequence": 4,
+      "lead": "韩喜平",
+      "organizations": [
+        {
+          "name": "吉林大学",
+          "role": "承担单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "国家数据局数据资源司2025年课题委托研究入选公告",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/0709/20250709195520900216412_pc.html",
+          "issuer": "国家数据局数据资源司",
+          "published": "2025-07-09",
+          "kind": "承担单位入选公告",
+          "locator": "入选课题序号4",
+          "content_type": "公布通知",
+          "access": "公开",
+          "source_type": "部委发布",
+          "publisher": "国家数据局数据资源司"
+        },
+        {
+          "title": "国家数据局数据资源司2025年课题委托研究入选名单",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/0709/ff808081-96b466bd-0197-ef0a277d-0da3.png",
+          "issuer": "国家数据局数据资源司",
+          "published": "2025-07-09",
+          "kind": "课题承担单位名单",
+          "locator": "序号4",
+          "access": "公开",
+          "content_type": "项目名单附件",
+          "source_type": "部委发布",
+          "publisher": "国家数据局数据资源司"
+        }
+      ],
+      "record_kind": "projects"
+    },
+    {
       "id": "project-2024yfe0103900",
       "title": "新型磁电复合材料研发促进5G/6G通讯高性能天线技术",
       "department": "科技部",
@@ -45409,6 +45929,60 @@
       ],
       "managing_agency": "工业和信息化部产业发展促进中心",
       "lead": "黄腾",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfc3806800",
+      "title": "城市桥梁智能建造关键技术与装备",
+      "code": "2023YFC3806800",
+      "year": "2023",
+      "department": "科技部",
+      "programme": "国家重点研发计划",
+      "specialty": "城镇可持续发展关键技术与装备",
+      "category": "项目",
+      "status": "年度报告",
+      "organizations": [
+        {
+          "name": "中铁大桥局集团有限公司",
+          "role": "科技报告编制单位",
+          "order": 1
+        },
+        {
+          "name": "中铁大桥勘测设计院集团有限公司",
+          "role": "科技报告作者单位",
+          "order": 2
+        },
+        {
+          "name": "华中科技大学",
+          "role": "科技报告作者单位",
+          "order": 3
+        },
+        {
+          "name": "中国机械科学研究总院集团有限公司",
+          "role": "科技报告作者单位",
+          "order": 4
+        },
+        {
+          "name": "湖南大学",
+          "role": "科技报告作者单位",
+          "order": 5
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "城市桥梁智能建造关键技术与装备年度报告（公开摘要）",
+          "url": "https://www.nstrs.cn/kjbg/SearchResult?q=BGID:2023YFC3806800",
+          "issuer": "中国科学技术信息研究所",
+          "kind": "国家科技报告公开摘要",
+          "access": "摘要公开，全文延期公开",
+          "locator": "报告编号：91420100177685789E--2023YFC3806800/01",
+          "report_id": "5978bf0aa86c45248b8949981fd548fa",
+          "content_type": "科技报告",
+          "source_type": "国家科技报告",
+          "publisher": "中国科学技术信息研究所"
+        }
+      ],
       "record_kind": "projects"
     },
     {
@@ -47045,6 +47619,138 @@
       "record_kind": "projects"
     },
     {
+      "id": "project-2022yfb4501800",
+      "title": "软件定义的泛在操作系统与环境",
+      "department": "科技部",
+      "year": "2022",
+      "specialty": "先进计算与新兴软件",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2022YFB4501800",
+      "organizations": [
+        {
+          "name": "南京大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "北京大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "复旦大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "之江实验室",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "麒麟软件有限公司",
+          "role": "参与单位",
+          "order": 5
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "软件定义的泛在操作系统与环境—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2022YFB4501800",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2022YFB4501800；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "高技术研究发展中心",
+      "lead": "李宣东",
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-2022yfb4501803",
+      "title": "面向智慧城市场景的泛在操作系统构造与应用",
+      "code": "2022YFB4501803",
+      "year": "2022",
+      "department": "科技部",
+      "programme": "国家重点研发计划",
+      "specialty": "先进计算与新兴软件",
+      "category": "课题",
+      "status": "年度报告",
+      "parent_code": "2022YFB4501800",
+      "parent_title": "软件定义的泛在操作系统与环境",
+      "organizations": [
+        {
+          "name": "复旦大学",
+          "role": "科技报告编制单位",
+          "order": 1
+        },
+        {
+          "name": "特斯联科技集团有限公司",
+          "role": "科技报告作者单位",
+          "order": 2
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "面向智慧城市场景的泛在操作系统构造与应用年度报告（公开摘要）",
+          "url": "https://www.nstrs.cn/kjbg/SearchResult?q=BGID:2022YFB4501803",
+          "issuer": "中国科学技术信息研究所",
+          "kind": "国家科技报告公开摘要",
+          "access": "摘要公开，全文延期公开",
+          "locator": "报告编号：425006117--2022YFB4501803/01",
+          "report_id": "bd56b598376940018430bb5e7aa44053",
+          "content_type": "科技报告",
+          "source_type": "国家科技报告",
+          "publisher": "中国科学技术信息研究所"
+        }
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-2022yfb4501801",
+      "title": "基于场景计算机的泛在操作系统元级化理论与方法",
+      "code": "2022YFB4501801",
+      "year": "2022",
+      "department": "科技部",
+      "programme": "国家重点研发计划",
+      "specialty": "先进计算与新兴软件",
+      "category": "课题",
+      "status": "年度报告",
+      "parent_code": "2022YFB4501800",
+      "parent_title": "软件定义的泛在操作系统与环境",
+      "organizations": [
+        {
+          "name": "南京大学",
+          "role": "科技报告编制单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "基于场景计算机的泛在操作系统元级化理论与方法年度报告（公开摘要）",
+          "url": "https://www.nstrs.cn/kjbg/SearchResult?q=BGID:2022YFB4501801",
+          "issuer": "中国科学技术信息研究所",
+          "kind": "国家科技报告公开摘要",
+          "access": "公开摘要",
+          "locator": "报告编号：12100000466007458M--2022YFB4501801/01",
+          "report_id": "2b3ff152e5ac4e03959434295dcba675",
+          "content_type": "科技报告",
+          "source_type": "国家科技报告",
+          "publisher": "中国科学技术信息研究所"
+        }
+      ],
+      "record_kind": "projects"
+    },
+    {
       "id": "project-2022yfc3801100",
       "title": "建筑与市政公用设施智慧运维理论与方法",
       "department": "科技部",
@@ -47105,6 +47811,167 @@
       "search_aliases": [
         "深城交",
         "深城交科技集团股份有限公司"
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-2022yfc3801102",
+      "title": "建筑与市政公用设施智慧运维性态全息快速感知与多源异构数据融合",
+      "code": "2022YFC3801102",
+      "year": "2022",
+      "department": "科技部",
+      "programme": "国家重点研发计划",
+      "specialty": "城镇可持续发展关键技术与装备",
+      "category": "课题",
+      "status": "年度报告",
+      "parent_code": "2022YFC3801100",
+      "parent_title": "建筑与市政公用设施智慧运维理论与方法",
+      "organizations": [
+        {
+          "name": "清华大学深圳国际研究生院",
+          "role": "科技报告编制单位",
+          "order": 1
+        },
+        {
+          "name": "哈尔滨工业大学",
+          "role": "科技报告编制单位",
+          "order": 2
+        },
+        {
+          "name": "深圳市城市交通规划设计研究中心股份有限公司",
+          "role": "科技报告编制单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "建筑与市政公用设施智慧运维性态全息快速感知与融合技术年度报告（公开摘要）",
+          "url": "https://www.nstrs.cn/kjbg/SearchResult?q=BGID:2022YFC3801102",
+          "issuer": "中国科学技术信息研究所",
+          "kind": "国家科技报告公开摘要",
+          "access": "公开摘要",
+          "locator": "报告编号：12440300455752807L--2022YFC3801102/01",
+          "report_id": "837a76929d654dde91b1cc36049b72c2",
+          "content_type": "科技报告",
+          "source_type": "国家科技报告",
+          "publisher": "中国科学技术信息研究所"
+        }
+      ],
+      "search_aliases": [
+        "深城交",
+        "深城交科技集团股份有限公司"
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2022yff0903200",
+      "title": "面向未来产业生态的科技服务平台技术研发与应用",
+      "department": "科技部",
+      "year": "2022",
+      "specialty": "文化科技与现代服务业",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2022YFF0903200",
+      "organizations": [
+        {
+          "name": "清华大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "北京大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "北京上奇数字科技有限公司",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "浙江大学科技园发展有限公司",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "启迪之星（北京）科技企业孵化器有限公司",
+          "role": "参与单位",
+          "order": 5
+        },
+        {
+          "name": "中国科学技术信息研究所",
+          "role": "参与单位",
+          "order": 6
+        },
+        {
+          "name": "中国科学院计算机网络信息中心",
+          "role": "参与单位",
+          "order": 7
+        },
+        {
+          "name": "中关村科学城科技服务业促进会",
+          "role": "参与单位",
+          "order": 8
+        },
+        {
+          "name": "深圳市赛瑞产业研究有限公司",
+          "role": "参与单位",
+          "order": 9
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "面向未来产业生态的科技服务平台技术研发与应用—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2022YFF0903200",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2022YFF0903200；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "高技术研究发展中心",
+      "lead": "陈劲",
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-2022yff0903205",
+      "title": "面向未来产业培育的创新服务平台应用示范研究",
+      "code": "2022YFF0903205",
+      "year": "2022",
+      "department": "科技部",
+      "programme": "国家重点研发计划",
+      "specialty": "文化科技与现代服务业",
+      "category": "课题",
+      "status": "年度报告",
+      "parent_code": "2022YFF0903200",
+      "parent_title": "面向未来产业生态的科技服务平台技术研发与应用",
+      "organizations": [
+        {
+          "name": "启迪之星（北京）科技企业孵化器有限公司",
+          "role": "科技报告编制单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "面向未来产业培育的创新服务平台应用示范研究年度报告（公开摘要）",
+          "url": "https://www.nstrs.cn/kjbg/SearchResult?q=BGID:2022YFF0903205",
+          "issuer": "中国科学技术信息研究所",
+          "kind": "国家科技报告公开摘要",
+          "access": "摘要公开，全文延期公开",
+          "locator": "报告编号：318184049--2022YFF0903205/01",
+          "report_id": "be48f26c28cb4ce588aae93c295c7751",
+          "content_type": "科技报告",
+          "source_type": "国家科技报告",
+          "publisher": "中国科学技术信息研究所"
+        }
       ],
       "record_kind": "projects"
     },
@@ -49229,6 +50096,96 @@
       "record_kind": "projects"
     },
     {
+      "id": "task-2019yfb2102703",
+      "title": "城市地面关键公共基础设施的性能评估、性能预测与安全预警",
+      "code": "2019YFB2102703",
+      "year": "2019",
+      "department": "科技部",
+      "programme": "国家重点研发计划",
+      "specialty": "物联网与智慧城市关键技术及示范",
+      "category": "课题",
+      "status": "最终报告",
+      "parent_code": "2019YFB2102700",
+      "parent_title": "城市地面基础设施群运行保障关键技术研究与应用示范",
+      "organizations": [
+        {
+          "name": "深圳市建筑科学研究院股份有限公司",
+          "role": "科技报告编制单位",
+          "order": 1
+        },
+        {
+          "name": "深圳市城市交通规划设计研究中心股份有限公司",
+          "role": "科技报告作者单位",
+          "order": 2
+        },
+        {
+          "name": "深圳大学",
+          "role": "科技报告作者单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "城市地面关键公共基础设施的性能评估、性能预测与安全预警最终报告（公开摘要）",
+          "url": "https://www.nstrs.cn/kjbg/SearchResult?q=BGID:2019YFB2102703",
+          "issuer": "中国科学技术信息研究所",
+          "kind": "国家科技报告公开摘要",
+          "access": "公开摘要",
+          "locator": "报告编号：665899831--2019YFB2102703/05",
+          "report_id": "9f662f027e424758b598326e4d54f840",
+          "content_type": "科技报告",
+          "source_type": "国家科技报告",
+          "publisher": "中国科学技术信息研究所"
+        }
+      ],
+      "search_aliases": [
+        "深城交",
+        "深城交科技集团股份有限公司"
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-2019yfb2102705",
+      "title": "城市地面关键公共基础设施运行保障平台与应用示范",
+      "code": "2019YFB2102705",
+      "year": "2019",
+      "department": "科技部",
+      "programme": "国家重点研发计划",
+      "specialty": "物联网与智慧城市关键技术及示范",
+      "category": "课题",
+      "status": "最终报告",
+      "parent_code": "2019YFB2102700",
+      "parent_title": "城市地面基础设施群运行保障关键技术研究与应用示范",
+      "organizations": [
+        {
+          "name": "深圳市城市交通规划设计研究中心股份有限公司",
+          "role": "科技报告编制单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "城市地面关键公共基础设施运行保障平台与应用示范最终报告（公开摘要）",
+          "url": "https://www.nstrs.cn/kjbg/SearchResult?q=BGID:2019YFB2102705",
+          "issuer": "中国科学技术信息研究所",
+          "kind": "国家科技报告公开摘要",
+          "access": "公开摘要",
+          "locator": "报告编号：671877217--2019YFB2102705/07",
+          "report_id": "45874b607f0a41babab52bc10c2d4c54",
+          "content_type": "科技报告",
+          "source_type": "国家科技报告",
+          "publisher": "中国科学技术信息研究所"
+        }
+      ],
+      "search_aliases": [
+        "深城交",
+        "深城交科技集团股份有限公司"
+      ],
+      "record_kind": "projects"
+    },
+    {
       "id": "project-2019yfb1600200",
       "title": "城市多模式交通网运行仿真系统平台开发",
       "department": "科技部",
@@ -49306,6 +50263,61 @@
       ],
       "managing_agency": "高技术研究发展中心",
       "lead": "任刚",
+      "search_aliases": [
+        "深城交",
+        "深城交科技集团股份有限公司"
+      ],
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-2019yfb1600204",
+      "title": "大规模交通网络混合交通流微观仿真技术",
+      "code": "2019YFB1600204",
+      "year": "2019",
+      "department": "科技部",
+      "programme": "国家重点研发计划",
+      "specialty": "综合交通运输与智能交通",
+      "category": "课题",
+      "status": "最终报告",
+      "parent_code": "2019YFB1600200",
+      "parent_title": "城市多模式交通网运行仿真系统平台开发",
+      "organizations": [
+        {
+          "name": "同济大学",
+          "role": "科技报告编制单位",
+          "order": 1
+        },
+        {
+          "name": "北京交通大学",
+          "role": "科技报告作者单位",
+          "order": 2
+        },
+        {
+          "name": "北京城建设计发展集团股份有限公司",
+          "role": "科技报告作者单位",
+          "order": 3
+        },
+        {
+          "name": "深圳市城市交通规划设计研究中心有限公司",
+          "role": "科技报告作者单位",
+          "order": 4
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "大规模交通网络混合交通流微观仿真技术最终报告（公开摘要）",
+          "url": "https://www.nstrs.cn/kjbg/SearchResult?q=BGID:2019YFB1600204",
+          "issuer": "中国科学技术信息研究所",
+          "kind": "国家科技报告公开摘要",
+          "access": "公开摘要",
+          "locator": "报告编号：425006125--2019YFB1600204/05",
+          "report_id": "71ee5c88374c4556b123fe6011ca3c92",
+          "content_type": "科技报告",
+          "source_type": "国家科技报告",
+          "publisher": "中国科学技术信息研究所"
+        }
+      ],
       "search_aliases": [
         "深城交",
         "深城交科技集团股份有限公司"
@@ -51297,6 +52309,46 @@
       "lead": "刘东波",
       "amount": "2986万元（中央财政经费）",
       "managing_agency": "高技术研究发展中心",
+      "record_kind": "projects"
+    },
+    {
+      "id": "task-2018yfb1601105",
+      "title": "支撑开放生态搭建的城市交通大数据智能计算云平台与应用示范",
+      "code": "2018YFB1601105",
+      "year": "2018",
+      "department": "科技部",
+      "programme": "国家重点研发计划",
+      "specialty": "综合交通运输与智能交通",
+      "category": "课题",
+      "status": "验收报告",
+      "parent_code": "2018YFB1601100",
+      "parent_title": "城市交通智能治理大数据计算平台及应用示范",
+      "organizations": [
+        {
+          "name": "深圳市城市交通规划设计研究中心股份有限公司",
+          "role": "科技报告编制单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "课题5支撑开放生态搭建的城市交通大数据智能计算云平台与应用示范最终报告（公开摘要）",
+          "url": "https://www.nstrs.cn/kjbg/SearchResult?q=BGID:2018YFB1601105",
+          "issuer": "中国科学技术信息研究所",
+          "kind": "国家科技报告公开摘要",
+          "access": "公开摘要",
+          "locator": "报告编号：671877217--2018YFB1601105/06",
+          "report_id": "fb0aac4455034e9e9db7e66a972110e1",
+          "content_type": "科技报告",
+          "source_type": "国家科技报告",
+          "publisher": "中国科学技术信息研究所"
+        }
+      ],
+      "search_aliases": [
+        "深城交",
+        "深城交科技集团股份有限公司"
+      ],
       "record_kind": "projects"
     },
     {
