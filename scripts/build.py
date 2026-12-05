@@ -203,7 +203,7 @@ def sync(source):
     }
     strategy = source / "部委战略方向"
     strategy_data = read_json(strategy / "数据/在线条目.json")
-    strategy_data["programmes"] = read_json(strategy / "数据/重点专项官方条目.json")
+    strategy_data["programmes"] = read_json(strategy / "数据/重点专项指南与通知.json") + read_json(strategy / "数据/国家科研项目清单.json")
     write_json(CONTENT / "strategy.json", strategy_data)
     targets = {}
     for path in [*sorted((strategy / "资料包").glob("*.zip")), *sorted(strategy.glob("*.csv"))]:
@@ -273,15 +273,38 @@ def build():
             item.pop("document", None)
             if not item["title"] or not item["evidence"]:
                 raise ValueError(f"Missing catalog evidence: {item['id']}")
+    project_records = [item for item in catalogs["programmes"] if item.get("record_kind") == "projects"]
+    project_codes = {item["code"]: item for item in project_records if item.get("code")}
+    if len(project_codes) != sum(bool(item.get("code")) for item in project_records):
+        raise ValueError("Duplicate project or task code")
     for item in catalogs["programmes"]:
-        if item.get("members") or item.get("category") not in {"指南方向", "拟立项项目", "指南发布通知"}:
-            raise ValueError(f"Invalid official programme record: {item['id']}")
-        if not all(item.get(key) for key in ["department", "year", "specialty", "batch"]):
-            raise ValueError(f"Missing official programme fields: {item['id']}")
+        if item.get("record_kind") == "guides":
+            if item.get("category") not in {"指南方向", "指南发布通知"} or item.get("members"):
+                raise ValueError(f"Invalid official guideline record: {item['id']}")
+            if not all(item.get(key) for key in ["department", "year", "specialty", "date", "evidence"]):
+                raise ValueError(f"Missing official guideline fields: {item['id']}")
+            for evidence in item["evidence"]:
+                host = urlsplit(evidence["url"]).hostname or ""
+                if not host.endswith(".gov.cn"):
+                    raise ValueError(f"Non-government guideline source: {item['id']} {host}")
+            continue
+        if item.get("record_kind") != "projects":
+            raise ValueError(f"Missing programme record kind: {item['id']}")
+        if item.get("members") or item.get("category") not in {"项目", "课题", "示范项目"}:
+            raise ValueError(f"Invalid official project record: {item['id']}")
+        if not all(item.get(key) for key in ["department", "year", "specialty", "status", "organizations"]):
+            raise ValueError(f"Missing official project fields: {item['id']}")
+        organizations = item["organizations"]
+        if [org["order"] for org in organizations] != list(range(1, len(organizations) + 1)) or len({org["name"] for org in organizations}) != len(organizations):
+            raise ValueError(f"Invalid project organization order: {item['id']}")
+        if item["category"] == "课题":
+            parent = project_codes.get(item.get("parent_code"))
+            if not parent or parent["category"] != "项目" or item.get("parent_title") != parent["title"] or item["specialty"] != parent["specialty"]:
+                raise ValueError(f"Invalid parent project: {item['id']}")
         for evidence in item["evidence"]:
             host = urlsplit(evidence["url"]).hostname or ""
-            if not host.endswith(".gov.cn") and host not in {"www.cae.cn", "www.nsfc.gov.cn"}:
-                raise ValueError(f"Non-government programme source: {item['id']} {host}")
+            if not host.endswith(".gov.cn") and host not in {"www.cae.cn", "www.nsfc.gov.cn", "www.nbsdc.cn"}:
+                raise ValueError(f"Non-government project source: {item['id']} {host}")
     for item in catalogs["carriers"]:
         if not all(item.get(key) for key in ["department", "year", "carrier_type", "batch", "title"]):
             raise ValueError(f"Incomplete official carrier row: {item['id']}")
