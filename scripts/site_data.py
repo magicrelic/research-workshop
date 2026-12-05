@@ -1,0 +1,128 @@
+"""Build independently cached lists and on-demand card bodies for the static site."""
+import hashlib
+import json
+from collections import defaultdict
+
+
+def compact(value):
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+
+
+def pack(records):
+    fields = list(dict.fromkeys(key for record in records for key in record))
+    return {"fields": fields, "rows": [[record.get(key) for key in fields] for record in records]}
+
+
+def build_site_data(out, config, awards, award_fields, application_regions,
+                    research, papers, source_sets, documents, catalogs, plain):
+    directory = out / "assets/data/v1"
+    directory.mkdir(parents=True)
+    manifest = {"config": config, "awardFields": award_fields,
+                "applicationRegions": application_regions, "views": {}, "resources": {},
+                "documentsIndex": {}, "sourceOwners": {}, "routes": {},
+                "documents": {}, "sourceSets": {}, "catalogs": {}}
+
+    def write(name, payload):
+        # Stable paths survive routine Pages redeploys; the query hash invalidates only changed content.
+        data = "window.RESEARCH_CHUNKS[" + compact(name) + "]=" + compact(payload) + ";\n"
+        (directory / (name + ".js")).write_text(data, encoding="utf-8")
+        manifest["resources"][name] = hashlib.sha256(data.encode()).hexdigest()[:12]
+        return name
+
+    def texts(value):
+        if isinstance(value, str):
+            return [plain(value)]
+        if isinstance(value, dict):
+            return [text for item in value.values() for text in texts(item)]
+        if isinstance(value, list):
+            return [text for item in value for text in texts(item)]
+        return [str(value)] if value is not None else []
+
+    def split_records(view, records, fields, buckets=64):
+        bodies = defaultdict(dict)
+        id_key = "序号" if view["kind"] == "awards" else "id"
+
+        def listing(raw):
+            identifier = raw[id_key]
+            bucket = int(hashlib.sha256(identifier.encode()).hexdigest()[:8], 16) % buckets
+            body = {key: value for key, value in raw.items() if key != "members"}
+            if "members" in raw:
+                body["members"] = raw["members"]
+            bodies[bucket][identifier] = body
+            item = {key: raw[key] for key in fields if key in raw}
+            item["_detail"] = f"detail-{view['id']}-{bucket}"
+            if view["kind"] == "awards":
+                extra = [raw.get(key, "") for key in ["技术创新点（来源归纳）", "应用及科学影响（公开披露）"]]
+            else:
+                extra = list(dict.fromkeys(texts({key: value for key, value in raw.items() if key not in fields and key != "members"})))
+            item["_searchExtra"] = " ".join(extra)
+            if "members" in raw:
+                item["members"] = [listing(child) for child in raw["members"]]
+                item["_searchExtra"] += " " + " ".join(texts(raw["members"]))
+            return item
+
+        result = [listing(raw) for raw in records]
+        for bucket, body in sorted(bodies.items()):
+            write(f"detail-{view['id']}-{bucket}", body)
+        return pack(result)
+
+    tabs = [view for tab in config["tabs"] for view in [tab, *tab.get("children", [])]]
+    for view in tabs:
+        identifier, kind = view["id"], view["kind"]
+        manifest["routes"][identifier] = identifier
+        if kind in {"papers", "sources"}:
+            for item in papers if kind == "papers" else source_sets[view["dataset"]]:
+                manifest["sourceOwners"][item["id"]] = identifier
+        for document in [view.get("document"), *view.get("relatedDocuments", [])]:
+            if document:
+                manifest["routes"]["doc/" + document] = identifier
+    manifest["routes"].update(config.get("routeAliases", {}))
+    for paper in papers:
+        if paper.get("note"):
+            owner = manifest["sourceOwners"][paper["id"]]
+            manifest["routes"]["doc/" + paper["note"]] = owner
+            manifest["documentsIndex"][paper["note"]] = {"view": owner, "paper": paper["id"]}
+    for identifier, document in documents.items():
+        entry = manifest["documentsIndex"].setdefault(identifier, {})
+        entry["resource"] = write("document-" + identifier, document)
+
+    catalog_fields = {
+        "policies": ["id", "title", "department", "issuers", "date", "parentId"],
+        "programmes": ["id", "title", "department", "year", "specialty", "record_kind", "category", "date", "organizations", "code", "parent_code", "parent_title"],
+        "carriers": ["id", "title", "department", "year", "domains", "carrier_type", "unit_groups"],
+        "engineering": ["id", "title", "department", "issuers", "year", "category", "programme", "regions", "organizations"],
+    }
+    for view in tabs:
+        identifier, kind = view["id"], view["kind"]
+        if kind == "catalog" and view["dataset"] == "programmes":
+            records = catalogs["programmes"]
+            modes = {}
+            for mode in ["guides", "projects"]:
+                selected = [raw for raw in records if raw["record_kind"] == mode]
+                payload = split_records({**view, "id": identifier + "-" + mode}, selected, catalog_fields["programmes"])
+                modes[mode] = {"count": len(selected), "resource": write("list-" + identifier + "-" + mode, payload)}
+            manifest["views"][identifier] = {"count": len(records), "resource": modes["guides"]["resource"], "modes": modes,
+                                             "index": write("index-" + identifier, {raw["id"]: raw["record_kind"] for raw in records})}
+            continue
+        if kind == "awards":
+            records = awards
+            payload = split_records(view, records, ["序号", "正式项目名称", "原始获奖编号", "等级", "奖励年度", "领域分类", "最新编号检索归类（分析）", "完整主要完成人（顺序）", "完整单位名单", "奖种"])
+        elif kind == "catalog":
+            records = catalogs[view["dataset"]]
+            payload = split_records(view, records, catalog_fields[view["dataset"]])
+        elif kind == "sources":
+            records = source_sets[view["dataset"]]
+            payload = split_records(view, records, ["id", "title", "domains", "category", "summary", "stage", "locations", "region", "date", "evidence_type", "url"], buckets=8)
+        elif kind == "papers":
+            records = papers
+            payload = pack([{**raw, "_searchExtra": plain(documents[raw["note"]]["html"]) if raw.get("note") else ""} for raw in records])
+        elif kind == "research":
+            records = research["nodes"]
+            citations = papers + source_sets["breakthroughs"]
+            payload = {"graph": research, "citations": [{**{key: raw[key] for key in ["id", "title", "venue", "evidence_type", "year", "date", "url"] if key in raw}, "_searchExtra": " ".join(texts(raw))} for raw in citations]}
+        else:
+            document = documents[view["document"]]
+            records = document["sections"] or [document]
+            payload = document
+        manifest["views"][identifier] = {"count": len(records), "resource": write("list-" + identifier, payload)}
+    return manifest

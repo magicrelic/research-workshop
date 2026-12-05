@@ -13,6 +13,8 @@ from urllib.parse import unquote, urlsplit
 
 import markdown
 
+from site_data import build_site_data, compact
+
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
 
@@ -439,13 +441,13 @@ def build():
     asset_names = ["app.js", "style.css", "brand.svg"]
     for name in asset_names:
         shutil.copyfile(ROOT / "assets" / name, out / "assets" / name)
-    payload = {"config": config, "awards": awards, "awardFields": award_fields, "applicationRegions": application_regions, "research": research, "papers": papers, "sourceSets": source_sets, "documents": documents, "catalogs": catalogs}
-    data = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
-    (out / "assets/data.js").write_text("window.RESEARCH_DATA=" + data + ";\n", encoding="utf-8")
+    bootstrap = build_site_data(out, config, awards, award_fields, application_regions,
+                                research, papers, source_sets, documents, catalogs, plain)
     index = (ROOT / "index.html").read_text(encoding="utf-8")
-    asset_content = "".join((ROOT / "assets" / name).read_text(encoding="utf-8") for name in asset_names)
-    version = hashlib.sha256((data + index + asset_content).encode()).hexdigest()[:12]
-    for asset in ["data.js", *asset_names]:
+    # Inline metadata only; preload the current route's list without requesting other tabs.
+    index = index.replace("/* SITE_BOOTSTRAP */", "window.RESEARCH_DATA=" + compact(bootstrap).replace("<", "\\u003c") + ";")
+    for asset in asset_names:
+        version = hashlib.sha256((out / "assets" / asset).read_bytes()).hexdigest()[:12]
         index = index.replace(f"assets/{asset}", f"assets/{asset}?v={version}")
     (out / "index.html").write_text(index, encoding="utf-8")
     (out / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
