@@ -224,6 +224,12 @@ def build():
             item.pop("download", None)
             if not item["title"] or not item["evidence"]:
                 raise ValueError(f"Missing catalog evidence: {item['id']}")
+    for item in catalogs["carriers"]:
+        if not item["summary"] or not item["carrier_types"] or not item["batches"]:
+            raise ValueError(f"Incomplete carrier layout: {item['id']}")
+        for batch in item["batches"]:
+            if batch["carrier_type"] not in item["carrier_types"] or not batch["url"] or not batch["directions"]:
+                raise ValueError(f"Incomplete carrier batch: {item['id']}")
     with (CONTENT / "awards.csv").open(encoding="utf-8-sig", newline="") as f:
         awards = list(csv.DictReader(f))
     award_fields = read_json(CONTENT / "award-fields.json")
