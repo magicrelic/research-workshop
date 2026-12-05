@@ -160,7 +160,7 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             payload = split_records(view, records, catalog_fields[view["dataset"]], search=search)
         elif kind == "sources":
             records = source_sets[view["dataset"]]
-            payload = split_records(view, records, ["id", "title", "domains", "category", "organization", "summary", "stage", "locations", "region", "date", "evidence_type", "url"], buckets=8)
+            payload = split_records(view, records, ["id", "title", "domains", "category", "organization", "summary", "application_scope", "application_period", "benefits_summary", "stage", "locations", "region", "date", "evidence_type", "url"], buckets=8)
         elif kind == "papers":
             records = papers
             payload = pack([{**raw, "_searchExtra": plain(documents[raw["note"]]["html"]) if raw.get("note") else ""} for raw in records])

@@ -145,7 +145,8 @@ def source_items(items, html):
 
 
 def industry_items(records, html):
-    fields = ["id", "title", "date", "url", "domains", "region", "locations", "organization", "operators", "stage", "summary"]
+    fields = ["id", "title", "date", "url", "domains", "region", "locations", "organization", "operators", "stage", "summary",
+              "application_scope", "application_period", "benefits_summary"]
     return source_items([{key: item[key] for key in fields} for item in records], html)
 
 
@@ -388,7 +389,11 @@ def build():
             raise ValueError(f"Missing industry progress: {item['id']}")
         if not isinstance(item["locations"], list) or not isinstance(item["operators"], list):
             raise ValueError(f"Invalid industry application metadata: {item['id']}")
-        validate_public_copy(item["id"], item["html"] + item["summary"])
+        if not isinstance(item["application_scope"], list) or any(not isinstance(value, str) or not value.strip() for value in item["application_scope"]):
+            raise ValueError(f"Invalid industry application scope: {item['id']}")
+        if any(not isinstance(item[key], str) for key in ["application_period", "benefits_summary"]):
+            raise ValueError(f"Invalid industry outcome fields: {item['id']}")
+        validate_public_copy(item["id"], item["html"] + item["summary"] + " ".join(item["application_scope"]) + item["application_period"] + item["benefits_summary"])
         if not 15 <= len(item["summary"]) <= 90 or item["summary"] in plain(item["html"]):
             raise ValueError(f"Industry conclusion needs independent synthesis: {item['id']}")
         if any(label in item["html"] for label in ["企业与地区", "行业变化", "技术推进", "适用说明"]):

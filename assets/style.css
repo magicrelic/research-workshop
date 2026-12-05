@@ -75,6 +75,7 @@ main:focus { outline:none; }
 .frontier-mobile-heading { display:none; }
 .frontier-empty { padding:20px 0; color:var(--muted); font-size:.875rem; text-align:center; }
 .catalog-table { width:100%; min-width:1000px; table-layout:fixed; border-spacing:0; font-size:.875rem; line-height:1.8; }
+.industry-table { min-width:1400px; }
 .catalog-table thead { position:sticky; top:0; z-index:2; background:var(--wash); }
 .catalog-table th { text-align:left; height:55px; padding:10px 12px; border-block:1px solid var(--line); color:var(--muted); font-weight:550; vertical-align:middle; }
 .catalog-table td { padding:18px 12px; border-bottom:1px solid var(--line); vertical-align:top; overflow-wrap:anywhere; }

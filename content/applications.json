@@ -20,8 +20,14 @@
     ],
     "stage": "推广应用",
     "summary": "气象AI的产品壁垒扩展到观测接入、预测和行业决策；开放工具链已被气象机构与电网业务采用。",
+    "application_scope": [
+      "以色列气象局：每日最高8次高分辨率预报",
+      "SPP与Hitachi：风电预测"
+    ],
+    "application_period": "",
+    "benefits_summary": "以色列气象局2.5公里方案：计算时间较传统CPU数值模式减少90%。",
     "category": "地球科学",
-    "html": "<p><strong>企业：</strong> NVIDIA<br />\n<strong>应用单位：</strong> 以色列气象局；Southwest Power Pool<br />\n<strong>应用地区：</strong> 以色列；美国（SPP电网区域）<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将数据同化、中期预报、短临与降尺度连接为可部署工具链，使企业能够建设专用预报系统。Earth2Studio连接模型和推理流程，PhysicsNeMo支持定制训练；扩散模型负责细尺度生成，并把新观测融入预测。</p>\n<h4>最新进展</h4>\n<p>2026-09-21：2026年1月开放模型家族，支持15天全球预报与局地风暴预报；9月进一步加入最新观测约束。以色列气象局披露，其2.5公里AI方案相比CPU数值模式计算时间减少90%。</p>\n<h4>应用规模</h4>\n<p>以色列气象局已运行CorrDiff，每日最高生成8次高分辨率预报；美国SPP与Hitachi将Earth-2用于日内及日前风电预测。</p>\n<h4>应用成效</h4>\n<p>以色列气象局2.5公里分辨率方案的计算时间较CPU集群传统数值模式减少90%；对应特定模型与计算配置。</p>\n<h4>行业趋势</h4>\n<p>气象AI从单模型精度竞争走向行业预报平台，服务电力交易、风光运行、保险和灾害管理。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://blogs.nvidia.com/blog/nvidia-earth-2-open-models/\">NVIDIA产品发布</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://developer.nvidia.com/blog/turn-your-latest-observations-into-timely-weather-decisions-with-nvidia-earth-2\">NVIDIA技术更新</a>。</p>"
+    "html": "<p><strong>企业：</strong> NVIDIA<br />\n<strong>应用单位：</strong> 以色列气象局；Southwest Power Pool<br />\n<strong>应用地区：</strong> 以色列；美国（SPP电网区域）<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将数据同化、中期预报、短临与降尺度连接为可部署工具链，使企业能够建设专用预报系统。Earth2Studio连接模型和推理流程，PhysicsNeMo支持定制训练；扩散模型负责细尺度生成，并把新观测融入预测。</p>\n<h4>最新进展</h4>\n<p>2026-09-21：2026年1月开放模型家族，支持15天全球预报与局地风暴预报；9月进一步加入最新观测约束。以色列气象局披露，其2.5公里AI方案相比CPU数值模式计算时间减少90%。</p>\n<h4>应用规模</h4>\n<p>以色列气象局已运行CorrDiff，每日最高生成8次高分辨率预报；美国SPP与Hitachi将Earth-2用于日内及日前风电预测。</p>\n<h4>应用成效</h4>\n<p>以色列气象局2.5公里分辨率方案的计算时间较CPU集群传统数值模式减少90%；对应特定模型与计算配置。</p>\n<h4>行业带动</h4>\n<p>以色列气象局与SPP电网分别将开放气象模型用于业务预报和风电预测，应用已跨气象与电力领域。</p>\n<h4>行业趋势</h4>\n<p>气象AI从单模型精度竞争走向行业预报平台，服务电力交易、风光运行、保险和灾害管理。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://blogs.nvidia.com/blog/nvidia-earth-2-open-models/\">NVIDIA产品发布</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://developer.nvidia.com/blog/turn-your-latest-observations-into-timely-weather-decisions-with-nvidia-earth-2\">NVIDIA技术更新</a>。</p>"
   },
   {
     "id": "T49",
@@ -42,8 +48,14 @@
     ],
     "stage": "规模应用",
     "summary": "公众政务AI已形成持续服务规模，下一步产品竞争集中于跨系统办事能力与人工协同。",
+    "application_scope": [
+      "注册用户逾220万、智能服务逾820万次",
+      "截至2026-12-01"
+    ],
+    "application_period": "2025-02起",
+    "benefits_summary": "2026年6月：问答一次解答精准率逾94%，用户满意度逾92%。",
     "category": "信息科学",
-    "html": "<p><strong>企业：</strong> 深圳市政务服务和数据管理局<br />\n<strong>应用单位：</strong> 深圳市政务服务和数据管理局<br />\n<strong>应用地区：</strong> 中国广东深圳<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将咨询、预约、辅助申报、查询和部分事项办理接入统一AI服务入口。政务知识、业务语义和任务编排连接办事系统，疑难事项由专业人工客服承接。</p>\n<h4>最新进展</h4>\n<p>2026-12-01：2026年12月发布AI原生超级政务智能体架构；新增记忆、技能、网关等能力按2027—2029年计划建设。</p>\n<h4>应用规模</h4>\n<p>自2025年2月上线，截至2026年12月1日注册用户逾220万，智能服务逾820万次。</p>\n<h4>应用成效</h4>\n<p>2026年6月披露应答率逾98%、问答一次解答精准率逾94%、满意度逾92%；指标对应客服服务，服务次数涵盖多类交互。</p>\n<h4>行业趋势</h4>\n<p>数字政府从共享问答服务向统一任务执行和跨部门办事平台演进。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13090642.html\">深圳政数局服务运行及新架构</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/mpost_12802953.html\">深圳智能客服服务表现</a>。</p>"
+    "html": "<p><strong>企业：</strong> 深圳市政务服务和数据管理局<br />\n<strong>应用单位：</strong> 深圳市政务服务和数据管理局<br />\n<strong>应用地区：</strong> 中国广东深圳<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将咨询、预约、辅助申报、查询和部分事项办理接入统一AI服务入口。政务知识、业务语义和任务编排连接办事系统，疑难事项由专业人工客服承接。</p>\n<h4>最新进展</h4>\n<p>2026-12-01：2026年12月发布AI原生超级政务智能体架构；新增记忆、技能、网关等能力按2027—2029年计划建设。</p>\n<h4>应用规模</h4>\n<p>截至2026年12月1日，注册用户逾220万，智能服务逾820万次。</p>\n<h4>应用时间</h4>\n<p>2025-02起</p>\n<h4>应用成效</h4>\n<p>2026年6月披露应答率逾98%、问答一次解答精准率逾94%、满意度逾92%；指标对应客服服务，服务次数涵盖多类交互。</p>\n<h4>行业带动</h4>\n<p>专业人工客服联动6个部门及各区政务服务中心，覆盖90%以上咨询业务领域。</p>\n<h4>行业趋势</h4>\n<p>数字政府从共享问答服务向统一任务执行和跨部门办事平台演进。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13090642.html\">深圳政数局服务运行及新架构</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/mpost_12802953.html\">深圳智能客服服务表现</a>。</p>"
   },
   {
     "id": "T51",
@@ -65,8 +77,14 @@
     ],
     "stage": "规模应用",
     "summary": "城市数据产品已从数据查询扩展为银行联合建模与信用决策服务，持续调用和客户融资体现运营价值。",
+    "application_scope": [
+      "58家商业银行、50余款征信产品",
+      "累计调用逾2.41亿次、服务企业逾97万家"
+    ],
+    "application_period": "基础平台：2022-01起",
+    "benefits_summary": "截至2026-08，平台累计服务融资10316.33亿元，首贷企业逾13万家。",
     "category": "信息科学",
-    "html": "<p><strong>企业：</strong> 深圳征信服务有限公司、深智城集团<br />\n<strong>应用单位：</strong> 深圳征信服务有限公司；合作商业银行<br />\n<strong>应用地区：</strong> 中国广东深圳<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>公共信用与商业数据连接企业画像、信贷报告和可联合建模的AI特征平台。融合工商、司法、税务、海关、电力及信贷数据，按企业与时间组织多维特征。</p>\n<h4>最新进展</h4>\n<p>2026-09-15：截至2026年8月，服务14家银行联合建模，形成32个定制模型；9月披露最新运营数据。</p>\n<h4>应用规模</h4>\n<p>对接58家商业银行、50余款数据征信产品，累计调用逾2.41亿次；平台累计服务企业逾97万家。</p>\n<h4>应用成效</h4>\n<p>自2022年1月运营至2026年8月，累计服务融资10316.33亿元，其中首贷企业逾13万家；融资额为综合平台服务规模。</p>\n<h4>行业趋势</h4>\n<p>公共数据运营向高频数据产品、联合建模和持续信用服务拓展。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://finance.sina.com.cn/roll/2026-09-15/doc-inirxats8584621.shtml\">深圳金融发布平台运营数据</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://credit.zs.gov.cn/NEWXYDTDETAIL/44de8ab30b844b95b01cbeca81fcfcdb/.html\">信用中山转载深圳特区报</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sz.gov.cn/szzsj/gkmlpt/content/12/12927/post_12927003.html\">深圳政数局公共数据运营实绩</a>。</p>"
+    "html": "<p><strong>企业：</strong> 深圳征信服务有限公司、深智城集团<br />\n<strong>应用单位：</strong> 深圳征信服务有限公司；合作商业银行<br />\n<strong>应用地区：</strong> 中国广东深圳<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>公共信用与商业数据连接企业画像、信贷报告和可联合建模的AI特征平台。融合工商、司法、税务、海关、电力及信贷数据，按企业与时间组织多维特征。</p>\n<h4>最新进展</h4>\n<p>2026-09-15：信用决策特征平台已进入银行联合建模应用，2026年9月发布最新运营数据。</p>\n<h4>应用规模</h4>\n<p>对接58家商业银行、50余款数据征信产品，累计调用逾2.41亿次；平台累计服务企业逾97万家。</p>\n<h4>应用时间</h4>\n<p>基础平台：2022-01起</p>\n<h4>应用成效</h4>\n<p>自2022年1月运营至2026年8月，累计服务融资10316.33亿元，其中首贷企业逾13万家；融资额为综合平台服务规模。</p>\n<h4>行业带动</h4>\n<p>14家银行参与联合建模，形成32个定制模型，拓展了银行与公共数据运营方的联合开发。</p>\n<h4>行业趋势</h4>\n<p>公共数据运营向高频数据产品、联合建模和持续信用服务拓展。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://finance.sina.com.cn/roll/2026-09-15/doc-inirxats8584621.shtml\">深圳金融发布平台运营数据</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://credit.zs.gov.cn/NEWXYDTDETAIL/44de8ab30b844b95b01cbeca81fcfcdb/.html\">信用中山转载深圳特区报</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sz.gov.cn/szzsj/gkmlpt/content/12/12927/post_12927003.html\">深圳政数局公共数据运营实绩</a>。</p>"
   },
   {
     "id": "T01",
@@ -88,6 +106,12 @@
     ],
     "stage": "推广应用",
     "summary": "算法智能体的交付物延伸到生产算法；在已高度优化的物流与软件流程中，继续挖掘可量化的性能收益。",
+    "application_scope": [
+      "FM Logistic：1座电商仓、逾17700个货位",
+      "JetBrains：IDE算法集成测试"
+    ],
+    "application_period": "",
+    "benefits_summary": "仓库路径较原优化算法再改善10.4%；年化少行驶逾1.5万公里。",
     "category": "信息科学",
     "html": "<p><strong>企业：</strong> Google DeepMind、Google Cloud<br />\n<strong>应用单位：</strong> FM Logistic；JetBrains<br />\n<strong>应用地区：</strong> 波兰（电商仓）<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把代码生成、自动测评和进化搜索组成算法改进系统，直接优化真实业务中的目标函数。业务方提供可运行代码、限制和评价函数，智能体迭代修改算法并用执行结果筛选；同一机制已用于Google计算资源调度。</p>\n<h4>最新进展</h4>\n<p>2026-07-10：2026年7月在Google Cloud正式商用；FM Logistic已将生成算法用于仓库拣选，JetBrains完成索引算法的集成测试。</p>\n<h4>应用规模</h4>\n<p>FM Logistic在波兰1座全天运行的电商仓应用，覆盖逾17,700个拣选货位、每班数十名作业人员；2026年6月发布客户运行结果。</p>\n<h4>应用成效</h4>\n<p>仓库路径相对既有优化算法再改善10.4%，年化减少作业人员行驶距离逾15,000公里，无需扩建仓储或车队。JetBrains合成基准改善15%—20%；完整IDE测试的最佳候选由17.4±0.5秒降至16.6±0.2秒，5个候选中2个有统计显著改善。</p>\n<h4>行业趋势</h4>\n<p>产业智能体开始深入调度、编译和存储等核心算法，新增价值来自实际性能提升，而非仅完成自然语言交互。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cloud.google.com/blog/products/ai-machine-learning/alphaevolve-is-available-for-everyone\">Google Cloud产品发布</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.fmlogistic.pl/en/blog/artificial-intelligence-logistics-warehousing/\">FM Logistic客户运行介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cloud.google.com/blog/products/ai-machine-learning/how-fm-logistic-tackled-the-traveling-salesman-problem-at-warehouse-scale-with-alphaevolve\">Google Cloud与FM Logistic技术复盘</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://blog.jetbrains.com/ai/2026/05/how-we-use-alphaevolve-to-make-complex-ide-algorithms-faster/\">JetBrains客户性能测试</a>。</p>"
   },
@@ -110,8 +134,14 @@
     ],
     "stage": "规模应用",
     "summary": "共享AI底座与部门定制助手已实现跨政府规模使用，平台运营成为政务AI产品化的重要能力。",
+    "application_scope": [
+      "月活逾7.3万人",
+      "逾7700个定制Pair助手"
+    ],
+    "application_period": "Pair Chat：2023年起",
+    "benefits_summary": "",
     "category": "信息科学",
-    "html": "<p><strong>企业：</strong> Open Government Products、GovTech Singapore<br />\n<strong>应用单位：</strong> 新加坡公共部门<br />\n<strong>应用地区：</strong> 新加坡<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>共享安全AI助手支撑研究、文稿、数据分析和部门定制工作流。统一模型与知识工具供给，部门按业务构建专用助手。</p>\n<h4>最新进展</h4>\n<p>2026-08-20：2026年国家AI战略更新披露Pair及AIBots的实际使用情况；8月GovTech继续列为政府共享AI产品。</p>\n<h4>应用规模</h4>\n<p>Pair累计触达逾80%公务人员，月活用户逾7.3万，已建立逾7700个定制Pair助手。</p>\n<h4>应用成效</h4>\n<p>已用于政务研究、文稿起草和数据分析；公开报告未提供Pair整体节省工时或财政收益的统一测算。</p>\n<h4>行业趋势</h4>\n<p>政务AI平台建设转向共享能力、部门定制及长期活跃运营。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://isomer-user-content.by.gov.sg/39/73e87bfe-77af-4fd5-8d8b-445fa7068b76/NAIS_update.pdf#page=14\">新加坡国家AI战略2026更新，政府应用</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.tech.gov.sg/about-us/what-we-do/govtech-role-in-digital-transformation-for-the-public-sector/ai-and-data-in-singapore-government/\">新加坡GovTech AI及数据服务</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pair.gov.sg/pages/about\">Pair政府产品介绍</a>。</p>"
+    "html": "<p><strong>企业：</strong> Open Government Products、GovTech Singapore<br />\n<strong>应用单位：</strong> 新加坡公共部门<br />\n<strong>应用地区：</strong> 新加坡<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>共享安全AI助手支撑研究、文稿、数据分析和部门定制工作流。统一模型与知识工具供给，部门按业务构建专用助手。</p>\n<h4>最新进展</h4>\n<p>2026-08-20：2026年国家AI战略更新披露Pair及AIBots的实际使用情况；8月GovTech继续列为政府共享AI产品。</p>\n<h4>应用规模</h4>\n<p>Pair累计触达逾80%公务人员，月活用户逾7.3万，已建立逾7700个定制Pair助手。</p>\n<h4>应用时间</h4>\n<p>Pair Chat：2023年起</p>\n<h4>应用成效</h4>\n<p>已用于政务研究、文稿起草和数据分析；公开报告未提供Pair整体节省工时或财政收益的统一测算。</p>\n<h4>行业趋势</h4>\n<p>政务AI平台建设转向共享能力、部门定制及长期活跃运营。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://isomer-user-content.by.gov.sg/39/73e87bfe-77af-4fd5-8d8b-445fa7068b76/NAIS_update.pdf#page=14\">新加坡国家AI战略2026更新，政府应用</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.tech.gov.sg/about-us/what-we-do/govtech-role-in-digital-transformation-for-the-public-sector/ai-and-data-in-singapore-government/\">新加坡GovTech AI及数据服务</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pair.gov.sg/pages/about\">Pair政府产品介绍</a>。</p>"
   },
   {
     "id": "T52",
@@ -134,8 +164,14 @@
     ],
     "stage": "推广应用",
     "summary": "数据平台正在成为企业智能体的运行底座，权限、业务上下文与持续记忆共同形成产品竞争力。",
+    "application_scope": [
+      "企业平台已构建逾10万个智能体",
+      "构建量含不同阶段实例"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "信息科学",
-    "html": "<p><strong>企业：</strong> Databricks<br />\n<strong>应用单位：</strong> AstraZeneca；7-Eleven；Fox Corporation；Block；FinThrive<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将企业数据检索、文档处理、工具调用、评估与智能体运行纳入统一平台。Unity Catalog控制数据与工具访问；Lakebase支撑长期记忆，运行轨迹可回到数据平台分析。</p>\n<h4>最新进展</h4>\n<p>2026-10-20：2026年6月扩展开发平台，10月发布长期记忆Beta；已有具名客户发布应用。</p>\n<h4>应用规模</h4>\n<p>截至2026年6月厂商披露已构建逾10万个智能体，年化处理量逾10的15次方tokens；构建量包含不同阶段实例。</p>\n<h4>应用成效</h4>\n<p>厂商内部测试中带记忆智能体通过任务数约为无记忆的3倍，并减少耗时和token用量；不等同于客户经营收益。</p>\n<h4>行业趋势</h4>\n<p>数据平台向企业智能体的上下文与运行基础设施延伸。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.databricks.com/blog/agent-bricks-dais-2026\">Databricks2026平台及客户进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.databricks.com/blog/introducing-agent-memory-databricks\">Databricks智能体记忆产品更新</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.databricks.com/blog/agent-bricks-knowledge-assistant-now-generally-available-turning-enterprise-knowledge-answers\">Databricks与FinThrive客户应用</a>。</p>"
+    "html": "<p><strong>企业：</strong> Databricks<br />\n<strong>应用单位：</strong> AstraZeneca；7-Eleven；Fox Corporation；Block；FinThrive<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将企业数据检索、文档处理、工具调用、评估与智能体运行纳入统一平台。Unity Catalog控制数据与工具访问；Lakebase支撑长期记忆，运行轨迹可回到数据平台分析。</p>\n<h4>最新进展</h4>\n<p>2026-10-20：2026年6月扩展开发平台，10月发布长期记忆Beta；已有具名客户发布应用。</p>\n<h4>应用规模</h4>\n<p>截至2026年6月厂商披露已构建逾10万个智能体，年化处理量逾10的15次方tokens；构建量包含不同阶段实例。</p>\n<h4>应用成效</h4>\n<p>厂商内部测试中带记忆智能体通过任务数约为无记忆的3倍，并减少耗时和token用量；不等同于客户经营收益。</p>\n<h4>行业带动</h4>\n<p>AstraZeneca、7-Eleven、Fox、Block等客户已发布应用，覆盖医药、零售、传媒和金融科技。</p>\n<h4>行业趋势</h4>\n<p>数据平台向企业智能体的上下文与运行基础设施延伸。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.databricks.com/blog/agent-bricks-dais-2026\">Databricks2026平台及客户进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.databricks.com/blog/introducing-agent-memory-databricks\">Databricks智能体记忆产品更新</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.databricks.com/blog/agent-bricks-knowledge-assistant-now-generally-available-turning-enterprise-knowledge-answers\">Databricks与FinThrive客户应用</a>。</p>"
   },
   {
     "id": "T06",
@@ -154,6 +190,11 @@
     ],
     "stage": "推广应用",
     "summary": "工程AI的产品化路径是嵌入设计、仿真和优化主流程；物理模型与专业软件的协同构成主要竞争基础。",
+    "application_scope": [
+      "Innomotics：功率电子数字孪生"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "工程技术科学",
     "html": "<p><strong>企业：</strong> Synopsys、Ansys<br />\n<strong>应用单位：</strong> Innomotics<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把生成几何、快速物理预测、网格问题处理和设计优化纳入同一工业软件体系。物理仿真提供训练与校核，AI代理加速设计空间搜索，智能体处理设置和前处理中的专业操作。</p>\n<h4>最新进展</h4>\n<p>2026-03-11：2026 R1集成GeomAI、SimAI—optiSLang连接器及TwinAI更新；网格智能体为探索功能，验证智能体处于早期客户评估。Innomotics已用降阶模型构建功率电子数字孪生。</p>\n<h4>应用成效</h4>\n<p>数字孪生可实时估计功率单元中难以直接测量的IGBT内部温度，为驱动控制器提供安全与效率决策输入。</p>\n<h4>行业趋势</h4>\n<p>工程AI正融入专业软件的原生工作流，向设计、仿真、优化连续协作发展。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://news.synopsys.com/2026-03-11-Synopsys-Launches-Ansys-2026-R1-to-Re-Engineer-Engineering-with-Joint-Solutions-and-AI-Powered-Products\">Synopsys产品发布</a>。</p>"
   },
@@ -174,6 +215,11 @@
     ],
     "stage": "研发验证",
     "summary": "工程AI正连接场地约束、土方方案与图纸生产，已出现具名试用，公开收益仍集中于单一工作环节。",
+    "application_scope": [
+      "Pennoni：早期试用"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "工程技术科学",
     "html": "<p><strong>企业：</strong> Bentley Systems<br />\n<strong>应用单位：</strong> Pennoni<br />\n<strong>应用阶段：</strong> 研发验证</p>\n<h4>关键突破</h4>\n<p>在场地工程软件内结合自然语言Copilot、土方方案优化和图纸自动生产。以iModels和工程项目数据组织数字孪生，连接场地、排水与设计约束。</p>\n<h4>最新进展</h4>\n<p>2025-05-21：Pennoni参与早期试用；2026年在售产品资料继续提供AI场地设计和方案比较能力。</p>\n<h4>应用规模</h4>\n<p>公开具名试用方为Pennoni；未公布OpenSite+跨项目应用数量。</p>\n<h4>应用成效</h4>\n<p>厂商称图纸标注、排版与出图最高可加快至10倍；该指标对应出图环节，未披露整项目实测收益。</p>\n<h4>行业趋势</h4>\n<p>工程AI产品逐步覆盖概念设计至施工图的连续专业流程。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.bentley.com/en/blog/insights-from-pennoni-how-opensite-plus-is-changing-site-design/\">Bentley与Pennoni试用介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.bentley.com/products/opensite/\">Bentley当前产品资料</a>。</p>"
   },
@@ -192,6 +238,9 @@
     "operators": [],
     "stage": "研发验证",
     "summary": "工程智能体正上移到可编辑几何与设计意图重建，为仿真和优化打开入口；当前成果仍处早期能力验证。",
+    "application_scope": [],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "力学",
     "html": "<p><strong>企业：</strong> PhysicsX<br />\n<strong>应用阶段：</strong> 研发验证</p>\n<h4>关键突破</h4>\n<p>让智能体从既有CAD几何中恢复参数、特征和建模操作，使缺少历史记录的几何重新进入设计搜索。智能体识别设计变量、生成重建操作，再比较生成几何与原件；工程师负责设计意图及最终确认。</p>\n<h4>最新进展</h4>\n<p>2026-12-01：2026年12月1日公布CAD-P，展示从现有CAD文件构建可编辑参数模型的流程；工程师可以审阅重建结果并推进后续仿真与优化。</p>\n<h4>行业趋势</h4>\n<p>AI开始处理工程设计链上游的几何结构，连接原始资产、仿真、优化和可制造设计，扩大了工程智能体的工作范围。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.physicsx.ai/resources/making-engineering-designs-explorable-with-ai-agents-introducing-cad-p\">PhysicsX产品演示</a>。</p>"
   },
@@ -213,6 +262,12 @@
     "operators": [],
     "stage": "研发验证",
     "summary": "遥感计算开始前移至观测源头，星间协同使在轨模型成为新型空天基础设施的组成部分。",
+    "application_scope": [
+      "在轨完成10个模型及应用验证",
+      "3颗卫星协同处理水环境任务"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "国土资源",
     "html": "<p><strong>企业：</strong> 之江实验室<br />\n<strong>应用地区：</strong> 地球轨道（三体计算星座）<br />\n<strong>应用阶段：</strong> 研发验证</p>\n<h4>关键突破</h4>\n<p>让卫星在轨完成模型部署、数据处理和星间传输，推动遥感处理由地面集中计算向空天协同演进。卫星载荷采集、在轨处理、星间传输、模型计算和结果下传形成完整任务链，模型可由地面更新上注。</p>\n<h4>最新进展</h4>\n<p>2026-02-13：2026年2月报道在轨完成10个AI模型与应用验证；三星协同处理水环境监测任务，80亿参数遥感与天文时域模型已在轨运行。</p>\n<h4>应用规模</h4>\n<p>在轨完成10个AI模型及应用验证，3颗卫星协同处理水环境监测任务，并运行80亿参数遥感及天文时域模型。</p>\n<h4>行业趋势</h4>\n<p>计算进入观测源头，为自然资源监测和快速地表信息服务开辟新的系统形态。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www3.xinhuanet.com/tech/20260213/269a5565afda44a48c527c05f9868cfb/c.html\">新华社转科技日报在轨进展报道</a>。</p>"
   },
@@ -231,6 +286,9 @@
     "operators": [],
     "stage": "研发验证",
     "summary": "空间智能体正在把GIS工具调用、任务规划与交付组织成产品，桌面平台仍处Pre-Beta阶段。",
+    "application_scope": [],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "国土资源",
     "html": "<p><strong>企业：</strong> 超图软件<br />\n<strong>应用阶段：</strong> 研发验证</p>\n<h4>关键突破</h4>\n<p>自然语言任务可拆分为空间分析、数据质检、遥感提取与制图步骤，连接专业GIS工具和技能库。桌面AgentX与服务端AgentX Server互补；服务端提供工作流、长规划和循环推理模式。</p>\n<h4>最新进展</h4>\n<p>2026-09-23：2026年5月发布AgentX桌面Pre-Beta及服务端更新；9月联合鲲鹏推出空间智能服务器一体机方案。</p>\n<h4>行业趋势</h4>\n<p>GIS竞争延伸到专业技能、数据接入、任务执行及国产软硬件一体交付。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.supermap.com/zh-cn/a/news/2_5067.html\">超图2026产品发布</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.supermap.com/zh-cn/a/news/2_5271.html\">超图与鲲鹏联合方案</a>。</p>"
   },
@@ -249,6 +307,9 @@
     "operators": [],
     "stage": "推广应用",
     "summary": "专业GIS平台已开始提供原生AI助手，空间工具与地图数据将成为智能体产品的重要接口。",
+    "application_scope": [],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "国土资源",
     "html": "<p><strong>企业：</strong> Esri<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>在专业GIS内连接自然语言、数据与分析工具，并向外部智能体开放地理能力。助手生成专业代码、查询和工作流；地图智能体根据图层及空间数据调用分析工具。</p>\n<h4>最新进展</h4>\n<p>2026-06-24：2026年6月Survey123、Business Analyst与翻译助手正式可用；ArcGIS Pro助手及地图智能体组件仍为Beta。</p>\n<h4>行业趋势</h4>\n<p>空间软件从面向人员的工具界面扩展为智能体可调用的数据与计算平台。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.esri.com/arcgis-blog/products/arcgis-online/geoai/whats-new-in-ai-assistants-june-2026\">Esri助手版本与可用性</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.esri.com/about/newsroom/arcnews/the-next-era-of-ai-and-arcgis\">Esri空间智能体产品方向</a>。</p>"
   },
@@ -272,8 +333,14 @@
     ],
     "stage": "推广应用",
     "summary": "遥感基础模型通过标准化特征进入专业地图生产链，行业团队仍凭本地样本和分类体系形成最终产品。",
+    "application_scope": [
+      "MapBiomas：大西洋森林10米土地覆盖制图",
+      "覆盖2017—2024年度地图"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "生态环境",
-    "html": "<p><strong>企业：</strong> Google DeepMind、Google Earth Engine<br />\n<strong>应用单位：</strong> MapBiomas<br />\n<strong>应用地区：</strong> 巴西大西洋森林生物群系<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把多源地球观测压缩为统一嵌入，供专业团队构建土地覆盖与生态监测产品。基础表征承担多源特征提取，区域样本、随机森林和后处理继续完成具体类别制图。</p>\n<h4>最新进展</h4>\n<p>2026-05：2026年MapBiomas大西洋森林Collection 3 beta方法报告已采用64维、10米年度嵌入，结合Sentinel-2与30个区域分类器制作2017—2024年度地图。</p>\n<h4>应用规模</h4>\n<p>大西洋森林Collection 3 beta采用10米、64维年度嵌入及30个区域分类器，制作2017—2024年度土地覆盖地图。</p>\n<h4>行业趋势</h4>\n<p>遥感基础模型通过数据产品嵌入既有行业生产链，缩短从通用表征到专题地图的转化路径。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/\">Google DeepMind产品及应用介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://brasil.mapbiomas.org/wp-content/uploads/sites/4/2026/05/ATBD_Col3_10m_Atlantica_Forest_v1.pdf\">MapBiomas产品方法报告</a>。</p>"
+    "html": "<p><strong>企业：</strong> Google DeepMind、Google Earth Engine<br />\n<strong>应用单位：</strong> MapBiomas<br />\n<strong>应用地区：</strong> 巴西大西洋森林生物群系<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把多源地球观测压缩为统一嵌入，供专业团队构建土地覆盖与生态监测产品。基础表征承担多源特征提取，区域样本、随机森林和后处理继续完成具体类别制图。</p>\n<h4>最新进展</h4>\n<p>2026-05：2026年MapBiomas大西洋森林Collection 3 beta方法报告已采用64维、10米年度嵌入，结合Sentinel-2与30个区域分类器制作2017—2024年度地图。</p>\n<h4>应用规模</h4>\n<p>大西洋森林Collection 3 beta采用10米、64维年度嵌入及30个区域分类器，制作2017—2024年度土地覆盖地图。</p>\n<h4>行业带动</h4>\n<p>MapBiomas将AlphaEarth基础表征接入年度土地覆盖地图生产，形成基础模型与本地专业制图体系的协作。</p>\n<h4>行业趋势</h4>\n<p>遥感基础模型通过数据产品嵌入既有行业生产链，缩短从通用表征到专题地图的转化路径。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/\">Google DeepMind产品及应用介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://brasil.mapbiomas.org/wp-content/uploads/sites/4/2026/05/ATBD_Col3_10m_Atlantica_Forest_v1.pdf\">MapBiomas产品方法报告</a>。</p>"
   },
   {
     "id": "T27",
@@ -294,6 +361,12 @@
     ],
     "stage": "规模应用",
     "summary": "排放数据产品的颗粒度由区域统计推进到设施与资产，更新频率和跨行业覆盖构成减排决策的新基础。",
+    "application_scope": [
+      "67个部门、约9000个城市",
+      "约9亿底层资产排放数据"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "生态环境",
     "html": "<p><strong>企业：</strong> Climate TRACE技术联盟<br />\n<strong>应用单位：</strong> Climate TRACE<br />\n<strong>应用地区：</strong> 全球<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将卫星、活动数据和AI估算连接到设施及资产，形成可按城市、行业和污染源查询的排放平台。电厂、工厂、道路、船舶、建筑和土地分别建模，再聚合为排放来源和地区清单，关联可减排行动。</p>\n<h4>最新进展</h4>\n<p>2026-10：当前平台列出67个部门、9000个城市与约9亿个底层资产；2026年10月版本提供截至9月的月度排放数据。</p>\n<h4>应用规模</h4>\n<p>平台覆盖67个部门、约9000个城市、约9亿底层资产，2026年10月版本提供截至9月的月度排放数据。</p>\n<h4>应用成效</h4>\n<p>按设施、行业和城市定位排放源并关联减排行动；数据含模型估算，资产与排放来源为不同统计层级。</p>\n<h4>行业趋势</h4>\n<p>生态环境数据产品由地区汇总走向高频、细颗粒的资产与源头分析，为城市和供应链减排提供共同数据基础。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://climatetrace.org/\">Climate TRACE平台</a>。</p>"
   },
@@ -314,6 +387,12 @@
     "operators": [],
     "stage": "推广应用",
     "summary": "国产算力竞争转向互连、内存和软件的系统协同；新一代超节点需在既有产品部署基础上验证扩展收益。",
+    "application_scope": [
+      "384超节点：累计部署750余套",
+      "960E为新发布产品"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "电子信息",
     "html": "<p><strong>企业：</strong> 华为<br />\n<strong>应用地区：</strong> 中国<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将AI基础设施竞争推进到超节点架构、光互连、统一寻址和系统级能效，突破单服务器扩展边界。通过UnifiedBus、近封装光学和跨物理服务器内存访问，把多个计算节点组织成更紧密的计算系统。</p>\n<h4>最新进展</h4>\n<p>2026-09-17：2026年9月发布Atlas 960E，采用NPO光引擎与全液冷，单超节点设计支持4096个NPU；7月已展示950超节点1024卡真机。</p>\n<h4>应用规模</h4>\n<p>此前384超节点累计部署750余套；该数量对应384产品，960E仍为新产品发布。</p>\n<h4>行业趋势</h4>\n<p>国内算力体系从单芯片指标推进到计算、互连、内存和软件共同设计，影响大模型训练与高并发推理的系统边界。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.huawei.com/en/news/2026/9/hc-ascend960-supernode\">华为产品发布</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.huawei.com/cn/news/2026/7/atlas-950-superpod\">华为产品与部署进展</a>。</p>"
   },
@@ -332,6 +411,9 @@
     "operators": [],
     "stage": "推广应用",
     "summary": "AI基础设施的优化单位扩展到整机架与集群，互连、内存、功耗和供应交付共同决定系统竞争力。",
+    "application_scope": [],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "电子信息",
     "html": "<p><strong>企业：</strong> NVIDIA<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>共同设计CPU、GPU、机架内互连、网络与数据处理，把AI计算的优化单位扩展到整机架和集群。以多芯片与机架系统协同设计提高训练和推理效率，连接大规模网络、存储及上下文处理基础设施。</p>\n<h4>最新进展</h4>\n<p>2026-11-17：Vera Rubin NVL72集成72个Rubin GPU与36个Vera CPU，采用NVLink 6、ConnectX-9及BlueField-4；11月公司发布确认NVL72和Vera CPU已于第三季度开始批量出货。</p>\n<h4>行业趋势</h4>\n<p>与昇腾超节点共同体现AI基础设施的系统架构竞争，产业重点扩展到互连、内存、功率、装配和交付。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/default.aspx\">NVIDIA供应与出货进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Vera-Rubin-Opens-Agentic-AI-Frontier/\">NVIDIA平台发布</a>。</p>"
   },
@@ -356,8 +438,14 @@
     ],
     "stage": "推广应用",
     "summary": "智能建造的价值正由单项算法转向超大装备连续作业；重大工程检验感知、机电和施工组织的协同能力。",
+    "application_scope": [
+      "崇太长江隧道：盾构段13.25公里",
+      "领航号直径15.4米"
+    ],
+    "application_period": "2024-04—2026-07掘进",
+    "benefits_summary": "15米级盾构独头连续掘进11.325公里，穿越最深水下89米等工况。",
     "category": "工程建设",
-    "html": "<p><strong>企业：</strong> 中国中铁、中铁装备<br />\n<strong>应用单位：</strong> 中铁隧道局崇太长江隧道项目<br />\n<strong>应用地区：</strong> 中国上海崇明；中国江苏太仓<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将超前地质预报、智能掘进拼装、密封预警与设备监测集成，支持超大直径盾构自主掘进。地质感知、装备状态监测和施工控制共同处理长距离江底工况，连续掘进能力与设备设计协同推进。</p>\n<h4>最新进展</h4>\n<p>2026-08-03：2026年7月抵达长江南岸2号竖井，企业披露15米级盾构独头连续掘进11.325公里纪录；始发资料介绍采用有人值守、自主操作方式。</p>\n<h4>应用规模</h4>\n<p>沪渝蓉高铁崇太长江隧道全长14.25公里、盾构段13.25公里；采用直径15.4米“领航号”。2024年4月始发，2026年7月抵达南岸竖井。</p>\n<h4>应用成效</h4>\n<p>实现15米级盾构独头连续掘进11.325公里，穿越最深水下89米等复杂工况；为完整装备和工程系统的共同成果。</p>\n<h4>行业趋势</h4>\n<p>智能建造进入高水压、超长距离和大型装备连续作业，技术成果同时体现算法、机电与施工组织能力。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.crecg.com/web/xwzx61/gsyw87/2026080410395543233/index.html\">中国中铁工程进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.crecg.com/web/xwzx61/gsyw87/2025021110051398843/index.html\">中国中铁智能掘进系统介绍</a>。</p>"
+    "html": "<p><strong>企业：</strong> 中国中铁、中铁装备<br />\n<strong>应用单位：</strong> 中铁隧道局崇太长江隧道项目<br />\n<strong>应用地区：</strong> 中国上海崇明；中国江苏太仓<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将超前地质预报、智能掘进拼装、密封预警与设备监测集成，支持超大直径盾构自主掘进。地质感知、装备状态监测和施工控制共同处理长距离江底工况，连续掘进能力与设备设计协同推进。</p>\n<h4>最新进展</h4>\n<p>2026-08-03：2026年7月抵达长江南岸2号竖井，企业披露15米级盾构独头连续掘进11.325公里纪录；始发资料介绍采用有人值守、自主操作方式。</p>\n<h4>应用规模</h4>\n<p>沪渝蓉高铁崇太长江隧道全长14.25公里、盾构段13.25公里；采用直径15.4米“领航号”。2024年4月始发，2026年7月抵达南岸竖井。</p>\n<h4>应用时间</h4>\n<p>2024-04—2026-07掘进</p>\n<h4>应用成效</h4>\n<p>实现15米级盾构独头连续掘进11.325公里，穿越最深水下89米等复杂工况；为完整装备和工程系统的共同成果。</p>\n<h4>行业趋势</h4>\n<p>智能建造进入高水压、超长距离和大型装备连续作业，技术成果同时体现算法、机电与施工组织能力。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.crecg.com/web/xwzx61/gsyw87/2026080410395543233/index.html\">中国中铁工程进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.crecg.com/web/xwzx61/gsyw87/2025021110051398843/index.html\">中国中铁智能掘进系统介绍</a>。</p>"
   },
   {
     "id": "T34",
@@ -378,6 +466,11 @@
     ],
     "stage": "推广应用",
     "summary": "设计智能体的价值开始体现为可比较的工程方案与审查效率，专业约束和成果校核成为产品核心。",
+    "application_scope": [
+      "多家设计院、成渝中线等工程"
+    ],
+    "application_period": "",
+    "benefits_summary": "勘察报告审查效率提升60%；桥梁布跨4分钟内生成5套可行方案。",
     "category": "工程建设",
     "html": "<p><strong>企业：</strong> 中铁二院工程集团<br />\n<strong>应用单位：</strong> 中铁二院工程集团<br />\n<strong>应用地区：</strong> 中国四川—重庆（成渝中线工程）<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把铁路地物识别、勘察合规审查与桥梁布跨组织成专业任务能力。国产基座模型结合铁路线路、地质、桥隧数据及专业设计工具。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：2026年11月交通运输部案例报告披露17个智能体、8类23项能力，已用于多家设计院及成渝中线等工程。</p>\n<h4>应用规模</h4>\n<p>应用覆盖多家设计院和成渝中线等工程；17个智能体为产品能力数量。</p>\n<h4>应用成效</h4>\n<p>案例披露勘察报告合规审查效率提升60%；桥梁布跨4分钟内生成5套可行方案。</p>\n<h4>行业趋势</h4>\n<p>专业软件从逐项工具操作发展为面向工程任务的方案生成与审查服务。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xxgk.mot.gov.cn/jigou/kjs/202611/P020261119536850405478.pdf#page=20\">交通运输部第二批智能体案例，第9—10页</a>。</p>"
   },
@@ -400,6 +493,12 @@
     ],
     "stage": "规模应用",
     "summary": "钢铁AI的规模化路径体现为学习模型与精确求解协作，围绕质量、能耗和排产形成全流程优化体系。",
+    "application_scope": [
+      "南钢：25个智能体、300余个模型",
+      "连接26个业务领域、约百万OT点位"
+    ],
+    "application_period": "",
+    "benefits_summary": "联合披露研发周期缩短50%、年降本逾亿元；为多模型与工艺等综合改进。",
     "category": "先进制造",
     "html": "<p><strong>企业：</strong> 华为<br />\n<strong>应用单位：</strong> 南钢集团<br />\n<strong>应用地区：</strong> 中国江苏南京<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将学习模型、行业机理和运筹求解组织成多模型系统，连接钢铁质量、工艺、能源和排产。概率模型处理感知与预测，精确模型处理工艺约束和优化求解，生产数据与数字孪生持续反馈。</p>\n<h4>最新进展</h4>\n<p>2026-10-27：2026年发布披露25个业务智能体、300余个AI模型及年度降本超亿元；客户报告列出含硫量管控、发电动态决策和低温钢工艺寻优等投用模型。</p>\n<h4>应用规模</h4>\n<p>南钢上线25个业务智能体、300余个AI模型；数据底座连接26个业务领域、约百万个OT点位。</p>\n<h4>应用成效</h4>\n<p>2026年联合发布披露新产品研发周期缩短50%、年降本逾亿元，反映多模型、工艺及经营改进的综合结果。客户年度报告列出含硫管控、发电决策、低温钢寻优等投用模型。</p>\n<h4>行业趋势</h4>\n<p>国内工业大模型形成学习与确定性计算分工的产品架构，拓展到多个专业生产环节。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.huawei.com/cn/news/2026/10/nisco-yuanye-steelmodel\">华为与南钢产品进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0316/2026031601636_c.pdf\">南钢2025年度可持续发展报告</a>。</p>"
   },
@@ -422,6 +521,11 @@
     ],
     "stage": "推广应用",
     "summary": "自主工厂的软件基础正在形成：数字孪生连接规划与质检，合成数据减少新产品对现场样本的依赖。",
+    "application_scope": [
+      "Erlangen工厂：100余个AI算法在用"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "先进制造",
     "html": "<p><strong>企业：</strong> Siemens、NVIDIA<br />\n<strong>应用单位：</strong> Siemens Erlangen工厂<br />\n<strong>应用地区：</strong> 德国埃尔朗根<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>用数字孪生为新产品生成质检训练数据，并让智能体生成生产方案、仿真比较后支持现场执行。Cosmos生成PCB视觉训练数据，Factory Operations Blueprint组织规划智能体，Omniverse支持工厂级模拟。</p>\n<h4>最新进展</h4>\n<p>2026-10-19：Erlangen工厂已有100余个AI算法在用。新工作流披露质检准备工程投入最高减少85%、上市准备时间最高减少40%，智能规划具备最高20%的节约潜力。</p>\n<h4>应用规模</h4>\n<p>Erlangen工厂已有100余个AI算法在用；2026年扩展合成质检与智能规划工作流。</p>\n<h4>应用成效</h4>\n<p>新质检工作流的准备工程投入最高减少85%，上市准备时间最高减少40%；规划节约最高20%为发布中的潜力估计。上述最高值对应各自工作流与条件。</p>\n<h4>行业趋势</h4>\n<p>工业AI从单点视觉或排产工具推进到产品与工厂共同建模，为自主制造系统建立软件底座。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://press.siemens.com/global/en/pressrelease/siemens-partners-nvidia-advance-ai-driven-autonomous-factories\">Siemens工厂及产品发布</a>。</p>"
   },
@@ -444,6 +548,11 @@
     ],
     "stage": "研发验证",
     "summary": "钠电储能的竞争已延伸到整站电气与控制架构；产品验证正在推进，规格和计划出货量尚不能替代运行成效。",
+    "application_scope": [
+      "厦门：全尺寸、整站级实证"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "能源",
     "html": "<p><strong>企业：</strong> 宁德时代<br />\n<strong>应用单位：</strong> 厦门实证储能科技研究院<br />\n<strong>应用地区：</strong> 中国福建厦门（整站实证）<br />\n<strong>应用阶段：</strong> 研发验证</p>\n<h4>关键突破</h4>\n<p>能量仓与功率仓解耦，配套钠电专用PCS控压与BMS。发布测试给出−20℃容量保持率逾92%、25℃循环15000次；故障定位隔离200毫秒、非故障区恢复150毫秒。专门适配钠电的PCS控压与BMS，模块化分离能量仓和功率仓，支持不同储能时长配置。</p>\n<h4>最新进展</h4>\n<p>2026-06-22：2026年6月发布天恒钠电及整站实证能力；单套设备设计能量逾30MWh。发布安排为9月首交、全年1GWh出货。</p>\n<h4>应用规模</h4>\n<p>在厦门开展全尺寸、整站级验证。</p>\n<h4>行业趋势</h4>\n<p>能源先进成果延伸到材料、功率电子和整站控制的联合创新，影响低温储能与电网友好型场站设计。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.catl.com/news/10052.html\">CATL产品发布</a>。</p>"
   },
@@ -466,6 +575,11 @@
     ],
     "stage": "推广应用",
     "summary": "自主补能改善了人形机器人连续作业的产品条件；客户采购后的长期工序验证，正在成为商业扩展的关键。",
+    "application_scope": [
+      "ROSSMANN：1台机器人物流试点"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "机械与制造",
     "html": "<p><strong>企业：</strong> 优必选<br />\n<strong>应用单位：</strong> ROSSMANN<br />\n<strong>应用地区：</strong> 德国 Burgwedel<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把自主热换电、全空间搬运与工业技能系统集成，减少人形机器人连续作业中的补能中断。双电池与自主换电流程保持供电，结合视觉、运动控制与工业作业软件，面向汽车、电子和物流任务。</p>\n<h4>最新进展</h4>\n<p>2026-04-14：Walker S2具备约3分钟自主换电及15公斤搬运能力。2025年度报告记载千台级小规模制造和交付；ROSSMANN于2026年3月17日接收机器人，开展全年物流试点。</p>\n<h4>应用规模</h4>\n<p>ROSSMANN在Burgwedel开展1台机器人的物流试点，计划贯穿2026年。</p>\n<h4>行业趋势</h4>\n<p>国内人形机器人从本体性能展示推进到生产、服务和现场任务适配，补能与可靠性成为产品能力的一部分。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ubtrobot.com/cn/humanoid/products/walker-s2\">优必选产品介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0414/2026041401169_c.pdf\">优必选2025年度报告</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://unternehmen.rossmann.de/presse/pressemeldung/rossmann-testet-ersten-humanoiden-roboter.html\">ROSSMANN客户试点公告</a>。</p>"
   },
@@ -489,8 +603,13 @@
     ],
     "stage": "规模应用",
     "summary": "无人矿山的先进性体现在车、网、能源和调度的整体运行，百台协同是复杂现场系统能力的集中检验。",
+    "application_scope": [
+      "伊敏露天矿：100台90吨级无人电动矿卡"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "机械与制造",
-    "html": "<p><strong>企业：</strong> 华为、徐工、国网智慧车联网<br />\n<strong>应用单位：</strong> 华能伊敏露天矿<br />\n<strong>应用地区：</strong> 中国内蒙古呼伦贝尔伊敏矿<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>把百台纯电无人矿卡、5G-A网络、云端调度与自动补能组织成高寒矿山生产系统。车端感知决策、云端编组调度和矿区网络协同；电动化与自动补能共同支持大规模运输。</p>\n<h4>最新进展</h4>\n<p>百台无人电动矿卡已在矿区部署，结合云端调度和自动补能；项目发布速度最高50公里/小时、最低−40℃作业能力。</p>\n<h4>应用规模</h4>\n<p>伊敏露天矿部署100台5G-A无人电动矿卡，单车额定载荷90吨；车队、补能及调度系统协同。</p>\n<h4>行业趋势</h4>\n<p>国内无人矿山从单车自动驾驶扩展至车、网、能源和调度一体化，形成复杂工业现场的系统工程成果。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.huawei.com/en/media-center/transform/23/09-yimin-mine\">华为与华能联合创新项目介绍</a>。</p>"
+    "html": "<p><strong>企业：</strong> 华为、徐工、国网智慧车联网<br />\n<strong>应用单位：</strong> 华能伊敏露天矿<br />\n<strong>应用地区：</strong> 中国内蒙古呼伦贝尔伊敏矿<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>把百台纯电无人矿卡、5G-A网络、云端调度与自动补能组织成高寒矿山生产系统。车端感知决策、云端编组调度和矿区网络协同；电动化与自动补能共同支持大规模运输。</p>\n<h4>最新进展</h4>\n<p>百台无人电动矿卡已在矿区部署，结合云端调度和自动补能；项目发布速度最高50公里/小时、最低−40℃作业能力。</p>\n<h4>应用规模</h4>\n<p>伊敏露天矿部署100台5G-A无人电动矿卡，单车额定载荷90吨；车队、补能及调度系统协同。</p>\n<h4>行业带动</h4>\n<p>华为、徐工和国网智慧车联网共同连接矿卡、通信、补能与调度，形成跨供应商的联合交付。</p>\n<h4>行业趋势</h4>\n<p>国内无人矿山从单车自动驾驶扩展至车、网、能源和调度一体化，形成复杂工业现场的系统工程成果。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.huawei.com/en/media-center/transform/23/09-yimin-mine\">华为与华能联合创新项目介绍</a>。</p>"
   },
   {
     "id": "T11",
@@ -509,6 +628,11 @@
     "operators": [],
     "stage": "研发验证",
     "summary": "跨环境任务成功率正在取代固定场景演示，成为人形机器人泛化能力的核心比较指标。",
+    "application_scope": [
+      "30个陌生家庭实机评测，覆盖3类任务"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "机械与制造",
     "html": "<p><strong>企业：</strong> Figure AI<br />\n<strong>应用地区：</strong> 美国<br />\n<strong>应用阶段：</strong> 研发验证</p>\n<h4>关键突破</h4>\n<p>通过大规模人类行为预训练，让人形机器人在陌生环境中协调行走、双手操作和主动感知。Index行为数据预训练形成基础模型，再用其他环境的数据定义任务，部署时保持固定模型，不针对评测家庭微调。</p>\n<h4>最新进展</h4>\n<p>2026-09-17：2026年9月发布Helix 2.5。企业同条件评测中，行为预训练将完整任务成功率由9%提高至56%，部署时不针对评测家庭微调。</p>\n<h4>应用规模</h4>\n<p>实机评测覆盖30个未采集训练数据的家庭、整理客厅、叠毛巾、铺床3类任务。</p>\n<h4>行业趋势</h4>\n<p>具身产品开始以跨环境迁移能力比较，能够减少逐场地采集和重新训练的工作量。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization\">Figure产品与实机展示</a>。</p>"
   },
@@ -532,6 +656,11 @@
     ],
     "stage": "推广应用",
     "summary": "通用具身模型进入汽车工位后，性能比较落到具体物料和完整流程；模型、整机与客户联合开发成为产品化路径。",
+    "application_scope": [
+      "Mercedes-Benz：两座工厂配套工序概念验证"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "机械与制造",
     "html": "<p><strong>企业：</strong> Google DeepMind、Apptronik<br />\n<strong>应用单位：</strong> Mercedes-Benz<br />\n<strong>应用地区：</strong> 德国辛德尔芬根；匈牙利凯奇凯梅特<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>结合具身推理和视觉语言动作模型，在真实汽车产线执行散件抓取及按顺序配套。推理模型跟踪多步流程，动作模型控制手臂与双手，根据零件、容器和操作状态调整执行。</p>\n<h4>最新进展</h4>\n<p>2026-11-10：2026年11月发布在Kecskemét和Sindelfingen工厂的Apollo 2概念验证，汽车零件配套任务成功率96%。</p>\n<h4>应用规模</h4>\n<p>Mercedes-Benz两座工厂的Apollo 2零件配套概念验证，覆盖散件抓取与顺序配套。</p>\n<h4>应用成效</h4>\n<p>2026年11月公布的配套任务成功率为96%，对应概念验证工位与任务。</p>\n<h4>行业趋势</h4>\n<p>通用机器人模型与整机、工业客户共同开发产品，技术能力开始接受真实物料与工位任务检验。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/\">Google DeepMind产品与产线验证</a>。</p>"
   },
@@ -554,8 +683,13 @@
     ],
     "stage": "规模应用",
     "summary": "电池制造的竞争延伸到全厂能源与供应链碳管理；产业成效需要按整套工艺、能源和管理措施综合评价。",
+    "application_scope": [
+      "宁德时代宜宾电池生产基地"
+    ],
+    "application_period": "",
+    "benefits_summary": "基地碳足迹减少56%，对应能源、工艺及管理等综合措施。",
     "category": "能源与动力",
-    "html": "<p><strong>企业：</strong> 宁德时代<br />\n<strong>应用单位：</strong> 宁德时代宜宾基地<br />\n<strong>应用地区：</strong> 中国四川宜宾<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将AI能源管理、光伏储能微电网、工艺创新及低碳产品研发共同嵌入大规模电池制造。能源与生产过程协同优化，并把改进延伸至产品研发和供应链；生产规模扩大与碳排控制共同管理。</p>\n<h4>最新进展</h4>\n<p>2026-01-15：2026年入选可持续灯塔。CATL转述世界经济论坛的项目评价：基地碳足迹减少56%，并带动13家供应商完成碳中和认证。</p>\n<h4>应用规模</h4>\n<p>应用于宜宾电池生产基地，并带动13家供应商完成碳中和认证；2026年获可持续灯塔评价。</p>\n<h4>应用成效</h4>\n<p>基地碳足迹减少56%，对应AI能源管理、微电网、工艺创新和产品研发等整体措施，不能单独归于AI。</p>\n<h4>行业趋势</h4>\n<p>先进制造的竞争维度扩展到全厂、供应链和产品碳足迹，为能源—制造联动提供规模化样本。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.catl.com/en/news/6652.html\">CATL灯塔工厂介绍</a>。</p>"
+    "html": "<p><strong>企业：</strong> 宁德时代<br />\n<strong>应用单位：</strong> 宁德时代宜宾基地<br />\n<strong>应用地区：</strong> 中国四川宜宾<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将AI能源管理、光伏储能微电网、工艺创新及低碳产品研发共同嵌入大规模电池制造。能源与生产过程协同优化，并把改进延伸至产品研发和供应链；生产规模扩大与碳排控制共同管理。</p>\n<h4>最新进展</h4>\n<p>2026-01-15：2026年1月入选世界经济论坛可持续灯塔。</p>\n<h4>应用规模</h4>\n<p>应用于宁德时代宜宾电池生产基地。</p>\n<h4>应用成效</h4>\n<p>基地碳足迹减少56%，对应AI能源管理、微电网、工艺创新和产品研发等整体措施，不能单独归于AI。</p>\n<h4>行业带动</h4>\n<p>带动13家供应商完成碳中和认证，成效延伸到供应链。</p>\n<h4>行业趋势</h4>\n<p>先进制造的竞争维度扩展到全厂、供应链和产品碳足迹，为能源—制造联动提供规模化样本。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.catl.com/en/news/6652.html\">CATL灯塔工厂介绍</a>。</p>"
   },
   {
     "id": "T47",
@@ -576,8 +710,14 @@
     ],
     "stage": "规模应用",
     "summary": "分散用能设备已转化为可调度、可结算的城市能源资源，持续响应与运营收益形成新的服务模式。",
+    "application_scope": [
+      "2023—2025：累计170次精准响应",
+      "累计响应电量859.3万千瓦时"
+    ],
+    "application_period": "2023年起",
+    "benefits_summary": "2023—2025年运营商累计收益2537万元。",
     "category": "能源与动力",
-    "html": "<p><strong>企业：</strong> 南方电网深圳供电局<br />\n<strong>应用单位：</strong> 深圳虚拟电厂管理中心<br />\n<strong>应用地区：</strong> 中国广东深圳<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>聚合充电、楼宇空调和储能等资源，连接能力预测、调度响应、交易及收益分配。资源感知和控制结合负荷预测、运行策略与运营商协同。</p>\n<h4>最新进展</h4>\n<p>2026-11-20：2026年报告披露历年精准响应实绩；8月12日26家运营商参与日内响应，最大实际响应11.6万千瓦。</p>\n<h4>应用规模</h4>\n<p>2023—2025年累计精准响应170次、响应电量859.3万千瓦时；2026年单次响应另列。</p>\n<h4>应用成效</h4>\n<p>2023—2025年运营商累计收益2537万元；深圳2025年车网互动整体放电91.75万千瓦时，属于另一业务统计范围。</p>\n<h4>行业趋势</h4>\n<p>交能融合由设施建设延伸到资源聚合、可执行调度和持续结算。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nea.gov.cn/20261119/69c5995084014969b750007706cbd39d/2026111969c5995084014969b750007706cbd39d_454767ba4ebc2b4011880e77875dca50fc.pdf#page=21\">国家能源局2026虚拟电厂报告</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nea.gov.cn/20261120/ba6d7ab164db41ce85f50b5792633c8d/c.html\">国家能源局运行报道</a>。</p>"
+    "html": "<p><strong>企业：</strong> 南方电网深圳供电局<br />\n<strong>应用单位：</strong> 深圳虚拟电厂管理中心<br />\n<strong>应用地区：</strong> 中国广东深圳<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>聚合充电、楼宇空调和储能等资源，连接能力预测、调度响应、交易及收益分配。资源感知和控制结合负荷预测、运行策略与运营商协同。</p>\n<h4>最新进展</h4>\n<p>2026-11-20：2026年报告披露历年精准响应实绩；8月12日26家运营商参与日内响应，最大实际响应11.6万千瓦。</p>\n<h4>应用规模</h4>\n<p>2023—2025年累计精准响应170次、响应电量859.3万千瓦时；2026年单次响应另列。</p>\n<h4>应用时间</h4>\n<p>2023年起</p>\n<h4>应用成效</h4>\n<p>2023—2025年运营商累计收益2537万元；深圳2025年车网互动整体放电91.75万千瓦时，属于另一业务统计范围。</p>\n<h4>行业带动</h4>\n<p>管理中心已接入61家虚拟电厂运营商，其中34家为民营企业，形成多主体能源服务网络。</p>\n<h4>行业趋势</h4>\n<p>交能融合由设施建设延伸到资源聚合、可执行调度和持续结算。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nea.gov.cn/20261119/69c5995084014969b750007706cbd39d/2026111969c5995084014969b750007706cbd39d_454767ba4ebc2b4011880e77875dca50fc.pdf#page=21\">国家能源局2026虚拟电厂报告</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nea.gov.cn/20261120/ba6d7ab164db41ce85f50b5792633c8d/c.html\">国家能源局运行报道</a>。</p>"
   },
   {
     "id": "T48",
@@ -602,8 +742,14 @@
     ],
     "stage": "规模应用",
     "summary": "能源软件把设备柔性调度、客户服务和财务结果连接，平台许可与持续运营共同构成商业模式。",
+    "application_scope": [
+      "2026年全类型柔性资源：逾8GW、888888设备",
+      "2025年住宅VPP：逾2GW、50万设备"
+    ],
+    "application_period": "",
+    "benefits_summary": "企业披露2025年住宅设备调度带来年化逾2亿美元消费者节省。",
     "category": "能源与动力",
-    "html": "<p><strong>企业：</strong> Kraken Technologies<br />\n<strong>应用单位：</strong> Octopus Energy；E.ON Next；MAINGAU Energie<br />\n<strong>应用地区：</strong> 英国苏格兰；英国；德国<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将EV、热泵、户用储能等设备的自动调度与能源零售服务、计费及资产组合运营连接。统一数据模型支撑需求管理、设备控制、产品定价和运营工作流。</p>\n<h4>最新进展</h4>\n<p>2026-10-05：2026年6月产品更新连接多资产调度和财务核对；10月负责人披露最新全类型柔性资源规模。</p>\n<h4>应用规模</h4>\n<p>2026年10月披露管理柔性容量逾8GW、连接888888个设备，包含光伏、电池、EV与温控器；2025年住宅VPP单独口径为逾2GW、50万设备。</p>\n<h4>应用成效</h4>\n<p>企业披露住宅设备智能调度带来年化逾2亿美元消费者节省；属于2025年平台汇总，非2026新增智能体收益。</p>\n<h4>行业趋势</h4>\n<p>能源数字产品把客户运营和分布式资源控制纳入同一服务平台。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.kraken.tech/june-2026-product-updates\">Kraken2026产品更新</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.energyvoice.com/renewables-energy-transition/604699/kraken-giant-battery-grows-to-8gw-shifting-a-citys-energy-consumption-in-a-day/\">Energy Voice对Kraken负责人的采访</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://prtimes.jp/main/html/rd/p/000000003.000163890.html\">Kraken日本公司住宅VPP运行披露</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://octopus.energy/press/more-news-press-releases/45-million-cuppas-scots-power-the-worlds-largest-virtual-power-plant/\">Octopus苏格兰设备运行</a>。</p>"
+    "html": "<p><strong>企业：</strong> Kraken Technologies<br />\n<strong>应用单位：</strong> Octopus Energy；E.ON Next；MAINGAU Energie<br />\n<strong>应用地区：</strong> 英国苏格兰；英国；德国<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将EV、热泵、户用储能等设备的自动调度与能源零售服务、计费及资产组合运营连接。统一数据模型支撑需求管理、设备控制、产品定价和运营工作流。</p>\n<h4>最新进展</h4>\n<p>2026-10-05：2026年6月产品更新连接多资产调度和财务核对；10月负责人披露最新全类型柔性资源规模。</p>\n<h4>应用规模</h4>\n<p>2026年10月披露管理柔性容量逾8GW、连接888888个设备，包含光伏、电池、EV与温控器；2025年住宅VPP单独口径为逾2GW、50万设备。</p>\n<h4>应用成效</h4>\n<p>企业披露住宅设备智能调度带来年化逾2亿美元消费者节省；属于2025年平台汇总，非2026新增智能体收益。</p>\n<h4>行业带动</h4>\n<p>Octopus以外的能源企业采用平台，2026年公开客户包括EDF、E.ON和Good Energy。</p>\n<h4>行业趋势</h4>\n<p>能源数字产品把客户运营和分布式资源控制纳入同一服务平台。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.kraken.tech/june-2026-product-updates\">Kraken2026产品更新</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.energyvoice.com/renewables-energy-transition/604699/kraken-giant-battery-grows-to-8gw-shifting-a-citys-energy-consumption-in-a-day/\">Energy Voice对Kraken负责人的采访</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://prtimes.jp/main/html/rd/p/000000003.000163890.html\">Kraken日本公司住宅VPP运行披露</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://octopus.energy/press/more-news-press-releases/45-million-cuppas-scots-power-the-worlds-largest-virtual-power-plant/\">Octopus苏格兰设备运行</a>。</p>"
   },
   {
     "id": "T19",
@@ -620,6 +766,9 @@
     "operators": [],
     "stage": "推广应用",
     "summary": "工业质检AI正成为专业测量软件的原生能力；可定制模型与三维内部缺陷分析，比通用识别功能更接近核心产品壁垒。",
+    "application_scope": [],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "电子与科学仪器",
     "html": "<p><strong>企业：</strong> ZEISS<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将面向任务训练的AI直接嵌入工业CT分析，并根据质量状态动态调整检测范围。预训练与客户定制模型连接INSPECT X-Ray；PiWeb及CONNECTED QUALITY组织测量数据、检测计划和设备状态。</p>\n<h4>最新进展</h4>\n<p>2026-11-26：2026年11月推出面向工业CT的Volume Inspection AI，并扩展Quality AI及跨站质量管理，适配焊点、电池部件等内部结构分析。</p>\n<h4>行业趋势</h4>\n<p>工业检测由单次测量发展为学习、分析与质量决策协同，复杂三维数据开始成为可持续利用的生产资产。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.zeiss.com/metrology/en/about-us/newsroom/2026/industrial-quality-software.html\">ZEISS产品发布</a>。</p>"
   },
@@ -645,6 +794,12 @@
     ],
     "stage": "规模应用",
     "summary": "工业模型已进入真实生产控制闭环，竞争重点转向多装置协同及稳定运行，并以人工操作量和生产效率检验价值。",
+    "application_scope": [
+      "湖北兴瑞：逾15000个监控点",
+      "湖北三宁：100万吨/年制酸装置"
+    ],
+    "application_period": "",
+    "benefits_summary": "兴瑞人效提升69%；三宁日均人工操作由1600余次降至10次内。",
     "category": "计算机与自动控制",
     "html": "<p><strong>企业：</strong> 中控技术<br />\n<strong>应用单位：</strong> 兴发集团湖北兴瑞；湖北三宁化工<br />\n<strong>应用地区：</strong> 中国湖北宜昌；中国湖北枝江<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>把工业时序预训练模型与通用控制系统结合，形成识别、评估、决策和执行的生产闭环。TPT融合多变量、不同时间尺度的过程数据，UCS衔接控制；TPT-OMNIControl协调平稳性、安全、质量与效益。</p>\n<h4>最新进展</h4>\n<p>2026-07-20：中控披露湖北兴瑞接入逾1.5万个监控点、人效提升69%；湖北三宁100万吨/年硫磺制酸装置的日均人工操作由1600余次降至10次以内。</p>\n<h4>应用规模</h4>\n<p>湖北兴瑞接入逾15,000个监控点；湖北三宁应用于100万吨/年硫磺制酸装置。2026年已有两处具名生产现场。</p>\n<h4>应用成效</h4>\n<p>中控现场介绍披露：兴瑞人效提升69%；三宁日均人工操作由1600余次降至10次以内。湖北省经信厅亦报道三宁装置的AI控制应用。</p>\n<h4>行业趋势</h4>\n<p>行业大模型进入真实控制过程，多装置、多目标协同成为国内工业AI的重要推进方向。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.supcon.com/news/1110.html\">中控技术产品与应用进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://supcontpt.supcon.com/help/712886830755909\">中控TPT产品文档</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://jxt.hubei.gov.cn/bmdt/rdjj/202605/t20260518_5937843.shtml\">湖北省经信厅现场应用报道</a>。</p>"
   },
@@ -667,8 +822,13 @@
     ],
     "stage": "推广应用",
     "summary": "道路巡检的产业价值延伸到有效工单与处置效率，减少噪声检出和重复派单成为关键能力。",
+    "application_scope": [
+      "徐汇等区域：周巡查覆盖率逾90%"
+    ],
+    "application_period": "基础系统试点4年",
+    "benefits_summary": "工单流转1天缩至4小时内；有效派单率15%升至60%。",
     "category": "土木建筑",
-    "html": "<p><strong>企业：</strong> 上海市道路运输事业发展中心<br />\n<strong>应用单位：</strong> 上海市道路运输事业发展中心<br />\n<strong>应用地区：</strong> 中国上海徐汇<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把高频影像检出转化为可管理的病害对象，连接研判、派单、处置和复核。车载视觉识别与多智能体协作结合道路养护业务数据。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：2026年11月报告披露多智能体应用；其基础巡查与养护系统已在徐汇等区域试点4年。</p>\n<h4>应用规模</h4>\n<p>徐汇等区域试点，周巡查覆盖率超过90%；4年为系统试点时间。</p>\n<h4>应用成效</h4>\n<p>病害工单流转由1天缩短至4小时内，有效派单率由15%提高至60%。</p>\n<h4>行业趋势</h4>\n<p>养护平台以病害对象和业务处置组织AI能力，评价由识别数量转向有效处置。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xxgk.mot.gov.cn/jigou/kjs/202611/P020261119536850405478.pdf#page=21\">交通运输部第二批智能体案例，第10—11页</a>。</p>"
+    "html": "<p><strong>企业：</strong> 上海市道路运输事业发展中心<br />\n<strong>应用单位：</strong> 上海市道路运输事业发展中心<br />\n<strong>应用地区：</strong> 中国上海徐汇<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把高频影像检出转化为可管理的病害对象，连接研判、派单、处置和复核。车载视觉识别与多智能体协作结合道路养护业务数据。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：2026年11月报告披露多智能体应用；其基础巡查与养护系统已在徐汇等区域试点4年。</p>\n<h4>应用规模</h4>\n<p>徐汇等区域试点，周巡查覆盖率超过90%；4年为系统试点时间。</p>\n<h4>应用时间</h4>\n<p>基础系统试点4年</p>\n<h4>应用成效</h4>\n<p>病害工单流转由1天缩短至4小时内，有效派单率由15%提高至60%。</p>\n<h4>行业趋势</h4>\n<p>养护平台以病害对象和业务处置组织AI能力，评价由识别数量转向有效处置。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xxgk.mot.gov.cn/jigou/kjs/202611/P020261119536850405478.pdf#page=21\">交通运输部第二批智能体案例，第10—11页</a>。</p>"
   },
   {
     "id": "T55",
@@ -691,8 +851,14 @@
     ],
     "stage": "规模应用",
     "summary": "城市生命线已形成跨城产品网络，风险监测、AI研判和跨部门处置连接为持续运营服务。",
+    "application_scope": [
+      "整体体系：近百地市区县",
+      "逾10万公里地下管网、近400座桥梁"
+    ],
+    "application_period": "白云项目：2025-07起",
+    "benefits_summary": "白云项目累计主动发现并协助处置5起燃气泄漏。",
     "category": "土木建筑",
-    "html": "<p><strong>企业：</strong> 辰安科技、合肥泽众智能、清华合肥公共安全研究院<br />\n<strong>应用单位：</strong> 广州市白云区城市生命线系统<br />\n<strong>应用地区：</strong> 中国广东广州白云区；中国安徽合肥<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>燃气、供排水、桥隧等风险感知与AI分析接入城市协同处置流程。物联传感、专业风险模型和大模型辅助研判连接监测、预警、处置及反馈。</p>\n<h4>最新进展</h4>\n<p>2026-04-21：2026年披露的2025年度报告介绍智能化产品矩阵及广州白云区运行案例。</p>\n<h4>应用规模</h4>\n<p>2025年末相关方案覆盖全国近百个地市区县，监测逾10万公里地下管网、近400座桥梁；该规模为整体产品体系。</p>\n<h4>应用成效</h4>\n<p>广州白云区系统2025年7月投运，至报告期累计主动发现并协助处置5起燃气泄漏；为具名项目运行结果。</p>\n<h4>行业趋势</h4>\n<p>生命线建设由传感器和平台交付延伸到风险运营与跨部门持续处置。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://static.cninfo.com.cn/finalpage/2026-04-21/1225131530.PDF\">辰安科技2025年度ESG报告</a>。</p>"
+    "html": "<p><strong>企业：</strong> 辰安科技、合肥泽众智能、清华合肥公共安全研究院<br />\n<strong>应用单位：</strong> 广州市白云区城市生命线系统<br />\n<strong>应用地区：</strong> 中国广东广州白云区；中国安徽合肥<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>燃气、供排水、桥隧等风险感知与AI分析接入城市协同处置流程。物联传感、专业风险模型和大模型辅助研判连接监测、预警、处置及反馈。</p>\n<h4>最新进展</h4>\n<p>2026-04-21：2026年披露的2025年度报告介绍智能化产品矩阵及广州白云区运行案例。</p>\n<h4>应用规模</h4>\n<p>2025年末相关方案覆盖全国近百个地市区县，监测逾10万公里地下管网、近400座桥梁；该规模为整体产品体系。</p>\n<h4>应用时间</h4>\n<p>白云项目：2025-07起</p>\n<h4>应用成效</h4>\n<p>广州白云区系统2025年7月投运，至报告期累计主动发现并协助处置5起燃气泄漏；为具名项目运行结果。</p>\n<h4>行业带动</h4>\n<p>合肥模式相关工程联动300余家科技企业，为生命线项目体系的产业协作成果。</p>\n<h4>行业趋势</h4>\n<p>生命线建设由传感器和平台交付延伸到风险运营与跨部门持续处置。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://static.cninfo.com.cn/finalpage/2026-04-21/1225131530.PDF\">辰安科技2025年度ESG报告</a>。</p>"
   },
   {
     "id": "T18",
@@ -713,8 +879,14 @@
     ],
     "stage": "推广应用",
     "summary": "光伏施工机器人已验证整道工序的自动化价值，主要收益来自减少配员与简化物流，地质和施工顺序决定可复制性。",
+    "application_scope": [
+      "Cloudbreak光伏场：1处现场试验",
+      "RPD35与RPS25联合施工"
+    ],
+    "application_period": "2025-10现场试验",
+    "benefits_summary": "试验每台打桩设备配员减少约67%；平均完整周期2.61分钟/桩。",
     "category": "土木建筑",
-    "html": "<p><strong>企业：</strong> Built Robotics<br />\n<strong>应用单位：</strong> Fortescue<br />\n<strong>应用地区：</strong> 澳大利亚西澳皮尔巴拉 Cloudbreak光伏场<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把测量放样、桩材分配、打桩和施工数据采集合并到自主设备，拓展工程机械的作业链。传感器融合、AI视觉、边缘计算与液压执行相结合，按照数字桩位计划完成连续施工。</p>\n<h4>最新进展</h4>\n<p>2026-10-12：Cloudbreak光伏场于2025年10月完成RPD35、RPS25联合试验，2026年3月发布报告；2026年10月启动ARENA支持的澳大利亚制造扩展项目。</p>\n<h4>应用规模</h4>\n<p>1个具名光伏场的现场试验，使用RPD35打桩与RPS25稳定设备；采用预钻孔和水泥稳定填料工况。</p>\n<h4>应用成效</h4>\n<p>试验每台打桩设备配员较常规方式减少约67%，平均完整周期2.61分钟/桩。收益主要来自物流与人力；填料硬化时序和场地布局会影响效率与质量。</p>\n<h4>行业趋势</h4>\n<p>施工机器人开始交付完整工序，数字施工方案与机械自主执行之间的距离缩短。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.builtrobotics.com/solutions/solar-piling\">Built Robotics产品介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://arena.gov.au/assets/2026/03/Fortescue-Pilbara-Solar-Innovation-Hub-Built-Robotics-Trial-Report.pdf\">ARENA光伏施工现场试验报告</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://arena.gov.au/projects/built-robotics-solar-piling-robot-manufacturing-scale-up/\">ARENA机器人制造与扩展项目</a>。</p>"
+    "html": "<p><strong>企业：</strong> Built Robotics<br />\n<strong>应用单位：</strong> Fortescue<br />\n<strong>应用地区：</strong> 澳大利亚西澳皮尔巴拉 Cloudbreak光伏场<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把测量放样、桩材分配、打桩和施工数据采集合并到自主设备，拓展工程机械的作业链。传感器融合、AI视觉、边缘计算与液压执行相结合，按照数字桩位计划完成连续施工。</p>\n<h4>最新进展</h4>\n<p>2026-10-12：Cloudbreak光伏场于2025年10月完成RPD35、RPS25联合试验，2026年3月发布报告；2026年10月启动ARENA支持的澳大利亚制造扩展项目。</p>\n<h4>应用规模</h4>\n<p>1个具名光伏场的现场试验，使用RPD35打桩与RPS25稳定设备；采用预钻孔和水泥稳定填料工况。</p>\n<h4>应用时间</h4>\n<p>2025-10现场试验</p>\n<h4>应用成效</h4>\n<p>试验每台打桩设备配员较常规方式减少约67%，平均完整周期2.61分钟/桩。收益主要来自物流与人力；填料硬化时序和场地布局会影响效率与质量。</p>\n<h4>行业趋势</h4>\n<p>施工机器人开始交付完整工序，数字施工方案与机械自主执行之间的距离缩短。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.builtrobotics.com/solutions/solar-piling\">Built Robotics产品介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://arena.gov.au/assets/2026/03/Fortescue-Pilbara-Solar-Innovation-Hub-Built-Robotics-Trial-Report.pdf\">ARENA光伏施工现场试验报告</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://arena.gov.au/projects/built-robotics-solar-piling-robot-manufacturing-scale-up/\">ARENA机器人制造与扩展项目</a>。</p>"
   },
   {
     "id": "T42",
@@ -736,6 +908,12 @@
     ],
     "stage": "推广应用",
     "summary": "机巢与自主飞行让工程影像采集变为远程重复作业，降低现场动员和封道需求。",
+    "application_scope": [
+      "Caltrans：Otay Mesa施工机巢",
+      "Coronado桥护栏影像任务"
+    ],
+    "application_period": "",
+    "benefits_summary": "护栏影像任务20分钟完成；项目方称单次节省逾10万美元。",
     "category": "土木建筑",
     "html": "<p><strong>企业：</strong> Skydio<br />\n<strong>应用单位：</strong> 加利福尼亚州交通运输厅Caltrans<br />\n<strong>应用地区：</strong> 美国加利福尼亚州圣迭戈Otay Mesa；美国加利福尼亚州圣迭戈Coronado桥<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>远程起降、重复航测和变化检测服务施工进度与土方计量。Dock for X10与三维扫描、地形比较结合，降低人员进场需求。</p>\n<h4>最新进展</h4>\n<p>2026-05-01：2026年5月Caltrans现场复盘展示Otay Mesa施工监测及Coronado桥任务。</p>\n<h4>应用规模</h4>\n<p>公开案例包含Otay Mesa机巢站点及Coronado桥影像采集任务。</p>\n<h4>应用成效</h4>\n<p>桥梁护栏影像采集原计划约一周夜间封道作业，项目方称20分钟飞行完成任务，单次节省逾10万美元；该结果对应特定影像任务。</p>\n<h4>行业趋势</h4>\n<p>无人机产品向多站点远程运营与工程流程集成发展。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.skydio.com/resources/videos/caltrans-saved-usd100k-on-a-single-bridge-inspection\">Skydio与Caltrans现场作业复盘</a>。</p>"
   },
@@ -758,6 +936,12 @@
     ],
     "stage": "规模应用",
     "summary": "水电智能化的核心价值上移到梯级协同，风险约束与经济调度的联合优化比单站预测更具系统性。",
+    "application_scope": [
+      "大渡河全流域梯级集控",
+      "3方面12类场景、6000余个模型"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "水利",
     "html": "<p><strong>企业：</strong> 国家能源集团大渡河公司<br />\n<strong>应用单位：</strong> 大渡河梯级水电集控<br />\n<strong>应用地区：</strong> 中国四川大渡河流域<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>把全流域实时状态、风险识别与经济运行共同建模，推动梯级电站群的协同调度。多源调度数据异常识别、动态关联分析和风险—效益双目标优化连接水电集控业务。</p>\n<h4>最新进展</h4>\n<p>2025-07-24：已投运系统覆盖数据异常、调度安全、经济运行3个方面12类应用场景，建设6000余个梯级模型并自动形成运行建议。</p>\n<h4>应用规模</h4>\n<p>已投运系统覆盖全流域梯级集控业务的3个方面、12类场景，建设6000余个梯级模型。</p>\n<h4>应用成效</h4>\n<p>自动识别多源运行数据异常和实时调度风险，形成安全与经济性协同的运行建议，服务梯级电站群集控。</p>\n<h4>行业趋势</h4>\n<p>水电智能化从单站状态监测扩展到跨电站风险与收益协同，复杂约束下的系统调度成为产品核心。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ceic.com/gjnyjtww/newCE0302/202507/6eec52a9081040579adb78005253763a.shtml\">国家能源集团投运介绍</a>。</p>"
   },
@@ -780,6 +964,12 @@
     ],
     "stage": "推广应用",
     "summary": "供水数字孪生开始靠持续校准保持业务价值，机理模型与AI联合定位能够收缩检漏范围。",
+    "application_scope": [
+      "PUB：已部署云端系统",
+      "历史评估覆盖3个分区、逾1000公里管网"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "水利",
     "html": "<p><strong>企业：</strong> Bentley<br />\n<strong>应用单位：</strong> 新加坡PUB<br />\n<strong>应用地区：</strong> 新加坡（3个供水分区）<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将实时水力模型校准、自适应AI和异常定位合成持续更新的城市供水数字孪生。压力、流量与管网模型每日重校准，预测正常状态并定位偏离，连接实际检漏与运维流程。</p>\n<h4>最新进展</h4>\n<p>ALF部署于政府商业云；3个供水分区、逾1000公里管网、40周数据的历史评估检测45起事件，其中38起获确认，现场检索范围缩小到1公里以内。</p>\n<h4>应用规模</h4>\n<p>ALF部署在新加坡政府商业云；效果评估使用3个供水分区、逾1000公里管网和40周历史数据。</p>\n<h4>应用成效</h4>\n<p>历史评估检测45起异常事件，其中38起获确认，现场检索范围缩小至1公里以内；数字孪生每日重校准。</p>\n<h4>行业趋势</h4>\n<p>城市生命线数字孪生开始持续学习真实设施运行状态，专业机理模型与AI共同支持运维。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.bentley.com/en/user-stories/water-leak-detection-ai-hydraulic-modeling/\">Bentley与PUB应用介绍</a>。</p>"
   },
@@ -802,8 +992,14 @@
     ],
     "stage": "推广应用",
     "summary": "管网AI通过定位隐蔽漏点并连接现场修复，将连续监测与维修协同转化为可量化的节水服务。",
+    "application_scope": [
+      "Northumbrian Water：17个分区、149公里管网",
+      "约1035个传感器及中继设备"
+    ],
+    "application_period": "2025-11起，试验约6个月",
+    "benefits_summary": "试验日漏损减少近6400立方米，客户与供应商分别披露对应结果。",
     "category": "水利",
-    "html": "<p><strong>企业：</strong> FIDO Tech<br />\n<strong>应用单位：</strong> Northumbrian Water<br />\n<strong>应用地区：</strong> 英国英格兰东北部（Northumbrian Water试验分区）<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>固定声学传感器连续发现不可见漏点，把高置信位置直接交给现场查漏队。夜间声音自动上传，AI区分漏声、聚合同源信号并在GIS中定位。</p>\n<h4>最新进展</h4>\n<p>2026-06-02：2025年11月启动约6个月试验；2026年5月供应商与6月客户分别披露结果。</p>\n<h4>应用规模</h4>\n<p>17个独立计量分区、149公里管网，布设约1035个传感器及IoT中继设备，发现130个调查点。</p>\n<h4>应用成效</h4>\n<p>客户确认试验使日漏损减少近6.4百万升，约6400立方米；供应商对应披露267立方米/小时。</p>\n<h4>行业趋势</h4>\n<p>漏损服务从一次性检测发展为持续监测、数据服务和维修协作。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://nwl-newsroom.prgloo.com/news/ai-technology-helps-to-hunt-down-leaks\">Northumbrian Water漏损试验</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://fido.tech/case-studies/northumbrian-water/\">FIDO客户试验介绍</a>。</p>"
+    "html": "<p><strong>企业：</strong> FIDO Tech<br />\n<strong>应用单位：</strong> Northumbrian Water<br />\n<strong>应用地区：</strong> 英国英格兰东北部（Northumbrian Water试验分区）<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>固定声学传感器连续发现不可见漏点，把高置信位置直接交给现场查漏队。夜间声音自动上传，AI区分漏声、聚合同源信号并在GIS中定位。</p>\n<h4>最新进展</h4>\n<p>2026-06-02：2025年11月启动约6个月试验；2026年5月供应商与6月客户分别披露结果。</p>\n<h4>应用规模</h4>\n<p>17个独立计量分区、149公里管网，布设约1035个传感器及IoT中继设备，发现130个调查点。</p>\n<h4>应用时间</h4>\n<p>2025-11起，试验约6个月</p>\n<h4>应用成效</h4>\n<p>客户确认试验使日漏损减少近6.4百万升，约6400立方米；供应商对应披露267立方米/小时。</p>\n<h4>行业趋势</h4>\n<p>漏损服务从一次性检测发展为持续监测、数据服务和维修协作。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://nwl-newsroom.prgloo.com/news/ai-technology-helps-to-hunt-down-leaks\">Northumbrian Water漏损试验</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://fido.tech/case-studies/northumbrian-water/\">FIDO客户试验介绍</a>。</p>"
   },
   {
     "id": "T14",
@@ -825,6 +1021,12 @@
     ],
     "stage": "规模应用",
     "summary": "国内Robotaxi已进入规模经营与海外复制阶段；新增城市的测试足迹和成熟市场的全无人订单需分别评价。",
+    "application_scope": [
+      "商业运营与测试合计30城",
+      "累计自动驾驶里程逾3.9亿公里"
+    ],
+    "application_period": "",
+    "benefits_summary": "深圳2026年第三季度纯无人订单环比增约170%。",
     "category": "交通运输",
     "html": "<p><strong>企业：</strong> 百度<br />\n<strong>应用单位：</strong> Apollo Go<br />\n<strong>应用地区：</strong> 中国广东深圳；阿联酋迪拜<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>在国内扩大纯无人运营，同时向不同城市和海外交通环境迁移，推进车队、平台和运营体系复制。围绕自动驾驶系统、车队调度与本地运营环境建设，在不同城市分别推进测试和商业服务。</p>\n<h4>最新进展</h4>\n<p>2026-11-16：百度三季度发布披露：深圳纯无人运营订单环比增长约170%；迪拜扩大纯无人商业运营。10月底累计自动驾驶里程超过3.9亿公里，全球业务足迹达30城。</p>\n<h4>应用规模</h4>\n<p>截至2026年10月底，商业运营与测试合计覆盖30城，累计自动驾驶里程超过3.9亿公里；三季度新增约3400万公里。</p>\n<h4>应用成效</h4>\n<p>深圳纯无人运营订单三季度环比增长约170%；迪拜扩大纯无人商业运营范围、车队规模翻倍。</p>\n<h4>行业趋势</h4>\n<p>中国自动驾驶成果正向全球市场扩展，跨区域产品化与运营管理成为新的竞争维度。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sec.gov/Archives/edgar/data/1329099/000119312526462286/d767848dex991.htm\">百度2026年三季度业绩发布</a>。</p>"
   },
@@ -847,6 +1049,11 @@
     ],
     "stage": "推广应用",
     "summary": "枢纽智能体开始形成可推演的交通组织策略，现场运作仍由管理人员据此决策。",
+    "application_scope": [
+      "虹桥枢纽：节假日数百次策略生成与仿真"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "交通运输",
     "html": "<p><strong>企业：</strong> 上海电科智能系统<br />\n<strong>应用单位：</strong> 虹桥综合交通枢纽<br />\n<strong>应用地区：</strong> 中国上海虹桥综合交通枢纽<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将客流异常研判、原因分析、交通组织策略生成与仿真比较连接。多模态推理结合交通科学分析与枢纽运行仿真。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：2026年11月交通运输部报告列入示范应用。</p>\n<h4>应用规模</h4>\n<p>已在虹桥综合交通枢纽应用，节假日期间完成数百次策略生成及仿真推演。</p>\n<h4>应用成效</h4>\n<p>为节假日大客流组织提供事前策略比较；公开报告未量化实际疏运时间改善。</p>\n<h4>行业趋势</h4>\n<p>枢纽产品由运行展示扩展到多方式交通组织方案的辅助决策。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xxgk.mot.gov.cn/jigou/kjs/202611/P020261119536850405478.pdf#page=22\">交通运输部第二批智能体案例，第12页</a>。</p>"
   },
@@ -869,6 +1076,11 @@
     ],
     "stage": "研发验证",
     "summary": "轨道智能体把非常态客流预测与开行方案生成连接，已经展示分钟级辅助决策，仍属线网试点。",
+    "application_scope": [
+      "深圳地铁：线网试点、多类运营场景"
+    ],
+    "application_period": "",
+    "benefits_summary": "试点：运行方案生成由周级降至3分钟以内。",
     "category": "交通运输",
     "html": "<p><strong>企业：</strong> 深城交科技集团<br />\n<strong>应用单位：</strong> 深圳地铁<br />\n<strong>应用地区：</strong> 中国广东深圳<br />\n<strong>应用阶段：</strong> 研发验证</p>\n<h4>关键突破</h4>\n<p>事件感知和客流推演驱动列车开行方案自动生成及调整。交通大模型调用专业预测与运行图模型，服务平峰、大客流、突发事件和节假日。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：2026年10月披露台风“五停”验证；11月报告确认深圳地铁线网试点。</p>\n<h4>应用规模</h4>\n<p>深圳地铁线网试点，覆盖多类运行场景；未披露独立试点线路和运行天数。</p>\n<h4>应用成效</h4>\n<p>报告称方案生成由周级降至3分钟内；公司披露台风场景客流预测精度86.7%。均为相应任务的试点结果。</p>\n<h4>行业趋势</h4>\n<p>轨道调度AI向非常态客流和运力调整建议延伸，需持续验证方案执行效果。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xxgk.mot.gov.cn/jigou/kjs/202611/P020261119536850405478.pdf#page=33\">交通运输部第二批智能体案例，第23页</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sutpc.com/cn/news/289.html\">深城交轨道调度场景披露</a>。</p>"
   },
@@ -897,8 +1109,14 @@
     ],
     "stage": "规模应用",
     "summary": "低空配送的产品边界扩展到航网、自动接驳和运营体系，累计订单体现真实需求与持续服务能力。",
+    "application_scope": [
+      "低空航网累计配送逾110万单",
+      "合作品牌商户逾1900家"
+    ],
+    "application_period": "麦当劳西岸航线：2026-09起",
+    "benefits_summary": "",
     "category": "交通运输",
-    "html": "<p><strong>企业：</strong> 美团<br />\n<strong>应用单位：</strong> 美团无人机；麦当劳中国<br />\n<strong>应用地区：</strong> 中国广东深圳；中国上海徐汇西岸；中国北京；中国广东广州；中国香港；阿联酋迪拜<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将自主飞行、智能调度、自动装卸与商户履约接入城市配送网络。分布式城市低空物流系统连接商户、接驳机场和配送接收点。</p>\n<h4>最新进展</h4>\n<p>2026-11：2026年进入航网常态化运营；9月麦当劳上海西岸专属航线投运，11月官网更新运营数据。</p>\n<h4>应用规模</h4>\n<p>截至2026年11月累计配送超过110万单，合作品牌商家超过1900家；公开城市包括深圳、上海、北京、广州、香港和迪拜。</p>\n<h4>应用成效</h4>\n<p>上海西岸航线由机械臂完成装卸并送达指定接收点；公开材料未披露统一的单单成本或盈利水平。</p>\n<h4>行业趋势</h4>\n<p>低空物流竞争转向航网密度、自动化接驳、商户接入及长期运营。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.meituan.com/technology?gray=1\">美团技术与运营数据</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.mcdonalds.com.cn/news/20260910-ShangHai/\">麦当劳上海西岸航线投运</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://s3plus.meituan.net/v1/mss_f5ecef526b384cbaa1117230d53b4bd6/smart/%E7%BE%8E%E5%9B%A22025%E5%B9%B4%E7%A4%BE%E4%BC%9A%E8%B4%A3%E4%BB%BB%E6%8A%A5%E5%91%8A_5bpptl.pdf#page=10\">美团2025社会责任报告</a>。</p>"
+    "html": "<p><strong>企业：</strong> 美团<br />\n<strong>应用单位：</strong> 美团无人机；麦当劳中国<br />\n<strong>应用地区：</strong> 中国广东深圳；中国上海徐汇西岸；中国北京；中国广东广州；中国香港；阿联酋迪拜<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将自主飞行、智能调度、自动装卸与商户履约接入城市配送网络。分布式城市低空物流系统连接商户、接驳机场和配送接收点。</p>\n<h4>最新进展</h4>\n<p>2026-11：2026年进入航网常态化运营；9月麦当劳上海西岸专属航线投运，11月官网更新运营数据。</p>\n<h4>应用规模</h4>\n<p>截至2026年11月累计配送超过110万单，合作品牌商家超过1900家；公开城市包括深圳、上海、北京、广州、香港和迪拜。</p>\n<h4>应用时间</h4>\n<p>麦当劳西岸航线：2026-09起</p>\n<h4>应用成效</h4>\n<p>上海西岸航线由机械臂完成装卸并送达指定接收点；公开材料未披露统一的单单成本或盈利水平。</p>\n<h4>行业带动</h4>\n<p>与麦当劳开通国内首条餐饮品牌专属无人机配送航线，连接商户、自动接驳与低空运营。</p>\n<h4>行业趋势</h4>\n<p>低空物流竞争转向航网密度、自动化接驳、商户接入及长期运营。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.meituan.com/technology?gray=1\">美团技术与运营数据</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.mcdonalds.com.cn/news/20260910-ShangHai/\">麦当劳上海西岸航线投运</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://s3plus.meituan.net/v1/mss_f5ecef526b384cbaa1117230d53b4bd6/smart/%E7%BE%8E%E5%9B%A22025%E5%B9%B4%E7%A4%BE%E4%BC%9A%E8%B4%A3%E4%BB%BB%E6%8A%A5%E5%91%8A_5bpptl.pdf#page=10\">美团2025社会责任报告</a>。</p>"
   },
   {
     "id": "T46",
@@ -919,6 +1137,11 @@
     ],
     "stage": "推广应用",
     "summary": "行业智能体开始直接组织无人装备作业，任务规划、现场识别和报告生产共同决定响应效率。",
+    "application_scope": [
+      "台州海域：巡检与水上应急任务"
+    ],
+    "application_period": "",
+    "benefits_summary": "平均应急响应90分钟缩至30分钟内；报告编制2小时缩至1分钟内。",
     "category": "交通运输",
     "html": "<p><strong>企业：</strong> 浙江海事局<br />\n<strong>应用单位：</strong> 浙江海事局<br />\n<strong>应用地区：</strong> 中国浙江台州海域<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>自然语言巡检任务连接航线规划、自主起降、船舶绕飞及水上风险识别。云边协同的多模态模型和无人机任务系统结合海事监管数据。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：2026年11月交通运输部报告确认台州海域应用。</p>\n<h4>应用规模</h4>\n<p>应用区域为台州海域，覆盖巡检与水上应急任务。</p>\n<h4>应用成效</h4>\n<p>案例披露应急平均响应时间由90分钟降至30分钟内，巡检报告编制由2小时降至1分钟内。</p>\n<h4>行业趋势</h4>\n<p>低空行业平台由飞行管理延伸到任务执行和业务结果交付。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xxgk.mot.gov.cn/jigou/kjs/202611/P020261119536850405478.pdf#page=69\">交通运输部第二批智能体案例，第59页</a>。</p>"
   },
@@ -945,6 +1168,12 @@
     ],
     "stage": "规模应用",
     "summary": "无人驾驶的产业门槛已扩展到跨城服务和长期安全；亿英里级真实运营使系统成熟度有了可比较的基础。",
+    "application_scope": [
+      "累计2.713亿无车内驾驶员英里",
+      "安全分析覆盖5个具名运行区域等"
+    ],
+    "application_period": "",
+    "benefits_summary": "同区域道路及人类驾驶基线比较：伤害事故率低82%、严重伤害及以上低95%。",
     "category": "交通运输",
     "html": "<p><strong>企业：</strong> Waymo<br />\n<strong>应用单位：</strong> Waymo<br />\n<strong>应用地区：</strong> 美国凤凰城；美国旧金山湾区；美国洛杉矶；美国奥斯汀；美国亚特兰大<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将自动驾驶、运行区域拓展、车队管理和安全分析结合，形成跨城市的无人驾驶出行服务。系统持续积累实际运行暴露量，以事故分类、运行区域及同区域人类基线评价性能。</p>\n<h4>最新进展</h4>\n<p>2026-06：截至2026年6月累计2.713亿无车内驾驶员英里；运营页面按运行城市地面道路比较，披露伤害事故率减少82%、严重伤害及以上事故率减少95%。</p>\n<h4>应用规模</h4>\n<p>截至2026年6月累计2.713亿无车内驾驶员英里；安全分析覆盖凤凰城、旧金山湾区、洛杉矶、奥斯汀和亚特兰大等运行区域。</p>\n<h4>应用成效</h4>\n<p>按运营城市地面道路及同区域人类驾驶基线比较，伤害事故率减少82%，严重伤害及以上事故率减少95%。结论适用于公布的道路范围和统计方法。</p>\n<h4>行业趋势</h4>\n<p>自动驾驶竞争进入产品、运营和长期安全的共同改进阶段，代表性成果已包含持续服务能力。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://waymo.com/safety/impact/\">Waymo运营数据</a>。</p>"
   },
@@ -971,8 +1200,14 @@
     ],
     "stage": "推广应用",
     "summary": "交通AI产品开始连接分析、方案审查和控制器执行；工程师掌握决策权，新增价值来自完整工作流。",
+    "application_scope": [
+      "高贵林：Beta测试",
+      "底特律、滑铁卢：公开应用"
+    ],
+    "application_period": "",
+    "benefits_summary": "高贵林客户确认减少人工数据检索与分析工时。",
     "category": "交通运输",
-    "html": "<p><strong>企业：</strong> Miovision<br />\n<strong>应用单位：</strong> 加拿大高贵林市；美国底特律市；加拿大滑铁卢地区<br />\n<strong>应用地区：</strong> 加拿大不列颠哥伦比亚省高贵林；加拿大安大略省滑铁卢地区；美国密歇根州底特律<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>Mateo分析网络问题，Signal Optimizer生成配时，Controller Manager支持审查、版本管理及远程下发。语言模型调用交通数据工具与专业优化器，获批方案接入支持的信号控制器。</p>\n<h4>最新进展</h4>\n<p>2026-09-29：Mateo于2026年4月正式可用，5月发布集成优化方案；9月底特律与滑铁卢团队公开分享AI Studio应用。</p>\n<h4>应用规模</h4>\n<p>高贵林参与真实场景Beta测试；底特律与滑铁卢地区已有公开应用介绍。</p>\n<h4>应用成效</h4>\n<p>高贵林客户确认减少人工检索与分析工时；调查时间最高减少95%、配时及部署最高提速50%为供应商披露，未给出全城统一评测。</p>\n<h4>行业趋势</h4>\n<p>智能交管软件把数据分析、专业优化和受控执行连接为持续运营产品。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://miovision.com/press-release/miovision-delivers-the-future-of-proactive-signal-retiming-with-new-ai-driven-end-to-end-traffic-optimization-solution/\">Miovision产品发布</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://miovision.com/press-release/miovision-introduces-mateo-first-genai-agent-for-traffic-engineering/\">Miovision与高贵林客户介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://miovision.com/customer-training/\">Miovision与底特律及滑铁卢应用分享</a>。</p>"
+    "html": "<p><strong>企业：</strong> Miovision<br />\n<strong>应用单位：</strong> 加拿大高贵林市；美国底特律市；加拿大滑铁卢地区<br />\n<strong>应用地区：</strong> 加拿大不列颠哥伦比亚省高贵林；加拿大安大略省滑铁卢地区；美国密歇根州底特律<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>Mateo分析网络问题，Signal Optimizer生成配时，Controller Manager支持审查、版本管理及远程下发。语言模型调用交通数据工具与专业优化器，获批方案接入支持的信号控制器。</p>\n<h4>最新进展</h4>\n<p>2026-09-29：Mateo于2026年4月正式可用，5月发布集成优化方案；9月底特律与滑铁卢团队公开分享AI Studio应用。</p>\n<h4>应用规模</h4>\n<p>高贵林参与真实场景Beta测试；底特律与滑铁卢地区已有公开应用介绍。</p>\n<h4>应用成效</h4>\n<p>高贵林客户确认减少人工检索与分析工时；调查时间最高减少95%、配时及部署最高提速50%为供应商披露，未给出全城统一评测。</p>\n<h4>行业带动</h4>\n<p>交通AI分析与工作流产品已在加拿大、美国的具名城市团队间推广。</p>\n<h4>行业趋势</h4>\n<p>智能交管软件把数据分析、专业优化和受控执行连接为持续运营产品。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://miovision.com/press-release/miovision-delivers-the-future-of-proactive-signal-retiming-with-new-ai-driven-end-to-end-traffic-optimization-solution/\">Miovision产品发布</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://miovision.com/press-release/miovision-introduces-mateo-first-genai-agent-for-traffic-engineering/\">Miovision与高贵林客户介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://miovision.com/customer-training/\">Miovision与底特律及滑铁卢应用分享</a>。</p>"
   },
   {
     "id": "T38",
@@ -993,8 +1228,13 @@
     ],
     "stage": "推广应用",
     "summary": "既有地图数据可降低信号优化的数据采集负担，实际交通收益来自城市工程师实施后的持续评估。",
+    "application_scope": [
+      "波士顿：114个路口、20个社区"
+    ],
+    "application_period": "2024-04起",
+    "benefits_summary": "第二阶段新调路口：平均延误降低13.5%，不必要停车减少20%。",
     "category": "交通运输",
-    "html": "<p><strong>企业：</strong> Google Research<br />\n<strong>应用单位：</strong> 波士顿市交通管理中心<br />\n<strong>应用地区：</strong> 美国马萨诸塞州波士顿<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>根据Google Maps行驶趋势生成既有信号方案的调整建议，由城市团队选择实施。AI估计交通模式与相邻路口协调关系，结合城市交通管理和第三方运行数据评估。</p>\n<h4>最新进展</h4>\n<p>2026-06：波士顿2025年公布扩大应用；Google 2026环境报告继续报告该城市部署。</p>\n<h4>应用规模</h4>\n<p>截至2025年6月，波士顿已优化114个路口，分布于20个社区；合作始于2024年4月。</p>\n<h4>应用成效</h4>\n<p>市政府联合INRIX评估第二阶段新调路口，平均延误降低13.5%、不必要停车减少20%；部分点位改善更高。</p>\n<h4>行业趋势</h4>\n<p>城市AI效果评价逐步以实施路口及前后交通表现为基础。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.boston.gov/news/mayor-wu-announces-expansion-project-green-light-signal-optimization-program\">波士顿市交通应用及评估</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://sustainability.google/files/google-2026-environmental-report/\">Google2026环境报告</a>。</p>"
+    "html": "<p><strong>企业：</strong> Google Research<br />\n<strong>应用单位：</strong> 波士顿市交通管理中心<br />\n<strong>应用地区：</strong> 美国马萨诸塞州波士顿<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>根据Google Maps行驶趋势生成既有信号方案的调整建议，由城市团队选择实施。AI估计交通模式与相邻路口协调关系，结合城市交通管理和第三方运行数据评估。</p>\n<h4>最新进展</h4>\n<p>2026-06：波士顿2025年公布扩大应用；Google 2026环境报告继续报告该城市部署。</p>\n<h4>应用规模</h4>\n<p>截至2025年6月，波士顿已优化114个路口，分布于20个社区；合作始于2024年4月。</p>\n<h4>应用时间</h4>\n<p>2024-04起</p>\n<h4>应用成效</h4>\n<p>市政府联合INRIX评估第二阶段新调路口，平均延误降低13.5%、不必要停车减少20%；部分点位改善更高。</p>\n<h4>行业趋势</h4>\n<p>城市AI效果评价逐步以实施路口及前后交通表现为基础。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.boston.gov/news/mayor-wu-announces-expansion-project-green-light-signal-optimization-program\">波士顿市交通应用及评估</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://sustainability.google/files/google-2026-environmental-report/\">Google2026环境报告</a>。</p>"
   },
   {
     "id": "T45",
@@ -1018,8 +1258,14 @@
     ],
     "stage": "规模应用",
     "summary": "无人配送已经形成城市级持续订单，飞行噪声、能耗与零售平台接入共同影响商业扩展。",
+    "application_scope": [
+      "达拉斯—沃思堡：2026年逾100万单",
+      "休斯顿：Uber Eats服务上线"
+    ],
+    "application_period": "休斯顿Uber Eats：2026-11起",
+    "benefits_summary": "2026年10月订单结账至送达中位数19分钟。",
     "category": "交通运输",
-    "html": "<p><strong>企业：</strong> Zipline<br />\n<strong>应用单位：</strong> Zipline；Uber Eats；Walmart<br />\n<strong>应用地区：</strong> 美国得克萨斯州达拉斯—沃思堡；美国得克萨斯州休斯顿<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>机载声学模型随实时风况调整飞行高度、速度和姿态，兼顾降噪、时效与能耗。固定翼巡航与垂直起降、精准投递协同，动态优化起降和翼载飞行转换。</p>\n<h4>最新进展</h4>\n<p>2026-11-17：2026年10月动态低噪声飞行全机队部署；11月17日休斯顿Uber Eats配送上线。</p>\n<h4>应用规模</h4>\n<p>截至11月5日披露，2026年达拉斯—沃思堡地区已完成逾100万单；该数字为单一都市区当年订单。</p>\n<h4>应用成效</h4>\n<p>10月订单结账至送达中位数19分钟；内部模型显示相对2025机队单次声暴露降低68%、能耗减少21%。</p>\n<h4>行业趋势</h4>\n<p>自主配送服务进入真实时效、社区噪声和跨零售平台运营的综合竞争。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.zipline.com/newsroom/zipline-is-now-delivering-to-uber-eats-customers-in-houston\">Zipline休斯顿Uber Eats投运</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network\">Zipline2026运营规模与订单表现</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.zipline.com/newsroom/zipline-now-making-quieter-deliveries-with-acoustics-breakthrough\">Zipline动态低噪声飞行技术</a>。</p>"
+    "html": "<p><strong>企业：</strong> Zipline<br />\n<strong>应用单位：</strong> Zipline；Uber Eats；Walmart<br />\n<strong>应用地区：</strong> 美国得克萨斯州达拉斯—沃思堡；美国得克萨斯州休斯顿<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>机载声学模型随实时风况调整飞行高度、速度和姿态，兼顾降噪、时效与能耗。固定翼巡航与垂直起降、精准投递协同，动态优化起降和翼载飞行转换。</p>\n<h4>最新进展</h4>\n<p>2026-11-17：2026年10月动态低噪声飞行全机队部署；11月17日休斯顿Uber Eats配送上线。</p>\n<h4>应用规模</h4>\n<p>截至11月5日披露，2026年达拉斯—沃思堡地区已完成逾100万单；该数字为单一都市区当年订单。</p>\n<h4>应用时间</h4>\n<p>休斯顿Uber Eats：2026-11起</p>\n<h4>应用成效</h4>\n<p>10月订单结账至送达中位数19分钟；内部模型显示相对2025机队单次声暴露降低68%、能耗减少21%。</p>\n<h4>行业带动</h4>\n<p>无人配送已接入Uber Eats既有下单入口，Walmart及本地商户同时参与服务网络。</p>\n<h4>行业趋势</h4>\n<p>自主配送服务进入真实时效、社区噪声和跨零售平台运营的综合竞争。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.zipline.com/newsroom/zipline-is-now-delivering-to-uber-eats-customers-in-houston\">Zipline休斯顿Uber Eats投运</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network\">Zipline2026运营规模与订单表现</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.zipline.com/newsroom/zipline-now-making-quieter-deliveries-with-acoustics-breakthrough\">Zipline动态低噪声飞行技术</a>。</p>"
   },
   {
     "id": "T30",
@@ -1041,8 +1287,13 @@
     ],
     "stage": "规模应用",
     "summary": "空间智能已经交付可直接用于直播的内容，重建速度与跨项目适配能力共同决定赛事产品的成熟度。",
+    "application_scope": [
+      "米兰—科尔蒂纳冬奥会：覆盖17个项目"
+    ],
+    "application_period": "2026年冬奥会",
+    "benefits_summary": "动作三维重建15—20秒完成，自由视角回放接入转播。",
     "category": "标准计量与文体科技",
-    "html": "<p><strong>企业：</strong> 阿里云<br />\n<strong>应用单位：</strong> 奥林匹克广播服务公司（OBS）；米兰—科尔蒂纳冬奥组委会<br />\n<strong>应用地区：</strong> 意大利（米兰—科尔蒂纳赛区）<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>从雪雾、冰屑和观众等复杂背景中分离运动员，快速重建三维动作并生成现场难以拍到的视角。多摄像机采集、AI前景分离与云端三维重建组合，连接实时转播和赛事内容生产。</p>\n<h4>最新进展</h4>\n<p>2026-02-27：米兰科尔蒂纳冬奥会的升级360°回放系统披露15—20秒完成动作重建，应用覆盖17个冬季项目并服务直播。</p>\n<h4>应用规模</h4>\n<p>2026年米兰—科尔蒂纳冬奥会，升级360°回放系统应用覆盖17个冬季项目。</p>\n<h4>应用成效</h4>\n<p>15—20秒完成动作三维重建，在冰屑、雪雾和复杂背景下生成自由视角回放并接入转播。</p>\n<h4>行业趋势</h4>\n<p>国内云与视觉技术进入全球高规格赛事，空间智能开始交付可直接使用的直播内容产品。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.alibabagroup.com/en-US/document-2015557542343606272\">Alibaba奥运应用回顾</a>。</p>"
+    "html": "<p><strong>企业：</strong> 阿里云<br />\n<strong>应用单位：</strong> 奥林匹克广播服务公司（OBS）；米兰—科尔蒂纳冬奥组委会<br />\n<strong>应用地区：</strong> 意大利（米兰—科尔蒂纳赛区）<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>从雪雾、冰屑和观众等复杂背景中分离运动员，快速重建三维动作并生成现场难以拍到的视角。多摄像机采集、AI前景分离与云端三维重建组合，连接实时转播和赛事内容生产。</p>\n<h4>最新进展</h4>\n<p>2026-02-27：米兰科尔蒂纳冬奥会的升级360°回放系统披露15—20秒完成动作重建，应用覆盖17个冬季项目并服务直播。</p>\n<h4>应用规模</h4>\n<p>2026年米兰—科尔蒂纳冬奥会，升级360°回放系统应用覆盖17个冬季项目。</p>\n<h4>应用时间</h4>\n<p>2026年冬奥会</p>\n<h4>应用成效</h4>\n<p>15—20秒完成动作三维重建，在冰屑、雪雾和复杂背景下生成自由视角回放并接入转播。</p>\n<h4>行业趋势</h4>\n<p>国内云与视觉技术进入全球高规格赛事，空间智能开始交付可直接使用的直播内容产品。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.alibabagroup.com/en-US/document-2015557542343606272\">Alibaba奥运应用回顾</a>。</p>"
   },
   {
     "id": "T29",
@@ -1065,8 +1316,14 @@
     ],
     "stage": "规模应用",
     "summary": "大型赛事的测量、判罚和内容生产正在共用三维数据底座，技术产业价值体现在全赛事系统部署。",
+    "application_scope": [
+      "2026世界杯：16座球场、48支球队",
+      "每场逾1.5亿个追踪点"
+    ],
+    "application_period": "2026年世界杯",
+    "benefits_summary": "",
     "category": "标准计量与文体科技",
-    "html": "<p><strong>企业：</strong> FIFA、Lenovo<br />\n<strong>应用单位：</strong> FIFA世界杯赛事组织体系<br />\n<strong>应用地区：</strong> 美国；加拿大；墨西哥<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将球员三维扫描、光学追踪与赛场判罚连接，明确位置越位可直接向场上裁判提示。人体与球的空间追踪、三维重建及比赛事件分析共用数据，支撑裁判辅助、回放和战术分析。</p>\n<h4>最新进展</h4>\n<p>2026-06-03：2026世界杯技术方案为全部球员建立三维数字形象；每座球场配置16台光学追踪摄像机，每场生成逾1.5亿个追踪点，并向48支球队提供AI比赛分析。</p>\n<h4>应用规模</h4>\n<p>2026年世界杯16座球场各配置16台光学追踪摄像机，每场产生逾1.5亿个追踪点，面向48支球队提供比赛分析。</p>\n<h4>应用成效</h4>\n<p>对明确位置越位提供即时提示，干扰比赛等判断仍由裁判完成；三维球员数据同时支持判罚、回放及球队分析。</p>\n<h4>行业趋势</h4>\n<p>体育科技从视频回看扩展到可计算的三维场景，测量、判断与内容生产共用基础设施。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://inside.fifa.com/innovation/news/offside-decisions-referee-body-cams-innovation-world-cup-2026\">FIFA赛事技术发布</a>。</p>"
+    "html": "<p><strong>企业：</strong> FIFA、Lenovo<br />\n<strong>应用单位：</strong> FIFA世界杯赛事组织体系<br />\n<strong>应用地区：</strong> 美国；加拿大；墨西哥<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将球员三维扫描、光学追踪与赛场判罚连接，明确位置越位可直接向场上裁判提示。人体与球的空间追踪、三维重建及比赛事件分析共用数据，支撑裁判辅助、回放和战术分析。</p>\n<h4>最新进展</h4>\n<p>2026-06-03：2026世界杯技术方案为全部球员建立三维数字形象；每座球场配置16台光学追踪摄像机，每场生成逾1.5亿个追踪点，并向48支球队提供AI比赛分析。</p>\n<h4>应用规模</h4>\n<p>2026年世界杯16座球场各配置16台光学追踪摄像机，每场产生逾1.5亿个追踪点，面向48支球队提供比赛分析。</p>\n<h4>应用时间</h4>\n<p>2026年世界杯</p>\n<h4>应用成效</h4>\n<p>对明确位置越位提供即时提示，干扰比赛等判断仍由裁判完成；三维球员数据同时支持判罚、回放及球队分析。</p>\n<h4>行业带动</h4>\n<p>向48支参赛球队提供统一的追踪与比赛分析数据。</p>\n<h4>行业趋势</h4>\n<p>体育科技从视频回看扩展到可计算的三维场景，测量、判断与内容生产共用基础设施。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://inside.fifa.com/innovation/news/offside-decisions-referee-body-cams-innovation-world-cup-2026\">FIFA赛事技术发布</a>。</p>"
   },
   {
     "id": "T04",
@@ -1087,8 +1344,13 @@
     ],
     "stage": "推广应用",
     "summary": "国内气象模型已进入正式预报服务，业务化能力取决于持续运行、多尺度产品和本地预报流程的结合。",
+    "application_scope": [
+      "香港天文台：实时天气预报业务"
+    ],
+    "application_period": "早期模式：2023年年中起",
+    "benefits_summary": "",
     "category": "气候变化与自然灾害监测",
-    "html": "<p><strong>企业：</strong> 上海人工智能实验室<br />\n<strong>应用单位：</strong> 香港天文台<br />\n<strong>应用地区：</strong> 中国香港<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把全球中期、短临降水与海洋预测组织到统一平台，同时推进高空间分辨率和更长有效预报。短临模型分解不同尺度降水过程，中大尺度使用确定性建模，小尺度使用概率建模；不同时间尺度采用专门模型。</p>\n<h4>最新进展</h4>\n<p>2025-06-30：香港天文台于2025年6月将风乌未来15天天气产品接入“地球天气”网页；风乌平台的GHR模型推进到约9公里全球分辨率和11.25天有效预报。</p>\n<h4>应用规模</h4>\n<p>香港天文台自2023年年中引进并实时运行风乌等AI模式；公开服务覆盖地面和高空的风、温度、气压、降雨等预报要素。</p>\n<h4>应用成效</h4>\n<p>GHR相对此前25公里版本提高空间分辨率，有效预报时长由10.75天延长至11.25天；该模型评测与天文台运行版本分别对应。</p>\n<h4>行业趋势</h4>\n<p>国内气象AI正在形成覆盖不同决策周期的产品体系，可向新能源调度、海洋作业和防灾服务延伸。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://fengwu.intern-ai.org.cn/\">风乌产品平台</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://my.weather.gov.hk/sc/最新消息/109559/﻿「地球天气」网页新增更多电脑预报模式产品\">香港天文台业务介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.hko.gov.hk/sc/education/weather/data-and-technology/00761-Applications-of-Artificial-Intelligence-Models-in-Weather-Forecasting.html\">香港天文台运行介绍</a>。</p>"
+    "html": "<p><strong>企业：</strong> 上海人工智能实验室<br />\n<strong>应用单位：</strong> 香港天文台<br />\n<strong>应用地区：</strong> 中国香港<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把全球中期、短临降水与海洋预测组织到统一平台，同时推进高空间分辨率和更长有效预报。短临模型分解不同尺度降水过程，中大尺度使用确定性建模，小尺度使用概率建模；不同时间尺度采用专门模型。</p>\n<h4>最新进展</h4>\n<p>2025-06-30：香港天文台于2025年6月将风乌未来15天天气产品接入“地球天气”网页；风乌平台的GHR模型推进到约9公里全球分辨率和11.25天有效预报。</p>\n<h4>应用规模</h4>\n<p>香港天文台自2023年年中引进并实时运行风乌等AI模式；公开服务覆盖地面和高空的风、温度、气压、降雨等预报要素。</p>\n<h4>应用时间</h4>\n<p>早期模式：2023年年中起</p>\n<h4>应用成效</h4>\n<p>GHR相对此前25公里版本提高空间分辨率，有效预报时长由10.75天延长至11.25天；该模型评测与天文台运行版本分别对应。</p>\n<h4>行业趋势</h4>\n<p>国内气象AI正在形成覆盖不同决策周期的产品体系，可向新能源调度、海洋作业和防灾服务延伸。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://fengwu.intern-ai.org.cn/\">风乌产品平台</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://my.weather.gov.hk/sc/最新消息/109559/﻿「地球天气」网页新增更多电脑预报模式产品\">香港天文台业务介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.hko.gov.hk/sc/education/weather/data-and-technology/00761-Applications-of-Artificial-Intelligence-Models-in-Weather-Forecasting.html\">香港天文台运行介绍</a>。</p>"
   },
   {
     "id": "T25",
@@ -1109,8 +1371,13 @@
     ],
     "stage": "规模应用",
     "summary": "防洪系统正在由监测预警扩展到全流域方案推演，技术价值体现在跨水工程调度和提前行动能力。",
+    "application_scope": [
+      "淮河全流域水工程联合调度推演"
+    ],
+    "application_period": "2026年汛期业务",
+    "benefits_summary": "报道中的主要控制站洪水预见期延长至3—7天。",
     "category": "气候变化与自然灾害监测",
-    "html": "<p><strong>企业：</strong> 水利部淮河水利委员会<br />\n<strong>应用单位：</strong> 淮河水利委员会<br />\n<strong>应用地区：</strong> 中国淮河流域<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>把雨水情实时数据、洪水模拟、水工程联合调度和影响分析贯通，提前推演流域风险。数字流域实时更新状态，通过情景模拟连接洪水过程与工程调度，支撑业务人员比较方案。</p>\n<h4>最新进展</h4>\n<p>2026-07-03：2026年汛期报道显示，系统可推演全流域水工程联合调度、淹没范围与转移人口，主要控制站洪水预见期延长至3—7天。</p>\n<h4>应用规模</h4>\n<p>覆盖淮河全流域水工程联合调度推演，模拟洪水过程、淹没范围和需转移人口，服务2026年汛期业务。</p>\n<h4>应用成效</h4>\n<p>主要控制站洪水预见期延长至3—7天，适用于报道中的站点与预报条件。</p>\n<h4>行业趋势</h4>\n<p>防洪产品从监测预警推进到方案推演与协同决策，服务对象扩展为整条流域和跨工程体系。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.news.cn/20260703/80731abc89364de3bab42b5da915feae/c.html\">新华社防汛应用报道</a>。</p>"
+    "html": "<p><strong>企业：</strong> 水利部淮河水利委员会<br />\n<strong>应用单位：</strong> 淮河水利委员会<br />\n<strong>应用地区：</strong> 中国淮河流域<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>把雨水情实时数据、洪水模拟、水工程联合调度和影响分析贯通，提前推演流域风险。数字流域实时更新状态，通过情景模拟连接洪水过程与工程调度，支撑业务人员比较方案。</p>\n<h4>最新进展</h4>\n<p>2026-07-03：2026年汛期报道显示，系统可推演全流域水工程联合调度、淹没范围与转移人口，主要控制站洪水预见期延长至3—7天。</p>\n<h4>应用规模</h4>\n<p>覆盖淮河全流域水工程联合调度推演，模拟洪水过程、淹没范围和需转移人口，服务2026年汛期业务。</p>\n<h4>应用时间</h4>\n<p>2026年汛期业务</p>\n<h4>应用成效</h4>\n<p>主要控制站洪水预见期延长至3—7天，适用于报道中的站点与预报条件。</p>\n<h4>行业趋势</h4>\n<p>防洪产品从监测预警推进到方案推演与协同决策，服务对象扩展为整条流域和跨工程体系。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.news.cn/20260703/80731abc89364de3bab42b5da915feae/c.html\">新华社防汛应用报道</a>。</p>"
   },
   {
     "id": "T53",
@@ -1135,8 +1402,13 @@
     ],
     "stage": "推广应用",
     "summary": "算力服务开始把计算任务时间安排转化为电网可调资源，实际交易与结算成为新运营能力。",
+    "application_scope": [
+      "韶关、广州、湛江：3个大型数据中心集群"
+    ],
+    "application_period": "2026-05参与交易结算",
+    "benefits_summary": "",
     "category": "网络与通信",
-    "html": "<p><strong>企业：</strong> 广东电网能源投资有限公司、中国联通、中国移动<br />\n<strong>应用单位：</strong> 中国联通韶关数据中心；中国移动广州数据中心；中国移动湛江数据中心<br />\n<strong>应用地区：</strong> 中国广东韶关；中国广东广州；中国广东湛江<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>聚合数据中心负荷，依据电价调整可调计算任务并参与电力市场。虚拟电厂调度结合计算任务弹性及现货价格信号，组织低价时增算、高价时减算。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：2026年5月14日参与现货交易与结算，11月国家能源局报告披露应用。</p>\n<h4>应用规模</h4>\n<p>已接入韶关、广州、湛江3个大型数据中心集群。</p>\n<h4>应用成效</h4>\n<p>已实现按价格信号调节计算负荷并开展交易结算；报告未披露项目实际节电费用和调节功率。</p>\n<h4>行业趋势</h4>\n<p>云与智算运营将任务调度、能源成本和电网服务联合优化。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nea.gov.cn/20261119/69c5995084014969b750007706cbd39d/2026111969c5995084014969b750007706cbd39d_454767ba4ebc2b4011880e77875dca50fc.pdf#page=20\">国家能源局2026虚拟电厂报告，专栏7</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nea.gov.cn/20261119/34a783e4c6aa437b86fdd61e5a84a2cc/c.html\">国家能源局运行及交易案例解读</a>。</p>"
+    "html": "<p><strong>企业：</strong> 广东电网能源投资有限公司、中国联通、中国移动<br />\n<strong>应用单位：</strong> 中国联通韶关数据中心；中国移动广州数据中心；中国移动湛江数据中心<br />\n<strong>应用地区：</strong> 中国广东韶关；中国广东广州；中国广东湛江<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>聚合数据中心负荷，依据电价调整可调计算任务并参与电力市场。虚拟电厂调度结合计算任务弹性及现货价格信号，组织低价时增算、高价时减算。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：2026年5月14日参与现货交易与结算，11月国家能源局报告披露应用。</p>\n<h4>应用规模</h4>\n<p>已接入韶关、广州、湛江3个大型数据中心集群。</p>\n<h4>应用时间</h4>\n<p>2026-05参与交易结算</p>\n<h4>应用成效</h4>\n<p>已实现按价格信号调节计算负荷并开展交易结算；报告未披露项目实际节电费用和调节功率。</p>\n<h4>行业带动</h4>\n<p>中国联通、中国移动与广东电网合作，使运营商数据中心以可调计算任务参与电力现货交易与结算。</p>\n<h4>行业趋势</h4>\n<p>云与智算运营将任务调度、能源成本和电网服务联合优化。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nea.gov.cn/20261119/69c5995084014969b750007706cbd39d/2026111969c5995084014969b750007706cbd39d_454767ba4ebc2b4011880e77875dca50fc.pdf#page=20\">国家能源局2026虚拟电厂报告，专栏7</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nea.gov.cn/20261119/34a783e4c6aa437b86fdd61e5a84a2cc/c.html\">国家能源局运行及交易案例解读</a>。</p>"
   },
   {
     "id": "T28",
@@ -1159,8 +1431,14 @@
     ],
     "stage": "推广应用",
     "summary": "AI-RAN已跨过实验室演示，开始共同承载通信和现场AI；商业价值仍取决于少量站点向规模网络的复制。",
+    "application_scope": [
+      "T-Mobile：少量商用基站承载真实流量",
+      "Carson体育场：机器人与视觉边缘应用"
+    ],
+    "application_period": "",
+    "benefits_summary": "体育场试点：相关AI负载转到现场边缘后，机器人响应速度约提高1倍。",
     "category": "网络与通信",
-    "html": "<p><strong>企业：</strong> Nokia、NVIDIA、Serve Robotics、Vaidio<br />\n<strong>应用单位：</strong> T-Mobile；AEG<br />\n<strong>应用地区：</strong> 美国加州 Carson（Dignity Health Sports Park）；美国（少量商用基站）<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>让无线接入网功能和边缘AI共享加速计算基础设施，把网络节点扩展成分布式智能计算平台。NVIDIA Aerial RAN Computer与Nokia软件无线接入网协同，在商业5G环境验证GPU加速和邻近现场的AI推理。</p>\n<h4>最新进展</h4>\n<p>2026-12-03：12月T-Mobile披露AI-RAN已承载真实客户流量；合作方同时展示在体育场边缘运行语音与视觉AI应用。</p>\n<h4>应用规模</h4>\n<p>T-Mobile从少量商用站点承载真实客户流量；Carson体育场验证停车视觉分析、机器人语音与感知两类现场AI工作负载。</p>\n<h4>应用成效</h4>\n<p>体育场机器人将相关AI负载从云端转到现场边缘后，响应速度约提高1倍；对应该次场馆试点。</p>\n<h4>行业趋势</h4>\n<p>通信基础设施的产品边界扩展到感知、连接和计算协同，为机器人及智能场所提供更近端的智能能力。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.t-mobile.com/news/network/t-mobile-brings-ai-ran-to-life-on-its-commercial-network\">T-Mobile商用网进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nokia.com/newsroom/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile/\">Nokia网络应用进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.dignityhealthsportspark.com/about/about-us\">应用场馆位置</a>。</p>"
+    "html": "<p><strong>企业：</strong> Nokia、NVIDIA、Serve Robotics、Vaidio<br />\n<strong>应用单位：</strong> T-Mobile；AEG<br />\n<strong>应用地区：</strong> 美国加州 Carson（Dignity Health Sports Park）；美国（少量商用基站）<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>让无线接入网功能和边缘AI共享加速计算基础设施，把网络节点扩展成分布式智能计算平台。NVIDIA Aerial RAN Computer与Nokia软件无线接入网协同，在商业5G环境验证GPU加速和邻近现场的AI推理。</p>\n<h4>最新进展</h4>\n<p>2026-12-03：12月T-Mobile披露AI-RAN已承载真实客户流量；合作方同时展示在体育场边缘运行语音与视觉AI应用。</p>\n<h4>应用规模</h4>\n<p>T-Mobile从少量商用站点承载真实客户流量；Carson体育场验证停车视觉分析、机器人语音与感知两类现场AI工作负载。</p>\n<h4>应用成效</h4>\n<p>体育场机器人将相关AI负载从云端转到现场边缘后，响应速度约提高1倍；对应该次场馆试点。</p>\n<h4>行业带动</h4>\n<p>通信设备、运营商与机器人、视频分析企业在真实体育场联合验证边缘应用，拓展了通信网络与行业应用的协作。</p>\n<h4>行业趋势</h4>\n<p>通信基础设施的产品边界扩展到感知、连接和计算协同，为机器人及智能场所提供更近端的智能能力。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.t-mobile.com/news/network/t-mobile-brings-ai-ran-to-life-on-its-commercial-network\">T-Mobile商用网进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nokia.com/newsroom/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile/\">Nokia网络应用进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.dignityhealthsportspark.com/about/about-us\">应用场馆位置</a>。</p>"
   },
   {
     "id": "T32",
@@ -1187,8 +1465,14 @@
     ],
     "stage": "规模应用",
     "summary": "能源行业大模型已从参数扩展转向全产业链应用，专业反演、单井诊断和工艺优化开始体现规模与效率价值。",
+    "application_scope": [
+      "中国石油：152个应用场景",
+      "诊断应用于大庆、新疆、辽河等8000余口井"
+    ],
+    "application_period": "",
+    "benefits_summary": "声波反演20天缩至3天，综合成本降逾30%；单井诊断人均管井3.5口增至11.5口。",
     "category": "资源勘探调查",
-    "html": "<p><strong>企业：</strong> 中国石油<br />\n<strong>应用单位：</strong> 大庆油田；新疆油田；辽河油田；中国石油炼化及销售单位<br />\n<strong>应用地区：</strong> 中国黑龙江大庆；中国新疆；中国辽宁（辽河油田）<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将能源化工行业语言、视觉、多模态能力与地震、测井等专业数据建设共同推进。行业知识与专业数据支撑模型迭代，连接油气勘探、工程技术和生产经营中的专业任务。</p>\n<h4>最新进展</h4>\n<p>2026-10-15：3000亿参数昆仑大模型持续迭代；2026年7月公布152个落地场景，10月中国石油科创债募集说明书再次披露该规模。</p>\n<h4>应用规模</h4>\n<p>152个应用场景覆盖勘探、炼化、技术服务与管理；抽油机井诊断应用于大庆、新疆、辽河等8000余口井。</p>\n<h4>应用成效</h4>\n<p>声波全波形反演处理周期由20天缩至3天、综合成本下降逾30%；单井诊断对应人均管井数由3.5口增至11.5口。常减压工艺优化每套装置年效益700余万元，各指标对应不同应用。</p>\n<h4>行业趋势</h4>\n<p>国内资源行业从通用模型接入转向领域数据与模型体系建设，与国际油服平台形成可比较的专业化路线。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.cnpc.com.cn/cnpc/lncbw/202605/955e5fbc218b4260971e26d8048675e3/files/ff7429675bf24ac08cab9e14354d53ed.pdf\">中国石油2025企业社会责任报告</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www2.xinhuanet.com/energy/20260720/84daa84f41ac48b98f675b5fc12b2764/c.html\">新华网昆仑大模型应用进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-10-15/246214_20261015_UA1X.pdf\">中国石油科创债募集说明书</a>。</p>"
+    "html": "<p><strong>企业：</strong> 中国石油<br />\n<strong>应用单位：</strong> 大庆油田；新疆油田；辽河油田；中国石油炼化及销售单位<br />\n<strong>应用地区：</strong> 中国黑龙江大庆；中国新疆；中国辽宁（辽河油田）<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将能源化工行业语言、视觉、多模态能力与地震、测井等专业数据建设共同推进。行业知识与专业数据支撑模型迭代，连接油气勘探、工程技术和生产经营中的专业任务。</p>\n<h4>最新进展</h4>\n<p>2026-10-15：3000亿参数昆仑大模型持续迭代；2026年7月公布152个落地场景，10月中国石油科创债募集说明书再次披露该规模。</p>\n<h4>应用规模</h4>\n<p>152个应用场景覆盖勘探、炼化、技术服务与管理；抽油机井诊断应用于大庆、新疆、辽河等8000余口井。</p>\n<h4>应用成效</h4>\n<p>声波全波形反演处理周期由20天缩至3天、综合成本下降逾30%；单井诊断对应人均管井数由3.5口增至11.5口。常减压工艺优化每套装置年效益700余万元，各指标对应不同应用。</p>\n<h4>行业带动</h4>\n<p>应用在中国石油内部扩展至勘探、炼化、技术服务与管理等业务，形成跨业务复制。</p>\n<h4>行业趋势</h4>\n<p>国内资源行业从通用模型接入转向领域数据与模型体系建设，与国际油服平台形成可比较的专业化路线。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.cnpc.com.cn/cnpc/lncbw/202605/955e5fbc218b4260971e26d8048675e3/files/ff7429675bf24ac08cab9e14354d53ed.pdf\">中国石油2025企业社会责任报告</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www2.xinhuanet.com/energy/20260720/84daa84f41ac48b98f675b5fc12b2764/c.html\">新华网昆仑大模型应用进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-10-15/246214_20261015_UA1X.pdf\">中国石油科创债募集说明书</a>。</p>"
   },
   {
     "id": "T16",
@@ -1209,6 +1493,12 @@
     ],
     "stage": "规模应用",
     "summary": "跨品牌存量矿卡已能组成大规模无人车队，开放自动化体系的产业价值体现在持续运量和改造兼容性。",
+    "application_scope": [
+      "Roy Hill：78辆无人矿卡、约250辆辅助车辆",
+      "累计自主运输逾5亿吨"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "资源勘探调查",
     "html": "<p><strong>企业：</strong> Epiroc<br />\n<strong>应用单位：</strong> Hancock Iron Ore／Roy Hill<br />\n<strong>应用地区：</strong> 澳大利亚西澳皮尔巴拉 Roy Hill矿<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>用独立自动驾驶与调度体系改造不同品牌存量矿卡，跨越封闭单品牌车队的集成限制。LinkOA连接车载自动化、交通管理、通信和有人辅助车辆，分阶段在持续生产中扩大无人运行。</p>\n<h4>最新进展</h4>\n<p>2026：2026年LinkOA累计自主运输超过5亿吨；此前78辆跨品牌矿卡已全部完成无人化改造。</p>\n<h4>应用规模</h4>\n<p>78辆无人矿卡、约250辆接入通信的辅助车辆；累计自主行驶超过1210万公里，搬运物料超过5亿吨。</p>\n<h4>应用成效</h4>\n<p>最近1亿吨自主运输用时5个月，最初1亿吨用时超过3年；运量增长与车队扩编、系统持续开发共同发生。</p>\n<h4>行业趋势</h4>\n<p>存量大型装备可通过开放自动化体系升级，跨品牌集成和全矿协同形成新的产业价值。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://reports.epirocgroup.com/media/ld4los1m/annual-and-sustainability-report-2025.pdf\">Epiroc2025年度报告</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.epiroc.com/en-ca/newsroom/2026/epirocs-linkoa-reaches-half-a-billion-tonnes-moved-autonomously-at-roy-hill\">Epiroc无人运输运行进展</a>。</p>"
   },
@@ -1229,6 +1519,11 @@
     ],
     "stage": "推广应用",
     "summary": "油气AI的平台竞争集中在领域数据、专业软件和作业流程的整合，客户本地部署成为重要产品形态。",
+    "application_scope": [
+      "Eni：岩石物理、地质力学两类工作流"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
     "category": "资源勘探调查",
     "html": "<p><strong>企业：</strong> SLB<br />\n<strong>应用单位：</strong> Eni<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把地质、地震、岩石物理和地质力学数据与领域AI连接，面向地下工程的专业决策。Lumi与Delfi、Petrel、Techlog等工具形成数据和专业应用体系，支持储层模拟、钻完井与生产方案分析。</p>\n<h4>最新进展</h4>\n<p>2026-10-23：SLB三季度业绩发布披露与Eni扩展地下领域AI工作流，使用本地部署的Lumi平台提升岩石物理与地质力学实时作业效率。</p>\n<h4>应用规模</h4>\n<p>Eni本地部署Lumi，扩展到岩石物理与地质力学两类地下工程工作流。</p>\n<h4>行业趋势</h4>\n<p>资源行业的AI入口延伸至领域数据与专业软件体系，多学科工作流成为持续迭代的平台产品。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://investorcenter.slb.com/news-releases/news-release-details/slb-announces-third-quarter-2026-results\">SLB2026年三季度业绩发布</a>。</p>"
   }
