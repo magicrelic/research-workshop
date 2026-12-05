@@ -10,7 +10,7 @@
   const sources = new Map([...D.papers, ...Object.values(D.sourceSets).flat()].map(item => [item.id, item]));
   const researchNodes = new Map(D.research.nodes.map(item=>[item.id,item]));
   const titleCell = (item, extra="") => `<button class="item-title ${extra}" data-open="${esc(item.id)}" aria-haspopup="dialog" aria-expanded="false">${esc(item.title)}</button>${item.subtitle?`<span class="subtitle">${esc(item.subtitle)}</span>`:""}`;
-  const column = (key, label, width, filter=false, render=null) => ({key,label,width,filter,render});
+  const column = (key, label, width, filter=false, render=null, sortable=false) => ({key,label,width,filter,render,sortable});
   const valuesOf = (item,key) => item[key]==null?[]:Array.isArray(item[key])?item[key]:[item[key]];
   const catalogRecords = items => items.flatMap(item=>[item,...catalogRecords(item.members||[])]);
   const taskCounts = items => {
@@ -70,7 +70,7 @@
       entries=new Map(catalogRecords(D.catalogs[tab.dataset]).map(raw=>[raw.id,{...raw,group:raw.department,subtitle:raw.programme||raw.location||"",raw,search:JSON.stringify(raw)}]));
       items=D.catalogs[tab.dataset].map(raw=>entries.get(raw.id));
       if(tab.dataset==="policies") {
-        columns=[column("tier","发布层级",12,true),column("topics","国家 / 中央 / 部门",19,true,item=>esc(item.department)),column("title","政策与部署",40,false,item=>titleCell(item)),column("coverage","配套任务",17),column("date","发布日期",12)];
+        columns=[column("topics","发布主体",24,true,item=>esc(item.department)),column("title","政策要求",60,false,item=>titleCell(item)),column("date","发布日期",16,false,null,true)];
         placeholder="搜索政策、发布部门、年份或部署内容";
       } else if(tab.dataset==="programmes") {
         columns=[column("topics","主责部门 / 单位",13,true,item=>esc(item.department)),column("types","包含任务类型",12,true,item=>esc(item.category)),column("title","专项与任务",29,false,item=>titleCell(item)),column("coverage","关联指南与项目课题",23),column("years","年度",9,true,item=>esc(item.years.join("、"))),column("status","状态",14,true)];
@@ -86,7 +86,7 @@
       placeholder="搜索专题标题与正文";
     }
     for(const item of items)item.search=(item.title+" "+item.search).normalize("NFKC").toLocaleLowerCase();
-    views.set(tab.id,{...tab,items,entries,columns,placeholder,actions});states.set(tab.id,{query:"",filters:{},scroll:0,selected:null});
+    views.set(tab.id,{...tab,items,entries,columns,placeholder,actions});states.set(tab.id,{query:"",filters:{},sort:"descending",scroll:0,selected:null});
   }
 
   function filtered(view,omit="",details=false) {
@@ -104,6 +104,7 @@
   }
   function facetLabel(col,selected) {return `${esc(col.label)}${selected.length?`<span class="facet-selection-count">${selected.length}</span>`:""}`;}
   function filterHeader(view,col) {
+    if(col.sortable)return `<button class="column-sort" data-sort="${col.key}">${esc(col.label)}<span class="sort-direction" aria-hidden="true"></span></button>`;
     if(!col.filter)return esc(col.label);
     const selected=states.get(view.id).filters[col.key]||[];
     if(view.kind==="awards"||view.kind==="catalog")return `<button class="column-facet${selected.length?" active":""}" data-facet="${col.key}" aria-label="筛选${esc(col.label)}" aria-haspopup="dialog" aria-expanded="false">${facetLabel(col,selected)}</button>`;
@@ -216,6 +217,7 @@
     $("#search").addEventListener("input",event=>{state.query=event.target.value;updateRows();});
     $("#clear-search").addEventListener("click",()=>{state.query="";$("#search").value="";updateRows();$("#search").focus();});
     main.querySelectorAll("[data-filter]").forEach(select=>select.addEventListener("change",()=>{state.filters[select.dataset.filter]=select.value?[select.value]:[];select.classList.toggle("active",Boolean(select.value));updateRows();}));
+    main.querySelectorAll("[data-sort]").forEach(button=>button.addEventListener("click",()=>{state.sort=state.sort==="ascending"?"descending":"ascending";state.scroll=0;updateRows();$("#list-scroll").scrollTop=0;}));
     const resetFilters=()=>{state.query="";state.filters={};state.scroll=0;renderList(view);$("#search").focus({preventScroll:true});};
     for(const id of ["reset-filters","clear-filters"])document.getElementById(id).addEventListener("click",resetFilters);
     $("#active-filters").addEventListener("click",event=>{
@@ -227,7 +229,14 @@
     $("#list-scroll").addEventListener("scroll",event=>{state.scroll=event.target.scrollTop;positionFacet();},{passive:true});
   }
   function updateRows(refreshFacet=true) {
-    const view=currentView,items=filtered(view);
+    const view=currentView,state=states.get(view.id),items=filtered(view),sortButton=main.querySelector("[data-sort]");
+    if(sortButton) {
+      const key=sortButton.dataset.sort,ascending=state.sort==="ascending";
+      items.sort((a,b)=>!a[key]||!b[key]?(a[key]?-1:b[key]?1:0):a[key].localeCompare(b[key])*(ascending?1:-1));
+      sortButton.closest("th").setAttribute("aria-sort",state.sort);
+      sortButton.querySelector(".sort-direction").textContent=ascending?"↑":"↓";
+      sortButton.setAttribute("aria-label",`${view.columns.find(col=>col.key===key).label}，当前${ascending?"正序（从旧到新）":"倒序（从新到旧）"}，点击切换为${ascending?"倒序":"正序"}`);
+    }
     $("#result-count").textContent=`${items.length} / ${view.items.length} ${view.countUnit||"项"}`;$("#clear-search").hidden=!states.get(view.id).query;
     if(view.kind==="awards") {
       const people=new Set(items.flatMap(item=>item.people)),units=new Set(items.flatMap(item=>item.units));
