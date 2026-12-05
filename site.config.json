@@ -39,12 +39,12 @@
       "children": [
         {
           "id": "papers",
-          "label": "论文与精读",
+          "label": "学界进展",
           "kind": "papers"
         },
         {
           "id": "breakthroughs",
-          "label": "企业技术突破",
+          "label": "业界进展",
           "kind": "sources",
           "dataset": "breakthroughs",
           "itemLabel": "企业 / 研究",
