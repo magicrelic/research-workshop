@@ -165,7 +165,9 @@ def sync(source):
         "applications": applications / "应用与运营资料.md",
     }
     strategy = source / "部委战略方向"
-    write_json(CONTENT / "strategy.json", read_json(strategy / "数据/在线条目.json"))
+    strategy_data = read_json(strategy / "数据/在线条目.json")
+    strategy_data["programmes"] = read_json(strategy / "数据/重点专项官方条目.json")
+    write_json(CONTENT / "strategy.json", strategy_data)
     targets = {}
     for path in [*sorted((strategy / "资料包").glob("*.zip")), *sorted(strategy.glob("*.csv"))]:
         targets[path.resolve()] = None
@@ -232,6 +234,15 @@ def build():
             item.pop("document", None)
             if not item["title"] or not item["evidence"]:
                 raise ValueError(f"Missing catalog evidence: {item['id']}")
+    for item in catalogs["programmes"]:
+        if item.get("members") or item.get("category") not in {"指南方向", "拟立项项目", "指南发布通知"}:
+            raise ValueError(f"Invalid official programme record: {item['id']}")
+        if not all(item.get(key) for key in ["department", "year", "specialty", "batch"]):
+            raise ValueError(f"Missing official programme fields: {item['id']}")
+        for evidence in item["evidence"]:
+            host = urlsplit(evidence["url"]).hostname or ""
+            if not host.endswith(".gov.cn") and host not in {"www.cae.cn", "www.nsfc.gov.cn"}:
+                raise ValueError(f"Non-government programme source: {item['id']} {host}")
     for item in catalogs["carriers"]:
         if not all(item.get(key) for key in ["department", "year", "carrier_type", "batch", "title"]):
             raise ValueError(f"Incomplete official carrier row: {item['id']}")

@@ -20,7 +20,7 @@
           "label": "重点专项",
           "kind": "catalog",
           "dataset": "programmes",
-          "countUnit": "组"
+          "countUnit": "条"
         },
         {
           "id": "carriers",

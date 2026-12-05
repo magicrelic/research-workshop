@@ -72,8 +72,9 @@
         columns=[column("issuers","发布主体",28,true,item=>publisherCell(item.issuers)),column("title","政策要求",56,false,item=>titleCell(item)),column("date","发布日期",16)];
         placeholder="搜索政策、发布部门、年份或部署内容";
       } else if(tab.dataset==="programmes") {
-        columns=[column("topics","主责部门 / 单位",13,true,item=>esc(item.department)),column("types","包含任务类型",12,true,item=>esc(item.category)),column("title","专项与任务",29,false,item=>titleCell(item)),column("coverage","关联指南与项目课题",23),column("years","年度",9,true,item=>esc(item.years.join("、"))),column("status","状态",14,true)];
-        placeholder="搜索专项、课题、单位、负责人、编号或任务内容";
+        for(const item of items)item.specialty_batch=`${item.specialty} · ${item.batch}`;
+        columns=[column("department","部门",12,true),column("year","年份",7,true),column("specialty_batch","专项与批次",27,true,item=>`${esc(item.specialty)}<br>${esc(item.batch)}`),column("title","项目／指南方向",35,false,item=>titleCell(item)),column("unit","牵头承担单位",19,true)];
+        placeholder="搜索官方项目、指南方向、专项、单位、编号或年份";
       } else {
         columns=[column("department","部门",11,true),column("year","年份",6,true),column("domains","领域",14,true,item=>item.domains.map(esc).join("<br>")),column("carrier_type","载体类型",17,true),column("title","重点布局方向",25,false,item=>titleCell(item)),column("unit_groups","依托单位",27,false,item=>carrierUnits(item))];
         placeholder="搜索官方方向、依托单位、领域、部门、年份或类型";
@@ -414,6 +415,11 @@
       body=`<dl class="policy-meta">${fields.map(([label,value])=>`<div><dt>${label}</dt><dd>${esc(value||"—")}</dd></div>`).join("")}</dl>`+section("政策要求",raw.summary||"—");
       if(raw.parentId&&view.entries.has(raw.parentId))body+=`<section class="detail-section"><h3>所属政策</h3><button class="quiet" data-related-view="${view.id}" data-related-id="${esc(raw.parentId)}">${esc(view.entries.get(raw.parentId).title)}</button></section>`;
       if(raw.members?.length)body+=`<section class="detail-section"><h3>配套部署</h3><ul class="related-list">${raw.members.map(member=>`<li><button data-related-view="${view.id}" data-related-id="${esc(member.id)}">${esc(member.title)}</button><span>${esc(member.summary)}</span></li>`).join("")}</ul></section>`;
+      body+=sourceSection(raw.evidence,raw.page);
+    } else if(view.kind==="catalog"&&view.dataset==="programmes") {
+      const fields=[["部门",raw.department],["年份",raw.year],["计划类别",raw.programme],["专项",raw.specialty],["年度与批次",raw.batch],["条目类型",raw.category],["指南条目",raw.guide_code],["项目编号",raw.code],["牵头承担单位",raw.unit],["项目负责人",raw.lead],["实施周期",raw.period],["中央财政经费",raw.amount]];
+      body=`<dl class="policy-meta">${fields.filter(([,value])=>value).map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>`;
+      if(raw.original_text)body+=`<section class="detail-section"><h3>指南原文</h3><p>${esc(raw.original_text).replace(/\n\s*\n/g,"</p><p>")}</p></section>`;
       body+=sourceSection(raw.evidence,raw.page);
     } else if(view.kind==="catalog"&&view.dataset==="carriers") {
       const fields=[["部门",raw.department],["年份",raw.year],["领域",raw.domains.join("、")],["载体类型",raw.carrier_type],["批次",raw.batch]];
