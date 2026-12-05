@@ -120,7 +120,7 @@ def build_site_data(out, config, awards, award_fields, application_regions,
         "policies": ["id", "title", "department", "issuers", "date", "parentId"],
         "programmes": ["id", "title", "department", "year", "specialty", "record_kind", "category", "date", "organizations", "code", "parent_code", "parent_title"],
         "carriers": ["id", "title", "department", "years", "domains", "carrier_type", "units"],
-        "engineering": ["id", "title", "summary", "department", "issuers"],
+        "engineering": ["id", "title", "years", "summary", "department", "issuers"],
     }
     for view in tabs:
         identifier, kind = view["id"], view["kind"]

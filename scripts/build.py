@@ -332,6 +332,8 @@ def build():
     for item in catalogs["engineering"]:
         if not all(item.get(key) for key in ["title", "summary", "issuers", "records", "batches", "aliases", "evidence"]):
             raise ValueError(f"Incomplete engineering programme: {item['id']}")
+        if item.get("years") != sorted({record["year"] for record in item["records"].values()}, reverse=True):
+            raise ValueError(f"Invalid engineering years: {item['id']}")
         used = []
         for batch in item["batches"]:
             if not all(batch.get(key) for key in ["id", "label", "year", "published", "stages"]):

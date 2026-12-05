@@ -143,8 +143,8 @@
         columns=[column("department","部门",12,true),column("year","年份",7,true),column("specialty","专项",21,true),column("title","项目",33,false,item=>`${titleCell(item)}${item.code?`<span class="award-code">${esc(item.code)}</span>`:""}`),column("units","单位",27,true,item=>entityCell(item.units,2,"家"))];
         placeholder="搜索项目、专项、承担或参与单位、编号";
       } else if(tab.dataset==="engineering") {
-        columns=[column("title","工程示范",32,false,item=>titleCell(item)),column("summary","主要任务",48),column("issuers","组织部门",20,true,item=>publisherCell(item.issuers))];
-        placeholder="搜索工程、项目、地区、行业或单位";
+        columns=[column("years","年份",9,true,item=>item.years.map(esc).join("<br>")),column("title","工程示范",29,false,item=>titleCell(item)),column("summary","主要任务",44),column("issuers","组织部门",18,true,item=>publisherCell(item.issuers))];
+        placeholder="搜索工程、年份、项目、地区、行业或单位";
       } else {
         for(const item of items)item.unitsCount=item.raw._unitsCount;
         columns=[column("department","部门",11,true),column("years","年份",7,true,item=>item.years.map(esc).join("<br>")),column("domains","领域",14,true,item=>item.domains.map(esc).join("<br>")),column("carrier_type","载体类型",17,true),column("title","重点布局方向",26,false,item=>titleCell(item)),column("units","依托单位",25,false,item=>carrierUnitPreview(item))];
