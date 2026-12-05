@@ -594,7 +594,7 @@
     let title=item.title,body;
     if(view.kind==="awards") {
       const urls=text=>[...new Set(text.match(/https?:\/\/[^\s；;]+/g)||[])];
-      body=`<p class="publication">${esc(item.year)} 年度　${esc(item.kind)}　${esc(raw["等级"])}　${esc(raw["原始获奖编号"])}</p>`+section("技术创新点",raw["技术创新点（来源归纳）"])+section("应用及科学影响（公开披露）",raw["应用及科学影响（公开披露）"])+`<div class="detail-grid">${section("主要完成人（正式顺序）",raw["完整主要完成人（顺序）"])}${section(raw["单位口径"],raw["完整单位名单"])}</div>`+section("领域编号",item.domainCodes)+section("资料发布主体与日期",[raw["技术应用资料发布主体"],raw["技术应用资料日期"],raw["技术应用资料类型"]].filter(Boolean).join("；"))+section("历史名称说明",raw["历史名称说明"]);
+      body=`<p class="publication">${esc(item.year)} 年度　${esc(item.kind)}　${esc(raw["等级"])}　${esc(raw["原始获奖编号"])}</p>`+section("技术创新点",raw["技术创新点（来源归纳）"])+section("应用及科学影响（公开披露）",raw["应用及科学影响（公开披露）"])+`<div class="detail-grid">${section(item.code.startsWith("J-207-")?"团队主要成员（目录顺序）":"主要完成人（正式顺序）",raw["完整主要完成人（顺序）"])}${section(raw["单位口径"],raw["完整单位名单"])}</div>`+section("领域编号",item.domainCodes)+section("资料发布主体与日期",[raw["技术应用资料发布主体"],raw["技术应用资料日期"],raw["技术应用资料类型"]].filter(Boolean).join("；"))+section("历史名称说明",raw["历史名称说明"]);
       body+=sourceSection([...urls(raw["正式目录"]).map(url=>({url,title:"正式授奖目录"})),...urls(raw["技术应用来源"]).map((url,i)=>({url,title:`技术应用来源 ${i+1}`}))]);
     } else if(view.kind==="papers") {
       const doc=raw.note?D.documents[raw.note]:null;title=doc?.title||item.title;
