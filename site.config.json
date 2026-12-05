@@ -23,11 +23,13 @@
         "strategy-projects",
         "strategy-pilots",
         "strategy-sources",
-        "strategy-rd"
+        "strategy-rd",
+        "strategy-central",
+        "strategy-carriers"
       ],
       "dataset": "policies",
       "overviewLabel": "战略政策",
-      "scope": "50份政策与部署材料，按文件逐条展示。原文、解读与国家研发任务可在详情中查看。",
+      "scope": "国家、中央两办、国务院及五部委部署。正式文件与配套解读归并展示，实施行动和公布案例可在对应政策中查看。",
       "children": [
         {
           "id": "programmes",
@@ -35,44 +37,26 @@
           "kind": "catalog",
           "dataset": "programmes",
           "document": "strategy-rd",
-          "download": "国家重点专项与批次.csv",
-          "scope": "31条重点专项、重大专项及年度批次。指南发布、申报与在研实施分别列示。"
+          "download": "重点专项综合明细.csv",
+          "overviewButton": "专项与项目综述",
+          "countUnit": "组",
+          "scope": "指南、项目与课题按公开所属关系归并；未披露所属专项的项目课题以原名列示。检索与类型筛选覆盖组内任务，研发目标与获批实施状态分别保留。"
         },
         {
-          "id": "guidelines",
-          "label": "指南任务",
+          "id": "carriers",
+          "label": "科研载体",
           "kind": "catalog",
-          "dataset": "guidelines",
-          "document": "strategy-rd",
-          "download": "国家科研指南任务.csv",
-          "scope": "16个公开指南方向。任务、指标和拟支持数量均为指南口径；指南任务与获批项目分别登记。"
-        },
-        {
-          "id": "projects",
-          "label": "项目与课题",
-          "kind": "catalog",
-          "dataset": "projects",
-          "document": "strategy-rd",
-          "download": "国家科研项目与课题.csv",
-          "scope": "23个项目、17个课题、1个子课题。收录承担单位披露的立项与实施记录，历史项目保留原年份和状态；年度口径见卡片。"
-        },
-        {
-          "id": "platforms",
-          "label": "创新平台",
-          "kind": "catalog",
-          "dataset": "platforms",
-          "document": "strategy-rd",
-          "scope": "116条平台记录，含104项工信第三批初步公示，以及交通、自然资源、住建平台方向或建设信息。各条保留原状态。"
-        },
-        {
-          "id": "initiatives",
-          "label": "工程与应用",
-          "kind": "catalog",
-          "dataset": "initiatives",
-          "document": "strategy-rd",
-          "scope": "21条工程、行动及应用案例。与科研专项、项目课题分开呈现。"
+          "dataset": "carriers",
+          "document": "strategy-carriers",
+          "download": "科研载体综合目录.csv",
+          "overviewButton": "科研载体综述",
+          "countUnit": "条",
+          "scope": "创新中心、实验室、创新平台、中试基地及建设方向。依托单位、下设关系和建设状态分别列示，规划与公示对象保留原状态。"
         }
-      ]
+      ],
+      "countUnit": "份",
+      "overviewButton": "国家与部委综述",
+      "download": "战略政策综合目录.csv"
     },
     {
       "id": "research",
@@ -94,5 +78,11 @@
       ],
       "overviewLabel": "研究主线与问题"
     }
-  ]
+  ],
+  "routeAliases": {
+    "guidelines": "programmes",
+    "projects": "programmes",
+    "platforms": "carriers",
+    "initiatives": "layout"
+  }
 }

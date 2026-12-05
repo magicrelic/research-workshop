@@ -95,3 +95,7 @@
 [国家科研任务原文与附件资料包](downloads/strategy/国家科研任务-原文与附件.zip)保存38份公开来源材料及其公开附件，共43个原件文件，另附正文阅读文本、来源与文件校验登记。包括2026年度新发布专项通知、2027年度国际合作指南全文、交通专项具体指南和承担单位项目课题实施信息。
 
 [国家科研任务与项目课题](#doc/strategy-rd)提供任务关系解读，并附[专项与批次](downloads/strategy/国家重点专项与批次.csv)、[指南任务](downloads/strategy/国家科研指南任务.csv)、[项目与课题](downloads/strategy/国家科研项目与课题.csv)三份明细。
+
+## 国家中央与科研载体资料
+
+[国家中央政策与科研载体资料包](downloads/strategy/国家中央政策与科研载体-原文附件.zip)保存中央两办、党中央与国务院相关原文，以及创新中心、重点实验室、中试基地建设与运行资料。主题解读见[国家与中央部署](#doc/strategy-central)和[科研载体](#doc/strategy-carriers)，检索数据见[战略政策目录](downloads/strategy/战略政策综合目录.csv)与[科研载体目录](downloads/strategy/科研载体综合目录.csv)。

@@ -65,6 +65,7 @@
 
 ## 原文附件与数据
 
+- [重点专项综合明细](downloads/strategy/重点专项综合明细.csv)
 - [专项与批次CSV](downloads/strategy/国家重点专项与批次.csv)
 - [指南任务CSV](downloads/strategy/国家科研指南任务.csv)
 - [项目与课题CSV](downloads/strategy/国家科研项目与课题.csv)

@@ -27,6 +27,12 @@ def write_json(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def catalog_records(items):
+    for item in items:
+        yield item
+        yield from catalog_records(item.get("members", []))
+
+
 def plain(html):
     return unescape(re.sub(r"<[^>]+>", "", html)).strip()
 
@@ -101,6 +107,8 @@ def sync(source):
         "strategy-pilots": "工信中试平台名单.md",
         "strategy-sources": "政策文件与附件目录.md",
         "strategy-rd": "国家科研任务与项目课题.md",
+        "strategy-central": "国家与中央部署.md",
+        "strategy-carriers": "科研载体.md",
     }
     docs.update({key: strategy / name for key, name in strategy_docs.items()})
     write_json(CONTENT / "strategy.json", read_json(strategy / "数据/在线条目.json"))
@@ -167,9 +175,10 @@ def build():
     industry = read_json(CONTENT / "industry.json")
     catalogs = read_json(CONTENT / "strategy.json")
     for name, items in catalogs.items():
-        if len({item["id"] for item in items}) != len(items):
+        records = list(catalog_records(items))
+        if len({item["id"] for item in records}) != len(records):
             raise ValueError(f"Duplicate catalog item: {name}")
-        for item in items:
+        for item in records:
             if not item["title"] or not item["evidence"]:
                 raise ValueError(f"Missing catalog evidence: {item['id']}")
     with (CONTENT / "awards.csv").open(encoding="utf-8-sig", newline="") as f:
@@ -213,7 +222,7 @@ def build():
             if route not in documents:
                 raise ValueError(f"Broken document route: {route}")
     for items in catalogs.values():
-        for item in items:
+        for item in catalog_records(items):
             if item.get("document") and item["document"] not in documents:
                 raise ValueError(f"Missing catalog document: {item['id']}")
             if item.get("download") and not (CONTENT / item["download"]).is_file():
