@@ -129,10 +129,7 @@ def sync(source):
     application_papers = read_json(applications / "数据/文献登记.json")
     source_sets = {
         "breakthroughs": read_json(frontier / "数据/企业技术突破登记.json"),
-        "applications": read_json(applications / "数据/应用来源登记.json") + [
-            p | {"date": str(p["year"]), "evidence_type": p["venue"] + "；" + p["type"]}
-            for p in application_papers
-        ],
+        "applications": read_json(applications / "数据/应用来源登记.json"),
     }
     docs = {
         "breakthroughs": frontier / "企业技术突破/企业技术突破比较.md",
@@ -200,8 +197,10 @@ def sync(source):
         | {"note": p["id"].lower() if p["note"] else ""} for p in papers
     ])
     for dataset, items in source_sets.items():
+        fields = (["id", "title", "date", "url", "reading", "domains", "region", "country", "organization", "stage"]
+                  if dataset == "applications" else ["id", "title", "date", "evidence_type", "url", "reading"])
         write_json(CONTENT / (dataset + ".json"), [
-            {k: item[k] for k in ["id", "title", "date", "evidence_type", "url", "reading"]}
+            {k: item[k] for k in fields}
             for item in items
         ])
     CONTENT.mkdir(parents=True, exist_ok=True)
@@ -228,6 +227,12 @@ def build():
     with (CONTENT / "awards.csv").open(encoding="utf-8-sig", newline="") as f:
         awards = list(csv.DictReader(f))
     award_fields = read_json(CONTENT / "award-fields.json")
+    industry_fields = {field["name"] for award in award_fields for field in award["fields"]}
+    for item in source_sets["applications"]:
+        if not item["domains"] or not set(item["domains"]).issubset(industry_fields):
+            raise ValueError(f"Unknown industry domain: {item['id']}")
+        if item["region"] not in {"中国", "国际"} or not item["stage"]:
+            raise ValueError(f"Missing industry progress: {item['id']}")
     field_lookup = {(award["name"], field["referenceName"]): field
                     for award in award_fields for field in award["fields"]}
     for item in awards:

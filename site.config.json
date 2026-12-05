@@ -86,10 +86,10 @@
       "relatedDocuments": [
         "r11"
       ],
-      "itemLabel": "项目 / 应用",
-      "summaryLabel": "应用与运行证据",
-      "scope": "客户项目、工程集成、部署效果与持续运营。企业披露、现场试验和运营方统计分别使用。",
-      "searchPlaceholder": "搜索项目、客户、应用任务、运行或证据类型"
+      "itemLabel": "企业与成果",
+      "summaryLabel": "关键突破与代表进展",
+      "scope": "全球与中国的产业先进成果、关键技术推进和产品进展。",
+      "searchPlaceholder": "搜索企业、成果、关键技术或行业进展"
     }
   ],
   "routeAliases": {
