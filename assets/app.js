@@ -136,6 +136,7 @@
   }
   function renderList(view) {
     closeFacet();
+    $("#section-navigation")?.remove();
     const state=states.get(view.id);
     main.innerHTML=`<h1 class="sr-only">${esc(view.label)}</h1><div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p><div class="toolbar-actions"><button class="quiet" id="reset-filters">重置筛选</button>${view.actions}</div></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(view,col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div>`;
     const summary=document.createElement("div");summary.id="filter-summary";summary.className="filter-summary";summary.hidden=true;
@@ -144,8 +145,8 @@
     const parent=D.config.tabs.find(tab=>tab.id===(view.parent||view.id));
     if(parent.children?.length) {
       const group=document.createElement("div");group.id="section-navigation";group.className="section-navigation";
-      group.innerHTML=`<span id="section-parent" class="section-parent">${esc(parent.label)}</span><nav class="subtabs" aria-labelledby="section-parent">${[{id:parent.id,label:parent.overviewLabel},...parent.children].map(tab=>`<a class="subtab" href="#${tab.id}"${tab.id===view.id?' aria-current="page"':""}><span>${esc(tab.label)}</span>${parent.kind==="catalog"?`<span class="subtab-count">${views.get(tab.id).items.length}${esc(views.get(tab.id).countUnit)}</span>`:""}</a>`).join("")}</nav>`;
-      main.prepend(group);
+      group.innerHTML=`<nav class="subtabs" aria-labelledby="tab-${esc(parent.id)}">${[{id:parent.id,label:parent.overviewLabel},...parent.children].map(tab=>`<a class="subtab" href="#${tab.id}"${tab.id===view.id?' aria-current="page"':""}><span>${esc(tab.label)}</span>${parent.kind==="catalog"?`<span class="subtab-count">${views.get(tab.id).items.length}${esc(views.get(tab.id).countUnit)}</span>`:""}</a>`).join("")}</nav>`;
+      $(".site-header").append(group);
     }
     $("#search").addEventListener("input",event=>{state.query=event.target.value;updateRows();});
     $("#clear-search").addEventListener("click",()=>{state.query="";$("#search").value="";updateRows();$("#search").focus();});
@@ -272,7 +273,7 @@
     currentView=docView||views.get(D.config.routeAliases[path]||path)||views.values().next().value;
     if(params.has("theme"))states.get(currentView.id).filters.group=[params.get("theme")];
     if(params.get("scope")==="notes")states.get(currentView.id).filters.scope=["关键章节精读"];
-    $("#tabs").innerHTML=D.config.tabs.map(tab=>`<a class="tab" href="#${tab.id}"${tab.id===(currentView.parent||currentView.id)?' aria-current="page"':""}>${esc(tab.label)}</a>`).join("");
+    $("#tabs").innerHTML=D.config.tabs.map(tab=>`<a id="tab-${esc(tab.id)}" class="tab" href="#${tab.id}"${tab.id===(currentView.parent||currentView.id)?' aria-current="page"':""}>${esc(tab.label)}</a>`).join("");
     renderList(currentView);
     if(docId)openDocument(docId);else if(params.has("item")&&(currentView.entries?.has(params.get("item"))||currentView.items.some(item=>item.id===params.get("item"))))openCard({type:"item",view:currentView.id,id:params.get("item")});
   }
