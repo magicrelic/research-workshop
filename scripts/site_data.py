@@ -51,8 +51,8 @@ def build_site_data(out, config, awards, award_fields, application_regions,
         def listing(raw):
             identifier = raw[id_key]
             bucket = int(hashlib.sha256(identifier.encode()).hexdigest()[:8], 16) % buckets
-            body = {key: value for key, value in raw.items() if key != "members"}
-            if "members" in raw and not raw.get("region_roster"):
+            body = {key: value for key, value in raw.items() if key not in {"members", "aliases"}}
+            if "members" in raw:
                 body["members"] = raw["members"]
             bodies[bucket][identifier] = body
             item = {key: raw[key] for key in fields if key in raw}
@@ -60,7 +60,7 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             if view["kind"] == "awards":
                 extra = [raw.get(key, "") for key in ["技术创新点（来源归纳）", "应用及科学影响（公开披露）"]]
             else:
-                extra = list(dict.fromkeys(texts({key: value for key, value in raw.items() if key not in fields and key != "members"})))
+                extra = list(dict.fromkeys(texts({key: value for key, value in raw.items() if key not in fields and key not in {"members", "aliases"}})))
             if search is None:
                 item["_searchExtra"] = " ".join(extra)
             else:
@@ -117,7 +117,7 @@ def build_site_data(out, config, awards, award_fields, application_regions,
         "policies": ["id", "title", "department", "issuers", "date", "parentId"],
         "programmes": ["id", "title", "department", "year", "specialty", "record_kind", "category", "date", "organizations", "code", "parent_code", "parent_title"],
         "carriers": ["id", "title", "department", "year", "domains", "carrier_type", "unit_groups"],
-        "engineering": ["id", "title", "department", "issuers", "year", "category", "programme", "batch", "status", "region_roster", "region_filter_values", "regions", "organizations"],
+        "engineering": ["id", "title", "summary", "department", "issuers"],
     }
     for view in tabs:
         identifier, kind = view["id"], view["kind"]
@@ -170,6 +170,8 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             records = document["sections"] or [document]
             payload = document
         descriptor = {"count": len(records), "resource": write("list-" + identifier, payload)}
+        if kind == "catalog" and view["dataset"] == "engineering":
+            descriptor["index"] = write("index-engineering", {key: target for record in records for key, target in record["aliases"].items()})
         if search is not None:
             descriptor["search"] = write("search-" + identifier, search)
         if facet_resources:

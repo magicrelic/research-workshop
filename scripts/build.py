@@ -329,13 +329,27 @@ def build():
                     or not urlsplit(evidence["url"]).path.startswith("/dcs/front/project/view")):
                 raise ValueError(f"Invalid metrology project register source: {item['id']}")
     for item in catalogs["engineering"]:
-        if not all(item.get(key) for key in ["department", "year", "programme", "category", "title", "status"]):
-            raise ValueError(f"Incomplete engineering record: {item['id']}")
-        if not isinstance(item.get("regions"), list) or not isinstance(item.get("organizations"), list):
-            raise ValueError(f"Invalid engineering regions or units: {item['id']}")
-        if any(not organization.get("name") or not organization.get("role") for organization in item["organizations"]):
-            raise ValueError(f"Missing engineering unit role: {item['id']}")
-        if any(not (urlsplit(source["url"]).hostname or "").endswith(".gov.cn") for source in item["evidence"]):
+        if not all(item.get(key) for key in ["title", "summary", "issuers", "records", "batches", "aliases", "evidence"]):
+            raise ValueError(f"Incomplete engineering programme: {item['id']}")
+        used = []
+        for batch in item["batches"]:
+            if not all(batch.get(key) for key in ["id", "label", "year", "published", "stages"]):
+                raise ValueError(f"Incomplete engineering batch: {batch['id']}")
+            used.extend(batch["notices"])
+            for table in batch["tables"]:
+                if not table["columns"] or not table["record_ids"]:
+                    raise ValueError(f"Empty engineering roster: {table['id']}")
+                used.extend(table["record_ids"])
+        for evaluation in item["evaluations"]:
+            for rating in evaluation["ratings"]:
+                used.extend(rating["record_ids"])
+        if len(used) != len(set(used)) or set(used) != set(item["records"]):
+            raise ValueError(f"Unassigned or duplicate engineering objects: {item['id']}")
+        for record in item["records"].values():
+            if not record["evidence"] or any(not unit.get("name") or not unit.get("role") for unit in record["organizations"]):
+                raise ValueError(f"Invalid engineering object: {record['id']}")
+        sources = [*item["evidence"], *(s for r in item["records"].values() for s in r["evidence"])]
+        if any(not (urlsplit(source["url"]).hostname or "").endswith(".gov.cn") for source in sources):
             raise ValueError(f"Non-government engineering source: {item['id']}")
     for item in catalogs["carriers"]:
         if not all(item.get(key) for key in ["department", "year", "carrier_type", "batch", "title"]):

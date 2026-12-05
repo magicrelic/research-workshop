@@ -34,7 +34,7 @@
           "label": "工程示范",
           "kind": "catalog",
           "dataset": "engineering",
-          "countUnit": "条"
+          "countUnit": "项"
         }
       ],
       "countUnit": "份"

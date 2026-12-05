@@ -81,7 +81,30 @@ main:focus { outline:none; }
 .catalog-table tbody tr[data-entry] { cursor:pointer; }
 .catalog-table tbody tr[data-entry]:hover { background:#f8fbfd; }
 .catalog-table tbody tr:last-child td { border-bottom:0; }
-.engineering-batch { display:block; margin-top:6px; }
+.engineering-overview { min-width:760px; font-size:1rem; }
+.policy-meta.engineering-meta { display:flex; flex-wrap:wrap; gap:8px 28px; margin:12px 0 18px; }
+.policy-meta.engineering-meta > div { display:flex; align-items:baseline; gap:10px; min-width:0; max-width:100%; }
+.policy-meta.engineering-meta dt { flex:none; margin:0; font-size:inherit; }
+.policy-meta.engineering-meta dd { min-width:0; }
+.engineering-table-wrap { overflow-x:auto; }
+.engineering-table { width:100%; table-layout:fixed; border-collapse:collapse; margin:12px 0; font-size:.9375rem; }
+.engineering-table th { padding:11px 12px; border-block:1px solid var(--line); background:var(--wash); color:var(--muted); text-align:left; font-weight:550; }
+.engineering-table td { padding:13px 12px; border-bottom:1px solid var(--line); vertical-align:top; overflow-wrap:anywhere; }
+.engineering-table:has(th:nth-child(3)) { min-width:640px; }
+.engineering-table:has(th:nth-child(4)) { min-width:700px; }
+.engineering-table .item-title { font-weight:550; }
+.engineering-table .engineering-current { background:#edf4f9; }
+.engineering-table .engineering-match { background:#fff3d6; }
+.engineering-batches th:first-child { width:25%; }
+.engineering-ratings th:first-child { width:25%; }
+.engineering-ratings summary { width:fit-content; cursor:pointer; color:var(--blue); }
+.engineering-ratings details p { margin-top:10px; }
+.engineering-tabs { display:flex; flex-wrap:wrap; gap:12px 26px; margin:12px 0 18px; border-bottom:1px solid var(--line); }
+.engineering-tabs button { padding:8px 0; border:0; border-bottom:3px solid transparent; background:transparent; }
+.engineering-tabs button[aria-pressed="true"] { color:var(--blue); border-bottom-color:var(--blue); font-weight:650; }
+.engineering-tools { display:flex; align-items:center; gap:16px; margin:12px 0; }
+.engineering-tools input { width:min(480px,80%); min-width:0; padding:8px 10px; border:1px solid var(--line); border-radius:4px; background:var(--paper); }
+.engineering-count { color:var(--muted); white-space:nowrap; }
 .filter-summary { display:flex; align-items:center; flex:none; gap:8px; padding:8px 12px; border:1px solid var(--line); border-bottom:0; background:var(--wash); }
 #active-filters { display:flex; align-items:center; flex-wrap:wrap; min-width:0; gap:6px; }
 #reset-filters { margin-left:4px; }
