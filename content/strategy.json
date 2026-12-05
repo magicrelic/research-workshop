@@ -251378,6 +251378,7 @@
           "batch": "批复建设",
           "stage": "批准建设",
           "carrier_type": "国家技术创新中心",
+          "source_heading": "国家风力发电技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -251422,6 +251423,7 @@
           "batch": "批准建设",
           "stage": "批准建设",
           "carrier_type": "全国重点实验室",
+          "source_heading": "绿色建筑全国重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -251467,6 +251469,7 @@
           "batch": "公共算力平台批复筹建",
           "stage": "批复筹建",
           "carrier_type": "国家新一代人工智能开放创新平台",
+          "source_heading": "国家新一代人工智能公共算力开放创新平台",
           "unit_groups": [
             {
               "name": "",
@@ -251513,6 +251516,7 @@
           "batch": "批复建设",
           "stage": "批准建设",
           "carrier_type": "国家技术创新中心",
+          "source_heading": "国家数字建造技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -251557,6 +251561,7 @@
           "batch": "批复建设",
           "stage": "批准建设",
           "carrier_type": "国家技术创新中心",
+          "source_heading": "国家智能设计与数控技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -251613,6 +251618,7 @@
           "batch": "批复建设",
           "stage": "批准建设",
           "carrier_type": "国家技术创新中心",
+          "source_heading": "国家流程制造智能调控技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -251667,6 +251673,7 @@
           "batch": "批复建设",
           "stage": "批准建设",
           "carrier_type": "国家技术创新中心",
+          "source_heading": "建筑绿色低碳国家技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -251712,6 +251719,7 @@
           "batch": "2022年批复与揭牌",
           "stage": "批准建设",
           "carrier_type": "国家新一代人工智能开放创新平台",
+          "source_heading": "智能制造国家新一代人工智能开放创新平台",
           "unit_groups": [
             {
               "name": "",
@@ -251770,6 +251778,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "上海长三角区域生态环境变化与综合治理国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -251814,6 +251823,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "上海长三角城市湿地生态系统国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -251858,6 +251868,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "北京京津冀区域生态环境变化与综合治理国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -251903,6 +251914,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "北京大杜社公路材料腐蚀与工程安全国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -251947,6 +251959,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "广东大湾区区域生态环境变化与综合治理国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -251992,6 +252005,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "广东港珠澳大桥材料腐蚀与工程安全国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -252036,6 +252050,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "新疆吐鲁番材料腐蚀与装备安全国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -252082,6 +252097,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "河北沧州平原区地下水与地面沉降国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -252127,6 +252143,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "河北红山巨厚沉积与地震灾害国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -252171,6 +252188,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "湖北巴东地质灾害国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -252215,6 +252233,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "湖南雪峰山能源装备安全国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -252260,6 +252279,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "西藏羊八井高海拔电气安全与电磁环境国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -252304,6 +252324,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "陕西关中平原区域生态环境变化与综合治理国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -252348,6 +252369,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "青海北麓河高原冻土工程安全国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -252394,6 +252416,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "青海花石峡冻土公路工程安全国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -252438,6 +252461,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "黑龙江漠河地球物理国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -252482,6 +252506,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家科学数据中心",
+          "source_heading": "国家地球系统科学数据中心",
           "unit_groups": [
             {
               "name": "",
@@ -252528,6 +252553,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家科学数据中心",
+          "source_heading": "国家地震科学数据中心",
           "unit_groups": [
             {
               "name": "",
@@ -252575,6 +252601,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家科学数据中心",
+          "source_heading": "国家基础学科公共科学数据中心",
           "unit_groups": [
             {
               "name": "",
@@ -252631,6 +252658,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家科学数据中心",
+          "source_heading": "国家对地观测科学数据中心",
           "unit_groups": [
             {
               "name": "",
@@ -252677,6 +252705,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家科学数据中心",
+          "source_heading": "国家材料腐蚀与防护科学数据中心",
           "unit_groups": [
             {
               "name": "",
@@ -252723,6 +252752,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家科学数据中心",
+          "source_heading": "国家林业和草原科学数据中心",
           "unit_groups": [
             {
               "name": "",
@@ -252769,6 +252799,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家科学数据中心",
+          "source_heading": "国家气象科学数据中心",
           "unit_groups": [
             {
               "name": "",
@@ -252815,6 +252846,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家科学数据中心",
+          "source_heading": "国家海洋科学数据中心",
           "unit_groups": [
             {
               "name": "",
@@ -252861,6 +252893,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家科学数据中心",
+          "source_heading": "国家生态科学数据中心",
           "unit_groups": [
             {
               "name": "",
@@ -252907,6 +252940,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家科学数据中心",
+          "source_heading": "国家计量科学数据中心",
           "unit_groups": [
             {
               "name": "",
@@ -252953,6 +252987,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家科学数据中心",
+          "source_heading": "国家青藏高原科学数据中心",
           "unit_groups": [
             {
               "name": "",
@@ -252999,6 +253034,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "上海佘山地球物理国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253045,6 +253081,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "云南东川泥石流国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253091,6 +253128,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "云南西双版纳大气环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253137,6 +253175,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "北京大气环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253183,6 +253222,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "四川成都土壤环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253230,6 +253270,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "安徽蒙城地球物理国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253276,6 +253317,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "山东青岛海水大气环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253322,6 +253364,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "广东广州大气环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253368,6 +253411,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "新疆尉犁大气环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253414,6 +253458,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "新疆库尔勒土壤环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253460,6 +253505,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "浙江舟山海水环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253506,6 +253552,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "海南万宁大气环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253552,6 +253599,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "海南三亚海水环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253598,6 +253646,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "海南琼海大气环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253644,6 +253693,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "湖北武汉大地测量国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253690,6 +253740,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "湖北武汉大气淡水环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253736,6 +253787,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "湖北长江三峡滑坡国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253782,6 +253834,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "甘肃兰州地球物理国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253828,6 +253881,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "甘肃敦煌大气环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253874,6 +253928,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "福建厦门海水环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253920,6 +253975,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "西藏拉萨地球物理国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -253966,6 +254022,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "西藏拉萨大气环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -254012,6 +254069,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "辽宁沈阳土壤大气环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -254058,6 +254116,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "重庆江津大气环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -254104,6 +254163,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "青海格尔木盐湖水环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -254150,6 +254210,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "黑龙江大庆土壤环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -254196,6 +254257,7 @@
           "batch": "2019年优化调整名单",
           "stage": "名单",
           "carrier_type": "国家野外科学观测研究站",
+          "source_heading": "黑龙江漠河大气环境材料腐蚀国家野外科学观测研究站",
           "unit_groups": [
             {
               "name": "",
@@ -254243,6 +254305,7 @@
           "batch": "首批建设名单",
           "stage": "建设名单",
           "carrier_type": "国家新一代人工智能开放创新平台",
+          "source_heading": "医疗影像国家新一代人工智能开放创新平台",
           "unit_groups": [
             {
               "name": "",
@@ -254289,6 +254352,7 @@
           "batch": "首批建设名单",
           "stage": "建设名单",
           "carrier_type": "国家新一代人工智能开放创新平台",
+          "source_heading": "城市大脑国家新一代人工智能开放创新平台",
           "unit_groups": [
             {
               "name": "",
@@ -254336,6 +254400,7 @@
           "batch": "首批建设名单",
           "stage": "建设名单",
           "carrier_type": "国家新一代人工智能开放创新平台",
+          "source_heading": "智能语音国家新一代人工智能开放创新平台",
           "unit_groups": [
             {
               "name": "",
@@ -254383,6 +254448,7 @@
           "batch": "首批建设名单",
           "stage": "建设名单",
           "carrier_type": "国家新一代人工智能开放创新平台",
+          "source_heading": "自动驾驶国家新一代人工智能开放创新平台",
           "unit_groups": [
             {
               "name": "",
@@ -254429,6 +254495,7 @@
           "batch": "2017年批准组建名单",
           "stage": "批准建设",
           "carrier_type": "国家研究中心",
+          "source_heading": "北京信息科学与技术国家研究中心",
           "unit_groups": [
             {
               "name": "",
@@ -254475,6 +254542,7 @@
           "batch": "2017年批准组建名单",
           "stage": "批准建设",
           "carrier_type": "国家研究中心",
+          "source_heading": "武汉光电国家研究中心",
           "unit_groups": [
             {
               "name": "",
@@ -254521,6 +254589,7 @@
           "batch": "批复建设",
           "stage": "批准建设",
           "carrier_type": "国家技术创新中心",
+          "source_heading": "国家高速列车技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -254564,6 +254633,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "东南沿海地区道路建养技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -254603,6 +254673,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "交通与旅游融合技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -254654,6 +254725,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "交通与能源融合系统与技术",
           "unit_groups": [
             {
               "name": "",
@@ -254715,6 +254787,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "交通可持续燃料认证认可",
           "unit_groups": [],
           "evidence": [
             {
@@ -254755,6 +254828,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "交通运输网络和数据安全技术及应用",
           "unit_groups": [],
           "evidence": [
             {
@@ -254810,6 +254884,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "低空物流运行技术",
           "unit_groups": [
             {
               "name": "",
@@ -254844,6 +254919,7 @@
           "batch": "第一批批准建设",
           "stage": "批准建设",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "低空物流运行技术",
           "unit_groups": [
             {
               "name": "",
@@ -254901,6 +254977,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "公路基础设施智能监测与维养技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -254941,6 +255018,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "公路电气化技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -254981,6 +255059,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "公路网智慧运营与管控技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255021,6 +255100,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "公路自然灾害监测预警技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255061,6 +255141,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "内河航道智能监管与调度技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255100,6 +255181,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "内河航道滩险综合治理技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255139,6 +255221,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "农村公路数智化技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255179,6 +255262,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "南方湿热地区道路建养技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255226,6 +255310,7 @@
           "batch": "第一批批准建设",
           "stage": "批准建设",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "卫星互联网及北斗导航应用技术",
           "unit_groups": [
             {
               "name": "",
@@ -255246,6 +255331,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "卫星互联网及北斗导航应用技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255291,6 +255377,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "城市群一体化出行服务技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255337,6 +255424,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "城市轨道交通智能感知与运维技术",
           "unit_groups": [
             {
               "name": "",
@@ -255393,6 +255481,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "城市轨道交通灾病害防控与应急救援",
           "unit_groups": [],
           "evidence": [
             {
@@ -255433,6 +255522,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "多栖运载装备设计建造技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255472,6 +255562,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "多模式运输全时空感知与控制技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255512,6 +255603,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "季冻区道路建养技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255552,6 +255644,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "寒区道路建养技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255597,6 +255690,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "巨型河口航道综合治理与智能运维技术",
           "unit_groups": [
             {
               "name": "",
@@ -255654,6 +255748,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "干旱荒漠地区道路建养技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255693,6 +255788,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "应急救助与抢险打捞技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255733,6 +255829,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "快递物流智能装备与技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255773,6 +255870,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "新能源船舶燃料储运与加注技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255813,6 +255911,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "智慧出行大数据技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255853,6 +255952,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "桥梁养护加固技术与装备",
           "unit_groups": [],
           "evidence": [
             {
@@ -255893,6 +255993,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "桥梁工程抗火抗爆技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -255933,6 +256034,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "桥梁工程新材料与新结构",
           "unit_groups": [],
           "evidence": [
             {
@@ -255973,6 +256075,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "桥梁工程施工安全管控技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256013,6 +256116,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "桥梁工程防撞抗撞技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256053,6 +256157,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "桥梁应急抢修技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256093,6 +256198,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "水路交通绿色能源与装备应用技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256132,6 +256238,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "水运工程水下监测技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256172,6 +256279,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "水运装备信息安全与数字化管控技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256212,6 +256320,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "港口地基加固技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256252,6 +256361,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "港口工程安全智慧感知与应急修复技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256292,6 +256402,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "港航工程极端环境监测预报与灾害预警技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256332,6 +256443,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "物流运作标准化技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256371,6 +256483,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "物流运输网络韧性技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256416,6 +256529,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "现代多式联运技术",
           "unit_groups": [
             {
               "name": "",
@@ -256472,6 +256586,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "疏浚土资源化综合利用技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256512,6 +256627,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "码头机械和装备自动化技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256551,6 +256667,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "离岸深水航道韧性提升技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256590,6 +256707,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "航运枢纽安全保障与韧性提升技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256630,6 +256748,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "航运枢纽绿色建设与生态评估技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256675,6 +256794,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "航道通航安全与航海保障技术",
           "unit_groups": [
             {
               "name": "",
@@ -256732,6 +256852,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "船舶全生命周期数智运营技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256771,6 +256892,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "船舶安全与监控技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256811,6 +256933,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "船舶智能驾控安全",
           "unit_groups": [],
           "evidence": [
             {
@@ -256850,6 +256973,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "船货协同管控技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256890,6 +257014,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "艰险山区道路建养技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -256936,6 +257061,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "超长超深水下隧道建养技术",
           "unit_groups": [
             {
               "name": "",
@@ -256993,6 +257119,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "超长隧道通风防火与运行安全",
           "unit_groups": [],
           "evidence": [
             {
@@ -257032,6 +257159,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "跨域异构港口协同运营管控技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257072,6 +257200,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "车路云一体化技术及应用",
           "unit_groups": [],
           "evidence": [
             {
@@ -257112,6 +257241,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "轮机健康监测与智能管理技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257152,6 +257282,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "运营隧道智能巡检与维养技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257191,6 +257322,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "运输车辆服役性能保持与风险防控技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257231,6 +257363,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "道路工程工业固废资源化循环利用技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257277,6 +257410,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "道路工程灾后快速修复技术",
           "unit_groups": [
             {
               "name": "",
@@ -257334,6 +257468,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "道路材料高效再生利用技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257373,6 +257508,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "道路电子收费技术及衍生服务",
           "unit_groups": [],
           "evidence": [
             {
@@ -257412,6 +257548,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "道路运输危险货物物流运行技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257458,6 +257595,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "重大通航建筑物协同调控与智慧运维技术",
           "unit_groups": [
             {
               "name": "",
@@ -257515,6 +257653,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "长大山岭隧道建造技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257555,6 +257694,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "隧道工程应急抢修技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257595,6 +257735,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "隧道工程灾变监测与预警技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257635,6 +257776,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "高原多年冻土地区道路建养技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257675,6 +257817,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "高烈度地震区隧道抗震技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257715,6 +257858,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "黄土盐渍土地区道路建养技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -257755,6 +257899,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "交通排放监测与控制",
           "unit_groups": [],
           "evidence": [
             {
@@ -257794,6 +257939,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "交通系统人因工程与安全",
           "unit_groups": [],
           "evidence": [
             {
@@ -257834,6 +257980,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "交通运输现代测量与计量",
           "unit_groups": [],
           "evidence": [
             {
@@ -257874,6 +258021,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "交通运输装备设计优化与系统验证",
           "unit_groups": [],
           "evidence": [
             {
@@ -257921,6 +258069,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "低空交通运输装备及系统",
           "unit_groups": [
             {
               "name": "",
@@ -257981,6 +258130,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "公路网运行监测与风险防控",
           "unit_groups": [],
           "evidence": [
             {
@@ -258021,6 +258171,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "在役桥梁安全风险评价与管控",
           "unit_groups": [],
           "evidence": [
             {
@@ -258060,6 +258211,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "城市群路网态势推演与韧性提升",
           "unit_groups": [],
           "evidence": [
             {
@@ -258104,6 +258256,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "城市轨道交通智慧运营",
           "unit_groups": [
             {
               "name": "",
@@ -258160,6 +258313,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "城市轨道交通运行安全与韧性",
           "unit_groups": [],
           "evidence": [
             {
@@ -258200,6 +258354,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "复合交通廊道与枢纽噪声控制",
           "unit_groups": [],
           "evidence": [
             {
@@ -258239,6 +258394,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "多模式公交协同与智能化",
           "unit_groups": [],
           "evidence": [
             {
@@ -258279,6 +258435,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "大型通航建筑物建造技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -258319,6 +258476,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "工程船舶装备与智能施工",
           "unit_groups": [],
           "evidence": [
             {
@@ -258363,6 +258521,7 @@
           "batch": "第一批",
           "stage": "批准建设",
           "carrier_type": "重点实验室",
+          "source_heading": "新能源汽车动力系统安全与智能预警",
           "unit_groups": [
             {
               "name": "",
@@ -258428,6 +258587,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "智能驾驶与车路系统可信测试",
           "unit_groups": [
             {
               "name": "",
@@ -258462,6 +258622,7 @@
           "batch": "第一批批准建设",
           "stage": "批准建设",
           "carrier_type": "重点实验室",
+          "source_heading": "智能驾驶与车路系统可信测试",
           "unit_groups": [
             {
               "name": "",
@@ -258519,6 +258680,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "桥梁工程地震灾变防控",
           "unit_groups": [],
           "evidence": [
             {
@@ -258559,6 +258721,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "桥梁工程智能建造",
           "unit_groups": [],
           "evidence": [
             {
@@ -258599,6 +258762,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "桥梁工程水致灾变防控",
           "unit_groups": [],
           "evidence": [
             {
@@ -258639,6 +258803,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "桥梁工程风致灾变防控",
           "unit_groups": [],
           "evidence": [
             {
@@ -258679,6 +258844,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "水上交通智慧管控",
           "unit_groups": [],
           "evidence": [
             {
@@ -258723,6 +258889,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "水路交通生态保护与环境治理",
           "unit_groups": [
             {
               "name": "",
@@ -258780,6 +258947,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "海上溢油监测预警与应急处置",
           "unit_groups": [],
           "evidence": [
             {
@@ -258820,6 +258988,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "港口工程安全与防灾减灾",
           "unit_groups": [],
           "evidence": [
             {
@@ -258860,6 +259029,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "港口工程泥沙",
           "unit_groups": [],
           "evidence": [
             {
@@ -258900,6 +259070,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "港口数智运营",
           "unit_groups": [],
           "evidence": [
             {
@@ -258944,6 +259115,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "港口物流装备与智能控制",
           "unit_groups": [
             {
               "name": "",
@@ -259001,6 +259173,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "港口绿色智能装卸装备",
           "unit_groups": [],
           "evidence": [
             {
@@ -259041,6 +259214,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "港工建筑物智能建造",
           "unit_groups": [],
           "evidence": [
             {
@@ -259081,6 +259255,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "综合交通协同运行与管控",
           "unit_groups": [],
           "evidence": [
             {
@@ -259121,6 +259296,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "综合交通数字化规划决策",
           "unit_groups": [],
           "evidence": [
             {
@@ -259161,6 +259337,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "综合交通运输大数据应用",
           "unit_groups": [],
           "evidence": [
             {
@@ -259201,6 +259378,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "综合交通运输时空信息感知及应用",
           "unit_groups": [],
           "evidence": [
             {
@@ -259240,6 +259418,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "绿色低碳物流技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -259280,6 +259459,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "航道工程安全与防灾减灾",
           "unit_groups": [],
           "evidence": [
             {
@@ -259319,6 +259499,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "航道韧性与通航条件保障",
           "unit_groups": [],
           "evidence": [
             {
@@ -259359,6 +259540,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "船舶动力可靠性与智能运维",
           "unit_groups": [],
           "evidence": [
             {
@@ -259402,6 +259584,7 @@
           "batch": "第一批",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "货物多式联运数字化",
           "unit_groups": [
             {
               "name": "",
@@ -259459,6 +259642,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "路基增韧与防灾抗灾",
           "unit_groups": [],
           "evidence": [
             {
@@ -259503,6 +259687,7 @@
           "batch": "第一批",
           "stage": "批准建设",
           "carrier_type": "重点实验室",
+          "source_heading": "路面材料耐久与结构长寿",
           "unit_groups": [
             {
               "name": "",
@@ -259558,6 +259743,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "车辆智能检测与运维",
           "unit_groups": [],
           "evidence": [
             {
@@ -259598,6 +259784,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "运河工程建造与运维",
           "unit_groups": [],
           "evidence": [
             {
@@ -259638,6 +259825,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "远洋船舶气象导航",
           "unit_groups": [],
           "evidence": [
             {
@@ -259678,6 +259866,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "道路固废资源化利用",
           "unit_groups": [],
           "evidence": [
             {
@@ -259717,6 +259906,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "道路运输车辆运行安全与应急救援",
           "unit_groups": [],
           "evidence": [
             {
@@ -259756,6 +259946,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "都市圈与城市绿色出行",
           "unit_groups": [],
           "evidence": [
             {
@@ -259796,6 +259987,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "陆域交通生态保护与环境治理",
           "unit_groups": [],
           "evidence": [
             {
@@ -259836,6 +260028,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "隧道工程地震灾变防控",
           "unit_groups": [],
           "evidence": [
             {
@@ -259876,6 +260069,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "隧道工程增韧延寿",
           "unit_groups": [],
           "evidence": [
             {
@@ -259916,6 +260110,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "隧道工程智能化建养",
           "unit_groups": [],
           "evidence": [
             {
@@ -259956,6 +260151,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "隧道工程火灾防控",
           "unit_groups": [],
           "evidence": [
             {
@@ -259995,6 +260191,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "集装箱运输智能化",
           "unit_groups": [],
           "evidence": [
             {
@@ -260035,6 +260232,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "三峡高水头通航建筑物长期服役性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260075,6 +260273,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "东北多年冻土地区道路长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260115,6 +260314,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "东北季冻地区道路长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260155,6 +260355,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "乌江构皮滩分散多级升船机长期服役性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260195,6 +260396,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "京杭运河船闸群长期服役性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260235,6 +260437,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "华东地区跨海隧道环境与长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260275,6 +260478,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "华东潮湿多雨地区道路长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260315,6 +260519,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "华北轻冰冻地区道路长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260355,6 +260560,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "华南地区跨海隧道环境与长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260395,6 +260601,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "华南湿热重载地区道路长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260435,6 +260642,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "圬工结构桥长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260474,6 +260682,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "大型枢纽下游航道演变与服役性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260514,6 +260723,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "大跨拱桥长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260553,6 +260763,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "大跨索承桥结构安全与长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260593,6 +260804,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "寒区隧道环境与长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260633,6 +260845,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "岷江犍为航电枢纽长期服役性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260673,6 +260886,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "平陆运河省水船闸长期服役性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260712,6 +260926,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "平陆运河航道长期服役性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260752,6 +260967,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "强震区隧道长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260791,6 +261007,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "江苏沿海辐射沙脊群港口航道长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260831,6 +261048,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "沿海枢纽港工程安全与长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260870,6 +261088,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "淤泥质港区基础设施安全与长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260909,6 +261128,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "渤海湾港口航道长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260949,6 +261169,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "湿陷性黄土地区道路长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -260988,6 +261209,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "澜沧江强堆积支流河口航道长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261028,6 +261250,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "澜沧江景洪水力式升船机长期服役性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261067,6 +261290,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "珠江三角洲港口航道长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261107,6 +261331,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "舟山群岛港航工程水沙环境与基础设施长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261147,6 +261372,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "装配式桥梁长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261187,6 +261413,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "西北荒漠地区道路长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261227,6 +261454,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "西南地区道路长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261267,6 +261495,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "西江长洲船闸群长期服役性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261307,6 +261536,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "跨海长桥长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261347,6 +261577,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "远海人工岛交通基础设施长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261386,6 +261617,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "长江深水航道水沙环境与长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261426,6 +261658,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "陆域水下隧道长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261466,6 +261699,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "青藏高原典型区域交通生态",
           "unit_groups": [],
           "evidence": [
             {
@@ -261506,6 +261740,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "青藏高原多年冻土地区道路长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261546,6 +261781,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "预应力混凝土梁桥长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261586,6 +261822,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "高原超长隧道长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261625,6 +261862,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "高温高盐高湿港口航道长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261665,6 +261903,7 @@
           "batch": "第二批（建设指南）",
           "stage": "建设指南",
           "carrier_type": "野外科学观测研究站",
+          "source_heading": "黄土隧道长期性能",
           "unit_groups": [],
           "evidence": [
             {
@@ -261705,6 +261944,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "交通大模型及应用技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -261745,6 +261985,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "交通运输碳排放核算与计量技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -261785,6 +262026,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "在役桥梁智能感知技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -261825,6 +262067,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "深水大跨桥梁建造技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -261864,6 +262107,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "现代内河航运技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -261904,6 +262148,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "离岸岛群港口建设与运维技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -261944,6 +262189,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "综合交通规划与管理垂域大模型技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -261983,6 +262229,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "综合货运枢纽协同作业技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -262023,6 +262270,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "营运车辆智能驾驶技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -262063,6 +262311,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "工程研究与技术创新中心",
+          "source_heading": "长周期波海域港口建设技术",
           "unit_groups": [],
           "evidence": [
             {
@@ -262103,6 +262352,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "新能源船舶安全运维",
           "unit_groups": [],
           "evidence": [
             {
@@ -262143,6 +262393,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "智能交通可信技术研究与应用",
           "unit_groups": [],
           "evidence": [
             {
@@ -262182,6 +262433,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "智能船舶安全运行",
           "unit_groups": [],
           "evidence": [
             {
@@ -262221,6 +262473,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "港口基础设施健康感知与维养",
           "unit_groups": [],
           "evidence": [
             {
@@ -262261,6 +262514,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "港工结构增韧与材料延寿",
           "unit_groups": [],
           "evidence": [
             {
@@ -262301,6 +262555,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "航道水沙科学与能力提升",
           "unit_groups": [],
           "evidence": [
             {
@@ -262341,6 +262596,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "船岸一体智能航行",
           "unit_groups": [],
           "evidence": [
             {
@@ -262380,6 +262636,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "道路工程安全预警与灾变防控",
           "unit_groups": [],
           "evidence": [
             {
@@ -262420,6 +262677,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "道路工程智能化建养",
           "unit_groups": [],
           "evidence": [
             {
@@ -262460,6 +262718,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "长寿高韧桥梁与工程延寿",
           "unit_groups": [],
           "evidence": [
             {
@@ -262500,6 +262759,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "陆空协同交通智能控制与服务",
           "unit_groups": [],
           "evidence": [
             {
@@ -262540,6 +262800,7 @@
           "batch": "第一批",
           "stage": "建设指南",
           "carrier_type": "重点实验室",
+          "source_heading": "高坝通航工程",
           "unit_groups": [],
           "evidence": [
             {
@@ -262579,6 +262840,7 @@
           "batch": "统筹布局",
           "stage": "政策布局",
           "carrier_type": "人工智能中试平台",
+          "source_heading": "国土空间规划与治理方向",
           "unit_groups": [],
           "evidence": [
             {
@@ -262628,6 +262890,7 @@
           "batch": "统筹布局",
           "stage": "政策布局",
           "carrier_type": "人工智能中试平台",
+          "source_heading": "时空地理信息方向",
           "unit_groups": [],
           "evidence": [
             {
@@ -262679,6 +262942,7 @@
           "batch": "统筹布局",
           "stage": "政策布局",
           "carrier_type": "人工智能中试平台",
+          "source_heading": "林业草原方向",
           "unit_groups": [],
           "evidence": [
             {
@@ -262728,6 +262992,7 @@
           "batch": "统筹布局",
           "stage": "政策布局",
           "carrier_type": "人工智能中试平台",
+          "source_heading": "海洋方向",
           "unit_groups": [],
           "evidence": [
             {
@@ -262785,6 +263050,7 @@
           "batch": "2025年平台研究方向公开",
           "stage": "运行公开",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "应急测绘技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -262805,6 +263071,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "应急测绘技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -262861,6 +263128,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "丘陵山地地质灾害防治重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -262881,6 +263149,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "丘陵山地地质灾害防治重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -262936,6 +263205,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "国土卫星遥感应用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -262956,6 +263226,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "国土卫星遥感应用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263010,6 +263281,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "国土环境与灾害监测重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263030,6 +263302,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "国土环境与灾害监测重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263083,6 +263356,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "土地利用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263103,6 +263377,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "土地利用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263157,6 +263432,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "土地整治重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263177,6 +263453,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "土地整治重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263230,6 +263507,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "地下水科学与工程重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263250,6 +263528,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "地下水科学与工程重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263303,6 +263582,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "地球物理大地测量重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263323,6 +263603,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "地球物理大地测量重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263378,6 +263659,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "地理国情监测重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263398,6 +263680,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "地理国情监测重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263453,6 +263736,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "地裂缝地质灾害重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263473,6 +263757,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "地裂缝地质灾害重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263526,6 +263811,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "地质灾害防治与地质环境保护重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263546,6 +263832,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "地质灾害防治与地质环境保护重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263599,6 +263886,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "地面沉降监测与防治重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263619,6 +263907,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "地面沉降监测与防治重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263675,6 +263964,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "城市国土资源监测与仿真重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263695,6 +263985,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "城市国土资源监测与仿真重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263751,6 +264042,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "大湾区地理环境监测重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263771,6 +264063,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "大湾区地理环境监测重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263827,6 +264120,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "导航与位置服务重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263847,6 +264141,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "导航与位置服务重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263903,6 +264198,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "数字制图与国土信息应用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263923,6 +264219,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "数字制图与国土信息应用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263977,6 +264274,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "时空感知与智能处理重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -263997,6 +264295,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "时空感知与智能处理重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264050,6 +264349,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "测绘科学与地球空间信息技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264070,6 +264370,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "测绘科学与地球空间信息技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264124,6 +264425,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "海岸带开发与保护重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264144,6 +264446,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海岸带开发与保护重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264197,6 +264500,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋大气化学与全球变化重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264217,6 +264521,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋大气化学与全球变化重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264272,6 +264577,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋测绘重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264292,6 +264598,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋测绘重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264346,6 +264653,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋灾害预报技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264366,6 +264674,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋灾害预报技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264420,6 +264729,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋环境信息保障技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264440,6 +264750,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋环境信息保障技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264501,6 +264812,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋环境探测技术与应用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264521,6 +264833,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋环境探测技术与应用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264574,6 +264887,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋环境科学与数值模拟重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264594,6 +264908,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋环境科学与数值模拟重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264647,6 +264962,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋生态环境科学与技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264667,6 +264983,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋生态环境科学与技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264726,6 +265043,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋生态监测与修复技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264746,6 +265064,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋生态监测与修复技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264802,6 +265121,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "现代工程测量重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264822,6 +265142,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "现代工程测量重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264877,6 +265198,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "矿山时空信息与生态修复重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264897,6 +265219,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "矿山时空信息与生态修复重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264952,6 +265275,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "空间海洋遥感与应用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -264972,6 +265296,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "空间海洋遥感与应用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -265025,6 +265350,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "航空地球物理与遥感地质重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -265045,6 +265371,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "航空地球物理与遥感地质重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -265100,6 +265427,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "资源环境承载力评价重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -265120,6 +265448,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "资源环境承载力评价重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -265175,6 +265504,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "退化及未利用土地整治工程重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -265195,6 +265525,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "退化及未利用土地整治工程重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -265249,6 +265580,7 @@
           "batch": "2023年评估结果公示",
           "stage": "公示",
           "carrier_type": "重点实验室",
+          "source_heading": "黄土地质灾害重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -265269,6 +265601,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "黄土地质灾害重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -265323,6 +265656,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "东北黑土区自然生态系统固碳增汇工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -265383,6 +265717,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "中原城市群多要素城市地质大数据工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -265441,6 +265776,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "乡村规划与治理工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -265500,6 +265836,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "北部湾经济区自然资源监测评价工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -265559,6 +265896,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "南海遥感测绘协同应用技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -265618,6 +265956,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "国土碳汇智能监测与空间调控技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -265677,6 +266016,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "国土空间文化遗产保护与再生工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -265735,6 +266075,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "国土空间生态治理数字工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -265793,6 +266134,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "国土空间规划工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -265851,6 +266193,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地应力工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -265910,6 +266253,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地质灾害智能监测与风险预警工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -265966,6 +266310,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地质灾害隐患遥感识别与监测工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266025,6 +266370,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地质灾害风险防控工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266084,6 +266430,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "复杂结构岩土体灾变防控工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266143,6 +266490,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "大湖流域国土空间生态保护修复工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266203,6 +266551,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "实景三维建设与城市精细化治理工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266261,6 +266610,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "智慧人居环境与空间规划治理技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266320,6 +266670,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "智能城市时空信息与装备工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266379,6 +266730,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "洞庭湖流域生态保护修复工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266439,6 +266791,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "海上丝路海洋资源环境组网观测技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266497,6 +266850,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "海洋智能观测技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266556,6 +266910,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "海洋甲烷监测工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266614,6 +266969,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "海洋计量检测技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266672,6 +267028,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "海洋遥感定标检验工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266730,6 +267087,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "滨海盐碱地生态改良与可持续利用工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266789,6 +267147,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "生态系统一体化修复与可持续利用工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266847,6 +267206,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "碳封存与地质储能工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266905,6 +267265,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "空间发展与城市设计技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -266965,6 +267326,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "粤港澳大湾区自然资源数据协同应用工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267024,6 +267386,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "自然生态系统碳汇工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267084,6 +267447,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "荒漠-绿洲生态监测与修复工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267143,6 +267507,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "西南国土空间生态保护修复与综合整治工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267201,6 +267566,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "西南山地自然资源遥感监测工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267260,6 +267626,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "西部地区地质灾害防控与生态修复技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267319,6 +267686,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "遥感导航一体化应用工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267378,6 +267746,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "遥感智能验证工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267437,6 +267806,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "重大工程地质安全风险防控工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267496,6 +267866,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "陆地卫星遥感监测工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267555,6 +267926,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "陆海统筹关键带国土空间规划与治理工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267615,6 +267987,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "黄河上中游自然资源智能遥感监测工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267674,6 +268047,7 @@
           "batch": "2022年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "黄河中游生态保护修复工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -267733,6 +268107,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "东南沿海海洋信息智能感知与应用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -267790,6 +268165,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "中国—东盟卫星遥感应用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -267847,6 +268223,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "京津冀城市群地下空间智能探测与装备重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -267906,6 +268283,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "华南热带亚热带自然资源监测重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -267965,6 +268343,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "南方丘陵区自然资源监测监管重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268025,6 +268404,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "国土空间智能规划技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268081,6 +268461,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "国土空间规划与开发保护重点实验室（更名）",
           "unit_groups": [
             {
               "name": "",
@@ -268140,6 +268521,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "国土空间规划监测评估预警重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268200,6 +268582,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "城市仿真重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268259,6 +268642,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "寒地国土空间规划与生态保护修复重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268319,6 +268703,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "时空信息与智能服务重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268377,6 +268762,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "江淮耕地资源保护与生态修复重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268433,6 +268819,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "活动构造与地质安全重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268492,6 +268879,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "浅层地热能重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268550,6 +268938,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海岸带科学与综合管理重点实验室（整合建设）",
           "unit_groups": [
             {
               "name": "",
@@ -268607,6 +268996,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋生态保护与修复重点实验室（整合建设）",
           "unit_groups": [
             {
               "name": "",
@@ -268663,6 +269053,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋空间资源管理技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268720,6 +269111,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋观测技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268777,6 +269169,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "深部地热资源重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268836,6 +269229,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "渤海生态预警与保护修复重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268894,6 +269288,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "滨海城市地下空间地质安全重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -268951,6 +269346,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "环鄱阳湖区域矿山环境监测与治理重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -269008,6 +269404,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "生态地质与灾害防控重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -269066,6 +269463,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "矿业城市自然资源调查监测与保护重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -269124,6 +269522,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "矿山生态效应与系统修复重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -269183,6 +269582,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "碳中和与国土空间优化重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -269241,6 +269641,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "耕地资源调查监测与保护利用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -269300,6 +269701,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "超大城市自然资源时空大数据分析应用重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -269357,6 +269759,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "高原山地地质灾害预报预警与生态保护修复重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -269415,6 +269818,7 @@
           "batch": "2021年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "黄河流域中下游水土资源保护与修复重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -269474,6 +269878,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "东南生态脆弱区监测修复工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -269522,6 +269927,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "中亚地理信息开发利用工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -269570,6 +269976,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "全球地理信息资源工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -269620,6 +270027,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "南方石山地区矿山地质环境修复工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -269669,6 +270077,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "国土空间大数据工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -269717,6 +270126,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "国土（耕地）生态监测与修复工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -269767,6 +270177,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "土地工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -269819,6 +270230,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地图文化与创意工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -269869,6 +270281,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地学大数据分析与应用技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -269919,6 +270332,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地热与干热岩勘查开发技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -269966,6 +270380,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地理信息公共服务工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270014,6 +270429,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地理信息系统技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270060,6 +270476,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地质信息工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270108,6 +270525,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地质灾害自动化监测技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270154,6 +270572,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地质环境修复技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270203,6 +270622,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "地质环境监测工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270253,6 +270673,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "城市地下空间探测评价工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270302,6 +270723,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "大都市区国土空间生态修复工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270348,6 +270770,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "海洋信息技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270397,6 +270820,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "海洋遥测技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270445,6 +270869,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "矿区生态修复工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270493,6 +270918,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "老矿山地质灾害防治与生态修复工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270541,6 +270967,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "采煤沉陷区综合治理工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270589,6 +271016,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "长江中游国土调查监测工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270637,6 +271065,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "高寒干旱区矿山地质环境修复工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -270683,6 +271112,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "农用地质量与监控重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -270731,6 +271161,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "城市空间信息重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -270777,6 +271208,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "岩溶生态系统与石漠化治理重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -270825,6 +271257,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "建设用地再开发重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -270872,6 +271305,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "极地测绘科学重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -270918,6 +271352,7 @@
           "batch": "2020年管理序列名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "航空遥感技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -270967,6 +271402,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "住房城乡建设部建筑垃圾资源化工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -271032,6 +271468,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "住房城乡建设部智慧低碳建筑工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -271096,6 +271533,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "住房城乡建设部智能建造工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -271152,6 +271590,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "住房城乡建设部标准化工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -271213,6 +271652,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "住房城乡建设部燃气工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -271275,6 +271715,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "住房城乡建设部生态与园林工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -271339,6 +271780,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "住房城乡建设部科技成果数据工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -271403,6 +271845,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "住房城乡建设部质量评定工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -271465,6 +271908,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "工程技术创新中心",
+          "source_heading": "住房城乡建设部饮用水安全保障工程技术创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -271520,6 +271964,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "传统村落",
           "unit_groups": [],
           "evidence": [
             {
@@ -271559,6 +272004,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "农房建设与改造",
           "unit_groups": [],
           "evidence": [
             {
@@ -271598,6 +272044,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "城市体检",
           "unit_groups": [],
           "evidence": [
             {
@@ -271637,6 +272084,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "城市地下综合管廊",
           "unit_groups": [],
           "evidence": [
             {
@@ -271676,6 +272124,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "城市更新",
           "unit_groups": [],
           "evidence": [
             {
@@ -271715,6 +272164,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "城市生命线",
           "unit_groups": [],
           "evidence": [
             {
@@ -271754,6 +272204,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "城市管理",
           "unit_groups": [],
           "evidence": [
             {
@@ -271794,6 +272245,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "城市道路桥梁及隧道",
           "unit_groups": [],
           "evidence": [
             {
@@ -271834,6 +272286,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "工程数字化",
           "unit_groups": [],
           "evidence": [
             {
@@ -271873,6 +272326,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "工程消防",
           "unit_groups": [],
           "evidence": [
             {
@@ -271913,6 +272367,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "建筑抗震与减隔震",
           "unit_groups": [],
           "evidence": [
             {
@@ -271952,6 +272407,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "建筑材料应用",
           "unit_groups": [],
           "evidence": [
             {
@@ -271991,6 +272447,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "施工安全",
           "unit_groups": [],
           "evidence": [
             {
@@ -272030,6 +272487,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "装配式建筑",
           "unit_groups": [],
           "evidence": [
             {
@@ -272069,6 +272527,7 @@
           "batch": "2024年申报布局重点方向",
           "stage": "建设指南",
           "carrier_type": "科技创新平台",
+          "source_heading": "高品质住宅",
           "unit_groups": [],
           "evidence": [
             {
@@ -272119,6 +272578,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "住房城乡建设部乡村数字化技术重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -272181,6 +272641,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "住房城乡建设部全屋智能重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -272244,6 +272705,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "住房城乡建设部历史文化遗产监测重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -272301,6 +272763,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "住房城乡建设部工程诊治与更新重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -272361,6 +272824,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "住房城乡建设部数字建造与孪生重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -272422,6 +272886,7 @@
           "batch": "2024年建设名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "住房城乡建设部适老建筑与环境重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -272474,7 +272939,9 @@
         "中国电力科学研究院有限公司",
         "中国移动通信集团山东有限公司",
         "浪潮云信息技术股份公司",
-        "中石化（大连）石油化工研究院有限公司"
+        "中石化（大连）石油化工研究院有限公司",
+        "国家高速列车青岛技术创新中心",
+        "合肥智能语音创新发展有限公司（国家智能语音创新中心）"
       ],
       "history": [
         {
@@ -272482,6 +272949,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "人工智能",
           "unit_groups": [
             {
               "name": "能源电力人工智能中试平台",
@@ -272505,6 +272973,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "人工智能",
           "unit_groups": [
             {
               "name": "人工智能产业应用中试平台",
@@ -272529,6 +272998,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "人工智能",
           "unit_groups": [],
           "evidence": [
             {
@@ -272536,6 +273006,31 @@
               "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=8",
               "published": "2025-11",
               "locator": "PDF第8页；原序号33"
+            }
+          ]
+        },
+        {
+          "year": "2025",
+          "batch": "首批初步名单公示",
+          "stage": "公示",
+          "carrier_type": "重点培育中试平台",
+          "source_heading": "人工智能（2家）",
+          "unit_groups": [
+            {
+              "name": "轨道交通行大模型训练推理中试平台",
+              "units": "国家高速列车青岛技术创新中心"
+            },
+            {
+              "name": "AI大模型及应用中试平台",
+              "units": "合肥智能语音创新发展有限公司（国家智能语音创新中心）"
+            }
+          ],
+          "evidence": [
+            {
+              "title": "首批重点培育中试平台初步名单（242条公示版）",
+              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+              "published": "2025-05",
+              "locator": "原序号231、232"
             }
           ]
         }
@@ -272557,6 +273052,12 @@
           "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=8",
           "published": "2025-11",
           "locator": "PDF第8页；原序号33"
+        },
+        {
+          "title": "首批重点培育中试平台初步名单（242条公示版）",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+          "published": "2025-05",
+          "locator": "原序号231、232"
         }
       ]
     },
@@ -272583,6 +273084,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "人形机器人和具身智能",
           "unit_groups": [
             {
               "name": "高端装备制造集群机器人技术中试平台",
@@ -272603,6 +273105,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "人形机器人和具身智能",
           "unit_groups": [],
           "evidence": [
             {
@@ -272647,7 +273150,16 @@
         "中国电器科学研究院股份有限公司",
         "交通运输部天津水运工程科学研究院",
         "工业和信息化部电子第五研究所",
-        "六盘山实验室"
+        "六盘山实验室",
+        "安徽北方华鑫智感科技有限公司",
+        "吉林省工业技术研究院集团有限公司",
+        "重庆材料研究院有限公司",
+        "中国科学院长春光学精密机械与物理研究所",
+        "上海工业自动化仪表研究院有限公司",
+        "北京京仪集团有限责任公司",
+        "北京京仪仪器仪表研究总院有限公司",
+        "广东省科学院佛山产业技术研究院",
+        "机械工业仪器仪表综合技术经济研究所"
       ],
       "history": [
         {
@@ -272655,6 +273167,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "仪器仪表",
           "unit_groups": [
             {
               "name": "智能量测设备中试平台",
@@ -272678,6 +273191,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "仪器仪表",
           "unit_groups": [
             {
               "name": "智慧水运与海洋监测装备中试平台",
@@ -272706,6 +273220,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "仪器仪表",
           "unit_groups": [],
           "evidence": [
             {
@@ -272713,6 +273228,55 @@
               "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=3",
               "published": "2025-11",
               "locator": "PDF第3页；原序号10"
+            }
+          ]
+        },
+        {
+          "year": "2025",
+          "batch": "首批初步名单公示",
+          "stage": "公示",
+          "carrier_type": "重点培育中试平台",
+          "source_heading": "仪器仪表（8家）",
+          "unit_groups": [
+            {
+              "name": "中国传感谷智能传感器中试平台",
+              "units": "安徽北方华鑫智感科技有限公司"
+            },
+            {
+              "name": "汽车传感器中试平台",
+              "units": "吉林省工业技术研究院集团有限公司"
+            },
+            {
+              "name": "仪表功能材料及特种传感器中试平台",
+              "units": "重庆材料研究院有限公司"
+            },
+            {
+              "name": "高精度光栅尺制造与应用中试平台",
+              "units": "中国科学院长春光学精密机械与物理研究所"
+            },
+            {
+              "name": "核电站仪表中试平台",
+              "units": "上海工业自动化仪表研究院有限公司"
+            },
+            {
+              "name": "北京京仪高端仪器仪表中试平台",
+              "units": "北京京仪集团有限责任公司，北京京仪仪器仪表研究总院有限公司"
+            },
+            {
+              "name": "广东精密仪器先进制造技术中试平台",
+              "units": "广东省科学院佛山产业技术研究院"
+            },
+            {
+              "name": "机械工业仪综所工业MEMS传感器中试平台",
+              "units": "机械工业仪器仪表综合技术经济研究所"
+            }
+          ],
+          "evidence": [
+            {
+              "title": "首批重点培育中试平台初步名单（242条公示版）",
+              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+              "published": "2025-05",
+              "locator": "原序号194、195、196、197、198、199、200、201"
             }
           ]
         }
@@ -272734,6 +273298,12 @@
           "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=3",
           "published": "2025-11",
           "locator": "PDF第3页；原序号10"
+        },
+        {
+          "title": "首批重点培育中试平台初步名单（242条公示版）",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+          "published": "2025-05",
+          "locator": "原序号194、195、196、197、198、199、200、201"
         }
       ]
     },
@@ -272759,6 +273329,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "低空经济动力装备安全性验证中试平台",
           "unit_groups": [
             {
               "name": "低空经济动力装备安全性验证中试平台",
@@ -272805,6 +273376,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "低空装备人机安全评估中试平台",
           "unit_groups": [
             {
               "name": "低空装备人机安全评估中试平台",
@@ -272850,6 +273422,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "先进电池理化和失效分析中试平台",
           "unit_groups": [
             {
               "name": "先进电池理化和失效分析中试平台",
@@ -272888,7 +273461,8 @@
         "网络与通信"
       ],
       "units": [
-        "北京市农林科学院智能装备技术研究中心"
+        "北京市农林科学院智能装备技术研究中心",
+        "工业和信息化部电子第五研究所"
       ],
       "history": [
         {
@@ -272896,6 +273470,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "北斗导航",
           "unit_groups": [
             {
               "name": "农业领域北斗导航产品中试平台",
@@ -272916,6 +273491,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "北斗导航",
           "unit_groups": [],
           "evidence": [
             {
@@ -272923,6 +273499,27 @@
               "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=8",
               "published": "2025-11",
               "locator": "PDF第8页；原序号35"
+            }
+          ]
+        },
+        {
+          "year": "2025",
+          "batch": "首批初步名单公示",
+          "stage": "公示",
+          "carrier_type": "重点培育中试平台",
+          "source_heading": "北斗导航（1家）",
+          "unit_groups": [
+            {
+              "name": "北斗时空融合产品中试平台",
+              "units": "工业和信息化部电子第五研究所"
+            }
+          ],
+          "evidence": [
+            {
+              "title": "首批重点培育中试平台初步名单（242条公示版）",
+              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+              "published": "2025-05",
+              "locator": "附件原序号223"
             }
           ]
         }
@@ -272939,6 +273536,12 @@
           "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=8",
           "published": "2025-11",
           "locator": "PDF第8页；原序号35"
+        },
+        {
+          "title": "首批重点培育中试平台初步名单（242条公示版）",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+          "published": "2025-05",
+          "locator": "附件原序号223"
         }
       ]
     },
@@ -272968,6 +273571,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "基础电子",
           "unit_groups": [
             {
               "name": "半导体材料外延与微纳加工中试平台",
@@ -272991,6 +273595,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "基础电子",
           "unit_groups": [
             {
               "name": "高端磁性材料及新能源材料中试平台",
@@ -273019,6 +273624,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "基础电子",
           "unit_groups": [],
           "evidence": [
             {
@@ -273066,7 +273672,8 @@
       "units": [
         "中电金信软件有限公司",
         "服务型制造研究院（杭州）有限公司",
-        "国家工业信息安全发展研究中心"
+        "国家工业信息安全发展研究中心",
+        "工业和信息化部电子第五研究所"
       ],
       "history": [
         {
@@ -273074,6 +273681,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "基础软件和工业软件",
           "unit_groups": [
             {
               "name": "金融信息技术应用中试平台",
@@ -273097,6 +273705,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "基础软件和工业软件",
           "unit_groups": [
             {
               "name": "工业软件中试平台",
@@ -273117,6 +273726,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "基础软件和工业软件",
           "unit_groups": [],
           "evidence": [
             {
@@ -273124,6 +273734,27 @@
               "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=7",
               "published": "2025-11",
               "locator": "PDF第7页；原序号28"
+            }
+          ]
+        },
+        {
+          "year": "2025",
+          "batch": "首批初步名单公示",
+          "stage": "公示",
+          "carrier_type": "重点培育中试平台",
+          "source_heading": "基础软件和工业软件（1家）",
+          "unit_groups": [
+            {
+              "name": "工业软件工程化及质量安全中试平台",
+              "units": "工业和信息化部电子第五研究所"
+            }
+          ],
+          "evidence": [
+            {
+              "title": "首批重点培育中试平台初步名单（242条公示版）",
+              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+              "published": "2025-05",
+              "locator": "附件原序号202"
             }
           ]
         }
@@ -273145,6 +273776,12 @@
           "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=7",
           "published": "2025-11",
           "locator": "PDF第7页；原序号28"
+        },
+        {
+          "title": "首批重点培育中试平台初步名单（242条公示版）",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+          "published": "2025-05",
+          "locator": "附件原序号202"
         }
       ]
     },
@@ -273175,6 +273812,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "安全应急与环保装备",
           "unit_groups": [
             {
               "name": "极端复杂工业环境劳动防护装备中试平台",
@@ -273202,6 +273840,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "安全应急与环保装备",
           "unit_groups": [
             {
               "name": "能源电力安全应急与防护装备中试平台",
@@ -273226,6 +273865,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "安全应急与环保装备",
           "unit_groups": [],
           "evidence": [
             {
@@ -273279,6 +273919,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "工业控制设备和工业控制系统",
           "unit_groups": [
             {
               "name": "工控机中试平台",
@@ -273298,6 +273939,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "工业控制设备和工业控制系统",
           "unit_groups": [],
           "evidence": [
             {
@@ -273344,6 +273986,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "新一代移动信息网络技术产业中试平台",
           "unit_groups": [
             {
               "name": "新一代移动信息网络技术产业中试平台",
@@ -273391,6 +274034,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "旋翼飞行器中试平台",
           "unit_groups": [
             {
               "name": "旋翼飞行器中试平台",
@@ -273448,6 +274092,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "智能网联新能源汽车",
           "unit_groups": [
             {
               "name": "智能网联汽车仿真中试平台",
@@ -273483,6 +274128,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "智能网联新能源汽车",
           "unit_groups": [
             {
               "name": "锂离子动力及储能新体系电池测试及中试平台",
@@ -273519,6 +274165,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "智能网联新能源汽车",
           "unit_groups": [],
           "evidence": [
             {
@@ -273572,6 +274219,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "服务器",
           "unit_groups": [
             {
               "name": "国产服务器中试平台",
@@ -273592,6 +274240,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "服务器",
           "unit_groups": [],
           "evidence": [
             {
@@ -273638,7 +274287,11 @@
         "西北工业大学宁波研究院",
         "中国软件评测中心（工业和信息化部软件与集成电路促进中心）",
         "国网智能科技股份有限公司",
-        "威凯检测技术有限公司"
+        "威凯检测技术有限公司",
+        "库卡机器人（广东）有限公司",
+        "合肥市智能机器人研究院",
+        "工业和信息化部电子第五研究所",
+        "中煤科工机器人科技有限公司"
       ],
       "history": [
         {
@@ -273646,6 +274299,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "机器人",
           "unit_groups": [
             {
               "name": "工业具身机器人中试平台",
@@ -273673,6 +274327,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "机器人",
           "unit_groups": [
             {
               "name": "智能机器人典型场景和工艺测试验证中试平台",
@@ -273701,6 +274356,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "机器人",
           "unit_groups": [],
           "evidence": [
             {
@@ -273708,6 +274364,39 @@
               "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=2",
               "published": "2025-11",
               "locator": "PDF第2页；原序号9"
+            }
+          ]
+        },
+        {
+          "year": "2025",
+          "batch": "首批初步名单公示",
+          "stage": "公示",
+          "carrier_type": "重点培育中试平台",
+          "source_heading": "机器人（4家）",
+          "unit_groups": [
+            {
+              "name": "美的库卡高端工业机器人制造中试平台",
+              "units": "库卡机器人（广东）有限公司"
+            },
+            {
+              "name": "合肥智能机器人中试平台",
+              "units": "合肥市智能机器人研究院"
+            },
+            {
+              "name": "机器人质量提升技术中试平台",
+              "units": "工业和信息化部电子第五研究所"
+            },
+            {
+              "name": "河套具身智能矿山机器人中试平台",
+              "units": "中煤科工机器人科技有限公司"
+            }
+          ],
+          "evidence": [
+            {
+              "title": "首批重点培育中试平台初步名单（242条公示版）",
+              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+              "published": "2025-05",
+              "locator": "原序号165、166、167、168"
             }
           ]
         }
@@ -273729,6 +274418,12 @@
           "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=2",
           "published": "2025-11",
           "locator": "PDF第2页；原序号9"
+        },
+        {
+          "title": "首批重点培育中试平台初步名单（242条公示版）",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+          "published": "2025-05",
+          "locator": "原序号165、166、167、168"
         }
       ]
     },
@@ -273751,7 +274446,12 @@
         "福大紫金氢能科技股份有限公司",
         "北京市产品质量监督检验研究院",
         "北京航天试验技术研究所",
-        "中国汽车工程研究院股份有限公司"
+        "中国汽车工程研究院股份有限公司",
+        "东方电气集团东方锅炉股份有限公司",
+        "阳光氢能科技有限公司",
+        "国家地方共建新型储能创新中心",
+        "合肥通用机械研究院有限公司",
+        "国创氢能科技有限公司"
       ],
       "history": [
         {
@@ -273759,6 +274459,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "清洁低碳氢",
           "unit_groups": [
             {
               "name": "清洁低碳氢关键装备中试平台",
@@ -273786,6 +274487,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "清洁低碳氢",
           "unit_groups": [
             {
               "name": "氢能与燃料电池汽车全链式验证中试平台",
@@ -273814,6 +274516,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "清洁低碳氢",
           "unit_groups": [],
           "evidence": [
             {
@@ -273821,6 +274524,43 @@
               "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=9",
               "published": "2025-11",
               "locator": "PDF第9页；原序号37"
+            }
+          ]
+        },
+        {
+          "year": "2025",
+          "batch": "首批初步名单公示",
+          "stage": "公示",
+          "carrier_type": "重点培育中试平台",
+          "source_heading": "清洁低碳氢（5家）",
+          "unit_groups": [
+            {
+              "name": "东方电气氢产业科技中试平台",
+              "units": "东方电气集团东方锅炉股份有限公司"
+            },
+            {
+              "name": "阳光氢能MW级水电解制氢中试平台",
+              "units": "阳光氢能科技有限公司"
+            },
+            {
+              "name": "新型储能综合性中试平台",
+              "units": "国家地方共建新型储能创新中心"
+            },
+            {
+              "name": "氢能储运装备中试平台",
+              "units": "合肥通用机械研究院有限公司"
+            },
+            {
+              "name": "氢燃料电池电堆及关键零部件中试平台",
+              "units": "国创氢能科技有限公司"
+            }
+          ],
+          "evidence": [
+            {
+              "title": "首批重点培育中试平台初步名单（242条公示版）",
+              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+              "published": "2025-05",
+              "locator": "原序号226、227、228、229、230"
             }
           ]
         }
@@ -273842,6 +274582,12 @@
           "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=9",
           "published": "2025-11",
           "locator": "PDF第9页；原序号37"
+        },
+        {
+          "title": "首批重点培育中试平台初步名单（242条公示版）",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+          "published": "2025-05",
+          "locator": "原序号226、227、228、229、230"
         }
       ]
     },
@@ -273875,6 +274621,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "电力装备",
           "unit_groups": [
             {
               "name": "大兆瓦风电叶片中试平台",
@@ -273910,6 +274657,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "电力装备",
           "unit_groups": [
             {
               "name": "新型电力系统用变电设备及关键组部件中试平台",
@@ -273942,6 +274690,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "电力装备",
           "unit_groups": [],
           "evidence": [
             {
@@ -274001,6 +274750,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "能源电子",
           "unit_groups": [
             {
               "name": "新能源充电桩宽幅压大功率充电模块中试平台",
@@ -274020,6 +274770,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "能源电子",
           "unit_groups": [
             {
               "name": "锂离子电池关键材料中试平台",
@@ -274056,6 +274807,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "能源电子",
           "unit_groups": [],
           "evidence": [
             {
@@ -274104,7 +274856,10 @@
       "units": [
         "重庆通用工业（集团）有限责任公司",
         "中国石油宝鸡石油机械有限责任公司",
-        "青岛海检集团有限公司"
+        "青岛海检集团有限公司",
+        "沪东中华造船（集团）有限公司",
+        "深海技术科学太湖实验室",
+        "中船动力（集团）有限公司"
       ],
       "history": [
         {
@@ -274112,6 +274867,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "船舶与海洋工程装备",
           "unit_groups": [
             {
               "name": "高端智能透平机械装备中试平台",
@@ -274135,6 +274891,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "船舶与海洋工程装备",
           "unit_groups": [
             {
               "name": "海洋油气工程水下设备中试平台",
@@ -274155,6 +274912,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "船舶与海洋工程装备",
           "unit_groups": [],
           "evidence": [
             {
@@ -274162,6 +274920,35 @@
               "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=4",
               "published": "2025-11",
               "locator": "PDF第4页；原序号14"
+            }
+          ]
+        },
+        {
+          "year": "2025",
+          "batch": "首批初步名单公示",
+          "stage": "公示",
+          "carrier_type": "重点培育中试平台",
+          "source_heading": "船舶与海洋工程装备（3家）",
+          "unit_groups": [
+            {
+              "name": "陆上LNG低温工程中试平台",
+              "units": "沪东中华造船（集团）有限公司"
+            },
+            {
+              "name": "船舶与海洋工程装备实海验证中试平台",
+              "units": "深海技术科学太湖实验室"
+            },
+            {
+              "name": "船用低碳双燃料机中试平台",
+              "units": "中船动力（集团）有限公司"
+            }
+          ],
+          "evidence": [
+            {
+              "title": "首批重点培育中试平台初步名单（242条公示版）",
+              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+              "published": "2025-05",
+              "locator": "原序号142、143、144"
             }
           ]
         }
@@ -274183,6 +274970,12 @@
           "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=4",
           "published": "2025-11",
           "locator": "PDF第4页；原序号14"
+        },
+        {
+          "title": "首批重点培育中试平台初步名单（242条公示版）",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+          "published": "2025-05",
+          "locator": "原序号142、143、144"
         }
       ]
     },
@@ -274213,6 +275006,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "轨道交通装备",
           "unit_groups": [
             {
               "name": "轨道交通运控装备数智化中试平台",
@@ -274236,6 +275030,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "轨道交通装备",
           "unit_groups": [
             {
               "name": "轨道交通装备中试平台",
@@ -274268,6 +275063,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "轨道交通装备",
           "unit_groups": [],
           "evidence": [
             {
@@ -274314,7 +275110,10 @@
       ],
       "units": [
         "中国电信股份有限公司",
-        "深圳市泰衡诺科技有限公司"
+        "深圳市泰衡诺科技有限公司",
+        "中国信息通信研究院",
+        "四川研跃科技有限责任公司",
+        "成都泰格微电子研究所有限责任公司"
       ],
       "history": [
         {
@@ -274322,6 +275121,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "通信设备",
           "unit_groups": [
             {
               "name": "云网融合新型基础设施中试平台",
@@ -274345,6 +275145,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "通信设备",
           "unit_groups": [],
           "evidence": [
             {
@@ -274352,6 +275153,35 @@
               "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=6",
               "published": "2025-11",
               "locator": "PDF第6页；原序号27"
+            }
+          ]
+        },
+        {
+          "year": "2025",
+          "batch": "首批初步名单公示",
+          "stage": "公示",
+          "carrier_type": "重点培育中试平台",
+          "source_heading": "通信设备（3家）",
+          "unit_groups": [
+            {
+              "name": "信息通信产品中试平台",
+              "units": "中国信息通信研究院"
+            },
+            {
+              "name": "川渝新一代电子信息技术产业中试平台",
+              "units": "四川研跃科技有限责任公司"
+            },
+            {
+              "name": "成都泰格数字微波中试平台",
+              "units": "成都泰格微电子研究所有限责任公司"
+            }
+          ],
+          "evidence": [
+            {
+              "title": "首批重点培育中试平台初步名单（242条公示版）",
+              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+              "published": "2025-05",
+              "locator": "原序号213、214、215"
             }
           ]
         }
@@ -274367,6 +275197,12 @@
           "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=6",
           "published": "2025-11",
           "locator": "PDF第6页；原序号27"
+        },
+        {
+          "title": "首批重点培育中试平台初步名单（242条公示版）",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+          "published": "2025-05",
+          "locator": "原序号213、214、215"
         }
       ]
     },
@@ -274397,7 +275233,16 @@
         "浙江驰拓科技有限公司",
         "湖北光谷实验室",
         "广东佛智芯微电子有限公司",
-        "深圳平湖实验室"
+        "深圳平湖实验室",
+        "北方集成电路技术创新中心（北京）有限公司",
+        "湖北九峰山实验室",
+        "北京芯力技术创新中心有限公司",
+        "华进半导体封装先导技术研发中心有限公司",
+        "上海芯物科技有限公司（国家智能传感器创新中心）",
+        "联合微电子中心有限责任公司",
+        "深圳市汇芯通信技术有限公司",
+        "北京中发芯测科技有限公司",
+        "西安微电子技术研究所"
       ],
       "history": [
         {
@@ -274405,6 +275250,7 @@
           "batch": "第三批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "集成电路",
           "unit_groups": [
             {
               "name": "超越摩尔异质异构集成中试平台",
@@ -274452,6 +275298,7 @@
           "batch": "第二批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "集成电路",
           "unit_groups": [
             {
               "name": "微纳光电子芯片中试平台",
@@ -274492,6 +275339,7 @@
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "集成电路",
           "unit_groups": [],
           "evidence": [
             {
@@ -274499,6 +275347,63 @@
               "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=5",
               "published": "2025-11",
               "locator": "PDF第5页；原序号22"
+            }
+          ]
+        },
+        {
+          "year": "2025",
+          "batch": "首批初步名单公示",
+          "stage": "公示",
+          "carrier_type": "重点培育中试平台",
+          "source_heading": "集成电路（10家）",
+          "unit_groups": [
+            {
+              "name": "集成电路成套工艺技术应用中试平台",
+              "units": "北方集成电路技术创新中心（北京）有限公司"
+            },
+            {
+              "name": "集成电路设计制造一体化中试平台",
+              "units": "浙江创芯集成电路有限公司"
+            },
+            {
+              "name": "化合物半导体中试平台",
+              "units": "湖北九峰山实验室"
+            },
+            {
+              "name": "北京芯粒技术中试平台",
+              "units": "北京芯力技术创新中心有限公司"
+            },
+            {
+              "name": "江苏集成电路先进封装测试与系统集成中试平台",
+              "units": "华进半导体封装先导技术研发中心有限公司"
+            },
+            {
+              "name": "12寸智能传感器特色工艺中试平台",
+              "units": "上海芯物科技有限公司（国家智能传感器创新中心）"
+            },
+            {
+              "name": "8英寸光电融合特色工艺及设备物料验证中试平台",
+              "units": "联合微电子中心有限责任公司"
+            },
+            {
+              "name": "硅基氮化镓射频和毫米波工艺量产技术中试平台",
+              "units": "深圳市汇芯通信技术有限公司"
+            },
+            {
+              "name": "北京中发芯测高性能芯片中试平台",
+              "units": "北京中发芯测科技有限公司"
+            },
+            {
+              "name": "12英寸晶圆级TSV微系统中试平台",
+              "units": "西安微电子技术研究所"
+            }
+          ],
+          "evidence": [
+            {
+              "title": "首批重点培育中试平台初步名单（242条公示版）",
+              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+              "published": "2025-05",
+              "locator": "原序号203、204、205、206、207、208、209、210、211、212"
             }
           ]
         }
@@ -274520,6 +275425,12 @@
           "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=5",
           "published": "2025-11",
           "locator": "PDF第5页；原序号22"
+        },
+        {
+          "title": "首批重点培育中试平台初步名单（242条公示版）",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
+          "published": "2025-05",
+          "locator": "原序号203、204、205、206、207、208、209、210、211、212"
         }
       ]
     },
@@ -274569,6 +275480,7 @@
           "batch": "第二批建设主体名单",
           "stage": "名单",
           "carrier_type": "制造业数字化转型促进中心",
+          "source_heading": "汽车行业",
           "unit_groups": [
             {
               "name": "",
@@ -274613,6 +275525,7 @@
           "batch": "第一批建设主体名单",
           "stage": "名单",
           "carrier_type": "制造业数字化转型促进中心",
+          "source_heading": "汽车行业",
           "unit_groups": [
             {
               "name": "",
@@ -274739,6 +275652,7 @@
           "batch": "第二批建设主体名单",
           "stage": "名单",
           "carrier_type": "制造业数字化转型促进中心",
+          "source_heading": "电力装备行业",
           "unit_groups": [
             {
               "name": "",
@@ -274771,6 +275685,7 @@
           "batch": "第一批建设主体名单",
           "stage": "名单",
           "carrier_type": "制造业数字化转型促进中心",
+          "source_heading": "电力装备行业",
           "unit_groups": [
             {
               "name": "",
@@ -274849,6 +275764,7 @@
           "batch": "第二批建设主体名单",
           "stage": "名单",
           "carrier_type": "制造业数字化转型促进中心",
+          "source_heading": "电子信息制造行业",
           "unit_groups": [
             {
               "name": "",
@@ -274924,6 +275840,7 @@
           "batch": "第二批建设主体名单",
           "stage": "名单",
           "carrier_type": "制造业数字化转型促进中心",
+          "source_heading": "船舶行业",
           "unit_groups": [
             {
               "name": "",
@@ -274948,6 +275865,7 @@
           "batch": "第一批建设主体名单",
           "stage": "名单",
           "carrier_type": "制造业数字化转型促进中心",
+          "source_heading": "船舶行业",
           "unit_groups": [
             {
               "name": "",
@@ -274984,139 +275902,6 @@
       ]
     },
     {
-      "id": "carrier-cb787200f22f2e",
-      "department": "工业和信息化部",
-      "year": "2025",
-      "years": [
-        "2025"
-      ],
-      "carrier_type": "制造业中试平台",
-      "title": "人工智能（2家）",
-      "domains": [
-        "计算机与自动控制"
-      ],
-      "units": [
-        "国家高速列车青岛技术创新中心",
-        "合肥智能语音创新发展有限公司（国家智能语音创新中心）"
-      ],
-      "history": [
-        {
-          "year": "2025",
-          "batch": "首批初步名单公示",
-          "stage": "公示",
-          "carrier_type": "重点培育中试平台",
-          "unit_groups": [
-            {
-              "name": "轨道交通行大模型训练推理中试平台",
-              "units": "国家高速列车青岛技术创新中心"
-            },
-            {
-              "name": "AI大模型及应用中试平台",
-              "units": "合肥智能语音创新发展有限公司（国家智能语音创新中心）"
-            }
-          ],
-          "evidence": [
-            {
-              "title": "首批重点培育中试平台初步名单（242条公示版）",
-              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-              "published": "2025-05",
-              "locator": "原序号231、232"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "首批重点培育中试平台初步名单（242条公示版）",
-          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-          "published": "2025-05",
-          "locator": "原序号231、232"
-        }
-      ]
-    },
-    {
-      "id": "carrier-cad0c3a850ba71",
-      "department": "工业和信息化部",
-      "year": "2025",
-      "years": [
-        "2025"
-      ],
-      "carrier_type": "制造业中试平台",
-      "title": "仪器仪表（8家）",
-      "domains": [
-        "电子与科学仪器"
-      ],
-      "units": [
-        "安徽北方华鑫智感科技有限公司",
-        "吉林省工业技术研究院集团有限公司",
-        "重庆材料研究院有限公司",
-        "中国科学院长春光学精密机械与物理研究所",
-        "上海工业自动化仪表研究院有限公司",
-        "北京京仪集团有限责任公司",
-        "北京京仪仪器仪表研究总院有限公司",
-        "广东省科学院佛山产业技术研究院",
-        "机械工业仪器仪表综合技术经济研究所"
-      ],
-      "history": [
-        {
-          "year": "2025",
-          "batch": "首批初步名单公示",
-          "stage": "公示",
-          "carrier_type": "重点培育中试平台",
-          "unit_groups": [
-            {
-              "name": "中国传感谷智能传感器中试平台",
-              "units": "安徽北方华鑫智感科技有限公司"
-            },
-            {
-              "name": "汽车传感器中试平台",
-              "units": "吉林省工业技术研究院集团有限公司"
-            },
-            {
-              "name": "仪表功能材料及特种传感器中试平台",
-              "units": "重庆材料研究院有限公司"
-            },
-            {
-              "name": "高精度光栅尺制造与应用中试平台",
-              "units": "中国科学院长春光学精密机械与物理研究所"
-            },
-            {
-              "name": "核电站仪表中试平台",
-              "units": "上海工业自动化仪表研究院有限公司"
-            },
-            {
-              "name": "北京京仪高端仪器仪表中试平台",
-              "units": "北京京仪集团有限责任公司，北京京仪仪器仪表研究总院有限公司"
-            },
-            {
-              "name": "广东精密仪器先进制造技术中试平台",
-              "units": "广东省科学院佛山产业技术研究院"
-            },
-            {
-              "name": "机械工业仪综所工业MEMS传感器中试平台",
-              "units": "机械工业仪器仪表综合技术经济研究所"
-            }
-          ],
-          "evidence": [
-            {
-              "title": "首批重点培育中试平台初步名单（242条公示版）",
-              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-              "published": "2025-05",
-              "locator": "原序号194、195、196、197、198、199、200、201"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "首批重点培育中试平台初步名单（242条公示版）",
-          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-          "published": "2025-05",
-          "locator": "原序号194、195、196、197、198、199、200、201"
-        }
-      ]
-    },
-    {
       "id": "carrier-af33f032db9d5c",
       "department": "工业和信息化部",
       "year": "2025",
@@ -275128,13 +275913,16 @@
       "domains": [
         "计算机与自动控制"
       ],
-      "units": [],
+      "units": [
+        "青岛虚拟现实研究院有限公司"
+      ],
       "history": [
         {
           "year": "2025",
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "元宇宙",
           "unit_groups": [],
           "evidence": [
             {
@@ -275144,38 +275932,13 @@
               "locator": "PDF第8页；原序号32"
             }
           ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "制造业中试平台重点方向建设要点（2025版）商务部法规库附件",
-          "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=8",
-          "published": "2025-11",
-          "locator": "PDF第8页；原序号32"
-        }
-      ]
-    },
-    {
-      "id": "carrier-c503ef5e14dbac",
-      "department": "工业和信息化部",
-      "year": "2025",
-      "years": [
-        "2025"
-      ],
-      "carrier_type": "制造业中试平台",
-      "title": "元宇宙（1家）",
-      "domains": [
-        "计算机与自动控制"
-      ],
-      "units": [
-        "青岛虚拟现实研究院有限公司"
-      ],
-      "history": [
+        },
         {
           "year": "2025",
           "batch": "首批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "元宇宙（1家）",
           "unit_groups": [
             {
               "name": "青岛元宇宙中试平台",
@@ -275193,6 +275956,12 @@
         }
       ],
       "evidence": [
+        {
+          "title": "制造业中试平台重点方向建设要点（2025版）商务部法规库附件",
+          "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=8",
+          "published": "2025-11",
+          "locator": "PDF第8页；原序号32"
+        },
         {
           "title": "首批重点培育中试平台初步名单（242条公示版）",
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
@@ -275222,6 +275991,7 @@
           "batch": "首批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "光子集成产业中试平台",
           "unit_groups": [
             {
               "name": "光子集成产业中试平台",
@@ -275248,53 +276018,6 @@
       ]
     },
     {
-      "id": "carrier-6ae4c44c43045c",
-      "department": "工业和信息化部",
-      "year": "2025",
-      "years": [
-        "2025"
-      ],
-      "carrier_type": "制造业中试平台",
-      "title": "北斗导航（1家）",
-      "domains": [
-        "电子信息",
-        "网络与通信"
-      ],
-      "units": [
-        "工业和信息化部电子第五研究所"
-      ],
-      "history": [
-        {
-          "year": "2025",
-          "batch": "首批初步名单公示",
-          "stage": "公示",
-          "carrier_type": "重点培育中试平台",
-          "unit_groups": [
-            {
-              "name": "北斗时空融合产品中试平台",
-              "units": "工业和信息化部电子第五研究所"
-            }
-          ],
-          "evidence": [
-            {
-              "title": "首批重点培育中试平台初步名单（242条公示版）",
-              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-              "published": "2025-05",
-              "locator": "附件原序号223"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "首批重点培育中试平台初步名单（242条公示版）",
-          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-          "published": "2025-05",
-          "locator": "附件原序号223"
-        }
-      ]
-    },
-    {
       "id": "carrier-d5be85ddd90460",
       "department": "工业和信息化部",
       "year": "2025",
@@ -275316,6 +276039,7 @@
           "batch": "首批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "国家信息技术和装备制造业中试平台",
           "unit_groups": [
             {
               "name": "国家信息技术和装备制造业中试平台",
@@ -275342,52 +276066,6 @@
       ]
     },
     {
-      "id": "carrier-7573a60fef388f",
-      "department": "工业和信息化部",
-      "year": "2025",
-      "years": [
-        "2025"
-      ],
-      "carrier_type": "制造业中试平台",
-      "title": "基础软件和工业软件（1家）",
-      "domains": [
-        "计算机与自动控制"
-      ],
-      "units": [
-        "工业和信息化部电子第五研究所"
-      ],
-      "history": [
-        {
-          "year": "2025",
-          "batch": "首批初步名单公示",
-          "stage": "公示",
-          "carrier_type": "重点培育中试平台",
-          "unit_groups": [
-            {
-              "name": "工业软件工程化及质量安全中试平台",
-              "units": "工业和信息化部电子第五研究所"
-            }
-          ],
-          "evidence": [
-            {
-              "title": "首批重点培育中试平台初步名单（242条公示版）",
-              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-              "published": "2025-05",
-              "locator": "附件原序号202"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "首批重点培育中试平台初步名单（242条公示版）",
-          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-          "published": "2025-05",
-          "locator": "附件原序号202"
-        }
-      ]
-    },
-    {
       "id": "carrier-3685769053ff6c",
       "department": "工业和信息化部",
       "year": "2025",
@@ -275409,6 +276087,7 @@
           "batch": "首批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "数字化设计与制造中试平台",
           "unit_groups": [
             {
               "name": "数字化设计与制造中试平台",
@@ -275446,13 +276125,16 @@
       "domains": [
         "网络与通信"
       ],
-      "units": [],
+      "units": [
+        "中国工业互联网研究院"
+      ],
       "history": [
         {
           "year": "2025",
           "batch": "重点方向建设要点（2025版）",
           "stage": "建设指南",
           "carrier_type": "制造业中试平台",
+          "source_heading": "新型工业网络",
           "unit_groups": [],
           "evidence": [
             {
@@ -275462,38 +276144,13 @@
               "locator": "PDF第7页；原序号30"
             }
           ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "制造业中试平台重点方向建设要点（2025版）商务部法规库附件",
-          "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=7",
-          "published": "2025-11",
-          "locator": "PDF第7页；原序号30"
-        }
-      ]
-    },
-    {
-      "id": "carrier-493b1d51797b8e",
-      "department": "工业和信息化部",
-      "year": "2025",
-      "years": [
-        "2025"
-      ],
-      "carrier_type": "制造业中试平台",
-      "title": "新型工业网络（1家）",
-      "domains": [
-        "网络与通信"
-      ],
-      "units": [
-        "中国工业互联网研究院"
-      ],
-      "history": [
+        },
         {
           "year": "2025",
           "batch": "首批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "新型工业网络（1家）",
           "unit_groups": [
             {
               "name": "中国工业互联网研究院新型工业网络中试平台",
@@ -275512,6 +276169,12 @@
       ],
       "evidence": [
         {
+          "title": "制造业中试平台重点方向建设要点（2025版）商务部法规库附件",
+          "url": "https://picpolicy.mofcom.gov.cn/file/20251112/92141762934431730.pdf#page=7",
+          "published": "2025-11",
+          "locator": "PDF第7页；原序号30"
+        },
+        {
           "title": "首批重点培育中试平台初步名单（242条公示版）",
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
           "published": "2025-05",
@@ -275527,7 +276190,7 @@
         "2025"
       ],
       "carrier_type": "制造业中试平台",
-      "title": "新能源智能网联汽车（7家）",
+      "title": "新能源智能网联汽车",
       "domains": [
         "机械与制造",
         "交通运输"
@@ -275548,6 +276211,7 @@
           "batch": "首批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "新能源智能网联汽车（7家）",
           "unit_groups": [
             {
               "name": "智能汽车电子电器架构中试平台",
@@ -275619,6 +276283,7 @@
           "batch": "首批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "无人机系统试验测试中试平台",
           "unit_groups": [
             {
               "name": "无人机系统试验测试中试平台",
@@ -275652,7 +276317,7 @@
         "2025"
       ],
       "carrier_type": "制造业中试平台",
-      "title": "智能终端（3家）",
+      "title": "智能终端",
       "domains": [
         "电子信息"
       ],
@@ -275667,6 +276332,7 @@
           "batch": "首批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "智能终端（3家）",
           "unit_groups": [
             {
               "name": "广电运通智能终端中试平台",
@@ -275701,68 +276367,6 @@
       ]
     },
     {
-      "id": "carrier-dbd78094c95411",
-      "department": "工业和信息化部",
-      "year": "2025",
-      "years": [
-        "2025"
-      ],
-      "carrier_type": "制造业中试平台",
-      "title": "机器人（4家）",
-      "domains": [
-        "机械与制造",
-        "计算机与自动控制"
-      ],
-      "units": [
-        "库卡机器人（广东）有限公司",
-        "合肥市智能机器人研究院",
-        "工业和信息化部电子第五研究所",
-        "中煤科工机器人科技有限公司"
-      ],
-      "history": [
-        {
-          "year": "2025",
-          "batch": "首批初步名单公示",
-          "stage": "公示",
-          "carrier_type": "重点培育中试平台",
-          "unit_groups": [
-            {
-              "name": "美的库卡高端工业机器人制造中试平台",
-              "units": "库卡机器人（广东）有限公司"
-            },
-            {
-              "name": "合肥智能机器人中试平台",
-              "units": "合肥市智能机器人研究院"
-            },
-            {
-              "name": "机器人质量提升技术中试平台",
-              "units": "工业和信息化部电子第五研究所"
-            },
-            {
-              "name": "河套具身智能矿山机器人中试平台",
-              "units": "中煤科工机器人科技有限公司"
-            }
-          ],
-          "evidence": [
-            {
-              "title": "首批重点培育中试平台初步名单（242条公示版）",
-              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-              "published": "2025-05",
-              "locator": "原序号165、166、167、168"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "首批重点培育中试平台初步名单（242条公示版）",
-          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-          "published": "2025-05",
-          "locator": "原序号165、166、167、168"
-        }
-      ]
-    },
-    {
       "id": "carrier-60360215dc878b",
       "department": "工业和信息化部",
       "year": "2025",
@@ -275783,6 +276387,7 @@
           "batch": "首批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "柔性集成器件制造中试平台",
           "unit_groups": [
             {
               "name": "柔性集成器件制造中试平台",
@@ -275816,7 +276421,7 @@
         "2025"
       ],
       "carrier_type": "制造业中试平台",
-      "title": "汽车（4家）",
+      "title": "汽车",
       "domains": [
         "机械与制造",
         "交通运输"
@@ -275833,6 +276438,7 @@
           "batch": "首批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "汽车（4家）",
           "unit_groups": [
             {
               "name": "汽车压铸件成果转化及产品测试验证中试平台",
@@ -275871,72 +276477,6 @@
       ]
     },
     {
-      "id": "carrier-a7228625834d9b",
-      "department": "工业和信息化部",
-      "year": "2025",
-      "years": [
-        "2025"
-      ],
-      "carrier_type": "制造业中试平台",
-      "title": "清洁低碳氢（5家）",
-      "domains": [
-        "能源"
-      ],
-      "units": [
-        "东方电气集团东方锅炉股份有限公司",
-        "阳光氢能科技有限公司",
-        "国家地方共建新型储能创新中心",
-        "合肥通用机械研究院有限公司",
-        "国创氢能科技有限公司"
-      ],
-      "history": [
-        {
-          "year": "2025",
-          "batch": "首批初步名单公示",
-          "stage": "公示",
-          "carrier_type": "重点培育中试平台",
-          "unit_groups": [
-            {
-              "name": "东方电气氢产业科技中试平台",
-              "units": "东方电气集团东方锅炉股份有限公司"
-            },
-            {
-              "name": "阳光氢能MW级水电解制氢中试平台",
-              "units": "阳光氢能科技有限公司"
-            },
-            {
-              "name": "新型储能综合性中试平台",
-              "units": "国家地方共建新型储能创新中心"
-            },
-            {
-              "name": "氢能储运装备中试平台",
-              "units": "合肥通用机械研究院有限公司"
-            },
-            {
-              "name": "氢燃料电池电堆及关键零部件中试平台",
-              "units": "国创氢能科技有限公司"
-            }
-          ],
-          "evidence": [
-            {
-              "title": "首批重点培育中试平台初步名单（242条公示版）",
-              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-              "published": "2025-05",
-              "locator": "原序号226、227、228、229、230"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "首批重点培育中试平台初步名单（242条公示版）",
-          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-          "published": "2025-05",
-          "locator": "原序号226、227、228、229、230"
-        }
-      ]
-    },
-    {
       "id": "carrier-54c2bbf6b2b855",
       "department": "工业和信息化部",
       "year": "2025",
@@ -275944,7 +276484,7 @@
         "2025"
       ],
       "carrier_type": "制造业中试平台",
-      "title": "电力设备（7家）",
+      "title": "电力设备",
       "domains": [
         "能源与动力"
       ],
@@ -275963,6 +276503,7 @@
           "batch": "首批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "电力设备（7家）",
           "unit_groups": [
             {
               "name": "兆瓦级化学链燃烧中试平台",
@@ -276013,63 +276554,6 @@
       ]
     },
     {
-      "id": "carrier-e396b1a0a19747",
-      "department": "工业和信息化部",
-      "year": "2025",
-      "years": [
-        "2025"
-      ],
-      "carrier_type": "制造业中试平台",
-      "title": "船舶与海洋工程装备（3家）",
-      "domains": [
-        "机械与制造",
-        "交通运输"
-      ],
-      "units": [
-        "沪东中华造船（集团）有限公司",
-        "深海技术科学太湖实验室",
-        "中船动力（集团）有限公司"
-      ],
-      "history": [
-        {
-          "year": "2025",
-          "batch": "首批初步名单公示",
-          "stage": "公示",
-          "carrier_type": "重点培育中试平台",
-          "unit_groups": [
-            {
-              "name": "陆上LNG低温工程中试平台",
-              "units": "沪东中华造船（集团）有限公司"
-            },
-            {
-              "name": "船舶与海洋工程装备实海验证中试平台",
-              "units": "深海技术科学太湖实验室"
-            },
-            {
-              "name": "船用低碳双燃料机中试平台",
-              "units": "中船动力（集团）有限公司"
-            }
-          ],
-          "evidence": [
-            {
-              "title": "首批重点培育中试平台初步名单（242条公示版）",
-              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-              "published": "2025-05",
-              "locator": "原序号142、143、144"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "首批重点培育中试平台初步名单（242条公示版）",
-          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-          "published": "2025-05",
-          "locator": "原序号142、143、144"
-        }
-      ]
-    },
-    {
       "id": "carrier-a5f9a9ca7a73c6",
       "department": "工业和信息化部",
       "year": "2025",
@@ -276077,7 +276561,7 @@
         "2025"
       ],
       "carrier_type": "制造业中试平台",
-      "title": "轨道交通（3家）",
+      "title": "轨道交通",
       "domains": [
         "交通运输"
       ],
@@ -276092,6 +276576,7 @@
           "batch": "首批初步名单公示",
           "stage": "公示",
           "carrier_type": "重点培育中试平台",
+          "source_heading": "轨道交通（3家）",
           "unit_groups": [
             {
               "name": "轨道交通车辆检验检测中试平台",
@@ -276122,153 +276607,6 @@
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
           "published": "2025-05",
           "locator": "原序号158、159、160"
-        }
-      ]
-    },
-    {
-      "id": "carrier-84972e0f169754",
-      "department": "工业和信息化部",
-      "year": "2025",
-      "years": [
-        "2025"
-      ],
-      "carrier_type": "制造业中试平台",
-      "title": "通信设备（3家）",
-      "domains": [
-        "网络与通信"
-      ],
-      "units": [
-        "中国信息通信研究院",
-        "四川研跃科技有限责任公司",
-        "成都泰格微电子研究所有限责任公司"
-      ],
-      "history": [
-        {
-          "year": "2025",
-          "batch": "首批初步名单公示",
-          "stage": "公示",
-          "carrier_type": "重点培育中试平台",
-          "unit_groups": [
-            {
-              "name": "信息通信产品中试平台",
-              "units": "中国信息通信研究院"
-            },
-            {
-              "name": "川渝新一代电子信息技术产业中试平台",
-              "units": "四川研跃科技有限责任公司"
-            },
-            {
-              "name": "成都泰格数字微波中试平台",
-              "units": "成都泰格微电子研究所有限责任公司"
-            }
-          ],
-          "evidence": [
-            {
-              "title": "首批重点培育中试平台初步名单（242条公示版）",
-              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-              "published": "2025-05",
-              "locator": "原序号213、214、215"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "首批重点培育中试平台初步名单（242条公示版）",
-          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-          "published": "2025-05",
-          "locator": "原序号213、214、215"
-        }
-      ]
-    },
-    {
-      "id": "carrier-d607e53c6ada48",
-      "department": "工业和信息化部",
-      "year": "2025",
-      "years": [
-        "2025"
-      ],
-      "carrier_type": "制造业中试平台",
-      "title": "集成电路（10家）",
-      "domains": [
-        "电子信息"
-      ],
-      "units": [
-        "北方集成电路技术创新中心（北京）有限公司",
-        "浙江创芯集成电路有限公司",
-        "湖北九峰山实验室",
-        "北京芯力技术创新中心有限公司",
-        "华进半导体封装先导技术研发中心有限公司",
-        "上海芯物科技有限公司（国家智能传感器创新中心）",
-        "联合微电子中心有限责任公司",
-        "深圳市汇芯通信技术有限公司",
-        "北京中发芯测科技有限公司",
-        "西安微电子技术研究所"
-      ],
-      "history": [
-        {
-          "year": "2025",
-          "batch": "首批初步名单公示",
-          "stage": "公示",
-          "carrier_type": "重点培育中试平台",
-          "unit_groups": [
-            {
-              "name": "集成电路成套工艺技术应用中试平台",
-              "units": "北方集成电路技术创新中心（北京）有限公司"
-            },
-            {
-              "name": "集成电路设计制造一体化中试平台",
-              "units": "浙江创芯集成电路有限公司"
-            },
-            {
-              "name": "化合物半导体中试平台",
-              "units": "湖北九峰山实验室"
-            },
-            {
-              "name": "北京芯粒技术中试平台",
-              "units": "北京芯力技术创新中心有限公司"
-            },
-            {
-              "name": "江苏集成电路先进封装测试与系统集成中试平台",
-              "units": "华进半导体封装先导技术研发中心有限公司"
-            },
-            {
-              "name": "12寸智能传感器特色工艺中试平台",
-              "units": "上海芯物科技有限公司（国家智能传感器创新中心）"
-            },
-            {
-              "name": "8英寸光电融合特色工艺及设备物料验证中试平台",
-              "units": "联合微电子中心有限责任公司"
-            },
-            {
-              "name": "硅基氮化镓射频和毫米波工艺量产技术中试平台",
-              "units": "深圳市汇芯通信技术有限公司"
-            },
-            {
-              "name": "北京中发芯测高性能芯片中试平台",
-              "units": "北京中发芯测科技有限公司"
-            },
-            {
-              "name": "12英寸晶圆级TSV微系统中试平台",
-              "units": "西安微电子技术研究所"
-            }
-          ],
-          "evidence": [
-            {
-              "title": "首批重点培育中试平台初步名单（242条公示版）",
-              "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-              "published": "2025-05",
-              "locator": "原序号203、204、205、206、207、208、209、210、211、212"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "title": "首批重点培育中试平台初步名单（242条公示版）",
-          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20255/5a46288db7d1479abb6a439e1c1980bd.pdf",
-          "published": "2025-05",
-          "locator": "原序号203、204、205、206、207、208、209、210、211、212"
         }
       ]
     },
@@ -276306,6 +276644,7 @@
           "batch": "第一批建设主体名单",
           "stage": "名单",
           "carrier_type": "制造业数字化转型促进中心",
+          "source_heading": "电子信息制造业",
           "unit_groups": [
             {
               "name": "",
@@ -276405,6 +276744,7 @@
           "batch": "2025年运行与数据服务公开",
           "stage": "运行公开",
           "carrier_type": "国家地方共建制造业创新中心",
+          "source_heading": "国家地方共建人形机器人创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -276461,6 +276801,7 @@
           "batch": "批复组建",
           "stage": "批准建设",
           "carrier_type": "国家制造业创新中心",
+          "source_heading": "国家微纳制造创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -276504,6 +276845,7 @@
           "batch": "国家地方共建揭牌",
           "stage": "批准建设",
           "carrier_type": "国家地方共建制造业创新中心",
+          "source_heading": "国家地方共建具身智能机器人创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -276574,6 +276916,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "人才大数据智能分析与评测工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -276620,6 +276963,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "企业大数据质量管理与风险控制工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -276667,6 +277011,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "印刷电子技术工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -276715,6 +277060,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "复杂环境智能感测技术工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -276761,6 +277107,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "多模态脑机精准驱动工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -276807,6 +277154,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "密码应用技术创新与测试验证工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -276855,6 +277203,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "工业知识与数据融合应用工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -276901,6 +277250,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "工业领域数据保护与安全测评工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -276947,6 +277297,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "数字经济与政策智能工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -276993,6 +277344,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "数据安全关键技术与产业应用评价工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277039,6 +277391,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "数据智能与智慧管理工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277087,6 +277440,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "新能源退役电池绿色供应链技术应用工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277134,6 +277488,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "智能决策与数字化运营工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277180,6 +277535,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "智能装备数字孪生技术创新与测试工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277226,6 +277582,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "水下推进技术工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277273,6 +277630,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "污染环境修复与生态健康工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277320,6 +277678,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "海洋无人系统跨域协同与综合保障工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277368,6 +277727,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "特种运载平台先进电能变换与能量管理技术工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277414,6 +277774,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "空天光学-微波一体化精准智能感知工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277461,6 +277822,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "空天集成电路与微系统工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277507,6 +277869,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "绿色电池评价分析工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277555,6 +277918,7 @@
           "batch": "2022年认定名单",
           "stage": "名单",
           "carrier_type": "重点实验室",
+          "source_heading": "航空发动机总体与控制数智技术工业和信息化部重点实验室",
           "unit_groups": [
             {
               "name": "",
@@ -277601,6 +277965,7 @@
           "batch": "批复组建",
           "stage": "批准建设",
           "carrier_type": "国家制造业创新中心",
+          "source_heading": "国家虚拟现实创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -277645,6 +278010,7 @@
           "batch": "批复组建",
           "stage": "批准建设",
           "carrier_type": "国家制造业创新中心",
+          "source_heading": "国家超高清视频创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -277689,6 +278055,7 @@
           "batch": "批复组建",
           "stage": "批准建设",
           "carrier_type": "国家制造业创新中心",
+          "source_heading": "国家5G中高频器件创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -277733,6 +278100,7 @@
           "batch": "批复组建",
           "stage": "批准建设",
           "carrier_type": "国家制造业创新中心",
+          "source_heading": "国家智能语音创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -277778,6 +278146,7 @@
           "batch": "批复组建",
           "stage": "批准建设",
           "carrier_type": "国家制造业创新中心",
+          "source_heading": "国家高端智能化家用电器创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -277822,6 +278191,7 @@
           "batch": "批复组建",
           "stage": "批准建设",
           "carrier_type": "国家制造业创新中心",
+          "source_heading": "国家集成电路特色工艺及封装测试创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -277866,6 +278236,7 @@
           "batch": "批复组建",
           "stage": "批准建设",
           "carrier_type": "国家制造业创新中心",
+          "source_heading": "国家智能传感器创新中心",
           "unit_groups": [
             {
               "name": "",
@@ -277908,6 +278279,7 @@
           "batch": "批复组建",
           "stage": "批准建设",
           "carrier_type": "国家制造业创新中心",
+          "source_heading": "国家集成电路创新中心",
           "unit_groups": [
             {
               "name": "",
