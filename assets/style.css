@@ -89,8 +89,6 @@ main:focus { outline:none; }
 .cell-year,.cell-date { font-variant-numeric:tabular-nums; color:var(--muted); }
 .cell-group,.cell-scope,.cell-kind { color:var(--muted); }
 .summary-text { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; color:#405867; }
-.source-button { padding:2px 5px 2px 0; margin:0 8px 4px 0; border:0; background:transparent; color:var(--blue); font-size:.875rem; }
-.source-button:hover { text-decoration:underline; }
 .muted { color:var(--muted); }
 .empty-state { text-align:center; padding:48px 20px!important; color:var(--muted); }
 .empty-state strong { color:var(--ink); font-weight:600; }

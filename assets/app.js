@@ -40,7 +40,7 @@
       actions='<a class="quiet action-link" href="downloads/awards.xlsx" download>完整 Excel</a><button class="quiet" id="export-results">筛选 CSV</button>';
     } else if (tab.kind === "research") {
       items=D.research.map(raw=>({...raw,group:raw.type,search:JSON.stringify(raw)}));
-      columns=[column("group","类型",11,true),column("title","研究主题",24,false,item=>titleCell(item)),column("summary","能力变化 / 可能贡献",25),column("question","研究问题 / 首要验证",27),column("evidence","证据入口",13,false,item=>sourceButtons(item.sources)||`<span class="muted">${esc(item.evidence)}</span>`)];
+      columns=[column("group","类型",12,true),column("title","研究主题",28,false,item=>titleCell(item)),column("summary","能力变化 / 可能贡献",29),column("question","研究问题 / 首要验证",31)];
       placeholder="搜索研究主线、能力变化、研究问题或资料编号";
       actions='<button class="quiet" data-document="research">完整研究综述</button>';
     } else if (tab.kind === "papers") {
@@ -77,9 +77,6 @@
     views.set(tab.id,{...tab,items,entries,columns,placeholder,actions});states.set(tab.id,{query:"",filters:{},scroll:0});
   }
 
-  function sourceButtons(ids) {
-    return ids.map(id=>`<button class="source-button" data-source="${esc(id)}" aria-haspopup="dialog">${esc(id)}</button>`).join("");
-  }
   function filtered(view,omit="") {
     const state=states.get(view.id),words=state.query.normalize("NFKC").trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     return view.items.filter(item=>words.every(word=>item.search.includes(word))&&Object.entries(state.filters).every(([key,selected])=>key===omit||!selected.length||selected.some(value=>valuesOf(item,key).includes(value))));
@@ -214,7 +211,7 @@
       links=original(raw.url,"论文原文");
     } else if(view.kind==="research") {
       body=item.html;
-      if(item.sources.length)body+=`<section class="detail-section"><h3>相关论文与企业研究</h3><ul class="related-list">${item.sources.map(id=>{const s=sources.get(id);return `<li><button data-source="${id}">${id}　${esc(s.title)}</button><span>${esc(s.topic||s.evidence_type)}</span></li>`;}).join("")}</ul></section>`;
+      if(item.sources.length)body+=`<section class="detail-section"><h3>原始来源</h3><ul class="related-list">${item.sources.map(id=>{const s=sources.get(id);return `<li><button data-source="${id}">${esc(s.title)}</button><span>${esc(s.topic||s.evidence_type)} · ${original(s.url,"原文")}</span></li>`;}).join("")}</ul></section>`;
       links='<button class="quiet" data-document="research">完整研究综述</button>';
     } else if(view.kind==="sources") {
       body=`<p class="publication">${esc(raw.date)}　${esc(raw.evidence_type)}</p><article class="prose">${raw.html}</article>`;links=original(raw.url,"官方原文");
