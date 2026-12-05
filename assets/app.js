@@ -143,9 +143,9 @@
     $("#list-scroll").before(summary);
     const parent=D.config.tabs.find(tab=>tab.id===(view.parent||view.id));
     if(parent.children?.length) {
-      const nav=document.createElement("nav");nav.className="subtabs";nav.setAttribute("aria-label",`${parent.label}内容`);
-      nav.innerHTML=[{id:parent.id,label:parent.overviewLabel},...parent.children].map(tab=>`<a class="subtab" href="#${tab.id}"${tab.id===view.id?' aria-current="page"':""}>${esc(tab.label)}${parent.kind==="catalog"?`<small>${views.get(tab.id).items.length}${esc(views.get(tab.id).countUnit)}</small>`:""}</a>`).join("");
-      main.prepend(nav);
+      const group=document.createElement("div");group.id="section-navigation";group.className="section-navigation";
+      group.innerHTML=`<span id="section-parent" class="section-parent">${esc(parent.label)}</span><nav class="subtabs" aria-labelledby="section-parent">${[{id:parent.id,label:parent.overviewLabel},...parent.children].map(tab=>`<a class="subtab" href="#${tab.id}"${tab.id===view.id?' aria-current="page"':""}><span>${esc(tab.label)}</span>${parent.kind==="catalog"?`<span class="subtab-count">${views.get(tab.id).items.length}${esc(views.get(tab.id).countUnit)}</span>`:""}</a>`).join("")}</nav>`;
+      main.prepend(group);
     }
     $("#search").addEventListener("input",event=>{state.query=event.target.value;updateRows();});
     $("#clear-search").addEventListener("click",()=>{state.query="";$("#search").value="";updateRows();$("#search").focus();});
