@@ -205,6 +205,7 @@ def sync(source):
     }
     strategy = source / "部委战略方向"
     strategy_data = read_json(strategy / "数据/在线条目.json")
+    strategy_data["carriers"] = read_json(strategy / "数据/科研载体业务方向.json")
     projects = read_json(strategy / "数据/国家科研项目清单.json")
     strategy_data["programmes"] = read_json(strategy / "数据/重点专项指南与通知.json") + [
         item for item in projects if item.get("category") == "项目"
@@ -352,14 +353,19 @@ def build():
         if any(not (urlsplit(source["url"]).hostname or "").endswith(".gov.cn") for source in sources):
             raise ValueError(f"Non-government engineering source: {item['id']}")
     for item in catalogs["carriers"]:
-        if not all(item.get(key) for key in ["department", "year", "carrier_type", "batch", "title"]):
+        if not all(item.get(key) for key in ["department", "year", "years", "carrier_type", "history", "title"]):
             raise ValueError(f"Incomplete official carrier row: {item['id']}")
-        if not re.fullmatch(r"20\d{2}", item["year"]) or not isinstance(item["unit_groups"], list):
-            raise ValueError(f"Invalid carrier year or units: {item['id']}")
-        if any(not group.get("units") for group in item["unit_groups"]):
-            raise ValueError(f"Empty carrier unit group: {item['id']}")
-        if any(key in item for key in ["summary", "batches", "batch_summary", "carrier_types"]):
-            raise ValueError(f"Obsolete synthesized carrier record: {item['id']}")
+        if item["years"] != sorted(set(item["years"]), reverse=True) or item["year"] != item["years"][0] or any(not re.fullmatch(r"20\d{2}", year) for year in item["years"]):
+            raise ValueError(f"Invalid carrier years: {item['id']}")
+        if not isinstance(item["units"], list) or len(item["units"]) != len(set(item["units"])) or any(not name for name in item["units"]):
+            raise ValueError(f"Invalid carrier units: {item['id']}")
+        if set(item["years"]) != {entry["year"] for entry in item["history"]}:
+            raise ValueError(f"Inconsistent carrier history years: {item['id']}")
+        for entry in item["history"]:
+            if not entry["batch"] or not entry["stage"] or not entry["evidence"] or not isinstance(entry["unit_groups"], list) or any(not group.get("units") for group in entry["unit_groups"]):
+                raise ValueError(f"Incomplete carrier history: {item['id']}")
+        if any(key in item for key in ["summary", "batches", "batch_summary", "carrier_types", "unit_groups", "batch"]):
+            raise ValueError(f"Obsolete carrier presentation fields: {item['id']}")
     for item in catalog_records(catalogs["policies"]):
         if not item["issuers"] or any(not isinstance(name, str) or not name for name in item["issuers"]):
             raise ValueError(f"Missing policy publishers: {item['id']}")
@@ -371,7 +377,7 @@ def build():
     award_fields = read_json(CONTENT / "award-fields.json")
     industry_fields = {field["name"] for award in award_fields for field in award["fields"]}
     for item in catalogs["carriers"]:
-        if not isinstance(item.get("domains"), list) or any(not isinstance(name, str) or name not in industry_fields for name in item["domains"]) or len(item["domains"]) != len(set(item["domains"])):
+        if not isinstance(item.get("domains"), list) or not item["domains"] or any(not isinstance(name, str) or name not in industry_fields for name in item["domains"]) or len(item["domains"]) != len(set(item["domains"])):
             raise ValueError(f"Invalid carrier domains: {item['id']}")
     for item in source_sets["applications"]:
         if not item["domains"] or not set(item["domains"]).issubset(industry_fields):

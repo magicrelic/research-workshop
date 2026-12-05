@@ -57,6 +57,9 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             bodies[bucket][identifier] = body
             item = {key: raw[key] for key in fields if key in raw}
             item["_detail"] = f"detail-{view['id']}-{bucket}"
+            if view.get("dataset") == "carriers":
+                item["units"] = raw["units"][:2]
+                item["_unitsCount"] = len(raw["units"])
             if view["kind"] == "awards":
                 extra = [raw.get(key, "") for key in ["技术创新点（来源归纳）", "应用及科学影响（公开披露）"]]
             else:
@@ -116,7 +119,7 @@ def build_site_data(out, config, awards, award_fields, application_regions,
     catalog_fields = {
         "policies": ["id", "title", "department", "issuers", "date", "parentId"],
         "programmes": ["id", "title", "department", "year", "specialty", "record_kind", "category", "date", "organizations", "code", "parent_code", "parent_title"],
-        "carriers": ["id", "title", "department", "year", "domains", "carrier_type", "unit_groups"],
+        "carriers": ["id", "title", "department", "years", "domains", "carrier_type", "units"],
         "engineering": ["id", "title", "summary", "department", "issuers"],
     }
     for view in tabs:

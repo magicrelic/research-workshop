@@ -77,7 +77,8 @@
   const timeTypes = {year:"year",years:"year",date:"date"};
   const column = (key, label, width, filter=false, render=null) => ({key,label,width,filter:filter&&!timeTypes[key],render,type:timeTypes[key]||""});
   const publisherCell = names => names.length>3?`${esc(names.slice(0,2).join("、"))}<span class="publisher-count">等${names.length}部门</span>`:esc(names.join("、"));
-  const carrierUnits = (item,detail=false) => item.unit_groups.map(group=>`<p class="carrier-unit-group">${detail&&group.name?`<strong>${esc(group.name)}</strong><br>`:""}${esc(group.units)}</p>`).join("");
+  const carrierUnits = (item,title) => item.unit_groups.map(group=>`<p class="carrier-unit-group">${group.name&&group.name!==title?`<strong>${esc(group.name)}</strong><br>`:""}${esc(group.units)}</p>`).join("");
+  const carrierUnitPreview = item => item.unitsCount?`<span class="carrier-units"><span class="carrier-unit-preview">${esc(item.units.join("、"))}${item.unitsCount>item.units.length?"…":""}</span><span>（${item.unitsCount}家）</span></span>`:"";
   const valuesOf = (item,key) => item[key]==null?[]:Array.isArray(item[key])?item[key]:[item[key]];
   const yearSpans = (item,key) => valuesOf(item,key).flatMap(value=>{
     const match=String(value).match(/^(\d{4})(?:[—–-](\d{4}))?$/);
@@ -145,7 +146,8 @@
         columns=[column("title","工程示范",32,false,item=>titleCell(item)),column("summary","主要任务",48),column("issuers","组织部门",20,true,item=>publisherCell(item.issuers))];
         placeholder="搜索工程、项目、地区、行业或单位";
       } else {
-        columns=[column("department","部门",11,true),column("year","年份",6,true),column("domains","领域",14,true,item=>item.domains.map(esc).join("<br>")),column("carrier_type","载体类型",17,true),column("title","重点布局方向",25,false,item=>titleCell(item)),column("unit_groups","依托单位",27,false,item=>carrierUnits(item))];
+        for(const item of items)item.unitsCount=item.raw._unitsCount;
+        columns=[column("department","部门",11,true),column("years","年份",7,true,item=>item.years.map(esc).join("<br>")),column("domains","领域",14,true,item=>item.domains.map(esc).join("<br>")),column("carrier_type","载体类型",17,true),column("title","重点布局方向",26,false,item=>titleCell(item)),column("units","依托单位",25,false,item=>carrierUnitPreview(item))];
         placeholder="搜索官方方向、依托单位、领域、部门、年份或类型";
       }
     } else {
@@ -748,8 +750,9 @@
       body+=`<section class="detail-section"><h3>单位</h3><ol>${raw.organizations.map(organization=>`<li>${esc(organization.name)}${organization.role?`（${esc(organization.role)}）`:""}</li>`).join("")}</ol></section>`;
       body+=programmeSources(raw);
     } else if(view.kind==="catalog"&&view.dataset==="carriers") {
-      const fields=[["部门",raw.department],["年份",raw.year],["领域",raw.domains.join("、")],["载体类型",raw.carrier_type],["批次",raw.batch]];
-      body=`<dl class="policy-meta carrier-meta">${fields.map(([label,value])=>`<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`).join("")}<div><dt>依托单位</dt><dd>${carrierUnits(raw,true)}</dd></div></dl>`;
+      const fields=[["部门",raw.department],["年份",raw.years.join("、")],["领域",raw.domains.join("、")],["载体类型",raw.carrier_type]];
+      body=`<dl class="policy-meta carrier-meta">${fields.map(([label,value])=>`<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>`;
+      body+=`<section class="detail-section"><h3>批次与依托单位</h3>${raw.history.map(entry=>`<section class="carrier-history"><h4>${esc(entry.year)} · ${esc(entry.batch)} · ${esc(entry.stage)}</h4>${carrierUnits(entry,raw.title)}</section>`).join("")}</section>`;
       body+=sourceSection(raw.evidence,raw.page);
     } else if(view.kind==="catalog") {
       body=`<p class="publication">${esc(raw.department)}　${esc(raw.category)}　${esc(raw.year)}　${esc(raw.status)}</p>`+section("发文主体",raw.issuer)+section("批准或认定部门",raw.approval_department)+section("主管或省级管理单位",raw.supervising_unit)+section("所属专项",raw.programme)+section("任务与研究内容",raw.summary)+section("指南指标（摘录）",raw.indicators)+section("组织或承担单位",raw.unit)+section("共建单位",raw.co_build_units)+section("专业管理机构",raw.managing_agency)+section("负责人或公开汇报人",raw.lead)+section("专家委员会主任",raw.expert_chair)+section("公开编号",raw.code)+section("执行期或申报窗口",raw.period)+section("经费",raw.amount)+section("上下级任务关系",raw.parent)+section("申报与实施条件",raw.conditions)+sourceSection(raw.evidence,raw.page,"来源与定位");
