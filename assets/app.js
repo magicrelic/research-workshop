@@ -13,6 +13,8 @@
   const timeTypes = {year:"year",years:"year",date:"date"};
   const column = (key, label, width, filter=false, render=null) => ({key,label,width,filter:filter&&!timeTypes[key],render,type:timeTypes[key]||""});
   const publisherCell = names => names.length>3?`${esc(names.slice(0,2).join("、"))}<span class="publisher-count">等${names.length}部门</span>`:esc(names.join("、"));
+  const carrierBatch = item => `${item.carrier_type}；${item.batch}`;
+  const carrierUnits = (item,detail=false) => item.unit_groups.map(group=>`<p class="carrier-unit-group">${detail&&group.name?`<strong>${esc(group.name)}</strong><br>`:""}${esc(group.units)}</p>`).join("");
   const valuesOf = (item,key) => item[key]==null?[]:Array.isArray(item[key])?item[key]:[item[key]];
   const yearSpans = (item,key) => valuesOf(item,key).flatMap(value=>{
     const match=String(value).match(/^(\d{4})(?:[—–-](\d{4}))?$/);
@@ -84,8 +86,9 @@
         columns=[column("topics","主责部门 / 单位",13,true,item=>esc(item.department)),column("types","包含任务类型",12,true,item=>esc(item.category)),column("title","专项与任务",29,false,item=>titleCell(item)),column("coverage","关联指南与项目课题",23),column("years","年度",9,true,item=>esc(item.years.join("、"))),column("status","状态",14,true)];
         placeholder="搜索专项、课题、单位、负责人、编号或任务内容";
       } else {
-        columns=[column("department","部委",15,true),column("title","重点布局方向",58,false,item=>`${titleCell(item)}<span class="layout-summary">${esc(item.summary)}</span>`),column("carrier_types","载体类型与批次",27,true,item=>`${esc(item.carrier_types.join("、"))}<p class="layout-batches">${esc(item.batch_summary)}</p>`)];
-        placeholder="搜索布局方向、载体类型、部委或指南关键词";
+        for(const item of items)item.carrier_batch=carrierBatch(item);
+        columns=[column("department","部门",12,true),column("year","年份",7,true),column("carrier_batch","载体类型与批次",23,true),column("title","重点布局方向",27,false,item=>titleCell(item)),column("unit_groups","依托单位",31,false,item=>carrierUnits(item))];
+        placeholder="搜索官方方向、依托单位、部门、年份或批次";
       }
     } else {
       const doc=D.documents[tab.document],parts=doc.sections.length?doc.sections:[{title:doc.title,html:withoutTitle(doc.html)}];
@@ -429,7 +432,9 @@
       if(raw.members?.length)body+=`<section class="detail-section"><h3>配套部署</h3><ul class="related-list">${raw.members.map(member=>`<li><button data-related-view="${view.id}" data-related-id="${esc(member.id)}">${esc(member.title)}</button><span>${esc(member.summary)}</span></li>`).join("")}</ul></section>`;
       body+=`<section class="detail-section"><h3>原文依据</h3><ul>${raw.evidence.map(e=>`<li>${original(e.url,e.title)}${e.published?` · ${esc(e.published)}`:""}${e.locator?` · ${esc(e.locator)}`:""}</li>`).join("")}</ul></section>`;
     } else if(view.kind==="catalog"&&view.dataset==="carriers") {
-      body=section("布局重点",raw.summary)+raw.batches.map(batch=>`<section class="detail-section carrier-batch"><h3>${esc(batch.carrier_type)} · ${esc(batch.label)}</h3><p class="publication">${esc(batch.date)}　${esc(batch.stage)}　${original(batch.url,"官方原文")}</p><ul>${batch.directions.map(direction=>`<li>${esc(direction.title)}${direction.focus?`<p>${esc(direction.focus)}</p>`:""}${direction.page?` <span class="direction-source">${original(batch.url+"#page="+direction.page,`第${direction.page}页`)}</span>`:""}</li>`).join("")}</ul></section>`).join("");
+      const fields=[["部门",raw.department],["年份",raw.year],["载体类型与批次",carrierBatch(raw)],["重点布局方向",raw.title]];
+      body=`<dl class="policy-meta carrier-meta">${fields.map(([label,value])=>`<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`).join("")}<div><dt>依托单位</dt><dd>${carrierUnits(raw,true)}</dd></div></dl>`;
+      body+=`<section class="detail-section"><h3>原文依据</h3><ul>${raw.evidence.map(e=>`<li>${original(e.url,e.title)}${e.published?` · ${esc(e.published)}`:""}${e.locator?` · ${esc(e.locator)}`:""}</li>`).join("")}</ul></section>`;
       links="";
     } else if(view.kind==="catalog") {
       body=`<p class="publication">${esc(raw.department)}　${esc(raw.category)}　${esc(raw.year)}　${esc(raw.status)}</p>`+section("发文主体",raw.issuer)+section("批准或认定部门",raw.approval_department)+section("主管或省级管理单位",raw.supervising_unit)+section("所属专项",raw.programme)+section("任务与研究内容",raw.summary)+section("指南指标（摘录）",raw.indicators)+section("组织或承担单位",raw.unit)+section("共建单位",raw.co_build_units)+section("专业管理机构",raw.managing_agency)+section("负责人或公开汇报人",raw.lead)+section("专家委员会主任",raw.expert_chair)+section("公开编号",raw.code)+section("执行期或申报窗口",raw.period)+section("经费",raw.amount)+section("上下级任务关系",raw.parent)+section("申报与实施条件",raw.conditions)+`<section class="detail-section"><h3>来源与定位</h3><ul>${raw.evidence.map(e=>`<li>${original(e.url,e.title)}${e.published?` · ${esc(e.published)}`:""}${e.locator?` · ${esc(e.locator)}`:""}</li>`).join("")}</ul></section>`;

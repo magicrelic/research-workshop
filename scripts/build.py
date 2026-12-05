@@ -233,11 +233,14 @@ def build():
             if not item["title"] or not item["evidence"]:
                 raise ValueError(f"Missing catalog evidence: {item['id']}")
     for item in catalogs["carriers"]:
-        if not item["summary"] or not item["carrier_types"] or not item["batches"]:
-            raise ValueError(f"Incomplete carrier layout: {item['id']}")
-        for batch in item["batches"]:
-            if batch["carrier_type"] not in item["carrier_types"] or not batch["url"] or not batch["directions"]:
-                raise ValueError(f"Incomplete carrier batch: {item['id']}")
+        if not all(item.get(key) for key in ["department", "year", "carrier_type", "batch", "title"]):
+            raise ValueError(f"Incomplete official carrier row: {item['id']}")
+        if not re.fullmatch(r"20\d{2}", item["year"]) or not isinstance(item["unit_groups"], list):
+            raise ValueError(f"Invalid carrier year or units: {item['id']}")
+        if any(not group.get("units") for group in item["unit_groups"]):
+            raise ValueError(f"Empty carrier unit group: {item['id']}")
+        if any(key in item for key in ["summary", "batches", "batch_summary", "carrier_types"]):
+            raise ValueError(f"Obsolete synthesized carrier record: {item['id']}")
     for item in catalog_records(catalogs["policies"]):
         if not item["issuers"] or any(not isinstance(name, str) or not name for name in item["issuers"]):
             raise ValueError(f"Missing policy publishers: {item['id']}")
