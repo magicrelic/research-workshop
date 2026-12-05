@@ -1,0 +1,82 @@
+[
+  {
+    "id": "I01",
+    "title": "NVIDIA Cosmos 3",
+    "date": "2026-05-31",
+    "evidence_type": "技术发布",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai",
+    "reading": "原始发布正文"
+  },
+  {
+    "id": "I02",
+    "title": "Gemini Robotics 2.5",
+    "date": "2026-11-10",
+    "evidence_type": "官方研究发布与概念验证",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "reading": "原始发布正文"
+  },
+  {
+    "id": "I03",
+    "title": "Siemens Erlangen 工厂",
+    "date": "2026-10-19",
+    "evidence_type": "工厂内测试与企业发布",
+    "url": "https://press.siemens.com/global/en/pressrelease/siemens-partners-nvidia-advance-ai-driven-autonomous-factories",
+    "reading": "原始发布正文"
+  },
+  {
+    "id": "I04",
+    "title": "华为与南钢元冶案例",
+    "date": "2026-10-27",
+    "evidence_type": "供应商应用披露",
+    "url": "https://www.huawei.com/cn/news/2026/10/nisco-yuanye-steelmodel",
+    "reading": "原始发布正文"
+  },
+  {
+    "id": "I05",
+    "title": "Physical Intelligence π0.5",
+    "date": "2025-04-22",
+    "evidence_type": "官方研究发布；关联P10",
+    "url": "https://www.pi.website/blog/pi05",
+    "reading": "原始发布正文"
+  },
+  {
+    "id": "I06",
+    "title": "AlphaEarth Foundations",
+    "date": "2025-07-30",
+    "evidence_type": "官方研究与数据发布",
+    "url": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/",
+    "reading": "原始发布正文"
+  },
+  {
+    "id": "I07",
+    "title": "Waymo Safety Impact",
+    "date": "数据截至2026-06",
+    "evidence_type": "运营方统计",
+    "url": "https://waymo.com/safety/impact/",
+    "reading": "原始发布正文"
+  },
+  {
+    "id": "I08",
+    "title": "Genie 3",
+    "date": "2025-08-05",
+    "evidence_type": "研究预览发布",
+    "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+    "reading": "原始发布正文"
+  },
+  {
+    "id": "I09",
+    "title": "Genie 4",
+    "date": "2026-11-18",
+    "evidence_type": "官方模型卡",
+    "url": "https://deepmind.google/models/model-cards/genie-4/",
+    "reading": "原始发布正文"
+  },
+  {
+    "id": "I10",
+    "title": "V-JEPA 2",
+    "date": "2025-06-11",
+    "evidence_type": "官方摘要；关联P09",
+    "url": "https://ai.meta.com/research/publications/v-jepa-2-self-supervised-video-models-enable-understanding-prediction-and-planning/",
+    "reading": "官方摘要"
+  }
+]

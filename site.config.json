@@ -1,0 +1,12 @@
+{
+  "title": "科研与产品方向研讨",
+  "subtitle": "跨领域前沿、产业实践与国家科技奖励",
+  "cutoff": "2026-12-04",
+  "tabs": [
+    {"id": "overview", "label": "成果总览", "kind": "overview"},
+    {"id": "awards", "label": "国奖检索", "kind": "awards"},
+    {"id": "research", "label": "前沿研究", "kind": "article", "document": "research"},
+    {"id": "papers", "label": "论文与精读", "kind": "papers"},
+    {"id": "industry", "label": "产业观察", "kind": "industry"}
+  ]
+}
