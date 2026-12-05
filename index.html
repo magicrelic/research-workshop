@@ -27,6 +27,13 @@
   <main id="main" tabindex="-1"><p class="loading">正在载入研讨资料…</p></main>
   <noscript><p>请开启 JavaScript，以使用资料检索和专题导航。</p></noscript>
   <footer class="site-footer"><span>科研与产品方向研讨</span><span>原始研究 · 企业披露 · 正式授奖目录</span></footer>
+  <aside id="facet-panel" class="facet-panel" role="dialog" aria-labelledby="facet-title" hidden>
+    <div class="facet-heading"><h2 id="facet-title"></h2><button id="facet-close" class="quiet" aria-label="关闭筛选">×</button></div>
+    <input id="facet-search" type="search" aria-label="搜索筛选选项" autocomplete="off">
+    <p class="facet-help">右侧为项目数；同列多选满足任一项。</p>
+    <div id="facet-options" class="facet-options"></div>
+    <div class="facet-footer"><button id="facet-clear" class="quiet">清除此列</button><span id="facet-status" role="status"></span></div>
+  </aside>
   <dialog id="detail" class="detail" aria-labelledby="detail-title">
     <div class="detail-top"><div class="detail-context"><button id="back-detail" class="quiet" hidden>返回上一张</button><span id="detail-group"></span></div><button id="close-detail" class="quiet" aria-label="关闭详情">×</button></div>
     <div id="detail-body" class="detail-body"></div>

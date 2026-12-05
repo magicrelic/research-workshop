@@ -11,15 +11,21 @@
   const sources = new Map([...D.papers, ...D.industry].map(item => [item.id, item]));
   const titleCell = (item, extra="") => `<button class="item-title ${extra}" data-open="${esc(item.id)}" aria-haspopup="dialog" aria-expanded="false">${esc(item.title)}</button>${item.subtitle?`<span class="subtitle">${esc(item.subtitle)}</span>`:""}`;
   const column = (key, label, width, filter=false, render=null) => ({key,label,width,filter,render});
+  const valuesOf = (item,key) => Array.isArray(item[key])?item[key]:[item[key]];
+  const roster = text => text.split(/\r?\n/).map(line=>line.replace(/^\s*\d+\s*[.、．]\s*/,"").trim()).filter(Boolean);
+  const peopleNames = text => [...new Set(roster(text).map(name=>name.replace(/[（(][^）)]*[）)]/g,"").trim()).filter(Boolean))];
+  const entityCell = (names,limit,label) => names.length?`${esc(names.slice(0,limit).join("、"))}${names.length>limit?"…":""}<span class="subtitle">共 ${names.length} ${label}</span>`:'<span class="muted">未列示</span>';
+  const facetPanel = $("#facet-panel");
   const views = new Map(), states = new Map();
   let currentView, currentCard=null, anchor=null, cardStack=[];
+  let activeFacet=null;
 
   for (const tab of D.config.tabs) {
     let items, columns, hint, placeholder, actions="";
     if (tab.kind === "awards") {
-      items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],subtitle:`${raw["项目编号"]}　${raw["等级"]}`,year:raw["奖励年度"],group:raw["主题组（分析）"],unit:raw["第一完成单位（仅科技进步奖）"]||raw["完整单位名单"].split("\n")[0].replace(/^\d+\.\s*/,""),kind:raw["奖种"],scope:raw["资料覆盖"],raw,search:Object.values(raw).join(" ")}));
-      columns=[column("year","年度",7,true),column("title","正式项目名称",31,false,item=>titleCell(item)),column("group","主题组",17,true),column("unit","单位",20,false,item=>`${esc(item.unit)}<span class="subtitle">${esc(item.raw["单位口径"])}</span>`),column("kind","奖种",13,true),column("scope","资料覆盖",12,true)];
-      hint="主题组为分析分类。技术发明奖与自然科学奖列示完成人署名单位，单位展示顺序不代表授奖排名。";
+      items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],subtitle:`${raw["项目编号"]}　${raw["等级"]}`,year:raw["奖励年度"],group:raw["主题组（分析）"],people:peopleNames(raw["完整主要完成人（顺序）"]),units:[...new Set(roster(raw["完整单位名单"]))],kind:raw["奖种"],raw,search:Object.values(raw).join(" ")}));
+      columns=[column("year","年度",7,true),column("title","正式项目名称",29,false,item=>titleCell(item)),column("group","主题组",15,true),column("people","完成人",18,true,item=>entityCell(item.people,3,"人")),column("units","单位",19,true,item=>entityCell(item.units,2,"家")),column("kind","奖种",12,true)];
+      hint="完成人按公示姓名统计，同名未作身份消歧。单位涵盖全部完成或署名单位，署名顺序不代表授奖排名；主题组为分析分类。";
       placeholder="搜索项目、人员、单位或技术关键词";
       actions='<a class="quiet action-link" href="downloads/awards.xlsx" download>完整 Excel</a><button class="quiet" id="export-results">筛选 CSV</button>';
     } else if (tab.kind === "research") {
@@ -52,31 +58,82 @@
   function sourceButtons(ids) {
     return ids.map(id=>`<button class="source-button" data-source="${esc(id)}" aria-haspopup="dialog">${esc(id)}</button>`).join("");
   }
-  function filtered(view) {
+  function filtered(view,omit="") {
     const state=states.get(view.id),words=state.query.normalize("NFKC").trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
-    return view.items.filter(item=>words.every(word=>item.search.includes(word))&&Object.entries(state.filters).every(([key,value])=>!value||item[key]===value));
+    return view.items.filter(item=>words.every(word=>item.search.includes(word))&&Object.entries(state.filters).every(([key,selected])=>key===omit||!selected.length||selected.some(value=>valuesOf(item,key).includes(value))));
   }
+  function facetLabel(col,selected) {return `${esc(col.label)}${selected.length?`<span class="facet-selection-count">${selected.length}</span>`:""}`;}
   function filterHeader(view,col) {
     if(!col.filter)return esc(col.label);
-    const selected=states.get(view.id).filters[col.key]||"",values=[...new Set(view.items.map(item=>item[col.key]))];
+    const selected=states.get(view.id).filters[col.key]||[];
+    if(view.kind==="awards")return `<button class="column-facet${selected.length?" active":""}" data-facet="${col.key}" aria-label="筛选${esc(col.label)}" aria-haspopup="dialog" aria-expanded="false">${facetLabel(col,selected)}</button>`;
+    const values=[...new Set(view.items.map(item=>item[col.key]))];
     if(col.key==="year")values.sort((a,b)=>Number(b)-Number(a));
-    return `<label class="sr-only" for="filter-${col.key}">筛选${esc(col.label)}</label><select class="column-select${selected?" active":""}" id="filter-${col.key}" data-filter="${col.key}"><option value="">${esc(col.label)}</option>${values.map(value=>`<option value="${esc(value)}"${selected===value?" selected":""}>${esc(value)}</option>`).join("")}</select>`;
+    return `<label class="sr-only" for="filter-${col.key}">筛选${esc(col.label)}</label><select class="column-select${selected.length?" active":""}" id="filter-${col.key}" data-filter="${col.key}"><option value="">${esc(col.label)}</option>${values.map(value=>`<option value="${esc(value)}"${selected.includes(value)?" selected":""}>${esc(value)}</option>`).join("")}</select>`;
   }
+  function closeFacet(restoreFocus=false) {
+    if(!activeFacet)return;
+    const trigger=activeFacet.trigger;trigger.setAttribute("aria-expanded","false");facetPanel.hidden=true;activeFacet=null;
+    if(restoreFocus&&trigger.isConnected)trigger.focus({preventScroll:true});
+  }
+  function positionFacet() {
+    if(!activeFacet)return;
+    const rect=activeFacet.trigger.getBoundingClientRect();
+    facetPanel.style.left=`${Math.max(12,Math.min(rect.left,innerWidth-facetPanel.offsetWidth-12))}px`;
+    facetPanel.style.top=`${Math.max(12,Math.min(rect.bottom+8,innerHeight-facetPanel.offsetHeight-12))}px`;
+  }
+  function renderFacetOptions() {
+    const {key}=activeFacet,state=states.get(currentView.id),selected=state.filters[key]||[],counts=new Map();
+    for(const item of filtered(currentView,key))for(const value of new Set(valuesOf(item,key)))counts.set(value,(counts.get(value)||0)+1);
+    const query=$("#facet-search").value.normalize("NFKC").trim().toLocaleLowerCase();
+    const options=[...new Set(currentView.items.flatMap(item=>valuesOf(item,key)))].filter(value=>(counts.has(value)||selected.includes(value))&&value.normalize("NFKC").toLocaleLowerCase().includes(query));
+    options.sort(key==="year"?(a,b)=>Number(b)-Number(a):(a,b)=>(counts.get(b)||0)-(counts.get(a)||0)||a.localeCompare(b,"zh-CN"));
+    $("#facet-options").innerHTML=options.length?options.map(value=>`<label class="facet-option"><input type="checkbox" value="${esc(value)}"${selected.includes(value)?" checked":""}><span class="facet-option-label">${esc(value)}</span><span class="facet-option-count" aria-label="${counts.get(value)||0} 个项目">${counts.get(value)||0}</span></label>`).join(""):'<p class="facet-empty">没有匹配的选项</p>';
+    $("#facet-status").textContent=`${options.length} 个选项，已选 ${selected.length} 项`;
+    positionFacet();
+  }
+  function openFacet(trigger) {
+    if(activeFacet?.trigger===trigger){closeFacet(true);return;}
+    closeFacet();activeFacet={key:trigger.dataset.facet,trigger};trigger.setAttribute("aria-expanded","true");
+    const col=currentView.columns.find(col=>col.key===activeFacet.key);
+    $("#facet-title").textContent=`筛选${col.label}`;$("#facet-search").value="";$("#facet-search").placeholder=`搜索${col.label}`;
+    facetPanel.hidden=false;renderFacetOptions();$("#facet-search").focus({preventScroll:true});
+  }
+  $("#facet-search").addEventListener("input",renderFacetOptions);
+  $("#facet-options").addEventListener("change",event=>{
+    const checkbox=event.target.closest('input[type="checkbox"]');if(!checkbox)return;
+    const state=states.get(currentView.id),key=activeFacet.key,selected=new Set(state.filters[key]||[]);
+    if(checkbox.checked)selected.add(checkbox.value);else selected.delete(checkbox.value);
+    state.filters[key]=[...selected];updateRows(false);
+    $("#facet-status").textContent=`${$("#facet-options").querySelectorAll("input").length} 个选项，已选 ${selected.size} 项`;
+  });
+  $("#facet-clear").addEventListener("click",()=>{states.get(currentView.id).filters[activeFacet.key]=[];updateRows();});
+  $("#facet-close").addEventListener("click",()=>closeFacet(true));
+  document.addEventListener("pointerdown",event=>{if(activeFacet&&!facetPanel.contains(event.target)&&!event.target.closest("[data-facet]"))closeFacet();});
+  document.addEventListener("keydown",event=>{if(activeFacet&&event.key==="Escape"){event.preventDefault();closeFacet(true);}});
+  window.addEventListener("resize",positionFacet);
   function renderList(view) {
+    closeFacet();
     const state=states.get(view.id);
     main.innerHTML=`<h1 class="sr-only">${esc(view.label)}</h1><div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p><div class="toolbar-actions"><button class="quiet" id="reset-filters">重置筛选</button>${view.actions}</div></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(view,col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div><p class="list-note">${esc(view.hint)}</p>`;
     $("#search").addEventListener("input",event=>{state.query=event.target.value;updateRows();});
     $("#clear-search").addEventListener("click",()=>{state.query="";$("#search").value="";updateRows();$("#search").focus();});
-    main.querySelectorAll("[data-filter]").forEach(select=>select.addEventListener("change",()=>{state.filters[select.dataset.filter]=select.value;select.classList.toggle("active",Boolean(select.value));updateRows();}));
+    main.querySelectorAll("[data-filter]").forEach(select=>select.addEventListener("change",()=>{state.filters[select.dataset.filter]=select.value?[select.value]:[];select.classList.toggle("active",Boolean(select.value));updateRows();}));
     $("#reset-filters").addEventListener("click",()=>{state.query="";state.filters={};state.scroll=0;renderList(view);$("#search").focus({preventScroll:true});});
     $("#export-results")?.addEventListener("click",exportAwards);
     updateRows();$("#list-scroll").scrollTop=state.scroll;
-    $("#list-scroll").addEventListener("scroll",event=>{state.scroll=event.target.scrollTop;},{passive:true});
+    $("#list-scroll").addEventListener("scroll",event=>{state.scroll=event.target.scrollTop;positionFacet();},{passive:true});
   }
-  function updateRows() {
+  function updateRows(refreshFacet=true) {
     const view=currentView,items=filtered(view);
     $("#result-count").textContent=`${items.length} / ${view.items.length} 项`;$("#clear-search").hidden=!states.get(view.id).query;
+    if(view.kind==="awards") {
+      const people=new Set(items.flatMap(item=>item.people)),units=new Set(items.flatMap(item=>item.units));
+      $("#result-count").innerHTML+=`<span class="participant-count">${people.size.toLocaleString("zh-CN")} 名完成人 · ${units.size.toLocaleString("zh-CN")} 家单位</span>`;
+      main.querySelectorAll("[data-facet]").forEach(trigger=>{const col=view.columns.find(col=>col.key===trigger.dataset.facet),selected=states.get(view.id).filters[col.key]||[];trigger.innerHTML=facetLabel(col,selected);trigger.classList.toggle("active",selected.length>0);});
+    }
     $("#list-rows").innerHTML=items.length?items.map(item=>`<tr data-entry="${esc(item.id)}">${view.columns.map(col=>`<td class="cell-${col.key}">${col.render?col.render(item):esc(item[col.key])}</td>`).join("")}</tr>`).join(""):`<tr><td colspan="${view.columns.length}" class="empty-state"><strong>没有匹配的条目</strong><p>可更换关键词，或使用“重置筛选”查看全部资料。</p></td></tr>`;
+    if(activeFacet&&refreshFacet)renderFacetOptions();
   }
   function exportAwards() {
     const columns=Object.keys(D.awards[0]),cell=value=>'"'+String(value).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"';
@@ -129,6 +186,7 @@
     $("#detail-body").scrollTop=scroll;if(!scroll)$("#detail-title").focus({preventScroll:true});
   }
   function openCard(ref, trigger) {
+    closeFacet();
     if(detail.open)cardStack.push({ref:currentCard,scroll:$("#detail-body").scrollTop});
     else {anchor=trigger||document.activeElement;anchor?.setAttribute("aria-expanded","true");cardStack=[];}
     currentCard=ref;paintCard(ref);
@@ -155,6 +213,7 @@
   $("#copy-link").addEventListener("click",async()=>{const url=new URL(location.href),ref=currentCard;url.hash=ref.type==="document"?`doc/${ref.id}`:ref.type==="directory"?ref.view:`${ref.view}?item=${encodeURIComponent(ref.id)}`;try{await navigator.clipboard.writeText(url.href);$("#copy-link").textContent="已复制";$("#copy-status").textContent="条目链接已复制";}catch{$("#copy-status").textContent="复制未完成，请重试";}});
 
   document.addEventListener("click",event=>{
+    const facet=event.target.closest("[data-facet]");if(facet){openFacet(facet);return;}
     const source=event.target.closest("[data-source]");if(source){event.preventDefault();openSource(source.dataset.source,source);return;}
     const doc=event.target.closest("[data-document]");if(doc){event.preventDefault();openDocument(doc.dataset.document,doc);return;}
     const related=event.target.closest("[data-related-id]");if(related){openCard({type:"item",view:related.dataset.relatedView,id:related.dataset.relatedId},related);return;}
@@ -169,8 +228,8 @@
     const [path,query=""]=location.hash.slice(1).split("?"),params=new URLSearchParams(query),docId=path.startsWith("doc/")?path.slice(4):null;
     const paper=docId?D.papers.find(p=>p.note===docId):null,docView=docId?[...views.values()].find(v=>paper?v.kind==="papers":v.document===docId):null;
     currentView=docView||views.get(path)||views.values().next().value;
-    if(params.has("theme"))states.get(currentView.id).filters.group=params.get("theme");
-    if(params.get("scope")==="notes")states.get(currentView.id).filters.scope="关键章节精读";
+    if(params.has("theme"))states.get(currentView.id).filters.group=[params.get("theme")];
+    if(params.get("scope")==="notes")states.get(currentView.id).filters.scope=["关键章节精读"];
     $("#tabs").innerHTML=[...views.values()].map(view=>`<a class="tab" href="#${view.id}"${view===currentView?' aria-current="page"':""}>${esc(view.label)}<small>${view.items.length}</small></a>`).join("");
     document.title=`${currentView.label} | ${D.config.title}`;renderList(currentView);
     if(docId)openDocument(docId);else if(params.has("item")&&currentView.items.some(item=>item.id===params.get("item")))openCard({type:"item",view:currentView.id,id:params.get("item")});
