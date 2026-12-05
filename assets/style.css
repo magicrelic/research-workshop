@@ -46,7 +46,6 @@ main:focus { outline:none; }
 .search-box .quiet { padding:4px; font-size:.8125rem; }
 .result-count { flex:none; color:var(--muted); font-size:.875rem; font-variant-numeric:tabular-nums; white-space:nowrap; }
 .toolbar-actions { display:flex; justify-content:flex-end; flex-wrap:wrap; gap:6px; margin-left:auto; }
-.action-link { text-decoration:none; }
 .table-scroll { flex:1; min-height:0; overflow:auto; overscroll-behavior:contain; scrollbar-gutter:stable; border-bottom:1px solid var(--line); }
 .catalog-table { width:100%; min-width:1080px; table-layout:fixed; border-spacing:0; font-size:.875rem; line-height:1.8; }
 .catalog-table thead { position:sticky; top:0; z-index:2; background:var(--wash); }

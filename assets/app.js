@@ -32,17 +32,16 @@
 
   const allTabs=D.config.tabs.flatMap(tab=>[tab,...(tab.children||[]).map(child=>({...child,parent:tab.id}))]);
   for (const tab of allTabs) {
-    let items, columns, placeholder, entries, actions="";
+    let items, columns, placeholder, entries;
+    const actions=tab.document?`<button class="quiet" data-document="${esc(tab.document)}">结论</button>`:"";
     if (tab.kind === "awards") {
       items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],subtitle:`${raw["项目编号"]}　${raw["等级"]}`,year:raw["奖励年度"],group:raw["主题组（分析）"],people:peopleNames(raw["完整主要完成人（顺序）"]),units:[...new Set(roster(raw["完整单位名单"]))],kind:raw["奖种"],raw,search:Object.values(raw).join(" ")}));
       columns=[column("year","年度",7,true),column("title","正式项目名称",29,false,item=>titleCell(item)),column("group","主题组",15,true),column("people","完成人",18,true,item=>entityCell(item.people,3,"人")),column("units","单位",19,true,item=>entityCell(item.units,2,"家")),column("kind","奖种",12,true)];
       placeholder="搜索项目、人员、单位或技术关键词";
-      actions='<a class="quiet action-link" href="downloads/awards.xlsx" download>完整 Excel</a><button class="quiet" id="export-results">筛选 CSV</button>';
     } else if (tab.kind === "research") {
       items=D.research.map(raw=>({...raw,group:raw.type,search:JSON.stringify(raw)}));
       columns=[column("group","类型",12,true),column("title","研究主题",28,false,item=>titleCell(item)),column("summary","能力变化 / 可能贡献",29),column("question","研究问题 / 首要验证",31)];
       placeholder="搜索研究主线、能力变化、研究问题或资料编号";
-      actions='<button class="quiet" data-document="research">完整研究综述</button>';
     } else if (tab.kind === "papers") {
       items=D.papers.map(raw=>({id:raw.id,title:raw.title,subtitle:raw.note?D.documents[raw.note].title:"",group:raw.topic,publication:raw.venue,year:String(raw.year),scope:raw.note?"关键章节精读":"摘要与正文片段",raw,search:Object.values(raw).join(" ")+" "+(raw.note?plain(D.documents[raw.note].html):"")}));
       columns=[column("group","研究主题",14,true),column("title","论文题名",38,false,item=>titleCell(item,"paper-title")),column("publication","期刊 / 类型",18,true,item=>`${esc(item.publication)}<span class="subtitle">${esc(item.raw.type)}</span>`),column("year","年份",8,true),column("scope","阅读范围",22,true,item=>`${esc(item.scope)}<span class="subtitle">${esc(item.raw.reading)}</span>`)];
@@ -51,7 +50,6 @@
       items=D.sourceSets[tab.dataset].map(raw=>({id:raw.id,title:raw.title,group:raw.category,summary:raw.summary,scope:raw.evidence_type,date:raw.date,raw,search:Object.values(raw).join(" ")+" "+plain(raw.html)}));
       columns=[column("group","领域",15,true),column("title",tab.itemLabel,23,false,item=>titleCell(item)),column("summary",tab.summaryLabel,32,false,item=>`<span class="summary-text">${esc(item.summary)}</span>`),column("scope","证据类型",18,true),column("date","资料日期",12)];
       placeholder=tab.searchPlaceholder;
-      actions=`<button class="quiet" data-document="${esc(tab.document)}">${esc(tab.overviewButton)}</button>`;
     } else if (tab.kind === "catalog") {
       entries=new Map(catalogRecords(D.catalogs[tab.dataset]).map(raw=>[raw.id,{...raw,group:raw.department,subtitle:raw.programme||raw.location||"",raw,search:JSON.stringify(raw)}]));
       items=D.catalogs[tab.dataset].map(raw=>entries.get(raw.id));
@@ -65,13 +63,11 @@
         columns=[column("department","领域 / 部门",13,true),column("category","载体类型",13,true),column("title","科研载体名称",29,false,item=>titleCell(item)),column("unit","依托 / 建设单位",21,false,item=>`<span class="summary-text">${esc(item.unit)}</span>`),column("year","年度",8,true),column("status","建设状态",16,true)];
         placeholder="搜索载体、单位、类型、地区或建设内容";
       }
-      actions=`<button class="quiet" data-document="${esc(tab.document)}">${esc(tab.overviewButton)}</button>`;
-      if(tab.download)actions+=`<a class="quiet action-link" href="downloads/strategy/${esc(tab.download)}" download>完整 CSV</a>`;
     } else {
       const doc=D.documents[tab.document],parts=doc.sections.length?doc.sections:[{title:doc.title,html:withoutTitle(doc.html)}];
       items=parts.map((part,i)=>({id:`section-${i+1}`,title:part.title,group:doc.title,summary:plain(part.html),raw:part,search:plain(part.html)+" "+part.title}));
       columns=[column("title","专题",30,false,item=>titleCell(item)),column("summary","内容",70,false,item=>`<span class="summary-text">${esc(item.summary)}</span>`)];
-      placeholder="搜索专题标题与正文";actions=`<button class="quiet" data-document="${esc(tab.document)}">完整文章</button>`;
+      placeholder="搜索专题标题与正文";
     }
     for(const item of items)item.search=(item.title+" "+item.search).normalize("NFKC").toLocaleLowerCase();
     views.set(tab.id,{...tab,items,entries,columns,placeholder,actions});states.set(tab.id,{query:"",filters:{},scroll:0});
@@ -161,7 +157,6 @@
       const key=chip.dataset.key;state.filters[key]=state.filters[key].filter(value=>value!==chip.dataset.value);updateRows();
       main.querySelector(`[data-facet="${key}"],[data-filter="${key}"]`).focus({preventScroll:true});
     });
-    $("#export-results")?.addEventListener("click",exportAwards);
     updateRows();$("#list-scroll").scrollTop=state.scroll;
     $("#list-scroll").addEventListener("scroll",event=>{state.scroll=event.target.scrollTop;positionFacet();},{passive:true});
   }
@@ -181,13 +176,6 @@
     }
     $("#list-rows").innerHTML=items.length?items.map(item=>`<tr data-entry="${esc(item.id)}">${view.columns.map(col=>`<td class="cell-${col.key}">${col.render?col.render(item):esc(item[col.key])}</td>`).join("")}</tr>`).join(""):`<tr><td colspan="${view.columns.length}" class="empty-state"><strong>没有匹配的条目</strong><p>可更换关键词，或使用“重置筛选”查看全部资料。</p></td></tr>`;
     if(activeFacet&&refreshFacet)renderFacetOptions();
-  }
-  function exportAwards() {
-    const columns=Object.keys(D.awards[0]),cell=value=>'"'+String(value).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"';
-    const rows=filtered(currentView).map(item=>columns.map(key=>item.raw[key]));
-    const csv="\uFEFF"+[columns,...rows].map(row=>row.map(cell).join(",")).join("\r\n");
-    const url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"})),a=document.createElement("a");
-    a.href=url;a.download="国奖筛选结果.csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
   }
 
   const section=(title,text)=>text?`<section class="detail-section"><h3>${esc(title)}</h3><p>${esc(text)}</p></section>`:"";
@@ -212,19 +200,18 @@
     } else if(view.kind==="research") {
       body=item.html;
       if(item.sources.length)body+=`<section class="detail-section"><h3>原始来源</h3><ul class="related-list">${item.sources.map(id=>{const s=sources.get(id);return `<li><button data-source="${id}">${esc(s.title)}</button><span>${esc(s.topic||s.evidence_type)} · ${original(s.url,"原文")}</span></li>`;}).join("")}</ul></section>`;
-      links='<button class="quiet" data-document="research">完整研究综述</button>';
+      links='<button class="quiet" data-document="research">结论</button>';
     } else if(view.kind==="sources") {
       body=`<p class="publication">${esc(raw.date)}　${esc(raw.evidence_type)}</p><article class="prose">${raw.html}</article>`;links=original(raw.url,"官方原文");
     } else if(view.kind==="catalog") {
       body=`<p class="publication">${esc(raw.department)}　${esc(raw.category)}　${esc(raw.year)}　${esc(raw.status)}</p>`+section("所属专项",raw.programme)+section("任务与研究内容",raw.summary)+section("指南指标（摘录）",raw.indicators)+section("组织或承担单位",raw.unit)+section("负责人或公开汇报人",raw.lead)+section("公开编号",raw.code)+section("年度口径",raw.year_basis)+section("执行期或申报窗口",raw.period)+section("经费及口径",raw.amount)+section("上下级任务关系",raw.parent)+section("申报与实施条件",raw.conditions)+(raw.note?`<p class="scope-note">${esc(raw.note)}</p>`:"")+`<section class="detail-section"><h3>来源与定位</h3><ul>${raw.evidence.map(e=>`<li>${original(e.url,e.title)}${e.published?` · ${esc(e.published)}`:""}${e.locator?` · ${esc(e.locator)}`:""}</li>`).join("")}</ul></section>`;
-      if(raw.document)body+=`<button class="quiet" data-document="${esc(raw.document)}">相关战略解读</button>`;
+      if(raw.document)body+=`<button class="quiet" data-document="${esc(raw.document)}">结论</button>`;
       if(raw.parentId&&view.entries.has(raw.parentId))body+=`<section class="detail-section"><h3>所属任务</h3><button class="quiet" data-related-view="${esc(view.id)}" data-related-id="${esc(raw.parentId)}">${esc(view.entries.get(raw.parentId).title)}</button></section>`;
       if(raw.parentCarrier&&view.entries.has(raw.parentCarrier))body+=`<section class="detail-section"><h3>上级科研载体</h3><button class="quiet" data-related-view="${esc(view.id)}" data-related-id="${esc(raw.parentCarrier)}">${esc(view.entries.get(raw.parentCarrier).title)}</button></section>`;
       if(raw.members?.length)body+=`<section class="detail-section"><h3>${view.dataset==="policies"?"配套部署与公开案例":"指南与项目课题"}</h3><ul class="related-list">${raw.members.map(member=>`<li><button data-related-view="${esc(view.id)}" data-related-id="${esc(member.id)}">${esc(member.title)}</button><span>${esc(member.category)} · ${esc(member.year)} · ${esc(member.status)}${member.members?.length?` · ${esc(member.coverage)}`:""}</span></li>`).join("")}</ul></section>`;
       links=raw.evidence.map(e=>original(e.url,"来源原文")).join("");
-      if(raw.download)links+=`<a class="quiet action-link" href="${esc(raw.download)}" download>原文与附件资料包</a>`;
     } else {
-      body=`<article class="prose">${raw.html}</article>`;links=`<button class="quiet" data-document="${esc(view.document)}">完整文章</button>`;
+      body=`<article class="prose">${raw.html}</article>`;links=`<button class="quiet" data-document="${esc(view.document)}">结论</button>`;
     }
     return {title,group:item.group,body,links};
   }

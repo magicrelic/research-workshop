@@ -6,7 +6,6 @@ import hashlib
 import json
 import re
 import shutil
-import zipfile
 from collections import Counter
 from html import escape, unescape
 from pathlib import Path
@@ -122,15 +121,8 @@ def sync(source):
     docs.update({key: strategy / name for key, name in strategy_docs.items()})
     write_json(CONTENT / "strategy.json", read_json(strategy / "数据/在线条目.json"))
     targets = {}
-    strategy_downloads = CONTENT / "downloads/strategy"
-    strategy_downloads.mkdir(parents=True, exist_ok=True)
     for path in [*sorted((strategy / "资料包").glob("*.zip")), *sorted(strategy.glob("*.csv"))]:
-        if path.suffix == ".zip":
-            with zipfile.ZipFile(path) as archive:
-                if archive.testzip():
-                    raise ValueError(f"Corrupted strategy archive: {path.name}")
-        shutil.copyfile(path, strategy_downloads / path.name)
-        targets[path.resolve()] = "downloads/strategy/" + path.name
+        targets[path.resolve()] = None
     for p, owner in [(p, frontier) for p in papers] + [(p, applications) for p in application_papers]:
         if p["note"]:
             docs[p["id"].lower()] = owner / "精读" / p["note"]
@@ -160,7 +152,7 @@ def sync(source):
             target = (path.parent / unquote(url.split("#", 1)[0])).resolve()
             if target not in targets:
                 raise ValueError(f"Unmapped research link in {path.name}: {url}")
-            return f"[{label}]({targets[target]})"
+            return f"[{label}]({targets[target]})" if targets[target] else label
         text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", rewrite, path.read_text(encoding="utf-8"))
         dest = CONTENT / "documents" / (key + ".md")
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -176,9 +168,6 @@ def sync(source):
         ])
     CONTENT.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(awards / "跨领域历年国家科技奖励清单-20261204.csv", CONTENT / "awards.csv")
-    downloads = CONTENT / "downloads"
-    downloads.mkdir(exist_ok=True)
-    shutil.copyfile(awards / "跨领域历年国家科技奖励清单-20261204.xlsx", downloads / "awards.xlsx")
 
 
 def build():
@@ -194,6 +183,7 @@ def build():
         if len({item["id"] for item in records}) != len(records):
             raise ValueError(f"Duplicate catalog item: {name}")
         for item in records:
+            item.pop("download", None)
             if not item["title"] or not item["evidence"]:
                 raise ValueError(f"Missing catalog evidence: {item['id']}")
     with (CONTENT / "awards.csv").open(encoding="utf-8-sig", newline="") as f:
@@ -242,8 +232,6 @@ def build():
         for item in catalog_records(items):
             if item.get("document") and item["document"] not in documents:
                 raise ValueError(f"Missing catalog document: {item['id']}")
-            if item.get("download") and not (CONTENT / item["download"]).is_file():
-                raise ValueError(f"Missing catalog download: {item['id']}")
     out = ROOT / "public"
     if out.is_symlink():
         raise ValueError("Output directory cannot be a symlink")
@@ -252,8 +240,6 @@ def build():
     (out / "assets").mkdir(parents=True)
     for name in ["style.css", "app.js"]:
         shutil.copyfile(ROOT / "assets" / name, out / "assets" / name)
-    shutil.copytree(CONTENT / "downloads", out / "downloads")
-    shutil.copyfile(CONTENT / "awards.csv", out / "downloads/awards.csv")
     payload = {"config": config, "awards": awards, "research": research, "papers": papers, "sourceSets": source_sets, "documents": documents, "catalogs": catalogs}
     data = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     (out / "assets/data.js").write_text("window.RESEARCH_DATA=" + data + ";\n", encoding="utf-8")

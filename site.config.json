@@ -37,8 +37,6 @@
           "kind": "catalog",
           "dataset": "programmes",
           "document": "strategy-rd",
-          "download": "重点专项综合明细.csv",
-          "overviewButton": "专项与项目综述",
           "countUnit": "组",
           "scope": "指南、项目与课题按公开所属关系归并；未披露所属专项的项目课题以原名列示。检索与类型筛选覆盖组内任务，研发目标与获批实施状态分别保留。"
         },
@@ -48,15 +46,11 @@
           "kind": "catalog",
           "dataset": "carriers",
           "document": "strategy-carriers",
-          "download": "科研载体综合目录.csv",
-          "overviewButton": "科研载体综述",
           "countUnit": "条",
           "scope": "创新中心、实验室、创新平台、中试基地及建设方向。依托单位、下设关系和建设状态分别列示，规划与公示对象保留原状态。"
         }
       ],
-      "countUnit": "份",
-      "overviewButton": "国家与部委综述",
-      "download": "战略政策综合目录.csv"
+      "countUnit": "份"
     },
     {
       "id": "research",
@@ -78,8 +72,7 @@
           "itemLabel": "企业 / 研究",
           "summaryLabel": "技术机制与能力",
           "scope": "企业的模型、算法、训练、数据与评测突破。官方披露、技术论文与独立验证分别标注。",
-          "searchPlaceholder": "搜索企业、模型、方法、能力或研究正文",
-          "overviewButton": "企业技术突破综述"
+          "searchPlaceholder": "搜索企业、模型、方法、能力或研究正文"
         }
       ],
       "overviewLabel": "研究主线与问题"
@@ -96,8 +89,7 @@
       "itemLabel": "项目 / 应用",
       "summaryLabel": "应用与运行证据",
       "scope": "客户项目、工程集成、部署效果与持续运营。企业披露、现场试验和运营方统计分别使用。",
-      "searchPlaceholder": "搜索项目、客户、应用任务、运行或证据类型",
-      "overviewButton": "应用与运营资料"
+      "searchPlaceholder": "搜索项目、客户、应用任务、运行或证据类型"
     }
   ],
   "routeAliases": {

@@ -2,7 +2,7 @@
 
 资料截至2026年12月5日。以下104项依据第三批重点培育中试平台初步名单原文列示，状态为拟入选公示，不代表平台已建成或已提供服务。
 
-[原文附件](https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf)；[CSV数据](downloads/strategy/工信中试平台名单.csv)
+[原文附件](https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf)
 
 ## 石化化工
 
