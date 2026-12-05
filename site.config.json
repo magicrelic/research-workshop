@@ -17,17 +17,24 @@
       "children": [
         {
           "id": "programmes",
-          "label": "重点专项",
+          "label": "科研项目",
           "kind": "catalog",
           "dataset": "programmes",
           "countUnit": "条"
         },
         {
           "id": "carriers",
-          "label": "科研载体",
+          "label": "创新载体",
           "kind": "catalog",
           "dataset": "carriers",
           "countUnit": "项"
+        },
+        {
+          "id": "engineering",
+          "label": "工程示范",
+          "kind": "catalog",
+          "dataset": "engineering",
+          "countUnit": "条"
         }
       ],
       "countUnit": "份"

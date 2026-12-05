@@ -203,7 +203,9 @@ def sync(source):
     }
     strategy = source / "部委战略方向"
     strategy_data = read_json(strategy / "数据/在线条目.json")
-    strategy_data["programmes"] = read_json(strategy / "数据/重点专项指南与通知.json") + read_json(strategy / "数据/国家科研项目清单.json")
+    projects = read_json(strategy / "数据/国家科研项目清单.json")
+    strategy_data["programmes"] = read_json(strategy / "数据/重点专项指南与通知.json") + [item for item in projects if item.get("category") != "示范项目"]
+    strategy_data["engineering"] = read_json(strategy / "数据/工程示范官方条目.json")
     write_json(CONTENT / "strategy.json", strategy_data)
     targets = {}
     for path in [*sorted((strategy / "资料包").glob("*.zip")), *sorted(strategy.glob("*.csv"))]:
@@ -305,6 +307,15 @@ def build():
             host = urlsplit(evidence["url"]).hostname or ""
             if not host.endswith(".gov.cn") and host not in {"www.cae.cn", "www.nsfc.gov.cn", "www.nbsdc.cn"}:
                 raise ValueError(f"Non-government project source: {item['id']} {host}")
+    for item in catalogs["engineering"]:
+        if not all(item.get(key) for key in ["department", "year", "programme", "category", "title", "status"]):
+            raise ValueError(f"Incomplete engineering record: {item['id']}")
+        if not isinstance(item.get("regions"), list) or not isinstance(item.get("organizations"), list):
+            raise ValueError(f"Invalid engineering regions or units: {item['id']}")
+        if any(not organization.get("name") or not organization.get("role") for organization in item["organizations"]):
+            raise ValueError(f"Missing engineering unit role: {item['id']}")
+        if any(not (urlsplit(source["url"]).hostname or "").endswith(".gov.cn") for source in item["evidence"]):
+            raise ValueError(f"Non-government engineering source: {item['id']}")
     for item in catalogs["carriers"]:
         if not all(item.get(key) for key in ["department", "year", "carrier_type", "batch", "title"]):
             raise ValueError(f"Incomplete official carrier row: {item['id']}")
