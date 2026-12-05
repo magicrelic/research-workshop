@@ -15,15 +15,16 @@
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
   <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="#awards" aria-label="科研与产品方向首页">
-        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span id="site-title">科研与产品方向</span>
-      </a>
-    </div>
-    <nav id="tabs" class="tabs" aria-label="专题导航"></nav>
+    <a class="brand" href="#awards" aria-label="科研与产品方向首页">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span id="site-title">科研与产品方向</span>
+    </a>
+    <button id="navigation-toggle" class="navigation-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg><span>目录</span></button>
   </header>
-  <main id="main" tabindex="-1"><p class="loading">正在载入研讨资料…</p></main>
+  <div class="workspace">
+    <aside id="site-navigation" class="sidebar"><nav id="topic-navigation" aria-label="专题目录"></nav></aside>
+    <main id="main" tabindex="-1"><p class="loading">正在载入研讨资料…</p></main>
+  </div>
   <noscript><p>请开启 JavaScript，以使用资料检索和专题导航。</p></noscript>
   <aside id="facet-panel" class="facet-panel" role="dialog" aria-labelledby="facet-title" hidden>
     <div class="facet-heading"><h2 id="facet-title"></h2><button id="facet-close" class="quiet" aria-label="关闭筛选">×</button></div>

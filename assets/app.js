@@ -29,6 +29,20 @@
   const views = new Map(), states = new Map();
   let currentView, currentCard=null, anchor=null, cardStack=[];
   let activeFacet=null;
+  const sidebar=$("#site-navigation"),navigationToggle=$("#navigation-toggle");
+  function closeNavigation(restoreFocus=false) {
+    sidebar.classList.remove("is-open");navigationToggle.setAttribute("aria-expanded","false");
+    if(restoreFocus)navigationToggle.focus({preventScroll:true});
+  }
+  navigationToggle.addEventListener("click",()=>{
+    const open=sidebar.classList.toggle("is-open");navigationToggle.setAttribute("aria-expanded",String(open));
+    if(open)sidebar.querySelector('[aria-current="page"]').focus({preventScroll:true});
+  });
+  sidebar.addEventListener("click",event=>{const link=event.target.closest("a");if(link?.hash===location.hash&&sidebar.classList.contains("is-open"))closeNavigation(true);});
+  sidebar.addEventListener("focusout",event=>{if(sidebar.classList.contains("is-open")&&event.relatedTarget&&!sidebar.contains(event.relatedTarget)&&event.relatedTarget!==navigationToggle)closeNavigation();});
+  document.addEventListener("pointerdown",event=>{if(!sidebar.contains(event.target)&&!navigationToggle.contains(event.target))closeNavigation();});
+  document.addEventListener("keydown",event=>{if(event.key==="Escape"&&sidebar.classList.contains("is-open")){event.preventDefault();closeNavigation(true);}});
+  matchMedia("(max-width: 1239px)").addEventListener("change",()=>closeNavigation());
 
   const allTabs=D.config.tabs.flatMap(tab=>[tab,...(tab.children||[]).map(child=>({...child,parent:tab.id}))]);
   for (const tab of allTabs) {
@@ -134,20 +148,24 @@
     }
     $("#active-filters").replaceChildren(...chips);$("#filter-summary").hidden=chips.length===0;
   }
+  function renderNavigation(view) {
+    const link=(tab,label=tab.label,count="",root=false)=>`<a class="navigation-link${root?" navigation-root":""}" href="#${esc(tab.id)}"${tab.id===view.id?' aria-current="page"':""}><span>${esc(label)}</span>${count?`<span class="navigation-count">${esc(count)}</span>`:""}</a>`;
+    $("#topic-navigation").innerHTML=`<ul class="navigation-tree">${D.config.tabs.map(tab=>{
+      if(!tab.children?.length)return `<li>${link(tab,tab.label,"",true)}</li>`;
+      return `<li><h2 id="navigation-${esc(tab.id)}" class="navigation-group-title">${esc(tab.label)}</h2><ul class="navigation-children" aria-labelledby="navigation-${esc(tab.id)}">${[{...tab,label:tab.overviewLabel},...tab.children].map(child=>`<li>${link(child,child.label,tab.kind==="catalog"?`${views.get(child.id).items.length}${views.get(child.id).countUnit}`:"")}</li>`).join("")}</ul></li>`;
+    }).join("")}</ul>`;
+  }
   function renderList(view) {
     closeFacet();
-    $("#section-navigation")?.remove();
+    renderNavigation(view);
+    const parent=D.config.tabs.find(tab=>tab.id===(view.parent||view.id));
+    const title=parent.children?.length&&view.id===parent.id?parent.overviewLabel:view.label;
+    const context=parent.children?.length?`<span class="page-parent">${esc(parent.label)}</span><span class="page-divider" aria-hidden="true">/</span>`:"";
     const state=states.get(view.id);
-    main.innerHTML=`<h1 class="sr-only">${esc(view.label)}</h1><div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p><div class="toolbar-actions"><button class="quiet" id="reset-filters">重置筛选</button>${view.actions}</div></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(view,col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div>`;
+    main.innerHTML=`<div class="page-heading">${context}<h1 id="view-title">${esc(title)}</h1></div><div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p><div class="toolbar-actions"><button class="quiet" id="reset-filters">重置筛选</button>${view.actions}</div></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(view,col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div>`;
     const summary=document.createElement("div");summary.id="filter-summary";summary.className="filter-summary";summary.hidden=true;
     summary.innerHTML='<div id="active-filters" role="group" aria-label="已选筛选条件"></div><button id="clear-filters" class="quiet" type="button">清除筛选</button>';
     $("#list-scroll").before(summary);
-    const parent=D.config.tabs.find(tab=>tab.id===(view.parent||view.id));
-    if(parent.children?.length) {
-      const group=document.createElement("div");group.id="section-navigation";group.className="section-navigation";
-      group.innerHTML=`<nav class="subtabs" aria-labelledby="tab-${esc(parent.id)}">${[{id:parent.id,label:parent.overviewLabel},...parent.children].map(tab=>`<a class="subtab" href="#${tab.id}"${tab.id===view.id?' aria-current="page"':""}><span>${esc(tab.label)}</span>${parent.kind==="catalog"?`<span class="subtab-count">${views.get(tab.id).items.length}${esc(views.get(tab.id).countUnit)}</span>`:""}</a>`).join("")}</nav>`;
-      $(".site-header").append(group);
-    }
     $("#search").addEventListener("input",event=>{state.query=event.target.value;updateRows();});
     $("#clear-search").addEventListener("click",()=>{state.query="";$("#search").value="";updateRows();$("#search").focus();});
     main.querySelectorAll("[data-filter]").forEach(select=>select.addEventListener("change",()=>{state.filters[select.dataset.filter]=select.value?[select.value]:[];select.classList.toggle("active",Boolean(select.value));updateRows();}));
@@ -268,13 +286,15 @@
   });
   function render() {
     if(detail.open)closeCard();
+    const fromNavigation=sidebar.classList.contains("is-open");
+    closeNavigation();
     const [path,query=""]=location.hash.slice(1).split("?"),params=new URLSearchParams(query),docId=path.startsWith("doc/")?path.slice(4):null;
     const paper=docId?D.papers.find(p=>p.note===docId):null,docView=docId?[...views.values()].find(v=>paper?v.kind==="papers":v.document===docId||v.relatedDocuments?.includes(docId)):null;
     currentView=docView||views.get(D.config.routeAliases[path]||path)||views.values().next().value;
     if(params.has("theme"))states.get(currentView.id).filters.group=[params.get("theme")];
     if(params.get("scope")==="notes")states.get(currentView.id).filters.scope=["关键章节精读"];
-    $("#tabs").innerHTML=D.config.tabs.map(tab=>`<a id="tab-${esc(tab.id)}" class="tab" href="#${tab.id}"${tab.id===(currentView.parent||currentView.id)?' aria-current="page"':""}>${esc(tab.label)}</a>`).join("");
     renderList(currentView);
+    if(fromNavigation)main.focus({preventScroll:true});
     if(docId)openDocument(docId);else if(params.has("item")&&(currentView.entries?.has(params.get("item"))||currentView.items.some(item=>item.id===params.get("item"))))openCard({type:"item",view:currentView.id,id:params.get("item")});
   }
   document.title=D.config.title;$("#site-title").textContent=D.config.title;
