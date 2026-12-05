@@ -95,7 +95,7 @@
     return view.items.filter(matches);
   }
   function facetLabel(col) {
-    const state=states.get(currentView.id),count=col.type==="year"?Number(Boolean(state.ranges[col.key])):(state.filters[col.key]||[]).length;
+    const state=states.get(currentView.id),selected=state.filters[col.key]||[],count=col.type==="year"?Number(Boolean(state.ranges[col.key])):currentView.dataset==="applications"&&col.key==="region"?regionSelections(selected).length:selected.length;
     return `${esc(col.label)}${count?`<span class="facet-selection-count">${count}</span>`:""}${col.type&&state.sort!=="default"?`<span class="sort-selection" aria-hidden="true">${state.sort==="ascending"?"↑":"↓"}</span>`:""}`;
   }
   function filterHeader(col) {
@@ -173,6 +173,21 @@
   function hierarchyKind(key) {
     return currentView.kind==="awards"&&key==="group"?"award":currentView.dataset==="applications"&&key==="region"?"region":"";
   }
+  function regionValues(node) {
+    return [...node.values,...node.children.flatMap(child=>child.values)];
+  }
+  function regionSelections(values) {
+    const selected=new Set(values);
+    return D.applicationRegions.flatMap(root=>{
+      const all=regionValues(root),chosen=all.filter(value=>selected.has(value));
+      if(!chosen.length)return [];
+      if(chosen.length===all.length)return [{label:root.label,values:all}];
+      return [...root.values.filter(value=>selected.has(value)).map(value=>({label:value===root.label?`${root.label}境内`:value,values:[value]})),...root.children.flatMap(child=>{
+        const values=child.values.filter(value=>selected.has(value));
+        return values.length?[{label:`${root.label} · ${child.label}`,values}]:[];
+      })];
+    });
+  }
   function renderHierarchyOptions(tree,counts,selected,query,kind) {
     const chosen=new Set(selected);activeFacet.groups=new Map();
     const matches=text=>text.normalize("NFKC").toLocaleLowerCase().includes(query);
@@ -182,16 +197,17 @@
       const values=[...new Set([...own,...children.flatMap(child=>child.values)])];
       return values.length?{...node,children,values}:null;
     };
-    const items=filtered(currentView,activeFacet.key);let index=0;
-    const render=node=>{
+    const items=filtered(currentView,activeFacet.key),regionGroups=kind==="region"?new Map(D.applicationRegions.flatMap(root=>[[root.id,regionValues(root)],...root.children.map(child=>[child.id,child.values])])):null;let index=0;
+    const render=(node,depth=0)=>{
       const values=new Set(node.values),count=items.filter(item=>valuesOf(item,activeFacet.key).some(value=>values.has(value))).length;
-      if(!node.children.length&&node.values.length===1)return `<label class="facet-option"><input type="checkbox" value="${esc(node.values[0])}"${chosen.has(node.values[0])?" checked":""}><span class="facet-option-label">${esc(node.label)}</span><span class="facet-option-count" aria-label="${count} 条记录">${count}</span></label>`;
-      activeFacet.groups.set(node.id,node.values);
+      if(!(kind==="region"&&depth===0)&&!node.children.length&&node.values.length===1)return `<label class="facet-option"><input type="checkbox" value="${esc(node.values[0])}"${chosen.has(node.values[0])?" checked":""}><span class="facet-option-label">${esc(node.label)}</span><span class="facet-option-count" aria-label="${count} 条记录">${count}</span></label>`;
+      activeFacet.groups.set(node.id,kind==="region"?regionGroups.get(node.id):node.values);
       const open=!!query||activeFacet.expanded.has(node.id),id=`${kind}-fields-${index++}`;
-      const toggle=node.children.length?`<button type="button" class="facet-${kind}-toggle" data-${kind}-expand="${esc(node.id)}" aria-label="展开或收起${esc(node.label)}" aria-expanded="${open}" aria-controls="${id}"></button>`:"";
-      return `<section class="facet-${kind}-group" aria-label="${esc(node.label)}"><div class="facet-${kind}-heading">${toggle}<label class="facet-option facet-${kind}-parent"><input type="checkbox" data-${kind}-parent="${esc(node.id)}"><span class="facet-option-label">${esc(node.label)}</span><span class="facet-option-count" aria-label="${count} 条记录">${count}</span></label></div><div class="facet-${kind}-children" id="${id}"${open?"":" hidden"}>${node.children.map(render).join("")}</div></section>`;
+      const toggle=node.children.length?`<button type="button" class="facet-${kind}-toggle" data-${kind}-expand="${esc(node.id)}" aria-label="展开或收起${esc(node.label)}" aria-expanded="${open}" aria-controls="${id}"></button>`:kind==="region"&&depth===0?'<span class="facet-region-toggle-slot" aria-hidden="true"></span>':"";
+      const children=node.children.length?`<div class="facet-${kind}-children" id="${id}"${open?"":" hidden"}>${node.children.map(child=>render(child,depth+1)).join("")}</div>`:"";
+      return `<section class="facet-${kind}-group" aria-label="${esc(node.label)}"><div class="facet-${kind}-heading">${toggle}<label class="facet-option facet-${kind}-parent"><input type="checkbox" data-${kind}-parent="${esc(node.id)}"><span class="facet-option-label">${esc(node.label)}</span><span class="facet-option-count" aria-label="${count} 条记录">${count}</span></label></div>${children}</section>`;
     };
-    $("#facet-options").innerHTML=tree.map(node=>prune(node)).filter(Boolean).map(render).join("")||'<p class="facet-empty">没有匹配的选项</p>';
+    $("#facet-options").innerHTML=tree.map(node=>prune(node)).filter(Boolean).map(node=>render(node)).join("")||'<p class="facet-empty">没有匹配的选项</p>';
     syncHierarchySelection(kind);
   }
   function syncHierarchySelection(kind) {
@@ -251,15 +267,17 @@
   window.addEventListener("resize",positionFacet);
   function renderFilterChips() {
     const state=states.get(currentView.id),chips=[];
-    const addChip=(key,value,label,range=false)=>{
+    const addChip=(key,values,label,range=false)=>{
       const chip=document.createElement("button");chip.type="button";chip.className="filter-chip";chip.textContent=`${label} ×`;
-      chip.dataset.key=key;chip.dataset.value=value;if(range)chip.dataset.range="true";
+      chip.dataset.key=key;if(range)chip.dataset.range="true";else chip.dataset.values=JSON.stringify(values);
       chip.setAttribute("aria-label",`移除筛选：${label}`);chips.push(chip);
     };
     for(const col of currentView.columns) {
-      for(const value of state.filters[col.key]||[])addChip(col.key,value,`${col.label}：${value}`);
+      const selected=state.filters[col.key]||[];
+      if(currentView.dataset==="applications"&&col.key==="region")for(const group of regionSelections(selected))addChip(col.key,group.values,`${col.label}：${group.label}`);
+      else for(const value of selected)addChip(col.key,[value],`${col.label}：${value}`);
       const range=state.ranges[col.key];
-      if(range)addChip(col.key,"",`${col.label}：${range[0]===range[1]?range[0]:range.join("–")}`,true);
+      if(range)addChip(col.key,[],`${col.label}：${range[0]===range[1]?range[0]:range.join("–")}`,true);
     }
     const reset=$("#reset-filters");$("#active-filters").replaceChildren(...chips,reset);$("#filter-summary").hidden=chips.length===0;
   }
@@ -293,7 +311,10 @@
     });
     $("#active-filters").addEventListener("click",event=>{
       const chip=event.target.closest(".filter-chip");if(!chip)return;
-      const key=chip.dataset.key;if(chip.dataset.range)delete state.ranges[key];else state.filters[key]=state.filters[key].filter(value=>value!==chip.dataset.value);updateRows();
+      const key=chip.dataset.key;
+      if(chip.dataset.range)delete state.ranges[key];
+      else {const removed=new Set(JSON.parse(chip.dataset.values));state.filters[key]=state.filters[key].filter(value=>!removed.has(value));}
+      updateRows();
       main.querySelector(`[data-facet="${key}"]`).focus({preventScroll:true});
     });
     updateRows();$("#list-scroll").scrollTop=state.scroll;

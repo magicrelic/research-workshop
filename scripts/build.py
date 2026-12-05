@@ -153,7 +153,7 @@ def application_region_tree(rows, items):
         raise ValueError("Application region paths must cover each location once")
     roots = []
     for row in rows:
-        if not isinstance(row["path"], list) or not row["path"] or any(not isinstance(label, str) or not label.strip() or "/" in label for label in row["path"]):
+        if not isinstance(row["path"], list) or not 1 <= len(row["path"]) <= 2 or any(not isinstance(label, str) or not label.strip() or "/" in label for label in row["path"]):
             raise ValueError(f"Invalid application region path: {row['value']}")
         children = roots
         path = []
