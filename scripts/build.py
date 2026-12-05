@@ -168,6 +168,7 @@ def sync(source):
         ])
     CONTENT.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(awards / "三大奖专题项目详表-20261205.csv", CONTENT / "awards.csv")
+    shutil.copyfile(awards / "数据/两级领域分类-20261205.json", CONTENT / "award-fields.json")
 
 
 def build():
@@ -188,6 +189,18 @@ def build():
                 raise ValueError(f"Missing catalog evidence: {item['id']}")
     with (CONTENT / "awards.csv").open(encoding="utf-8-sig", newline="") as f:
         awards = list(csv.DictReader(f))
+    award_fields = read_json(CONTENT / "award-fields.json")
+    field_lookup = {(award["name"], field["name"]): field
+                    for award in award_fields for field in award["fields"]}
+    for item in awards:
+        pair = item["奖种"], item["评审组参考名（2023）"]
+        if pair not in field_lookup:
+            raise ValueError(f"Unknown award field: {item['序号']} {pair}")
+        if item["领域分类"] != field_lookup[pair]["id"]:
+            raise ValueError(f"Award classification path mismatch: {item['序号']}")
+        codes = item["最新编号检索归类（分析）"].split("／")
+        if not set(codes).issubset(field_lookup[pair]["codes"]):
+            raise ValueError(f"Award code/name mismatch: {item['序号']} {codes} {pair}")
     documents = {}
     for path in sorted((CONTENT / "documents").glob("*.md")):
         text = path.read_text(encoding="utf-8")
@@ -241,7 +254,7 @@ def build():
     asset_names = ["app.js", "style.css", "brand.svg"]
     for name in asset_names:
         shutil.copyfile(ROOT / "assets" / name, out / "assets" / name)
-    payload = {"config": config, "awards": awards, "research": research, "papers": papers, "sourceSets": source_sets, "documents": documents, "catalogs": catalogs}
+    payload = {"config": config, "awards": awards, "awardFields": award_fields, "research": research, "papers": papers, "sourceSets": source_sets, "documents": documents, "catalogs": catalogs}
     data = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     (out / "assets/data.js").write_text("window.RESEARCH_DATA=" + data + ";\n", encoding="utf-8")
     index = (ROOT / "index.html").read_text(encoding="utf-8")

@@ -25,6 +25,7 @@
   const roster = text => text.split(/\r?\n/).map(line=>line.replace(/^\s*\d+\s*[.、．]\s*/,"").trim()).filter(Boolean);
   const peopleNames = text => [...new Set(roster(text).map(name=>name.replace(/[（(][^）)]*[）)]/g,"").trim()).filter(Boolean))];
   const entityCell = (names,limit,label) => names.length?`${esc(names.slice(0,limit).join("、"))}${names.length>limit?"…":""}<span class="subtitle">共 ${names.length} ${label}</span>`:'<span class="muted">未列示</span>';
+  const awardFieldLabel = field => `${field.name}（${field.codes.join("／")}）`;
   const facetPanel = $("#facet-panel");
   const views = new Map(), states = new Map();
   let currentView, currentCard=null, anchor=null, cardStack=[];
@@ -49,8 +50,8 @@
     let items, columns, placeholder, entries;
     const actions=tab.document?`<button class="quiet" data-document="${esc(tab.document)}">结论</button>`:"";
     if (tab.kind === "awards") {
-      items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],subtitle:`${raw["原始获奖编号"]}　${raw["等级"]}`,year:raw["奖励年度"],group:raw["领域分类"],people:peopleNames(raw["完整主要完成人（顺序）"]),units:[...new Set(roster(raw["完整单位名单"]))],kind:raw["奖种"],raw,search:Object.values(raw).join(" ")}));
-      columns=[column("year","年度",7,true),column("title","正式项目名称",35,false,item=>titleCell(item)),column("group","领域分类",18,true),column("people","完成人",19,true,item=>entityCell(item.people,3,"人")),column("units","单位",21,true,item=>entityCell(item.units,2,"家"))];
+      items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],subtitle:`${raw["原始获奖编号"]}　${raw["等级"]}`,year:raw["奖励年度"],group:`${raw["奖种"]}／${raw["评审组参考名（2023）"]}`,domain:raw["评审组参考名（2023）"],domainCodes:raw["最新编号检索归类（分析）"],people:peopleNames(raw["完整主要完成人（顺序）"]),units:[...new Set(roster(raw["完整单位名单"]))],kind:raw["奖种"],raw,search:Object.values(raw).join(" ")}));
+      columns=[column("year","年度",7,true),column("title","正式项目名称",35,false,item=>titleCell(item)),column("group","领域分类",18,true,item=>`<span class="award-parent-name">${esc(item.kind)}</span><span class="subtitle">${esc(item.domain)}（${esc(item.domainCodes)}）</span>`),column("people","完成人",19,true,item=>entityCell(item.people,3,"人")),column("units","单位",21,true,item=>entityCell(item.units,2,"家"))];
       placeholder="搜索项目、人员、单位或技术关键词";
     } else if (tab.kind === "research") {
       items=D.research.map(raw=>({...raw,group:raw.type,search:JSON.stringify(raw)}));
@@ -115,24 +116,55 @@
     const {key}=activeFacet,state=states.get(currentView.id),selected=state.filters[key]||[],counts=new Map();
     for(const item of filtered(currentView,key))for(const value of new Set(valuesOf(item,key)))counts.set(value,(counts.get(value)||0)+1);
     const query=$("#facet-search").value.normalize("NFKC").trim().toLocaleLowerCase();
+    if(currentView.kind==="awards"&&key==="group") {
+      renderAwardFieldOptions(counts,selected,query);positionFacet();return;
+    }
     const options=[...new Set(currentView.items.flatMap(item=>valuesOf(item,key)))].filter(value=>(counts.has(value)||selected.includes(value))&&value.normalize("NFKC").toLocaleLowerCase().includes(query));
     options.sort(key==="year"?(a,b)=>Number(b)-Number(a):(a,b)=>(counts.get(b)||0)-(counts.get(a)||0)||a.localeCompare(b,"zh-CN"));
     $("#facet-options").innerHTML=options.length?options.map(value=>`<label class="facet-option"><input type="checkbox" value="${esc(value)}"${selected.includes(value)?" checked":""}><span class="facet-option-label">${esc(value)}</span><span class="facet-option-count" aria-label="${counts.get(value)||0} 条记录">${counts.get(value)||0}</span></label>`).join(""):'<p class="facet-empty">没有匹配的选项</p>';
     positionFacet();
   }
+  function renderAwardFieldOptions(counts,selected,query) {
+    const chosen=new Set(selected);activeFacet.groups=new Map();
+    const matches=text=>text.normalize("NFKC").toLocaleLowerCase().includes(query);
+    $("#facet-options").innerHTML=D.awardFields.map((award,index)=>{
+      const fields=award.fields.filter(field=>(counts.has(field.id)||chosen.has(field.id))&&(!query||matches(award.name)||matches(awardFieldLabel(field))));
+      if(!fields.length)return "";
+      activeFacet.groups.set(award.name,fields.map(field=>field.id));
+      const count=fields.reduce((sum,field)=>sum+(counts.get(field.id)||0),0),open=!!query||activeFacet.expanded.has(award.name),id=`award-fields-${index}`;
+      return `<section class="facet-award-group" aria-label="${esc(award.name)}的领域"><div class="facet-award-heading"><button type="button" class="facet-award-toggle" data-award-expand="${esc(award.name)}" aria-label="展开或收起${esc(award.name)}的领域" aria-expanded="${open}" aria-controls="${id}"></button><label class="facet-option facet-award-parent"><input type="checkbox" data-award-parent="${esc(award.name)}"><span class="facet-option-label">${esc(award.name)}</span><span class="facet-option-count">${count}</span></label></div><div class="facet-award-children" id="${id}"${open?"":" hidden"}>${fields.map(field=>`<label class="facet-option"><input type="checkbox" value="${esc(field.id)}"${chosen.has(field.id)?" checked":""}><span class="facet-option-label">${esc(awardFieldLabel(field))}</span><span class="facet-option-count" aria-label="${counts.get(field.id)||0} 条记录">${counts.get(field.id)||0}</span></label>`).join("")}</div></section>`;
+    }).join("")||'<p class="facet-empty">没有匹配的领域</p>';
+    syncAwardFieldSelection();
+  }
+  function syncAwardFieldSelection() {
+    const selected=new Set(states.get(currentView.id).filters.group||[]);
+    for(const input of $("#facet-options").querySelectorAll('input[data-award-parent]')) {
+      const values=activeFacet.groups.get(input.dataset.awardParent),chosen=values.filter(value=>selected.has(value)).length;
+      input.checked=chosen===values.length;input.indeterminate=chosen>0&&chosen<values.length;
+    }
+    for(const input of $("#facet-options").querySelectorAll('.facet-award-children input'))input.checked=selected.has(input.value);
+  }
   function openFacet(trigger) {
     if(activeFacet?.trigger===trigger){closeFacet(true);return;}
-    closeFacet();activeFacet={key:trigger.dataset.facet,trigger};trigger.setAttribute("aria-expanded","true");
+    closeFacet();activeFacet={key:trigger.dataset.facet,trigger,expanded:new Set()};trigger.setAttribute("aria-expanded","true");
     const col=currentView.columns.find(col=>col.key===activeFacet.key);
     $("#facet-title").textContent=`筛选${col.label}`;$("#facet-search").value="";$("#facet-search").placeholder=`搜索${col.label}`;
     facetPanel.hidden=false;renderFacetOptions();$("#facet-search").focus({preventScroll:true});
   }
   $("#facet-search").addEventListener("input",renderFacetOptions);
+  $("#facet-options").addEventListener("click",event=>{
+    const button=event.target.closest('[data-award-expand]');if(!button)return;
+    const open=button.getAttribute("aria-expanded")!=="true",award=button.dataset.awardExpand;
+    button.setAttribute("aria-expanded",String(open));document.getElementById(button.getAttribute("aria-controls")).hidden=!open;
+    if(open)activeFacet.expanded.add(award);else activeFacet.expanded.delete(award);positionFacet();
+  });
   $("#facet-options").addEventListener("change",event=>{
     const checkbox=event.target.closest('input[type="checkbox"]');if(!checkbox)return;
     const state=states.get(currentView.id),key=activeFacet.key,selected=new Set(state.filters[key]||[]);
-    if(checkbox.checked)selected.add(checkbox.value);else selected.delete(checkbox.value);
+    const values=checkbox.dataset.awardParent?activeFacet.groups.get(checkbox.dataset.awardParent):[checkbox.value];
+    for(const value of values)if(checkbox.checked)selected.add(value);else selected.delete(value);
     state.filters[key]=[...selected];updateRows(false);
+    if(currentView.kind==="awards"&&key==="group")syncAwardFieldSelection();
   });
   $("#facet-clear").addEventListener("click",()=>{states.get(currentView.id).filters[activeFacet.key]=[];updateRows();});
   $("#facet-close").addEventListener("click",()=>closeFacet(true));
