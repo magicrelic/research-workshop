@@ -1,7 +1,5 @@
 # 全球与中国产业先进成果
 
-更新：2026年12月5日。
-
 产业前沿正在从模型能力扩展到可持续工作的系统：智能体优化真实算法，工业模型参与生产控制，机器人向陌生环境迁移，专业软件连接生成设计与仿真，遥感和气象模型进入行业产品，通信与能源设施也在改变其系统架构。
 
 ## 值得关注的变化
@@ -56,7 +54,6 @@
 
 来源：[NVIDIA产品发布](https://blogs.nvidia.com/blog/nvidia-earth-2-open-models/)；[NVIDIA技术更新](https://developer.nvidia.com/blog/turn-your-latest-observations-into-timely-weather-decisions-with-nvidia-earth-2)。
 
-
 ## 信息科学
 
 ### Google AlphaEvolve：算法智能体进入物流与软件生产
@@ -72,7 +69,6 @@
 **进展：** 商业产品；2026-07-10。物流和IDE指标分别对应各客户的具体任务与基线。
 
 来源：[Google Cloud产品发布](https://cloud.google.com/blog/products/ai-machine-learning/alphaevolve-is-available-for-everyone)；[Google Cloud产品及应用介绍](https://cloud.google.com/blog/products/ai-machine-learning/alphaevolve-on-google-cloud)。
-
 
 ## 工程技术科学
 
@@ -90,7 +86,6 @@
 
 来源：[Synopsys产品发布](https://news.synopsys.com/2026-03-11-Synopsys-Launches-Ansys-2026-R1-to-Re-Engineer-Engineering-with-Joint-Solutions-and-AI-Powered-Products)。
 
-
 ## 力学
 
 ### PhysicsX CAD-P：智能体重建可编辑的参数化CAD
@@ -107,7 +102,6 @@
 
 来源：[PhysicsX产品演示](https://www.physicsx.ai/resources/making-engineering-designs-explorable-with-ai-agents-introducing-cad-p)。
 
-
 ## 国土资源
 
 ### 三体计算星座：星间协同与在轨大模型计算
@@ -123,7 +117,6 @@
 **进展：** 在轨验证；2026-02-13。目前公开进展为在轨试验和应用验证。
 
 来源：[新华社转科技日报在轨进展报道](https://www3.xinhuanet.com/tech/20260213/269a5565afda44a48c527c05f9868cfb/c.html)。
-
 
 ## 电子信息
 
@@ -155,7 +148,6 @@
 
 来源：[NVIDIA供应与出货进展](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/default.aspx)；[NVIDIA平台发布](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Vera-Rubin-Opens-Agentic-AI-Frontier/)。
 
-
 ## 工程建设
 
 ### 中铁“领航号”：超大直径盾构的超长距离智能掘进
@@ -171,7 +163,6 @@
 **进展：** 工程应用；2026-08-03。11.325公里为完整工程系统的施工纪录。
 
 来源：[中国中铁工程进展](https://www.crecg.com/web/xwzx61/gsyw87/2026080410395543233/index.html)；[中国中铁智能掘进系统介绍](https://www.crecg.com/web/xwzx61/gsyw87/2025021110051398843/index.html)。
-
 
 ## 先进制造
 
@@ -203,7 +194,6 @@
 
 来源：[Siemens工厂及产品发布](https://press.siemens.com/global/en/pressrelease/siemens-partners-nvidia-advance-ai-driven-autonomous-factories)。
 
-
 ## 能源
 
 ### 宁德时代天恒钠电：面向场站的下一代储能系统
@@ -219,7 +209,6 @@
 **进展：** 产品发布；2026-06-22。指标为发布条件下的规格与测试；9月首交及全年1GWh为该次发布的交付安排。
 
 来源：[CATL产品发布](https://www.catl.com/news/10052.html)。
-
 
 ## 机械与制造
 
@@ -279,7 +268,6 @@
 
 来源：[Google DeepMind产品与产线验证](https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/)。
 
-
 ## 能源与动力
 
 ### 宁德时代宜宾：AI与微电网协同的电池制造体系
@@ -295,7 +283,6 @@
 **进展：** 生产应用；2026-01-15。56%对应整组技术与管理措施，统计基线采用灯塔项目评价口径。
 
 来源：[CATL灯塔工厂介绍](https://www.catl.com/en/news/6652.html)。
-
 
 ## 电子与科学仪器
 
@@ -313,7 +300,6 @@
 
 来源：[ZEISS产品发布](https://www.zeiss.com/metrology/en/about-us/newsroom/2026/industrial-quality-software.html)。
 
-
 ## 计算机与自动控制
 
 ### 中控TPT＋UCS：流程工厂进入自主运行
@@ -330,7 +316,6 @@
 
 来源：[中控技术产品与应用进展](https://www.supcon.com/news/1110.html)；[中控TPT产品文档](https://supcontpt.supcon.com/help/712886830755909)。
 
-
 ## 土木建筑
 
 ### Built Robotics：光伏桩基施工全流程机器人
@@ -346,7 +331,6 @@
 **进展：** 商业产品；2026年产品版本。装载量和精度为产品配置参数。
 
 来源：[Built Robotics产品介绍](https://www.builtrobotics.com/solutions/solar-piling)。
-
 
 ## 水利
 
@@ -378,7 +362,6 @@
 
 来源：[Bentley与PUB应用介绍](https://www.bentley.com/en/user-stories/water-leak-detection-ai-hydraulic-modeling/)。
 
-
 ## 交通运输
 
 ### 百度Apollo Go：国内规模运营与海外无人驾驶拓展
@@ -408,7 +391,6 @@
 **进展：** 规模运营；2026-06统计版本。安全结果适用于公布的运行区域、道路与统计方法。
 
 来源：[Waymo运营数据](https://waymo.com/safety/impact/)。
-
 
 ## 标准计量与文体科技
 
@@ -440,7 +422,6 @@
 
 来源：[FIFA赛事技术发布](https://inside.fifa.com/innovation/news/offside-decisions-referee-body-cams-innovation-world-cup-2026)。
 
-
 ## 生态环境
 
 ### AlphaEarth与MapBiomas：地球基础表征进入专业制图
@@ -470,7 +451,6 @@
 **进展：** 平台运行；2026-10平台版本。资产、排放来源及城市为不同统计层级；结果包含模型估算。
 
 来源：[Climate TRACE平台](https://climatetrace.org/)。
-
 
 ## 气候变化与自然灾害监测
 
@@ -502,7 +482,6 @@
 
 来源：[新华社防汛应用报道](https://www.news.cn/20260703/80731abc89364de3bab42b5da915feae/c.html)。
 
-
 ## 网络与通信
 
 ### Nokia、NVIDIA与T-Mobile：AI-RAN进入真实商用网络
@@ -518,7 +497,6 @@
 **进展：** 商用网验证；2026-12-03。当前属于商业网络中的新架构验证，后续6G能力仍在演进。
 
 来源：[T-Mobile商用网进展](https://www.t-mobile.com/news/network/t-mobile-brings-ai-ran-to-life-on-its-commercial-network)；[Nokia网络应用进展](https://www.nokia.com/newsroom/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile/)。
-
 
 ## 资源勘探调查
 

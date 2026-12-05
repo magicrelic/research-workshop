@@ -44,6 +44,31 @@ def sections(html, level):
     ]
 
 
+PROCESS_COPY = re.compile(
+    r"资料(?:截至|更新)|公开资料截至|阅读范围[：:]|期刊题录核对|正式年份核对|"
+    r"未取得正文|尚未取得全文|当前取得|当前阅读范围|当前登记|待精读|后续重点追踪|本次整理|本次引用|"
+    r"资料尚未收录|逐项列示|非全名单|完整批次表|单体资料收录|存档底本|所存公开稿|"
+    r"\[存档\]|>\s*存档\s*</a>|(?:^|\n)更新[：:]\s*\d{4}", re.M
+)
+
+
+def validate_public_copy(name, text):
+    match = PROCESS_COPY.search(text)
+    if match:
+        raise ValueError(f"Public copy contains an internal note in {name}: {match[0]}")
+
+
+def public_catalogs(catalogs):
+    for items in catalogs.values():
+        for item in catalog_records(items):
+            for field in ["note", "unit_basis", "responsibility_note", "year_basis", "old_ids", "download"]:
+                item.pop(field, None)
+            for evidence in item["evidence"]:
+                for field in ["archive", "sha256"]:
+                    evidence.pop(field, None)
+    return catalogs
+
+
 def research_graph(graph, sources):
     labels = {column["id"]: column["label"] for column in graph["columns"]}
     if list(labels) != ["direction", "bottleneck", "question"]:
@@ -91,10 +116,10 @@ def research_document(graph, sources):
                 continue
             html.append(f"<h3>{escape(node['title'])}</h3>")
             if node["status"]:
-                html.append(f"<p>{escape(node['status'])}的研究问题。</p>")
+                html.append(f"<p>阶段：{escape(node['status'])}</p>")
             html.append(node["html"])
             html.append("<ul>" + "".join(
-                f"<li><a target='_blank' rel='noopener noreferrer' href='{escape(sources[sid]['url'], quote=True)}'>{escape(sources[sid]['title'])}</a>；{escape(sources[sid]['reading'])}</li>"
+                f"<li><a target='_blank' rel='noopener noreferrer' href='{escape(sources[sid]['url'], quote=True)}'>{escape(sources[sid]['title'])}</a></li>"
                 for sid in node["sources"]
             ) + "</ul>")
     body = "\n".join(html)
@@ -250,9 +275,14 @@ def build():
         codes = item["最新编号检索归类（分析）"].split("／")
         if not set(codes).issubset(field_lookup[pair]["codes"]):
             raise ValueError(f"Award code/name mismatch: {item['序号']} {codes} {pair}")
+        for field in ["证据适用范围", "资料覆盖", "关联状态", "对应依据"]:
+            item.pop(field, None)
+        for field in ["技术创新点（来源归纳）", "应用及科学影响（公开披露）"]:
+            validate_public_copy(f"awards/{item['序号']}/{field}", item[field])
     documents = {}
     for path in sorted((CONTENT / "documents").glob("*.md")):
         text = path.read_text(encoding="utf-8")
+        validate_public_copy(path.name, text)
         title = re.search(r"^# (.+)$", text, re.M)
         if not title:
             raise ValueError(f"Document needs a title: {path}")
@@ -260,9 +290,21 @@ def build():
         html = re.sub(r'<a href="(https?://[^"]+)"', r'<a target="_blank" rel="noopener noreferrer" href="\1"', html)
         documents[path.stem] = {"title": title[1], "html": html, "sections": sections(html, 2)}
     source_sets = {name: source_items(items, documents[name]["html"]) for name, items in source_sets.items()}
+    for item in papers + [item for items in source_sets.values() for item in items]:
+        item.pop("reading", None)
+    catalogs = public_catalogs(catalogs)
     frontier_sources = {item["id"]: item for item in papers + source_sets["breakthroughs"]}
     research = research_graph(read_json(CONTENT / "research.json"), frontier_sources)
     documents["research"] = research_document(research, frontier_sources)
+    for node in research["nodes"]:
+        validate_public_copy(node["id"], node["html"])
+    for dataset, items in catalogs.items():
+        for item in catalog_records(items):
+            for key in ["title", "summary", "status", "unit", "coverage", "conditions", "supervising_unit"]:
+                validate_public_copy(f"{dataset}/{item['id']}/{key}", item.get(key, ""))
+    app = (ROOT / "assets/app.js").read_text(encoding="utf-8")
+    if re.search(r'class=["\'][^"\']*\b(?:scope-note|subtitle)\b', app):
+        raise ValueError("Public UI must not render note banners or subtitle annotations")
     tabs = [view for tab in config["tabs"] for view in [tab, *tab.get("children", [])]]
     ids = [tab["id"] for tab in tabs]
     if len(set(ids)) != len(ids):
@@ -285,6 +327,9 @@ def build():
         if p["note"] and p["note"] not in documents:
             raise ValueError(f"Missing paper note: {p['id']}")
     for doc in documents.values():
+        for target in re.findall(r'''(?:href|src)=["']([^"']+)["']''', doc["html"]):
+            if not target.startswith(("https://", "http://", "#")):
+                raise ValueError(f"Public document contains a local or unsupported link: {target}")
         for route in re.findall(r'href="#doc/([^"#?]+)', doc["html"]):
             if route not in documents:
                 raise ValueError(f"Broken document route: {route}")

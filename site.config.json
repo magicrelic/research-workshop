@@ -29,7 +29,6 @@
       ],
       "dataset": "policies",
       "overviewLabel": "战略政策",
-      "scope": "国家、中央两办、国务院及五部委部署。正式文件与配套解读归并展示，实施行动和公布案例可在对应政策中查看。",
       "children": [
         {
           "id": "programmes",
@@ -37,8 +36,7 @@
           "kind": "catalog",
           "dataset": "programmes",
           "document": "strategy-rd",
-          "countUnit": "组",
-          "scope": "指南、项目与课题按公开所属关系归并；未披露所属专项的项目课题以原名列示。检索与类型筛选覆盖组内任务，研发目标与获批实施状态分别保留。"
+          "countUnit": "组"
         },
         {
           "id": "carriers",
@@ -70,7 +68,6 @@
           "document": "breakthroughs",
           "itemLabel": "企业 / 研究",
           "summaryLabel": "技术机制与能力",
-          "scope": "企业的模型、算法、训练、数据与评测突破。官方披露、技术论文与独立验证分别标注。",
           "searchPlaceholder": "搜索企业、模型、方法、能力或研究正文"
         }
       ],
@@ -87,7 +84,6 @@
       ],
       "itemLabel": "企业与成果",
       "summaryLabel": "关键突破与代表进展",
-      "scope": "全球与中国的产业先进成果、关键技术推进和产品进展。",
       "searchPlaceholder": "搜索企业、成果、关键技术或行业进展"
     }
   ],
