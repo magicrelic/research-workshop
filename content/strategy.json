@@ -8,7 +8,7 @@
       "year": "2026",
       "date": "2026-03-13",
       "status": "公开发布",
-      "unit": "国家规划",
+      "unit": "",
       "summary": "十五五规划纲要",
       "document": "strategy-national",
       "evidence": [
@@ -28,7 +28,7 @@
       "year": "2025",
       "date": "2025-08-26",
       "status": "公开发布",
-      "unit": "国家规划",
+      "unit": "",
       "summary": "国务院关于深入实施人工智能加行动的意见",
       "document": "strategy-national",
       "evidence": [
@@ -48,7 +48,7 @@
       "year": "2026",
       "date": "2026-09-29",
       "status": "公开发布",
-      "unit": "科技部",
+      "unit": "",
       "summary": "十五五时期推进科技强国建设新闻发布会",
       "document": "strategy-most",
       "evidence": [
@@ -68,7 +68,7 @@
       "year": "2026",
       "date": "2026-01-27",
       "status": "公开发布",
-      "unit": "科技部",
+      "unit": "",
       "summary": "全国科技工作会议工作报告",
       "document": "strategy-most",
       "evidence": [
@@ -88,7 +88,7 @@
       "year": "2026",
       "date": "2026-10-21",
       "status": "公开发布",
-      "unit": "科技部",
+      "unit": "",
       "summary": "科技创新和产业创新深度融合政策解读",
       "document": "strategy-most",
       "evidence": [
@@ -108,7 +108,7 @@
       "year": "2026",
       "date": "2026-11-10",
       "status": "公开发布",
-      "unit": "科技部",
+      "unit": "",
       "summary": "国家重点研发计划数学力学等五个重点专项2026年度申报指南通知",
       "document": "strategy-most",
       "evidence": [
@@ -128,7 +128,7 @@
       "year": "2026",
       "date": "2026-02-24",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "着力强化科技创新有力支撑一网四化",
       "document": "strategy-mot",
       "evidence": [
@@ -148,7 +148,7 @@
       "year": "2026",
       "date": "2026-08-11",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "综合交通运输标准化发展十五五规划政策解读",
       "document": "strategy-mot",
       "evidence": [
@@ -168,7 +168,7 @@
       "year": "2026",
       "date": "2026-11-20",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "绿色交通发展十五五规划",
       "document": "strategy-mot",
       "evidence": [
@@ -188,7 +188,7 @@
       "year": "2025",
       "date": "2025-09-26",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "人工智能加交通运输实施意见",
       "document": "strategy-mot",
       "evidence": [
@@ -208,7 +208,7 @@
       "year": "2026",
       "date": "2026-06-25",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "人工智能加交通运输典型应用场景创新行动方案",
       "document": "strategy-mot",
       "evidence": [
@@ -228,7 +228,7 @@
       "year": "2026",
       "date": "2026-07-23",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "第一批人工智能加交通运输典型应用场景项目通知",
       "document": "strategy-mot",
       "evidence": [
@@ -248,7 +248,7 @@
       "year": "2026",
       "date": "2026-09-30",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "科技创新平台布局新增方向需求征集",
       "document": "strategy-mot",
       "evidence": [
@@ -268,7 +268,7 @@
       "year": "2026",
       "date": "2026-10-12",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "铁路科技创新十五五规划",
       "document": "strategy-mot",
       "evidence": [
@@ -288,7 +288,7 @@
       "year": "2026",
       "date": "2026-09-16",
       "status": "公开发布",
-      "unit": "自然资源部",
+      "unit": "",
       "summary": "十五五自然资源科技工作部署会",
       "document": "strategy-mnr",
       "evidence": [
@@ -308,7 +308,7 @@
       "year": "2026",
       "date": "2026-11-11",
       "status": "公开发布",
-      "unit": "自然资源部",
+      "unit": "",
       "summary": "人工智能加自然资源实施意见",
       "document": "strategy-mnr",
       "evidence": [
@@ -328,7 +328,7 @@
       "year": "2026",
       "date": "2026-06-02",
       "status": "公开发布",
-      "unit": "住房城乡建设部",
+      "unit": "",
       "summary": "城市更新十五五规划",
       "document": "strategy-mohurd",
       "evidence": [
@@ -348,7 +348,7 @@
       "year": "2026",
       "date": "2026-06-15",
       "status": "公开发布",
-      "unit": "住房城乡建设部",
+      "unit": "",
       "summary": "城市更新十五五规划政策吹风会",
       "document": "strategy-mohurd",
       "evidence": [
@@ -368,7 +368,7 @@
       "year": "2026",
       "date": "2026-12-02",
       "status": "公开发布",
-      "unit": "住房城乡建设部",
+      "unit": "",
       "summary": "人工智能加城市治理行动意见",
       "document": "strategy-mohurd",
       "evidence": [
@@ -388,7 +388,7 @@
       "year": "2026",
       "date": "2026-07-21",
       "status": "公开发布",
-      "unit": "住房城乡建设部",
+      "unit": "",
       "summary": "科技成果数据中心征集区域中心建设意向单位",
       "document": "strategy-mohurd",
       "evidence": [
@@ -408,7 +408,7 @@
       "year": "2026",
       "date": "2026-10-22",
       "status": "公开发布",
-      "unit": "工业和信息化部",
+      "unit": "",
       "summary": "产业基础能力提升十五五规划",
       "document": "strategy-miit",
       "evidence": [
@@ -428,7 +428,7 @@
       "year": "2026",
       "date": "2026-10-22",
       "status": "公开发布",
-      "unit": "工业和信息化部",
+      "unit": "",
       "summary": "产业基础能力提升十五五规划官方说明",
       "document": "strategy-miit",
       "evidence": [
@@ -448,7 +448,7 @@
       "year": "2026",
       "date": "2026-01-07",
       "status": "公开发布",
-      "unit": "工业和信息化部",
+      "unit": "",
       "summary": "人工智能加制造专项行动实施意见",
       "document": "strategy-miit",
       "evidence": [
@@ -468,7 +468,7 @@
       "year": "2026",
       "date": "2026-09-11",
       "status": "公开发布",
-      "unit": "工业和信息化部",
+      "unit": "",
       "summary": "人工智能加软件专项行动实施方案",
       "document": "strategy-miit",
       "evidence": [
@@ -488,7 +488,7 @@
       "year": "2026",
       "date": "2026-09-11",
       "status": "公开发布",
-      "unit": "工业和信息化部",
+      "unit": "",
       "summary": "人工智能加软件专项行动实施方案官方解读",
       "document": "strategy-miit",
       "evidence": [
@@ -508,7 +508,7 @@
       "year": "2026",
       "date": "2026-09-29",
       "status": "公开发布",
-      "unit": "科技部",
+      "unit": "",
       "summary": "十五五时期推进科技强国建设发布会文字实录",
       "document": "strategy-most",
       "evidence": [
@@ -528,7 +528,7 @@
       "year": "2026",
       "date": "2026-08-11",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "综合交通运输标准化发展十五五规划正式通知",
       "document": "strategy-mot",
       "evidence": [
@@ -548,7 +548,7 @@
       "year": "2026",
       "date": "2026-11-04",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "第一批科技创新平台正式入选湖南两项",
       "document": "strategy-mot",
       "evidence": [
@@ -568,7 +568,7 @@
       "year": "2026",
       "date": "2026-07-15",
       "status": "公开发布",
-      "unit": "自然资源部",
+      "unit": "",
       "summary": "全国地质灾害防治十五五实施方案原文附件",
       "document": "strategy-mnr",
       "evidence": [
@@ -588,7 +588,7 @@
       "year": "2026",
       "date": "2026-08-04",
       "status": "公开发布",
-      "unit": "自然资源部",
+      "unit": "",
       "summary": "十五五全国地质灾害防治重点任务",
       "document": "strategy-mnr",
       "evidence": [
@@ -608,7 +608,7 @@
       "year": "2026",
       "date": "2026-06-16",
       "status": "公开发布",
-      "unit": "自然资源部",
+      "unit": "",
       "summary": "十五五新一轮找矿突破战略行动部署",
       "document": "strategy-mnr",
       "evidence": [
@@ -628,7 +628,7 @@
       "year": "2026",
       "date": "2026-02-05",
       "status": "公开发布",
-      "unit": "自然资源部",
+      "unit": "",
       "summary": "中国地质科学院2026科技创新部署",
       "document": "strategy-mnr",
       "evidence": [
@@ -648,7 +648,7 @@
       "year": "2026",
       "date": "2026-08-17",
       "status": "公开发布",
-      "unit": "住房城乡建设部",
+      "unit": "",
       "summary": "辽宁住建厅组织推荐住建部2026国家重点研发专项",
       "document": "strategy-mohurd",
       "evidence": [
@@ -668,7 +668,7 @@
       "year": "2026",
       "date": "2026-01-13",
       "status": "公开发布",
-      "unit": "工业和信息化部",
+      "unit": "",
       "summary": "推动工业互联网平台高质量发展行动方案2026至2028年",
       "document": "strategy-miit",
       "evidence": [
@@ -688,7 +688,7 @@
       "year": "2026",
       "date": "2026-10-23",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "综合交通枢纽发展十五五规划",
       "document": "strategy-mot",
       "evidence": [
@@ -708,7 +708,7 @@
       "year": "2026",
       "date": "2026-01-28",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "综合交通运输大模型智能体典型案例第一批名单",
       "document": "strategy-mot",
       "evidence": [
@@ -728,7 +728,7 @@
       "year": "2025",
       "date": "2025-12-31",
       "status": "公开发布",
-      "unit": "交通运输部",
+      "unit": "",
       "summary": "第一批部科技创新平台申报与布局方向",
       "document": "strategy-mot",
       "evidence": [
@@ -748,7 +748,7 @@
       "year": "2026",
       "date": "2026-11-11",
       "status": "公开发布",
-      "unit": "自然资源部",
+      "unit": "",
       "summary": "自然资源领域重点方向AI应用场景八个专栏附件",
       "document": "strategy-mnr",
       "evidence": [
@@ -768,7 +768,7 @@
       "year": "2026",
       "date": "2026-11-05",
       "status": "公开发布",
-      "unit": "工业和信息化部",
+      "unit": "",
       "summary": "第三批重点培育中试平台初步名单原文附件",
       "document": "strategy-miit",
       "evidence": [
@@ -788,7 +788,7 @@
       "year": "2026",
       "date": "2026-01-13",
       "status": "公开发布",
-      "unit": "工业和信息化部",
+      "unit": "",
       "summary": "工业互联网平台行动方案2026至2028年政策解读",
       "document": "strategy-miit",
       "evidence": [
@@ -808,7 +808,7 @@
       "year": "2026",
       "date": "2026-06-08",
       "status": "公开发布",
-      "unit": "住房城乡建设部",
+      "unit": "",
       "summary": "城市更新十五五规划政策吹风会五大亮点",
       "document": "strategy-mohurd",
       "evidence": [
@@ -828,7 +828,7 @@
       "year": "2026",
       "date": "2026-09-10",
       "status": "公开发布",
-      "unit": "科技部",
+      "unit": "",
       "summary": "工程科学与复杂系统2026年度国家重点研发专项指南编制部署",
       "document": "strategy-most",
       "evidence": [
@@ -848,7 +848,7 @@
       "year": "2026",
       "date": "2026-08-07",
       "status": "公开发布",
-      "unit": "住房城乡建设部",
+      "unit": "",
       "summary": "住建部城镇可持续发展2026专项申报通知全文",
       "document": "strategy-mohurd",
       "evidence": [
@@ -868,7 +868,7 @@
       "year": "2026",
       "date": "2026-12-04",
       "status": "公开发布",
-      "unit": "工业和信息化部",
+      "unit": "",
       "summary": "高端科研仪器研制等9个重点专项2026年度正式通知",
       "document": "strategy-miit",
       "evidence": [
@@ -888,7 +888,7 @@
       "year": "2026",
       "date": "2026-11-24",
       "status": "公开发布",
-      "unit": "中国工程院",
+      "unit": "",
       "summary": "工程科学与复杂系统2026年度正式指南发布",
       "document": "strategy-rd",
       "evidence": [
@@ -908,7 +908,7 @@
       "year": "2026",
       "date": "2026-11-27",
       "status": "公开发布",
-      "unit": "相关专项办公室",
+      "unit": "",
       "summary": "新一代人工智能国家科技重大专项2027年度第一批",
       "document": "strategy-rd",
       "evidence": [
@@ -928,7 +928,7 @@
       "year": "2026",
       "date": "2026-02-14",
       "status": "公开发布",
-      "unit": "自然资源部",
+      "unit": "",
       "summary": "深地重大专项2026年度公开项目指南",
       "document": "strategy-mnr",
       "evidence": [
@@ -948,7 +948,7 @@
       "year": "2026",
       "date": "2026-10-09",
       "status": "公开发布",
-      "unit": "自然资源部",
+      "unit": "",
       "summary": "深地重大专项2026年度第二批公开项目指南",
       "document": "strategy-mnr",
       "evidence": [
@@ -968,7 +968,7 @@
       "year": "2026",
       "date": "2026-10-30",
       "status": "公开发布",
-      "unit": "科技部",
+      "unit": "",
       "summary": "政府间国际科技创新合作2027年度第一批联合研发指南",
       "document": "strategy-most",
       "evidence": [
@@ -988,7 +988,7 @@
       "year": "2026",
       "date": "2026-10-30",
       "status": "公开发布",
-      "unit": "科技部",
+      "unit": "",
       "summary": "政府间国际科技创新合作2027年度第一批人员交流指南",
       "document": "strategy-most",
       "evidence": [
