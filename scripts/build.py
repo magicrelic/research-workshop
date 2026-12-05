@@ -107,25 +107,6 @@ def research_graph(graph, sources):
     return graph
 
 
-def research_document(graph, sources):
-    html = ["<h1>前沿问题</h1>"]
-    for column in graph["columns"]:
-        html.append(f"<h2>{escape(column['label'])}</h2>")
-        for node in graph["nodes"]:
-            if node["column"] != column["id"]:
-                continue
-            html.append(f"<h3>{escape(node['title'])}</h3>")
-            if node["status"]:
-                html.append(f"<p>阶段：{escape(node['status'])}</p>")
-            html.append(node["html"])
-            html.append("<ul>" + "".join(
-                f"<li><a target='_blank' rel='noopener noreferrer' href='{escape(sources[sid]['url'], quote=True)}'>{escape(sources[sid]['title'])}</a></li>"
-                for sid in node["sources"]
-            ) + "</ul>")
-    body = "\n".join(html)
-    return {"title": "前沿问题", "html": body, "sections": sections(body, 2)}
-
-
 def source_items(items, html):
     parts = sections(html, 3)
     groups = sections(html, 2)
@@ -145,6 +126,23 @@ def source_items(items, html):
     return result
 
 
+def render_markdown(text):
+    html = markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists"])
+    return re.sub(r'<a href="(https?://[^"]+)"', r'<a target="_blank" rel="noopener noreferrer" href="\1"', html)
+
+
+def rewrite_links(path, targets):
+    def rewrite(match):
+        label, url = match.group(1), match.group(2)
+        if urlsplit(url).scheme or url.startswith("#"):
+            return match.group(0)
+        target = (path.parent / unquote(url.split("#", 1)[0])).resolve()
+        if target not in targets:
+            raise ValueError(f"Unmapped research link in {path.name}: {url}")
+        return f"[{label}]({targets[target]})" if targets[target] else label
+    return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", rewrite, path.read_text(encoding="utf-8"))
+
+
 def sync(source):
     frontier = source / "前沿研究"
     applications = source / "产业与工程应用"
@@ -156,27 +154,12 @@ def sync(source):
         "breakthroughs": read_json(frontier / "数据/企业技术突破登记.json"),
         "applications": read_json(applications / "数据/应用来源登记.json"),
     }
-    docs = {
+    docs = {}
+    reports = {
         "breakthroughs": frontier / "企业技术突破/企业技术突破比较.md",
         "applications": applications / "应用与运营资料.md",
-        "layout": source / "部委战略方向/README.md",
     }
     strategy = source / "部委战略方向"
-    strategy_docs = {
-        "strategy-national": "国家十五五总纲.md",
-        "strategy-most": "科技部.md",
-        "strategy-mot": "交通运输部.md",
-        "strategy-mnr": "自然资源部.md",
-        "strategy-mohurd": "住房城乡建设部.md",
-        "strategy-miit": "工业和信息化部.md",
-        "strategy-projects": "项目与平台布局.md",
-        "strategy-pilots": "工信中试平台名单.md",
-        "strategy-sources": "政策文件与附件目录.md",
-        "strategy-rd": "国家科研任务与项目课题.md",
-        "strategy-central": "国家与中央部署.md",
-        "strategy-carriers": "科研载体.md",
-    }
-    docs.update({key: strategy / name for key, name in strategy_docs.items()})
     write_json(CONTENT / "strategy.json", read_json(strategy / "数据/在线条目.json"))
     targets = {}
     for path in [*sorted((strategy / "资料包").glob("*.zip")), *sorted(strategy.glob("*.csv"))]:
@@ -199,21 +182,14 @@ def sync(source):
             for archive in item["archives"]:
                 targets[(owner / archive["path"]).resolve()] = item["url"]
     targets.update({path.resolve(): "#doc/" + key for key, path in docs.items()})
+    targets.update({path.resolve(): "#" + key for key, path in reports.items()})
     targets[(frontier / "README.md").resolve()] = "#research"
     targets[(applications / "README.md").resolve()] = "#applications"
     targets[(frontier / "文献与来源总表.md").resolve()] = "#papers"
-    targets[(frontier / "前沿问题.md").resolve()] = "#doc/research"
-    targets[(frontier / "跨领域前沿研究综述.md").resolve()] = "#doc/research"
+    targets[(frontier / "前沿问题.md").resolve()] = "#research"
+    targets[(frontier / "跨领域前沿研究综述.md").resolve()] = "#research"
     for key, path in docs.items():
-        def rewrite(match):
-            label, url = match.group(1), match.group(2)
-            if urlsplit(url).scheme or url.startswith("#"):
-                return match.group(0)
-            target = (path.parent / unquote(url.split("#", 1)[0])).resolve()
-            if target not in targets:
-                raise ValueError(f"Unmapped research link in {path.name}: {url}")
-            return f"[{label}]({targets[target]})" if targets[target] else label
-        text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", rewrite, path.read_text(encoding="utf-8"))
+        text = rewrite_links(path, targets)
         dest = CONTENT / "documents" / (key + ".md")
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(text, encoding="utf-8")
@@ -224,10 +200,9 @@ def sync(source):
     for dataset, items in source_sets.items():
         fields = (["id", "title", "date", "url", "reading", "domains", "region", "country", "organization", "stage"]
                   if dataset == "applications" else ["id", "title", "date", "evidence_type", "url", "reading"])
-        write_json(CONTENT / (dataset + ".json"), [
-            {k: item[k] for k in fields}
-            for item in items
-        ])
+        records = [{k: item[k] for k in fields} for item in items]
+        html = render_markdown(rewrite_links(reports[dataset], targets))
+        write_json(CONTENT / (dataset + ".json"), source_items(records, html))
     CONTENT.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(awards / "三大奖专题项目详表-20261205.csv", CONTENT / "awards.csv")
     shutil.copyfile(awards / "数据/两级领域分类-20261205.json", CONTENT / "award-fields.json")
@@ -247,6 +222,7 @@ def build():
             raise ValueError(f"Duplicate catalog item: {name}")
         for item in records:
             item.pop("download", None)
+            item.pop("document", None)
             if not item["title"] or not item["evidence"]:
                 raise ValueError(f"Missing catalog evidence: {item['id']}")
     for item in catalogs["carriers"]:
@@ -255,6 +231,13 @@ def build():
         for batch in item["batches"]:
             if batch["carrier_type"] not in item["carrier_types"] or not batch["url"] or not batch["directions"]:
                 raise ValueError(f"Incomplete carrier batch: {item['id']}")
+    for item in catalog_records(catalogs["policies"]):
+        if not item["issuers"] or any(not isinstance(name, str) or not name for name in item["issuers"]):
+            raise ValueError(f"Missing policy publishers: {item['id']}")
+    for name, items in source_sets.items():
+        for item in items:
+            if not item["category"] or not item["summary"] or not item["html"]:
+                raise ValueError(f"Missing standalone source content: {name}/{item['id']}")
     with (CONTENT / "awards.csv").open(encoding="utf-8-sig", newline="") as f:
         awards = list(csv.DictReader(f))
     award_fields = read_json(CONTENT / "award-fields.json")
@@ -286,16 +269,13 @@ def build():
         title = re.search(r"^# (.+)$", text, re.M)
         if not title:
             raise ValueError(f"Document needs a title: {path}")
-        html = markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists"])
-        html = re.sub(r'<a href="(https?://[^"]+)"', r'<a target="_blank" rel="noopener noreferrer" href="\1"', html)
+        html = render_markdown(text)
         documents[path.stem] = {"title": title[1], "html": html, "sections": sections(html, 2)}
-    source_sets = {name: source_items(items, documents[name]["html"]) for name, items in source_sets.items()}
     for item in papers + [item for items in source_sets.values() for item in items]:
         item.pop("reading", None)
     catalogs = public_catalogs(catalogs)
     frontier_sources = {item["id"]: item for item in papers + source_sets["breakthroughs"]}
     research = research_graph(read_json(CONTENT / "research.json"), frontier_sources)
-    documents["research"] = research_document(research, frontier_sources)
     for node in research["nodes"]:
         validate_public_copy(node["id"], node["html"])
     for dataset, items in catalogs.items():

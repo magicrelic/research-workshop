@@ -233,3 +233,10 @@ main:focus { outline:none; }
   body:has(.detail[open]) main { display:none; }
   .detail-body { overflow:visible; padding:0; }
 }
+
+.policy-meta { display:grid; grid-template-columns:1fr 1fr; gap:16px 28px; margin:20px 0 26px; }
+.publisher-count { white-space:nowrap; }
+.policy-meta > div:first-child { grid-column:1 / -1; }
+.policy-meta dt { margin-bottom:4px; color:var(--muted); font-size:.875rem; }
+.policy-meta dd { margin:0; overflow-wrap:anywhere; }
+@media (max-width:600px) { .policy-meta { grid-template-columns:1fr; } }

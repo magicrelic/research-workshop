@@ -12,21 +12,6 @@
       "id": "layout",
       "label": "部委战略",
       "kind": "catalog",
-      "document": "layout",
-      "relatedDocuments": [
-        "strategy-national",
-        "strategy-most",
-        "strategy-mot",
-        "strategy-mnr",
-        "strategy-mohurd",
-        "strategy-miit",
-        "strategy-projects",
-        "strategy-pilots",
-        "strategy-sources",
-        "strategy-rd",
-        "strategy-central",
-        "strategy-carriers"
-      ],
       "dataset": "policies",
       "overviewLabel": "战略政策",
       "children": [
@@ -35,7 +20,6 @@
           "label": "重点专项",
           "kind": "catalog",
           "dataset": "programmes",
-          "document": "strategy-rd",
           "countUnit": "组"
         },
         {
@@ -43,7 +27,6 @@
           "label": "科研载体",
           "kind": "catalog",
           "dataset": "carriers",
-          "document": "strategy-carriers",
           "countUnit": "项"
         }
       ],
@@ -53,7 +36,6 @@
       "id": "research",
       "label": "研究前沿",
       "kind": "research",
-      "document": "research",
       "children": [
         {
           "id": "papers",
@@ -65,7 +47,6 @@
           "label": "企业技术突破",
           "kind": "sources",
           "dataset": "breakthroughs",
-          "document": "breakthroughs",
           "itemLabel": "企业 / 研究",
           "summaryLabel": "技术机制与能力",
           "searchPlaceholder": "搜索企业、模型、方法、能力或研究正文"
@@ -78,7 +59,6 @@
       "label": "产业应用",
       "kind": "sources",
       "dataset": "applications",
-      "document": "applications",
       "relatedDocuments": [
         "r11"
       ],

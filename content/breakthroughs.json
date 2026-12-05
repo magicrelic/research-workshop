@@ -5,7 +5,10 @@
     "date": "2026-05-31",
     "evidence_type": "技术发布",
     "url": "https://nvidianews.nvidia.com/news/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai",
-    "reading": "原始发布正文"
+    "reading": "原始发布正文",
+    "category": "世界模型与空间表征",
+    "summary": "官方发布将视觉推理、世界生成和动作预测纳入统一体系。重点研究这些任务共享哪些表征、训练目标和数据，以及动作条件建模的实验增益。官方发布。",
+    "html": "<p>官方发布将视觉推理、世界生成和动作预测纳入统一体系。重点研究这些任务共享哪些表征、训练目标和数据，以及动作条件建模的实验增益。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://nvidianews.nvidia.com/news/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai\">官方发布</a>。</p>"
   },
   {
     "id": "I02",
@@ -13,7 +16,10 @@
     "date": "2026-11-10",
     "evidence_type": "官方研究发布；技术能力部分",
     "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-    "reading": "原始发布正文"
+    "reading": "原始发布正文",
+    "category": "机器人学习与跨环境泛化",
+    "summary": "研究重点是模型如何结合视觉、语言与动作，跨机器人和任务的数据如何组织，以及多任务评测如何控制训练覆盖与测试条件。官方研究发布。",
+    "html": "<p>研究重点是模型如何结合视觉、语言与动作，跨机器人和任务的数据如何组织，以及多任务评测如何控制训练覆盖与测试条件。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/\">官方研究发布</a>。</p>"
   },
   {
     "id": "I05",
@@ -21,7 +27,10 @@
     "date": "2025-04-22",
     "evidence_type": "官方研究发布；关联P10",
     "url": "https://www.pi.website/blog/pi05",
-    "reading": "原始发布正文"
+    "reading": "原始发布正文",
+    "category": "机器人学习与跨环境泛化",
+    "summary": "π0.5 论文提供数据组合、分层动作与消融实验，重点比较跨本体数据、语义任务分解和训练程序对泛化的贡献。完整任务、子任务进度和未见物体指令分别评价。官方研究、论文精读。",
+    "html": "<p>π0.5 论文提供数据组合、分层动作与消融实验，重点比较跨本体数据、语义任务分解和训练程序对泛化的贡献。完整任务、子任务进度和未见物体指令分别评价。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.pi.website/blog/pi05\">官方研究</a>、<a href=\"#doc/p10\">论文精读</a>。</p>"
   },
   {
     "id": "I06",
@@ -29,7 +38,10 @@
     "date": "2025-07-30",
     "evidence_type": "官方研究与数据发布",
     "url": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/",
-    "reading": "原始发布正文"
+    "reading": "原始发布正文",
+    "category": "世界模型与空间表征",
+    "summary": "AlphaEarth 将多源地球观测压缩为统一嵌入，值得比较模态融合、空间尺度、监督目标与下游迁移。年度表示的时间粒度需要与动态状态预测区分。官方研究。",
+    "html": "<p>AlphaEarth 将多源地球观测压缩为统一嵌入，值得比较模态融合、空间尺度、监督目标与下游迁移。年度表示的时间粒度需要与动态状态预测区分。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/\">官方研究</a>。</p>"
   },
   {
     "id": "I08",
@@ -37,7 +49,10 @@
     "date": "2025-08-05",
     "evidence_type": "研究预览发布",
     "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
-    "reading": "原始发布正文"
+    "reading": "原始发布正文",
+    "category": "世界模型与空间表征",
+    "summary": "Genie 3 是交互世界生成路线的重要研究入口，研究重点包括控制条件、时序一致性和生成环境的可交互性。其发布说明中的持续时间与交互限制只对应该版本。官方发布。",
+    "html": "<p>Genie 3 是交互世界生成路线的重要研究入口，研究重点包括控制条件、时序一致性和生成环境的可交互性。其发布说明中的持续时间与交互限制只对应该版本。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/\">官方发布</a>。</p>"
   },
   {
     "id": "I09",
@@ -45,7 +60,10 @@
     "date": "2026-11-18",
     "evidence_type": "官方模型卡",
     "url": "https://deepmind.google/models/model-cards/genie-4/",
-    "reading": "原始发布正文"
+    "reading": "原始发布正文",
+    "category": "世界模型与空间表征",
+    "summary": "2026 年 11 月模型卡加入同步音频，并按视觉、环境、音频和控制响应说明评测。应进一步区分感知质量、动作可控性与动力学准确性；模型卡所述维度需要对应到量化协议。官方模型卡。",
+    "html": "<p>2026 年 11 月模型卡加入同步音频，并按视觉、环境、音频和控制响应说明评测。应进一步区分感知质量、动作可控性与动力学准确性；模型卡所述维度需要对应到量化协议。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://deepmind.google/models/model-cards/genie-4/\">官方模型卡</a>。</p>"
   },
   {
     "id": "I10",
@@ -53,7 +71,10 @@
     "date": "2025-06-11",
     "evidence_type": "官方摘要；关联P09",
     "url": "https://ai.meta.com/research/publications/v-jepa-2-self-supervised-video-models-enable-understanding-prediction-and-planning/",
-    "reading": "官方摘要"
+    "reading": "官方摘要",
+    "category": "世界模型与空间表征",
+    "summary": "官方研究摘要描述先用大规模视频学习表示，再用机器人交互数据适配动作条件模型，研究表示、预测与规划之间的连接。官方研究。",
+    "html": "<p>官方研究摘要描述先用大规模视频学习表示，再用机器人交互数据适配动作条件模型，研究表示、预测与规划之间的连接。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://ai.meta.com/research/publications/v-jepa-2-self-supervised-video-models-enable-understanding-prediction-and-planning/\">官方研究</a>。</p>"
   },
   {
     "id": "I11",
@@ -61,7 +82,10 @@
     "date": "2024-09-12",
     "evidence_type": "官方研究发布；强化学习与推理计算扩展",
     "url": "https://openai.com/index/learning-to-reason-with-llms/",
-    "reading": "官方发布正文；关联技术论文待精读"
+    "reading": "官方发布正文；关联技术论文待精读",
+    "category": "推理训练与模型内部机制",
+    "summary": "2024 年 o1 研究发布报告：强化学习训练与推理时计算均能改善复杂推理表现。这把能力扩展问题从预训练计算延伸到后训练和测试时计算。比较实验需要同时固定计算预算、样本数和答案选择规则；单次生成、多样本投票与重排序对应不同协议。官方研究。",
+    "html": "<p>2024 年 o1 研究发布报告：强化学习训练与推理时计算均能改善复杂推理表现。这把能力扩展问题从预训练计算延伸到后训练和测试时计算。比较实验需要同时固定计算预算、样本数和答案选择规则；单次生成、多样本投票与重排序对应不同协议。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://openai.com/index/learning-to-reason-with-llms/\">官方研究</a>。</p>"
   },
   {
     "id": "I12",
@@ -69,7 +93,10 @@
     "date": "2025-03-27",
     "evidence_type": "官方研究发布；机制可解释性",
     "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
-    "reading": "官方发布正文；关联技术论文待精读"
+    "reading": "官方发布正文；关联技术论文待精读",
+    "category": "推理训练与模型内部机制",
+    "summary": "2025 年研究将可解释特征连接成归因图，在 Claude 3.5 Haiku 的短任务上分析多语言表征、提前规划与输出解释的忠实性。其方法价值在于通过内部计算和干预研究机制。归因图只覆盖部分计算，解释还受替代模型与人工分析影响。官方研究。",
+    "html": "<p>2025 年研究将可解释特征连接成归因图，在 Claude 3.5 Haiku 的短任务上分析多语言表征、提前规划与输出解释的忠实性。其方法价值在于通过内部计算和干预研究机制。归因图只覆盖部分计算，解释还受替代模型与人工分析影响。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.anthropic.com/research/tracing-thoughts-language-model\">官方研究</a>。</p>"
   },
   {
     "id": "I13",
@@ -77,7 +104,10 @@
     "date": "2024",
     "evidence_type": "官方研究摘要；多任务联合建模",
     "url": "https://waymo.com/research/emma/",
-    "reading": "官方研究摘要"
+    "reading": "官方研究摘要",
+    "category": "自动驾驶的模型与仿真研究",
+    "summary": "EMMA 在多模态大模型基础上，将导航、车辆状态、轨迹和三维位置等编码为文本，联合训练规划、检测和道路图任务。官方摘要报告联合训练的增益，同时指出图像历史长度、三维传感器输入与计算开销限制。研究摘要与论文入口。",
+    "html": "<p>EMMA 在多模态大模型基础上，将导航、车辆状态、轨迹和三维位置等编码为文本，联合训练规划、检测和道路图任务。官方摘要报告联合训练的增益，同时指出图像历史长度、三维传感器输入与计算开销限制。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://waymo.com/research/emma/\">研究摘要与论文入口</a>。</p>\n<p>研究重点是统一输出表示是否提高跨任务知识复用，以及离线规划指标与闭环控制实验的关系。</p>"
   },
   {
     "id": "I14",
@@ -85,6 +115,9 @@
     "date": "2026-02-06",
     "evidence_type": "官方技术披露；生成式驾驶仿真",
     "url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
-    "reading": "官方发布正文；关联技术论文待精读"
+    "reading": "官方发布正文；关联技术论文待精读",
+    "category": "自动驾驶的模型与仿真研究",
+    "summary": "2026 年 2 月官方披露以 Genie 3 为基础，通过领域后训练生成相机与激光雷达数据，并提供驾驶动作、场景布局和语言三类控制。其研究问题是视频预训练知识怎样迁移到三维传感器，以及动作改变后的场景如何保持一致。官方技术披露。",
+    "html": "<p>2026 年 2 月官方披露以 Genie 3 为基础，通过领域后训练生成相机与激光雷达数据，并提供驾驶动作、场景布局和语言三类控制。其研究问题是视频预训练知识怎样迁移到三维传感器，以及动作改变后的场景如何保持一致。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/\">官方技术披露</a>。</p>"
   }
 ]
