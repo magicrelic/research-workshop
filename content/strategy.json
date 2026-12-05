@@ -1,0 +1,5776 @@
+{
+  "policies": [
+    {
+      "id": "policy-national-outline",
+      "title": "十五五规划纲要",
+      "department": "国家规划",
+      "category": "正式规划",
+      "year": "2026",
+      "date": "2026-03-13",
+      "status": "公开发布",
+      "unit": "国家规划",
+      "summary": "十五五规划纲要",
+      "document": "strategy-national",
+      "evidence": [
+        {
+          "title": "十五五规划纲要",
+          "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt03/yw/202603/t20260314_1430877.html",
+          "published": "2026-03-13"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-national-ai",
+      "title": "国务院关于深入实施人工智能加行动的意见",
+      "department": "国家规划",
+      "category": "正式政策",
+      "year": "2025",
+      "date": "2025-08-26",
+      "status": "公开发布",
+      "unit": "国家规划",
+      "summary": "国务院关于深入实施人工智能加行动的意见",
+      "document": "strategy-national",
+      "evidence": [
+        {
+          "title": "国务院关于深入实施人工智能加行动的意见",
+          "url": "https://www.miit.gov.cn/xwfb/szyw/art/2025/art_f8bd63905b384841a84e643c1b9455c7.html",
+          "published": "2025-08-26"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-most-15th-briefing",
+      "title": "十五五时期推进科技强国建设新闻发布会",
+      "department": "科技部",
+      "category": "官方发布会",
+      "year": "2026",
+      "date": "2026-09-29",
+      "status": "公开发布",
+      "unit": "科技部",
+      "summary": "十五五时期推进科技强国建设新闻发布会",
+      "document": "strategy-most",
+      "evidence": [
+        {
+          "title": "十五五时期推进科技强国建设新闻发布会",
+          "url": "https://www.most.gov.cn/xwzx/twzb/fbh2026092901/index.html",
+          "published": "2026-09-29"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-most-work-2026",
+      "title": "全国科技工作会议工作报告",
+      "department": "科技部",
+      "category": "工作部署",
+      "year": "2026",
+      "date": "2026-01-27",
+      "status": "公开发布",
+      "unit": "科技部",
+      "summary": "全国科技工作会议工作报告",
+      "document": "strategy-most",
+      "evidence": [
+        {
+          "title": "全国科技工作会议工作报告",
+          "url": "https://www.most.gov.cn/kjbgz/202601/t20260127_195800.html",
+          "published": "2026-01-27"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-most-integration",
+      "title": "科技创新和产业创新深度融合政策解读",
+      "department": "科技部",
+      "category": "官方解读",
+      "year": "2026",
+      "date": "2026-10-21",
+      "status": "公开发布",
+      "unit": "科技部",
+      "summary": "科技创新和产业创新深度融合政策解读",
+      "document": "strategy-most",
+      "evidence": [
+        {
+          "title": "科技创新和产业创新深度融合政策解读",
+          "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/zcjd/202610/t20261021_197541.html",
+          "published": "2026-10-21"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-most-rd-math-ai",
+      "title": "国家重点研发计划数学力学等五个重点专项2026年度申报指南通知",
+      "department": "科技部",
+      "category": "申报通知-基金委主责",
+      "year": "2026",
+      "date": "2026-11-10",
+      "status": "公开发布",
+      "unit": "科技部",
+      "summary": "国家重点研发计划数学力学等五个重点专项2026年度申报指南通知",
+      "document": "strategy-most",
+      "evidence": [
+        {
+          "title": "国家重点研发计划数学力学等五个重点专项2026年度申报指南通知",
+          "url": "https://service2.most.gov.cn/kjjh_tztg_all/20261110/5933.html",
+          "published": "2026-11-10"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mot-science-2026",
+      "title": "着力强化科技创新有力支撑一网四化",
+      "department": "交通运输部",
+      "category": "司局工作部署",
+      "year": "2026",
+      "date": "2026-02-24",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "着力强化科技创新有力支撑一网四化",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "着力强化科技创新有力支撑一网四化",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202602/t20260224_4200735.html",
+          "published": "2026-02-24"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mot-standard-15th",
+      "title": "综合交通运输标准化发展十五五规划政策解读",
+      "department": "交通运输部",
+      "category": "官方解读",
+      "year": "2026",
+      "date": "2026-08-11",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "综合交通运输标准化发展十五五规划政策解读",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "综合交通运输标准化发展十五五规划政策解读",
+          "url": "https://www.mot.gov.cn/gongkai/zcjd/202608/t20260811_4211531.html",
+          "published": "2026-08-11"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mot-green-15th",
+      "title": "绿色交通发展十五五规划",
+      "department": "交通运输部",
+      "category": "正式规划",
+      "year": "2026",
+      "date": "2026-11-20",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "绿色交通发展十五五规划",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "绿色交通发展十五五规划",
+          "url": "https://xxgk.mot.gov.cn/2020/jigou/zhghs/202611/t20261120_4228121.html",
+          "published": "2026-11-20"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mot-ai-policy",
+      "title": "人工智能加交通运输实施意见",
+      "department": "交通运输部",
+      "category": "正式政策",
+      "year": "2025",
+      "date": "2025-09-26",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "人工智能加交通运输实施意见",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "人工智能加交通运输实施意见",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202509/t20250925_4177256.html",
+          "published": "2025-09-26"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mot-ai-action",
+      "title": "人工智能加交通运输典型应用场景创新行动方案",
+      "department": "交通运输部",
+      "category": "正式行动方案",
+      "year": "2026",
+      "date": "2026-06-25",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "人工智能加交通运输典型应用场景创新行动方案",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "人工智能加交通运输典型应用场景创新行动方案",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202606/t20260624_4208160.html",
+          "published": "2026-06-25"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mot-ai-call",
+      "title": "第一批人工智能加交通运输典型应用场景项目通知",
+      "department": "交通运输部",
+      "category": "项目申报通知",
+      "year": "2026",
+      "date": "2026-07-23",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "第一批人工智能加交通运输典型应用场景项目通知",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "第一批人工智能加交通运输典型应用场景项目通知",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202607/t20260723_4210306.html",
+          "published": "2026-07-23"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mot-platform-call",
+      "title": "科技创新平台布局新增方向需求征集",
+      "department": "交通运输部",
+      "category": "方向征集",
+      "year": "2026",
+      "date": "2026-09-30",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "科技创新平台布局新增方向需求征集",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "科技创新平台布局新增方向需求征集",
+          "url": "https://www.mot.gov.cn/hudong/yijianzhengji/202609/t20260930_4225171.html",
+          "published": "2026-09-30"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-nra-railway-science",
+      "title": "铁路科技创新十五五规划",
+      "department": "交通运输部",
+      "category": "国家局正式规划",
+      "year": "2026",
+      "date": "2026-10-12",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "铁路科技创新十五五规划",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "铁路科技创新十五五规划",
+          "url": "https://source.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/bumen/kjyfz/202610/t20261012_352161.shtml",
+          "published": "2026-10-12"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mnr-science-15th",
+      "title": "十五五自然资源科技工作部署会",
+      "department": "自然资源部",
+      "category": "地方政府转载部工作部署",
+      "year": "2026",
+      "date": "2026-09-16",
+      "status": "公开发布",
+      "unit": "自然资源部",
+      "summary": "十五五自然资源科技工作部署会",
+      "document": "strategy-mnr",
+      "evidence": [
+        {
+          "title": "十五五自然资源科技工作部署会",
+          "url": "https://www.forestry.gov.cn/lyj/1/gkzdhy/20260916/693390.html",
+          "published": "2026-09-16"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mnr-ai-policy",
+      "title": "人工智能加自然资源实施意见",
+      "department": "自然资源部",
+      "category": "正式政策",
+      "year": "2026",
+      "date": "2026-11-11",
+      "status": "公开发布",
+      "unit": "自然资源部",
+      "summary": "人工智能加自然资源实施意见",
+      "document": "strategy-mnr",
+      "evidence": [
+        {
+          "title": "人工智能加自然资源实施意见",
+          "url": "https://www.forestry.gov.cn/lyj/1/gkzfwj/20261111/695714.html",
+          "published": "2026-11-11"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mohurd-renewal-15th",
+      "title": "城市更新十五五规划",
+      "department": "住房城乡建设部",
+      "category": "国务院正式规划",
+      "year": "2026",
+      "date": "2026-06-02",
+      "status": "公开发布",
+      "unit": "住房城乡建设部",
+      "summary": "城市更新十五五规划",
+      "document": "strategy-mohurd",
+      "evidence": [
+        {
+          "title": "城市更新十五五规划",
+          "url": "https://www.mee.gov.cn/zcwj/gwywj/202606/t20260602_1157796.shtml",
+          "published": "2026-06-02"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mohurd-renewal-briefing",
+      "title": "城市更新十五五规划政策吹风会",
+      "department": "住房城乡建设部",
+      "category": "官方发布会",
+      "year": "2026",
+      "date": "2026-06-15",
+      "status": "公开发布",
+      "unit": "住房城乡建设部",
+      "summary": "城市更新十五五规划政策吹风会",
+      "document": "strategy-mohurd",
+      "evidence": [
+        {
+          "title": "城市更新十五五规划政策吹风会",
+          "url": "https://www.jingtai.gov.cn/zfxxgk/bmhxzxxgk/xzfzcbmzsjgml/xzjj/fdzdgknr/zcjd/art/2026/art_5db4a040c4f5468999038a0f49c9cfb5.html",
+          "published": "2026-06-15"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mohurd-ai-governance",
+      "title": "人工智能加城市治理行动意见",
+      "department": "住房城乡建设部",
+      "category": "正式政策",
+      "year": "2026",
+      "date": "2026-12-02",
+      "status": "公开发布",
+      "unit": "住房城乡建设部",
+      "summary": "人工智能加城市治理行动意见",
+      "document": "strategy-mohurd",
+      "evidence": [
+        {
+          "title": "人工智能加城市治理行动意见",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_pc.html",
+          "published": "2026-12-02"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mohurd-data-centre",
+      "title": "科技成果数据中心征集区域中心建设意向单位",
+      "department": "住房城乡建设部",
+      "category": "直属机构征集通知",
+      "year": "2026",
+      "date": "2026-07-21",
+      "status": "公开发布",
+      "unit": "住房城乡建设部",
+      "summary": "科技成果数据中心征集区域中心建设意向单位",
+      "document": "strategy-mohurd",
+      "evidence": [
+        {
+          "title": "科技成果数据中心征集区域中心建设意向单位",
+          "url": "https://www.cstid.org.cn/hxyw/003010/003010004/003010004002/20260721/dda6f258-9a4c-49f0-983e-f6db1ab1f65d.html",
+          "published": "2026-07-21"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-miit-foundation-15th",
+      "title": "产业基础能力提升十五五规划",
+      "department": "工业和信息化部",
+      "category": "正式规划通知",
+      "year": "2026",
+      "date": "2026-10-22",
+      "status": "公开发布",
+      "unit": "工业和信息化部",
+      "summary": "产业基础能力提升十五五规划",
+      "document": "strategy-miit",
+      "evidence": [
+        {
+          "title": "产业基础能力提升十五五规划",
+          "url": "https://www.miit.gov.cn/jgsj/ghs/wjfb/art/2026/art_a47f52f26c394f07a32ef4acc6ed2f18.html",
+          "published": "2026-10-22"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-miit-foundation-explain",
+      "title": "产业基础能力提升十五五规划官方说明",
+      "department": "工业和信息化部",
+      "category": "官方解读",
+      "year": "2026",
+      "date": "2026-10-22",
+      "status": "公开发布",
+      "unit": "工业和信息化部",
+      "summary": "产业基础能力提升十五五规划官方说明",
+      "document": "strategy-miit",
+      "evidence": [
+        {
+          "title": "产业基础能力提升十五五规划官方说明",
+          "url": "https://www.miit.gov.cn/jgsj/ghs/gzdt/art/2026/art_5fab903fabde41e3857ad4e7a939c8d8.html",
+          "published": "2026-10-22"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-miit-ai-manufacture",
+      "title": "人工智能加制造专项行动实施意见",
+      "department": "工业和信息化部",
+      "category": "正式政策",
+      "year": "2026",
+      "date": "2026-01-07",
+      "status": "公开发布",
+      "unit": "工业和信息化部",
+      "summary": "人工智能加制造专项行动实施意见",
+      "document": "strategy-miit",
+      "evidence": [
+        {
+          "title": "人工智能加制造专项行动实施意见",
+          "url": "https://wap.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_5ea5b1663f264fcea69df0ab00d1f6f3.html",
+          "published": "2026-01-07"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-miit-ai-software",
+      "title": "人工智能加软件专项行动实施方案",
+      "department": "工业和信息化部",
+      "category": "正式行动方案通知",
+      "year": "2026",
+      "date": "2026-09-11",
+      "status": "公开发布",
+      "unit": "工业和信息化部",
+      "summary": "人工智能加软件专项行动实施方案",
+      "document": "strategy-miit",
+      "evidence": [
+        {
+          "title": "人工智能加软件专项行动实施方案",
+          "url": "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_49783ce685f042029111c8b6e94f0f30.html",
+          "published": "2026-09-11"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-miit-software-explain",
+      "title": "人工智能加软件专项行动实施方案官方解读",
+      "department": "工业和信息化部",
+      "category": "官方解读",
+      "year": "2026",
+      "date": "2026-09-11",
+      "status": "公开发布",
+      "unit": "工业和信息化部",
+      "summary": "人工智能加软件专项行动实施方案官方解读",
+      "document": "strategy-miit",
+      "evidence": [
+        {
+          "title": "人工智能加软件专项行动实施方案官方解读",
+          "url": "https://www.miit.gov.cn/jgsj/xxjsfzs/gzdt/art/2026/art_45df9463e105446c996568f299e07bca.html",
+          "published": "2026-09-11"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-most-15th-full",
+      "title": "十五五时期推进科技强国建设发布会文字实录",
+      "department": "科技部",
+      "category": "官方发布会实录",
+      "year": "2026",
+      "date": "2026-09-29",
+      "status": "公开发布",
+      "unit": "科技部",
+      "summary": "十五五时期推进科技强国建设发布会文字实录",
+      "document": "strategy-most",
+      "evidence": [
+        {
+          "title": "十五五时期推进科技强国建设发布会文字实录",
+          "url": "https://www.most.gov.cn/xwzx/twzb/fbh2026092901/twzbwzsl/202609/t20260929_197445.html",
+          "published": "2026-09-29"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mot-standard-text",
+      "title": "综合交通运输标准化发展十五五规划正式通知",
+      "department": "交通运输部",
+      "category": "正式规划",
+      "year": "2026",
+      "date": "2026-08-11",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "综合交通运输标准化发展十五五规划正式通知",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "综合交通运输标准化发展十五五规划正式通知",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202608/t20260811_4211530.html",
+          "published": "2026-08-11"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mot-platform-approved",
+      "title": "第一批科技创新平台正式入选湖南两项",
+      "department": "交通运输部",
+      "category": "省厅确认正式建设",
+      "year": "2026",
+      "date": "2026-11-04",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "第一批科技创新平台正式入选湖南两项",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "第一批科技创新平台正式入选湖南两项",
+          "url": "http://jtt.hunan.gov.cn/jtt/jjzdgz/jtgrb/202611/t20261104_34098588.html",
+          "published": "2026-11-04"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mnr-geohazard-15th",
+      "title": "全国地质灾害防治十五五实施方案原文附件",
+      "department": "自然资源部",
+      "category": "部门实施方案附件-官方转载",
+      "year": "2026",
+      "date": "2026-07-15",
+      "status": "公开发布",
+      "unit": "自然资源部",
+      "summary": "全国地质灾害防治十五五实施方案原文附件",
+      "document": "strategy-mnr",
+      "evidence": [
+        {
+          "title": "全国地质灾害防治十五五实施方案原文附件",
+          "url": "https://picpolicy.mofcom.gov.cn/file/20260805/45911785911440381.pdf",
+          "published": "2026-07-15"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mnr-geohazard-explain",
+      "title": "十五五全国地质灾害防治重点任务",
+      "department": "自然资源部",
+      "category": "直属机构转载部部署",
+      "year": "2026",
+      "date": "2026-08-04",
+      "status": "公开发布",
+      "unit": "自然资源部",
+      "summary": "十五五全国地质灾害防治重点任务",
+      "document": "strategy-mnr",
+      "evidence": [
+        {
+          "title": "十五五全国地质灾害防治重点任务",
+          "url": "https://www.cgs.gov.cn/ywdt/ddyw/202608/t20260804_866271.html",
+          "published": "2026-08-04"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mnr-mining-15th",
+      "title": "十五五新一轮找矿突破战略行动部署",
+      "department": "自然资源部",
+      "category": "工作部署",
+      "year": "2026",
+      "date": "2026-06-16",
+      "status": "公开发布",
+      "unit": "自然资源部",
+      "summary": "十五五新一轮找矿突破战略行动部署",
+      "document": "strategy-mnr",
+      "evidence": [
+        {
+          "title": "十五五新一轮找矿突破战略行动部署",
+          "url": "https://www.cgs.gov.cn/ywdt/ddyw/202606/t20260616_862702.html",
+          "published": "2026-06-16"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mnr-geoscience-work",
+      "title": "中国地质科学院2026科技创新部署",
+      "department": "自然资源部",
+      "category": "直属机构工作部署",
+      "year": "2026",
+      "date": "2026-02-05",
+      "status": "公开发布",
+      "unit": "自然资源部",
+      "summary": "中国地质科学院2026科技创新部署",
+      "document": "strategy-mnr",
+      "evidence": [
+        {
+          "title": "中国地质科学院2026科技创新部署",
+          "url": "https://www.cgs.gov.cn/ywdt/ddyw/202602/t20260205_855215.html",
+          "published": "2026-02-05"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mohurd-rd-local",
+      "title": "辽宁住建厅组织推荐住建部2026国家重点研发专项",
+      "department": "住房城乡建设部",
+      "category": "省厅组织通知",
+      "year": "2026",
+      "date": "2026-08-17",
+      "status": "公开发布",
+      "unit": "住房城乡建设部",
+      "summary": "辽宁住建厅组织推荐住建部2026国家重点研发专项",
+      "document": "strategy-mohurd",
+      "evidence": [
+        {
+          "title": "辽宁住建厅组织推荐住建部2026国家重点研发专项",
+          "url": "https://zjt.ln.gov.cn/zjt/tfwj/cswj/2026081716344464386/index.shtml",
+          "published": "2026-08-17"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-miit-internet-2026",
+      "title": "推动工业互联网平台高质量发展行动方案2026至2028年",
+      "department": "工业和信息化部",
+      "category": "正式文件检索入口",
+      "year": "2026",
+      "date": "2026-01-13",
+      "status": "公开发布",
+      "unit": "工业和信息化部",
+      "summary": "推动工业互联网平台高质量发展行动方案2026至2028年",
+      "document": "strategy-miit",
+      "evidence": [
+        {
+          "title": "推动工业互联网平台高质量发展行动方案2026至2028年",
+          "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_71cecf506c054283aa6c48464ea8379b.html",
+          "published": "2026-01-13"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mot-hubs-15th",
+      "title": "综合交通枢纽发展十五五规划",
+      "department": "交通运输部",
+      "category": "正式规划",
+      "year": "2026",
+      "date": "2026-10-23",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "综合交通枢纽发展十五五规划",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "综合交通枢纽发展十五五规划",
+          "url": "https://xxgk.mot.gov.cn/jigou/zhghs/202610/t20261023_4226569.html",
+          "published": "2026-10-23"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mot-agent-cases",
+      "title": "综合交通运输大模型智能体典型案例第一批名单",
+      "department": "交通运输部",
+      "category": "正式案例名单",
+      "year": "2026",
+      "date": "2026-01-28",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "综合交通运输大模型智能体典型案例第一批名单",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "综合交通运输大模型智能体典型案例第一批名单",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202601/t20260128_4199184.html",
+          "published": "2026-01-28"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mot-platform-directions",
+      "title": "第一批部科技创新平台申报与布局方向",
+      "department": "交通运输部",
+      "category": "平台申报通知与方向附件",
+      "year": "2025",
+      "date": "2025-12-31",
+      "status": "公开发布",
+      "unit": "交通运输部",
+      "summary": "第一批部科技创新平台申报与布局方向",
+      "document": "strategy-mot",
+      "evidence": [
+        {
+          "title": "第一批部科技创新平台申报与布局方向",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202512/t20251231_4195350.html",
+          "published": "2025-12-31"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mnr-ai-annex",
+      "title": "自然资源领域重点方向AI应用场景八个专栏附件",
+      "department": "自然资源部",
+      "category": "地方政府转载部文件及附件",
+      "year": "2026",
+      "date": "2026-11-11",
+      "status": "公开发布",
+      "unit": "自然资源部",
+      "summary": "自然资源领域重点方向AI应用场景八个专栏附件",
+      "document": "strategy-mnr",
+      "evidence": [
+        {
+          "title": "自然资源领域重点方向AI应用场景八个专栏附件",
+          "url": "https://www.hbqj.gov.cn/szrzyhghj/zfxxgk/zc/bbmwj_1/202611/t20261111_6083477.html",
+          "published": "2026-11-11"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-miit-pilot-list",
+      "title": "第三批重点培育中试平台初步名单原文附件",
+      "department": "工业和信息化部",
+      "category": "拟入选名单附件",
+      "year": "2026",
+      "date": "2026-11-05",
+      "status": "公开发布",
+      "unit": "工业和信息化部",
+      "summary": "第三批重点培育中试平台初步名单原文附件",
+      "document": "strategy-miit",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单原文附件",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "published": "2026-11-05"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-miit-internet-explain",
+      "title": "工业互联网平台行动方案2026至2028年政策解读",
+      "department": "工业和信息化部",
+      "category": "官方解读",
+      "year": "2026",
+      "date": "2026-01-13",
+      "status": "公开发布",
+      "unit": "工业和信息化部",
+      "summary": "工业互联网平台行动方案2026至2028年政策解读",
+      "document": "strategy-miit",
+      "evidence": [
+        {
+          "title": "工业互联网平台行动方案2026至2028年政策解读",
+          "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_386047d9d0fe4b6c860d2eb29fbe3e38.html",
+          "published": "2026-01-13"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mohurd-renewal-central",
+      "title": "城市更新十五五规划政策吹风会五大亮点",
+      "department": "住房城乡建设部",
+      "category": "中央政府机构报道",
+      "year": "2026",
+      "date": "2026-06-08",
+      "status": "公开发布",
+      "unit": "住房城乡建设部",
+      "summary": "城市更新十五五规划政策吹风会五大亮点",
+      "document": "strategy-mohurd",
+      "evidence": [
+        {
+          "title": "城市更新十五五规划政策吹风会五大亮点",
+          "url": "https://www.ccdi.gov.cn/yaowenn/202606/t20260608_495002.html",
+          "published": "2026-06-08"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-most-complex-program",
+      "title": "工程科学与复杂系统2026年度国家重点研发专项指南编制部署",
+      "department": "科技部",
+      "category": "工程院主责专项工作部署",
+      "year": "2026",
+      "date": "2026-09-10",
+      "status": "公开发布",
+      "unit": "科技部",
+      "summary": "工程科学与复杂系统2026年度国家重点研发专项指南编制部署",
+      "document": "strategy-most",
+      "evidence": [
+        {
+          "title": "工程科学与复杂系统2026年度国家重点研发专项指南编制部署",
+          "url": "https://www.cae.cn/cae/html/main/col1/2026-09/09/20260909141018553500977_1.html",
+          "published": "2026-09-10"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-mohurd-rd-full",
+      "title": "住建部城镇可持续发展2026专项申报通知全文",
+      "department": "住房城乡建设部",
+      "category": "高校转载部公开申报通知",
+      "year": "2026",
+      "date": "2026-08-07",
+      "status": "公开发布",
+      "unit": "住房城乡建设部",
+      "summary": "住建部城镇可持续发展2026专项申报通知全文",
+      "document": "strategy-mohurd",
+      "evidence": [
+        {
+          "title": "住建部城镇可持续发展2026专项申报通知全文",
+          "url": "https://bs.usst.edu.cn/2026/0807/c6139a369375/page.htm",
+          "published": "2026-08-07"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-rd2-miit",
+      "title": "高端科研仪器研制等9个重点专项2026年度正式通知",
+      "department": "工业和信息化部",
+      "category": "年度指南通知",
+      "year": "2026",
+      "date": "2026-12-04",
+      "status": "公开发布",
+      "unit": "工业和信息化部",
+      "summary": "高端科研仪器研制等9个重点专项2026年度正式通知",
+      "document": "strategy-miit",
+      "evidence": [
+        {
+          "title": "高端科研仪器研制等9个重点专项2026年度正式通知",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261204/5958.html",
+          "published": "2026-12-04"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-rd2-cae",
+      "title": "工程科学与复杂系统2026年度正式指南发布",
+      "department": "中国工程院",
+      "category": "年度指南通知",
+      "year": "2026",
+      "date": "2026-11-24",
+      "status": "公开发布",
+      "unit": "中国工程院",
+      "summary": "工程科学与复杂系统2026年度正式指南发布",
+      "document": "strategy-rd",
+      "evidence": [
+        {
+          "title": "工程科学与复杂系统2026年度正式指南发布",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261124/5938.html",
+          "published": "2026-11-24"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-rd2-ai",
+      "title": "新一代人工智能国家科技重大专项2027年度第一批",
+      "department": "相关专项办公室",
+      "category": "重大专项指南通知",
+      "year": "2026",
+      "date": "2026-11-27",
+      "status": "公开发布",
+      "unit": "相关专项办公室",
+      "summary": "新一代人工智能国家科技重大专项2027年度第一批",
+      "document": "strategy-rd",
+      "evidence": [
+        {
+          "title": "新一代人工智能国家科技重大专项2027年度第一批",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261127/5946.html",
+          "published": "2026-11-27"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-rd2-deep",
+      "title": "深地重大专项2026年度公开项目指南",
+      "department": "自然资源部",
+      "category": "重大专项指南通知",
+      "year": "2026",
+      "date": "2026-02-14",
+      "status": "公开发布",
+      "unit": "自然资源部",
+      "summary": "深地重大专项2026年度公开项目指南",
+      "document": "strategy-mnr",
+      "evidence": [
+        {
+          "title": "深地重大专项2026年度公开项目指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20260214/5807.html",
+          "published": "2026-02-14"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-rd2-deep2",
+      "title": "深地重大专项2026年度第二批公开项目指南",
+      "department": "自然资源部",
+      "category": "重大专项指南通知",
+      "year": "2026",
+      "date": "2026-10-09",
+      "status": "公开发布",
+      "unit": "自然资源部",
+      "summary": "深地重大专项2026年度第二批公开项目指南",
+      "document": "strategy-mnr",
+      "evidence": [
+        {
+          "title": "深地重大专项2026年度第二批公开项目指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261009/5899.html",
+          "published": "2026-10-09"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-rd-most27",
+      "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+      "department": "科技部",
+      "category": "年度指南通知",
+      "year": "2026",
+      "date": "2026-10-30",
+      "status": "公开发布",
+      "unit": "科技部",
+      "summary": "政府间国际科技创新合作2027年度第一批联合研发指南",
+      "document": "strategy-most",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5920.html",
+          "published": "2026-10-30"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "policy-rd-most27-exchange",
+      "title": "政府间国际科技创新合作2027年度第一批人员交流指南",
+      "department": "科技部",
+      "category": "年度指南通知",
+      "year": "2026",
+      "date": "2026-10-30",
+      "status": "公开发布",
+      "unit": "科技部",
+      "summary": "政府间国际科技创新合作2027年度第一批人员交流指南",
+      "document": "strategy-most",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批人员交流指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5921.html",
+          "published": "2026-10-30"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    }
+  ],
+  "programmes": [
+    {
+      "id": "miit26-0",
+      "title": "高端科研仪器研制",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2026",
+      "status": "指南发布；待启动申报",
+      "unit": "工业和信息化部主责",
+      "summary": "十五五国家重点研发计划2026年度重点专项，按项目整体申报，可下设课题。",
+      "evidence": [
+        {
+          "title": "高端科研仪器研制等9个重点专项2026年度正式通知",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261204/5958.html",
+          "published": "2026-12-04",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "period": "2026-12-18 08:00至2027-01-05 16:00（申报）；2027-01-07 16:00推荐截止",
+      "conditions": "科研院所、高校、企业等独立法人；注册时间2025-11-30及以前。青年科学家项目负责人40周岁以下。具体任务和指标由正式指南确定。",
+      "note": "发布日为2026-12-04；申报时间采用国科管正式通知当前正文。专项指南须登录系统查阅。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit26-1",
+      "title": "先进生物制造",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2026",
+      "status": "指南发布；待启动申报",
+      "unit": "工业和信息化部主责",
+      "summary": "十五五国家重点研发计划2026年度重点专项，按项目整体申报，可下设课题。",
+      "evidence": [
+        {
+          "title": "高端科研仪器研制等9个重点专项2026年度正式通知",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261204/5958.html",
+          "published": "2026-12-04",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "period": "2026-12-18 08:00至2027-01-05 16:00（申报）；2027-01-07 16:00推荐截止",
+      "conditions": "科研院所、高校、企业等独立法人；注册时间2025-11-30及以前。青年科学家项目负责人40周岁以下。具体任务和指标由正式指南确定。",
+      "note": "发布日为2026-12-04；申报时间采用国科管正式通知当前正文。专项指南须登录系统查阅。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit26-2",
+      "title": "前沿微纳电子",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2026",
+      "status": "指南发布；待启动申报",
+      "unit": "工业和信息化部主责",
+      "summary": "十五五国家重点研发计划2026年度重点专项，按项目整体申报，可下设课题。",
+      "evidence": [
+        {
+          "title": "高端科研仪器研制等9个重点专项2026年度正式通知",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261204/5958.html",
+          "published": "2026-12-04",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "period": "2026-12-18 08:00至2027-01-05 16:00（申报）；2027-01-07 16:00推荐截止",
+      "conditions": "科研院所、高校、企业等独立法人；注册时间2025-11-30及以前。青年科学家项目负责人40周岁以下。具体任务和指标由正式指南确定。",
+      "note": "发布日为2026-12-04；申报时间采用国科管正式通知当前正文。专项指南须登录系统查阅。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit26-3",
+      "title": "先进计算技术与系统",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2026",
+      "status": "指南发布；待启动申报",
+      "unit": "工业和信息化部主责",
+      "summary": "十五五国家重点研发计划2026年度重点专项，按项目整体申报，可下设课题。",
+      "evidence": [
+        {
+          "title": "高端科研仪器研制等9个重点专项2026年度正式通知",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261204/5958.html",
+          "published": "2026-12-04",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "period": "2026-12-18 08:00至2027-01-05 16:00（申报）；2027-01-07 16:00推荐截止",
+      "conditions": "科研院所、高校、企业等独立法人；注册时间2025-11-30及以前。青年科学家项目负责人40周岁以下。具体任务和指标由正式指南确定。",
+      "note": "发布日为2026-12-04；申报时间采用国科管正式通知当前正文。专项指南须登录系统查阅。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit26-4",
+      "title": "光电融合",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2026",
+      "status": "指南发布；待启动申报",
+      "unit": "工业和信息化部主责",
+      "summary": "十五五国家重点研发计划2026年度重点专项，按项目整体申报，可下设课题。",
+      "evidence": [
+        {
+          "title": "高端科研仪器研制等9个重点专项2026年度正式通知",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261204/5958.html",
+          "published": "2026-12-04",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "period": "2026-12-18 08:00至2027-01-05 16:00（申报）；2027-01-07 16:00推荐截止",
+      "conditions": "科研院所、高校、企业等独立法人；注册时间2025-11-30及以前。青年科学家项目负责人40周岁以下。具体任务和指标由正式指南确定。",
+      "note": "发布日为2026-12-04；申报时间采用国科管正式通知当前正文。专项指南须登录系统查阅。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit26-5",
+      "title": "新型基础软件及生态",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2026",
+      "status": "指南发布；待启动申报",
+      "unit": "工业和信息化部主责",
+      "summary": "十五五国家重点研发计划2026年度重点专项，按项目整体申报，可下设课题。",
+      "evidence": [
+        {
+          "title": "高端科研仪器研制等9个重点专项2026年度正式通知",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261204/5958.html",
+          "published": "2026-12-04",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "period": "2026-12-18 08:00至2027-01-05 16:00（申报）；2027-01-07 16:00推荐截止",
+      "conditions": "科研院所、高校、企业等独立法人；注册时间2025-11-30及以前。青年科学家项目负责人40周岁以下。具体任务和指标由正式指南确定。",
+      "note": "发布日为2026-12-04；申报时间采用国科管正式通知当前正文。专项指南须登录系统查阅。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit26-6",
+      "title": "新型电子材料",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2026",
+      "status": "指南发布；待启动申报",
+      "unit": "工业和信息化部主责",
+      "summary": "十五五国家重点研发计划2026年度重点专项，按项目整体申报，可下设课题。",
+      "evidence": [
+        {
+          "title": "高端科研仪器研制等9个重点专项2026年度正式通知",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261204/5958.html",
+          "published": "2026-12-04",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "period": "2026-12-18 08:00至2027-01-05 16:00（申报）；2027-01-07 16:00推荐截止",
+      "conditions": "科研院所、高校、企业等独立法人；注册时间2025-11-30及以前。青年科学家项目负责人40周岁以下。具体任务和指标由正式指南确定。",
+      "note": "发布日为2026-12-04；申报时间采用国科管正式通知当前正文。专项指南须登录系统查阅。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit26-7",
+      "title": "智能工业软件",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2026",
+      "status": "指南发布；待启动申报",
+      "unit": "工业和信息化部主责",
+      "summary": "十五五国家重点研发计划2026年度重点专项，按项目整体申报，可下设课题。",
+      "evidence": [
+        {
+          "title": "高端科研仪器研制等9个重点专项2026年度正式通知",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261204/5958.html",
+          "published": "2026-12-04",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "period": "2026-12-18 08:00至2027-01-05 16:00（申报）；2027-01-07 16:00推荐截止",
+      "conditions": "科研院所、高校、企业等独立法人；注册时间2025-11-30及以前。青年科学家项目负责人40周岁以下。具体任务和指标由正式指南确定。",
+      "note": "发布日为2026-12-04；申报时间采用国科管正式通知当前正文。专项指南须登录系统查阅。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit26-8",
+      "title": "智能传感器与工业测量",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2026",
+      "status": "指南发布；待启动申报",
+      "unit": "工业和信息化部主责",
+      "summary": "十五五国家重点研发计划2026年度重点专项，按项目整体申报，可下设课题。",
+      "evidence": [
+        {
+          "title": "高端科研仪器研制等9个重点专项2026年度正式通知",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261204/5958.html",
+          "published": "2026-12-04",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "period": "2026-12-18 08:00至2027-01-05 16:00（申报）；2027-01-07 16:00推荐截止",
+      "conditions": "科研院所、高校、企业等独立法人；注册时间2025-11-30及以前。青年科学家项目负责人40周岁以下。具体任务和指标由正式指南确定。",
+      "note": "发布日为2026-12-04；申报时间采用国科管正式通知当前正文。专项指南须登录系统查阅。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "foundation26-0",
+      "title": "重大需求导向的数学理论及应用",
+      "department": "基金委主责关联",
+      "category": "重点专项",
+      "programme": "国家重点研发计划",
+      "year": "2026",
+      "status": "指南发布；申报中",
+      "unit": "国家自然科学基金委员会主责",
+      "summary": "面向国家重大需求的基础类任务，以重点专项形式组织。",
+      "period": "2026-11-13至2026-12-08",
+      "note": "主责单位为基金委；国科管系统为发布入口。",
+      "evidence": [
+        {
+          "title": "国家重点研发计划数学力学等五个重点专项2026年度申报指南通知",
+          "url": "https://service2.most.gov.cn/kjjh_tztg_all/20261110/5933.html",
+          "published": "2026-11-10"
+        }
+      ],
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "foundation26-1",
+      "title": "力学技术科学及应用",
+      "department": "基金委主责关联",
+      "category": "重点专项",
+      "programme": "国家重点研发计划",
+      "year": "2026",
+      "status": "指南发布；申报中",
+      "unit": "国家自然科学基金委员会主责",
+      "summary": "面向国家重大需求的基础类任务，以重点专项形式组织。",
+      "period": "2026-11-13至2026-12-08",
+      "note": "主责单位为基金委；国科管系统为发布入口。",
+      "evidence": [
+        {
+          "title": "国家重点研发计划数学力学等五个重点专项2026年度申报指南通知",
+          "url": "https://service2.most.gov.cn/kjjh_tztg_all/20261110/5933.html",
+          "published": "2026-11-10"
+        }
+      ],
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "foundation26-2",
+      "title": "物态调控",
+      "department": "基金委主责关联",
+      "category": "重点专项",
+      "programme": "国家重点研发计划",
+      "year": "2026",
+      "status": "指南发布；申报中",
+      "unit": "国家自然科学基金委员会主责",
+      "summary": "面向国家重大需求的基础类任务，以重点专项形式组织。",
+      "period": "2026-11-13至2026-12-08",
+      "note": "主责单位为基金委；国科管系统为发布入口。",
+      "evidence": [
+        {
+          "title": "国家重点研发计划数学力学等五个重点专项2026年度申报指南通知",
+          "url": "https://service2.most.gov.cn/kjjh_tztg_all/20261110/5933.html",
+          "published": "2026-11-10"
+        }
+      ],
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "foundation26-3",
+      "title": "促进重大产业变革的催化科学",
+      "department": "基金委主责关联",
+      "category": "重点专项",
+      "programme": "国家重点研发计划",
+      "year": "2026",
+      "status": "指南发布；申报中",
+      "unit": "国家自然科学基金委员会主责",
+      "summary": "面向国家重大需求的基础类任务，以重点专项形式组织。",
+      "period": "2026-11-13至2026-12-08",
+      "note": "主责单位为基金委；国科管系统为发布入口。",
+      "evidence": [
+        {
+          "title": "国家重点研发计划数学力学等五个重点专项2026年度申报指南通知",
+          "url": "https://service2.most.gov.cn/kjjh_tztg_all/20261110/5933.html",
+          "published": "2026-11-10"
+        }
+      ],
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "foundation26-4",
+      "title": "人工智能的数理基础",
+      "department": "基金委主责关联",
+      "category": "重点专项",
+      "programme": "国家重点研发计划",
+      "year": "2026",
+      "status": "指南发布；申报中",
+      "unit": "国家自然科学基金委员会主责",
+      "summary": "面向国家重大需求的基础类任务，以重点专项形式组织。",
+      "period": "2026-11-13至2026-12-08",
+      "note": "主责单位为基金委；国科管系统为发布入口。",
+      "evidence": [
+        {
+          "title": "国家重点研发计划数学力学等五个重点专项2026年度申报指南通知",
+          "url": "https://service2.most.gov.cn/kjjh_tztg_all/20261110/5933.html",
+          "published": "2026-11-10"
+        }
+      ],
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "cae26",
+      "title": "工程科学与复杂系统",
+      "department": "中国工程院主责关联",
+      "category": "重点专项",
+      "year": "2026",
+      "status": "指南发布；申报中",
+      "unit": "中国工程院主责",
+      "summary": "面向复杂工程系统组织基础理论方法、共性技术与工程任务。",
+      "evidence": [
+        {
+          "title": "工程科学与复杂系统2026年度正式指南发布",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261124/5938.html",
+          "published": "2026-11-24",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "period": "2026-12-01 08:00至2027-01-08 16:00；推荐截止2027-01-15 16:00",
+      "conditions": "青年科学家项目不下设课题，参与单位不超过3家；一般项目按正式指南整体申报。",
+      "note": "已从指南编制阶段进入正式申报阶段；详细指南须登录系统。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "mot-15",
+      "title": "交通基础设施",
+      "department": "交通运输部",
+      "category": "重点专项",
+      "year": "2025",
+      "status": "十四五接续实施",
+      "unit": "交通运输部主责",
+      "summary": "面向交通重大工程、基础设施和载运装备组织关键技术与示范任务。",
+      "evidence": [
+        {
+          "title": "交通运输部主责国家重点研发计划重点专项管理实施细则",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202504/t20250408_4166587.html",
+          "published": "2025-04-08",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "note": "2025年管理细则明确两个专项主责分工。2025年度指南任务与2026年实施项目分别登记。",
+      "year_basis": "主责管理细则发布年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "mot-16",
+      "title": "交通载运装备与智能交通技术",
+      "department": "交通运输部",
+      "category": "重点专项",
+      "year": "2025",
+      "status": "十四五接续实施",
+      "unit": "交通运输部主责",
+      "summary": "面向交通重大工程、基础设施和载运装备组织关键技术与示范任务。",
+      "evidence": [
+        {
+          "title": "交通运输部主责国家重点研发计划重点专项管理实施细则",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202504/t20250408_4166587.html",
+          "published": "2025-04-08",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "note": "2025年管理细则明确两个专项主责分工。2025年度指南任务与2026年实施项目分别登记。",
+      "year_basis": "主责管理细则发布年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "mohurd26",
+      "title": "城镇可持续发展关键技术与装备",
+      "department": "住房城乡建设部",
+      "category": "重点专项",
+      "year": "2026",
+      "status": "指南发布；申报已结束",
+      "unit": "住房城乡建设部主责",
+      "summary": "面向城镇可持续发展关键技术装备和示范组织项目。",
+      "evidence": [
+        {
+          "title": "城镇可持续发展关键技术与装备2026申报要求",
+          "url": "https://keyan.sjtu.edu.cn/ky-tongzhi/20260807/6004.html",
+          "published": "2026-08-07",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "period": "2026-08-07至2026-09-28 16:00",
+      "conditions": "实施周期一般不超过3年；下设课题不超过5个，参与单位不超过10家；须整体覆盖指南内容和指标。",
+      "note": "公开申报通知可查阅，详细指南按通知规定通过国科管系统取得。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "mnr-marine-0",
+      "title": "深海和极地关键技术与装备",
+      "department": "自然资源部",
+      "category": "重点专项",
+      "year": "2025—2026",
+      "status": "十四五实施与十五五任务谋划",
+      "unit": "自然资源部主责；中国21世纪议程管理中心管理",
+      "summary": "对在研项目开展年度总结、中期督查整改与成果应用，统筹谋划十五五海洋科技任务。",
+      "evidence": [
+        {
+          "title": "深海极地与海洋岛礁两重点专项2025年度总结和2026年度安排",
+          "url": "https://www.nsfc.gov.cn/p1/3381/2823/100853.html",
+          "published": "2026-01",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "year_basis": "专项年度工作与实施进展",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "mnr-marine-1",
+      "title": "海洋环境安全保障与岛礁可持续发展",
+      "department": "自然资源部",
+      "category": "重点专项",
+      "year": "2025—2026",
+      "status": "十四五实施与十五五任务谋划",
+      "unit": "自然资源部主责；中国21世纪议程管理中心管理",
+      "summary": "对在研项目开展年度总结、中期督查整改与成果应用，统筹谋划十五五海洋科技任务。",
+      "evidence": [
+        {
+          "title": "深海极地与海洋岛礁两重点专项2025年度总结和2026年度安排",
+          "url": "https://www.nsfc.gov.cn/p1/3381/2823/100853.html",
+          "published": "2026-01",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "year_basis": "专项年度工作与实施进展",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "most-joint27",
+      "title": "政府间国际科技创新合作 联合研发",
+      "department": "科技部",
+      "category": "重点专项批次",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "科技部国际合作司",
+      "summary": "首批10个指南方向，对接8个国家或国际组织，拟支持约118项联合研发项目。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5920.html",
+          "published": "2026-10-30",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "period": "2026-10-30至2026-12-18 16:00；推荐截止2026-12-24 16:00",
+      "conditions": "一般不超过3年、不下设课题；涉及双边联合征集的须同时向双方部门申报。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "most-exchange27",
+      "title": "政府间国际科技创新合作 人员交流",
+      "department": "科技部",
+      "category": "重点专项批次",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "科技部国际合作司",
+      "summary": "斯洛伐克青年科研人员及美国心脏协会医学研究人员两个交流方向，拟支持25项。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批人员交流指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5921.html",
+          "published": "2026-10-30",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "amount": "本批次国拨经费总概算550万元；属于拟支持概算",
+      "period": "2026-10-30至2026-12-18 16:00",
+      "conditions": "不下设课题；除特殊说明，中方限1家申报单位、不设中方参与单位。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "deep26",
+      "title": "深地国家科技重大专项",
+      "department": "自然资源部",
+      "category": "国家科技重大专项",
+      "year": "2026",
+      "status": "两批指南发布；申报已结束",
+      "unit": "自然资源部",
+      "summary": "2026年度首批部署10个方向28项指南任务，第二批继续组织公开项目申报。",
+      "evidence": [
+        {
+          "title": "深地重大专项2026年度公开项目指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20260214/5807.html",
+          "published": "2026-02-14",
+          "locator": ""
+        },
+        {
+          "title": "深地重大专项2026年度第二批公开项目指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261009/5899.html",
+          "published": "2026-10-09",
+          "locator": ""
+        }
+      ],
+      "programme": "国家科技重大专项",
+      "period": "首批2026-03-02至04-05；第二批2026-10-16至11-27",
+      "note": "重大专项单独列示；28项为指南任务数量，不能视为28个已获批项目。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "ai27",
+      "title": "新一代人工智能国家科技重大专项",
+      "department": "相关专项办公室",
+      "category": "国家科技重大专项",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "新一代人工智能国家科技重大专项专项办公室",
+      "summary": "2027年度第一批公开项目整体申报，立项后实行关键节点考核与动态调整。",
+      "evidence": [
+        {
+          "title": "新一代人工智能国家科技重大专项2027年度第一批",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261127/5946.html",
+          "published": "2026-11-27",
+          "locator": ""
+        }
+      ],
+      "programme": "国家科技重大专项",
+      "period": "2026-12-04 10:00至2026-12-27 12:00",
+      "conditions": "项目下设课题一般不超过5个，参与单位一般不超过10家，具体以指南为准。",
+      "note": "按专项办公室的正式通知登记，未归为科技部直接主责的重点研发专项。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit25-0",
+      "title": "工业软件",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2025",
+      "status": "十四五年度指南；接续实施",
+      "unit": "工业和信息化部主责",
+      "summary": "2025年度指南公布的七个重点专项之一，作为既有项目和技术任务的追溯依据。",
+      "evidence": [
+        {
+          "title": "工业软件等7个重点专项2025年度指南发布通知",
+          "url": "https://kjc.jnu.edu.cn/2025/1218/c34259a848179/page.htm",
+          "published": "2025-12-19",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "note": "指南年度为2025；通知于2025年12月公布。与2026年度十五五专项分别列示。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit25-1",
+      "title": "智能机器人",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2025",
+      "status": "十四五年度指南；接续实施",
+      "unit": "工业和信息化部主责",
+      "summary": "2025年度指南公布的七个重点专项之一，作为既有项目和技术任务的追溯依据。",
+      "evidence": [
+        {
+          "title": "工业软件等7个重点专项2025年度指南发布通知",
+          "url": "https://kjc.jnu.edu.cn/2025/1218/c34259a848179/page.htm",
+          "published": "2025-12-19",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "note": "指南年度为2025；通知于2025年12月公布。与2026年度十五五专项分别列示。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit25-2",
+      "title": "增材制造与激光制造",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2025",
+      "status": "十四五年度指南；接续实施",
+      "unit": "工业和信息化部主责",
+      "summary": "2025年度指南公布的七个重点专项之一，作为既有项目和技术任务的追溯依据。",
+      "evidence": [
+        {
+          "title": "工业软件等7个重点专项2025年度指南发布通知",
+          "url": "https://kjc.jnu.edu.cn/2025/1218/c34259a848179/page.htm",
+          "published": "2025-12-19",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "note": "指南年度为2025；通知于2025年12月公布。与2026年度十五五专项分别列示。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit25-3",
+      "title": "新能源汽车",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2025",
+      "status": "十四五年度指南；接续实施",
+      "unit": "工业和信息化部主责",
+      "summary": "2025年度指南公布的七个重点专项之一，作为既有项目和技术任务的追溯依据。",
+      "evidence": [
+        {
+          "title": "工业软件等7个重点专项2025年度指南发布通知",
+          "url": "https://kjc.jnu.edu.cn/2025/1218/c34259a848179/page.htm",
+          "published": "2025-12-19",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "note": "指南年度为2025；通知于2025年12月公布。与2026年度十五五专项分别列示。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit25-4",
+      "title": "基础科研条件与重大科学仪器设备研发",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2025",
+      "status": "十四五年度指南；接续实施",
+      "unit": "工业和信息化部主责",
+      "summary": "2025年度指南公布的七个重点专项之一，作为既有项目和技术任务的追溯依据。",
+      "evidence": [
+        {
+          "title": "工业软件等7个重点专项2025年度指南发布通知",
+          "url": "https://kjc.jnu.edu.cn/2025/1218/c34259a848179/page.htm",
+          "published": "2025-12-19",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "note": "指南年度为2025；通知于2025年12月公布。与2026年度十五五专项分别列示。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit25-5",
+      "title": "信息光子技术",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2025",
+      "status": "十四五年度指南；接续实施",
+      "unit": "工业和信息化部主责",
+      "summary": "2025年度指南公布的七个重点专项之一，作为既有项目和技术任务的追溯依据。",
+      "evidence": [
+        {
+          "title": "工业软件等7个重点专项2025年度指南发布通知",
+          "url": "https://kjc.jnu.edu.cn/2025/1218/c34259a848179/page.htm",
+          "published": "2025-12-19",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "note": "指南年度为2025；通知于2025年12月公布。与2026年度十五五专项分别列示。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "miit25-6",
+      "title": "先进计算与新兴软件",
+      "department": "工业和信息化部",
+      "category": "重点专项",
+      "year": "2025",
+      "status": "十四五年度指南；接续实施",
+      "unit": "工业和信息化部主责",
+      "summary": "2025年度指南公布的七个重点专项之一，作为既有项目和技术任务的追溯依据。",
+      "evidence": [
+        {
+          "title": "工业软件等7个重点专项2025年度指南发布通知",
+          "url": "https://kjc.jnu.edu.cn/2025/1218/c34259a848179/page.htm",
+          "published": "2025-12-19",
+          "locator": ""
+        }
+      ],
+      "programme": "国家重点研发计划",
+      "note": "指南年度为2025；通知于2025年12月公布。与2026年度十五五专项分别列示。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    }
+  ],
+  "guidelines": [
+    {
+      "id": "mot-guide-1.1",
+      "title": "自主式交通系统评估与试验验证技术",
+      "department": "交通运输部",
+      "category": "指南任务",
+      "year": "2025",
+      "status": "已发布；非立项名单",
+      "unit": "指南未指定获批承担单位",
+      "summary": "研究自主式交通系统成熟度评价、感知与数字孪生及计算互操作验证，建设可配置的信息物理混合试验环境。",
+      "evidence": [
+        {
+          "title": "交通载运装备与智能交通技术2025年度第二批指南全文",
+          "url": "https://oaapp.csu.edu.cn/con/fileDownload/B26A5C3C8E574F20AD81B72C15CABFFF",
+          "published": "2025-10",
+          "locator": "PDF第2页起；方向1.1"
+        }
+      ],
+      "programme": "交通载运装备与智能交通技术",
+      "code": "1.1",
+      "indicators": "试验环境支持不少于4种交通方式、20种感知方式、5种通信制式、100种功能测试；定制场景不少于12个，模块在线配置方案生成不超过1分钟。",
+      "period": "实施周期不超过3年",
+      "conditions": "课题不超过5个，参与单位不超过10家；共性关键技术配套经费不低于国拨2倍，应用示范不低于3倍。",
+      "note": "2025年度第二批指南；指标为申报与验收目标。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "mot-guide-1.2",
+      "title": "综合交通大模型关键技术",
+      "department": "交通运输部",
+      "category": "指南任务",
+      "year": "2025",
+      "status": "已发布；非立项名单",
+      "unit": "指南未指定获批承担单位",
+      "summary": "研究交通网络、运行规则和时空轨迹多模态编码，知识注入与增量预训练、轻量化和云边协同，形成态势推理、全链条决策和韧性调度工具。",
+      "evidence": [
+        {
+          "title": "交通载运装备与智能交通技术2025年度第二批指南全文",
+          "url": "https://oaapp.csu.edu.cn/con/fileDownload/B26A5C3C8E574F20AD81B72C15CABFFF",
+          "published": "2025-10",
+          "locator": "PDF第3页起；方向1.2"
+        }
+      ],
+      "programme": "交通载运装备与智能交通技术",
+      "code": "1.2",
+      "indicators": "不少于5种交通语料模态；千亿级参数模型1套；交通知识问答准确率不低于95%；跨模态语义解析准确率不低于95%；覆盖不少于3个综合交通示范领域。",
+      "period": "实施周期不超过3年",
+      "conditions": "课题不超过5个，参与单位不超过10家；共性关键技术配套经费不低于国拨2倍，应用示范不低于3倍。",
+      "note": "2025年度第二批指南；指标为申报与验收目标。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "mot-guide-2.1",
+      "title": "专用通道货车自动驾驶及编队运行系统关键技术",
+      "department": "交通运输部",
+      "category": "指南任务",
+      "year": "2025",
+      "status": "已发布；非立项名单",
+      "unit": "指南未指定获批承担单位",
+      "summary": "研究专用路权下重载货车自动驾驶、多能源队列能量管理、可靠感知与可信通信，形成车货场资源协同调度数字平台。",
+      "evidence": [
+        {
+          "title": "交通载运装备与智能交通技术2025年度第二批指南全文",
+          "url": "https://oaapp.csu.edu.cn/con/fileDownload/B26A5C3C8E574F20AD81B72C15CABFFF",
+          "published": "2025-10",
+          "locator": "PDF第5页起；方向2.1"
+        }
+      ],
+      "programme": "交通载运装备与智能交通技术",
+      "code": "2.1",
+      "indicators": "编队货车不少于10辆，正常巡航速度不低于60km/h；单车横向控制偏差不超过20cm；编队能耗比单车降低不低于15%；在不少于100km连续路段示范。",
+      "period": "实施周期不超过3年",
+      "conditions": "课题不超过5个，参与单位不超过10家；共性关键技术配套经费不低于国拨2倍，应用示范不低于3倍。",
+      "note": "2025年度第二批指南；指标为申报与验收目标。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "mot-guide-3.1",
+      "title": "近海船舶自主航行与远程安全协同管控装备关键技术",
+      "department": "交通运输部",
+      "category": "指南任务",
+      "year": "2025",
+      "status": "已发布；非立项名单",
+      "unit": "指南未指定获批承担单位",
+      "summary": "研究近海船舶自主航行与岸基远程协同控制、多源感知与安全互操作，形成全任务测试评估系统。",
+      "evidence": [
+        {
+          "title": "交通载运装备与智能交通技术2025年度第二批指南全文",
+          "url": "https://oaapp.csu.edu.cn/con/fileDownload/B26A5C3C8E574F20AD81B72C15CABFFF",
+          "published": "2025-10",
+          "locator": "PDF第6页起；方向3.1"
+        }
+      ],
+      "programme": "交通载运装备与智能交通技术",
+      "code": "3.1",
+      "indicators": "远程岸基系统监控不少于100艘船、可同时操控不少于3艘；自主避碰决策不超过3秒；测试评估性能可信度不低于95%。",
+      "period": "实施周期不超过3年",
+      "conditions": "课题不超过5个，参与单位不超过10家；共性关键技术配套经费不低于国拨2倍，应用示范不低于3倍。",
+      "note": "2025年度第二批指南；指标为申报与验收目标。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rd-most27-1.1",
+      "title": "中国和马耳他政府间联合研究项目",
+      "department": "科技部",
+      "category": "联合研发指南任务",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "中外合作申报单位",
+      "summary": "（1）智能制造：①增材制造；②柔性自动化；（2）可再生能源与储能；（3）资源效率与价值化：①海洋资源；②废弃物资源化。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5920.html",
+          "published": "2026-10-30",
+          "locator": "PDF第3页起；方向1.1"
+        }
+      ],
+      "programme": "政府间国际科技创新合作",
+      "code": "1.1",
+      "amount": "960万元人民币",
+      "indicators": "拟支持项目数：6个左右",
+      "conditions": "项目执行期一般不超过2年。项目合作双方需分别向本国的项目征集部门提交申报材料，单方申报项目无效。马耳他",
+      "period": "申报截止2026-12-18 16:00",
+      "note": "按指南方向登记；拟支持项目数为规划数量，未作为已立项项目计数。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rd-most27-1.2",
+      "title": "中国和西班牙政府间联合研究创新战略性项目",
+      "department": "科技部",
+      "category": "联合研发指南任务",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "中外合作申报单位",
+      "summary": "可持续城市；可再生能源技术；生产技术和智能制造；生物医学和先进疗法（包括数字健康）。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5920.html",
+          "published": "2026-10-30",
+          "locator": "PDF第4页起；方向1.2"
+        }
+      ],
+      "programme": "政府间国际科技创新合作",
+      "code": "1.2",
+      "amount": "2400万元人民币",
+      "indicators": "拟支持项目数：不超过4个",
+      "conditions": "（1）双方支持产业驱动和市场导向的联合研发和技术合作项目，鼓励产学研结合；作为中方申报单位或参与单位的企业应提供至少与其获得的政府资助等额的配套出资。西方申报单位或参与单位至少包括一家企业，且西方企业须按西班牙国家工业技术发展署相关要求提供配套出资。西方科研机构、高校及其他组织可作为项目参与单位，但所需相关经费由企业配套或自行筹措。（2）除按本通知要求申报外，中方申报单位还须配合西方申报单位填写英文项目申报表，由西方申报单位向西班牙国家工业技术发展署提交。（3）项目实施周期原则上为2～3年。西方申报网址为www.cdti.es，西方项目征集联系人为Mr.RicardoRubianes和Mr.AdrianGutierrez，电话：+34915815607，邮箱：china@cdti.es/accion-exterior@cdti.es。",
+      "period": "申报截止2026-12-18 16:00",
+      "note": "按指南方向登记；拟支持项目数为规划数量，未作为已立项项目计数。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rd-most27-1.3",
+      "title": "中国和西班牙政府间科技创新合作项目",
+      "department": "科技部",
+      "category": "联合研发指南任务",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "中外合作申报单位",
+      "summary": "（1）可持续城市，包括低碳建筑、绿色基础设施；（2）可再生能源技术、能源管理与存储系统、水资源管理与处理技术；（3）气候变化、生物多样性与可持续交通；（4）循环经济与可持续化学；（5）生产技术与智能制造；（6）生物医学与先进疗法，包括数字健康、生物医用材料、重大传染病防范、脆弱人群与高龄健康、气候变化相关健康、同一健康（OneHealth）、卫生系统可持续性及全球高发疾病；（7）现代农业，包括可持续农业、食品加工与安全、动物食品安全、渔业与水产养殖；（8）环境友好型先进材料，覆盖开采、加工和回收全生命周期；（9）文化遗产领域的科学与技术应用；（10）海洋科学：海洋生物技术。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5920.html",
+          "published": "2026-10-30",
+          "locator": "PDF第5页起；方向1.3"
+        }
+      ],
+      "programme": "政府间国际科技创新合作",
+      "code": "1.3",
+      "amount": "7500万元人民币",
+      "indicators": "拟支持项目数：不超过25个",
+      "conditions": "（1）双方支持产业驱动和市场导向的联合研发和技术合作项目，鼓励产学研结合。中方牵头申报单位如为企业，应提供不低于其获得政府资助金额的配套资金；中方参与单位如为企业，不要求提供配套资金。西方申报单位或参与单位至少包括一家企业，且西方企业须按西班牙国家工业技术发展署相关要求提供配套出资。（2）除按本通知要求申报外，中方申报单位还须配合西方申报单位填写英文项目申报表，由西方申报单位向西班牙国家工业技术发展署提交。（3）项目实施周期原则上为2年。西方申报网址为www.cdti.es，西方项目征集联系人为Mr.RicardoRubianes和Mr.AdrianGutierrez，电话：+34915815607，邮箱：china@cdti.es和accion-exterior@cdti.es。",
+      "period": "申报截止2026-12-18 16:00",
+      "note": "按指南方向登记；拟支持项目数为规划数量，未作为已立项项目计数。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rd-most27-1.4",
+      "title": "中国和奥地利政府间科技合作项目",
+      "department": "科技部",
+      "category": "联合研发指南任务",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "中外合作申报单位",
+      "summary": "（1）气候变化、可再生能源、可持续交通；（2）食品、生物经济、自然资源、农业和环境；（3）生物化学、有机和无机化学。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5920.html",
+          "published": "2026-10-30",
+          "locator": "PDF第7页起；方向1.4"
+        }
+      ],
+      "programme": "政府间国际科技创新合作",
+      "code": "1.4",
+      "amount": "3000万元人民币",
+      "indicators": "拟支持项目数：不超过15个",
+      "conditions": "（1）中奥双方的合作单位投入力量要基本平衡。如有企业参与，参与企业应提供至少与其获得的政府资助等额的配套出资。（2）项目执行期原则上不超过2年。项目合作双方需分别向本国的项目征集部门提交申报材料，单方申报项目无效。",
+      "period": "申报截止2026-12-18 16:00",
+      "note": "按指南方向登记；拟支持项目数为规划数量，未作为已立项项目计数。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rd-most27-1.5",
+      "title": "中国和新加坡科技创新合作旗舰项目",
+      "department": "科技部",
+      "category": "联合研发指南任务",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "中外合作申报单位",
+      "summary": "传染病。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5920.html",
+          "published": "2026-10-30",
+          "locator": "PDF第8页起；方向1.5"
+        }
+      ],
+      "programme": "政府间国际科技创新合作",
+      "code": "1.5",
+      "amount": "4500万元人民币（每个项目不超过1500万元）",
+      "indicators": "拟支持项目数：3个",
+      "conditions": "（1）项目由科技部与新加坡国立研究基金会共同支持、共同征集、各自出资，支持开展高水平研发合作，促进相关领域科研能力提升；开展技术示范，推动研究成果落地；发挥辐射带动作用，推动在相关领域构建人才培养交流、联合研发、科技企业孵化、产业落地的“全链条”合作机制和平台。（2）合作内容可包括联合研究、学术交流、人才培养、共建研发平台和技术示范等，需整体统筹研发任务和合作平台建设，对深化两国相关领域科技合作具有带动作用。（3）项目鼓励多主体共同参与，突出产学研结合，实现研究成果落地，申报时应提出开展技术示范、推动研究成果落地的任务、目标和考核指标。（4）项目执行期为3年。项目双方牵头合作单位须分别向本国的项目征集部门提交申报材料，单方申报项目无效。新方联系人：新加坡国立研究基金会RichmondLEE，邮箱：Richmond_LEE@nrf.gov.sg；LOHZhiYang，邮箱：LOH_Zhi_Yang@nrf.gov.sg。",
+      "period": "申报截止2026-12-18 16:00",
+      "note": "按指南方向登记；拟支持项目数为规划数量，未作为已立项项目计数。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rd-most27-1.6",
+      "title": "中国和埃及政府间联合研究旗舰项目",
+      "department": "科技部",
+      "category": "联合研发指南任务",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "中外合作申报单位",
+      "summary": "可再生能源；量子科技。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5920.html",
+          "published": "2026-10-30",
+          "locator": "PDF第9页起；方向1.6"
+        }
+      ],
+      "programme": "政府间国际科技创新合作",
+      "code": "1.6",
+      "amount": "2500万元人民币",
+      "indicators": "拟支持项目数：10个（每个领域方向不超过5个）",
+      "conditions": "（1）项目执行期为2年。（2）项目执行期内，项目承担单位须完成中外合著论文不少于2篇；中埃双方合作团队须各派3人次及以上赴对方单位进行连续3个月以上的交流访问。（3）项目合作双方须分别向本国的项目征集部门提交申报材料，单方申报材料无效。",
+      "period": "申报截止2026-12-18 16:00",
+      "note": "按指南方向登记；拟支持项目数为规划数量，未作为已立项项目计数。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rd-most27-1.7",
+      "title": "中国和埃及政府间联合研究项目",
+      "department": "科技部",
+      "category": "联合研发指南任务",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "中外合作申报单位",
+      "summary": "先进制造；人工智能；农业；水；信息通讯。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5920.html",
+          "published": "2026-10-30",
+          "locator": "PDF第9页起；方向1.7"
+        }
+      ],
+      "programme": "政府间国际科技创新合作",
+      "code": "1.7",
+      "amount": "3000万元人民币",
+      "indicators": "拟支持项目数：30个（每个领域方向不超过6个）",
+      "conditions": "（1）项目执行期为2年。（2）项目执行期内，项目承担单位须完成中外合著论文不少于2篇；中埃双方合作团队须各派2人次及以上赴对方单位进行连续3个月以上的交流访问。（3）项目合作双方须分别向本国的项目征集部门提交申报材料，单方申报项目无效。",
+      "period": "申报截止2026-12-18 16:00",
+      "note": "按指南方向登记；拟支持项目数为规划数量，未作为已立项项目计数。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rd-most27-1.8",
+      "title": "中国和古巴政府间合作项目",
+      "department": "科技部",
+      "category": "联合研发指南任务",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "中外合作申报单位",
+      "summary": "人工智能、传统中医药。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5920.html",
+          "published": "2026-10-30",
+          "locator": "PDF第10页起；方向1.8"
+        }
+      ],
+      "programme": "政府间国际科技创新合作",
+      "code": "1.8",
+      "amount": "1800万元人民币",
+      "indicators": "拟支持项目数：6个（每个领域3个）",
+      "conditions": "（1）项目执行期原则上不超过3年；（2）双方项目合作单位须按照指定的格式和时间分别向本国科技部门指定的机构提交申报材料，单方申报项目无效；（3）双方项目合作单位须签署一份谅解备忘录等形式的合作协议以详细说明实施条款，包括合作活动清单、项目执行单位职责、知识产权规定等；鼓励企业参与，优先支持产学研联合研发；（4）古巴科技环境部联系人：科创总司司长AndreaArmas，邮箱：andrea.armas@citma.gob.cu，电话：+5352092303；科创总司战略计划和项目处处长RicardoCasateFernández，邮箱：dirprogramas@citma.gob.cu，ricardo.casate@gmail.com，电话：+5359963211；国际资金和项目管理办公室主任CeferinoJulioSantaren，邮箱：santaren@ogfpi.cu，电话：+5352851572。",
+      "period": "申报截止2026-12-18 16:00",
+      "note": "按指南方向登记；拟支持项目数为规划数量，未作为已立项项目计数。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rd-most27-1.9",
+      "title": "中国和芬兰政府间科技合作项目",
+      "department": "科技部",
+      "category": "联合研发指南任务",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "中外合作申报单位",
+      "summary": "（1）气候变化和可持续发展包括但不限于以下合作领域：1绿色和可持续能源，包括：1)智能电网技术；2)清洁能源生产技术；3)可再生能源（包括氢能经济）；4)CCUS（碳捕获、利用与封存）；5)高能效系统和流程；6)废物转化为能源和生物质能源的生产（例如生物燃料和沼气）。2绿色和可持续交通，包括：1)车辆和移动机器的电气化，包括绿色和智能解决方案；2)绿色智能交通和出行服务。3绿色和可持续制造，包括：1)制造业的碳中和解决方案，包括但不限于绿色和智能工厂、资源与能源高效型生产流程，能效测量研究、评估方法和信息管理系统，制造企业能源柔性调控，工业园区能源价值链管控，制造企业能源和碳排放精益管控，以及改善整个制造流程的能源控制；2)用于优化制造流程的智能制造解决方案，包括但不限于高度自动化、数据驱动生产、生产优化、工业协作机器人和支持制造业可持续发展的先进解决方案；3)以加强环境保护和提高生产效率为目的的制造测试和测量解决方案。4绿色和可持续建造，包括但不限于木构建造、绿色智能建筑、健康建筑技术、低碳加热制冷技术设备、可持续建筑材料，建筑高效电气化。5绿色和可持续产业园，包括但不限于碳减排解决方案，包括系统规划、清洁能源数字解决方案、数字与传感器测量和监测技术、分布式能源生产、能源效率、可再生能源、废弃物处理与能源转化。（2）循环经济包括但不限于以下合作领域：1可持续生物基材料（尤其是采用生物基材料的可持续包装）；2废弃物处理与回收，工业废水处理，以及各类材料（塑料、纺织品、金属等）的处理与回收（尤其是稀土资源）；3人工智能驱动的自主循环系统；4食品科技与农业科技。（3）健康与老年科技包括但不限于以下合作领域：1数字健康，包括：1)人工智能辅助的医学影像技术，人工智能用于药物研发，人工智能在病理学中的应用，人工智能用于预测和诊断，以及人工智能用于精准医疗；2)用于提升患者护理质量或医院运营管理的数字化工具；3)患者监护系统。2老龄科技，包括：1)康复设备；2)用于家庭和护理院的健康监测；3)智能技术用于支持从事老年人护理的护理人员和医生；4)用于优化养老机构运营管理的数字化工具；5)对老年人友好的技术产品和设备。3医疗器械与药物，包括：1)分子诊断；2)伴随诊断；3)先进植入物与下一代医疗技术；4)生物医药疗法与预防性疫苗。4生命科学领域，包括：1)精准医疗；2)早期诊断；3)癌症治疗和护理；4)药物研发。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5920.html",
+          "published": "2026-10-30",
+          "locator": "PDF第11页起；方向1.9"
+        }
+      ],
+      "programme": "政府间国际科技创新合作",
+      "code": "1.9",
+      "amount": "6000万元人民币",
+      "indicators": "拟支持项目数：不超过15个",
+      "conditions": "（1）项目参与方须至少包括一家中方单位和一家芬方单位（芬方要求企业牵头，其他芬方指南要求详见https://www.businessfinland.fi/en/locations/asia-india-and-oceania/china/china-innovation），并分别向本国的项目征集部门提交申报材料，单方申报无效。（2）鼓励产学研合作，鼓励多家企业联合申报。（3）中方项目参与企业应提供至少与其获得政府资助等额的配套出资（芬方有关要求参见芬方指南）。（4）中芬双方合作伙伴须优势互补、平等互利，项目各方投入力量要基本平衡。（5）中芬双方合作伙伴须明确参与各方在合作中的职责与分工，并签署保密协议和明确的知识产权协议。（6）项目实施周期原则上不超过3年，鼓励项目内双方人员合作交流。（7）芬方申报联系人：MikaKLEMETTINEN，邮箱：mika.klemettinen@businessfinland.fi；HarrietGULLSTÉN，邮箱：harriet.gullsten@businessfinland.fi；RenneKASEVA，邮箱：renne.kaseva@businessfinland.fi。",
+      "period": "申报截止2026-12-18 16:00",
+      "note": "按指南方向登记；拟支持项目数为规划数量，未作为已立项项目计数。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rd-most27-1.10",
+      "title": "中国—欧盟研究创新旗舰合作计划项目指南",
+      "department": "科技部",
+      "category": "联合研发指南任务",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "中外合作申报单位",
+      "summary": "中国—欧盟研究创新旗舰合作计划项目指南",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批联合研发指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5920.html",
+          "published": "2026-10-30",
+          "locator": "PDF第15页起；方向1.10"
+        }
+      ],
+      "programme": "政府间国际科技创新合作",
+      "code": "1.10",
+      "amount": "6200万元人民币",
+      "indicators": "拟支持项目数：2个",
+      "conditions": "（1）中国—欧盟研究创新旗舰合作计划项目旨在支持中欧在联合确定的优先领域内平等互利的重大科研合作。（2）中欧双方项目合作单位应开展优势互补、互惠互利的科研创新合作，项目各方投入力量和分工应基本平衡。项目双方须分别向中欧项目征集部门提交针对上述优先领域的申报材料，单方申报项目无效。（3）欧方对应的地平线欧洲计划（HorizonEurope）征集指南主题的编号和链接见上文。（4）项目应整体申报，须覆盖相应主题的研究内容和全部考核指标。项目应下设至少3个课题，课题总数不超过5个，每个课题中方参与单位不超过5家。项目设1名项目负责人，项目中每个课题设1名课题负责人。（5）单个项目应包括互无隶属关系的3家及以上中方参与单位，鼓励跨系统、产学研合作、企业参与联合申报项目，参与企业应提供至少与其获得的政府资助等额的配套出资。单个地平线欧洲项目只支持对应单个中方项目申请，项目需明确一家中方牵头单位及项目负责人，提交一份中方申请书。中方牵头申报单位须为其参与地平线欧洲项目的正式合作伙伴，即列为“AssociatedPartner”。（6）中方申报单位应提交其参与地平线欧洲计划项目申请书的英文版及其中中方单位参与研究内容的中文翻译。中方申报单位须确保提交给科技部的中方项目申请中的研究内容包括英文申请书中的中方参与研究内容。（7）项目执行期原则上不超过4年。（8）欧方联系方式：Delegation-China-Scitech@eeas.europa.eu。",
+      "period": "申报截止2026-12-18 16:00",
+      "note": "按指南方向登记；拟支持项目数为规划数量，未作为已立项项目计数。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rd-most27-exchange-1.1",
+      "title": "中国和斯洛伐克青年科研人员交流项目",
+      "department": "科技部",
+      "category": "人员交流指南任务",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "中外合作申报单位",
+      "summary": "新能源（含核能）、数字经济、机器人制造、材料科学、地球科学、力学、其他（除人工智能、半导体、量子技术、生物技术）。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批人员交流指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5921.html",
+          "published": "2026-10-30",
+          "locator": "PDF第2页起；方向1.1"
+        }
+      ],
+      "programme": "政府间国际科技创新合作",
+      "code": "1.1",
+      "amount": "400万元人民币",
+      "indicators": "拟支持项目数：20个",
+      "conditions": "（1）两国科技主管部门将共同资助合作双方在项目执行期内进行互访。中斯双方项目合作单位须向各自科技主管部门提交申请材料，单方申报的项目无效。双方申请材料的项目英文名称、中斯合作单位和项目申请人必须完全一致。（2）项目执行期为2027年8月1日—2029年7月30日。（3）中斯合作单位应已就交流项目合作事宜达成一致，并签署合作协议或合作意向书。（4）本项目的所有中方参加人员需满足年龄不超过45周岁（1981年1月1日及以后出生）的条件，其中项目负责人需具有中华人民共和国国籍。（5）中方每个项目资助额度为20万元人民币，资助项目团队成员赴斯开展科技交流活动，经费用于出访的国际旅费、城市间交通费、住宿费、伙食费、公杂费、签证费、保险费。赴斯访问团组的具体人数、天数和次数不做具体要求，项目团队可在项目资助额度内、按照有关规定合理安排出访，但使用本项目经费出访的中方人员须列入项目任务书中的项目参加人员名单。（6）项目实行经费包干制，无需编制预算。项目执行期满后，项目承担单位和项目负责人应当编制项目资金决算。项目无间接费用，支出科目仅包括重点专项项目“业务费”中的“国际合作与交流费”。（7）项目",
+      "period": "申报截止2026-12-18 16:00",
+      "note": "按指南方向登记；拟支持项目数为规划数量，未作为已立项项目计数。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rd-most27-exchange-1.2",
+      "title": "中国科技部与美国心脏协会医学研究人员交流项目",
+      "department": "科技部",
+      "category": "人员交流指南任务",
+      "year": "2027",
+      "status": "指南发布；申报中",
+      "unit": "中外合作申报单位",
+      "summary": "心血管急救，营养和食品科学，糖尿病和心脏病的综合防治。",
+      "evidence": [
+        {
+          "title": "政府间国际科技创新合作2027年度第一批人员交流指南",
+          "url": "https://service.most.gov.cn/kjjh_tztg_all/20261030/5921.html",
+          "published": "2026-10-30",
+          "locator": "PDF第3页起；方向1.2"
+        }
+      ],
+      "programme": "政府间国际科技创新合作",
+      "code": "1.2",
+      "amount": "150万元人民币",
+      "indicators": "拟支持项目数：5个",
+      "conditions": "（1）本交流项目支持中美医学研究人员赴对方国家医院、科研机构与高校开展交流互访。中方每个项目限资助1名美方人员来华开展1个月、2个月或3个月的医学交流活动。项目执行期为2年。交流任务须在2028年6月30日前完成。（2）中方每个项目资助额度为10万元人民币/月，用于支付美方人员来华交流所需国际旅费、城市间交通费、住宿费、伙食费、公杂费、签证费、保险费。项目实行经费包干制，无需编制预算。项目无间接费用，接收单位不得截留经费，资助经费应全部用于入选人员短期交流，支出科目仅包括重点专项项目直接费用“业务费”中的“国际合作与交流费”。项目执行期满后，项目承担单位和项目负责人应当编制项目资金决算并提交活动总结。（3）参与交流项目的美方人员应为项目外方负责人，须符合以下条件：具有美国国籍；年龄不超过45周岁（1981年1月1日及以后出生）；具有副高级或以上职称；在美国境内设立的医院、科研机构或高校担任正式职务；为美国心脏协会会员；承诺在交流期间遵守中国法律法规。此外，需提供所在单位出具的工作证明和同意来华交流证明（可以在同一个证明上）。（4）申报此项目的中方接收单位仅限依法在中国境内设立的医院、科研机构与高校，能够为参与交流的美方人员提供必要协助，并确定1名项目负责人负责交流项目的实施。双方应共同制定详细访问计划。（5）中方人员赴美交流需自行联系美方医院、科研机构或高校，共同向美方项目征集部门美国心脏协会申报。美方项目征集部门联系人：GordonTomaselli，邮箱：Gordon.Tomaselli@heart.org；CarriePatton，邮箱：Carrie.Patton@heart.org。三、其他要求1.项目立项后，中方项目负责人需与外方认真规划出访或来访日程，严格执行访问任务，按相关规定自行办理出访或来访手续。2.项目承担单位应切实履行主体责任，遵守涉外法律法规和外事纪律，建立健全相关内部管理制度，完善涉及外方科研人员的管理和服务机制。3.项目执行过程中，原则上不进行调整，确需做出重大调整（延期除外）的，项目承担单位应当按程序及时向项目专业化管理机构提出申请。4.项目不得办理延期，应在执行期内完成交流计划；因不可抗拒因素，确实不能按期启动执行的，或执行中需提前中止的，项目承担单位应当按程序及时向项目专业化管理机构提出撤销或终止项目申请，并将剩余未使用款项退回。5.因非正当理由，未能在项目执行期内完成交流计划的，中方项目负责人3年内不得申请政府间国际科技创新合作重点专项和战略性科技创新合作重点专项项目，其所在单位其他人员1年内不得申请政府间国际科技创新合作重点专项人员交流项目。6.项目实行经费包干制，无需编制预算。项目执行期满后，项目承担单位和项目负责人应当编制项目资金决算。项目无间接费用，派出单位不得截留经费，资助经费应全部用于入选人员短期交流，支出科目仅包括重点专项项目直接费用“业务费”中的“国际合作与交流费”。7.项目承担单位应当制定内部管理规定，加强对项目资金使用的管理、指导和监督，确保资金安全和规范有效使用。中外方入选交流人员在承诺遵守科研伦理道德和作风学风诚信要求、资金全部用于与本项目要求的相关支出的基础上，按照有关经费管理规定的开支标准，自主决定经费使用。",
+      "period": "申报截止2026-12-18 16:00",
+      "note": "按指南方向登记；拟支持项目数为规划数量，未作为已立项项目计数。",
+      "year_basis": "指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    }
+  ],
+  "projects": [
+    {
+      "id": "urban-design",
+      "title": "面向建成环境空间优化的智能化城市设计关键技术",
+      "department": "住房城乡建设部",
+      "category": "项目",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "东南大学牵头；中国城市规划设计研究院、同济大学、杭州城市大脑等共同承担",
+      "summary": "围绕建成环境空间优化，开展推演模拟、设计优化与交互管理，构建可解释智能化城市设计技术体系。",
+      "evidence": [
+        {
+          "title": "面向建成环境空间优化的智能化城市设计关键技术",
+          "url": "https://arch.seu.edu.cn/2025/0714/c9122a535306/page.htm",
+          "published": "2025-07-14",
+          "locator": ""
+        }
+      ],
+      "lead": "杨俊宴",
+      "programme": "城镇可持续发展关键技术与装备",
+      "note": "十四五项目，2025-06-28启动；公开披露四名课题汇报人，但未据此补造课题名称。",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "urban-weather",
+      "title": "极端天气下城市市政基础设施应急保障关键技术研究",
+      "department": "住房城乡建设部",
+      "category": "项目",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "哈尔滨工业大学牵头；清华大学、北京师范大学、深圳市城市公共安全技术研究院等参与",
+      "summary": "面向极端天气开展市政基础设施应急保障关键技术，项目设五个课题并通过实施方案论证。",
+      "evidence": [
+        {
+          "title": "极端天气下城市市政基础设施应急保障关键技术研究",
+          "url": "https://news.hit.edu.cn/2025/0807/c11508a238980/page.htm",
+          "published": "2025-08-07",
+          "locator": ""
+        }
+      ],
+      "lead": "王玉银",
+      "programme": "国家重点研发计划",
+      "note": "2025-08-07发布的启动信息未列课题名称，五个课题未拆成独立记录。",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "urban-risk",
+      "title": "极端灾害情景下城市安全风险诊断关键技术",
+      "department": "跨部门关联",
+      "category": "项目",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "北京师范大学牵头",
+      "summary": "开展极端灾害情景下的城市安全风险诊断技术研究。",
+      "evidence": [
+        {
+          "title": "极端灾害情景下城市安全风险诊断关键技术",
+          "url": "https://news.bnu.edu.cn/zx/xzdt/9c32656913b44b4280899b3d4c48f4f7.htm",
+          "published": "2025-04-15",
+          "locator": ""
+        }
+      ],
+      "lead": "汪明",
+      "programme": "国家重点研发计划",
+      "note": "2025-04-09启动。原启动信息未明确专项名称和完整任务指标。",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "rail-cyber",
+      "title": "面向城市轨道交通系统的网络安全智能防御关键技术",
+      "department": "跨部门关联",
+      "category": "项目",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "四川大学牵头；宁波和利时信息安全研究院参与",
+      "summary": "面向城市轨道交通网络系统研发智能防御关键技术，属于青年科学家项目。",
+      "evidence": [
+        {
+          "title": "面向城市轨道交通系统的网络安全智能防御关键技术",
+          "url": "https://ccs.scu.edu.cn/info/1012/1785.htm",
+          "published": "2025-09-22",
+          "locator": ""
+        }
+      ],
+      "lead": "李贝贝",
+      "programme": "网络空间安全治理",
+      "note": "2025-09-19启动；工业和信息化部产业发展促进中心参与管理。",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "road-disaster",
+      "title": "公路与桥梁严重损毁后车辆避险预警及自动处置技术研究与应用示范",
+      "department": "跨部门关联",
+      "category": "项目",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "中国安全生产科学研究院牵头；上海交通大学、高德、山东高速等10家单位共同承担",
+      "summary": "融合地图导航与手机定位等数据，研究灾毁感知、避险预警与自动处置装备。",
+      "evidence": [
+        {
+          "title": "公路与桥梁严重损毁后车辆避险预警及自动处置技术研究与应用示范",
+          "url": "https://www.sipa.sjtu.edu.cn/show/6159",
+          "published": "2025-04",
+          "locator": ""
+        }
+      ],
+      "lead": "赵晨",
+      "programme": "国家重点研发计划",
+      "note": "2025-03-27实施方案论证，公开提出秒级感知预警目标，属于研发目标。",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "road-disaster-task",
+      "title": "路桥灾毁事件快速精准感知技术研究",
+      "department": "跨部门关联",
+      "category": "课题",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "上海交通大学国际与公共事务学院承担",
+      "summary": "围绕路桥灾毁事件开展快速精准感知技术研究。",
+      "evidence": [
+        {
+          "title": "公路与桥梁严重损毁后车辆避险预警及自动处置技术研究与应用示范",
+          "url": "https://www.sipa.sjtu.edu.cn/show/6159",
+          "published": "2025-04",
+          "locator": ""
+        }
+      ],
+      "lead": "梁昕",
+      "programme": "国家重点研发计划",
+      "code": "2024YFC3017101",
+      "parent": "公路与桥梁严重损毁后车辆避险预警及自动处置技术研究与应用示范",
+      "year_basis": "项目编号年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "sea-storage",
+      "title": "深远海水下非金属柔性储油储液装置研制及应用",
+      "department": "自然资源部",
+      "category": "项目",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "清华大学深圳国际研究生院牵头；中海油、中国石油大学等8家单位联合攻关",
+      "summary": "研制可移动、易回收的深远海水下悬浮非金属柔性储油储液装置，降低储运成本。",
+      "evidence": [
+        {
+          "title": "深远海水下非金属柔性储油储液装置研制及应用",
+          "url": "https://www.sigs.tsinghua.edu.cn/2025/0528/c7687a271826/page.psp",
+          "published": "2025-05-28",
+          "locator": ""
+        }
+      ],
+      "lead": "段梦兰",
+      "programme": "深海和极地关键技术与装备",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "wearable",
+      "title": "多场景中连续作业任务自适应的可穿戴人机技术与系统",
+      "department": "工业和信息化部",
+      "category": "项目",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "东方电气集团东方锅炉股份有限公司牵头；电子科技大学等8家单位联合承担",
+      "summary": "研究工业连续作业任务自适应与轻量化人机协同外骨骼系统。",
+      "evidence": [
+        {
+          "title": "多场景中连续作业任务自适应的可穿戴人机技术与系统",
+          "url": "https://news.uestc.edu.cn/info/1132/44601.htm",
+          "published": "2026-11",
+          "locator": ""
+        }
+      ],
+      "lead": "程洪",
+      "programme": "智能机器人",
+      "amount": "项目总经费4000万元（承担单位披露），不等同于国拨经费",
+      "note": "2025年度项目，启动信息发表于2026年。",
+      "year_basis": "来源明确的项目指南年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "haptic",
+      "title": "可穿戴沉浸式介电作动触觉反馈人机交互系统",
+      "department": "工业和信息化部",
+      "category": "项目",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "上海交通大学牵头；浙江大学、西湖大学、香港城市大学深圳研究院承担相关课题",
+      "summary": "以介电作动触觉反馈为核心研发可穿戴沉浸式人机交互系统。",
+      "evidence": [
+        {
+          "title": "可穿戴沉浸式介电作动触觉反馈人机交互系统",
+          "url": "https://me.sjtu.edu.cn/xwzx/76538.html",
+          "published": "2025-03-14",
+          "locator": ""
+        }
+      ],
+      "lead": "谷国迎",
+      "programme": "智能机器人",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "traffic-compute",
+      "title": "自主式交通系统计算技术",
+      "department": "交通运输部",
+      "category": "项目",
+      "year": "2023",
+      "status": "2025年通过中期预验收",
+      "unit": "同济大学牵头；北京邮电大学、北京航空航天大学、中山大学、北京交通大学及五家行业单位共同承担",
+      "summary": "攻关异智主体协同、跨方式跨域计算、多层异构算力融合，开展平台集成验证。",
+      "evidence": [
+        {
+          "title": "自主式交通系统计算技术项目中期检查",
+          "url": "https://tops.tongji.edu.cn/info/1002/2361.htm",
+          "published": "2025-06",
+          "locator": ""
+        }
+      ],
+      "lead": "孙剑",
+      "programme": "交通载运装备与智能交通技术",
+      "code": "2023YFB4301900",
+      "period": "2024—2026（负责人主页披露）",
+      "note": "课题中期检查和项目中期预验收通过，尚不等同于项目综合绩效验收。",
+      "year_basis": "项目编号年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "ats-task-0",
+      "title": "自主式交通系统端边云协同计算架构与基础算法模型",
+      "department": "交通运输部",
+      "category": "课题",
+      "year": "2023",
+      "status": "2025年通过课题中期检查",
+      "unit": "北京邮电大学",
+      "summary": "自主式交通系统端边云协同计算架构与基础算法模型；属于自主式交通系统计算技术项目下设课题。",
+      "evidence": [
+        {
+          "title": "自主式交通系统计算技术项目中期检查",
+          "url": "https://tops.tongji.edu.cn/info/1002/2361.htm",
+          "published": "2025-06",
+          "locator": ""
+        }
+      ],
+      "lead": "秦晓琦（汇报人）",
+      "programme": "交通载运装备与智能交通技术",
+      "parent": "自主式交通系统计算技术",
+      "year_basis": "关联项目编号年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "ats-task-1",
+      "title": "多载运装备交互计算与运动控制",
+      "department": "交通运输部",
+      "category": "课题",
+      "year": "2023",
+      "status": "2025年通过课题中期检查",
+      "unit": "北京航空航天大学",
+      "summary": "多载运装备交互计算与运动控制；属于自主式交通系统计算技术项目下设课题。",
+      "evidence": [
+        {
+          "title": "自主式交通系统计算技术项目中期检查",
+          "url": "https://tops.tongji.edu.cn/info/1002/2361.htm",
+          "published": "2025-06",
+          "locator": ""
+        }
+      ],
+      "lead": "丁川（汇报人）",
+      "programme": "交通载运装备与智能交通技术",
+      "parent": "自主式交通系统计算技术",
+      "year_basis": "关联项目编号年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "ats-task-2",
+      "title": "异智交通流路车协同计算与级联控制",
+      "department": "交通运输部",
+      "category": "课题",
+      "year": "2023",
+      "status": "2025年通过课题中期检查",
+      "unit": "中山大学",
+      "summary": "异智交通流路车协同计算与级联控制；属于自主式交通系统计算技术项目下设课题。",
+      "evidence": [
+        {
+          "title": "自主式交通系统计算技术项目中期检查",
+          "url": "https://tops.tongji.edu.cn/info/1002/2361.htm",
+          "published": "2025-06",
+          "locator": ""
+        }
+      ],
+      "lead": "何兆成（汇报人）",
+      "programme": "交通载运装备与智能交通技术",
+      "parent": "自主式交通系统计算技术",
+      "year_basis": "关联项目编号年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "ats-task-3",
+      "title": "自主式交通系统跨域计算与决策优化",
+      "department": "交通运输部",
+      "category": "课题",
+      "year": "2023",
+      "status": "2025年通过课题中期检查",
+      "unit": "同济大学",
+      "summary": "自主式交通系统跨域计算与决策优化；属于自主式交通系统计算技术项目下设课题。",
+      "evidence": [
+        {
+          "title": "自主式交通系统计算技术项目中期检查",
+          "url": "https://tops.tongji.edu.cn/info/1002/2361.htm",
+          "published": "2025-06",
+          "locator": ""
+        }
+      ],
+      "lead": "唐克双（汇报人）",
+      "programme": "交通载运装备与智能交通技术",
+      "parent": "自主式交通系统计算技术",
+      "code": "2023YFB4301904",
+      "year_basis": "关联项目编号年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "ats-task-4",
+      "title": "自主式交通系统计算平台集成与示范验证",
+      "department": "交通运输部",
+      "category": "课题",
+      "year": "2023",
+      "status": "2025年通过课题中期检查",
+      "unit": "上海电科智能系统股份有限公司",
+      "summary": "自主式交通系统计算平台集成与示范验证；属于自主式交通系统计算技术项目下设课题。",
+      "evidence": [
+        {
+          "title": "自主式交通系统计算技术项目中期检查",
+          "url": "https://tops.tongji.edu.cn/info/1002/2361.htm",
+          "published": "2025-06",
+          "locator": ""
+        }
+      ],
+      "lead": "沈峰（汇报人）",
+      "programme": "交通载运装备与智能交通技术",
+      "parent": "自主式交通系统计算技术",
+      "year_basis": "关联项目编号年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "land-project",
+      "title": "国土空间优化与系统调控理论与方法",
+      "department": "住房城乡建设部",
+      "category": "项目",
+      "year": "2022",
+      "status": "2022年启动；历史研究基础",
+      "unit": "同济大学牵头；南京大学、中科院地理所、中国城市规划设计研究院、北京大学等共同承担",
+      "summary": "从国土空间与经济社会活动形流关系认知，衔接格局优化、系统调控与规划实践。",
+      "evidence": [
+        {
+          "title": "国土空间优化与系统调控理论与方法项目启动",
+          "url": "https://caup.tongji.edu.cn/b5/fd/c33419a308733/page.htm",
+          "published": "2023-01-03",
+          "locator": ""
+        }
+      ],
+      "lead": "张尚武",
+      "programme": "城镇可持续发展关键技术与装备",
+      "code": "2022YFC3800800",
+      "note": "自然资源领域相关任务，项目所属重点专项为城镇可持续发展。",
+      "year_basis": "项目编号年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "land-task",
+      "title": "国土空间多目标智能诊断与格局优化关键技术",
+      "department": "住房城乡建设部",
+      "category": "课题",
+      "year": "2022",
+      "status": "公开承担信息",
+      "unit": "所属关系由北京大学子课题页面披露",
+      "summary": "连接国土空间智能诊断、格局优化与情景模拟。",
+      "evidence": [
+        {
+          "title": "国土空间优化项目的多情景格局模拟推演子课题",
+          "url": "https://www.cala.pku.edu.cn/info/1198/5072.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "",
+      "programme": "城镇可持续发展关键技术与装备",
+      "parent": "国土空间优化与系统调控理论与方法",
+      "year_basis": "关联项目年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "land-subtask",
+      "title": "多情景国土空间格局模拟推演模型",
+      "department": "住房城乡建设部",
+      "category": "子课题",
+      "year": "2022",
+      "status": "承担单位标注已结题",
+      "unit": "北京大学建筑与景观设计学院",
+      "summary": "耦合形流要素、元胞自动机和智能体模型，模拟不同保护开发政策情景下的国土空间格局。",
+      "evidence": [
+        {
+          "title": "国土空间优化项目的多情景格局模拟推演子课题",
+          "url": "https://www.cala.pku.edu.cn/info/1198/5072.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "",
+      "programme": "城镇可持续发展关键技术与装备",
+      "period": "2022—2025",
+      "parent": "国土空间多目标智能诊断与格局优化关键技术",
+      "note": "原页面列示2022YFC3800800为关联项目编号，未当作本子课题的独立编号。",
+      "year_basis": "承担单位披露执行期起年",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "marine-quality",
+      "title": "近海生态质量监测评估与环境分区管控关键技术",
+      "department": "自然资源部",
+      "category": "项目",
+      "year": "2024",
+      "status": "已开展2024年度总结",
+      "unit": "自然资源部第二海洋研究所牵头；中科院海洋所等9家单位共同承担",
+      "summary": "建设空天地海一体化监测、多源融合质量评估与分区体系，在渤海湾、长江口、珠江口示范。",
+      "evidence": [
+        {
+          "title": "近海生态质量监测评估与环境分区管控关键技术",
+          "url": "https://med.sio.org.cn/a/xinwendongtai/195.html",
+          "published": "2025-01-06",
+          "locator": ""
+        }
+      ],
+      "lead": "陈建芳",
+      "programme": "海洋环境安全保障与岛礁可持续发展",
+      "note": "总结会于2024-12-30至31日召开，信息发表于2025-01-06；年度不作为立项年份。",
+      "year_basis": "年度总结所对应的报告年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "human-driving",
+      "title": "情感-行为交互视域下类人智驾决策关键技术体系研究与应用",
+      "department": "科技部",
+      "category": "项目",
+      "year": "2026",
+      "status": "承担单位公布获批立项",
+      "unit": "山东理工大学牵头",
+      "summary": "围绕情感行为交互与类人驾驶决策精度开展智能驾驶关键技术研究。",
+      "evidence": [
+        {
+          "title": "情感行为交互视域下类人智驾决策关键技术体系研究与应用",
+          "url": "https://jtxy.sdut.edu.cn/2026/1204/c1077a578126/page.htm",
+          "published": "2026-12-04",
+          "locator": ""
+        }
+      ],
+      "lead": "郭永青",
+      "programme": "政府间国际科技创新合作",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "production-control",
+      "title": "信息物理实体融合驱动的生产管控一体化技术",
+      "department": "工业和信息化部",
+      "category": "项目",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "国机智能技术研究院牵头；浙江大学、北京理工大学、中国汽车工业工程有限公司、无锡雪浪数制科技有限公司共同承担",
+      "summary": "研究信息物理实体融合建模、柔性可重构制造与生产管控一体化平台软件。",
+      "evidence": [
+        {
+          "title": "信息物理实体融合驱动的生产管控一体化技术",
+          "url": "https://iam.zju.edu.cn/2025/0606/c58053a3059125/page.htm",
+          "published": "2025-06-06",
+          "locator": ""
+        }
+      ],
+      "lead": "",
+      "programme": "工业软件",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "precision-control",
+      "title": "复杂精密部件制造过程加工检测控制一体化软件系统研发与应用",
+      "department": "工业和信息化部",
+      "category": "项目",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "河北工业大学牵头；哈尔滨工业大学、浙江大学、北京机械工业自动化研究所、上海宝信软件承担课题",
+      "summary": "面向复杂精密制造贯通加工、检测、控制软件系统研发与应用。",
+      "evidence": [
+        {
+          "title": "复杂精密部件制造过程加工检测控制一体化软件系统研发与应用",
+          "url": "https://www.hebut.edu.cn/gdxw/f3905dfba7fd404d9dee1d620ca93fc7.htm",
+          "published": "2025-06-09",
+          "locator": ""
+        }
+      ],
+      "lead": "刘卫朋",
+      "programme": "工业软件",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "marine-intl",
+      "title": "中法深海微生物联合实验室",
+      "department": "跨部门关联",
+      "category": "项目",
+      "year": "2024",
+      "status": "已启动",
+      "unit": "自然资源部第三海洋研究所",
+      "summary": "通过中法深海微生物联合实验室开展科研合作与人才交流。",
+      "evidence": [
+        {
+          "title": "中法深海微生物联合实验室",
+          "url": "https://www.tio.org.cn/OWUP/html_mobile/zhxw/20250122/4028.html",
+          "published": "2025-01-22",
+          "locator": ""
+        }
+      ],
+      "lead": "曾湘",
+      "programme": "国家重点研发计划",
+      "code": "2024YFE0114100",
+      "note": "2025-01-20启动，科技部国际科技合作中心参加项目管理。",
+      "year_basis": "项目编号年度",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "earth-system",
+      "title": "共享开放、自主可控地球系统模式CAS-ESM研发与应用",
+      "department": "跨部门关联",
+      "category": "项目",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "中国科学院大气物理研究所牵头；中山大学、中科院计算机网络信息中心、北京师范大学、南方科技大学参与",
+      "summary": "开展共享开放、自主可控地球系统模式研发与应用，项目设四个课题。",
+      "evidence": [
+        {
+          "title": "共享开放自主可控地球系统模式CAS-ESM研发与应用",
+          "url": "https://iap.cas.cn/gb/xwdt/zhxw/202506/t20250606_7799150.html",
+          "published": "2025-06-06",
+          "locator": ""
+        }
+      ],
+      "lead": "周广庆",
+      "programme": "地球系统与全球变化",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "lowair",
+      "title": "低空飞行全域环境风险量化评测关键技术和标准研究与应用",
+      "department": "跨部门关联",
+      "category": "项目",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "武汉大学测绘遥感信息工程国家重点实验室（公开信息所列项目承担单位）",
+      "summary": "开展低空飞行全域环境风险量化测评与标准研究。",
+      "evidence": [
+        {
+          "title": "低空飞行全域环境风险量化评测关键技术和标准研究与应用",
+          "url": "https://www.csms.org.cn/csms/mh/page/pageview.aspx?id=0894bde9-3b5e-4681-b5c7-eaee9878e280",
+          "published": "2025",
+          "locator": ""
+        }
+      ],
+      "lead": "",
+      "programme": "国家质量标准体系",
+      "note": "2025-03-23通过实施方案评审。",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "lowair-task",
+      "title": "低空飞行全域环境风险量化评估标准研究",
+      "department": "跨部门关联",
+      "category": "课题",
+      "year": "2025",
+      "status": "已启动",
+      "unit": "自然资源部测绘标准化研究所",
+      "summary": "从数据、技术、服务三个层面开展风险量化评估标准研究。",
+      "evidence": [
+        {
+          "title": "低空飞行全域环境风险量化评测关键技术和标准研究与应用",
+          "url": "https://www.csms.org.cn/csms/mh/page/pageview.aspx?id=0894bde9-3b5e-4681-b5c7-eaee9878e280",
+          "published": "2025",
+          "locator": ""
+        }
+      ],
+      "lead": "",
+      "programme": "国家质量标准体系",
+      "parent": "低空飞行全域环境风险量化评测关键技术和标准研究与应用",
+      "year_basis": "启动或进展披露年份",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-1",
+      "title": "面向多源固废材料高质量利用的低碳长寿道路建设关键技术",
+      "department": "交通领域关联",
+      "category": "项目",
+      "year": "2025",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "面向多源固废材料高质量利用的低碳长寿道路建设关键技术",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "钱振东",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划项目”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-2",
+      "title": "城市交通基础设施受限空间智慧消防与应急管理关键技术",
+      "department": "交通领域关联",
+      "category": "项目",
+      "year": "2025",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "城市交通基础设施受限空间智慧消防与应急管理关键技术",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "熊文",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划国合项目”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-3",
+      "title": "公路水路基础设施减碳工程原理及技术方法",
+      "department": "交通领域关联",
+      "category": "课题",
+      "year": "2025",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "公路水路基础设施减碳工程原理及技术方法",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "张裕卿",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划课题”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-4",
+      "title": "公路水路基础设施碳排放全生命周期映射关系与核算方法",
+      "department": "交通领域关联",
+      "category": "课题",
+      "year": "2025",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "公路水路基础设施碳排放全生命周期映射关系与核算方法",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "叶智锐",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划课题”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-52",
+      "title": "基于人工智能的事故环境下城市交通快速恢复调控技术",
+      "department": "交通领域关联",
+      "category": "项目",
+      "year": "2023",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "基于人工智能的事故环境下城市交通快速恢复调控技术",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "王晨",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划国合项目”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-53",
+      "title": "自主式道路交通系统协调失效机制与交通事件演化机理",
+      "department": "交通领域关联",
+      "category": "课题",
+      "year": "2023",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "自主式道路交通系统协调失效机制与交通事件演化机理",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "郭延永",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划课题”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-54",
+      "title": "行车风险实时推演评估与自动预警技术",
+      "department": "交通领域关联",
+      "category": "课题",
+      "year": "2023",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "行车风险实时推演评估与自动预警技术",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "陆建",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划课题”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-55",
+      "title": "青藏高原冻土区在役公路路基大变形靶向修复技术",
+      "department": "交通领域关联",
+      "category": "课题",
+      "year": "2023",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "青藏高原冻土区在役公路路基大变形靶向修复技术",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "章定文",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划课题”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-56",
+      "title": "智慧公路数字孪生语义化建模与实时映射融合",
+      "department": "交通领域关联",
+      "category": "课题",
+      "year": "2023",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "智慧公路数字孪生语义化建模与实时映射融合",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "于先文",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划课题”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-88",
+      "title": "自主式交通系统运行及环境状态全息感知技术",
+      "department": "交通领域关联",
+      "category": "项目",
+      "year": "2022",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "自主式交通系统运行及环境状态全息感知技术",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "陈峻",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划项目”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-89",
+      "title": "自主式交通系统超视距全息感知与信息传输共享技术",
+      "department": "交通领域关联",
+      "category": "课题",
+      "year": "2022",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "自主式交通系统超视距全息感知与信息传输共享技术",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "李大韦",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划课题”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-90",
+      "title": "全样本个体车辆路径分析理论与方法",
+      "department": "交通领域关联",
+      "category": "课题",
+      "year": "2022",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "全样本个体车辆路径分析理论与方法",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "王昊",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划课题”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-120",
+      "title": "陆路交通基础设施韧性提升共性关键技术",
+      "department": "交通领域关联",
+      "category": "项目",
+      "year": "2021",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "陆路交通基础设施韧性提升共性关键技术",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "黄晓明",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划项目”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-121",
+      "title": "面向低排放的驾驶员行为修正关键技术研究",
+      "department": "交通领域关联",
+      "category": "项目",
+      "year": "2021",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "面向低排放的驾驶员行为修正关键技术研究",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "李铁柱",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划项目”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    },
+    {
+      "id": "seu-122",
+      "title": "弹性交通系统多态演化机理与迁移特征",
+      "department": "交通领域关联",
+      "category": "课题",
+      "year": "2021",
+      "status": "承担单位公布立项",
+      "unit": "东南大学（学院项目名单披露）",
+      "summary": "弹性交通系统多态演化机理与迁移特征",
+      "evidence": [
+        {
+          "title": "东南大学交通学院国家级科研项目2021至2025",
+          "url": "https://tc.seu.edu.cn/gjjkyxmw2021w2025w/list.htm",
+          "published": "",
+          "locator": ""
+        }
+      ],
+      "lead": "王建",
+      "programme": "国家重点研发计划",
+      "note": "来源为2021—2025立项名单，原列项目类别为“国家重点研发计划课题”。年份为立项年份，当前执行状态以对应项目后续公告为准。",
+      "year_basis": "立项年份（承担单位名单）",
+      "download": "downloads/strategy/国家科研任务-原文与附件.zip"
+    }
+  ],
+  "platforms": [
+    {
+      "id": "miit-pilot-1",
+      "title": "绿色能源化工中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中石化石科院（天津）科技发展有限公司",
+      "summary": "石化化工",
+      "location": "天津",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号1"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-2",
+      "title": "煤基新材料与化学品共性技术中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "唐山开滦化工科技有限公司",
+      "summary": "石化化工",
+      "location": "河北",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号2"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-3",
+      "title": "氘代化学品中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "派瑞科技有限公司",
+      "summary": "石化化工",
+      "location": "河北",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号3"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-4",
+      "title": "高端化工与低碳循环材料中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "齐成控股集团有限公司",
+      "summary": "石化化工",
+      "location": "山东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号4"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-5",
+      "title": "新能源与化工耦合智慧系统中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "郑州中科新兴产业技术研究院",
+      "summary": "石化化工",
+      "location": "河南",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号5"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-6",
+      "title": "磷基新材料中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "云南云天化股份有限公司",
+      "summary": "石化化工",
+      "location": "云南",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号6"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-7",
+      "title": "能源化工催化新技术中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "榆林中科洁净能源创新研究院",
+      "summary": "石化化工",
+      "location": "陕西",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号7"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-8",
+      "title": "球墨铸铁管中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "新兴铸管股份有限公司",
+      "summary": "钢铁",
+      "location": "河北",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号8"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-9",
+      "title": "金属新材料与高端零部件中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国科学院金属研究所",
+      "summary": "钢铁",
+      "location": "辽宁",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号9"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-10",
+      "title": "高性能铜及镁合金中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中铝洛阳铜加工有限公司",
+      "summary": "有色金属",
+      "location": "河南",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号10"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-11",
+      "title": "钛合金新材料中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "宝鸡钛业股份有限公司",
+      "summary": "有色金属",
+      "location": "陕西",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号11"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-12",
+      "title": "高性能陶瓷纤维中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "福建立亚新材有限公司",
+      "summary": "无机非金属",
+      "location": "福建",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号12"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-13",
+      "title": "高性能超硬材料及制品中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "郑州磨料磨具磨削研究所有限公司",
+      "summary": "无机非金属",
+      "location": "河南",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号13"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-14",
+      "title": "纳米杂化材料中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "河南大学",
+      "summary": "前沿材料",
+      "location": "河南",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号14"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-15",
+      "title": "先进碳基陶瓷基复合材料中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "湖南顶立科技股份有限公司",
+      "summary": "前沿材料",
+      "location": "湖南",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号15"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-16",
+      "title": "先进功能材料制备与应用中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "佛山市顺德华工科技园有限公司",
+      "summary": "前沿材料",
+      "location": "广东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号16"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-17",
+      "title": "先进封装组装材料中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "工业和信息化部电子第五研究所",
+      "summary": "前沿材料",
+      "location": "广东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号17"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-18",
+      "title": "超导产业创新中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "西部超导材料科技股份有限公司",
+      "summary": "前沿材料",
+      "location": "陕西",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号18"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-19",
+      "title": "大兆瓦风电叶片中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国质量认证中心有限公司",
+      "summary": "电力装备",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号19"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-20",
+      "title": "智能电网装备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "国网电力科学研究院有限公司",
+      "summary": "电力装备",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号20"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-21",
+      "title": "流体装备核电泵中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "江苏大学",
+      "summary": "电力装备",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号21"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-22",
+      "title": "储能与新能源中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "国网山东省电力公司",
+      "summary": "电力装备",
+      "location": "山东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号22"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-23",
+      "title": "直流输电装备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国南方电网有限责任公司",
+      "summary": "电力装备",
+      "location": "广东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号23"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-24",
+      "title": "丘陵山区农机装备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "浙江四方集团有限公司",
+      "summary": "农机装备",
+      "location": "浙江",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号24"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-25",
+      "title": "大型高端智能农牧收获装备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "新疆新研牧神科技有限公司",
+      "summary": "农机装备",
+      "location": "新疆",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号25"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-26",
+      "title": "民用航空复合材料及大部件中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中航复合材料有限责任公司",
+      "summary": "航空装备",
+      "location": "北京",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号26"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-27",
+      "title": "低空装备人机安全评估中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "航宇救生装备有限公司",
+      "summary": "航空装备",
+      "location": "湖北",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号27"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-28",
+      "title": "工业具身机器人中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "沈阳智能机器人创新中心有限公司",
+      "summary": "机器人",
+      "location": "辽宁",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号28"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-29",
+      "title": "具身智能整机及核心零部件场景化中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中汽院（重庆）机器人检测技术有限公司",
+      "summary": "机器人",
+      "location": "重庆",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号29"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-30",
+      "title": "水下智能机器人中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "西北工业大学宁波研究院",
+      "summary": "机器人",
+      "location": "宁波",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号30"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-31",
+      "title": "智能量测设备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国电力科学研究院有限公司",
+      "summary": "仪器仪表",
+      "location": "北京",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号31"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-32",
+      "title": "高端通用仪器仪表中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国电器科学研究院股份有限公司",
+      "summary": "仪器仪表",
+      "location": "广东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号32"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-33",
+      "title": "工业母机功能部件中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "南京理工大学",
+      "summary": "工业母机",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号33"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-34",
+      "title": "激光加工工艺中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "武汉华工激光工程有限责任公司",
+      "summary": "工业母机",
+      "location": "湖北",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号34"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-35",
+      "title": "金属塑性成形及液体超高压技术与装备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国重型机械研究院股份公司",
+      "summary": "工业母机",
+      "location": "陕西",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号35"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-36",
+      "title": "高端数控机床精密基础件先进制造技术中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国机械总院集团宁波智能机床研究院有限公司",
+      "summary": "工业母机",
+      "location": "宁波",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号36"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-37",
+      "title": "智能网联汽车仿真中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "北京经纬恒润科技股份有限公司",
+      "summary": "智能网联新能源汽车",
+      "location": "北京",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号37"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-38",
+      "title": "新能源汽车充电设施中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "万帮数字能源股份有限公司",
+      "summary": "智能网联新能源汽车",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号38"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-39",
+      "title": "新能源汽车动力系统中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "珠海英搏尔电气股份有限公司",
+      "summary": "智能网联新能源汽车",
+      "location": "广东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号39"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-40",
+      "title": "低碳智联汽车中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "东风柳州汽车有限公司",
+      "summary": "智能网联新能源汽车",
+      "location": "广西",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号40"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-41",
+      "title": "新能源乘用车电驱动总成中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "重庆青山工业有限责任公司",
+      "summary": "智能网联新能源汽车",
+      "location": "重庆",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号41"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-42",
+      "title": "轨道交通运控装备数智化中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "北京全路通信信号研究设计院集团有限公司",
+      "summary": "轨道交通装备",
+      "location": "北京",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号42"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-43",
+      "title": "电磁动力中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中车株洲电机有限公司",
+      "summary": "轨道交通装备",
+      "location": "湖南",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号43"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-44",
+      "title": "高端智能透平机械装备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "重庆通用工业（集团）有限责任公司",
+      "summary": "船舶与海洋工程装备",
+      "location": "重庆",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号44"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-45",
+      "title": "海洋石油钻采设备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国石油宝鸡石油机械有限责任公司",
+      "summary": "船舶与海洋工程装备",
+      "location": "陕西",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号45"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-46",
+      "title": "高端康复医疗器械中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "河南翔宇医疗设备股份有限公司",
+      "summary": "医疗装备",
+      "location": "河南",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号46"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-47",
+      "title": "高通量基因测序仪与生命组学工具中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "深圳市真迈生物科技股份有限公司",
+      "summary": "医疗装备",
+      "location": "深圳",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号47"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-48",
+      "title": "极端复杂工业环境劳动防护装备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "国网山东省电力公司",
+      "summary": "安全应急与环保装备",
+      "location": "山东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号48"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-49",
+      "title": "集成电路行业超纯水制备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "江苏中电创新环境科技有限公司",
+      "summary": "安全应急与环保装备",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号49"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-50",
+      "title": "环境监测设备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "合肥综合性科学中心环境研究院",
+      "summary": "安全应急与环保装备",
+      "location": "安徽",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号50"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-51",
+      "title": "航空航天高端紧固件中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "航天精工股份有限公司",
+      "summary": "核心基础零部件",
+      "location": "天津",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号51"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-52",
+      "title": "机器人精密轴承中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "上海振华轴承总厂有限公司",
+      "summary": "核心基础零部件",
+      "location": "上海",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号52"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-53",
+      "title": "高端轴承中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "洛阳轴承集团股份有限公司",
+      "summary": "核心基础零部件",
+      "location": "河南",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号53"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-54",
+      "title": "地下工程装备关键技术与核心零部件中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国铁建重工集团股份有限公司",
+      "summary": "核心基础零部件",
+      "location": "湖南",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号54"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-55",
+      "title": "低碳智能动力装备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "广西玉柴机器股份有限公司",
+      "summary": "核心基础零部件",
+      "location": "广西",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号55"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-56",
+      "title": "功能性纤维新材料应用创新中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中纺院（浙江）技术研究院有限公司",
+      "summary": "纺织",
+      "location": "浙江",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号56"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-57",
+      "title": "工业微生物发酵中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "天津市工业微生物研究所有限公司",
+      "summary": "轻工",
+      "location": "天津",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号57"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-58",
+      "title": "氨基糖类生物制品中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "山东润德生物科技有限公司",
+      "summary": "轻工",
+      "location": "山东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号58"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-59",
+      "title": "特种防护鞋靴中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "际华三五一五皮革皮鞋有限公司",
+      "summary": "轻工",
+      "location": "河南",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号59"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-60",
+      "title": "先进制冷热泵中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "珠海格力电器股份有限公司",
+      "summary": "轻工",
+      "location": "广东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号60"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-61",
+      "title": "白酒智能酿造装备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "泸州智通自动化设备有限公司",
+      "summary": "轻工",
+      "location": "四川",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号61"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-62",
+      "title": "生物材料与医疗器械中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "浙江大学绍兴研究院",
+      "summary": "医疗器械",
+      "location": "浙江",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号62"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-63",
+      "title": "基于创新材料的高端制剂和医疗器械创新中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "北京诺康达医药科技股份有限公司",
+      "summary": "药品",
+      "location": "北京",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号63"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-64",
+      "title": "口服冻干片中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "北京星昊盈盛药业有限公司",
+      "summary": "药品",
+      "location": "北京",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号64"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-65",
+      "title": "创新中药研发与国际化中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "天士力医药集团股份有限公司",
+      "summary": "药品",
+      "location": "天津",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号65"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-66",
+      "title": "细胞治疗药物中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "江苏谱新生物医药有限公司",
+      "summary": "药品",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号66"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-67",
+      "title": "生物大分子药物研发生产 CDMO 服务中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "烟台迈百瑞国际生物医药股份有限公司",
+      "summary": "药品",
+      "location": "山东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号67"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-68",
+      "title": "基因治疗核酸药物中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "广州市锐博生物科技有限公司",
+      "summary": "药品",
+      "location": "广东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号68"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-69",
+      "title": "创新核素偶联中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "通瑞生物制药（成都）有限公司",
+      "summary": "药品",
+      "location": "四川",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号69"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-70",
+      "title": "多肽原料药及制剂中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "成都圣诺生物制药有限公司",
+      "summary": "药品",
+      "location": "四川",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号70"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-71",
+      "title": "生物大分子与细胞基因疗法药物中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "康龙化成（宁波）生物医药有限公司",
+      "summary": "药品",
+      "location": "宁波",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号71"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-72",
+      "title": "生物药与疫苗中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "翔安创新实验室",
+      "summary": "药品",
+      "location": "厦门",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号72"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-73",
+      "title": "合成生物与发酵工程中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "内蒙古工业大学",
+      "summary": "生物制造",
+      "location": "内蒙古",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号73"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-74",
+      "title": "功能性益生菌菌株 CRDMO 中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "微康益生菌（苏州）股份有限公司",
+      "summary": "生物制造",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号74"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-75",
+      "title": "健康食品生物制造中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "南京师范大学常州合成生物学产业研究院有限公司",
+      "summary": "生物制造",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号75"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-76",
+      "title": "农业微生物合成与生物制造中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "华中农业大学",
+      "summary": "生物制造",
+      "location": "湖北",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号76"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-77",
+      "title": "生物法化学品柔性智造中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "宁夏中科生物新材料有限公司",
+      "summary": "生物制造",
+      "location": "宁夏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号77"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-78",
+      "title": "超越摩尔异质异构集成中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "上海新微技术研发中心有限公司",
+      "summary": "集成电路",
+      "location": "上海",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号78"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-79",
+      "title": "集成电路先进工艺设备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "盛美半导体设备（上海）股份有限公司",
+      "summary": "集成电路",
+      "location": "上海",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号79"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-80",
+      "title": "薄膜铌酸锂光子芯片中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "南京南智先进光电集成技术研究院有限公司",
+      "summary": "集成电路",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号80"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-81",
+      "title": "氮化物半导体高能效芯片中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "江苏第三代半导体研究院有限公司",
+      "summary": "集成电路",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号81"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-82",
+      "title": "高性能芯片先进封装中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "湖北星辰技术有限公司",
+      "summary": "集成电路",
+      "location": "湖北",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号82"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-83",
+      "title": "高性能模拟及数模混合芯片中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "四川天府新区科创和人才服务有限公司",
+      "summary": "集成电路",
+      "location": "四川",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号83"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-84",
+      "title": "高端 MEMS 芯片中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "西北工业大学",
+      "summary": "集成电路",
+      "location": "陕西",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号84"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-85",
+      "title": "硬件产品研发设计与打样智造一体化中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "深圳嘉立创科技集团股份有限公司",
+      "summary": "集成电路",
+      "location": "深圳",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号85"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-86",
+      "title": "半导体材料外延与微纳加工中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "广东中科半导体微纳制造技术研究院",
+      "summary": "基础电子",
+      "location": "广东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号86"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-87",
+      "title": "多模态智能感知与交互中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "厦门盈趣科技股份有限公司",
+      "summary": "基础电子",
+      "location": "厦门",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号87"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-88",
+      "title": "新能源充电桩宽幅压大功率充电模块中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "石家庄通合电子科技股份有限公司",
+      "summary": "能源电子",
+      "location": "河北",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号88"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-89",
+      "title": "工控机中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "研祥智慧物联科技有限公司",
+      "summary": "工业控制设备和工业控制系统",
+      "location": "深圳",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号89"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-90",
+      "title": "OLED 玻璃面板研发中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "江西沃格光电集团股份有限公司",
+      "summary": "新型显示",
+      "location": "江西",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号90"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-91",
+      "title": "云网融合新型基础设施中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国电信股份有限公司",
+      "summary": "通信设备",
+      "location": "北京",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号91"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-92",
+      "title": "智能终端精密部件中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "深圳市泰衡诺科技有限公司",
+      "summary": "通信设备",
+      "location": "深圳",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号92"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-93",
+      "title": "金融信息技术应用中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中电金信软件有限公司",
+      "summary": "基础软件和工业软件",
+      "location": "北京",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号93"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-94",
+      "title": "数字技术应用中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "服务型制造研究院（杭州）有限公司",
+      "summary": "基础软件和工业软件",
+      "location": "浙江",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号94"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-95",
+      "title": "能源电力人工智能中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国电力科学研究院有限公司",
+      "summary": "人工智能",
+      "location": "北京",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号95"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-96",
+      "title": "算力网络开放智算技术与产业创新中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国移动通信集团山东有限公司",
+      "summary": "人工智能",
+      "location": "山东",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号96"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-97",
+      "title": "激光光电技术中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "南京中科神光科技有限公司",
+      "summary": "量子科技",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号97"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-98",
+      "title": "清洁低碳氢关键装备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "氢检科技（内蒙古）有限公司",
+      "summary": "清洁低碳氢",
+      "location": "内蒙古",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号98"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-99",
+      "title": "固体氧化物电池技术中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国科学院上海应用物理研究所",
+      "summary": "清洁低碳氢",
+      "location": "上海",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号99"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-100",
+      "title": "氨氢能源催化转换中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "福大紫金氢能科技股份有限公司",
+      "summary": "清洁低碳氢",
+      "location": "福建",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号100"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-101",
+      "title": "先进电池理化和失效分析中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中汽研新能源汽车检验中心（天津）有限公司",
+      "summary": "清洁低碳氢",
+      "location": "天津",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号101"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-102",
+      "title": "绿色过程工业中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "中国科学院过程工程研究所",
+      "summary": "清洁低碳氢",
+      "location": "河北",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号102"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-103",
+      "title": "生物药大规模生产技术创新中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "上海碧博生物医药工程有限公司",
+      "summary": "清洁低碳氢",
+      "location": "上海",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号103"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "miit-pilot-104",
+      "title": "稀贵金属二次资源利用及高值化材料制备中试平台",
+      "department": "工业和信息化部",
+      "category": "中试平台",
+      "year": "2026",
+      "status": "第三批初步公示名单",
+      "unit": "江苏北矿金属循环利用科技有限公司",
+      "summary": "清洁低碳氢",
+      "location": "江苏",
+      "note": "第三批初步公示对象，不等同于正式建成或验收。",
+      "evidence": [
+        {
+          "title": "第三批重点培育中试平台初步名单",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b2fe7473e9a44003bb1e8df9bbc6b429.pdf",
+          "locator": "原文编号104"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-6",
+      "title": "交通大模型及应用技术",
+      "department": "交通运输部",
+      "category": "部科技创新平台",
+      "year": "2025",
+      "status": "首批申报布局方向",
+      "unit": "申报与建设主体按正式批复确定",
+      "summary": "数据集、可信训练推理、多智能体和跨领域数据接口",
+      "period": "2年建设期及转运行期5年目标",
+      "evidence": [
+        {
+          "title": "第一批部科技创新平台申报与布局方向",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202512/t20251231_4195350.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-7",
+      "title": "综合交通规划与管理垂域大模型技术",
+      "department": "交通运输部",
+      "category": "部科技创新平台",
+      "year": "2025",
+      "status": "首批申报布局方向",
+      "unit": "申报与建设主体按正式批复确定",
+      "summary": "知识增强、专业算法、规划生成、效益评价和场景智能体",
+      "period": "2年建设期及转运行期5年目标",
+      "evidence": [
+        {
+          "title": "第一批部科技创新平台申报与布局方向",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202512/t20251231_4195350.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-8",
+      "title": "道路工程智能化建养",
+      "department": "交通运输部",
+      "category": "部科技创新平台",
+      "year": "2025",
+      "status": "首批申报布局方向",
+      "unit": "申报与建设主体按正式批复确定",
+      "summary": "建造管控、病害机理、数字孪生、养护决策与装备",
+      "period": "2年建设期及转运行期5年目标",
+      "evidence": [
+        {
+          "title": "第一批部科技创新平台申报与布局方向",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202512/t20251231_4195350.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-9",
+      "title": "低空交通运输装备及系统",
+      "department": "交通运输部",
+      "category": "部科技创新平台",
+      "year": "2025",
+      "status": "首批申报布局方向",
+      "unit": "申报与建设主体按正式批复确定",
+      "summary": "专用无人机、载荷、通信、空地协同和复杂工况测试",
+      "period": "2年建设期及转运行期5年目标",
+      "evidence": [
+        {
+          "title": "第一批部科技创新平台申报与布局方向",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202512/t20251231_4195350.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-10",
+      "title": "智能驾驶与车路系统可信测试重点实验室",
+      "department": "交通运输部",
+      "category": "部重点实验室",
+      "year": "2026",
+      "status": "省厅确认正式入选",
+      "unit": "中南大学牵头",
+      "summary": "虚实融合、高保真场景生成、加速测试和可信评测",
+      "period": "2026年公布建设信息",
+      "evidence": [
+        {
+          "title": "第一批科技创新平台正式入选湖南两项",
+          "url": "http://jtt.hunan.gov.cn/jtt/jjzdgz/jtgrb/202611/t20261104_34098588.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-11",
+      "title": "低空物流运行技术工程研究与技术创新中心",
+      "department": "交通运输部",
+      "category": "部创新中心",
+      "year": "2026",
+      "status": "省厅确认正式入选",
+      "unit": "湖南省低空经济发展集团有限公司牵头",
+      "summary": "低空物流运行技术与系统应用",
+      "period": "2026年公布建设信息",
+      "evidence": [
+        {
+          "title": "第一批科技创新平台正式入选湖南两项",
+          "url": "http://jtt.hunan.gov.cn/jtt/jjzdgz/jtgrb/202611/t20261104_34098588.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-25",
+      "title": "时空地理信息人工智能中试",
+      "department": "自然资源部",
+      "category": "政策部署的中试平台方向",
+      "year": "2026",
+      "status": "正式意见提出布局",
+      "unit": "具体承建与运营单位待建设文件确定",
+      "summary": "智能感知、认知、分析治理与时空信息底座",
+      "period": "2028示范、2030深度融合",
+      "evidence": [
+        {
+          "title": "人工智能加自然资源实施意见",
+          "url": "https://www.forestry.gov.cn/lyj/1/gkzfwj/20261111/695714.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-26",
+      "title": "国土空间规划与治理人工智能中试",
+      "department": "自然资源部",
+      "category": "政策部署的中试平台方向",
+      "year": "2026",
+      "status": "正式意见提出布局",
+      "unit": "具体承建与运营单位待建设文件确定",
+      "summary": "空间规划全生命周期、城市韧性和精细治理",
+      "period": "2028示范、2030深度融合",
+      "evidence": [
+        {
+          "title": "人工智能加自然资源实施意见",
+          "url": "https://www.forestry.gov.cn/lyj/1/gkzfwj/20261111/695714.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-27",
+      "title": "海洋人工智能中试",
+      "department": "自然资源部",
+      "category": "政策部署的中试平台方向",
+      "year": "2026",
+      "status": "正式意见提出布局",
+      "unit": "具体承建与运营单位待建设文件确定",
+      "summary": "海洋环境、资源利用、生态保护和数据模型底座",
+      "period": "2028示范、2030深度融合",
+      "evidence": [
+        {
+          "title": "人工智能加自然资源实施意见",
+          "url": "https://www.forestry.gov.cn/lyj/1/gkzfwj/20261111/695714.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-28",
+      "title": "地质矿产人工智能中试",
+      "department": "自然资源部",
+      "category": "政策部署的中试平台方向",
+      "year": "2026",
+      "status": "正式意见提出布局",
+      "unit": "具体承建与运营单位待建设文件确定",
+      "summary": "探采选全链条、智能装备与找矿模型",
+      "period": "2028示范、2030深度融合",
+      "evidence": [
+        {
+          "title": "人工智能加自然资源实施意见",
+          "url": "https://www.forestry.gov.cn/lyj/1/gkzfwj/20261111/695714.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-29",
+      "title": "林业草原人工智能中试",
+      "department": "自然资源部",
+      "category": "政策部署的中试平台方向",
+      "year": "2026",
+      "status": "正式意见提出布局",
+      "unit": "具体承建与运营单位待建设文件确定",
+      "summary": "国家公园、森林经营、火灾防治与场景验证",
+      "period": "2028示范、2030深度融合",
+      "evidence": [
+        {
+          "title": "人工智能加自然资源实施意见",
+          "url": "https://www.forestry.gov.cn/lyj/1/gkzfwj/20261111/695714.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-36",
+      "title": "科技成果数据工程技术创新中心区域网络",
+      "department": "住房城乡建设部",
+      "category": "创新平台与区域中心",
+      "year": "2026",
+      "status": "建设意向征集通知",
+      "unit": "部科技与产业化发展中心及拟申报联合体",
+      "summary": "成果数据、技术预测、需求牵引与区域成果转化",
+      "period": "2026年8月15日截止，入选另行确认",
+      "evidence": [
+        {
+          "title": "科技成果数据中心征集区域中心建设意向单位",
+          "url": "https://www.cstid.org.cn/hxyw/003010/003010004/003010004002/20260721/dda6f258-9a4c-49f0-983e-f6db1ab1f65d.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "layout-13",
+      "title": "大通道货车智能驾驶",
+      "department": "交通运输部",
+      "category": "创新工程方向",
+      "year": "2026",
+      "status": "2026科技工作部署",
+      "unit": "行业工程实施主体，按后续任务确定",
+      "summary": "干线物流与疏港运输场景",
+      "period": "十五五布局",
+      "evidence": [
+        {
+          "title": "着力强化科技创新有力支撑一网四化",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202602/t20260224_4200735.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-14",
+      "title": "内河货运船舶自主编队航行",
+      "department": "交通运输部",
+      "category": "创新工程方向",
+      "year": "2026",
+      "status": "2026科技工作部署",
+      "unit": "行业工程实施主体，按后续任务确定",
+      "summary": "内河物流与船岸协同",
+      "period": "十五五布局",
+      "evidence": [
+        {
+          "title": "着力强化科技创新有力支撑一网四化",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202602/t20260224_4200735.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-15",
+      "title": "交通设施重大灾害智能管控处置",
+      "department": "交通运输部",
+      "category": "创新工程方向",
+      "year": "2026",
+      "status": "2026科技工作部署",
+      "unit": "行业工程实施主体，按后续任务确定",
+      "summary": "服务韧性、风险识别与应急处置",
+      "period": "十五五布局",
+      "evidence": [
+        {
+          "title": "着力强化科技创新有力支撑一网四化",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202602/t20260224_4200735.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-16",
+      "title": "公路自由流收费系统",
+      "department": "交通运输部",
+      "category": "创新工程方向",
+      "year": "2026",
+      "status": "2026科技工作部署",
+      "unit": "行业工程实施主体，按后续任务确定",
+      "summary": "通行体验、感知与系统集成",
+      "period": "十五五布局",
+      "evidence": [
+        {
+          "title": "着力强化科技创新有力支撑一网四化",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202602/t20260224_4200735.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-17",
+      "title": "都市圈智能综合立体交通",
+      "department": "交通运输部",
+      "category": "创新工程方向",
+      "year": "2026",
+      "status": "2026科技工作部署",
+      "unit": "行业工程实施主体，按后续任务确定",
+      "summary": "跨区域跨方式协同与自主运行",
+      "period": "十五五布局",
+      "evidence": [
+        {
+          "title": "着力强化科技创新有力支撑一网四化",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202602/t20260224_4200735.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-18",
+      "title": "磁悬浮系统创新应用",
+      "department": "交通运输部",
+      "category": "创新工程方向",
+      "year": "2026",
+      "status": "2026科技工作部署",
+      "unit": "行业工程实施主体，按后续任务确定",
+      "summary": "未来运输技术与工程应用",
+      "period": "十五五布局",
+      "evidence": [
+        {
+          "title": "着力强化科技创新有力支撑一网四化",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202602/t20260224_4200735.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-19",
+      "title": "人工智能+交通运输典型应用场景",
+      "department": "交通运输部",
+      "category": "场景创新行动",
+      "year": "2026",
+      "status": "首批项目组织通知",
+      "unit": "推荐单位与项目申报主体",
+      "summary": "十大方向中的算法、模型、终端和系统研发验证",
+      "period": "2026首批，申报窗口已结束",
+      "evidence": [
+        {
+          "title": "第一批人工智能加交通运输典型应用场景项目通知",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202607/t20260723_4210306.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-20",
+      "title": "综合交通枢纽发展",
+      "department": "交通运输部",
+      "category": "十五五规划工程",
+      "year": "2026",
+      "status": "正式规划",
+      "unit": "交通运输部等八部门、地方及枢纽建设运营主体",
+      "summary": "集群、城市、港站协同，换乘换装、数据与治理",
+      "period": "2026—2030年",
+      "evidence": [
+        {
+          "title": "综合交通枢纽发展十五五规划",
+          "url": "https://xxgk.mot.gov.cn/jigou/zhghs/202610/t20261023_4226569.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-21",
+      "title": "基于LLM的多智能体车流仿真系统",
+      "department": "交通运输部",
+      "category": "既有应用案例",
+      "year": "2026",
+      "status": "正式典型案例公布",
+      "unit": "中交第二公路勘察设计研究院有限公司",
+      "summary": "施工组织、合流交织与拟人化车流仿真",
+      "period": "2026年1月公布，案例基础早于公告",
+      "evidence": [
+        {
+          "title": "综合交通运输大模型智能体典型案例第一批名单",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202601/t20260128_4199184.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-22",
+      "title": "云脑智行—大语言模型驱动的全域信号优化引擎",
+      "department": "交通运输部",
+      "category": "既有应用案例",
+      "year": "2026",
+      "status": "正式典型案例公布",
+      "unit": "大连理工大学等",
+      "summary": "语义解析、数值优化与仿真验证",
+      "period": "2026年1月公布，案例基础早于公告",
+      "evidence": [
+        {
+          "title": "综合交通运输大模型智能体典型案例第一批名单",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202601/t20260128_4199184.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-23",
+      "title": "城市公交智能调度垂域大模型",
+      "department": "交通运输部",
+      "category": "既有应用案例",
+      "year": "2026",
+      "status": "正式典型案例公布",
+      "unit": "大连海事大学牵头",
+      "summary": "排班、发车、运力与多线路调度",
+      "period": "2026年1月公布，案例基础早于公告",
+      "evidence": [
+        {
+          "title": "综合交通运输大模型智能体典型案例第一批名单",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202601/t20260128_4199184.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-24",
+      "title": "集装箱码头智能体决策优化与数字孪生管控",
+      "department": "交通运输部",
+      "category": "既有应用案例",
+      "year": "2026",
+      "status": "正式典型案例公布",
+      "unit": "中远海运港口有限公司等",
+      "summary": "预测决策控制协同和能源运行优化",
+      "period": "2026年1月公布，案例基础早于公告",
+      "evidence": [
+        {
+          "title": "综合交通运输大模型智能体典型案例第一批名单",
+          "url": "https://xxgk.mot.gov.cn/jigou/kjs/202601/t20260128_4199184.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-30",
+      "title": "全国地质灾害防治",
+      "department": "自然资源部",
+      "category": "十五五实施方案",
+      "year": "2026",
+      "status": "正式实施方案",
+      "unit": "自然资源系统及地方、地质调查等实施主体",
+      "summary": "动态调查、立体监测、治理、风险双控、基层响应、技术与一张图",
+      "period": "2026—2030年",
+      "evidence": [
+        {
+          "title": "全国地质灾害防治十五五实施方案原文附件",
+          "url": "https://picpolicy.mofcom.gov.cn/file/20260805/45911785911440381.pdf"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-31",
+      "title": "新一轮找矿突破战略行动",
+      "department": "自然资源部",
+      "category": "国家战略行动",
+      "year": "2026",
+      "status": "十五五动员部署",
+      "unit": "自然资源部、中国地质调查局及有关实施主体",
+      "summary": "基础调查、战略矿产、综合利用、科技与绿色矿山",
+      "period": "十五五",
+      "evidence": [
+        {
+          "title": "十五五新一轮找矿突破战略行动部署",
+          "url": "https://www.cgs.gov.cn/ywdt/ddyw/202606/t20260616_862702.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-32",
+      "title": "城市更新",
+      "department": "住房城乡建设部",
+      "category": "国务院十五五规划",
+      "year": "2026",
+      "status": "正式规划",
+      "unit": "中央统筹、省负总责、城市落实",
+      "summary": "六方面重点任务，住房社区、市政、韧性、低碳和治理",
+      "period": "2026—2030年，展望2035",
+      "evidence": [
+        {
+          "title": "城市更新十五五规划",
+          "url": "https://www.mee.gov.cn/zcwj/gwywj/202606/t20260602_1157796.shtml"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-33",
+      "title": "城市基础设施生命线安全工程",
+      "department": "住房城乡建设部",
+      "category": "规划中的重点工程",
+      "year": "2026",
+      "status": "城市更新规划明确部署",
+      "unit": "地方及燃气供排水桥隧等设施管理运营主体",
+      "summary": "风险监测、预警、隐患管控和协同处置",
+      "period": "十五五",
+      "evidence": [
+        {
+          "title": "城市更新十五五规划",
+          "url": "https://www.mee.gov.cn/zcwj/gwywj/202606/t20260602_1157796.shtml"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-34",
+      "title": "人工智能+城市治理",
+      "department": "住房城乡建设部",
+      "category": "九部门专项行动",
+      "year": "2026",
+      "status": "正式意见",
+      "unit": "住房城乡建设部等九部门与地方实施主体",
+      "summary": "感知、数据、CIM、治理智能体、应急和无人装备",
+      "period": "2030年阶段目标",
+      "evidence": [
+        {
+          "title": "人工智能加城市治理行动意见",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_pc.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-37",
+      "title": "产业基础再造与能力提升",
+      "department": "工业和信息化部",
+      "category": "十五五规划",
+      "year": "2026",
+      "status": "正式文件",
+      "unit": "工业和信息化部及相关协同主体",
+      "summary": "基础产品、软硬协同、技术基础、质量和应用",
+      "period": "2030年目标",
+      "evidence": [
+        {
+          "title": "产业基础能力提升十五五规划",
+          "url": "https://www.miit.gov.cn/jgsj/ghs/wjfb/art/2026/art_a47f52f26c394f07a32ef4acc6ed2f18.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-38",
+      "title": "人工智能+制造",
+      "department": "工业和信息化部",
+      "category": "专项行动",
+      "year": "2026",
+      "status": "正式文件",
+      "unit": "工业和信息化部及相关协同主体",
+      "summary": "模型、数据、智能体、装备和工业全流程改造",
+      "period": "2027年目标",
+      "evidence": [
+        {
+          "title": "人工智能加制造专项行动实施意见",
+          "url": "https://wap.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_5ea5b1663f264fcea69df0ab00d1f6f3.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-39",
+      "title": "人工智能+软件",
+      "department": "工业和信息化部",
+      "category": "专项行动",
+      "year": "2026",
+      "status": "正式文件",
+      "unit": "工业和信息化部及相关协同主体",
+      "summary": "智能编程、工业软件、专业智能体与服务",
+      "period": "2028及2030年目标",
+      "evidence": [
+        {
+          "title": "人工智能加软件专项行动实施方案",
+          "url": "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_49783ce685f042029111c8b6e94f0f30.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    },
+    {
+      "id": "layout-40",
+      "title": "工业互联网平台高质量发展",
+      "department": "工业和信息化部",
+      "category": "专项行动",
+      "year": "2026",
+      "status": "正式文件",
+      "unit": "工业和信息化部及相关协同主体",
+      "summary": "专业行业协作平台、模型库、工具链和场景智能体",
+      "period": "2026—2028年",
+      "evidence": [
+        {
+          "title": "推动工业互联网平台高质量发展行动方案2026至2028年",
+          "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_71cecf506c054283aa6c48464ea8379b.html"
+        }
+      ],
+      "year_basis": "文件或进展披露年份"
+    }
+  ]
+}

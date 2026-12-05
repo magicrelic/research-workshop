@@ -100,8 +100,10 @@ def sync(source):
         "strategy-projects": "项目与平台布局.md",
         "strategy-pilots": "工信中试平台名单.md",
         "strategy-sources": "政策文件与附件目录.md",
+        "strategy-rd": "国家科研任务与项目课题.md",
     }
     docs.update({key: strategy / name for key, name in strategy_docs.items()})
+    write_json(CONTENT / "strategy.json", read_json(strategy / "数据/在线条目.json"))
     targets = {}
     strategy_downloads = CONTENT / "downloads/strategy"
     strategy_downloads.mkdir(parents=True, exist_ok=True)
@@ -163,6 +165,13 @@ def build():
     config = read_json(ROOT / "site.config.json")
     papers = read_json(CONTENT / "papers.json")
     industry = read_json(CONTENT / "industry.json")
+    catalogs = read_json(CONTENT / "strategy.json")
+    for name, items in catalogs.items():
+        if len({item["id"] for item in items}) != len(items):
+            raise ValueError(f"Duplicate catalog item: {name}")
+        for item in items:
+            if not item["title"] or not item["evidence"]:
+                raise ValueError(f"Missing catalog evidence: {item['id']}")
     with (CONTENT / "awards.csv").open(encoding="utf-8-sig", newline="") as f:
         awards = list(csv.DictReader(f))
     documents = {}
@@ -187,9 +196,11 @@ def build():
     for tab in tabs:
         if not re.fullmatch(r"[a-z][a-z0-9-]*", tab["id"]):
             raise ValueError(f"Invalid tab id: {tab['id']}")
-        if tab["kind"] not in {"awards", "research", "article", "papers", "industry"}:
+        if tab["kind"] not in {"awards", "research", "article", "papers", "industry", "catalog"}:
             raise ValueError(f"Unknown tab kind: {tab['kind']}")
-        if tab["kind"] == "article" and tab["document"] not in documents:
+        if tab["kind"] == "catalog" and tab["dataset"] not in catalogs:
+            raise ValueError(f"Missing catalog: {tab['dataset']}")
+        if tab.get("document") and tab["document"] not in documents:
             raise ValueError(f"Missing document for tab {tab['id']}")
         for related in tab.get("relatedDocuments", []):
             if related not in documents:
@@ -201,6 +212,12 @@ def build():
         for route in re.findall(r'href="#doc/([^"#?]+)', doc["html"]):
             if route not in documents:
                 raise ValueError(f"Broken document route: {route}")
+    for items in catalogs.values():
+        for item in items:
+            if item.get("document") and item["document"] not in documents:
+                raise ValueError(f"Missing catalog document: {item['id']}")
+            if item.get("download") and not (CONTENT / item["download"]).is_file():
+                raise ValueError(f"Missing catalog download: {item['id']}")
     out = ROOT / "public"
     if out.is_symlink():
         raise ValueError("Output directory cannot be a symlink")
@@ -211,7 +228,7 @@ def build():
         shutil.copyfile(ROOT / "assets" / name, out / "assets" / name)
     shutil.copytree(CONTENT / "downloads", out / "downloads")
     shutil.copyfile(CONTENT / "awards.csv", out / "downloads/awards.csv")
-    payload = {"config": config, "awards": awards, "research": research, "papers": papers, "industry": industry, "documents": documents}
+    payload = {"config": config, "awards": awards, "research": research, "papers": papers, "industry": industry, "documents": documents, "catalogs": catalogs}
     data = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     (out / "assets/data.js").write_text("window.RESEARCH_DATA=" + data + ";\n", encoding="utf-8")
     index = (ROOT / "index.html").read_text(encoding="utf-8")

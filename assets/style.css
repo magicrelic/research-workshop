@@ -37,6 +37,7 @@ main:focus { outline:none; }
 .subtabs { display:flex; flex:none; gap:20px; padding-top:14px; overflow:auto; }
 .subtab { padding:4px 0; color:var(--muted); text-decoration:none; white-space:nowrap; font-size:.875rem; }
 .subtab[aria-current=page] { color:var(--blue); font-weight:650; text-decoration:underline; text-underline-offset:6px; }
+.subtab small { margin-left:7px; font-weight:400; font-size:.75rem; color:var(--muted); font-variant-numeric:tabular-nums; }
 .toolbar { display:flex; align-items:center; gap:20px; flex:none; padding:17px 0; }
 .search-box { display:flex; align-items:center; gap:10px; width:min(560px,48%); min-height:42px; padding:0 12px; border:1px solid var(--line); border-radius:5px; }
 .search-box:focus-within { border-color:var(--blue); }
