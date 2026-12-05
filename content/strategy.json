@@ -44722,6 +44722,2250 @@
       "guide_access": "公开附件"
     },
     {
+      "id": "project-2024yfe0103900",
+      "title": "新型磁电复合材料研发促进5G/6G通讯高性能天线技术",
+      "department": "科技部",
+      "year": "2024",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2024YFE0103900",
+      "organizations": [
+        {
+          "name": "西安交通大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "西安工业大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "杭州电子科技大学",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "新型磁电复合材料研发促进5G/6G通讯高性能天线技术—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2024YFE0103900",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2024YFE0103900；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "周迪",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2024yfe0107800",
+      "title": "面向B5G/6G应用的三维集成毫米波超表面和天线",
+      "department": "科技部",
+      "year": "2024",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2024YFE0107800",
+      "organizations": [
+        {
+          "name": "南京理工大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "江南大学",
+          "role": "参与单位",
+          "order": 2
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "面向B5G/6G应用的三维集成毫米波超表面和天线—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2024YFE0107800",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2024YFE0107800；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "丁大志",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2024yfe0107900",
+      "title": "面向电力巡检的智能无人机系统研发与应用",
+      "department": "科技部",
+      "year": "2024",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2024YFE0107900",
+      "organizations": [
+        {
+          "name": "华南理工大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "佛山大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "白俄罗斯国立信息与无线电大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "广州优飞信息科技有限公司",
+          "role": "参与单位",
+          "order": 4
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "面向电力巡检的智能无人机系统研发与应用—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2024YFE0107900",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2024YFE0107900；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "唐杰",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2024yfe0108500",
+      "title": "高效储能系统用低温高比能锂离子电池关键技术研发及应用",
+      "department": "科技部",
+      "year": "2024",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2024YFE0108500",
+      "organizations": [
+        {
+          "name": "中国矿业大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "浙江大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "江苏福瑞士电池科技有限公司",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "高效储能系统用低温高比能锂离子电池关键技术研发及应用—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2024YFE0108500",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2024YFE0108500；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "隋艳伟",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2024yfe0199200",
+      "title": "城市路网泛在视频感知与全息可推演交通数字化系统研发",
+      "department": "科技部",
+      "year": "2024",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2024YFE0199200",
+      "organizations": [
+        {
+          "name": "江苏中路交通发展有限公司",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "东南大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "南京泛析交通科技有限公司",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "城市路网泛在视频感知与全息可推演交通数字化系统研发—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2024YFE0199200",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2024YFE0199200；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "张韦华",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2024yfe0199400",
+      "title": "生态友好型负碳建筑光储直柔能源微网和谐布局与智慧运行技术研发与应用",
+      "department": "科技部",
+      "year": "2024",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2024YFE0199400",
+      "organizations": [
+        {
+          "name": "长江勘测规划设计研究有限责任公司",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "郑州大学",
+          "role": "参与单位",
+          "order": 2
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "生态友好型负碳建筑光储直柔能源微网和谐布局与智慧运行技术研发与应用—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2024YFE0199400",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2024YFE0199400；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "陈文峰",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2024yff1500300",
+      "title": "高可靠性固态叠层高分子电容器",
+      "department": "科技部",
+      "year": "2024",
+      "specialty": "颠覆性技术创新",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2024YFF1500300",
+      "organizations": [
+        {
+          "name": "聚镕光电（广州）新材料科技有限公司",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "南通江海电容器股份有限公司",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "浪潮电子信息产业股份有限公司",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "华南理工大学",
+          "role": "参与单位",
+          "order": 4
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "高可靠性固态叠层高分子电容器—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2024YFF1500300",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2024YFF1500300；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "京津冀国家技术创新中心",
+      "lead": "刘春晨",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfb3710900",
+      "title": "新能源汽车整体式底盘轻量化材料与关键构件研发及应用（应用示范类）",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "先进结构与复合材料",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFB3710900",
+      "organizations": [
+        {
+          "name": "江苏恒义工业技术有限公司",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "湖南大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "东北大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "上海交通大学",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "中南大学",
+          "role": "参与单位",
+          "order": 5
+        },
+        {
+          "name": "南京工业大学",
+          "role": "参与单位",
+          "order": 6
+        },
+        {
+          "name": "上海汽车集团股份有限公司",
+          "role": "参与单位",
+          "order": 7
+        },
+        {
+          "name": "辽宁忠旺集团有限公司",
+          "role": "参与单位",
+          "order": 8
+        },
+        {
+          "name": "宝钢金属有限公司",
+          "role": "参与单位",
+          "order": 9
+        },
+        {
+          "name": "中铝材料应用研究院有限公司",
+          "role": "参与单位",
+          "order": 10
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "新能源汽车整体式底盘轻量化材料与关键构件研发及应用（应用示范类）—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFB3710900",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFB3710900；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "高技术研究发展中心",
+      "lead": "秦高梧",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfb4502100",
+      "title": "大规模、高能效的存算一体系统",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "先进计算与新兴软件",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFB4502100",
+      "organizations": [
+        {
+          "name": "华中科技大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "中国人民解放军国防科技大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "清华大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "浙江大学",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "中电海康集团有限公司",
+          "role": "参与单位",
+          "order": 5
+        },
+        {
+          "name": "北京灵汐科技有限公司",
+          "role": "参与单位",
+          "order": 6
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "大规模、高能效的存算一体系统—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFB4502100",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFB4502100；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "高技术研究发展中心",
+      "lead": "冯丹",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfb4502200",
+      "title": "大规模、高能效的存算一体系统",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "先进计算与新兴软件",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFB4502200",
+      "organizations": [
+        {
+          "name": "北京大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "华中科技大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "清华大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "阿里巴巴达摩院",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "北京知存科技有限公司",
+          "role": "参与单位",
+          "order": 5
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "大规模、高能效的存算一体系统—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFB4502200",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFB4502200；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "高技术研究发展中心",
+      "lead": "杨玉超",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfb2703600",
+      "title": "面向物联网的新型区块链体系架构",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "区块链",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFB2703600",
+      "organizations": [
+        {
+          "name": "山东大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "香港理工大学深圳研究院",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "中国科学院计算机网络信息中心",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "中原工学院",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "中山大学",
+          "role": "参与单位",
+          "order": 5
+        },
+        {
+          "name": "武汉大学",
+          "role": "参与单位",
+          "order": 6
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "面向物联网的新型区块链体系架构—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFB2703600",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFB2703600；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "工业和信息化部产业发展促进中心",
+      "lead": "于东晓",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfb2703800",
+      "title": "基于区块链的Web3.0前沿技术",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "区块链",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFB2703800",
+      "organizations": [
+        {
+          "name": "北京交通大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "北京大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "天津大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "广州大学",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "北京理工大学",
+          "role": "参与单位",
+          "order": 5
+        },
+        {
+          "name": "西安交通大学",
+          "role": "参与单位",
+          "order": 6
+        },
+        {
+          "name": "中国铁道科学研究院集团有限公司",
+          "role": "参与单位",
+          "order": 7
+        },
+        {
+          "name": "珠海澳科大科技研究院",
+          "role": "参与单位",
+          "order": 8
+        },
+        {
+          "name": "湖北信通通信有限公司",
+          "role": "参与单位",
+          "order": 9
+        },
+        {
+          "name": "北京世纪互联宽带数据中心有限公司",
+          "role": "参与单位",
+          "order": 10
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "基于区块链的Web3.0前沿技术—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFB2703800",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFB2703800；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "工业和信息化部产业发展促进中心",
+      "lead": "王伟",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfb2704300",
+      "title": "基于网络动力学的区块链多层结构分析理论与方法",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "区块链",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFB2704300",
+      "organizations": [
+        {
+          "name": "广州大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "清华大学",
+          "role": "参与单位",
+          "order": 2
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "基于网络动力学的区块链多层结构分析理论与方法—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFB2704300",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFB2704300；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "工业和信息化部产业发展促进中心",
+      "lead": "黄腾",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfb4402500",
+      "title": "3DNAND闪存未来技术",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "微纳电子技术",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFB4402500",
+      "organizations": [
+        {
+          "name": "中国科学院微电子研究所",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "长江存储科技有限责任公司",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "山东大学",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "3DNAND闪存未来技术—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFB4402500",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFB4402500；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "",
+      "lead": "张保",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0202400",
+      "title": "基于AI赋能的“感知-定位-引导”一体化智能道路",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "战略性科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0202400",
+      "organizations": [
+        {
+          "name": "同济大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "香港理工大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "上海公路桥梁（集团）有限公司",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "基于AI赋能的“感知-定位-引导”一体化智能道路—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0202400",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0202400；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "朱兴一",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0202700",
+      "title": "基于视觉智能技术的大规模城市交通营运安全防控关键技术研发与示范应用",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "战略性科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0202700",
+      "organizations": [
+        {
+          "name": "华南理工大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "香港中文大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "广州交信投科技股份有限公司",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "广东邦盛北斗科技股份公司",
+          "role": "参与单位",
+          "order": 4
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "基于视觉智能技术的大规模城市交通营运安全防控关键技术研发与示范应用—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0202700",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0202700；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0203000",
+      "title": "高安全锂离子电池用防析锂石墨负极的制备与应用",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "战略性科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0203000",
+      "organizations": [
+        {
+          "name": "西北工业大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "香港理工大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "陕西煤业化工技术研究院有限责任公司",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "高安全锂离子电池用防析锂石墨负极的制备与应用—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0203000",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0203000；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "谢科予",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0203600",
+      "title": "高安全固态锂离子电池材料和可靠性研究",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "战略性科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0203600",
+      "organizations": [
+        {
+          "name": "中国石油大学（华东）",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "上海空间电源研究所",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "香港城市大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "盐城工学院",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "天目湖先进储能技术研究院有限公司",
+          "role": "参与单位",
+          "order": 5
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "高安全固态锂离子电池材料和可靠性研究—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0203600",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0203600；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "李忠涛",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0205800",
+      "title": "半导体器件封装质量智能检测关键技术研究与应用示范",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "战略性科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0205800",
+      "organizations": [
+        {
+          "name": "中北大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "中国科学院深圳先进技术研究院",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "重庆日联科技有限公司",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "澳门大学",
+          "role": "参与单位",
+          "order": 4
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "半导体器件封装质量智能检测关键技术研究与应用示范—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0205800",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0205800；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "陈平",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0207000",
+      "title": "“脊-腿”式多栖爬行机器人的仿生设计原理与协同控制技术",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "战略性科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0207000",
+      "organizations": [
+        {
+          "name": "中国电子科技南湖研究院",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "南京航空航天大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "华中科技大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "KM-RoBoTa公司（瑞士）",
+          "role": "参与单位",
+          "order": 4
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "“脊-腿”式多栖爬行机器人的仿生设计原理与协同控制技术—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0207000",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0207000；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "吴晅",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0209100",
+      "title": "面向智慧交通的空地协同群体智能关键技术研究与应用",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "战略性科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0209100",
+      "organizations": [
+        {
+          "name": "北京理工大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "北京嘀嘀无限科技发展有限公司",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "北京一径科技有限公司",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "面向智慧交通的空地协同群体智能关键技术研究与应用—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0209100",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0209100；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "刘驰",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0209800",
+      "title": "面向金融场景的人工智能算法安全测评与隐私增强技术",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "战略性科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0209800",
+      "organizations": [
+        {
+          "name": "西安交通大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "支付宝（杭州）数字服务技术有限公司",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "香港城市大学",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "面向金融场景的人工智能算法安全测评与隐私增强技术—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0209800",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0209800；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "沈超",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0210700",
+      "title": "移动端成像质量评价理论与方法",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "战略性科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0210700",
+      "organizations": [
+        {
+          "name": "江西财经大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "湖南优品物联科技有限公司",
+          "role": "参与单位",
+          "order": 2
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "移动端成像质量评价理论与方法—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0210700",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0210700；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "方玉明",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0102100",
+      "title": "低碳冰雪场馆设计与能源系统优化关键技术研究及示范",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0102100",
+      "organizations": [
+        {
+          "name": "北京交通大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "清华大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "华体体育发展股份有限公司",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "北京华体建设有限责任公司",
+          "role": "参与单位",
+          "order": 4
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "低碳冰雪场馆设计与能源系统优化关键技术研究及示范—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0102100",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0102100；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "郑方",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0103100",
+      "title": "“绿色电力未来”使命合作项目",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0103100",
+      "organizations": [
+        {
+          "name": "中国科学院电工研究所",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "金风科技股份有限公司",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "隆基绿能科技股份有限公司",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "江苏金风科技有限公司",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "隆基乐叶光伏科技有限公司",
+          "role": "参与单位",
+          "order": 5
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "“绿色电力未来”使命合作项目—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0103100",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0103100；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "王一波",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0106300",
+      "title": "基于多目标优化和学习的在线程序化内容生成研究",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0106300",
+      "organizations": [
+        {
+          "name": "南方科技大学",
+          "role": "项目牵头单位",
+          "order": 1
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "基于多目标优化和学习的在线程序化内容生成研究—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0106300",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0106300；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "刘佳琳",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0106700",
+      "title": "低碳建筑透光复合围护结构整体解决方案研究",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0106700",
+      "organizations": [
+        {
+          "name": "湖南大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "北京绿建软件股份有限公司",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "中国建筑科学研究院有限公司",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "中国建筑第五工程局有限公司",
+          "role": "参与单位",
+          "order": 4
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "低碳建筑透光复合围护结构整体解决方案研究—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0106700",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0106700；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "田真",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0106800",
+      "title": "基于人工智能的事故环境下城市交通快速恢复调控技术",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0106800",
+      "organizations": [
+        {
+          "name": "东南大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "扬州大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "南京云析科技有限公司",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "基于人工智能的事故环境下城市交通快速恢复调控技术—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0106800",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0106800；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "王晨",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0109200",
+      "title": "燃料电池及关键部件的性能和老化测评技术研究",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0109200",
+      "organizations": [
+        {
+          "name": "同济大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "北京理工大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "西华大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "上海韵量新能源科技有限公司",
+          "role": "参与单位",
+          "order": 4
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "燃料电池及关键部件的性能和老化测评技术研究—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0109200",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0109200；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "侯永平",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0109300",
+      "title": "氢能及燃料电池汽车碳足迹和可持续性评估方法研究",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0109300",
+      "organizations": [
+        {
+          "name": "国能氢创科技（北京）有限责任公司",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "中国汽车技术研究中心有限公司",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "清华大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "淄博国创中心先进车用材料技术创新中心",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "未势能源科技有限公司",
+          "role": "参与单位",
+          "order": 5
+        },
+        {
+          "name": "上海智能新能源汽车科创功能平台有限公司",
+          "role": "参与单位",
+          "order": 6
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "氢能及燃料电池汽车碳足迹和可持续性评估方法研究—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0109300",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0109300；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "方海峰",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0110600",
+      "title": "深紫外无线光通信关键技术研究",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0110600",
+      "organizations": [
+        {
+          "name": "清华大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "南非金山大学",
+          "role": "参与单位",
+          "order": 2
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "深紫外无线光通信关键技术研究—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0110600",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0110600；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "杨昉",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0111100",
+      "title": "基于多行业融合数据的跨境贸易决策模型安全构造与推理",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0111100",
+      "organizations": [
+        {
+          "name": "西安电子科技大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "广州大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "福州大学",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "基于多行业融合数据的跨境贸易决策模型安全构造与推理—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0111100",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0111100；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "马卓",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0119800",
+      "title": "规模化算力弹性调度驱动的电力系统-数据中心低碳协同优化关键技术及仿真平台研究",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0119800",
+      "organizations": [
+        {
+          "name": "华北电力大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "阿里云计算有限公司",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "上海交通大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "中国科学院电工研究所",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "国网冀北电力有限公司",
+          "role": "参与单位",
+          "order": 5
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "规模化算力弹性调度驱动的电力系统-数据中心低碳协同优化关键技术及仿真平台研究—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0119800",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0119800；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "丁肇豪",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0120300",
+      "title": "高效燃料电池氧还原纳米催化剂的开发与原位/工况谱学研究",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0120300",
+      "organizations": [
+        {
+          "name": "厦门大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "闽南师范大学",
+          "role": "参与单位",
+          "order": 2
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "高效燃料电池氧还原纳米催化剂的开发与原位/工况谱学研究—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0120300",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0120300；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "张华",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0198900",
+      "title": "有机类可逆储氢材料及其高效加脱氢催化剂开发",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0198900",
+      "organizations": [
+        {
+          "name": "中国科学院大连化学物理研究所",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "俄罗斯科学院捷林斯基有机化学研究所",
+          "role": "参与单位",
+          "order": 2
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "有机类可逆储氢材料及其高效加脱氢催化剂开发—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0198900",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0198900；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "何腾",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0199100",
+      "title": "氢能工厂和车辆应用过程中氢气释放扩散研究及安全标准规范构建",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作",
+      "programme": "国家科技重大专项",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0199100",
+      "organizations": [
+        {
+          "name": "中石化安全工程研究院有限公司",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "南京工业大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "山东大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "浙江高成绿能科技有限公司",
+          "role": "参与单位",
+          "order": 4
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "氢能工厂和车辆应用过程中氢气释放扩散研究及安全标准规范构建—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0199100",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0199100；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "杨哲",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfe0197800",
+      "title": "基于太阳能热激励红外无损检测与数字孪生的宁波木构文物安全关键性技术研究",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "政府间国际科技创新合作重点专项",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFE0197800",
+      "organizations": [
+        {
+          "name": "哈尔滨工业大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "宁波市文化遗产管理研究院",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "拉奎拉大学",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "基于太阳能热激励红外无损检测与数字孪生的宁波木构文物安全关键性技术研究—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFE0197800",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFE0197800；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "中国科学技术交流中心",
+      "lead": "张海",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yff0905200",
+      "title": "基于量子技术的金融服务新型算法研究（青年科学家项目）",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "文化科技与现代服务业",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFF0905200",
+      "organizations": [
+        {
+          "name": "浙江大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "中国工商银行股份有限公司",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "恒生电子股份有限公司",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "基于量子技术的金融服务新型算法研究（青年科学家项目）—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFF0905200",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFF0905200；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "高技术研究发展中心",
+      "lead": "卢丽强",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfb4703800",
+      "title": "机器人刚柔耦合动力学建模与高精度辨识",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "智能机器人",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFB4703800",
+      "organizations": [
+        {
+          "name": "华中科技大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "哈尔滨工业大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "佛山华数机器人有限公司",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "机器人刚柔耦合动力学建模与高精度辨识—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFB4703800",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFB4703800；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "工业和信息化部产业发展促进中心",
+      "lead": "杨吉祥",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023zd0121600",
+      "title": "人工智能社会实验伦理、评估与标准化研究",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "科技创新2030-“新一代人工智能”重大项目",
+      "programme": "国家科技重大专项",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023ZD0121600",
+      "organizations": [
+        {
+          "name": "清华大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "中国人民大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "中国科学院大学",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "浙江理工大学",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "北京大学第三医院",
+          "role": "参与单位",
+          "order": 5
+        },
+        {
+          "name": "北京师范大学",
+          "role": "参与单位",
+          "order": 6
+        },
+        {
+          "name": "浙江工业大学",
+          "role": "参与单位",
+          "order": 7
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "人工智能社会实验伦理、评估与标准化研究—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023ZD0121600",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023ZD0121600；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "",
+      "lead": "汝鹏",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023zd0121700",
+      "title": "新一代人工智能风险防范与治理手段研究",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "科技创新2030-“新一代人工智能”重大项目",
+      "programme": "国家科技重大专项",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023ZD0121700",
+      "organizations": [
+        {
+          "name": "清华大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "中国科学技术信息研究所",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "阿里云计算有限公司",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "阿里巴巴达摩院（杭州）科技有限公司",
+          "role": "参与单位",
+          "order": 4
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "新一代人工智能风险防范与治理手段研究—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023ZD0121700",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023ZD0121700；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "",
+      "lead": "梁正",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023zd0301200",
+      "title": "基于百公里级光纤量子网络的多方量子通信",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "科技创新2030-“量子通信与量子计算机”重大项目",
+      "programme": "国家科技重大专项",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023ZD0301200",
+      "organizations": [
+        {
+          "name": "深圳国际量子研究院",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "深圳技术大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "南开大学",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "基于百公里级光纤量子网络的多方量子通信—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023ZD0301200",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023ZD0301200；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "合肥国家实验室",
+      "lead": "李正达",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023zd0301300",
+      "title": "原子尺度量子传感技术的开发与应用",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "科技创新2030-“量子通信与量子计算机”重大项目",
+      "programme": "国家科技重大专项",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023ZD0301300",
+      "organizations": [
+        {
+          "name": "上海交通大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "北京大学",
+          "role": "参与单位",
+          "order": 2
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "原子尺度量子传感技术的开发与应用—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023ZD0301300",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023ZD0301300；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "合肥国家实验室",
+      "lead": "彭金波",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023zd0301400",
+      "title": "中等规模含噪量子系统的高效表征与最优调控",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "科技创新2030-“量子通信与量子计算机”重大项目",
+      "programme": "国家科技重大专项",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023ZD0301400",
+      "organizations": [
+        {
+          "name": "中国科学技术大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "同济大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "中国科学院数学与系统科学研究院",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "中等规模含噪量子系统的高效表征与最优调控—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023ZD0301400",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023ZD0301400；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "合肥国家实验室",
+      "lead": "侯志博",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfb3105700",
+      "title": "互联网域名服务授权机制的安全模型分析与安全增强技术",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "网络空间安全治理",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFB3105700",
+      "organizations": [
+        {
+          "name": "中国互联网络信息中心",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "暨南大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "中国科学院计算机网络信息中心",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "互联网域名服务授权机制的安全模型分析与安全增强技术—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFB3105700",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFB3105700；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "工业和信息化部产业发展促进中心",
+      "lead": "延志伟",
+      "record_kind": "projects"
+    },
+    {
+      "id": "project-2023yfb3813100",
+      "title": "基于人工智能的超材料跨尺度高效计算方法开发与应用",
+      "department": "科技部",
+      "year": "2023",
+      "specialty": "高端功能与智能材料",
+      "programme": "国家重点研发计划",
+      "category": "项目",
+      "status": "科学数据汇交项目",
+      "code": "2023YFB3813100",
+      "organizations": [
+        {
+          "name": "浙江大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "东南大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "华为技术有限公司",
+          "role": "参与单位",
+          "order": 3
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "基于人工智能的超材料跨尺度高效计算方法开发与应用—项目登记",
+          "url": "https://www.nbsdc.cn/general/projectInfo?projectNumber=2023YFB3813100",
+          "issuer": "国家基础学科公共科学数据中心",
+          "kind": "科学数据汇交项目登记",
+          "locator": "项目编号2023YFB3813100；项目牵头单位、参与单位",
+          "content_type": "项目登记",
+          "access": "公开",
+          "source_type": "国家项目登记",
+          "publisher": "国家基础学科公共科学数据中心"
+        }
+      ],
+      "managing_agency": "高技术研究发展中心",
+      "lead": "魏准",
+      "record_kind": "projects"
+    },
+    {
       "id": "project-2022yfb2602100",
       "title": "城市交通基础设施数字孪生系统构建共性技术",
       "department": "科技部",
@@ -44793,6 +47037,7 @@
         }
       ],
       "managing_agency": "高技术研究发展中心",
+      "lead": "张晓春",
       "search_aliases": [
         "深城交",
         "深城交科技集团股份有限公司"
@@ -44856,6 +47101,7 @@
         }
       ],
       "managing_agency": "中国21世纪议程管理中心",
+      "lead": "张连振",
       "search_aliases": [
         "深城交",
         "深城交科技集团股份有限公司"
@@ -45315,6 +47561,7 @@
       ],
       "members": [],
       "managing_agency": "高技术研究发展中心",
+      "lead": "曹源",
       "record_kind": "projects"
     },
     {
@@ -45944,6 +48191,7 @@
         }
       ],
       "managing_agency": "高技术研究发展中心",
+      "lead": "杜豫川",
       "search_aliases": [
         "深城交",
         "深城交科技集团股份有限公司"
@@ -46017,6 +48265,7 @@
         }
       ],
       "managing_agency": "工业和信息化部产业发展促进中心",
+      "lead": "徐赵东",
       "search_aliases": [
         "深城交",
         "深城交科技集团股份有限公司"
@@ -46178,7 +48427,7 @@
         }
       ],
       "members": [],
-      "lead": "刘泓",
+      "lead": "刘军",
       "amount": "2075.00万元（中央财政经费）",
       "managing_agency": "工业和信息化部产业发展促进中心",
       "record_kind": "projects"
@@ -46275,7 +48524,7 @@
         }
       ],
       "members": [],
-      "lead": "许书彬",
+      "lead": "唐林",
       "amount": "1994.00万元（中央财政经费）",
       "managing_agency": "工业和信息化部产业发展促进中心",
       "record_kind": "projects"
@@ -46972,6 +49221,7 @@
         }
       ],
       "managing_agency": "工业和信息化部产业发展促进中心",
+      "lead": "林涛",
       "search_aliases": [
         "深城交",
         "深城交科技集团股份有限公司"
@@ -47055,6 +49305,7 @@
         }
       ],
       "managing_agency": "高技术研究发展中心",
+      "lead": "任刚",
       "search_aliases": [
         "深城交",
         "深城交科技集团股份有限公司"
@@ -47623,7 +49874,7 @@
         }
       ],
       "members": [],
-      "lead": "李成名",
+      "lead": "乐阳",
       "amount": "1757.00万元（中央财政经费）",
       "managing_agency": "工业和信息化部产业发展促进中心",
       "record_kind": "projects"
@@ -47971,7 +50222,7 @@
         }
       ],
       "members": [],
-      "lead": "姜锋",
+      "lead": "姜峰",
       "amount": "3137.00万元（中央财政经费）",
       "managing_agency": "工业和信息化部产业发展促进中心",
       "record_kind": "projects"
@@ -48197,7 +50448,7 @@
         }
       ],
       "members": [],
-      "lead": "赵波",
+      "lead": "杨建军",
       "amount": "913.00万元（中央财政经费）",
       "managing_agency": "工业和信息化部产业发展促进中心",
       "record_kind": "projects"
@@ -48279,7 +50530,7 @@
         }
       ],
       "members": [],
-      "lead": "程晓波",
+      "lead": "李新友",
       "amount": "908.00万元（中央财政经费）",
       "managing_agency": "工业和信息化部产业发展促进中心",
       "record_kind": "projects"
