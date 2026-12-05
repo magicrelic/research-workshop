@@ -1,0 +1,831 @@
+[
+  {
+    "id": "F05",
+    "title": "Genie 交互式世界模型",
+    "domains": [
+      "空间智能驱动的可推演世界模型"
+    ],
+    "organizations": [
+      "Google DeepMind"
+    ],
+    "date": "2026-11-18",
+    "summary": "Genie 4扩展实时交互生成，引入原生音频与交互对话，改善场景逼真度、运动和文字引导。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "模型利用文本、图像与用户动作进行实时多模态生成，在此前Genie 3的交互环境基础上扩展音视频和对话响应。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "模型卡报告相对Genie 3的改善，同时指出长时间物体一致性、复杂物理交互与空间准确性仍有漂移。生成逼真度与真实动力学有效性需分别评价。"
+      }
+    ],
+    "references": [
+      {
+        "id": "I09",
+        "title": "Genie 4",
+        "url": "https://deepmind.google/models/model-cards/genie-4/",
+        "venue": "机构研究发布",
+        "year": 2026
+      },
+      {
+        "id": "I08",
+        "title": "Genie 3",
+        "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+        "venue": "机构研究发布",
+        "year": 2025
+      }
+    ],
+    "url": "https://deepmind.google/models/model-cards/genie-4/"
+  },
+  {
+    "id": "F02",
+    "title": "Gemini Robotics 2.5",
+    "domains": [
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "Google DeepMind"
+    ],
+    "date": "2026-11-10",
+    "summary": "扩展跨本体灵巧操作，并将推理引导用于行动约束；公开多任务测试及机器人安全评测。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "视觉语言动作模型连接任务语义、操作技能与机器人动作；推理时引导约束物理行动，配合仿真变化与真实示范训练。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "官方研究在多类机器人及200项任务上评测操作能力，并分别报告物理避障与对抗提示测试。不同平台和任务的提升幅度不同，单项评测不等同于任意开放环境可靠运行。"
+      }
+    ],
+    "references": [
+      {
+        "id": "I02",
+        "title": "Gemini Robotics 2.5",
+        "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+        "venue": "机构研究发布",
+        "year": 2026
+      }
+    ],
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+  },
+  {
+    "id": "F16",
+    "title": "可解释网络韧性公式发现",
+    "domains": [
+      "耦合系统风险演化与韧性重构"
+    ],
+    "organizations": [
+      "清华大学",
+      "麻省理工学院",
+      "伦斯勒理工学院"
+    ],
+    "date": "2026-10-19",
+    "summary": "将强化学习的关键节点选择策略符号化，发现同时考虑拓扑与节点动力状态的韧性公式。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "先训练智能体求解网络拆解与关键节点识别，再将其策略归纳为可解释公式，并结合物理意义筛选表达式。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "研究在所测网络及非线性动力模型中比较公式和指标。结论面向这些结构与动力条件，公式发现结果与真实系统韧性重构效果分别验证。"
+      }
+    ],
+    "references": [
+      {
+        "id": "N01",
+        "title": "Discovering network resilience formulas with symbolized reinforcement learning",
+        "venue": "Nature Communications",
+        "year": 2026,
+        "url": "https://www.nature.com/articles/s41467-026-78269-3",
+        "pdf": "https://www.nature.com/articles/s41467-026-78269-3.pdf",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://www.nature.com/articles/s41467-026-78269-3"
+  },
+  {
+    "id": "F19",
+    "title": "NEMARL 网络协同演化",
+    "domains": [
+      "多网络耦合与多主体协同调控"
+    ],
+    "organizations": [
+      "山东大学",
+      "西安交通大学",
+      "南方科技大学",
+      "阿尔托大学",
+      "神户大学"
+    ],
+    "date": "2026-07-21",
+    "summary": "把网络节点建模为可学习主体，通过建连、删边的价值学习与协商，生成网络结构演化。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "节点分别估计建立和删除连接的收益，双方协商后执行行动，再用环境反馈更新策略，使网络拓扑随主体互动变化。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "研究比较经典网络特征及真实网络数据拟合，并开展情境测试。网络生成和拟合能力与真实多网络系统的控制效果属于不同评价对象。"
+      }
+    ],
+    "references": [
+      {
+        "id": "N07",
+        "title": "Modeling network evolution by multi-agent reinforcement learning",
+        "venue": "Nature Communications",
+        "year": 2026,
+        "url": "https://www.nature.com/articles/s41467-026-75382-1",
+        "pdf": "https://www.nature.com/articles/s41467-026-75382-1.pdf",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://www.nature.com/articles/s41467-026-75382-1"
+  },
+  {
+    "id": "F01",
+    "title": "Cosmos 3 物理世界基础模型",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "NVIDIA"
+    ],
+    "date": "2026-05-31",
+    "summary": "将视觉推理、世界生成和动作预测纳入统一模型体系，支持物理环境中的状态理解与动作条件推演。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "通过统一的物理AI模型体系联系视觉理解、未来状态生成与动作预测，使世界建模和具身行为共享建模基础。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "进展来自NVIDIA技术发布；统一任务体系属于公开披露的模型能力，训练数据、不同任务的独立增益与长期闭环表现仍需分别评估。"
+      }
+    ],
+    "references": [
+      {
+        "id": "I01",
+        "title": "NVIDIA Cosmos 3",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai",
+        "venue": "机构研究发布",
+        "year": 2026
+      }
+    ],
+    "url": "https://nvidianews.nvidia.com/news/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai"
+  },
+  {
+    "id": "F08",
+    "title": "Waymo World Model",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "Waymo"
+    ],
+    "date": "2026-02-06",
+    "summary": "以动作、场景和语言控制生成相机与激光雷达观测，扩展驾驶环境及稀有事件的可控仿真。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "在Genie 3的生成基础上进行驾驶领域后训练，将视频先验扩展到相机和激光雷达的多传感器输出，并提供不同层次的控制条件。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "公开内容展示多模态生成与稀有情境控制。可控生成提供实验条件，场景的物理一致性及其对真实闭环表现的影响仍需独立验证。"
+      }
+    ],
+    "references": [
+      {
+        "id": "I14",
+        "title": "Waymo World Model：动作可控的多传感器生成",
+        "url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
+        "venue": "机构研究发布",
+        "year": 2026
+      }
+    ],
+    "url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/"
+  },
+  {
+    "id": "F22",
+    "title": "AI辅助与技能形成实验",
+    "domains": [
+      "人机混合决策与协作机制"
+    ],
+    "organizations": [
+      "Anthropic"
+    ],
+    "date": "2026-01-29",
+    "summary": "随机试验显示，新编程库学习中AI辅助组技能掌握较低，任务提速未达显著；互动方式与掌握程度相关。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "比较使用与不使用AI学习陌生编程库的过程，把任务完成时间与后续概念、调试和代码理解测试分别测量。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "实验招募52名工程师，任务围绕陌生的Trio库。AI辅助组测验得分较低，提速差异不显著；主动追问理解与直接委托呈现不同模式，不能把交互模式的相关性当作随机因果效应。"
+      }
+    ],
+    "references": [
+      {
+        "id": "N05",
+        "title": "How AI assistance impacts the formation of coding skills",
+        "venue": "Anthropic",
+        "year": 2026,
+        "url": "https://www.anthropic.com/research/AI-assistance-coding-skills"
+      },
+      {
+        "id": "N05-paper",
+        "title": "How AI Impacts Skill Formation",
+        "venue": "arXiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2601.20245",
+        "pdf": "https://arxiv.org/pdf/2601.20245v3",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://www.anthropic.com/research/AI-assistance-coding-skills"
+  },
+  {
+    "id": "F15",
+    "title": "异构群集反馈优化",
+    "domains": [
+      "多网络耦合与多主体协同调控"
+    ],
+    "organizations": [
+      "美国西北大学",
+      "西安交通大学"
+    ],
+    "date": "2025-10-31",
+    "summary": "通过优化个体反馈增益，使异构群集在所研究动力模型中获得更快收敛和更高稳定性。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "联合考虑网络结构与节点动力，实时调整不同个体的反馈增益，以改变整体收敛与稳定特性。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "证据来自理论与数值模拟；收益依赖模型阶次、耦合和参数条件。论文也给出同质配置更优的一阶一致性对照，异构收益具有明确成立条件。"
+      }
+    ],
+    "references": [
+      {
+        "id": "N08",
+        "title": "Optimal flock formation induced by agent heterogeneity",
+        "venue": "Nature Communications",
+        "year": 2025,
+        "url": "https://www.nature.com/articles/s41467-025-64233-0",
+        "pdf": "https://www.nature.com/articles/s41467-025-64233-0.pdf",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://www.nature.com/articles/s41467-025-64233-0"
+  },
+  {
+    "id": "F04",
+    "title": "AlphaEarth Foundations",
+    "domains": [
+      "空间智能驱动的可推演世界模型"
+    ],
+    "organizations": [
+      "Google DeepMind"
+    ],
+    "date": "2025-07-30",
+    "summary": "融合多源地球观测形成统一空间嵌入，将地表观测转化为可跨任务使用的表征。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "结合光学、雷达等时空观测，以共享嵌入表达地表特征，为不同地理分析任务提供可复用空间表示。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "发布成果包含年度空间嵌入及相关评测。年度特征表征与动作条件动力模型属于不同能力，不能由空间映射结果直接推出可干预动态推演。"
+      }
+    ],
+    "references": [
+      {
+        "id": "I06",
+        "title": "AlphaEarth Foundations",
+        "url": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/",
+        "venue": "机构研究发布",
+        "year": 2025
+      }
+    ],
+    "url": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/"
+  },
+  {
+    "id": "F23",
+    "title": "AI辅助开发的任务级随机试验",
+    "domains": [
+      "人机混合决策与协作机制"
+    ],
+    "organizations": [
+      "METR"
+    ],
+    "date": "2025-07-10",
+    "summary": "在熟悉代码库的开发任务中，早期2025年AI工具使完成时间增加，主观提速判断与实际测量出现偏差。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "将真实仓库任务随机分配为可使用AI或不可使用AI，直接测量耗时，并比较参与者在任务前后的主观速度判断。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "研究涉及16名资深开源开发者与246项任务，所测工具条件下耗时增加19%。结论限于当时工具、熟悉仓库和参与者条件，不能等同于所有编程或后续版本的效果。"
+      }
+    ],
+    "references": [
+      {
+        "id": "N06",
+        "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+        "venue": "METR",
+        "year": 2025,
+        "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+        "pdf": "https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+  },
+  {
+    "id": "F06",
+    "title": "V-JEPA 2 视频世界模型",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "Meta FAIR"
+    ],
+    "date": "2025-06-11",
+    "summary": "以视频自监督学习潜在状态，再结合机器人交互数据进行动作条件预测与规划。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "在表示空间预测未来，减少对像素生成的依赖；动作条件适配把通用视频表征联系到机器人轨迹和目标规划。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "官方论文报告视频理解、预测和机器人规划测试。通用视频预训练与动作条件适配分别承担作用，机器人结论限于所测任务、环境与适配条件。"
+      }
+    ],
+    "references": [
+      {
+        "id": "P09",
+        "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+        "venue": "arXiv",
+        "year": 2025,
+        "url": "https://doi.org/10.48550/arXiv.2506.09985",
+        "pdf": "https://arxiv.org/pdf/2506.09985",
+        "pdf_label": "PDF"
+      },
+      {
+        "id": "I10",
+        "title": "V-JEPA 2",
+        "url": "https://ai.meta.com/research/publications/v-jepa-2-self-supervised-video-models-enable-understanding-prediction-and-planning/",
+        "venue": "机构研究发布",
+        "year": 2025
+      }
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2506.09985"
+  },
+  {
+    "id": "F10",
+    "title": "Aurora 地球系统基础模型",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "耦合系统风险演化与韧性重构"
+    ],
+    "organizations": [
+      "微软研究院",
+      "Silurian AI",
+      "阿姆斯特丹大学",
+      "剑桥大学",
+      "约翰内斯开普勒林茨大学",
+      "台湾大学",
+      "艾伦图灵研究所",
+      "宾夕法尼亚大学"
+    ],
+    "date": "2025-05-21",
+    "summary": "以共享预训练与任务适配联系多类地球系统预测，扩展天气、空气质量及高影响事件建模。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "模型在异构地球系统数据上预训练，以统一架构表达不同变量和空间尺度，再根据具体预测目标进行任务微调。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "论文比较多类任务的预测表现。共享预训练与任务微调共同支撑结果，不能将跨任务能力表述为无需适配的任意地球系统零样本预测。"
+      }
+    ],
+    "references": [
+      {
+        "id": "P02",
+        "title": "A foundation model for the Earth system",
+        "venue": "Nature",
+        "year": 2025,
+        "url": "https://doi.org/10.1038/s41586-025-09005-y",
+        "pdf": "https://www.nature.com/articles/s41586-025-09005-y.pdf",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://doi.org/10.1038/s41586-025-09005-y"
+  },
+  {
+    "id": "F18",
+    "title": "AI群体的规范形成与集体偏差",
+    "domains": [
+      "多网络耦合与多主体协同调控"
+    ],
+    "organizations": [
+      "City St George’s, University of London",
+      "哥本哈根信息技术大学",
+      "Pioneer Centre for AI",
+      "艾伦图灵研究所"
+    ],
+    "date": "2025-05-14",
+    "summary": "在语言模型群体实验中观察到局部互动自发形成共同规范，并产生单体测试难以推断的集体偏差。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "通过重复配对互动与有限记忆研究群体共识，进一步改变坚持特定规范的少数主体比例，检验共识转变条件。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "实验依赖具体模型、提示、规范集合和互动结构。结论针对AI群体本身，不能把这些主体直接当作真实人群的替代模型。"
+      }
+    ],
+    "references": [
+      {
+        "id": "N03",
+        "title": "Emergent social conventions and collective bias in LLM populations",
+        "venue": "Science Advances",
+        "year": 2025,
+        "url": "https://doi.org/10.1126/sciadv.adu9368"
+      }
+    ],
+    "url": "https://doi.org/10.1126/sciadv.adu9368"
+  },
+  {
+    "id": "F03",
+    "title": "π0.5 开放环境具身学习",
+    "domains": [
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "Physical Intelligence"
+    ],
+    "date": "2025-04-22",
+    "summary": "联合异构机器人、语义子任务和网络数据，通过分层动作生成在未见环境中完成多阶段操作。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "模型共同学习语义与物理行为：先生成高层子任务，再由连续动作专家执行；跨本体数据与通用视觉语言数据共同参与训练。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "实验与消融区分对象理解、语言跟随和完整任务进度。结果支持所测未见家庭环境的泛化，数据来源的收益随任务指标变化。"
+      }
+    ],
+    "references": [
+      {
+        "id": "P10",
+        "title": "π0.5: a Vision-Language-Action Model with Open-World Generalization",
+        "venue": "arXiv",
+        "year": 2025,
+        "url": "https://doi.org/10.48550/arXiv.2504.16054",
+        "pdf": "https://arxiv.org/pdf/2504.16054",
+        "pdf_label": "PDF"
+      },
+      {
+        "id": "I05",
+        "title": "Physical Intelligence π0.5",
+        "url": "https://www.pi.website/blog/pi05",
+        "venue": "机构研究发布",
+        "year": 2025
+      }
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2504.16054"
+  },
+  {
+    "id": "F09",
+    "title": "Dreamer 世界模型强化学习",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "Google DeepMind",
+      "多伦多大学"
+    ],
+    "date": "2025-04-02",
+    "summary": "在学到的潜在动力模型中生成想象轨迹并训练策略，以统一算法配置学习多类控制任务。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "世界模型共同预测状态、奖励及继续运行概率，策略与价值模型利用想象经验学习；归一化与损失平衡支撑跨任务训练。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "主要证据来自控制和游戏基准。同一配置在各环境中学习，并非同一固定策略直接完成全部任务；想象主要用于训练，实际交互由策略给出动作。"
+      }
+    ],
+    "references": [
+      {
+        "id": "P01",
+        "title": "Mastering diverse control tasks through world models",
+        "venue": "Nature",
+        "year": 2025,
+        "url": "https://doi.org/10.1038/s41586-025-08744-2",
+        "pdf": "https://www.nature.com/articles/s41586-025-08744-2.pdf",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://doi.org/10.1038/s41586-025-08744-2"
+  },
+  {
+    "id": "F21",
+    "title": "人机反馈与判断偏差演化",
+    "domains": [
+      "人机混合决策与协作机制"
+    ],
+    "organizations": [
+      "伦敦大学学院",
+      "麻省理工学院"
+    ],
+    "date": "2024-12-18",
+    "summary": "通过知觉、情绪和社会判断实验，揭示人机反馈可能放大人的偏差，且受人对AI的认知影响。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "研究将人的初始判断、模型学习与后续人机互动连接为反馈链，比较AI信号和人对信息来源认知的作用。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "实验涵盖多类判断任务和算法。结果说明特定反馈结构下的偏差放大机制，不能推断所有人机混合均产生同方向影响。"
+      }
+    ],
+    "references": [
+      {
+        "id": "N04",
+        "title": "How human–AI feedback loops alter human perceptual, emotional and social judgements",
+        "venue": "Nature Human Behaviour",
+        "year": 2025,
+        "url": "https://www.nature.com/articles/s41562-024-02077-2",
+        "pdf": "https://www.nature.com/articles/s41562-024-02077-2.pdf",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://www.nature.com/articles/s41562-024-02077-2"
+  },
+  {
+    "id": "F20",
+    "title": "人机混合决策效应比较",
+    "domains": [
+      "人机混合决策与协作机制"
+    ],
+    "organizations": [
+      "麻省理工学院"
+    ],
+    "date": "2024-10-28",
+    "summary": "定量区分增强人的表现与超过最佳单方；纳入实验的人机组合平均表现低于最佳单方，效果随任务变化。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "汇总同时测量人单独、AI单独与人机组合的实验，分别计算对人的增强及相对最佳单方的混合效应。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "证据覆盖2020年至2023年中发表的106项实验，研究之间具有异质性。该结果用于识别混合效应及条件，不代表之后全部模型和任务。"
+      }
+    ],
+    "references": [
+      {
+        "id": "R08",
+        "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+        "venue": "Nature Human Behaviour",
+        "year": 2024,
+        "url": "https://doi.org/10.1038/s41562-024-02024-1",
+        "pdf": "https://www.nature.com/articles/s41562-024-02024-1.pdf",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://doi.org/10.1038/s41562-024-02024-1"
+  },
+  {
+    "id": "F12",
+    "title": "双足机器人全身技能学习",
+    "domains": [
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "Google DeepMind",
+      "伦敦大学学院"
+    ],
+    "date": "2024-04-10",
+    "summary": "通过强化学习组合行走、转向、起身和踢球技能，将仿真策略迁移到双足实体机器人。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "高频控制、针对性的动力学随机化与训练扰动共同支撑仿真到现实迁移，技能在动态任务中连续切换。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "研究在简化的一对一足球任务中验证实体技能，主要评测依赖外部运动捕捉。结果支持所测机器人和任务条件，不能直接推出完全自主视觉感知。"
+      }
+    ],
+    "references": [
+      {
+        "id": "P04",
+        "title": "Learning agile soccer skills for a bipedal robot with deep reinforcement learning",
+        "venue": "Science Robotics",
+        "year": 2024,
+        "url": "https://doi.org/10.1126/scirobotics.adi8022",
+        "pdf": "https://arxiv.org/pdf/2304.13653",
+        "pdf_label": "作者稿 PDF"
+      }
+    ],
+    "url": "https://doi.org/10.1126/scirobotics.adi8022"
+  },
+  {
+    "id": "F14",
+    "title": "无测站流域洪水预测",
+    "domains": [
+      "耦合系统风险演化与韧性重构"
+    ],
+    "organizations": [
+      "Google",
+      "欧洲中期天气预报中心",
+      "亥姆霍兹环境研究中心",
+      "RAND"
+    ],
+    "date": "2024-03-20",
+    "summary": "通过跨流域数据学习，将极端洪水预报扩展到缺少本地流量观测的流域。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "研究利用多地区水文与气象信息学习径流响应，通过跨流域泛化减轻对目标流域测站数据的依赖。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "正式研究比较无测站情境下的洪水预报能力。预测事件、提前量和流域划分构成评测条件；洪水预测与城市排水、设施损伤和灾害链模拟分别研究。"
+      }
+    ],
+    "references": [
+      {
+        "id": "P08",
+        "title": "Global prediction of extreme floods in ungauged watersheds",
+        "venue": "Nature",
+        "year": 2024,
+        "url": "https://doi.org/10.1038/s41586-024-07145-1",
+        "pdf": "https://www.nature.com/articles/s41586-024-07145-1.pdf",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://doi.org/10.1038/s41586-024-07145-1"
+  },
+  {
+    "id": "F07",
+    "title": "EMMA 多模态自主驾驶模型",
+    "domains": [
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "Waymo"
+    ],
+    "date": "2024",
+    "summary": "统一表达感知、三维目标和规划轨迹，以多模态模型联合学习驾驶相关任务。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "将驾驶输入与目标输出组织为模型可共同处理的序列，使感知与轨迹规划通过共享模型学习联系。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "公开研究支持所测多任务联合建模结果。原始披露的传感历史、计算与评测条件限定其范围，离线规划表现与完整闭环驾驶分别评价。"
+      }
+    ],
+    "references": [
+      {
+        "id": "I13",
+        "title": "Waymo EMMA：端到端多模态驾驶研究",
+        "url": "https://waymo.com/research/emma/",
+        "venue": "机构研究发布",
+        "year": 2024
+      }
+    ],
+    "url": "https://waymo.com/research/emma/"
+  },
+  {
+    "id": "F11",
+    "title": "GraphCast 全球天气推演",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "耦合系统风险演化与韧性重构"
+    ],
+    "organizations": [
+      "Google DeepMind"
+    ],
+    "date": "2023-11-14",
+    "summary": "通过多尺度图神经网络学习全球大气演化，快速生成中期天气预报并追踪高影响天气。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "以再分析数据学习大气状态转移，利用多尺度网格上的图计算聚合空间信息，并通过自回归方式生成后续天气状态。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "论文评测全球中期预报与高影响天气。比较需要保持初始信息、预报时效、变量和空间分辨率一致，确定性预报与概率风险分布分别评价。"
+      }
+    ],
+    "references": [
+      {
+        "id": "P03",
+        "title": "Learning skillful medium-range global weather forecasting",
+        "venue": "Science",
+        "year": 2023,
+        "url": "https://doi.org/10.1126/science.adi2336",
+        "pdf": "https://arxiv.org/pdf/2212.12794",
+        "pdf_label": "作者稿 PDF"
+      }
+    ],
+    "url": "https://doi.org/10.1126/science.adi2336"
+  },
+  {
+    "id": "F13",
+    "title": "微型飞行机器人自主集群",
+    "domains": [
+      "开放环境具身学习及可靠自主行动",
+      "多网络耦合与多主体协同调控"
+    ],
+    "organizations": [
+      "浙江大学",
+      "香港科技大学"
+    ],
+    "date": "2022-05-04",
+    "summary": "将机载感知、定位与时空联合规划集成，实现集群在未知障碍环境中的自主协同飞行。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "轨迹优化同时处理避障、动力可行性和群体协调，并把轨迹形状与时间分配联合求解；机载状态估计与轨迹通信支持局部协同。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "实验包括十机集群及多类障碍环境。系统无需外部定位设施，但仍使用机间通信与测距，所测规模和安全机制限定外推范围。"
+      }
+    ],
+    "references": [
+      {
+        "id": "P05",
+        "title": "Swarm of micro flying robots in the wild",
+        "venue": "Science Robotics",
+        "year": 2022,
+        "url": "https://doi.org/10.1126/scirobotics.abm5954",
+        "pdf": "https://zhepeiwang.github.io/pubs/sr_2022_swarm.pdf",
+        "pdf_label": "作者稿 PDF"
+      }
+    ],
+    "url": "https://doi.org/10.1126/scirobotics.abm5954"
+  },
+  {
+    "id": "F17",
+    "title": "失效网络的微观动力恢复",
+    "domains": [
+      "耦合系统风险演化与韧性重构"
+    ],
+    "organizations": [
+      "巴伊兰大学",
+      "伦斯勒理工学院",
+      "特拉维夫大学"
+    ],
+    "date": "2022-01-20",
+    "summary": "识别网络可恢复相区，提出结构修复后施加局部动力干预，以重新激活失去的整体功能。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "两阶段方法先使网络进入可被激活的结构与参数范围，再通过少量节点的动力干预推动系统离开失效状态。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "研究针对多类非线性网络动力，解释结构恢复后功能仍受滞回限制的现象。单节点干预效果依赖可恢复相区，不能推广为任意受损网络均可局部恢复。"
+      }
+    ],
+    "references": [
+      {
+        "id": "N02",
+        "title": "Reviving a failed network through microscopic interventions",
+        "venue": "Nature Physics",
+        "year": 2022,
+        "url": "https://www.nature.com/articles/s41567-021-01474-y",
+        "pdf": "https://www.nature.com/articles/s41567-021-01474-y.pdf",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://www.nature.com/articles/s41567-021-01474-y"
+  }
+]

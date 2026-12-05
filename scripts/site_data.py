@@ -67,9 +67,9 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             if search is None:
                 item["_searchExtra"] = " ".join(extra)
             else:
-                organization_metadata = [{key: value for key, value in organization.items() if key != "name"} for organization in raw.get("organizations", [])]
+                organization_metadata = [{key: value for key, value in organization.items() if key != "name"} for organization in raw["organizations"]] if view.get("dataset") == "programmes" else []
                 search[identifier] = " ".join(dict.fromkeys([*extra, *texts(organization_metadata)]))
-                if "organizations" in item:
+                if view.get("dataset") == "programmes":
                     item["organizations"] = [{"name": organization["name"]} for organization in item["organizations"]]
             if facets is not None:
                 # Lists need only the visible names and totals; full rosters load with their filters.
@@ -100,18 +100,13 @@ def build_site_data(out, config, awards, award_fields, application_regions,
     for view in tabs:
         identifier, kind = view["id"], view["kind"]
         manifest["routes"][identifier] = identifier
-        if kind in {"papers", "sources"}:
-            for item in papers if kind == "papers" else source_sets[view["dataset"]]:
+        if kind == "sources":
+            for item in source_sets[view["dataset"]]:
                 manifest["sourceOwners"][item["id"]] = identifier
         for document in [view.get("document"), *view.get("relatedDocuments", [])]:
             if document:
                 manifest["routes"]["doc/" + document] = identifier
     manifest["routes"].update(config.get("routeAliases", {}))
-    for paper in papers:
-        if paper.get("note"):
-            owner = manifest["sourceOwners"][paper["id"]]
-            manifest["routes"]["doc/" + paper["note"]] = owner
-            manifest["documentsIndex"][paper["note"]] = {"view": owner, "paper": paper["id"]}
     for identifier, document in documents.items():
         entry = manifest["documentsIndex"].setdefault(identifier, {})
         entry["resource"] = write("document-" + identifier, document)
@@ -160,14 +155,16 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             payload = split_records(view, records, catalog_fields[view["dataset"]], search=search)
         elif kind == "sources":
             records = source_sets[view["dataset"]]
-            payload = split_records(view, records, ["id", "title", "domains", "category", "organization", "summary", "application_scope", "application_period", "benefits_summary", "stage", "locations", "region", "date", "evidence_type", "url"], buckets=8)
-        elif kind == "papers":
-            records = papers
-            payload = pack([{**raw, "_searchExtra": plain(documents[raw["note"]]["html"]) if raw.get("note") else ""} for raw in records])
+            search = {} if view["dataset"] == "progress" else None
+            payload = split_records(view, records, ["id", "title", "domains", "category", "organization", "organizations", "summary", "application_scope", "application_period", "benefits_summary", "stage", "locations", "region", "date", "evidence_type", "url"], buckets=8, search=search)
         elif kind == "research":
             records = research["nodes"]
-            citations = papers + source_sets["breakthroughs"]
-            payload = {"graph": research, "citations": [{**{key: raw[key] for key in ["id", "title", "venue", "evidence_type", "year", "date", "url"] if key in raw}, "_searchExtra": " ".join(texts(raw))} for raw in citations]}
+            references = [reference for item in source_sets["progress"] for reference in item["references"]]
+            available = {raw["id"]: raw for raw in [*papers, *source_sets["breakthroughs"], *references]}
+            used = set(reference for node in research["nodes"] for reference in node["sources"])
+            used.update(reference for edge in research["edges"] for reference in edge["sources"])
+            citations = [available[identifier] for identifier in sorted(used)]
+            payload = {"graph": research, "citations": [{**{key: raw[key] for key in ["id", "title", "venue", "evidence_type", "year", "date", "url", "pdf", "pdf_label"] if key in raw}, "_searchExtra": " ".join(texts(raw))} for raw in citations]}
         else:
             document = documents[view["document"]]
             records = document["sections"] or [document]

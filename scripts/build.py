@@ -2,6 +2,7 @@
 """Sync selected research deliverables, then build a portable static site."""
 import argparse
 import csv
+from datetime import date
 import hashlib
 import json
 import re
@@ -120,8 +121,8 @@ def research_graph(graph, sources):
             raise ValueError(f"Incomplete or duplicate research relation: {start} / {end}")
         pairs.add((start, end))
         connected.update([start, end])
-    if connected != set(nodes) or used_sources != set(sources):
-        raise ValueError("Research graph must cover the frontier corpus and connect every node")
+    if connected != set(nodes):
+        raise ValueError("Research graph must connect every node")
     return graph
 
 
@@ -148,6 +149,38 @@ def industry_items(records, html):
     fields = ["id", "title", "date", "url", "domains", "region", "locations", "organization", "operators", "stage", "summary",
               "application_scope", "application_period", "benefits_summary"]
     return source_items([{key: item[key] for key in fields} for item in records], html)
+
+
+def progress_items(records, domains):
+    if len({item["id"] for item in records}) != len(records):
+        raise ValueError("Duplicate frontier progress")
+    for item in records:
+        if not all(item.get(key) for key in ["title", "summary", "date", "domains", "organizations", "sections", "references"]):
+            raise ValueError(f"Incomplete frontier progress: {item['id']}")
+        if not set(item["domains"]).issubset(domains) or len(item["domains"]) != len(set(item["domains"])):
+            raise ValueError(f"Invalid frontier direction: {item['id']}")
+        if not isinstance(item["organizations"], list) or len(item["organizations"]) != len(set(item["organizations"])) or any(not isinstance(name, str) or not name.strip() for name in item["organizations"]):
+            raise ValueError(f"Invalid frontier organizations: {item['id']}")
+        if not re.fullmatch(r"20[0-9]{2}(?:-[0-9]{2}(?:-[0-9]{2})?)?", item["date"]):
+            raise ValueError(f"Invalid frontier date: {item['id']}")
+        date.fromisoformat((item["date"] + "-01-01")[:10])
+        references = item["references"]
+        if len({ref["url"] for ref in references}) != len(references) or any(not ref.get("title") or not ref.get("id") or not ref.get("year") or urlsplit(ref["url"]).scheme != "https" for ref in references):
+            raise ValueError(f"Invalid frontier references: {item['id']}")
+        item["html"] = "<section><h3>突破进展</h3><p>" + escape(item["summary"]) + "</p></section>"
+        for section in item["sections"]:
+            item["html"] += "<section><h3>" + escape(section["title"]) + "</h3><p>" + escape(section["text"]) + "</p></section>"
+        item["html"] += "<section><h3>参考文献与来源</h3><ol>"
+        for ref in references:
+            item["html"] += '<li><a href="' + escape(ref["url"], quote=True) + '" target="_blank" rel="noopener noreferrer">' + escape(ref["title"]) + '</a>，' + escape(ref["venue"]) + '，' + str(ref["year"]) + '。'
+            if ref.get("pdf"):
+                if urlsplit(ref["pdf"]).scheme != "https":
+                    raise ValueError(f"Invalid frontier PDF: {item['id']}")
+                item["html"] += ' <a href="' + escape(ref["pdf"], quote=True) + '" target="_blank" rel="noopener noreferrer">' + escape(ref["pdf_label"]) + '</a>。'
+            item["html"] += '</li>'
+        item["html"] += "</ol></section>"
+        validate_public_copy(item["id"], item["title"] + item["html"])
+    return records
 
 
 def application_region_tree(rows, items):
@@ -193,6 +226,7 @@ def sync(source):
     applications = source / "产业与工程应用"
     awards = source / "国奖调研"
     papers = read_json(frontier / "数据/文献登记.json")
+    write_json(CONTENT / "progress.json", read_json(frontier / "数据/前沿进展登记.json"))
     write_json(CONTENT / "research.json", read_json(frontier / "数据/前沿问题图谱.json"))
     application_papers = read_json(applications / "数据/文献登记.json")
     source_sets = {
@@ -239,7 +273,7 @@ def sync(source):
     targets.update({path.resolve(): "#" + key for key, path in reports.items()})
     targets[(frontier / "README.md").resolve()] = "#research"
     targets[(applications / "README.md").resolve()] = "#applications"
-    targets[(frontier / "文献与来源总表.md").resolve()] = "#papers"
+    targets[(frontier / "文献与来源总表.md").resolve()] = "#progress"
     targets[(frontier / "前沿问题.md").resolve()] = "#research"
     targets[(frontier / "跨领域前沿研究综述.md").resolve()] = "#research"
     for key, path in docs.items():
@@ -270,7 +304,7 @@ def build():
     papers = read_json(CONTENT / "papers.json")
     source_sets = {
         name: read_json(CONTENT / (name + ".json"))
-        for name in ["breakthroughs", "applications"]
+        for name in ["breakthroughs", "applications", "progress"]
     }
     application_regions = application_region_tree(read_json(CONTENT / "application-regions.json"), source_sets["applications"])
     catalogs = read_json(CONTENT / "strategy.json")
@@ -372,8 +406,8 @@ def build():
     for item in catalog_records(catalogs["policies"]):
         if not item["issuers"] or any(not isinstance(name, str) or not name for name in item["issuers"]):
             raise ValueError(f"Missing policy publishers: {item['id']}")
-    for name, items in source_sets.items():
-        for item in items:
+    for name in ["breakthroughs", "applications"]:
+        for item in source_sets[name]:
             if not item["category"] or not item["summary"] or not item["html"]:
                 raise ValueError(f"Missing standalone source content: {name}/{item['id']}")
     awards = read_awards(CONTENT / "awards.csv")
@@ -423,7 +457,10 @@ def build():
     for item in papers + [item for items in source_sets.values() for item in items]:
         item.pop("reading", None)
     catalogs = public_catalogs(catalogs)
-    frontier_sources = {item["id"]: item for item in papers + source_sets["breakthroughs"]}
+    progress_view = next(view for tab in config["tabs"] for view in tab.get("children", []) if view["id"] == "progress")
+    source_sets["progress"] = progress_items(source_sets["progress"], progress_view["domainOrder"])
+    references = [reference for item in source_sets["progress"] for reference in item["references"]]
+    frontier_sources = {item["id"]: item for item in [*papers, *source_sets["breakthroughs"], *references]}
     research = research_graph(read_json(CONTENT / "research.json"), frontier_sources)
     for node in research["nodes"]:
         validate_public_copy(node["id"], node["html"])
@@ -441,7 +478,7 @@ def build():
     for tab in tabs:
         if not re.fullmatch(r"[a-z][a-z0-9-]*", tab["id"]):
             raise ValueError(f"Invalid tab id: {tab['id']}")
-        if tab["kind"] not in {"awards", "research", "article", "papers", "sources", "catalog"}:
+        if tab["kind"] not in {"awards", "research", "article", "sources", "catalog"}:
             raise ValueError(f"Unknown tab kind: {tab['kind']}")
         if tab["kind"] == "sources" and tab["dataset"] not in source_sets:
             raise ValueError(f"Missing source dataset: {tab['dataset']}")
@@ -452,9 +489,8 @@ def build():
         for related in tab.get("relatedDocuments", []):
             if related not in documents:
                 raise ValueError(f"Missing related document for tab {tab['id']}: {related}")
-    for p in papers:
-        if p["note"] and p["note"] not in documents:
-            raise ValueError(f"Missing paper note: {p['id']}")
+    required_documents = {identifier for tab in tabs for identifier in [tab.get("document"), *tab.get("relatedDocuments", [])] if identifier}
+    documents = {identifier: document for identifier, document in documents.items() if identifier in required_documents}
     for doc in documents.values():
         for target in re.findall(r'''(?:href|src)=["']([^"']+)["']''', doc["html"]):
             if not target.startswith(("https://", "http://", "#")):

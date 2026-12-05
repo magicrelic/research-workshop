@@ -45,18 +45,20 @@
       "kind": "research",
       "children": [
         {
-          "id": "papers",
-          "label": "学界进展",
-          "kind": "papers"
-        },
-        {
-          "id": "breakthroughs",
-          "label": "业界进展",
+          "id": "progress",
+          "label": "前沿进展",
           "kind": "sources",
-          "dataset": "breakthroughs",
-          "itemLabel": "企业 / 研究",
-          "summaryLabel": "技术机制与能力",
-          "searchPlaceholder": "搜索企业、模型、方法、能力或研究正文"
+          "dataset": "progress",
+          "itemLabel": "项目",
+          "summaryLabel": "突破进展",
+          "searchPlaceholder": "搜索领域、机构、项目、突破进展或参考文献",
+          "domainOrder": [
+            "空间智能驱动的可推演世界模型",
+            "耦合系统风险演化与韧性重构",
+            "人机混合决策与协作机制",
+            "开放环境具身学习及可靠自主行动",
+            "多网络耦合与多主体协同调控"
+          ]
         }
       ],
       "overviewLabel": "前沿问题"
@@ -78,6 +80,8 @@
     "guidelines": "programmes",
     "projects": "programmes",
     "platforms": "carriers",
-    "initiatives": "layout"
+    "initiatives": "layout",
+    "papers": "progress",
+    "breakthroughs": "progress"
   }
 }
