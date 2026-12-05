@@ -154,8 +154,10 @@
     for(const item of filtered(currentView,key))for(const value of new Set(valuesOf(item,key)))counts.set(value,(counts.get(value)||0)+1);
     $("#facet-title").textContent=`筛选${col.label}（${counts.size.toLocaleString("zh-CN")}）`;
     const query=$("#facet-search").value.normalize("NFKC").trim().toLocaleLowerCase();
-    if(currentView.kind==="awards"&&key==="group") {
-      renderAwardFieldOptions(counts,selected,query);positionFacet();return;
+    const kind=hierarchyKind(key);
+    if(kind) {
+      const tree=kind==="award"?D.awardFields.map(award=>({id:award.name,label:award.name,values:[],children:award.fields.map(field=>({id:field.id,label:awardFieldLabel(field),values:[field.id],children:[]}))})):D.applicationRegions;
+      renderHierarchyOptions(tree,counts,selected,query,kind);positionFacet();return;
     }
     const options=[...new Set(currentView.items.flatMap(item=>valuesOf(item,key)))].filter(value=>(counts.has(value)||selected.includes(value))&&value.normalize("NFKC").toLocaleLowerCase().includes(query));
     if((currentView.dataset==="applications"&&key==="group")||(currentView.dataset==="carriers"&&key==="domains")) {
@@ -168,25 +170,37 @@
     $("#facet-options").innerHTML=options.length?options.map(value=>`<label class="facet-option"><input type="checkbox" value="${esc(value)}"${selected.includes(value)?" checked":""}><span class="facet-option-label">${esc(value)}</span><span class="facet-option-count" aria-label="${counts.get(value)||0} 条记录">${counts.get(value)||0}</span></label>`).join(""):'<p class="facet-empty">没有匹配的选项</p>';
     positionFacet();
   }
-  function renderAwardFieldOptions(counts,selected,query) {
+  function hierarchyKind(key) {
+    return currentView.kind==="awards"&&key==="group"?"award":currentView.dataset==="applications"&&key==="region"?"region":"";
+  }
+  function renderHierarchyOptions(tree,counts,selected,query,kind) {
     const chosen=new Set(selected);activeFacet.groups=new Map();
     const matches=text=>text.normalize("NFKC").toLocaleLowerCase().includes(query);
-    $("#facet-options").innerHTML=D.awardFields.map((award,index)=>{
-      const fields=award.fields.filter(field=>(counts.has(field.id)||chosen.has(field.id))&&(!query||matches(award.name)||matches(awardFieldLabel(field))));
-      if(!fields.length)return "";
-      activeFacet.groups.set(award.name,fields.map(field=>field.id));
-      const count=fields.reduce((sum,field)=>sum+(counts.get(field.id)||0),0),open=!!query||activeFacet.expanded.has(award.name),id=`award-fields-${index}`;
-      return `<section class="facet-award-group" aria-label="${esc(award.name)}的领域"><div class="facet-award-heading"><button type="button" class="facet-award-toggle" data-award-expand="${esc(award.name)}" aria-label="展开或收起${esc(award.name)}的领域" aria-expanded="${open}" aria-controls="${id}"></button><label class="facet-option facet-award-parent"><input type="checkbox" data-award-parent="${esc(award.name)}"><span class="facet-option-label">${esc(award.name)}</span><span class="facet-option-count">${count}</span></label></div><div class="facet-award-children" id="${id}"${open?"":" hidden"}>${fields.map(field=>`<label class="facet-option"><input type="checkbox" value="${esc(field.id)}"${chosen.has(field.id)?" checked":""}><span class="facet-option-label">${esc(awardFieldLabel(field))}</span><span class="facet-option-count" aria-label="${counts.get(field.id)||0} 条记录">${counts.get(field.id)||0}</span></label>`).join("")}</div></section>`;
-    }).join("")||'<p class="facet-empty">没有匹配的领域</p>';
-    syncAwardFieldSelection();
+    const prune=(node,parentMatch=false)=>{
+      const match=parentMatch||matches(node.label),children=node.children.map(child=>prune(child,match)).filter(Boolean);
+      const own=node.values.filter(value=>(counts.has(value)||chosen.has(value))&&(match||matches(value)));
+      const values=[...new Set([...own,...children.flatMap(child=>child.values)])];
+      return values.length?{...node,children,values}:null;
+    };
+    const items=filtered(currentView,activeFacet.key);let index=0;
+    const render=node=>{
+      const values=new Set(node.values),count=items.filter(item=>valuesOf(item,activeFacet.key).some(value=>values.has(value))).length;
+      if(!node.children.length&&node.values.length===1)return `<label class="facet-option"><input type="checkbox" value="${esc(node.values[0])}"${chosen.has(node.values[0])?" checked":""}><span class="facet-option-label">${esc(node.label)}</span><span class="facet-option-count" aria-label="${count} 条记录">${count}</span></label>`;
+      activeFacet.groups.set(node.id,node.values);
+      const open=!!query||activeFacet.expanded.has(node.id),id=`${kind}-fields-${index++}`;
+      const toggle=node.children.length?`<button type="button" class="facet-${kind}-toggle" data-${kind}-expand="${esc(node.id)}" aria-label="展开或收起${esc(node.label)}" aria-expanded="${open}" aria-controls="${id}"></button>`:"";
+      return `<section class="facet-${kind}-group" aria-label="${esc(node.label)}"><div class="facet-${kind}-heading">${toggle}<label class="facet-option facet-${kind}-parent"><input type="checkbox" data-${kind}-parent="${esc(node.id)}"><span class="facet-option-label">${esc(node.label)}</span><span class="facet-option-count" aria-label="${count} 条记录">${count}</span></label></div><div class="facet-${kind}-children" id="${id}"${open?"":" hidden"}>${node.children.map(render).join("")}</div></section>`;
+    };
+    $("#facet-options").innerHTML=tree.map(node=>prune(node)).filter(Boolean).map(render).join("")||'<p class="facet-empty">没有匹配的选项</p>';
+    syncHierarchySelection(kind);
   }
-  function syncAwardFieldSelection() {
-    const selected=new Set(states.get(currentView.id).filters.group||[]);
-    for(const input of $("#facet-options").querySelectorAll('input[data-award-parent]')) {
-      const values=activeFacet.groups.get(input.dataset.awardParent),chosen=values.filter(value=>selected.has(value)).length;
+  function syncHierarchySelection(kind) {
+    const selected=new Set(states.get(currentView.id).filters[activeFacet.key]||[]);
+    for(const input of $("#facet-options").querySelectorAll(`input[data-${kind}-parent]`)) {
+      const values=activeFacet.groups.get(input.getAttribute(`data-${kind}-parent`)),chosen=values.filter(value=>selected.has(value)).length;
       input.checked=chosen===values.length;input.indeterminate=chosen>0&&chosen<values.length;
     }
-    for(const input of $("#facet-options").querySelectorAll('.facet-award-children input'))input.checked=selected.has(input.value);
+    for(const input of $("#facet-options").querySelectorAll(`input:not([data-${kind}-parent])`))input.checked=selected.has(input.value);
   }
   function openFacet(trigger) {
     if(activeFacet?.trigger===trigger){closeFacet(true);return;}
@@ -197,18 +211,20 @@
   }
   $("#facet-search").addEventListener("input",renderFacetOptions);
   $("#facet-options").addEventListener("click",event=>{
-    const button=event.target.closest('[data-award-expand]');if(!button)return;
-    const open=button.getAttribute("aria-expanded")!=="true",award=button.dataset.awardExpand;
+    const kind=hierarchyKind(activeFacet.key);if(!kind)return;
+    const button=event.target.closest(`[data-${kind}-expand]`);if(!button)return;
+    const open=button.getAttribute("aria-expanded")!=="true",group=button.getAttribute(`data-${kind}-expand`);
     button.setAttribute("aria-expanded",String(open));document.getElementById(button.getAttribute("aria-controls")).hidden=!open;
-    if(open)activeFacet.expanded.add(award);else activeFacet.expanded.delete(award);positionFacet();
+    if(open)activeFacet.expanded.add(group);else activeFacet.expanded.delete(group);positionFacet();
   });
   $("#facet-options").addEventListener("change",event=>{
     const checkbox=event.target.closest('input[type="checkbox"]');if(!checkbox)return;
     const state=states.get(currentView.id),key=activeFacet.key,selected=new Set(state.filters[key]||[]);
-    const values=checkbox.dataset.awardParent?activeFacet.groups.get(checkbox.dataset.awardParent):[checkbox.value];
+    const kind=hierarchyKind(key),group=kind?checkbox.getAttribute(`data-${kind}-parent`):null;
+    const values=group?activeFacet.groups.get(group):[checkbox.value];
     for(const value of values)if(checkbox.checked)selected.add(value);else selected.delete(value);
     state.filters[key]=[...selected];updateRows(false);
-    if(currentView.kind==="awards"&&key==="group")syncAwardFieldSelection();
+    if(kind)syncHierarchySelection(kind);
   });
   $("#facet-clear").addEventListener("click",()=>{
     const state=states.get(currentView.id);delete state.filters[activeFacet.key];delete state.ranges[activeFacet.key];updateRows();

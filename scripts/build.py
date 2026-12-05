@@ -131,6 +131,27 @@ def industry_items(records, html):
     return source_items([{key: item[key] for key in fields} for item in records], html)
 
 
+def application_region_tree(rows, items):
+    locations = {value for item in items for value in item["locations"]}
+    if len({row["value"] for row in rows}) != len(rows) or {row["value"] for row in rows} != locations:
+        raise ValueError("Application region paths must cover each location once")
+    roots = []
+    for row in rows:
+        if not isinstance(row["path"], list) or not row["path"] or any(not isinstance(label, str) or not label.strip() or "/" in label for label in row["path"]):
+            raise ValueError(f"Invalid application region path: {row['value']}")
+        children = roots
+        path = []
+        for label in row["path"]:
+            path.append(label)
+            node = next((node for node in children if node["label"] == label), None)
+            if node is None:
+                node = {"id": "/".join(path), "label": label, "values": [], "children": []}
+                children.append(node)
+            children = node["children"]
+        node["values"].append(row["value"])
+    return roots
+
+
 def render_markdown(text):
     html = markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists"])
     return re.sub(r'<a href="(https?://[^"]+)"', r'<a target="_blank" rel="noopener noreferrer" href="\1"', html)
@@ -215,6 +236,7 @@ def sync(source):
     CONTENT.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(awards / "三大奖专题项目详表-20261205.csv", CONTENT / "awards.csv")
     shutil.copyfile(awards / "数据/两级领域分类-20261205.json", CONTENT / "award-fields.json")
+    shutil.copyfile(applications / "数据/应用地区分类.json", CONTENT / "application-regions.json")
 
 
 def build():
@@ -224,6 +246,7 @@ def build():
         name: read_json(CONTENT / (name + ".json"))
         for name in ["breakthroughs", "applications"]
     }
+    application_regions = application_region_tree(read_json(CONTENT / "application-regions.json"), source_sets["applications"])
     catalogs = read_json(CONTENT / "strategy.json")
     for name, items in catalogs.items():
         records = list(catalog_records(items))
@@ -357,7 +380,7 @@ def build():
     asset_names = ["app.js", "style.css", "brand.svg"]
     for name in asset_names:
         shutil.copyfile(ROOT / "assets" / name, out / "assets" / name)
-    payload = {"config": config, "awards": awards, "awardFields": award_fields, "research": research, "papers": papers, "sourceSets": source_sets, "documents": documents, "catalogs": catalogs}
+    payload = {"config": config, "awards": awards, "awardFields": award_fields, "applicationRegions": application_regions, "research": research, "papers": papers, "sourceSets": source_sets, "documents": documents, "catalogs": catalogs}
     data = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     (out / "assets/data.js").write_text("window.RESEARCH_DATA=" + data + ";\n", encoding="utf-8")
     index = (ROOT / "index.html").read_text(encoding="utf-8")

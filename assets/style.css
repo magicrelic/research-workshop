@@ -122,15 +122,17 @@ main:focus { outline:none; }
 .facet-option input { flex:none; width:16px; height:16px; margin:4px 0 0; accent-color:var(--blue); }
 .facet-option-label { overflow-wrap:anywhere; }
 .facet-option-count { margin-left:auto; padding-left:12px; color:var(--muted); font-variant-numeric:tabular-nums; }
-.facet-award-group { border-bottom:1px solid var(--line); padding:5px 0; }
-.facet-award-group:last-child { border-bottom:0; }
-.facet-award-heading { display:flex; align-items:center; gap:3px; }
-.facet-award-parent { flex:1; min-width:0; font-weight:600; }
-.facet-award-toggle { display:grid; place-items:center; flex:none; width:25px; height:31px; padding:0; border:0; background:transparent; cursor:pointer; }
-.facet-award-toggle::after { content:""; width:6px; height:6px; border-top:1.5px solid var(--muted); border-right:1.5px solid var(--muted); transform:rotate(45deg); }
-.facet-award-toggle[aria-expanded="true"]::after { transform:rotate(135deg); }
+.facet-award-group,.facet-region-group { border-bottom:1px solid var(--line); padding:5px 0; }
+.facet-award-group:last-child,.facet-region-group:last-child { border-bottom:0; }
+.facet-award-heading,.facet-region-heading { display:flex; align-items:center; gap:3px; }
+.facet-award-parent,.facet-region-parent { flex:1; min-width:0; font-weight:600; }
+.facet-award-toggle,.facet-region-toggle { display:grid; place-items:center; flex:none; width:25px; height:31px; padding:0; border:0; background:transparent; cursor:pointer; }
+.facet-award-toggle::after,.facet-region-toggle::after { content:""; width:6px; height:6px; border-top:1.5px solid var(--muted); border-right:1.5px solid var(--muted); transform:rotate(45deg); }
+.facet-award-toggle[aria-expanded="true"]::after,.facet-region-toggle[aria-expanded="true"]::after { transform:rotate(135deg); }
 .facet-award-children { padding-left:29px; }
 .facet-award-children .facet-option { font-size:.8125rem; }
+.facet-region-children { padding-left:20px; }
+.facet-region-children .facet-region-group { border-bottom:0; padding:0; }
 .award-parent-name { display:block; color:var(--ink); font-size:.875rem; }
 .award-code { display:block; margin-top:6px; color:var(--ink); font-size:inherit; line-height:inherit; font-variant-numeric:tabular-nums; white-space:nowrap; }
 .award-level { font-weight:650; color:var(--ink); white-space:nowrap; }
