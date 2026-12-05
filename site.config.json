@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "awards",
-      "label": "国奖调研",
+      "label": "国奖回顾",
       "kind": "awards"
     },
     {
       "id": "layout",
-      "label": "部委战略方向",
+      "label": "部委战略",
       "kind": "catalog",
       "document": "layout",
       "relatedDocuments": [

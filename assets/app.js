@@ -124,10 +124,22 @@
   document.addEventListener("pointerdown",event=>{if(activeFacet&&!facetPanel.contains(event.target)&&!event.target.closest("[data-facet]"))closeFacet();});
   document.addEventListener("keydown",event=>{if(activeFacet&&event.key==="Escape"){event.preventDefault();closeFacet(true);}});
   window.addEventListener("resize",positionFacet);
+  function renderFilterChips() {
+    const filters=states.get(currentView.id).filters,chips=[];
+    for(const col of currentView.columns.filter(col=>col.filter))for(const value of filters[col.key]||[]) {
+      const label=`${col.label}：${value}`,chip=document.createElement("button");
+      chip.type="button";chip.className="filter-chip";chip.textContent=`${label} ×`;
+      chip.dataset.key=col.key;chip.dataset.value=value;chip.setAttribute("aria-label",`移除筛选：${label}`);chips.push(chip);
+    }
+    $("#active-filters").replaceChildren(...chips);$("#filter-summary").hidden=chips.length===0;
+  }
   function renderList(view) {
     closeFacet();
     const state=states.get(view.id);
     main.innerHTML=`<h1 class="sr-only">${esc(view.label)}</h1><div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p><div class="toolbar-actions"><button class="quiet" id="reset-filters">重置筛选</button>${view.actions}</div></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(view,col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div><p class="list-note">${esc(view.hint)}</p>`;
+    const summary=document.createElement("div");summary.id="filter-summary";summary.className="filter-summary";summary.hidden=true;
+    summary.innerHTML='<div id="active-filters" role="group" aria-label="已选筛选条件"></div><button id="clear-filters" class="quiet" type="button">清除筛选</button>';
+    $("#list-scroll").before(summary);
     const parent=D.config.tabs.find(tab=>tab.id===(view.parent||view.id));
     if(parent.children?.length) {
       const nav=document.createElement("nav");nav.className="subtabs";nav.setAttribute("aria-label",`${parent.label}内容`);
@@ -137,7 +149,13 @@
     $("#search").addEventListener("input",event=>{state.query=event.target.value;updateRows();});
     $("#clear-search").addEventListener("click",()=>{state.query="";$("#search").value="";updateRows();$("#search").focus();});
     main.querySelectorAll("[data-filter]").forEach(select=>select.addEventListener("change",()=>{state.filters[select.dataset.filter]=select.value?[select.value]:[];select.classList.toggle("active",Boolean(select.value));updateRows();}));
-    $("#reset-filters").addEventListener("click",()=>{state.query="";state.filters={};state.scroll=0;renderList(view);$("#search").focus({preventScroll:true});});
+    const resetFilters=()=>{state.query="";state.filters={};state.scroll=0;renderList(view);$("#search").focus({preventScroll:true});};
+    for(const id of ["reset-filters","clear-filters"])document.getElementById(id).addEventListener("click",resetFilters);
+    $("#active-filters").addEventListener("click",event=>{
+      const chip=event.target.closest(".filter-chip");if(!chip)return;
+      const key=chip.dataset.key;state.filters[key]=state.filters[key].filter(value=>value!==chip.dataset.value);updateRows();
+      main.querySelector(`[data-facet="${key}"],[data-filter="${key}"]`).focus({preventScroll:true});
+    });
     $("#export-results")?.addEventListener("click",exportAwards);
     updateRows();$("#list-scroll").scrollTop=state.scroll;
     $("#list-scroll").addEventListener("scroll",event=>{state.scroll=event.target.scrollTop;positionFacet();},{passive:true});
@@ -150,6 +168,8 @@
       $("#result-count").innerHTML+=`<span class="participant-count">${people.size.toLocaleString("zh-CN")} 名完成人 · ${units.size.toLocaleString("zh-CN")} 家单位</span>`;
     }
     main.querySelectorAll("[data-facet]").forEach(trigger=>{const col=view.columns.find(col=>col.key===trigger.dataset.facet),selected=states.get(view.id).filters[col.key]||[];trigger.innerHTML=facetLabel(col,selected);trigger.classList.toggle("active",selected.length>0);});
+    main.querySelectorAll("[data-filter]").forEach(select=>{const selected=states.get(view.id).filters[select.dataset.filter]||[];select.value=selected[0]||"";select.classList.toggle("active",selected.length>0);});
+    renderFilterChips();
     if(view.kind==="catalog"&&view.dataset==="projects") {
       const counts=type=>items.filter(item=>item.category===type).length;
       $("#result-count").innerHTML+=`<span class="participant-count">${counts("项目")} 个项目 · ${counts("课题")} 个课题 · ${counts("子课题")} 个子课题</span>`;

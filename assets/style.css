@@ -56,10 +56,15 @@ main:focus { outline:none; }
 .catalog-table tbody tr[data-entry] { cursor:pointer; }
 .catalog-table tbody tr[data-entry]:hover { background:#f8fbfd; }
 .catalog-table tbody tr:last-child td { border-bottom:0; }
+.filter-summary { display:flex; align-items:center; flex:none; gap:16px; padding:8px 12px; border:1px solid var(--line); border-bottom:0; background:var(--wash); }
+#active-filters { display:flex; flex:1; flex-wrap:wrap; min-width:0; gap:6px; }
+.filter-chip { display:inline-flex; align-items:center; padding:3px 9px; border:1px solid var(--line); border-radius:3px; background:white; color:var(--blue); font-size:.875rem; text-align:left; line-height:1.7; overflow-wrap:anywhere; }
+.filter-chip:hover { border-color:var(--blue); background:#edf4f9; }
+#clear-filters { flex:none; margin-left:auto; }
 .column-select { appearance:none; display:block; width:100%; max-width:100%; border:0; background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='7'%3E%3Cpath d='m1 1 4 4 4-4' fill='none' stroke='%235d707d' stroke-width='1.4'/%3E%3C/svg%3E") no-repeat right 2px center; padding:5px 18px 5px 0; font-size:.875rem; color:var(--muted); cursor:pointer; text-overflow:ellipsis; }
 .column-select.active { color:var(--blue); font-weight:650; }
 .column-select option { color:var(--ink); background:white; }
-.column-facet { display:inline-flex; align-items:center; gap:8px; max-width:100%; padding:5px 0; border:0; background:transparent; text-align:left; font-size:.875rem; color:var(--muted); }
+.column-facet { display:inline-flex; align-items:center; gap:6px; max-width:100%; padding:5px 0; border:0; background:transparent; text-align:left; white-space:nowrap; font-size:.875rem; color:var(--muted); }
 .column-facet::after { content:""; flex:none; width:6px; height:6px; margin:0 3px 3px; border-right:1.5px solid currentColor; border-bottom:1.5px solid currentColor; transform:rotate(45deg); }
 .column-facet.active { color:var(--blue); font-weight:650; }
 .facet-selection-count { padding:0 5px; border-radius:3px; background:#e4eef5; font-size:.75rem; }
