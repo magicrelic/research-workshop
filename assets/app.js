@@ -8,6 +8,7 @@
   const original = (url, label="原文") => /^https?:\/\//.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : "";
   const withoutTitle = html => html.replace(/^<h1>.*?<\/h1>\s*/s, "");
   const sources = new Map([...D.papers, ...Object.values(D.sourceSets).flat()].map(item => [item.id, item]));
+  const researchNodes = new Map(D.research.nodes.map(item=>[item.id,item]));
   const titleCell = (item, extra="") => `<button class="item-title ${extra}" data-open="${esc(item.id)}" aria-haspopup="dialog" aria-expanded="false">${esc(item.title)}</button>${item.subtitle?`<span class="subtitle">${esc(item.subtitle)}</span>`:""}`;
   const column = (key, label, width, filter=false, render=null) => ({key,label,width,filter,render});
   const valuesOf = (item,key) => item[key]==null?[]:Array.isArray(item[key])?item[key]:[item[key]];
@@ -54,9 +55,9 @@
       columns=[column("year","年度",7,true),column("title","正式项目名称",35,false,item=>titleCell(item)),column("group","领域分类",18,true,item=>`<span class="award-parent-name">${esc(item.kind)}</span><span class="subtitle">${esc(item.domain)}（${esc(item.domainCodes)}）</span>`),column("people","完成人",19,true,item=>entityCell(item.people,3,"人")),column("units","单位",21,true,item=>entityCell(item.units,2,"家"))];
       placeholder="搜索项目、人员、单位或技术关键词";
     } else if (tab.kind === "research") {
-      items=D.research.map(raw=>({...raw,group:raw.type,search:JSON.stringify(raw)}));
-      columns=[column("group","类型",12,true),column("title","研究主题",28,false,item=>titleCell(item)),column("summary","能力变化 / 可能贡献",29),column("question","研究问题 / 首要验证",31)];
-      placeholder="搜索研究主线、能力变化、研究问题或资料编号";
+      items=D.research.nodes.map(raw=>({...raw,group:raw.type,search:JSON.stringify(raw)+" "+raw.sources.map(id=>JSON.stringify(sources.get(id))).join(" ")}));
+      columns=[];
+      placeholder="搜索方向、瓶颈、研究问题或来源";
     } else if (tab.kind === "papers") {
       items=D.papers.map(raw=>({id:raw.id,title:raw.title,subtitle:raw.note?D.documents[raw.note].title:"",group:raw.topic,publication:raw.venue,year:String(raw.year),scope:raw.note?"关键章节精读":"摘要与正文片段",raw,search:Object.values(raw).join(" ")+" "+(raw.note?plain(D.documents[raw.note].html):"")}));
       columns=[column("group","研究主题",14,true),column("title","论文题名",38,false,item=>titleCell(item,"paper-title")),column("publication","期刊 / 类型",18,true,item=>`${esc(item.publication)}<span class="subtitle">${esc(item.raw.type)}</span>`),column("year","年份",8,true),column("scope","阅读范围",22,true,item=>`${esc(item.scope)}<span class="subtitle">${esc(item.raw.reading)}</span>`)];
@@ -85,7 +86,7 @@
       placeholder="搜索专题标题与正文";
     }
     for(const item of items)item.search=(item.title+" "+item.search).normalize("NFKC").toLocaleLowerCase();
-    views.set(tab.id,{...tab,items,entries,columns,placeholder,actions});states.set(tab.id,{query:"",filters:{},scroll:0});
+    views.set(tab.id,{...tab,items,entries,columns,placeholder,actions});states.set(tab.id,{query:"",filters:{},scroll:0,selected:null});
   }
 
   function filtered(view,omit="",details=false) {
@@ -199,10 +200,15 @@
   function renderList(view) {
     closeFacet();
     renderNavigation(view);
+    researchObserver.disconnect();
     const parent=D.config.tabs.find(tab=>tab.id===(view.parent||view.id));
     const title=parent.children?.length&&view.id===parent.id?parent.overviewLabel:view.label;
     const context=parent.children?.length?`<span class="page-parent">${esc(parent.label)}</span><span class="page-divider" aria-hidden="true">/</span>`:"";
     const state=states.get(view.id);
+    if(view.kind==="research") {
+      renderResearch(view,`<div class="page-heading">${context}<h1 id="view-title">${esc(title)}</h1></div>`);
+      return;
+    }
     main.innerHTML=`<div class="page-heading">${context}<h1 id="view-title">${esc(title)}</h1></div>${view.dataset==="carriers"?`<p class="scope-note">${esc(view.scope)}</p>`:""}<div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p><div class="toolbar-actions"><button class="quiet" id="reset-filters">重置筛选</button>${view.actions}</div></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(view,col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div>`;
     const summary=document.createElement("div");summary.id="filter-summary";summary.className="filter-summary";summary.hidden=true;
     summary.innerHTML='<div id="active-filters" role="group" aria-label="已选筛选条件"></div><button id="clear-filters" class="quiet" type="button">清除筛选</button>';
@@ -243,6 +249,80 @@
     if(activeFacet&&refreshFacet)renderFacetOptions();
   }
 
+  function researchPath(id) {
+    const edges=new Set(),nodes=new Set(id?[id]:[]);
+    if(!id||!researchNodes.has(id))return {edges,nodes};
+    const middle=new Set(),kind=researchNodes.get(id).column;
+    D.research.edges.forEach((edge,index)=>{
+      if(edge.from===id||edge.to===id){edges.add(index);middle.add(kind==="direction"?edge.to:edge.from);}
+    });
+    if(kind!=="bottleneck")D.research.edges.forEach((edge,index)=>{
+      if(kind==="direction"?middle.has(edge.from):middle.has(edge.to))edges.add(index);
+    });
+    edges.forEach(index=>{nodes.add(D.research.edges[index].from);nodes.add(D.research.edges[index].to);});
+    return {edges,nodes};
+  }
+  function highlightResearch(id=states.get("research").selected) {
+    const graph=$("#research-graph");
+    if(!graph)return;
+    const path=researchPath(id);
+    graph.querySelectorAll("[data-graph-node]").forEach(button=>{
+      button.classList.toggle("is-related",path.nodes.has(button.dataset.graphNode));
+      button.classList.toggle("is-dimmed",Boolean(id)&&!path.nodes.has(button.dataset.graphNode));
+      button.setAttribute("aria-pressed",String(button.dataset.graphNode===id));
+    });
+    graph.querySelectorAll("[data-graph-edge]").forEach(line=>{
+      const related=path.edges.has(Number(line.dataset.graphEdge));
+      line.classList.toggle("is-related",related);
+      line.classList.toggle("is-dimmed",Boolean(id)&&!related);
+    });
+  }
+  function drawResearchEdges() {
+    const graph=$("#research-graph");
+    if(!graph||matchMedia("(max-width: 700px)").matches)return;
+    const svg=graph.querySelector("svg"),bounds=graph.getBoundingClientRect();
+    svg.setAttribute("viewBox",`0 0 ${bounds.width} ${bounds.height}`);
+    graph.querySelectorAll("[data-graph-edge]").forEach(line=>{
+      const edge=D.research.edges[Number(line.dataset.graphEdge)];
+      const a=graph.querySelector(`[data-graph-node="${edge.from}"]`).getBoundingClientRect();
+      const b=graph.querySelector(`[data-graph-node="${edge.to}"]`).getBoundingClientRect();
+      const x1=a.right-bounds.left,y1=a.top+a.height/2-bounds.top,x2=b.left-bounds.left,y2=b.top+b.height/2-bounds.top;
+      const bend=(x2-x1)*.5;
+      line.setAttribute("d",`M ${x1} ${y1} C ${x1+bend} ${y1}, ${x2-bend} ${y2}, ${x2} ${y2}`);
+    });
+  }
+  const researchObserver=new ResizeObserver(drawResearchEdges);
+  window.addEventListener("resize",drawResearchEdges);
+  function updateResearchGraph() {
+    const view=currentView,items=filtered(view),visible=new Set(items.map(item=>item.id)),graph=$("#research-graph");
+    const maximum=Math.max(3,...D.research.columns.map(column=>items.filter(item=>item.column===column.id).length));
+    graph.style.setProperty("--frontier-height",`${maximum*78-14}px`);
+    const lines=D.research.edges.map((edge,index)=>visible.has(edge.from)&&visible.has(edge.to)?`<path data-graph-edge="${index}"/>`:"").join("");
+    graph.innerHTML=`<svg class="frontier-lines" aria-hidden="true">${lines}</svg>`+D.research.columns.map(column=>{
+      const entries=items.filter(item=>item.column===column.id);
+      return `<section class="frontier-column" aria-labelledby="frontier-heading-${column.id}"><h2 class="frontier-mobile-heading">${esc(column.label)}</h2><div class="frontier-nodes">${entries.length?entries.map(item=>`<button type="button" class="frontier-node" data-graph-node="${item.id}" data-related-view="research" data-related-id="${item.id}" aria-haspopup="dialog" aria-expanded="false" aria-pressed="false">${esc(item.title)}</button>`).join(""):'<p class="frontier-empty">无匹配条目</p>'}</div></section>`;
+    }).join("");
+    $("#result-count").textContent=`${items.length} / ${view.items.length} 项`;
+    $("#clear-search").hidden=!states.get(view.id).query;
+    highlightResearch();
+    requestAnimationFrame(drawResearchEdges);
+  }
+  function renderResearch(view,heading) {
+    const state=states.get(view.id);
+    main.innerHTML=heading+`<div class="toolbar"><label class="search-box"><span class="sr-only">检索前沿问题</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p><div class="toolbar-actions">${view.actions}</div></div><div id="research-scroll" class="frontier-scroll" role="region" aria-label="前沿问题关联图" tabindex="0"><div class="frontier-headings">${D.research.columns.map(column=>`<h2 id="frontier-heading-${column.id}">${esc(column.label)}</h2>`).join("")}</div><div id="research-graph" class="frontier-graph"></div></div>`;
+    $("#search").addEventListener("input",event=>{state.query=event.target.value;state.scroll=0;$("#research-scroll").scrollTop=0;updateResearchGraph();});
+    $("#clear-search").addEventListener("click",()=>{state.query="";state.scroll=0;$("#search").value="";updateResearchGraph();$("#research-scroll").scrollTop=0;$("#search").focus();});
+    $("#research-scroll").addEventListener("scroll",event=>{state.scroll=event.target.scrollTop;},{passive:true});
+    const graph=$("#research-graph");
+    graph.addEventListener("pointerover",event=>{const button=event.target.closest("[data-graph-node]");if(button)highlightResearch(button.dataset.graphNode);});
+    graph.addEventListener("pointerleave",()=>highlightResearch());
+    graph.addEventListener("focusin",event=>{const button=event.target.closest("[data-graph-node]");if(button)highlightResearch(button.dataset.graphNode);});
+    graph.addEventListener("focusout",()=>highlightResearch());
+    updateResearchGraph();
+    researchObserver.observe(graph);
+    $("#research-scroll").scrollTop=state.scroll;
+  }
+
   const section=(title,text)=>text?`<section class="detail-section"><h3>${esc(title)}</h3><p>${esc(text)}</p></section>`:"";
   function cardContent(ref) {
     if(ref.type==="document") {
@@ -263,8 +343,11 @@
       body=(doc?`<p class="english-title">${esc(item.title)}</p>`:"")+`<p class="publication">${esc(raw.id)}　${esc(raw.venue)}，${esc(raw.year)}　${esc(raw.type)}</p><p class="scope-note">阅读范围：${esc(raw.reading)}</p>`+(doc?`<article class="prose">${withoutTitle(doc.html)}</article>`:section("研究主题",raw.topic));
       links=original(raw.url,"论文原文");
     } else if(view.kind==="research") {
-      body=item.html;
-      if(item.sources.length)body+=`<section class="detail-section"><h3>原始来源</h3><ul class="related-list">${item.sources.map(id=>{const s=sources.get(id);return `<li><button data-source="${id}">${esc(s.title)}</button><span>${esc(s.topic||s.evidence_type)} · ${original(s.url,"原文")}</span></li>`;}).join("")}</ul></section>`;
+      body=(item.status?`<p class="scope-note">${esc(item.status)}的研究问题</p>`:"")+item.html;
+      const relations=D.research.edges.filter(edge=>edge.from===item.id||edge.to===item.id);
+      body+=`<section class="detail-section"><h3>关联方向与问题</h3><ul class="related-list">${relations.map(edge=>{const related=researchNodes.get(edge.from===item.id?edge.to:edge.from);return `<li><button data-related-view="research" data-related-id="${related.id}">${esc(related.title)}</button><span>${esc(related.type)} · ${esc(edge.reason)}</span></li>`;}).join("")}</ul></section>`;
+      const citations=[...new Set([...item.sources,...relations.flatMap(edge=>edge.sources)])];
+      body+=`<section class="detail-section"><h3>原始来源</h3><ul class="related-list">${citations.map(id=>{const s=sources.get(id);return `<li><button data-source="${id}">${esc(s.title)}</button><span>${esc(s.venue||s.evidence_type)} · ${esc(s.year||s.date)} · ${original(s.url,"原文")}</span><span>阅读范围：${esc(s.reading)}</span></li>`;}).join("")}</ul></section>`;
       links='<button class="quiet" data-document="research">结论</button>';
     } else if(view.kind==="sources") {
       body=`<p class="publication">${esc(raw.date)}　${esc(raw.evidence_type)}</p><article class="prose">${raw.html}</article>`;links=original(raw.url,"官方原文");
@@ -282,6 +365,7 @@
     return {title,group:item.group,body,links};
   }
   function paintCard(ref, scroll=0) {
+    if(ref.type==="item"&&ref.view==="research"){states.get("research").selected=ref.id;highlightResearch();}
     const card=cardContent(ref);$("#detail-group").textContent=card.group;
     $("#detail-body").innerHTML=`<h2 id="detail-title" tabindex="-1">${esc(card.title)}</h2>${card.body}`;$("#detail-links").innerHTML=card.links;
     $("#copy-status").textContent="";$("#copy-link").textContent="复制条目链接";$("#back-detail").hidden=cardStack.length===0;
@@ -299,6 +383,7 @@
     else {anchor=trigger||document.activeElement;anchor?.setAttribute("aria-expanded","true");cardStack=[];}
     currentCard=ref;paintCard(ref);
     if(!detail.open){detail.showModal();document.body.classList.add("dialog-open");}
+    $("#detail-body").scrollTop=0;
     $("#detail-title").focus({preventScroll:true});
   }
   function openDocument(id,trigger) {

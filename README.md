@@ -39,11 +39,11 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory public
 
 专题引用的解读文章在该标签页的 `relatedDocuments` 中登记文档名，复制链接或直接打开文章时保持所属主题。站点仅发布在线阅读内容，内部工作记录和归档文件不参与发布。
 
-前沿研究列表从研究综述的“九条主线”和“八个研究问题”表格生成。企业技术突破和应用资料分别保存在独立数据集中，卡片依据各自报告中的原始来源链接匹配章节；两者分别维护。
+“前沿问题”采用前沿方向、关键瓶颈、研究问题三列关联图，由`content/research.json`生成。每个节点包含详情、来源和阅读范围，每条关联记录理由与依据；原文与精读在悬浮窗中查看。综合阅读正文由同一图谱数据生成。企业技术突破和应用资料分别保存在独立数据集中，卡片依据各自报告中的原始来源链接匹配章节；两者分别维护。
 
 ## 更新研究资料
 
-`content/awards.csv` 保存当前国奖数据；`papers.json` 保存前沿论文，`breakthroughs.json` 与 `applications.json` 分别保存企业研究和应用来源；`documents/` 保存阅读正文。精读编号由论文条目的 `note` 字段关联。
+`content/awards.csv` 保存当前国奖数据；`research.json`保存前沿问题图谱，`papers.json` 保存前沿论文，`breakthroughs.json` 与 `applications.json` 分别保存企业研究和应用来源；`documents/` 保存阅读正文。精读编号由论文条目的 `note` 字段关联。
 
 在完整研究工作区内，可同步研讨目录的现有成果并构建：
 
@@ -51,7 +51,7 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory public
 python3 scripts/build.py --sync
 ```
 
-源资料不在站点上一级目录时，通过 `--source /absolute/path/to/research` 指定。同步范围限定为国奖清单、学术题录、精读、企业研究、独立应用专题及“部委战略方向”公开解读；新增的其他专题文件保持原样。同步后应核对内容和来源，再提交发布。
+源资料不在站点上一级目录时，通过 `--source /absolute/path/to/research` 指定。同步范围限定为国奖清单、前沿问题图谱、学术题录、精读、企业研究、独立应用专题及“部委战略方向”公开解读；新增的其他专题文件保持原样。同步后应核对内容和来源，再提交发布。
 
 ## GitHub Pages
 

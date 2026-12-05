@@ -44,25 +44,61 @@ def sections(html, level):
     ]
 
 
-def table_rows(text, heading):
-    section = next(s for s in re.split(r"(?=^## )", text, flags=re.M) if s.startswith(heading))
-    rows = [line.strip().strip("|").split("|") for line in section.splitlines() if line.startswith("|")]
-    return [[cell.strip() for cell in row] for row in rows[2:]]
+def research_graph(graph, sources):
+    labels = {column["id"]: column["label"] for column in graph["columns"]}
+    if list(labels) != ["direction", "bottleneck", "question"]:
+        raise ValueError("Research graph needs three ordered peer columns")
+    nodes = {node["id"]: node for node in graph["nodes"]}
+    if len(nodes) != len(graph["nodes"]):
+        raise ValueError("Duplicate research node")
+    used_sources = set()
+    for node in nodes.values():
+        if node["column"] not in labels or not node["title"] or not node["sections"] or not node["sources"]:
+            raise ValueError(f"Incomplete research node: {node['id']}")
+        if not set(node["sources"]).issubset(sources):
+            raise ValueError(f"Unknown frontier source: {node['id']}")
+        if node["column"] == "question" and node["status"] != "待验证":
+            raise ValueError(f"Research question needs its evidence status: {node['id']}")
+        used_sources.update(node["sources"])
+        node["type"] = labels[node["column"]]
+        node["html"] = "".join(
+            f"<section class='detail-section'><h3>{escape(section['title'])}</h3><p>{escape(section['text'])}</p></section>"
+            for section in node["sections"]
+        )
+    pairs = set()
+    connected = set()
+    for edge in graph["edges"]:
+        start, end = edge["from"], edge["to"]
+        if start not in nodes or end not in nodes:
+            raise ValueError("Research relation has a missing endpoint")
+        if (nodes[start]["column"], nodes[end]["column"]) not in {("direction", "bottleneck"), ("bottleneck", "question")}:
+            raise ValueError(f"Invalid research relation: {start} / {end}")
+        if (start, end) in pairs or not edge["reason"] or not edge["sources"] or not set(edge["sources"]).issubset(sources):
+            raise ValueError(f"Incomplete or duplicate research relation: {start} / {end}")
+        pairs.add((start, end))
+        connected.update([start, end])
+    if connected != set(nodes) or used_sources != set(sources):
+        raise ValueError("Research graph must cover the frontier corpus and connect every node")
+    return graph
 
 
-def research_items(text):
-    directions = table_rows(text, "## 一、")
-    questions = table_rows(text, "## 七、")
-    items = []
-    for i, (title, change, question, evidence) in enumerate(directions):
-        items.append({"id": f"direction-{i + 1}", "title": title, "type": "研究主线", "summary": change, "question": question,
-                      "sources": re.findall(r"\b[PRI]\d{2}\b", evidence), "evidence": evidence,
-                      "html": f"<section><h3>研究变化</h3><p>{escape(change)}</p></section><section><h3>关键研究问题</h3><p>{escape(question)}</p></section>"})
-    for i, (title, contribution, validation) in enumerate(questions):
-        items.append({"id": f"question-{i + 1}", "title": title, "type": "研究问题", "summary": contribution, "question": validation,
-                      "sources": [], "evidence": "待验证的研究假设",
-                      "html": f"<p class='scope-note'>此项为跨领域比较提出的研究假设。</p><section><h3>可能形成的贡献</h3><p>{escape(contribution)}</p></section><section><h3>首要验证</h3><p>{escape(validation)}</p></section>"})
-    return items
+def research_document(graph, sources):
+    html = ["<h1>前沿问题</h1>"]
+    for column in graph["columns"]:
+        html.append(f"<h2>{escape(column['label'])}</h2>")
+        for node in graph["nodes"]:
+            if node["column"] != column["id"]:
+                continue
+            html.append(f"<h3>{escape(node['title'])}</h3>")
+            if node["status"]:
+                html.append(f"<p>{escape(node['status'])}的研究问题。</p>")
+            html.append(node["html"])
+            html.append("<ul>" + "".join(
+                f"<li><a target='_blank' rel='noopener noreferrer' href='{escape(sources[sid]['url'], quote=True)}'>{escape(sources[sid]['title'])}</a>；{escape(sources[sid]['reading'])}</li>"
+                for sid in node["sources"]
+            ) + "</ul>")
+    body = "\n".join(html)
+    return {"title": "前沿问题", "html": body, "sections": sections(body, 2)}
 
 
 def source_items(items, html):
@@ -89,6 +125,7 @@ def sync(source):
     applications = source / "产业与工程应用"
     awards = source / "国奖调研"
     papers = read_json(frontier / "数据/文献登记.json")
+    write_json(CONTENT / "research.json", read_json(frontier / "数据/前沿问题图谱.json"))
     application_papers = read_json(applications / "数据/文献登记.json")
     source_sets = {
         "breakthroughs": read_json(frontier / "数据/企业技术突破登记.json"),
@@ -98,7 +135,6 @@ def sync(source):
         ],
     }
     docs = {
-        "research": frontier / "跨领域前沿研究综述.md",
         "breakthroughs": frontier / "企业技术突破/企业技术突破比较.md",
         "applications": applications / "应用与运营资料.md",
         "layout": source / "部委战略方向/README.md",
@@ -144,6 +180,8 @@ def sync(source):
     targets[(frontier / "README.md").resolve()] = "#research"
     targets[(applications / "README.md").resolve()] = "#applications"
     targets[(frontier / "文献与来源总表.md").resolve()] = "#papers"
+    targets[(frontier / "前沿问题.md").resolve()] = "#doc/research"
+    targets[(frontier / "跨领域前沿研究综述.md").resolve()] = "#doc/research"
     for key, path in docs.items():
         def rewrite(match):
             label, url = match.group(1), match.group(2)
@@ -210,12 +248,10 @@ def build():
         html = markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists"])
         html = re.sub(r'<a href="(https?://[^"]+)"', r'<a target="_blank" rel="noopener noreferrer" href="\1"', html)
         documents[path.stem] = {"title": title[1], "html": html, "sections": sections(html, 2)}
-    research = research_items((CONTENT / "documents/research.md").read_text(encoding="utf-8"))
     source_sets = {name: source_items(items, documents[name]["html"]) for name, items in source_sets.items()}
-    known_sources = {item["id"] for item in papers + source_sets["breakthroughs"]}
-    for item in research:
-        if not set(item["sources"]).issubset(known_sources):
-            raise ValueError(f"Unknown research source in {item['id']}")
+    frontier_sources = {item["id"]: item for item in papers + source_sets["breakthroughs"]}
+    research = research_graph(read_json(CONTENT / "research.json"), frontier_sources)
+    documents["research"] = research_document(research, frontier_sources)
     tabs = [view for tab in config["tabs"] for view in [tab, *tab.get("children", [])]]
     ids = [tab["id"] for tab in tabs]
     if len(set(ids)) != len(ids):
