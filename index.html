@@ -16,7 +16,7 @@
   <a class="skip-link" href="#main">跳到正文</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="#overview" aria-label="科研与产品方向研讨首页">
+      <a class="brand" href="#awards" aria-label="科研与产品方向研讨首页">
         <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
         <span id="site-title">科研与产品方向研讨</span>
       </a>
@@ -27,6 +27,10 @@
   <main id="main" tabindex="-1"><p class="loading">正在载入研讨资料…</p></main>
   <noscript><p>请开启 JavaScript，以使用资料检索和专题导航。</p></noscript>
   <footer class="site-footer"><span>科研与产品方向研讨</span><span>原始研究 · 企业披露 · 正式授奖目录</span></footer>
-  <dialog id="award-dialog" aria-labelledby="award-title"><div id="award-detail"></div></dialog>
+  <dialog id="detail" class="detail" aria-labelledby="detail-title">
+    <div class="detail-top"><div class="detail-context"><button id="back-detail" class="quiet" hidden>返回上一张</button><span id="detail-group"></span></div><button id="close-detail" class="quiet" aria-label="关闭详情">×</button></div>
+    <div id="detail-body" class="detail-body"></div>
+    <div class="detail-bottom"><div id="detail-links"></div><button id="copy-link" class="quiet">复制条目链接</button><span id="copy-status" role="status"></span></div>
+  </dialog>
 </body>
 </html>

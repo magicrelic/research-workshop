@@ -2,10 +2,12 @@
 """Sync selected research deliverables, then build a portable static site."""
 import argparse
 import csv
+import hashlib
 import json
 import re
 import shutil
 from collections import Counter
+from html import escape, unescape
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
@@ -22,6 +24,58 @@ def read_json(path):
 def write_json(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def plain(html):
+    return unescape(re.sub(r"<[^>]+>", "", html)).strip()
+
+
+def sections(html, level):
+    headings = list(re.finditer(rf"<h([1-{level}])>(.*?)</h\1>", html, re.S))
+    return [
+        {"title": plain(h[2]), "html": html[h.end():headings[i + 1].start() if i + 1 < len(headings) else len(html)].strip()}
+        for i, h in enumerate(headings) if int(h[1]) == level
+    ]
+
+
+def table_rows(text, heading):
+    section = next(s for s in re.split(r"(?=^## )", text, flags=re.M) if s.startswith(heading))
+    rows = [line.strip().strip("|").split("|") for line in section.splitlines() if line.startswith("|")]
+    return [[cell.strip() for cell in row] for row in rows[2:]]
+
+
+def research_items(text):
+    directions = table_rows(text, "## 一、")
+    questions = table_rows(text, "## 七、")
+    items = []
+    for i, (title, change, question, evidence) in enumerate(directions):
+        items.append({"id": f"direction-{i + 1}", "title": title, "type": "研究主线", "summary": change, "question": question,
+                      "sources": re.findall(r"\b[PRI]\d{2}\b", evidence), "evidence": evidence,
+                      "html": f"<section><h3>研究变化</h3><p>{escape(change)}</p></section><section><h3>关键研究问题</h3><p>{escape(question)}</p></section>"})
+    for i, (title, contribution, validation) in enumerate(questions):
+        items.append({"id": f"question-{i + 1}", "title": title, "type": "研究问题", "summary": contribution, "question": validation,
+                      "sources": [], "evidence": "待验证的研究假设",
+                      "html": f"<p class='scope-note'>此项为跨领域比较提出的研究假设。</p><section><h3>可能形成的贡献</h3><p>{escape(contribution)}</p></section><section><h3>首要验证</h3><p>{escape(validation)}</p></section>"})
+    return items
+
+
+def industry_items(items, html):
+    parts = sections(html, 3)
+    groups = sections(html, 2)
+    result = []
+    for item in items:
+        matched = [s for s in parts if item["url"] in unescape(s["html"])]
+        if len(matched) != 1:
+            raise ValueError(f"Industry source needs one matching report section: {item['id']}")
+        part = matched[0]
+        content = part["html"]
+        related = [r for r in items if r["url"] in unescape(content)]
+        if len(related) > 1:
+            content = "\n".join(p for p in re.findall(r"<p>.*?</p>", content, re.S) if item["url"] in unescape(p))
+        group = next(g["title"] for g in groups if item["url"] in unescape(g["html"]))
+        summary = plain(re.search(r"<p>(.*?)</p>", content, re.S)[1])
+        result.append(item | {"category": group, "summary": summary, "html": content})
+    return result
 
 
 def sync(source):
@@ -95,14 +149,20 @@ def build():
             raise ValueError(f"Document needs a title: {path}")
         html = markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists"])
         html = re.sub(r'<a href="(https?://[^"]+)"', r'<a target="_blank" rel="noopener noreferrer" href="\1"', html)
-        documents[path.stem] = {"title": title[1], "html": html}
+        documents[path.stem] = {"title": title[1], "html": html, "sections": sections(html, 2)}
+    research = research_items((CONTENT / "documents/research.md").read_text(encoding="utf-8"))
+    industry = industry_items(industry, documents["industry"]["html"])
+    known_sources = {item["id"] for item in papers + industry}
+    for item in research:
+        if not set(item["sources"]).issubset(known_sources):
+            raise ValueError(f"Unknown research source in {item['id']}")
     ids = [tab["id"] for tab in config["tabs"]]
     if len(set(ids)) != len(ids):
         raise ValueError("Duplicate tab id")
     for tab in config["tabs"]:
         if not re.fullmatch(r"[a-z][a-z0-9-]*", tab["id"]):
             raise ValueError(f"Invalid tab id: {tab['id']}")
-        if tab["kind"] not in {"overview", "awards", "article", "papers", "industry"}:
+        if tab["kind"] not in {"awards", "research", "article", "papers", "industry"}:
             raise ValueError(f"Unknown tab kind: {tab['kind']}")
         if tab["kind"] == "article" and tab["document"] not in documents:
             raise ValueError(f"Missing document for tab {tab['id']}")
@@ -119,14 +179,18 @@ def build():
     if out.exists():
         shutil.rmtree(out)
     (out / "assets").mkdir(parents=True)
-    shutil.copyfile(ROOT / "index.html", out / "index.html")
     for name in ["style.css", "app.js"]:
         shutil.copyfile(ROOT / "assets" / name, out / "assets" / name)
     shutil.copytree(CONTENT / "downloads", out / "downloads")
     shutil.copyfile(CONTENT / "awards.csv", out / "downloads/awards.csv")
-    payload = {"config": config, "awards": awards, "papers": papers, "industry": industry, "documents": documents}
+    payload = {"config": config, "awards": awards, "research": research, "papers": papers, "industry": industry, "documents": documents}
     data = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     (out / "assets/data.js").write_text("window.RESEARCH_DATA=" + data + ";\n", encoding="utf-8")
+    index = (ROOT / "index.html").read_text(encoding="utf-8")
+    version = hashlib.sha256((data + index + (ROOT / "assets/app.js").read_text(encoding="utf-8") + (ROOT / "assets/style.css").read_text(encoding="utf-8")).encode()).hexdigest()[:12]
+    for asset in ["app.js", "data.js", "style.css"]:
+        index = index.replace(f"assets/{asset}", f"assets/{asset}?v={version}")
+    (out / "index.html").write_text(index, encoding="utf-8")
     (out / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
     print(json.dumps({"awards": len(awards), "papers": len(papers), "notes": sum(bool(p["note"]) for p in papers), "industry": len(industry), "themes": dict(Counter(r["主题组（分析）"] for r in awards)), "output": str(out)}, ensure_ascii=False))
 
