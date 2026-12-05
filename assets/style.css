@@ -132,6 +132,8 @@ main:focus { outline:none; }
 .facet-award-children { padding-left:29px; }
 .facet-award-children .facet-option { font-size:.8125rem; }
 .award-parent-name { display:block; color:var(--ink); font-size:.875rem; }
+.award-code { display:block; margin-top:6px; color:var(--ink); font-size:inherit; line-height:inherit; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.award-level { font-weight:650; color:var(--ink); white-space:nowrap; }
 .facet-empty { padding:18px 4px; color:var(--muted); font-size:.875rem; }
 .item-title { border:0; padding:0; background:transparent; font-size:1rem; font-weight:600; line-height:1.75; text-align:left; color:var(--ink); overflow-wrap:anywhere; }
 .item-title:hover { color:var(--blue); text-decoration:underline; text-underline-offset:4px; }
