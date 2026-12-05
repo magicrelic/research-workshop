@@ -206,7 +206,11 @@ def sync(source):
     strategy = source / "部委战略方向"
     strategy_data = read_json(strategy / "数据/在线条目.json")
     projects = read_json(strategy / "数据/国家科研项目清单.json")
-    strategy_data["programmes"] = read_json(strategy / "数据/重点专项指南与通知.json") + [item for item in projects if item.get("category") == "项目"]
+    strategy_data["programmes"] = read_json(strategy / "数据/重点专项指南与通知.json") + [
+        item for item in projects if item.get("category") == "项目"
+        and item.get("programme") == "国家重点研发计划"
+        and re.fullmatch(r"20\d{2}YF[A-Z]\d{5,6}00", item.get("code", ""))
+        and not item.get("parent_code") and not item.get("task_structure")]
     strategy_data["engineering"] = read_json(strategy / "数据/工程示范官方条目.json")
     write_json(CONTENT / "strategy.json", strategy_data)
     targets = {}
@@ -304,18 +308,26 @@ def build():
             raise ValueError(f"Missing programme record kind: {item['id']}")
         if item.get("members") or item.get("category") != "项目":
             raise ValueError(f"Invalid official project record: {item['id']}")
+        if (item.get("programme") != "国家重点研发计划"
+                or not re.fullmatch(r"20\d{2}YF[A-Z]\d{5,6}00", item.get("code", ""))
+                or item.get("parent_code") or item.get("task_structure")):
+            raise ValueError(f"Not a National Key R&D project: {item['id']}")
         if not all(item.get(key) for key in ["department", "year", "programme", "status", "organizations"]):
             raise ValueError(f"Missing official project fields: {item['id']}")
         organizations = item["organizations"]
         if [org["order"] for org in organizations] != list(range(1, len(organizations) + 1)) or len({org["name"] for org in organizations}) != len(organizations):
             raise ValueError(f"Invalid project organization order: {item['id']}")
-        official_hosts = {"www.cae.cn", "www.nbsdc.cn", "www.nstrs.cn"}
+        official_hosts = {"www.cae.cn", "www.nbsdc.cn", "www.nstrs.cn", "www.nmdc.ac.cn"}
         if not any((urlsplit(e["url"]).hostname or "").endswith(".gov.cn") or urlsplit(e["url"]).hostname in official_hosts for e in item["evidence"]):
             raise ValueError(f"Project lacks government or national archive evidence: {item['id']}")
         for evidence in item["evidence"]:
             host = urlsplit(evidence["url"]).hostname or ""
-            if not host.endswith(".gov.cn") and host not in {"www.cae.cn", "www.nsfc.gov.cn", "www.nbsdc.cn", "www.nstrs.cn", "static.cninfo.com.cn"}:
+            if not host.endswith(".gov.cn") and host not in {"www.cae.cn", "www.nsfc.gov.cn", "www.nbsdc.cn", "www.nstrs.cn", "www.nmdc.ac.cn", "static.cninfo.com.cn"}:
                 raise ValueError(f"Non-government project source: {item['id']} {host}")
+            if host == "www.nmdc.ac.cn" and (evidence["source_type"] != "国家项目登记"
+                    or evidence["content_type"] != "项目登记"
+                    or not urlsplit(evidence["url"]).path.startswith("/dcs/front/project/view")):
+                raise ValueError(f"Invalid metrology project register source: {item['id']}")
     for item in catalogs["engineering"]:
         if not all(item.get(key) for key in ["department", "year", "programme", "category", "title", "status"]):
             raise ValueError(f"Incomplete engineering record: {item['id']}")
