@@ -2,13 +2,14 @@
 (() => {
   const D = window.RESEARCH_DATA;
   const $ = selector => document.querySelector(selector);
+  const collator = new Intl.Collator("zh-CN");
   const main = $("main"), detail = $("#detail");
   const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const plain = html => {const node=document.createElement("div");node.innerHTML=html;return node.textContent;};
   const original = (url, label="原文") => /^https?:\/\//.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : "";
   const withoutTitle = html => html.replace(/^<h1>.*?<\/h1>\s*/s, "");
   const sources = new Map(), researchNodes = new Map();
-  const chunks = new Map(), viewLoads = new Map(), searchIndexes = new Map(), hydrated = new WeakSet();
+  const chunks = new Map(), viewLoads = new Map(), searchIndexes = new Map(), facetLoads = new Map(), loadedFacets = new Set(), hydrated = new WeakSet();
   const unpack = data => data.rows.map(row=>Object.fromEntries(data.fields.flatMap((key,i)=>row[i]===null?[]:[[key,row[i]]])));
   function loadChunk(name) {
     if(chunks.has(name))return chunks.get(name);
@@ -22,7 +23,7 @@
         if(payload===undefined){chunks.delete(name);reject(Error("Missing resource: "+name));}else resolve(payload);
       };
       const timeout=setTimeout(()=>finish(Error("Resource timed out: "+name)),30000);
-      script.src=`assets/data/v1/${name}.js?v=${D.resources[name]}`;
+      script.src=`${D.dataPath}/${name}.js?v=${D.resources[name]}`;
       script.onload=()=>finish();script.onerror=()=>finish(Error("Unable to load: "+name));
       document.head.append(script);
     });
@@ -85,7 +86,7 @@
   const catalogRecords = items => items.flatMap(item=>[item,...catalogRecords(item.members||[])]);
   const roster = text => text.split(/\r?\n/).map(line=>line.replace(/^\s*\d+\s*[.、．]\s*/,"").trim()).filter(Boolean);
   const peopleNames = text => [...new Set(roster(text).map(name=>name.replace(/[（(][^）)]*[）)]/g,"").trim()).filter(Boolean))];
-  const entityCell = (names,limit,label) => names.length?`${esc(names.slice(0,limit).join("、"))}${names.length>limit?"…":""}（${names.length}${label}）`:'<span class="muted">—</span>';
+  const entityCell = (names,limit,label,total=names.length) => total?`${esc(names.slice(0,limit).join("、"))}${total>limit?"…":""}（${total}${label}）`:'<span class="muted">—</span>';
   const awardFieldLabel = field => `${field.name}（${field.codes.join("／")}）`;
   const facetPanel = $("#facet-panel");
   const views = new Map(), states = new Map();
@@ -112,8 +113,8 @@
   function initializeView(tab,records,mode) {
     let items, columns, placeholder, entries;
     if (tab.kind === "awards") {
-      items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],code:raw["原始获奖编号"],level:raw["等级"],year:raw["奖励年度"],group:raw["领域分类"],domain:raw["领域分类"].split("／")[1],domainCodes:raw["最新编号检索归类（分析）"],people:peopleNames(raw["完整主要完成人（顺序）"]),units:[...new Set(roster(raw["完整单位名单"]))],kind:raw["奖种"],raw,search:Object.values(raw).join(" ")}));
-      columns=[column("year","年度",7,true),column("title","项目名称",33,false,item=>`${titleCell(item)}<span class="award-code">${esc(item.code)}</span>`),column("level","等级",8,true,item=>`<span class="award-level">${esc(item.level)}</span>`),column("group","领域分类",18,true,item=>`<span class="award-parent-name">${esc(item.kind)}</span>${esc(item.domain)}`),column("people","完成人",17,true,item=>entityCell(item.people,3,"人")),column("units","单位",17,true,item=>entityCell(item.units,2,"家"))];
+      items=D.awards.map(raw => ({id:raw["序号"],title:raw["正式项目名称"],code:raw["原始获奖编号"],level:raw["等级"],year:raw["奖励年度"],group:raw["领域分类"],domain:raw["领域分类"].split("／")[1],domainCodes:raw["最新编号检索归类（分析）"],people:peopleNames(raw["完整主要完成人（顺序）"]),units:[...new Set(roster(raw["完整单位名单"]))],kind:raw["奖种"],peopleCount:raw._peopleCount,unitsCount:raw._unitsCount,raw,search:Object.values(raw).join(" ")}));
+      columns=[column("year","年度",7,true),column("title","项目名称",33,false,item=>`${titleCell(item)}<span class="award-code">${esc(item.code)}</span>`),column("level","等级",8,true,item=>`<span class="award-level">${esc(item.level)}</span>`),column("group","领域分类",18,true,item=>`<span class="award-parent-name">${esc(item.kind)}</span>${esc(item.domain)}`),column("people","完成人",17,true,item=>entityCell(item.people,3,"人",item.peopleCount)),column("units","单位",17,true,item=>entityCell(item.units,2,"家",item.unitsCount))];
       placeholder="搜索项目、人员、单位或技术关键词";
     } else if (tab.kind === "research") {
       items=D.research.nodes.map(raw=>({...raw,group:raw.type,search:JSON.stringify(raw)+" "+raw.sources.map(id=>JSON.stringify(sources.get(id))).join(" ")}));
@@ -172,9 +173,10 @@
     states.set("programmes",selected.state);
   }
 
+  const dataSpec = view => view.dataset==="programmes"?D.views[view.id].modes[view.mode]:D.views[view.id];
   function prepareSearch(view) {
-    if(view.dataset!=="programmes"||!states.get(view.id).query.trim())return "ready";
-    const mode=view.mode,name=D.views[view.id].modes[mode].search;
+    const name=dataSpec(view).search,mode=view.mode;
+    if(!name||!states.get(view.id).query.trim())return "ready";
     if(!searchIndexes.has(name)){
       const index={status:"loading"};searchIndexes.set(name,index);
       const items=view.items;
@@ -242,11 +244,36 @@
     if(from===min&&to===max)delete state.ranges[col.key];else state.ranges[col.key]=[from,to];
     syncYearControls();updateRows(false);
   }
-  function renderFacetOptions() {
-    const col=currentView.columns.find(col=>col.key===activeFacet.key);
+  function facetControls(col) {
     $("#facet-search").hidden=Boolean(col.type);$("#facet-options").hidden=Boolean(col.type);
     $("#facet-sort").hidden=!col.type;$("#year-filter").hidden=col.type!=="year";
     syncFacetActions();
+  }
+  async function refreshFacetOptions() {
+    const ref=activeFacet;if(!ref)return;
+    const view=currentView,col=view.columns.find(col=>col.key===ref.key),resource=dataSpec(view).facets?.[ref.key];
+    facetControls(col);
+    if(resource&&!loadedFacets.has(resource)){
+      ref.options=null;$("#facet-options").setAttribute("aria-busy","true");$("#facet-options").innerHTML='<p class="facet-empty" role="status">正在加载…</p>';positionFacet();
+      if(!facetLoads.has(resource)){
+        const promise=loadChunk(resource).then(records=>{
+          for(const item of view.items)item[ref.key]=records[item.id];
+          loadedFacets.add(resource);
+        }).catch(error=>{facetLoads.delete(resource);throw error;});
+        facetLoads.set(resource,promise);
+      }
+      try{await facetLoads.get(resource);}catch(error){
+        if(activeFacet!==ref)return;
+        console.error(error);$("#facet-options").removeAttribute("aria-busy");$("#facet-options").innerHTML='<p class="facet-empty" role="status">加载失败</p><button class="quiet" id="retry-facet" type="button">重试</button>';
+        $("#retry-facet").addEventListener("click",refreshFacetOptions);positionFacet();return;
+      }
+      if(activeFacet!==ref)return;
+    }
+    renderFacetOptions();
+  }
+  function renderFacetOptions() {
+    const col=currentView.columns.find(col=>col.key===activeFacet.key);
+    activeFacet.options=null;$("#facet-options").removeAttribute("aria-busy");facetControls(col);
     if(col.type){if(col.type==="year")syncYearControls();positionFacet();return;}
     const {key}=activeFacet,state=states.get(currentView.id),selected=state.filters[key]||[],counts=new Map();
     for(const item of filtered(currentView,key))for(const value of new Set(valuesOf(item,key)))counts.set(value,(counts.get(value)||0)+1);
@@ -264,10 +291,20 @@
     } else if(currentView.dataset==="applications"&&key==="scope") {
       const order=["研发验证","推广应用","规模应用"];
       options.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
-    } else options.sort(key==="year"?(a,b)=>Number(b)-Number(a):(a,b)=>(counts.get(b)||0)-(counts.get(a)||0)||a.localeCompare(b,"zh-CN"));
-    $("#facet-options").innerHTML=options.length?options.map(value=>`<label class="facet-option"><input type="checkbox" value="${esc(value)}"${selected.includes(value)?" checked":""}><span class="facet-option-label">${esc(value)}</span><span class="facet-option-count" aria-label="${counts.get(value)||0} 条记录">${counts.get(value)||0}</span></label>`).join(""):'<p class="facet-empty">没有匹配的选项</p>';
+    } else options.sort(key==="year"?(a,b)=>Number(b)-Number(a):(a,b)=>(counts.get(b)||0)-(counts.get(a)||0)||collator.compare(a,b));
+    $("#facet-options").replaceChildren();$("#facet-options").scrollTop=0;
+    activeFacet.options={values:options,counts,offset:0};
+    if(options.length)appendFacetOptions();else $("#facet-options").innerHTML='<p class="facet-empty">没有匹配的选项</p>';
     positionFacet();
   }
+  function appendFacetOptions() {
+    const batch=activeFacet?.options;if(!batch||batch.offset>=batch.values.length)return;
+    const selected=new Set(states.get(currentView.id).filters[activeFacet.key]||[]),start=batch.offset;
+    const values=batch.values.slice(start,start+120);batch.offset+=values.length;
+    $("#facet-options").insertAdjacentHTML("beforeend",values.map((value,i)=>`<label class="facet-option"><input type="checkbox" value="${esc(value)}" data-option-index="${start+i}"${selected.has(value)?" checked":""}><span class="facet-option-label">${esc(value)}</span><span class="facet-option-count" aria-label="${batch.counts.get(value)||0} 条记录">${batch.counts.get(value)||0}</span></label>`).join(""));
+  }
+  $("#facet-options").addEventListener("scroll",event=>{const box=event.currentTarget;if(box.scrollTop+box.clientHeight>=box.scrollHeight-180)appendFacetOptions();},{passive:true});
+  $("#facet-options").addEventListener("focusin",event=>{if(Number(event.target.dataset.optionIndex)>=activeFacet?.options?.offset-8)appendFacetOptions();});
   function hierarchyKind(key) {
     return currentView.kind==="awards"&&key==="group"?"award":currentView.dataset==="applications"&&key==="region"?"region":"";
   }
@@ -335,9 +372,9 @@
     closeFacet();activeFacet={key:trigger.dataset.facet,trigger,expanded:new Set()};trigger.setAttribute("aria-expanded","true");
     const col=currentView.columns.find(col=>col.key===activeFacet.key);
     $("#facet-title").textContent=col.type==="date"?`${col.label}排序`:`筛选${col.label}`;$("#facet-search").value="";$("#facet-search").placeholder=`搜索${col.label}`;
-    facetPanel.hidden=false;renderFacetOptions();$(col.type==="year"?"#year-from":col.type==="date"?'#facet-sort [aria-pressed="true"]':"#facet-search").focus({preventScroll:true});
+    facetPanel.hidden=false;refreshFacetOptions();$(col.type==="year"?"#year-from":col.type==="date"?'#facet-sort [aria-pressed="true"]':"#facet-search").focus({preventScroll:true});
   }
-  $("#facet-search").addEventListener("input",renderFacetOptions);
+  $("#facet-search").addEventListener("input",refreshFacetOptions);
   $("#facet-options").addEventListener("click",event=>{
     const kind=hierarchyKind(activeFacet.key);if(!kind)return;
     const button=event.target.closest(`[data-${kind}-expand]`);if(!button)return;
@@ -454,7 +491,7 @@
     $("#result-count").textContent=searchStatus==="loading"?"正在搜索…":searchStatus==="error"?"搜索加载失败":`${items.length} / ${view.items.length} ${view.countUnit||"项"}`;
     if(searchStatus==="error"){
       const retry=document.createElement("button");retry.type="button";retry.className="quiet";retry.textContent="重试";
-      retry.addEventListener("click",()=>{searchIndexes.delete(D.views[view.id].modes[view.mode].search);updateRows();});$("#result-count").append(" ",retry);
+      retry.addEventListener("click",()=>{searchIndexes.delete(dataSpec(view).search);updateRows();});$("#result-count").append(" ",retry);
     }
     $("#clear-search").hidden=!state.query;
     main.querySelectorAll("[data-facet]").forEach(trigger=>{
@@ -465,7 +502,7 @@
     syncFacetActions();
     renderFilterChips();
     renderRows(view,items,scroll);
-    if(activeFacet&&refreshFacet)renderFacetOptions();
+    if(activeFacet&&refreshFacet)refreshFacetOptions();
   }
 
   let rowSequence=0;

@@ -1,6 +1,7 @@
 """Build independently cached lists and on-demand card bodies for the static site."""
 import hashlib
 import json
+import re
 from collections import defaultdict
 
 
@@ -15,9 +16,9 @@ def pack(records):
 
 def build_site_data(out, config, awards, award_fields, application_regions,
                     research, papers, source_sets, documents, catalogs, plain):
-    directory = out / "assets/data/v1"
+    directory = out / "assets/data/v2"
     directory.mkdir(parents=True)
-    manifest = {"config": config, "awardFields": award_fields,
+    manifest = {"dataPath": "assets/data/v2", "config": config, "awardFields": award_fields,
                 "applicationRegions": application_regions, "views": {}, "resources": {},
                 "documentsIndex": {}, "sourceOwners": {}, "routes": {},
                 "documents": {}, "sourceSets": {}, "catalogs": {}}
@@ -43,7 +44,7 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             return [text for item in value for text in texts(item)]
         return [str(value)] if value is not None else []
 
-    def split_records(view, records, fields, buckets=64, search=None):
+    def split_records(view, records, fields, buckets=64, search=None, facets=None):
         bodies = defaultdict(dict)
         id_key = "序号" if view["kind"] == "awards" else "id"
 
@@ -67,6 +68,17 @@ def build_site_data(out, config, awards, award_fields, application_regions,
                 search[identifier] = " ".join(dict.fromkeys([*extra, *texts(organization_metadata)]))
                 if "organizations" in item:
                     item["organizations"] = [{"name": organization["name"]} for organization in item["organizations"]]
+            if facets is not None:
+                # Lists need only the visible names and totals; full rosters load with their filters.
+                for key, field, limit in [("people", "完整主要完成人（顺序）", 3), ("units", "完整单位名单", 2)]:
+                    names = [re.sub(r"^\s*\d+\s*[.、．]\s*", "", line).strip() for line in re.split(r"\r?\n", raw[field])]
+                    if key == "people":
+                        names = [re.sub(r"[（(][^）)]*[）)]", "", name).strip() for name in names]
+                    names = list(dict.fromkeys(name for name in names if name))
+                    facets[key][identifier] = names
+                    item[field] = "\n".join(names[:limit])
+                    item["_" + key + "Count"] = len(names)
+                search[identifier] += " " + raw["完整主要完成人（顺序）"] + " " + raw["完整单位名单"]
             if raw.get("members"):
                 item["members"] = [listing(child) for child in raw["members"]]
                 child_text = " " + " ".join(texts(raw["members"]))
@@ -134,12 +146,15 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             manifest["views"][identifier] = {"count": len(records), "resource": modes["guides"]["resource"], "modes": modes,
                                              "index": write("index-" + identifier, {raw["id"]: raw["record_kind"] for raw in records})}
             continue
+        search, facet_resources = None, {}
         if kind == "awards":
-            records = awards
-            payload = split_records(view, records, ["序号", "正式项目名称", "原始获奖编号", "等级", "奖励年度", "领域分类", "最新编号检索归类（分析）", "完整主要完成人（顺序）", "完整单位名单", "奖种"])
+            records, search, facets = awards, {}, {"people": {}, "units": {}}
+            payload = split_records(view, records, ["序号", "正式项目名称", "原始获奖编号", "等级", "奖励年度", "领域分类", "最新编号检索归类（分析）", "完整主要完成人（顺序）", "完整单位名单", "奖种"], search=search, facets=facets)
+            facet_resources = {key: write("facet-" + identifier + "-" + key, data) for key, data in facets.items()}
         elif kind == "catalog":
             records = catalogs[view["dataset"]]
-            payload = split_records(view, records, catalog_fields[view["dataset"]])
+            search = {} if view["dataset"] in {"carriers", "engineering"} else None
+            payload = split_records(view, records, catalog_fields[view["dataset"]], search=search)
         elif kind == "sources":
             records = source_sets[view["dataset"]]
             payload = split_records(view, records, ["id", "title", "domains", "category", "summary", "stage", "locations", "region", "date", "evidence_type", "url"], buckets=8)
@@ -154,5 +169,10 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             document = documents[view["document"]]
             records = document["sections"] or [document]
             payload = document
-        manifest["views"][identifier] = {"count": len(records), "resource": write("list-" + identifier, payload)}
+        descriptor = {"count": len(records), "resource": write("list-" + identifier, payload)}
+        if search is not None:
+            descriptor["search"] = write("search-" + identifier, search)
+        if facet_resources:
+            descriptor["facets"] = facet_resources
+        manifest["views"][identifier] = descriptor
     return manifest
