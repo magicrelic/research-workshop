@@ -27,10 +27,14 @@
   </div>
   <noscript><p>请开启 JavaScript，以使用资料检索和专题导航。</p></noscript>
   <aside id="facet-panel" class="facet-panel" role="dialog" aria-labelledby="facet-title" hidden>
-    <div class="facet-heading"><h2 id="facet-title"></h2><button id="facet-close" class="quiet" aria-label="关闭筛选">×</button></div>
+    <div class="facet-heading"><h2 id="facet-title"></h2><div class="facet-actions"><button id="facet-clear" class="quiet" type="button" disabled>清空</button><button id="facet-close" class="quiet" aria-label="关闭筛选">×</button></div></div>
+    <div id="facet-sort" class="facet-sort" role="group" aria-label="时间排序" hidden><button type="button" data-sort-order="default" aria-pressed="true">默认顺序</button><button type="button" data-sort-order="ascending" aria-pressed="false">正序</button><button type="button" data-sort-order="descending" aria-pressed="false">倒序</button></div>
     <input id="facet-search" type="search" aria-label="搜索筛选选项" autocomplete="off">
     <div id="facet-options" class="facet-options"></div>
-    <div class="facet-footer"><button id="facet-clear" class="quiet">清除此列</button></div>
+    <div id="year-filter" hidden>
+      <div class="year-values"><label>起始年份<input id="year-from" type="number" inputmode="numeric" step="1"></label><span aria-hidden="true">—</span><label>结束年份<input id="year-to" type="number" inputmode="numeric" step="1"></label></div>
+      <div id="year-slider" class="year-slider"><div class="year-track"><span id="year-selection"></span></div><input id="year-lower" type="range" step="1" aria-label="起始年份滑块"><input id="year-upper" type="range" step="1" aria-label="结束年份滑块"></div>
+    </div>
   </aside>
   <dialog id="detail" class="detail" aria-labelledby="detail-title">
     <div class="detail-top"><div class="detail-context"><button id="back-detail" class="quiet" hidden>返回上一张</button><span id="detail-group"></span></div><button id="close-detail" class="quiet" aria-label="关闭详情">×</button></div>

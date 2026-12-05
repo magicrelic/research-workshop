@@ -10,9 +10,14 @@
   const sources = new Map([...D.papers, ...Object.values(D.sourceSets).flat()].map(item => [item.id, item]));
   const researchNodes = new Map(D.research.nodes.map(item=>[item.id,item]));
   const titleCell = (item, extra="") => `<button class="item-title ${extra}" data-open="${esc(item.id)}" aria-haspopup="dialog" aria-expanded="false">${esc(item.title)}</button>`;
-  const column = (key, label, width, filter=false, render=null, sortable=false) => ({key,label,width,filter,render,sortable});
+  const timeTypes = {year:"year",years:"year",date:"date"};
+  const column = (key, label, width, filter=false, render=null) => ({key,label,width,filter:filter&&!timeTypes[key],render,type:timeTypes[key]||""});
   const publisherCell = names => names.length>3?`${esc(names.slice(0,2).join("、"))}<span class="publisher-count">等${names.length}部门</span>`:esc(names.join("、"));
   const valuesOf = (item,key) => item[key]==null?[]:Array.isArray(item[key])?item[key]:[item[key]];
+  const yearSpans = (item,key) => valuesOf(item,key).flatMap(value=>{
+    const match=String(value).match(/^(\d{4})(?:[—–-](\d{4}))?$/);
+    return match?[[Number(match[1]),Number(match[2]||match[1])]]:[];
+  });
   const catalogRecords = items => items.flatMap(item=>[item,...catalogRecords(item.members||[])]);
   const taskCounts = items => {
     const counts={guide:0,project:0,task:0,subtask:0};
@@ -73,7 +78,7 @@
       entries=new Map(catalogRecords(D.catalogs[tab.dataset]).map(raw=>[raw.id,{...raw,group:raw.department,raw,search:JSON.stringify(raw)}]));
       items=D.catalogs[tab.dataset].map(raw=>entries.get(raw.id));
       if(tab.dataset==="policies") {
-        columns=[column("issuers","发布主体",28,true,item=>publisherCell(item.issuers)),column("title","政策要求",56,false,item=>titleCell(item)),column("date","发布日期",16,false,null,true)];
+        columns=[column("issuers","发布主体",28,true,item=>publisherCell(item.issuers)),column("title","政策要求",56,false,item=>titleCell(item)),column("date","发布日期",16)];
         placeholder="搜索政策、发布部门、年份或部署内容";
       } else if(tab.dataset==="programmes") {
         columns=[column("topics","主责部门 / 单位",13,true,item=>esc(item.department)),column("types","包含任务类型",12,true,item=>esc(item.category)),column("title","专项与任务",29,false,item=>titleCell(item)),column("coverage","关联指南与项目课题",23),column("years","年度",9,true,item=>esc(item.years.join("、"))),column("status","状态",14,true)];
@@ -89,23 +94,21 @@
       placeholder="搜索专题标题与正文";
     }
     for(const item of items)item.search=(item.title+" "+item.search).normalize("NFKC").toLocaleLowerCase();
-    views.set(tab.id,{...tab,items,entries,columns,placeholder});states.set(tab.id,{query:"",filters:{},sort:"descending",scroll:0,selected:null});
+    views.set(tab.id,{...tab,items,entries,columns,placeholder});states.set(tab.id,{query:"",filters:{},ranges:{},sort:"default",scroll:0,selected:null});
   }
 
   function filtered(view,omit="") {
     const state=states.get(view.id),words=state.query.normalize("NFKC").trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
-    const matches=item=>words.every(word=>item.search.normalize("NFKC").toLocaleLowerCase().includes(word))&&Object.entries(state.filters).every(([key,selected])=>key===omit||!selected.length||selected.some(value=>valuesOf(item,key).includes(value)));
+    const matches=item=>words.every(word=>item.search.normalize("NFKC").toLocaleLowerCase().includes(word))&&Object.entries(state.filters).every(([key,selected])=>key===omit||!selected.length||selected.some(value=>valuesOf(item,key).includes(value)))&&Object.entries(state.ranges).every(([key,[from,to]])=>key===omit||yearSpans(item,key).some(([start,end])=>end>=from&&start<=to));
     return view.items.filter(matches);
   }
-  function facetLabel(col,selected) {return `${esc(col.label)}${selected.length?`<span class="facet-selection-count">${selected.length}</span>`:""}`;}
-  function filterHeader(view,col) {
-    if(col.sortable)return `<button class="column-sort" data-sort="${col.key}">${esc(col.label)}<span class="sort-direction" aria-hidden="true"></span></button>`;
-    if(!col.filter)return esc(col.label);
-    const selected=states.get(view.id).filters[col.key]||[];
-    if(view.kind==="awards"||view.kind==="catalog"||view.dataset==="applications")return `<button class="column-facet${selected.length?" active":""}" data-facet="${col.key}" aria-label="筛选${esc(col.label)}" aria-haspopup="dialog" aria-expanded="false">${facetLabel(col,selected)}</button>`;
-    const values=[...new Set(view.items.map(item=>item[col.key]))];
-    if(col.key==="year")values.sort((a,b)=>Number(b)-Number(a));
-    return `<label class="sr-only" for="filter-${col.key}">筛选${esc(col.label)}</label><select class="column-select${selected.length?" active":""}" id="filter-${col.key}" data-filter="${col.key}"><option value="">${esc(col.label)}</option>${values.map(value=>`<option value="${esc(value)}"${selected.includes(value)?" selected":""}>${esc(value)}</option>`).join("")}</select>`;
+  function facetLabel(col) {
+    const state=states.get(currentView.id),count=col.type==="year"?Number(Boolean(state.ranges[col.key])):(state.filters[col.key]||[]).length;
+    return `${esc(col.label)}${count?`<span class="facet-selection-count">${count}</span>`:""}${col.type&&state.sort!=="default"?`<span class="sort-selection">${state.sort==="ascending"?"正序":"倒序"}</span>`:""}`;
+  }
+  function filterHeader(col) {
+    if(!col.filter&&!col.type)return esc(col.label);
+    return `<button class="${col.type?"column-time":"column-facet"}" data-facet="${col.key}" aria-label="${col.type==="date"?"排序":"筛选"}${esc(col.label)}" aria-haspopup="dialog" aria-expanded="false">${esc(col.label)}</button>`;
   }
   function closeFacet(restoreFocus=false) {
     if(!activeFacet)return;
@@ -118,7 +121,43 @@
     facetPanel.style.left=`${Math.max(12,Math.min(rect.left,innerWidth-facetPanel.offsetWidth-12))}px`;
     facetPanel.style.top=`${Math.max(12,Math.min(rect.bottom+8,innerHeight-facetPanel.offsetHeight-12))}px`;
   }
+  function syncFacetActions() {
+    if(!activeFacet)return;
+    const col=currentView.columns.find(col=>col.key===activeFacet.key),state=states.get(currentView.id);
+    $("#facet-clear").hidden=col.type==="date";
+    $("#facet-clear").disabled=!(state.filters[col.key]?.length||state.ranges[col.key]);
+    $("#facet-clear").setAttribute("aria-label",`清空${col.label}筛选`);
+    for(const button of $("#facet-sort").querySelectorAll("button"))button.setAttribute("aria-pressed",String(button.dataset.sortOrder===state.sort));
+  }
+  function yearBounds(col) {
+    const years=currentView.items.flatMap(item=>yearSpans(item,col.key).flat());
+    return [Math.min(...years),Math.max(...years)];
+  }
+  function syncYearControls() {
+    const col=currentView.columns.find(col=>col.key===activeFacet.key),[min,max]=yearBounds(col),[from,to]=states.get(currentView.id).ranges[col.key]||[min,max];
+    for(const [id,value] of [["year-from",from],["year-to",to],["year-lower",from],["year-upper",to]]) {
+      const input=document.getElementById(id);input.min=min;input.max=max;input.value=value;input.disabled=min===max;
+    }
+    $("#year-lower").setAttribute("aria-valuemax",to);$("#year-upper").setAttribute("aria-valuemin",from);
+    $("#year-lower").setAttribute("aria-valuetext",String(from));$("#year-upper").setAttribute("aria-valuetext",String(to));
+    $("#year-selection").style.left=`${100*(from-min)/(max-min||1)}%`;
+    $("#year-selection").style.right=`${100*(max-to)/(max-min||1)}%`;
+    $("#year-lower").style.zIndex=from===max?"3":"1";
+  }
+  function changeYear(endpoint,value) {
+    if(!value.trim()||!Number.isFinite(Number(value))){syncYearControls();return;}
+    const col=currentView.columns.find(col=>col.key===activeFacet.key),state=states.get(currentView.id),[min,max]=yearBounds(col),range=state.ranges[col.key]||[min,max];
+    const year=Math.max(min,Math.min(max,Math.round(Number(value))));
+    const from=endpoint==="from"?Math.min(year,range[1]):range[0],to=endpoint==="to"?Math.max(year,range[0]):range[1];
+    if(from===min&&to===max)delete state.ranges[col.key];else state.ranges[col.key]=[from,to];
+    syncYearControls();updateRows(false);
+  }
   function renderFacetOptions() {
+    const col=currentView.columns.find(col=>col.key===activeFacet.key);
+    $("#facet-search").hidden=Boolean(col.type);$("#facet-options").hidden=Boolean(col.type);
+    $("#facet-sort").hidden=!col.type;$("#year-filter").hidden=col.type!=="year";
+    syncFacetActions();
+    if(col.type){if(col.type==="year")syncYearControls();positionFacet();return;}
     const {key}=activeFacet,state=states.get(currentView.id),selected=state.filters[key]||[],counts=new Map();
     for(const item of filtered(currentView,key))for(const value of new Set(valuesOf(item,key)))counts.set(value,(counts.get(value)||0)+1);
     const query=$("#facet-search").value.normalize("NFKC").trim().toLocaleLowerCase();
@@ -160,8 +199,8 @@
     if(activeFacet?.trigger===trigger){closeFacet(true);return;}
     closeFacet();activeFacet={key:trigger.dataset.facet,trigger,expanded:new Set()};trigger.setAttribute("aria-expanded","true");
     const col=currentView.columns.find(col=>col.key===activeFacet.key);
-    $("#facet-title").textContent=`筛选${col.label}`;$("#facet-search").value="";$("#facet-search").placeholder=`搜索${col.label}`;
-    facetPanel.hidden=false;renderFacetOptions();$("#facet-search").focus({preventScroll:true});
+    $("#facet-title").textContent=col.type==="date"?`${col.label}排序`:`筛选${col.label}`;$("#facet-search").value="";$("#facet-search").placeholder=`搜索${col.label}`;
+    facetPanel.hidden=false;renderFacetOptions();$(col.type==="year"?"#year-from":col.type==="date"?'#facet-sort [aria-pressed="true"]':"#facet-search").focus({preventScroll:true});
   }
   $("#facet-search").addEventListener("input",renderFacetOptions);
   $("#facet-options").addEventListener("click",event=>{
@@ -178,19 +217,42 @@
     state.filters[key]=[...selected];updateRows(false);
     if(currentView.kind==="awards"&&key==="group")syncAwardFieldSelection();
   });
-  $("#facet-clear").addEventListener("click",()=>{states.get(currentView.id).filters[activeFacet.key]=[];updateRows();});
+  $("#facet-clear").addEventListener("click",()=>{
+    const state=states.get(currentView.id);delete state.filters[activeFacet.key];delete state.ranges[activeFacet.key];updateRows();
+    $(currentView.columns.find(col=>col.key===activeFacet.key).type==="year"?"#year-from":"#facet-search").focus({preventScroll:true});
+  });
+  $("#facet-sort").addEventListener("click",event=>{
+    const button=event.target.closest("[data-sort-order]");if(!button)return;
+    states.get(currentView.id).sort=button.dataset.sortOrder;updateRows(false);
+    if(currentView.columns.find(col=>col.key===activeFacet.key).type==="date")closeFacet(true);
+  });
+  for(const [id,endpoint] of [["year-from","from"],["year-to","to"],["year-lower","from"],["year-upper","to"]]) {
+    const input=document.getElementById(id);input.addEventListener(input.type==="range"?"input":"change",event=>changeYear(endpoint,event.target.value));
+  }
+  $("#year-slider").addEventListener("pointerdown",event=>{
+    if(event.target.tagName==="INPUT"||event.button!==0)return;
+    const col=currentView.columns.find(col=>col.key===activeFacet.key),[min,max]=yearBounds(col);if(min===max)return;
+    event.preventDefault();const rect=event.currentTarget.getBoundingClientRect(),value=min+Math.round((max-min)*Math.max(0,Math.min(1,(event.clientX-rect.left)/rect.width)));
+    const [from,to]=states.get(currentView.id).ranges[col.key]||[min,max],lower=Math.abs(value-from)<=Math.abs(value-to);
+    changeYear(lower?"from":"to",String(value));$(lower?"#year-lower":"#year-upper").focus();
+  });
   $("#facet-close").addEventListener("click",()=>closeFacet(true));
   document.addEventListener("pointerdown",event=>{if(activeFacet&&!facetPanel.contains(event.target)&&!event.target.closest("[data-facet]"))closeFacet();});
   document.addEventListener("keydown",event=>{if(activeFacet&&event.key==="Escape"){event.preventDefault();closeFacet(true);}});
   window.addEventListener("resize",positionFacet);
   function renderFilterChips() {
-    const filters=states.get(currentView.id).filters,chips=[];
-    for(const col of currentView.columns.filter(col=>col.filter))for(const value of filters[col.key]||[]) {
-      const label=`${col.label}：${value}`,chip=document.createElement("button");
-      chip.type="button";chip.className="filter-chip";chip.textContent=`${label} ×`;
-      chip.dataset.key=col.key;chip.dataset.value=value;chip.setAttribute("aria-label",`移除筛选：${label}`);chips.push(chip);
+    const state=states.get(currentView.id),chips=[];
+    const addChip=(key,value,label,range=false)=>{
+      const chip=document.createElement("button");chip.type="button";chip.className="filter-chip";chip.textContent=`${label} ×`;
+      chip.dataset.key=key;chip.dataset.value=value;if(range)chip.dataset.range="true";
+      chip.setAttribute("aria-label",`移除筛选：${label}`);chips.push(chip);
+    };
+    for(const col of currentView.columns) {
+      for(const value of state.filters[col.key]||[])addChip(col.key,value,`${col.label}：${value}`);
+      const range=state.ranges[col.key];
+      if(range)addChip(col.key,"",`${col.label}：${range[0]===range[1]?range[0]:range.join("–")}`,true);
     }
-    $("#active-filters").replaceChildren(...chips);$("#filter-summary").hidden=chips.length===0;
+    const reset=$("#reset-filters");$("#active-filters").replaceChildren(...chips,reset);$("#filter-summary").hidden=chips.length===0;
   }
   function renderNavigation(view) {
     const link=(tab,label=tab.label,count="",root=false)=>`<a class="navigation-link${root?" navigation-root":""}" href="#${esc(tab.id)}"${tab.id===view.id?' aria-current="page"':""}><span>${esc(label)}</span>${count?`<span class="navigation-count">${esc(count)}</span>`:""}</a>`;
@@ -211,40 +273,46 @@
       renderResearch(view,`<div class="page-heading">${context}<h1 id="view-title">${esc(title)}</h1></div>`);
       return;
     }
-    main.innerHTML=`<div class="page-heading">${context}<h1 id="view-title">${esc(title)}</h1></div><div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p><div class="toolbar-actions"><button class="quiet" id="reset-filters">重置筛选</button></div></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(view,col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div>`;
+    main.innerHTML=`<div class="page-heading">${context}<h1 id="view-title">${esc(title)}</h1></div><div class="toolbar"><label class="search-box"><span class="sr-only">检索${esc(view.label)}</span><input id="search" type="search" value="${esc(state.query)}" placeholder="${esc(view.placeholder)}" autocomplete="off"><button id="clear-search" class="quiet" aria-label="清空搜索"${state.query?"":" hidden"}>清空</button></label><p id="result-count" class="result-count" role="status" aria-live="polite"></p></div><div id="list-scroll" class="table-scroll" role="region" aria-label="${esc(view.label)}列表" tabindex="0"><table class="catalog-table ${esc(view.kind)}-table"><caption class="sr-only">${esc(view.label)}完整列表</caption><colgroup>${view.columns.map(col=>`<col style="width:${col.width}%">`).join("")}</colgroup><thead><tr>${view.columns.map(col=>`<th scope="col">${filterHeader(col)}</th>`).join("")}</tr></thead><tbody id="list-rows"></tbody></table></div>`;
     const summary=document.createElement("div");summary.id="filter-summary";summary.className="filter-summary";summary.hidden=true;
-    summary.innerHTML='<div id="active-filters" role="group" aria-label="已选筛选条件"></div><button id="clear-filters" class="quiet" type="button">清除筛选</button>';
+    summary.innerHTML='<div id="active-filters" role="group" aria-label="已选筛选条件"><button id="reset-filters" class="quiet" type="button">重置筛选</button></div>';
     $("#list-scroll").before(summary);
     $("#search").addEventListener("input",event=>{state.query=event.target.value;updateRows();});
     $("#clear-search").addEventListener("click",()=>{state.query="";$("#search").value="";updateRows();$("#search").focus();});
-    main.querySelectorAll("[data-filter]").forEach(select=>select.addEventListener("change",()=>{state.filters[select.dataset.filter]=select.value?[select.value]:[];select.classList.toggle("active",Boolean(select.value));updateRows();}));
-    main.querySelectorAll("[data-sort]").forEach(button=>button.addEventListener("click",()=>{state.sort=state.sort==="ascending"?"descending":"ascending";state.scroll=0;updateRows();$("#list-scroll").scrollTop=0;}));
-    const resetFilters=()=>{state.query="";state.filters={};state.scroll=0;renderList(view);$("#search").focus({preventScroll:true});};
-    for(const id of ["reset-filters","clear-filters"])document.getElementById(id).addEventListener("click",resetFilters);
+    $("#reset-filters").addEventListener("click",()=>{
+      closeFacet();state.filters={};state.ranges={};updateRows();$("#search").focus({preventScroll:true});
+    });
     $("#active-filters").addEventListener("click",event=>{
       const chip=event.target.closest(".filter-chip");if(!chip)return;
-      const key=chip.dataset.key;state.filters[key]=state.filters[key].filter(value=>value!==chip.dataset.value);updateRows();
-      main.querySelector(`[data-facet="${key}"],[data-filter="${key}"]`).focus({preventScroll:true});
+      const key=chip.dataset.key;if(chip.dataset.range)delete state.ranges[key];else state.filters[key]=state.filters[key].filter(value=>value!==chip.dataset.value);updateRows();
+      main.querySelector(`[data-facet="${key}"]`).focus({preventScroll:true});
     });
     updateRows();$("#list-scroll").scrollTop=state.scroll;
     $("#list-scroll").addEventListener("scroll",event=>{state.scroll=event.target.scrollTop;positionFacet();},{passive:true});
   }
   function updateRows(refreshFacet=true) {
-    const view=currentView,state=states.get(view.id),items=filtered(view),sortButton=main.querySelector("[data-sort]");
-    if(sortButton) {
-      const key=sortButton.dataset.sort,ascending=state.sort==="ascending";
-      items.sort((a,b)=>!a[key]||!b[key]?(a[key]?-1:b[key]?1:0):a[key].localeCompare(b[key])*(ascending?1:-1));
-      sortButton.closest("th").setAttribute("aria-sort",state.sort);
-      sortButton.querySelector(".sort-direction").textContent=ascending?"↑":"↓";
-      sortButton.setAttribute("aria-label",`${view.columns.find(col=>col.key===key).label}，当前${ascending?"正序（从旧到新）":"倒序（从新到旧）"}，点击切换为${ascending?"倒序":"正序"}`);
+    const view=currentView,state=states.get(view.id),items=filtered(view),timeCol=view.columns.find(col=>col.type);
+    if(timeCol) {
+      if(state.sort!=="default") {
+        const value=item=>{const values=timeCol.type==="year"?yearSpans(item,timeCol.key).flat():valuesOf(item,timeCol.key).filter(Boolean);return values.length?(timeCol.type==="year"?Math.max(...values):values[0]):null;};
+        items.sort((a,b)=>{
+          const left=value(a),right=value(b);if(left===null||right===null)return left===null?right===null?0:1:-1;
+          return (timeCol.type==="year"?left-right:String(left).localeCompare(String(right)))*(state.sort==="ascending"?1:-1);
+        });
+      }
+      main.querySelector(`[data-facet="${timeCol.key}"]`).closest("th").setAttribute("aria-sort",state.sort==="default"?"none":state.sort);
     }
     $("#result-count").textContent=`${items.length} / ${view.items.length} ${view.countUnit||"项"}`;$("#clear-search").hidden=!states.get(view.id).query;
     if(view.kind==="awards") {
       const people=new Set(items.flatMap(item=>item.people)),units=new Set(items.flatMap(item=>item.units));
       $("#result-count").innerHTML+=`<span class="participant-count">${people.size.toLocaleString("zh-CN")} 名完成人 · ${units.size.toLocaleString("zh-CN")} 家单位</span>`;
     }
-    main.querySelectorAll("[data-facet]").forEach(trigger=>{const col=view.columns.find(col=>col.key===trigger.dataset.facet),selected=states.get(view.id).filters[col.key]||[];trigger.innerHTML=facetLabel(col,selected);trigger.classList.toggle("active",selected.length>0);});
-    main.querySelectorAll("[data-filter]").forEach(select=>{const selected=states.get(view.id).filters[select.dataset.filter]||[];select.value=selected[0]||"";select.classList.toggle("active",selected.length>0);});
+    main.querySelectorAll("[data-facet]").forEach(trigger=>{
+      const col=view.columns.find(col=>col.key===trigger.dataset.facet),selected=Boolean(state.filters[col.key]?.length||state.ranges[col.key]);
+      trigger.innerHTML=facetLabel(col);trigger.classList.toggle("active",selected||Boolean(col.type&&state.sort!=="default"));
+      trigger.setAttribute("aria-label",`${col.type==="date"?"排序":"筛选"}${col.label}${col.type?`，${{default:"默认顺序",ascending:"正序",descending:"倒序"}[state.sort]}`:""}`);
+    });
+    syncFacetActions();
     renderFilterChips();
     if(view.kind==="catalog"&&view.dataset==="programmes") {
       const counts=taskCounts(items);
