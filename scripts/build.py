@@ -238,14 +238,16 @@ def build():
     if out.exists():
         shutil.rmtree(out)
     (out / "assets").mkdir(parents=True)
-    for name in ["style.css", "app.js"]:
+    asset_names = ["app.js", "style.css", "brand.svg"]
+    for name in asset_names:
         shutil.copyfile(ROOT / "assets" / name, out / "assets" / name)
     payload = {"config": config, "awards": awards, "research": research, "papers": papers, "sourceSets": source_sets, "documents": documents, "catalogs": catalogs}
     data = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     (out / "assets/data.js").write_text("window.RESEARCH_DATA=" + data + ";\n", encoding="utf-8")
     index = (ROOT / "index.html").read_text(encoding="utf-8")
-    version = hashlib.sha256((data + index + (ROOT / "assets/app.js").read_text(encoding="utf-8") + (ROOT / "assets/style.css").read_text(encoding="utf-8")).encode()).hexdigest()[:12]
-    for asset in ["app.js", "data.js", "style.css"]:
+    asset_content = "".join((ROOT / "assets" / name).read_text(encoding="utf-8") for name in asset_names)
+    version = hashlib.sha256((data + index + asset_content).encode()).hexdigest()[:12]
+    for asset in ["data.js", *asset_names]:
         index = index.replace(f"assets/{asset}", f"assets/{asset}?v={version}")
     (out / "index.html").write_text(index, encoding="utf-8")
     (out / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
