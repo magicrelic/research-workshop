@@ -46,8 +46,8 @@
           "kind": "catalog",
           "dataset": "carriers",
           "document": "strategy-carriers",
-          "countUnit": "条",
-          "scope": "创新中心、实验室、创新平台、中试基地及建设方向。依托单位、下设关系和建设状态分别列示，规划与公示对象保留原状态。"
+          "countUnit": "组",
+          "scope": "按批准部门和载体类型归并，搜索名称或依托单位可直接查看明细。数量为所收录名单的归并结果，包含历史认定、批准建设与初步公示记录。"
         }
       ],
       "countUnit": "份"
