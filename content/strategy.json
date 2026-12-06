@@ -293789,7 +293789,7 @@
     },
     {
       "id": "engineering-programme-dd06830bef41b282",
-      "title": "实景三维数据赋能高质量发展创新应用",
+      "title": "实景三维数据赋能高质量发展创新应用典型案例",
       "summary": "推动实景三维在自然资源管理、政府决策、数字经济、民生服务、数字文化和数字生态文明中的应用。",
       "issuers": [
         "自然资源部",
@@ -296574,6 +296574,36 @@
           "table": "engineering-table-6981b51298ad64b6",
           "record": "engineering-a24aa5923fe17e48",
           "anchor": "engineering-a24aa5923fe17e48"
+        },
+        "engineering-view-998aff41158a8206": {
+          "programme": "engineering-programme-dd06830bef41b282",
+          "batch": "engineering-batch-5f2a3a6025d18c64",
+          "table": "engineering-table-526c2abdeb37acaa"
+        },
+        "engineering-view-f6f19a37be3d9958": {
+          "programme": "engineering-programme-dd06830bef41b282",
+          "batch": "engineering-batch-5f2a3a6025d18c64",
+          "table": "engineering-table-c89c69d38ee14584"
+        },
+        "engineering-view-efcf0c89561cb739": {
+          "programme": "engineering-programme-dd06830bef41b282",
+          "batch": "engineering-batch-5f2a3a6025d18c64",
+          "table": "engineering-table-6dfd4ab16bd1be5e"
+        },
+        "engineering-view-b68c8a5b933b59e6": {
+          "programme": "engineering-programme-dd06830bef41b282",
+          "batch": "engineering-batch-5f2a3a6025d18c64",
+          "table": "engineering-table-f80e4d8a77d37ab5"
+        },
+        "engineering-view-0853c13ddf438c0d": {
+          "programme": "engineering-programme-dd06830bef41b282",
+          "batch": "engineering-batch-5f2a3a6025d18c64",
+          "table": "engineering-table-40fe233e1c91a8e7"
+        },
+        "engineering-view-11217b2c747d1b6c": {
+          "programme": "engineering-programme-dd06830bef41b282",
+          "batch": "engineering-batch-5f2a3a6025d18c64",
+          "table": "engineering-table-6981b51298ad64b6"
         }
       },
       "department": "自然资源部、国家数据局",
@@ -296588,140 +296618,6 @@
         {
           "title": "2025年度官方名单附件",
           "url": "https://www.nda.gov.cn/sjj/swdt/xwfb/0829/ff808081-96b465bf-0198-f53b3730-1607.pdf"
-        }
-      ],
-      "listings": [
-        {
-          "id": "engineering-view-998aff41158a8206",
-          "title": "支撑自然资源管理应用场景",
-          "programme_group": "实景三维数据赋能高质量发展创新应用",
-          "record_ids": [
-            "engineering-6ffc3268b940a82e",
-            "engineering-90406fee1a6f9517",
-            "engineering-575d2394625ab017",
-            "engineering-d34209c7a2f5ad88",
-            "engineering-191f0276af5f84ca",
-            "engineering-78fbf0ffc18a3fce",
-            "engineering-aa927cd8d9bedbf7",
-            "engineering-be658d0740c43f25",
-            "engineering-23c0af7878af9670",
-            "engineering-efbcdec0741f7372",
-            "engineering-917f5f26de373885",
-            "engineering-3cd3af8dd5bfc34d",
-            "engineering-2839aa54d2a7d36e",
-            "engineering-632f5b63df4851c7"
-          ],
-          "kind": "direction",
-          "summary": "服务资源调查监测、确权登记和国土空间治理。",
-          "years": [
-            "2025"
-          ]
-        },
-        {
-          "id": "engineering-view-f6f19a37be3d9958",
-          "title": "赋能政府决策应用场景",
-          "programme_group": "实景三维数据赋能高质量发展创新应用",
-          "record_ids": [
-            "engineering-21445b4f1ead3133",
-            "engineering-5073b998a9bfff50",
-            "engineering-a09fc9056442e4f7",
-            "engineering-9bc5ba783d622d94",
-            "engineering-45152b3272ccd4b2",
-            "engineering-74a1e30c709d7591",
-            "engineering-10983ed611a1e0ac",
-            "engineering-c8ca34654cf6e2bc",
-            "engineering-de3d89d8a3d97490",
-            "engineering-475980893a7e4a53",
-            "engineering-334e3afea8c9802f",
-            "engineering-3d956fbb927d5128",
-            "engineering-a0ff1f5d07ebfde4"
-          ],
-          "kind": "direction",
-          "summary": "支撑规划决策、城市管理和风险监测。",
-          "years": [
-            "2025"
-          ]
-        },
-        {
-          "id": "engineering-view-efcf0c89561cb739",
-          "title": "助力数字经济发展应用场景",
-          "programme_group": "实景三维数据赋能高质量发展创新应用",
-          "record_ids": [
-            "engineering-caf20f01d09d300b",
-            "engineering-a3e473770d1877c2",
-            "engineering-76094c8a02d29bb5",
-            "engineering-114592bc048fb0dd",
-            "engineering-80949f79e1ddcee3",
-            "engineering-e1b0f4f018870160",
-            "engineering-805e314e55a7f940",
-            "engineering-b125070cce68639a",
-            "engineering-0fc0da50a2549158",
-            "engineering-444d69db83bc5441",
-            "engineering-58b5f43b675702b5",
-            "engineering-270f8e1f32d1ad11",
-            "engineering-cf5b2f1ec410af07"
-          ],
-          "kind": "direction",
-          "summary": "推进实景三维在产业建设和数字经济中的应用。",
-          "years": [
-            "2025"
-          ]
-        },
-        {
-          "id": "engineering-view-b68c8a5b933b59e6",
-          "title": "服务百姓美好生活应用场景",
-          "programme_group": "实景三维数据赋能高质量发展创新应用",
-          "record_ids": [
-            "engineering-6877e2905c15e025",
-            "engineering-b8c2ed280443e6dc",
-            "engineering-05ca4e143993c4c5",
-            "engineering-896f3276002a0b7a",
-            "engineering-40c878b29e5526f9",
-            "engineering-a5ffb884af4057b8",
-            "engineering-c69dfae0d3f42620"
-          ],
-          "kind": "direction",
-          "summary": "拓展面向公众的实景三维服务。",
-          "years": [
-            "2025"
-          ]
-        },
-        {
-          "id": "engineering-view-0853c13ddf438c0d",
-          "title": "服务数字文化建设应用场景",
-          "programme_group": "实景三维数据赋能高质量发展创新应用",
-          "record_ids": [
-            "engineering-5f69c4467e3ba635",
-            "engineering-dfc47ebb70951092",
-            "engineering-14975f0fe7344d39",
-            "engineering-08a354e88e630fb1",
-            "engineering-e16cf9dd0ed87b64"
-          ],
-          "kind": "direction",
-          "summary": "支撑文化保护、展示与数字化传播。",
-          "years": [
-            "2025"
-          ]
-        },
-        {
-          "id": "engineering-view-11217b2c747d1b6c",
-          "title": "支撑数字生态文明应用场景",
-          "programme_group": "实景三维数据赋能高质量发展创新应用",
-          "record_ids": [
-            "engineering-e193bbdf5114a1e4",
-            "engineering-aafa0d61ef78efc8",
-            "engineering-c5f51b1abc0599fe",
-            "engineering-a060575069ad8d39",
-            "engineering-abfcd79a11d0b9b9",
-            "engineering-4a6d43bc1be53b22",
-            "engineering-223df0f88140b15c",
-            "engineering-a24aa5923fe17e48"
-          ],
-          "kind": "direction",
-          "summary": "支撑生态环境监测、保护与治理。",
-          "years": [
-            "2025"
-          ]
         }
       ]
     },

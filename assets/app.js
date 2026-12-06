@@ -715,7 +715,7 @@
   }
   function engineeringRecordCard(raw,ref,listing) {
     const record=raw.records[ref.record];
-    const directionLabel=record.official_section==="地方数据基础设施"?"名单分项":({"实景三维数据赋能高质量发展创新应用":"应用场景","大数据产业发展试点示范":"申报方向","国家数据基础设施建设先行先试":"领域"}[raw.title]||"试点方向");
+    const directionLabel=record.official_section==="地方数据基础设施"?"名单分项":({"实景三维数据赋能高质量发展创新应用典型案例":"应用场景","大数据产业发展试点示范":"申报方向","国家数据基础设施建设先行先试":"领域"}[raw.title]||"试点方向");
     let body=engineeringMeta([["年度",record.year],["公布日期",record.published],["文件阶段",record.stage],
       [directionLabel,record.sector],["产品类别",record.product_type],["地区",record.regions.join("、")],["实施周期",record.period]]);
     if(record.organizations.length)body+=`<section class="detail-section"><h3>单位</h3><ol>${record.organizations.map(unit=>`<li>${esc(unit.name)}（${esc(unit.role)}）</li>`).join("")}</ol></section>`;
