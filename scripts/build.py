@@ -348,22 +348,44 @@ def build():
                 or not re.fullmatch(r"20\d{2}YF[A-Z]\d{5,6}00", item.get("code", ""))
                 or item.get("parent_code") or item.get("task_structure")):
             raise ValueError(f"Not a National Key R&D project: {item['id']}")
-        if not all(item.get(key) for key in ["department", "year", "programme", "status", "organizations"]):
+        if not all(item.get(key) for key in ["year", "programme", "status", "organizations"]) or not isinstance(item.get("department"), str):
             raise ValueError(f"Missing official project fields: {item['id']}")
         organizations = item["organizations"]
         if [org["order"] for org in organizations] != list(range(1, len(organizations) + 1)) or len({org["name"] for org in organizations}) != len(organizations):
             raise ValueError(f"Invalid project organization order: {item['id']}")
-        official_hosts = {"www.cae.cn", "www.nbsdc.cn", "www.nstrs.cn", "www.nmdc.ac.cn"}
-        if not any((urlsplit(e["url"]).hostname or "").endswith(".gov.cn") or urlsplit(e["url"]).hostname in official_hosts for e in item["evidence"]):
-            raise ValueError(f"Project lacks government or national archive evidence: {item['id']}")
+        official_hosts = {"www.cae.cn", "www.nbsdc.cn", "www.nstrs.cn", "www.nmdc.ac.cn", "www.forestdata.cn", "nmdc.cn"}
+        def formal_supplement(evidence):
+            source = urlsplit(evidence["url"])
+            if evidence["source_type"] == "法定信息披露":
+                return (source.hostname == "static.cninfo.com.cn" and source.path.startswith("/finalpage/")
+                        and source.path.lower().endswith(".pdf") and evidence["content_type"] == "法定披露文件")
+            if evidence["source_type"] == "科研年报":
+                return (((source.hostname or "").endswith(".edu.cn") or source.hostname == "iqstap.caas.cn")
+                        and source.path.lower().endswith(".pdf") and evidence["content_type"] == "科研年度报告")
+            if evidence["source_type"] == "科研年度项目目录":
+                return (evidence["url"] in {"https://www.tsinghua.edu.cn/info/1270/103643.htm",
+                                            "https://www.sigs.tsinghua.edu.cn/7649/list.htm"}
+                        and evidence["content_type"] == "年度项目目录")
+            return False
+        if not any((urlsplit(e["url"]).hostname or "").endswith(".gov.cn")
+                   or urlsplit(e["url"]).hostname in official_hosts or formal_supplement(e) for e in item["evidence"]):
+            raise ValueError(f"Project lacks an official register or formal document: {item['id']}")
         for evidence in item["evidence"]:
             host = urlsplit(evidence["url"]).hostname or ""
-            if not host.endswith(".gov.cn") and host not in {"www.cae.cn", "www.nsfc.gov.cn", "www.nbsdc.cn", "www.nstrs.cn", "www.nmdc.ac.cn", "static.cninfo.com.cn"}:
+            if not host.endswith(".gov.cn") and host not in official_hosts | {"www.nsfc.gov.cn", "static.cninfo.com.cn"} and not formal_supplement(evidence):
                 raise ValueError(f"Non-government project source: {item['id']} {host}")
             if host == "www.nmdc.ac.cn" and (evidence["source_type"] != "国家项目登记"
                     or evidence["content_type"] != "项目登记"
                     or not urlsplit(evidence["url"]).path.startswith("/dcs/front/project/view")):
                 raise ValueError(f"Invalid metrology project register source: {item['id']}")
+            if host == "www.forestdata.cn" and (evidence["source_type"] != "国家项目登记"
+                    or evidence["content_type"] != "项目登记" or urlsplit(evidence["url"]).path != "/dataSubmission"
+                    or "projectId=" not in urlsplit(evidence["url"]).query):
+                raise ValueError(f"Invalid forestry project register source: {item['id']}")
+            if host == "nmdc.cn" and (evidence["source_type"] != "国家项目登记"
+                    or evidence["content_type"] != "项目登记" or urlsplit(evidence["url"]).path != "/prodata/project"
+                    or "projectno=" not in urlsplit(evidence["url"]).query):
+                raise ValueError(f"Invalid microbiology project register source: {item['id']}")
     for item in catalogs["engineering"]:
         if not all(item.get(key) for key in ["title", "summary", "issuers", "records", "batches", "aliases", "evidence"]):
             raise ValueError(f"Incomplete engineering programme: {item['id']}")
