@@ -2748,6 +2748,237 @@
       "issuers": [
         "工业和信息化部办公厅"
       ]
+    },
+    {
+      "id": "policy-nda-work-2026",
+      "title": "2026年全国数据工作部署",
+      "original_title": "2026年全国数据工作部署",
+      "department": "国家数据局",
+      "issuers": [
+        "国家数据局"
+      ],
+      "issuer": "国家数据局",
+      "date": "2026-01-01",
+      "year": "2026",
+      "years": [
+        "2026"
+      ],
+      "category": "会议工作部署",
+      "code": "",
+      "status": "公开发布",
+      "unit": "",
+      "summary": "数字中国建设规划；数据要素市场化配置改革；全国一体化数据市场；数据基础设施建设和运营；数据赋能人工智能。2026年工作部署包括行业高质量数据集六大专项行动、公共数据开发利用、城市全域数字化转型等任务。",
+      "evidence": [
+        {
+          "title": "2026年全国数据工作部署",
+          "url": "https://www.nda.gov.cn/sjj/swdt/xwfb/0101/20260101111929250024899_pc.html",
+          "published": "2026-01-01",
+          "archive": "来源/国家数据局/nda-work-2026/原文.html",
+          "sha256": "66a0b23157df1826bdff1c93325895a44e7b157e7afd08db780674ac0599727b"
+        }
+      ],
+      "members": [],
+      "tier": "部委与行业部署",
+      "coverage": "",
+      "types": [
+        "会议工作部署"
+      ],
+      "topics": [
+        "国家数据局"
+      ]
+    },
+    {
+      "id": "policy-nda-quality-datasets",
+      "title": "关于推进行业高质量数据集建设行动的实施方案",
+      "original_title": "关于推进行业高质量数据集建设行动的实施方案",
+      "department": "国家数据局",
+      "issuers": [
+        "国家数据局"
+      ],
+      "issuer": "国家数据局",
+      "date": "2026-06-08",
+      "year": "2026",
+      "years": [
+        "2026"
+      ],
+      "category": "正式政策",
+      "code": "国数科基〔2026〕25号",
+      "status": "公开发布",
+      "unit": "",
+      "summary": "强基扩容、标注攻坚、提质增效、应用赋能、管理服务、价值释放六个专项行动；建设满足人工智能就绪（AI-Ready）的行业高质量数据集，推进数据赋能工场、国家数据集管理服务系统与应用验证。到2028年底形成重点领域数据集、典型应用场景、工具和标准。",
+      "evidence": [
+        {
+          "title": "关于推进行业高质量数据集建设行动的实施方案",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0608/20260608172117399715004_pc.html",
+          "published": "2026-06-08",
+          "archive": "来源/国家数据局/nda-quality-datasets/原文.html",
+          "sha256": "9ca471d000b6b4e70233f596d29b66bd3c24cf0b11e2c7ced0e8e281573dd4f7"
+        }
+      ],
+      "members": [],
+      "tier": "部委与行业部署",
+      "coverage": "",
+      "types": [
+        "正式政策"
+      ],
+      "topics": [
+        "国家数据局"
+      ]
+    },
+    {
+      "id": "policy-nda-trusted-space-plan",
+      "title": "可信数据空间发展行动计划（2024—2028年）",
+      "original_title": "可信数据空间发展行动计划（2024—2028年）",
+      "department": "国家数据局",
+      "issuers": [
+        "国家数据局"
+      ],
+      "issuer": "国家数据局",
+      "date": "2024-11-23",
+      "year": "2024",
+      "years": [
+        "2024"
+      ],
+      "category": "正式政策",
+      "code": "国数资源〔2024〕119号",
+      "status": "公开发布",
+      "unit": "",
+      "summary": "分类推进企业、行业、城市、个人、跨境可信数据空间；发展可信管控、资源交互、价值共创能力。到2028年建成100个以上可信数据空间，形成解决方案和最佳实践，支撑全国一体化数据市场建设。",
+      "evidence": [
+        {
+          "title": "可信数据空间发展行动计划（2024—2028年）",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1122/20241122164142182915964_pc.html",
+          "published": "2024-11-23",
+          "archive": "来源/国家数据局/nda-trusted-space-plan/原文.html",
+          "sha256": "969de43ca8dd8942768eca5672702f147c60b18621da7e4126440a1cbfcba3c7"
+        }
+      ],
+      "members": [],
+      "tier": "部委与行业部署",
+      "coverage": "",
+      "types": [
+        "正式政策"
+      ],
+      "topics": [
+        "国家数据局"
+      ]
+    },
+    {
+      "id": "policy-nda-trusted-space-second",
+      "title": "关于组织开展第二批可信数据空间创新发展试点工作的通知",
+      "original_title": "关于组织开展第二批可信数据空间创新发展试点工作的通知",
+      "department": "国家数据局",
+      "issuers": [
+        "国家数据局综合司"
+      ],
+      "issuer": "国家数据局综合司",
+      "date": "2026-11-18",
+      "year": "2026",
+      "years": [
+        "2026"
+      ],
+      "category": "试点申报通知",
+      "code": "国数综资源〔2026〕53号",
+      "status": "公开发布",
+      "unit": "",
+      "summary": "企业、行业、城市三类试点；数据价值闭环、高价值场景、可信数据空间与人工智能双向赋能。由运营单位申报，不支持多主体联合申报；要求数据资源授权、整合与市场化运营能力，试点周期3年。",
+      "evidence": [
+        {
+          "title": "关于组织开展第二批可信数据空间创新发展试点工作的通知",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1118/20261118203149832876736_pc.html",
+          "published": "2026-11-18",
+          "archive": "来源/国家数据局/nda-trusted-space-second/原文.html",
+          "sha256": "a204c8d1939ad8a58a2d1da3f46d99331436ed5809556aa9ddc58fac35aa7f69"
+        }
+      ],
+      "members": [],
+      "tier": "部委与行业部署",
+      "coverage": "",
+      "types": [
+        "试点申报通知"
+      ],
+      "topics": [
+        "国家数据局"
+      ]
+    },
+    {
+      "id": "policy-nda-data-infrastructure",
+      "title": "关于印发《国家数据基础设施建设指引》的通知",
+      "original_title": "关于印发《国家数据基础设施建设指引》的通知",
+      "department": "国家数据局",
+      "issuers": [
+        "国家发展改革委",
+        "国家数据局",
+        "工业和信息化部"
+      ],
+      "issuer": "国家发展改革委、国家数据局、工业和信息化部",
+      "date": "2025-01-06",
+      "year": "2025",
+      "years": [
+        "2025"
+      ],
+      "category": "正式政策",
+      "code": "发改数据〔2024〕1853号",
+      "status": "公开发布",
+      "unit": "",
+      "summary": "建设和运营国家数据基础设施，促进数据共享与流通利用；连接数据资源、可信流通和便捷交付等体系，支持可信数据空间、高质量数据集与公共数据开发利用。",
+      "evidence": [
+        {
+          "title": "关于印发《国家数据基础设施建设指引》的通知",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0106/20250106095112713400492_pc.html",
+          "published": "2025-01-06",
+          "archive": "来源/国家数据局/nda-data-infrastructure/原文.html",
+          "sha256": "1e5e4e9263fc36bbeb5873068fa4b2baad41b0b5f105bed56e7bf41fd667e3f4"
+        }
+      ],
+      "members": [],
+      "tier": "部委与行业部署",
+      "coverage": "",
+      "types": [
+        "正式政策"
+      ],
+      "topics": [
+        "国家数据局"
+      ]
+    },
+    {
+      "id": "policy-nda-public-data-operation",
+      "title": "公共数据资源授权运营实施规范（试行）",
+      "original_title": "公共数据资源授权运营实施规范（试行）",
+      "department": "国家数据局",
+      "issuers": [
+        "国家发展改革委",
+        "国家数据局"
+      ],
+      "issuer": "国家发展改革委、国家数据局",
+      "date": "2025-01-20",
+      "year": "2025",
+      "years": [
+        "2025"
+      ],
+      "category": "正式政策",
+      "code": "发改数据规〔2025〕27号",
+      "status": "公开发布",
+      "unit": "",
+      "summary": "明确实施机构与运营机构职责；规范实施方案、运营机构选择、协议签订、数据产品和服务供给、收益分配及运营评价。运营期限原则上最长不超过5年；公共交通等公用企业数据开发利用可参考有关程序。",
+      "evidence": [
+        {
+          "title": "公共数据资源授权运营实施规范（试行）",
+          "url": "https://www.nda.gov.cn/sjj/xxgk/zc/xzgfxwj/0120/20250120175648588490013_pc.html",
+          "published": "2025-01-20",
+          "archive": "来源/国家数据局/nda-public-data-operation/原文.html",
+          "sha256": "054767d01520cc2cfad731e089459edd63b335b2d506e7363f341dd2e4744737"
+        }
+      ],
+      "members": [],
+      "tier": "部委与行业部署",
+      "coverage": "",
+      "types": [
+        "正式政策"
+      ],
+      "topics": [
+        "国家数据局"
+      ]
     }
   ],
   "programmes": [
