@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""Deploy the published Pages artifact to backend's static mirror."""
+import argparse
+import gzip
+import hashlib
+import json
+import re
+import shlex
+import subprocess
+import tarfile
+import tempfile
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+REPOSITORY = "magicrelic/research-workshop"
+PAGES = "https://magicrelic.github.io/research-workshop/"
+PUBLIC = "https://transagent.sutpc.com/subapp/research-workshop/"
+REMOTE_ROOT = "/lvmdata/transagent/research-workshop"
+GATEWAY = "/lvmdata/transagent/embodied-intelligence/releases/20260908t112602/deploy/backend/gateway-nginx.conf"
+
+
+def run(args, *, capture=False, input=None):
+    result = subprocess.run(args, input=input, check=True, stdout=subprocess.PIPE if capture else None)
+    return result.stdout if capture else None
+
+
+def json_command(args):
+    return json.loads(run(args, capture=True))
+
+
+def fetch(url):
+    request = urllib.request.Request(url, headers={"Accept-Encoding": "gzip", "User-Agent": "research-workshop-deploy/1"})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        body = response.read()
+        return gzip.decompress(body) if response.headers.get("Content-Encoding") == "gzip" else body
+
+
+def gateway_config(current):
+    block = (ROOT / "deploy/backend/gateway-location.conf").read_text()
+    marked = r"        # research-workshop:begin\n.*?        # research-workshop:end\n\n"
+    if re.search(marked, current, re.S):
+        return re.sub(marked, lambda _: block, current, count=1, flags=re.S)
+    if "/subapp/research-workshop" in current:
+        raise ValueError("An unmanaged research-workshop route already exists")
+    anchor = "        location / {\n            return 404;\n        }"
+    if current.count(anchor) != 1:
+        raise ValueError("Gateway layout changed; review its default location before deployment")
+    return current.replace(anchor, block + anchor)
+
+
+def artifact(directory, run_id):
+    info = json_command(["gh", "run", "view", str(run_id), "--repo", REPOSITORY,
+                         "--json", "headSha,conclusion,workflowName"])
+    if info["conclusion"] != "success" or info["workflowName"] != "Publish research site":
+        raise ValueError("Only a successful Pages publication can be mirrored")
+    run(["gh", "run", "download", str(run_id), "--repo", REPOSITORY,
+         "--name", "github-pages", "--dir", str(directory / "artifact")])
+    public = directory / "public"
+    with tarfile.open(directory / "artifact/artifact.tar") as archive:
+        for entry in archive.getmembers():
+            path = Path(entry.name)
+            if path.is_absolute() or ".." in path.parts or not (entry.isfile() or entry.isdir()):
+                raise ValueError("Unsafe file in Pages artifact")
+        archive.extractall(public, filter="data")
+    index = (public / "index.html").read_bytes()
+    if fetch(PAGES) != index:
+        raise ValueError("Pages changed or its edge cache has not updated; retry with the current successful run")
+    manifest = json.loads(re.search(r"window.RESEARCH_DATA=(.*?);\n", index.decode())[1])
+    prefix = manifest["dataPath"]
+    if not re.fullmatch(r"assets/data/v\d+", prefix):
+        raise ValueError("Invalid data directory")
+    allowed = {"index.html", "robots.txt", "assets/version.json", "assets/app.js", "assets/style.css", "assets/brand.svg"}
+    for relative in set(re.findall(r'(?:href|src)="(assets/[^"<>]+)"', index.decode())):
+        match = re.fullmatch(r"assets/(?:app|style|brand)\.([a-f0-9]{12})\.(?:js|css|svg)", relative)
+        if not match or hashlib.sha256((public / relative).read_bytes()).hexdigest()[:12] != match[1]:
+            raise ValueError("Invalid versioned page asset")
+        allowed.add(relative)
+    revision = manifest["revision"]
+    if json.loads((public / "assets/version.json").read_text())["revision"] != revision:
+        raise ValueError("Page and version endpoint differ")
+    redirect = "(()=>{const u=new URL(location.href);u.searchParams.set('v'," + json.dumps(revision) + ");location.replace(u.href);})();\n"
+    for name, version in manifest["resources"].items():
+        if not re.fullmatch(r"[a-z][a-z0-9-]*", name):
+            raise ValueError("Invalid resource name")
+        relative = f"{prefix}/{name}.{version}.js"
+        if hashlib.sha256((public / relative).read_bytes()).hexdigest()[:12] != version:
+            raise ValueError(f"Resource checksum mismatch: {name}")
+        allowed.add(relative)
+    for path in (public / prefix).glob("*.js"):
+        relative = str(path.relative_to(public))
+        if relative not in allowed:
+            if not re.fullmatch(r"[a-z][a-z0-9-]*\.js", path.name) or path.read_text() != redirect:
+                raise ValueError("Unexpected data resource in Pages artifact")
+            allowed.add(relative)
+    actual = {str(path.relative_to(public)) for path in public.rglob("*") if path.is_file()}
+    if actual != allowed:
+        raise ValueError("The artifact contains missing or unexpected files")
+    hashes = {}
+    for relative in sorted(allowed):
+        path = public / relative
+        content = path.read_bytes()
+        hashes[relative] = hashlib.sha256(content).hexdigest()
+        if len(content) >= 512:
+            path.with_name(path.name + ".gz").write_bytes(gzip.compress(content, compresslevel=6, mtime=0))
+    return info["headSha"], public, hashes
+
+
+def deploy(args):
+    if args.run_id is None:
+        runs = json_command(["gh", "run", "list", "--repo", REPOSITORY, "--workflow", "pages.yml",
+                             "--branch", "main", "--status", "success", "--limit", "1", "--json", "databaseId"])
+        if not runs:
+            raise ValueError("No successful Pages publication exists")
+        args.run_id = runs[0]["databaseId"]
+    ssh = ["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=10", args.host]
+    with tempfile.TemporaryDirectory(prefix="research-workshop-backend-") as temporary:
+        directory = Path(temporary)
+        revision, public, hashes = artifact(directory, args.run_id)
+        release = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-" + revision[:12]
+        remote_release = REMOTE_ROOT + "/releases/" + release
+        current = run([*ssh, "cat " + shlex.quote(GATEWAY)], capture=True)
+        candidate = directory / "gateway-nginx.conf"
+        candidate.write_text(gateway_config(current.decode()))
+        record = {"revision": revision, "pages_run": args.run_id, "pages": PAGES, "public": PUBLIC,
+                  "release": release, "files": hashes}
+        (directory / "release.json").write_text(json.dumps(record, indent=2) + "\n")
+        run([*ssh, "mkdir -p " + shlex.quote(remote_release + "/public") + " " + shlex.quote(REMOTE_ROOT + "/deploy") + " " + shlex.quote(remote_release + "/deploy")])
+        run(["rsync", "-a", "--chmod=D755,F644", str(public) + "/", args.host + ":" + remote_release + "/public/"])
+        for source, destination in [(directory / "release.json", remote_release + "/release.json"),
+                                    (candidate, remote_release + "/gateway-nginx.conf"),
+                                    (ROOT / "deploy/backend/compose.yaml", remote_release + "/deploy/compose.yaml"),
+                                    (ROOT / "deploy/backend/nginx.conf", remote_release + "/deploy/nginx.conf")]:
+            run(["scp", "-q", str(source), args.host + ":" + destination])
+        expected = hashlib.sha256(current).hexdigest()
+        activate = f'''set -eu
+root={shlex.quote(REMOTE_ROOT)}
+release={shlex.quote(remote_release)}
+gateway={shlex.quote(GATEWAY)}
+exec 9>"$root/.deploy.lock"
+flock -n 9
+previous=$(readlink "$root/current" || true)
+for name in compose.yaml nginx.conf; do
+    if [ -f "$root/deploy/$name" ]; then cp -p "$root/deploy/$name" "$release/$name.previous"; fi
+    cp "$release/deploy/$name" "$root/deploy/$name"
+done
+chmod 755 "$root" "$root/releases" "$release" "$release/public" "$root/deploy"
+chmod 644 "$root/deploy/compose.yaml" "$root/deploy/nginx.conf"
+ln -s "releases/{release}" "$root/current.next"
+mv -Tf "$root/current.next" "$root/current"
+cd "$root/deploy"
+if ! docker compose up -d --force-recreate --wait --wait-timeout 45; then
+    if [ -n "$previous" ]; then
+        for name in compose.yaml nginx.conf; do cp "$release/$name.previous" "$root/deploy/$name"; done
+        ln -s "$previous" "$root/current.rollback"
+        mv -Tf "$root/current.rollback" "$root/current"
+        docker compose up -d --force-recreate --wait --wait-timeout 45
+    fi
+    exit 1
+fi
+curl --fail --silent --show-error http://127.0.0.1:18002/healthz
+[ "$(curl --fail --silent --show-error http://127.0.0.1:18002/index.html | sha256sum | cut -d ' ' -f1)" = {hashes['index.html']} ]
+[ "$(sha256sum "$gateway" | cut -d ' ' -f1)" = {expected} ] || {{ echo 'Gateway changed; retry after reviewing it' >&2; exit 1; }}
+cp -p "$gateway" "$release/gateway.previous.conf"
+cp "$release/gateway-nginx.conf" "$gateway"
+if ! docker exec transagent-subapp-gateway nginx -t; then
+    cp "$release/gateway.previous.conf" "$gateway"
+    exit 1
+fi
+docker exec transagent-subapp-gateway nginx -s reload
+curl --fail --silent --show-error http://10.10.180.26:8013/healthz
+'''
+        run([*ssh, "sh -s"], input=activate.encode())
+        if fetch(PUBLIC) != (public / "index.html").read_bytes():
+            raise ValueError("Public mirror index does not match the Pages artifact")
+        print(json.dumps({key: record[key] for key in ["public", "revision", "pages_run", "release"]}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--host", default="backend", help="SSH host alias")
+    parser.add_argument("--run-id", type=int, help="Successful Pages workflow run; defaults to the latest")
+    arguments = parser.parse_args()
+    if not re.fullmatch(r"[A-Za-z0-9_.@-]+", arguments.host):
+        parser.error("Invalid SSH host")
+    deploy(arguments)

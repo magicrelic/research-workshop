@@ -1,0 +1,30 @@
+name: research-workshop
+services:
+  web:
+    image: transagent-subapp-gateway:1.0.0
+    container_name: research-workshop-web
+    restart: unless-stopped
+    init: true
+    network_mode: host
+    user: "101:101"
+    entrypoint: ["nginx"]
+    command: ["-g", "daemon off;"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 128
+    mem_limit: 128m
+    tmpfs:
+      - /tmp:size=32m,mode=1777,uid=101,gid=101
+    volumes:
+      - ../:/srv/workshop:ro,z
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro,z
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:18002/healthz | grep -q '\"status\":\"ok\"'"]
+      interval: 15s
+      timeout: 5s
+      start_period: 3s
+      retries: 3
+    logging:
+      driver: json-file
+      options: {max-size: 20m, max-file: "3"}

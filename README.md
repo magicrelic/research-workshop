@@ -2,7 +2,7 @@
 
 围绕国奖回顾、部委战略、研究前沿、产业应用四个一级主题组织的可检索阅读站点。
 
-在线地址：<https://magicrelic.github.io/research-workshop/>。浏览器标题固定为“科研与产品方向”。
+公网入口：<https://transagent.sutpc.com/subapp/research-workshop/>；GitHub Pages：<https://magicrelic.github.io/research-workshop/>。浏览器标题固定为“科研与产品方向”。发布方法和服务配置见[部署与回滚](deploy/backend/README.md)。
 
 网站包含5408项国奖；研究前沿包括五个前沿方向的研究问题与前沿进展；产业应用展示全球与中国先进成果，按国奖页面领域平级分类；战略资料覆盖国家、中央两办与五个部委，按战略政策、科研项目、创新载体和工程示范组织。资料类型、年度、主责和实施状态分别保留。
 
