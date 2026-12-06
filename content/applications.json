@@ -141,6 +141,30 @@
     "html": "<p><strong>企业：</strong> 中交集团、中交信科<br />\n<strong>应用单位：</strong> 中交集团及所属企业<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>中交信科（中国交通信息科技集团有限公司）将交通基建数据治理、交融模型训练和智能体搭建组织为共享平台，支撑设计、施工、养护及运营应用。行业数据集提供专业知识，平台连接模型、知识库、业务接口及工具编排，并支持组织权限和应用发布管理。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：交融与所属单位发布的14款垂域模型已形成数据、模型、平台和应用相衔接的产品体系。</p>\n<h4>应用规模</h4>\n<p>2026年半年报报道披露，交融1.0累计调用超过2600亿Token；同年9月北京市公开介绍基建领域已建成80个场景、在建104个场景。</p>\n<h4>行业带动</h4>\n<p>国家数据局2025年案例披露已赋能50余家企业；2026年进一步形成与所属单位协同的14款垂域模型。</p>\n<h4>行业趋势</h4>\n<p>工程集团的AI建设由单点助手转向共性平台与专业企业场景协同，数据、工具和知识可在多个项目间复用。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nda.gov.cn/sjj/ywpd/szkjyjcss/1126/20251126151100416711695_pc.html\">国家数据局交融模型与行业数据集应用案例</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://c4ai.ccccltd.cn/open-doc/article/r7e421fru/\">交融开放平台智能体产品文档</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.cs.com.cn/ssgs/01/2026/09/02/detail_2026090210036508.html\">中国证券报中国交建半年报报道</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://invest.beijing.gov.cn/zwgk/sqgzdt/202609/t20260922_4876054.html\">北京市投资促进服务局中交信科场景进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.guandian.cn/article/20261119/630372.html\">中交信科人工智能中心及垂域模型进展</a>。</p>"
   },
   {
+    "id": "T75",
+    "title": "高德云睿：时空数据、行业Skill与智能体分层交付",
+    "date": "2026-08-18",
+    "url": "https://yunai.amap.com/",
+    "domains": [
+      "信息科学",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [],
+    "organization": "高德地图",
+    "operators": [],
+    "stage": "推广应用",
+    "summary": "地图服务开始交付行业任务，时空数据、专业方法与智能体的分层组合使同一底座能够支撑多种业务产品。",
+    "application_scope": [
+      "交通、文旅、产业、充电、商业",
+      "数据接口、行业Skill与独立智能体"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
+    "category": "信息科学",
+    "html": "<p><strong>企业：</strong> 高德地图<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>以MCP提供可调用的时空数据，以Skill封装行业方法，再形成面向岗位的Agent，支持独立应用及嵌入企业AI工作台。时空基模、行业数据融合与智能体研发引擎共同连接数据查询、分析计算和报告生成。</p>\n<h4>最新进展</h4>\n<p>2026-08-18：2026年8月发布时空智能体平台，形成交通、文旅、产业、充电、商业五类行业智能体；官网现分别列出问道、览客、产业大脑、神算和问店。</p>\n<h4>应用规模</h4>\n<p>面向开发者、企业和业务人员，提供交通治理、商业经营、产业园区、充电网络与景区分析服务。</p>\n<h4>行业带动</h4>\n<p>问道Skill已被浙诚数据、合本字节等交通行业服务商用于封装自身方法并向交管客户推广；平台支持接入阿里云百炼等AI生态。</p>\n<h4>行业趋势</h4>\n<p>时空数据厂商从出售接口扩展到封装行业方法和交付任务结果，专业服务商可在共性底座上形成差异化产品。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://yunai.amap.com/\">高德云睿官方产品与技术资料</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ithome.com/0/991/190.htm\">高德云睿与五类智能体发布报道</a>。</p>"
+  },
+  {
     "id": "T01",
     "title": "Google AlphaEvolve：算法智能体进入物流与软件生产",
     "date": "2026-07-10",
@@ -345,6 +369,30 @@
     "benefits_summary": "",
     "category": "国土资源",
     "html": "<p><strong>企业：</strong> 超图软件<br />\n<strong>应用阶段：</strong> 研发验证</p>\n<h4>关键突破</h4>\n<p>自然语言任务可拆分为空间分析、数据质检、遥感提取与制图步骤，连接专业GIS工具和技能库。桌面AgentX与服务端AgentX Server互补；服务端提供工作流、长规划和循环推理模式。</p>\n<h4>最新进展</h4>\n<p>2026-09-23：2026年5月发布AgentX桌面Pre-Beta及服务端更新；9月联合鲲鹏推出空间智能服务器一体机方案。</p>\n<h4>行业趋势</h4>\n<p>GIS竞争延伸到专业技能、数据接入、任务执行及国产软硬件一体交付。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.supermap.com/zh-cn/a/news/2_5067.html\">超图2026产品发布</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.supermap.com/zh-cn/a/news/2_5271.html\">超图与鲲鹏联合方案</a>。</p>"
+  },
+  {
+    "id": "T81",
+    "title": "高德千舆：空间语义与计算工具支撑自然语言分析",
+    "date": "2026-09-23",
+    "url": "https://developer.cloud.tencent.com/article/2752458",
+    "domains": [
+      "国土资源",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [],
+    "organization": "高德地图",
+    "operators": [],
+    "stage": "推广应用",
+    "summary": "空间服务由API拼接进入任务交付，数据语义、空间运算和业务推理的连接成为专业分析智能体的核心。",
+    "application_scope": [
+      "面向企业和开发者",
+      "选址、区域研判与空间分析"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
+    "category": "国土资源",
+    "html": "<p><strong>企业：</strong> 高德地图<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>以点、线、面和动态数据构建可计算空间体系，通过数据、计算、业务三层推理支持自然语言选址、区域分析与热度洞察。企业披露截至2026年8月数据底座涵盖8000万余POI、500万余公里道路及7500平方千米三维模型；智能体据此锚定时空范围、组织数据并进行运算验证。上述数量为数据资源规模。</p>\n<h4>最新进展</h4>\n<p>2026-09-23：2026年9月23日发布千舆空间智能开放平台；高德开放平台已将千舆、Skill、CLI与MCP列为AI能力入口。MCP官方文档同时支持将行程和点位生成私有地图并衔接导航等出行操作。</p>\n<h4>应用规模</h4>\n<p>面向企业和开发者，提供选址、区域研判、热度洞察等空间分析任务服务。</p>\n<h4>行业带动</h4>\n<p>开放平台以标准工具和智能体连接空间分析及终端应用，扩展开发者可复用的位置服务能力。</p>\n<h4>行业趋势</h4>\n<p>地图开发由逐项调用接口扩展到空间任务编排，数据语义与专业计算共同构成行业智能体的基础服务。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://developer.cloud.tencent.com/article/2752458\">高德地图开放平台千舆发布与空间数据技术介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://lbs.amap.com/api/mcp-server/summary\">高德开放平台MCP Server官方文档</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://lbs.amap.com/\">高德开放平台AI产品与工具入口</a>。</p>"
   },
   {
     "id": "T54",
@@ -686,6 +734,31 @@
     "html": "<p><strong>企业：</strong> 宁德时代<br />\n<strong>应用单位：</strong> 厦门实证储能科技研究院<br />\n<strong>应用地区：</strong> 中国福建厦门（整站实证）<br />\n<strong>应用阶段：</strong> 研发验证</p>\n<h4>关键突破</h4>\n<p>能量仓与功率仓解耦，配套钠电专用PCS控压与BMS。发布测试给出−20℃容量保持率逾92%、25℃循环15000次；故障定位隔离200毫秒、非故障区恢复150毫秒。专门适配钠电的PCS控压与BMS，模块化分离能量仓和功率仓，支持不同储能时长配置。</p>\n<h4>最新进展</h4>\n<p>2026-06-22：2026年6月发布天恒钠电及整站实证能力；单套设备设计能量逾30MWh。发布安排为9月首交、全年1GWh出货。</p>\n<h4>应用规模</h4>\n<p>在厦门开展全尺寸、整站级验证。</p>\n<h4>行业趋势</h4>\n<p>能源先进成果延伸到材料、功率电子和整站控制的联合创新，影响低温储能与电网友好型场站设计。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.catl.com/news/10052.html\">CATL产品发布</a>。</p>"
   },
   {
+    "id": "T79",
+    "title": "高德神算：充电站选址、定价与运营分析共用时空能力",
+    "date": "2026-11-10",
+    "url": "https://finance.sina.com.cn/tob/2026-07-01/doc-inifiaeq0934235.shtml",
+    "domains": [
+      "能源",
+      "交通运输",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [],
+    "organization": "高德地图",
+    "operators": [],
+    "stage": "推广应用",
+    "summary": "充电投资与运营开始共用出行需求和站点供给分析，数据服务由找桩入口延伸到运营商的选址与定价决策。",
+    "application_scope": [
+      "面向充电运营商、车企与能源企业",
+      "选址、定价与站点运营分析"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
+    "category": "能源",
+    "html": "<p><strong>企业：</strong> 高德地图<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>神算Agent将出行数据、充电网络和经营算法组合，提供流量洞察、智能选址、智能定价及市场洞察。通过自然语言生成区域车流、供需和投资分析，支持独立Agent、MCP能力调用及私有化共建。</p>\n<h4>最新进展</h4>\n<p>2026-11-10：2026年7月发布；11月华体科技与高德签署神算AGENT服务战略协议，计划引入选址研判、运营调优并推动充电地图与重卡超充平台互通。</p>\n<h4>应用规模</h4>\n<p>服务对象包括充电运营商、车企与能源企业；分析覆盖候选区域、站点、枪数、进站车辆和补能供需。</p>\n<h4>行业带动</h4>\n<p>华体科技已签署服务战略协议，拟将神算能力接入客户服务与重卡超充管理；合作处于协议推进阶段。</p>\n<h4>行业趋势</h4>\n<p>地图与充电运营平台的合作从站点展示进入投建和运营辅助，交通需求成为能源服务的重要决策输入。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://finance.sina.com.cn/tob/2026-07-01/doc-inifiaeq0934235.shtml\">新浪科技高德神算Agent产品发布报道</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://yunai.amap.com/\">高德云睿官方产品与技术资料</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://finance.sina.com.cn/jjxw/2026-11-10/doc-iniyfeck9432007.shtml\">证券时报华体科技与高德神算战略协议报道</a>。</p>"
+  },
+  {
     "id": "T10",
     "title": "优必选Walker S2：自主换电与工业人形机器人交付",
     "date": "2026-04-14",
@@ -980,6 +1053,76 @@
     "benefits_summary": "文件解析准确率超90%，编审效率提升超50%。",
     "category": "计算机与自动控制",
     "html": "<p><strong>企业：</strong> 中交（厦门）电子商务有限公司<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>连接招标文件解析、投标资料管理和废标风险审核，支持自定义业务规则与本地化部署。OCR、自然语言处理和大模型结合行业废标规则库，形成编写与审核联动的工作流。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：已用于工程基建投标文件编审，审查结果由投标人员复核。</p>\n<h4>应用规模</h4>\n<p>应用于工程基建领域的投标资料管理、编制和审查业务。</p>\n<h4>应用成效</h4>\n<p>招标文件解析准确率达到90%以上，编审效率提升50%以上。</p>\n<h4>行业趋势</h4>\n<p>基础设施企业的专业软件向业务规则、知识和人工确认结合的智能体工作流演进。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xxgk.mot.gov.cn/2020/jigou/kjs/202611/P020261119536850405478.pdf#page=78\">交通运输部智能体应用案例，PDF第78页</a>。</p>"
+  },
+  {
+    "id": "T77",
+    "title": "高德问店：门店选址与经营分析成为可调用专业服务",
+    "date": "2026-08-18",
+    "url": "https://yunai.amap.com/",
+    "domains": [
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [],
+    "organization": "高德地图",
+    "operators": [],
+    "stage": "规模应用",
+    "summary": "商业空间分析从GIS操作扩展到业务人员直接使用，点位比较、客群匹配和经营评估可以组合为标准化交付。",
+    "application_scope": [
+      "超500家连锁品牌及中小商家",
+      "选址、立项与门店经营分析"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
+    "category": "计算机与自动控制",
+    "html": "<p><strong>企业：</strong> 高德地图<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>通过自然语言调用客流、POI、商圈和门店分析，连接位置推荐、候选点位对比、开店立项及经营诊断。专业业务Skill组织时空数据和经营分析，支持报告生成及PC、移动端协同，使用者可连续追问和比较候选方案。</p>\n<h4>最新进展</h4>\n<p>2026-08-18：官网记录2026年7月正式发布，并与网商银行生意金卡开展权益合作；8月发布报道披露已有超过500家连锁品牌及中小商家使用。</p>\n<h4>应用规模</h4>\n<p>截至2026年8月发布报道，使用方包括超过500家连锁品牌及中小商家。该数量为客户口径，不是门店数量。</p>\n<h4>行业带动</h4>\n<p>问店进入网商银行生意金卡权益体系，并提供可供AI工作台调用的商业分析能力，拓展至中小经营者与生态平台。</p>\n<h4>行业趋势</h4>\n<p>空间分析的采购对象从专业GIS团队扩展到拓店、加盟和运营岗位，行业数据与经营方法形成持续服务。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://yunai.amap.com/\">高德云睿官方产品与技术资料</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.cnu.com.cn/digital/202608/282004.html\">高德问店客户覆盖与商业智能体发布报道</a>。</p>"
+  },
+  {
+    "id": "T78",
+    "title": "高德产业大脑：以企业活动与空间关联支撑园区研判",
+    "date": "2026-08-18",
+    "url": "https://yunai.amap.com/",
+    "domains": [
+      "计算机与自动控制",
+      "信息科学"
+    ],
+    "region": "中国",
+    "locations": [],
+    "organization": "高德地图",
+    "operators": [],
+    "stage": "推广应用",
+    "summary": "园区分析开始连接企业经营与空间活动，产业集聚、楼宇价值和企业活跃度能够在同一分析任务中关联。",
+    "application_scope": [
+      "面向产业园区与楼宇运营管理",
+      "企业活跃度、产业集聚与招商研判"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
+    "category": "计算机与自动控制",
+    "html": "<p><strong>企业：</strong> 高德地图<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将企业、楼宇和产业空间关系接入智能体，面向园区运营提供企业健康度、楼宇经济和产业集聚分析。结合人流、车流、灯光强度与经营指标评估企业状态，按楼宇入驻、税收和业态分布形成空间研判。</p>\n<h4>最新进展</h4>\n<p>2026-08-18：作为云睿五类行业智能体之一发布；官网以产业大脑展示企业健康、楼宇经济、产业集聚及招商补链建议。</p>\n<h4>应用规模</h4>\n<p>服务对象为产业园区、楼宇及产业运营管理方，分析单元包括企业、楼宇和产业集聚片区。</p>\n<h4>行业趋势</h4>\n<p>产业数字化由静态企业名录扩展到经营活动与空间关系的联合分析，数据产品进一步面向园区运营决策。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://yunai.amap.com/\">高德云睿官方产品与技术资料</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ithome.com/0/991/190.htm\">高德云睿与五类智能体发布报道</a>。</p>"
+  },
+  {
+    "id": "T80",
+    "title": "高德览客：客流、消费偏好与景区运营分析融合",
+    "date": "2026-08-18",
+    "url": "https://yunai.amap.com/",
+    "domains": [
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [],
+    "organization": "高德地图",
+    "operators": [],
+    "stage": "推广应用",
+    "summary": "文旅空间分析开始同时处理客流与消费偏好，面向景区经营和客流组织的决策服务成为地图产品的新边界。",
+    "application_scope": [
+      "面向文旅管理与景区运营",
+      "景区比较、消费偏好与客流研判"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
+    "category": "计算机与自动控制",
+    "html": "<p><strong>企业：</strong> 高德地图<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>以览客文旅智能体连接景区热度、区域分布、游客消费偏好和趋势研判，支持景区比较与高峰分析。将出行与文旅时空数据组织为可对话的分析任务，围绕热度、承载、消费和历史趋势生成运营建议。</p>\n<h4>最新进展</h4>\n<p>2026-08-18：文旅智能体作为云睿产品线发布，官网以览客名称展示景区排名、横向对比、消费偏好及客流预警建议。</p>\n<h4>应用规模</h4>\n<p>面向文旅管理者和景区运营方，分析对象包括景区、区域客流及游客消费偏好。</p>\n<h4>行业趋势</h4>\n<p>文旅数据产品从客流展示扩展到动线、业态与服务组织的分析，连接管理者的日常运营任务。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://yunai.amap.com/\">高德云睿官方产品与技术资料</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ithome.com/0/991/190.htm\">高德云睿与五类智能体发布报道</a>。</p>"
   },
   {
     "id": "T41",
@@ -1651,6 +1794,59 @@
     "benefits_summary": "初筛研判约10分钟缩至2分钟内，报送要素完整率超95%。",
     "category": "交通运输",
     "html": "<p><strong>企业：</strong> 中交信科<br />\n<strong>应用单位：</strong> 重庆高速公路监控中心<br />\n<strong>应用地区：</strong> 中国重庆（高速公路监控中心）<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>以事件筛查、事件处置、机电控制和信息报送四类智能体连接高速公路监控业务。多模态模型识别视频内容，路网知识和规则约束支撑事件图像复核、影响分析与处置建议。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：四类智能体已接入监控中心的事件处置业务，支持图像复核、影响分析和报送内容生成。</p>\n<h4>应用规模</h4>\n<p>应用对象为重庆高速公路监控中心的路网事件管控业务。</p>\n<h4>应用成效</h4>\n<p>事件初步筛查研判由约10分钟缩至2分钟以内，报送要素完整率达到95%以上。</p>\n<h4>行业趋势</h4>\n<p>高速运营平台的智能化从检测算法延伸到监控岗位的完整业务任务。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xxgk.mot.gov.cn/2020/jigou/kjs/202611/P020261119536850405478.pdf#page=32\">交通运输部智能体应用案例，PDF第32页</a>。</p>"
+  },
+  {
+    "id": "T76",
+    "title": "高德问道：Traffic Claw升级为交通分析与研判助手",
+    "date": "2026-09-21",
+    "url": "https://yunai.amap.com/",
+    "domains": [
+      "交通运输",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [],
+    "organization": "高德地图",
+    "operators": [],
+    "stage": "推广应用",
+    "summary": "交通分析由人工切换系统转向任务编排，专业指标、数据接口与行业方法的组合能力决定研判产品的交付深度。",
+    "application_scope": [
+      "交警、交通运输管理与规划机构",
+      "交通运行、通勤走廊与OD研判"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
+    "category": "交通运输",
+    "html": "<p><strong>企业：</strong> 高德地图<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>原Traffic Claw现以高德问道提供服务，使用自然语言连接路网分析、运行指标、通勤走廊和OD研判，生成交通分析结果与报告。MCP连接交通数据与工具，Skill组织专业分析步骤；行业方法可进一步封装为可重复调用的工作流。</p>\n<h4>最新进展</h4>\n<p>2026-09-21：高德云睿官网已以问道名称链接trafficclaw.amap.com，展示城市问数、交通健康体检、通勤指标与走廊诊断；行业报道确认其与Traffic Claw的产品沿革。</p>\n<h4>应用规模</h4>\n<p>面向交警、交通运输管理与规划机构；2026年8月展会展示的Traffic Claw内置上百个交通数据接口。</p>\n<h4>行业带动</h4>\n<p>浙诚数据、合本字节等服务商基于问道Skill复用交通数据能力并叠加自身方法，形成行业合作推广。</p>\n<h4>行业趋势</h4>\n<p>交通咨询和规划工具开始将分析方法产品化，服务边界由数据查询扩展到可复用的专业研判任务。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://yunai.amap.com/\">高德云睿官方产品与技术资料</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sohu.com/a/1078826267_649849\">智慧交通对高德问道及前身产品的介绍</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.bism.cn/gzdt/hyxx/202609/t20260915_6710.html\">北京市测绘设计研究院行业速报中的Traffic Claw展示</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ithome.com/0/991/190.htm\">高德云睿与五类智能体发布报道</a>。</p>"
+  },
+  {
+    "id": "T82",
+    "title": "高德云控红绿灯：导航感知支撑路口信号优化",
+    "date": "2026-11-20",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261117_4948996.html",
+    "domains": [
+      "交通运输",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [
+      "中国北京朝阳",
+      "中国北京丰台"
+    ],
+    "organization": "高德地图",
+    "operators": [
+      "北京交管部门"
+    ],
+    "stage": "推广应用",
+    "summary": "导航端动态感知开始支撑路口配时优化，交通数据服务进入控制决策并形成可量化的现场通行改善。",
+    "application_scope": [
+      "北京朝阳、丰台等区域",
+      "近百个路口"
+    ],
+    "application_period": "2026-11-16起上线试点（北京）",
+    "benefits_summary": "实测相关路口平均停车时长下降19.4%，通行效率平均提升19%。",
+    "category": "交通运输",
+    "html": "<p><strong>企业：</strong> 高德地图<br />\n<strong>应用单位：</strong> 北京交管部门<br />\n<strong>应用地区：</strong> 中国北京朝阳；中国北京丰台<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>在无需新增摄像头等路侧设备的条件下，利用高德车流感知和交通推演为交警提供信号配时优化建议，并向导航用户提示通行变化。将导航交通数据与交管信号业务连接，按实际流量调整绿灯分配或放行方式，驾驶端通过语音与地图感知优化结果。</p>\n<h4>最新进展</h4>\n<p>2026-11-20：2026年11月16日起与北京交管部门合作上线，已覆盖朝阳、丰台等区域近百个路口。</p>\n<h4>应用规模</h4>\n<p>北京朝阳、丰台等区域近百个路口；具名示例包括驹子房路与高杨树中街、太阳宫北街与西坝河路口。</p>\n<h4>应用时间</h4>\n<p>2026-11-16起上线试点（北京）</p>\n<h4>应用成效</h4>\n<p>公开实测披露相关路口平均停车时长下降19.4%，通行效率平均提升19%。驹子房路与高杨树中街路口通行流量提升15.6%、平均停车时长下降23.3%；太阳宫北街与西坝河路口分别为提升11%和下降28.9%。</p>\n<h4>行业带动</h4>\n<p>近百路口已形成现场应用；导航端同步提供信号优化提示，将交管运行与出行服务连接。</p>\n<h4>行业趋势</h4>\n<p>地图企业进入城市信号优化服务，通过广域感知与交管系统协作实现轻量化现场改进，平台数据与控制专业能力进一步结合。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261117_4948996.html\">北京市政府转载北京日报云控红绿灯应用报道</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.jwview.com/jingwei/html/11-20/697884.shtml\">中国新闻网北京云控红绿灯上线试点报道</a>。</p>"
   },
   {
     "id": "T13",
