@@ -141,7 +141,7 @@
         columns=[column("department","部门",12,true),column("year","年份",7,true),column("specialty","专项",21,true),column("title","项目",33,false,item=>`${titleCell(item)}${item.code?`<span class="award-code">${esc(item.code)}</span>`:""}`),column("units","单位",27,true,item=>entityCell(item.units,2,"家"))];
         placeholder="搜索项目、专项、承担或参与单位、编号";
       } else if(tab.dataset==="engineering") {
-        columns=[column("years","年份",9,true,item=>item.years.map(esc).join("<br>")),column("title","工程示范",29,false,item=>titleCell(item)),column("summary","主要任务",44),column("issuers","组织部门",18,true,item=>publisherCell(item.issuers))];
+        columns=[column("issuers","部门",18,true,item=>publisherCell(item.issuers)),column("years","年份",8,true,item=>item.years.map(esc).join("<br>")),column("title","工程示范",30,false,item=>titleCell(item)),column("summary","主要任务",44)];
         placeholder="搜索工程、年份、项目、地区、行业或单位";
       } else {
         for(const item of items)item.unitsCount=item.raw._unitsCount;
@@ -510,18 +510,25 @@
   let rowSequence=0;
   function renderRows(view,items,scroll) {
     const sequence=++rowSequence,body=$("#list-rows"),scroller=$("#list-scroll");
+    const engineering=view.dataset==="engineering",groupCount=engineering?items.filter((item,index)=>item.programme_group&&item.programme_group!==items[index-1]?.programme_group).length:0;
     let restore=scroll;
     const cancelRestore=()=>{restore=null;};
     const cleanup=()=>{scroller.removeEventListener("wheel",cancelRestore);scroller.removeEventListener("pointerdown",cancelRestore);};
     if(scroll>0){scroller.addEventListener("wheel",cancelRestore,{passive:true});scroller.addEventListener("pointerdown",cancelRestore,{passive:true});}
-    body.replaceChildren();body.removeAttribute("aria-busy");body.closest("table").setAttribute("aria-rowcount",String(items.length+1));
+    body.replaceChildren();body.removeAttribute("aria-busy");body.closest("table").setAttribute("aria-rowcount",String(items.length+groupCount+1));
     if(!items.length){body.innerHTML=`<tr><td colspan="${view.columns.length}" class="empty-state"><strong>没有匹配的条目</strong></td></tr>`;return;}
-    let offset=0;
+    let offset=0,previousGroup;
     body.setAttribute("aria-busy","true");
     const append=()=>{
       if(sequence!==rowSequence||!body.isConnected){cleanup();return;}
-      const batch=items.slice(offset,offset+120);offset+=batch.length;
-      body.insertAdjacentHTML("beforeend",batch.map(item=>`<tr data-entry="${esc(item.id)}">${view.columns.map(col=>`<td class="cell-${col.key}">${col.render?col.render(item):esc(item[col.key])}</td>`).join("")}</tr>`).join(""));
+      const start=offset,batch=items.slice(offset,offset+120);offset+=batch.length;
+      body.insertAdjacentHTML("beforeend",batch.map((item,index)=>{
+        const group=engineering?item.programme_group:null;
+        const heading=group&&group!==previousGroup?`<tr class="engineering-group-heading"><td colspan="${view.columns.length}"><span role="heading" aria-level="2">${esc(group)}</span></td></tr>`:"";
+        previousGroup=group;
+        const groupClass=group?` class="engineering-group-member${items[start+index+1]?.programme_group!==group?" engineering-group-last":""}"`:"";
+        return `${heading}<tr data-entry="${esc(item.id)}"${groupClass}>${view.columns.map(col=>`<td class="cell-${col.key}">${col.render?col.render(item):esc(item[col.key])}</td>`).join("")}</tr>`;
+      }).join(""));
       if(restore!==null){scroller.scrollTop=restore;if(scroller.scrollTop===restore)restore=null;}
       if(offset<items.length)requestAnimationFrame(append);else {body.removeAttribute("aria-busy");cleanup();}
     };
@@ -693,7 +700,7 @@
       }).join("")}</tbody></table></section>`;
     }
     body+=sourceSection(raw.evidence);
-    return {title:raw.title,group:"工程示范",body};
+    return {title:raw.title,group:raw.programme_group||"工程示范",body};
   }
   function engineeringRecordCard(raw,ref) {
     const record=raw.records[ref.record];
