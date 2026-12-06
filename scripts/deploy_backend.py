@@ -140,6 +140,10 @@ release={shlex.quote(remote_release)}
 gateway={shlex.quote(GATEWAY)}
 exec 9>"$root/.deploy.lock"
 flock -n 9
+docker run --rm --network host --read-only --user 101:101 --cap-drop ALL \
+    --security-opt no-new-privileges:true --tmpfs /tmp:mode=1777,uid=101,gid=101 \
+    -v "$root:/srv/workshop:ro,z" -v "$release/deploy/nginx.conf:/etc/nginx/nginx.conf:ro,z" \
+    --entrypoint nginx transagent-subapp-gateway:1.0.0 -t
 previous=$(readlink "$root/current" || true)
 for name in compose.yaml nginx.conf; do
     if [ -f "$root/deploy/$name" ]; then cp -p "$root/deploy/$name" "$release/$name.previous"; fi
