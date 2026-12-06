@@ -30,9 +30,10 @@ def json_command(args):
     return json.loads(run(args, capture=True))
 
 
-def fetch(url):
+def fetch(url, *, direct=False):
     request = urllib.request.Request(url, headers={"Accept-Encoding": "gzip", "User-Agent": "research-workshop-deploy/1"})
-    with urllib.request.urlopen(request, timeout=30) as response:
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({})) if direct else urllib.request.build_opener()
+    with opener.open(request, timeout=30) as response:
         body = response.read()
         return gzip.decompress(body) if response.headers.get("Content-Encoding") == "gzip" else body
 
@@ -140,21 +141,24 @@ release={shlex.quote(remote_release)}
 gateway={shlex.quote(GATEWAY)}
 exec 9>"$root/.deploy.lock"
 flock -n 9
+chmod 755 "$root" "$root/releases" "$release" "$release/public" "$release/deploy" "$root/deploy"
+chmod 644 "$release/deploy/compose.yaml" "$release/deploy/nginx.conf"
 docker run --rm --network host --read-only --user 101:101 --cap-drop ALL \
     --security-opt no-new-privileges:true --tmpfs /tmp:mode=1777,uid=101,gid=101 \
     -v "$root:/srv/workshop:ro,z" -v "$release/deploy/nginx.conf:/etc/nginx/nginx.conf:ro,z" \
     --entrypoint nginx transagent-subapp-gateway:1.0.0 -t
 previous=$(readlink "$root/current" || true)
+recreate=
 for name in compose.yaml nginx.conf; do
+    if ! cmp -s "$root/deploy/$name" "$release/deploy/$name"; then recreate=--force-recreate; fi
     if [ -f "$root/deploy/$name" ]; then cp -p "$root/deploy/$name" "$release/$name.previous"; fi
     cp "$release/deploy/$name" "$root/deploy/$name"
 done
-chmod 755 "$root" "$root/releases" "$release" "$release/public" "$root/deploy"
 chmod 644 "$root/deploy/compose.yaml" "$root/deploy/nginx.conf"
 ln -s "releases/{release}" "$root/current.next"
 mv -Tf "$root/current.next" "$root/current"
 cd "$root/deploy"
-if ! docker compose up -d --force-recreate --wait --wait-timeout 45; then
+if ! docker compose up -d $recreate --wait --wait-timeout 45; then
     if [ -n "$previous" ]; then
         for name in compose.yaml nginx.conf; do cp "$release/$name.previous" "$root/deploy/$name"; done
         ln -s "$previous" "$root/current.rollback"
@@ -176,7 +180,7 @@ docker exec transagent-subapp-gateway nginx -s reload
 curl --fail --silent --show-error http://10.10.180.26:8013/healthz
 '''
         run([*ssh, "sh -s"], input=activate.encode())
-        if fetch(PUBLIC) != (public / "index.html").read_bytes():
+        if fetch(PUBLIC, direct=True) != (public / "index.html").read_bytes():
             raise ValueError("Public mirror index does not match the Pages artifact")
         print(json.dumps({key: record[key] for key in ["public", "revision", "pages_run", "release"]}, ensure_ascii=False))
 

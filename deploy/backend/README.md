@@ -36,6 +36,8 @@ python3 scripts/deploy_backend.py
 python3 scripts/deploy_backend.py --run-id <运行编号>
 ```
 
+内容更新通过原子切换版本目录生效；容器配置没有变化时保持原容器运行。
+
 命令从 GitHub Actions 下载 `github-pages` 构建产物，核对 GitHub Pages 当前首页、内容版本及资源校验值，再发布至 backend。只分发该静态产物，不复制研究工作区、内部文档、原始资料、账号或密钥。
 
 GitHub Actions 负责发布 GitHub Pages；公网副本由上述命令更新。每次页面更新均需完成两站发布与验证，不以单站更新代替。
