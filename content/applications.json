@@ -42,7 +42,7 @@
     "locations": [
       "中国广东深圳"
     ],
-    "organization": "深圳市政务服务和数据管理局",
+    "organization": "深智城集团",
     "operators": [
       "深圳市政务服务和数据管理局"
     ],
@@ -55,7 +55,7 @@
     "application_period": "2025-02起",
     "benefits_summary": "2026年6月：问答一次解答精准率逾94%，用户满意度逾92%。",
     "category": "信息科学",
-    "html": "<p><strong>企业：</strong> 深圳市政务服务和数据管理局<br />\n<strong>应用单位：</strong> 深圳市政务服务和数据管理局<br />\n<strong>应用地区：</strong> 中国广东深圳<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将咨询、预约、辅助申报、查询和部分事项办理接入统一AI服务入口。政务知识、业务语义和任务编排连接办事系统，疑难事项由专业人工客服承接。</p>\n<h4>最新进展</h4>\n<p>2026-12-01：2026年12月发布AI原生超级政务智能体架构；新增记忆、技能、网关等能力按2027—2029年计划建设。</p>\n<h4>应用规模</h4>\n<p>截至2026年12月1日，注册用户逾220万，智能服务逾820万次。</p>\n<h4>应用时间</h4>\n<p>2025-02起</p>\n<h4>应用成效</h4>\n<p>2026年6月披露应答率逾98%、问答一次解答精准率逾94%、满意度逾92%；指标对应客服服务，服务次数涵盖多类交互。</p>\n<h4>行业带动</h4>\n<p>专业人工客服联动6个部门及各区政务服务中心，覆盖90%以上咨询业务领域。</p>\n<h4>行业趋势</h4>\n<p>数字政府从共享问答服务向统一任务执行和跨部门办事平台演进。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13090642.html\">深圳政数局服务运行及新架构</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/mpost_12802953.html\">深圳智能客服服务表现</a>。</p>"
+    "html": "<p><strong>企业：</strong> 深智城集团<br />\n<strong>应用单位：</strong> 深圳市政务服务和数据管理局<br />\n<strong>应用地区：</strong> 中国广东深圳<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将咨询、预约、辅助申报、查询和部分事项办理接入统一AI服务入口。深智城办事智能体提供支撑，政务知识、业务语义和任务编排连接办事系统，疑难事项由专业人工客服承接。</p>\n<h4>最新进展</h4>\n<p>2026-12-01：2026年12月发布AI原生超级政务智能体架构；新增记忆、技能、网关等能力按2027—2029年计划建设。</p>\n<h4>应用规模</h4>\n<p>截至2026年12月1日，注册用户逾220万，智能服务逾820万次。</p>\n<h4>应用时间</h4>\n<p>2025-02起</p>\n<h4>应用成效</h4>\n<p>2026年6月披露应答率逾98%、问答一次解答精准率逾94%、满意度逾92%；指标对应客服服务，服务次数涵盖多类交互。</p>\n<h4>行业带动</h4>\n<p>专业人工客服联动6个部门及各区政务服务中心，覆盖90%以上咨询业务领域。</p>\n<h4>行业趋势</h4>\n<p>数字政府从共享问答服务向统一任务执行和跨部门办事平台演进。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13090642.html\">深圳政数局服务运行及新架构</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/mpost_12802953.html\">深圳智能客服服务表现</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.smartcitysz.com/home/newsDetails?newsId=182\">深智城城市智能体平台与公共支撑运营披露</a>。</p>"
   },
   {
     "id": "T51",
@@ -85,6 +85,34 @@
     "benefits_summary": "截至2026-08，平台累计服务融资10316.33亿元，首贷企业逾13万家。",
     "category": "信息科学",
     "html": "<p><strong>企业：</strong> 深圳征信服务有限公司、深智城集团<br />\n<strong>应用单位：</strong> 深圳征信服务有限公司；合作商业银行<br />\n<strong>应用地区：</strong> 中国广东深圳<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>公共信用与商业数据连接企业画像、信贷报告和可联合建模的AI特征平台。融合工商、司法、税务、海关、电力及信贷数据，按企业与时间组织多维特征。</p>\n<h4>最新进展</h4>\n<p>2026-09-15：信用决策特征平台已进入银行联合建模应用，2026年9月发布最新运营数据。</p>\n<h4>应用规模</h4>\n<p>对接58家商业银行、50余款数据征信产品，累计调用逾2.41亿次；平台累计服务企业逾97万家。</p>\n<h4>应用时间</h4>\n<p>基础平台：2022-01起</p>\n<h4>应用成效</h4>\n<p>自2022年1月运营至2026年8月，累计服务融资10316.33亿元，其中首贷企业逾13万家；融资额为综合平台服务规模。</p>\n<h4>行业带动</h4>\n<p>14家银行参与联合建模，形成32个定制模型，拓展了银行与公共数据运营方的联合开发。</p>\n<h4>行业趋势</h4>\n<p>公共数据运营向高频数据产品、联合建模和持续信用服务拓展。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://finance.sina.com.cn/roll/2026-09-15/doc-inirxats8584621.shtml\">深圳金融发布平台运营数据</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://credit.zs.gov.cn/NEWXYDTDETAIL/44de8ab30b844b95b01cbeca81fcfcdb/.html\">信用中山转载深圳特区报</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sz.gov.cn/szzsj/gkmlpt/content/12/12927/post_12927003.html\">深圳政数局公共数据运营实绩</a>。</p>"
+  },
+  {
+    "id": "T59",
+    "title": "深智城城市智能体：统一工程平台与公共AI服务",
+    "date": "2026-10-14",
+    "url": "https://www.smartcitysz.com/home/newsDetails?newsId=182",
+    "domains": [
+      "信息科学",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [
+      "中国广东深圳"
+    ],
+    "organization": "深智城集团",
+    "operators": [
+      "深圳市党政机关"
+    ],
+    "stage": "规模应用",
+    "summary": "城市AI的产品边界由单项助手扩展为共享工程平台；统一数据、知识、编排和评测能力支撑跨部门复用。",
+    "application_scope": [
+      "公共AI平台：75家机关、140个场景",
+      "累计调用超1.7亿次，截至2026-05"
+    ],
+    "application_period": "",
+    "benefits_summary": "公司披露：公文分办、拟办辅助场景提效超30%。",
+    "category": "信息科学",
+    "html": "<p><strong>企业：</strong> 深智城集团<br />\n<strong>应用单位：</strong> 深圳市党政机关<br />\n<strong>应用地区：</strong> 中国广东深圳<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>iCity AgenticOS将语料治理、智能体编排、多模态知识和自动评测集成，面向办事、办公、决策、惠企及监管。以城市智能中枢提供共享能力，通过可复用组件接入各部门业务。</p>\n<h4>最新进展</h4>\n<p>2026-10-14：5月发布iCity AgenticOS及五类城市智能体；10月进一步展示智启数字孪生城市智能体平台与AI中台。</p>\n<h4>应用规模</h4>\n<p>截至2026年5月，集团建设运营的深圳市人工智能公共支撑平台已服务75家党政机关、140个场景，累计调用超过1.7亿次。上述为公共平台累计量。</p>\n<h4>应用成效</h4>\n<p>公司披露，公文智能分办和拟办辅助的办公场景提效超过30%。</p>\n<h4>行业带动</h4>\n<p>共享平台支撑政务、医疗、住建和交通等领域；工程组件可在多部门智能体建设中复用。</p>\n<h4>行业趋势</h4>\n<p>数字政府企业由项目集成延伸至共享AI底座、智能体产品及持续运营。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.smartcitysz.com/home/newsDetails?newsId=182\">深智城城市智能体平台与公共支撑运营披露</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.smartcitysz.com/home/newsDetails?newsId=210\">深智城城市级AI基础设施及智启平台披露</a>。</p>"
   },
   {
     "id": "T01",
@@ -312,6 +340,32 @@
     "benefits_summary": "",
     "category": "国土资源",
     "html": "<p><strong>企业：</strong> Esri<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>在专业GIS内连接自然语言、数据与分析工具，并向外部智能体开放地理能力。助手生成专业代码、查询和工作流；地图智能体根据图层及空间数据调用分析工具。</p>\n<h4>最新进展</h4>\n<p>2026-06-24：2026年6月Survey123、Business Analyst与翻译助手正式可用；ArcGIS Pro助手及地图智能体组件仍为Beta。</p>\n<h4>行业趋势</h4>\n<p>空间软件从面向人员的工具界面扩展为智能体可调用的数据与计算平台。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.esri.com/arcgis-blog/products/arcgis-online/geoai/whats-new-in-ai-assistants-june-2026\">Esri助手版本与可用性</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.esri.com/about/newsroom/arcnews/the-next-era-of-ai-and-arcgis\">Esri空间智能体产品方向</a>。</p>"
+  },
+  {
+    "id": "T65",
+    "title": "数字政通eGovaAgent：建筑垃圾监管进入多源关联与任务处置",
+    "date": "2026-08-21",
+    "url": "https://egova.com.cn/news/view?id=965",
+    "domains": [
+      "生态环境",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [
+      "中国（省级建筑垃圾监管试点，省份未公开）"
+    ],
+    "organization": "数字政通",
+    "operators": [],
+    "stage": "研发验证",
+    "summary": "城市治理智能体的价值转向多源数据关联和处置流程执行，建筑垃圾监管已形成省级项目试点。",
+    "application_scope": [
+      "省级试点：2658个工地、15005辆车",
+      "累计分析83.9万份联单"
+    ],
+    "application_period": "",
+    "benefits_summary": "企业试点：预警平均3小时缩至15分钟，异常识别准确率超90%。",
+    "category": "生态环境",
+    "html": "<p><strong>企业：</strong> 数字政通<br />\n<strong>应用地区：</strong> 中国（省级建筑垃圾监管试点，省份未公开）<br />\n<strong>应用阶段：</strong> 研发验证</p>\n<h4>关键突破</h4>\n<p>将电子联单、车辆轨迹、视频、遥感和无人机线索关联，支持异常识别、责任对象定位和任务流转。智能体调用业务数据与监管接口，将风险线索组织为派发、整改、复查和评价任务。</p>\n<h4>最新进展</h4>\n<p>2026-08-21：省级监管试点已累计分析839257份联单、发现31631条异常线索；项目未公开省名。</p>\n<h4>应用规模</h4>\n<p>试点接入2658个工地、629家运输企业、15005辆运输车辆及1449个消纳场。</p>\n<h4>应用成效</h4>\n<p>企业披露，异常预警平均用时由人工发现的3小时缩至15分钟；经人工核查，异常识别准确率超过90%。指标对应该匿名省级试点。</p>\n<h4>行业趋势</h4>\n<p>智慧城市产品从信息汇聚和看板展示向主动识别、跨数据研判及监管任务执行延伸。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://egova.com.cn/news/view?id=965\">数字政通建筑垃圾监管智能体产品资料</a>。</p>"
   },
   {
     "id": "T21",
@@ -804,6 +858,32 @@
     "html": "<p><strong>企业：</strong> 中控技术<br />\n<strong>应用单位：</strong> 兴发集团湖北兴瑞；湖北三宁化工<br />\n<strong>应用地区：</strong> 中国湖北宜昌；中国湖北枝江<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>把工业时序预训练模型与通用控制系统结合，形成识别、评估、决策和执行的生产闭环。TPT融合多变量、不同时间尺度的过程数据，UCS衔接控制；TPT-OMNIControl协调平稳性、安全、质量与效益。</p>\n<h4>最新进展</h4>\n<p>2026-07-20：中控披露湖北兴瑞接入逾1.5万个监控点、人效提升69%；湖北三宁100万吨/年硫磺制酸装置的日均人工操作由1600余次降至10次以内。</p>\n<h4>应用规模</h4>\n<p>湖北兴瑞接入逾15,000个监控点；湖北三宁应用于100万吨/年硫磺制酸装置。2026年已有两处具名生产现场。</p>\n<h4>应用成效</h4>\n<p>中控现场介绍披露：兴瑞人效提升69%；三宁日均人工操作由1600余次降至10次以内。湖北省经信厅亦报道三宁装置的AI控制应用。</p>\n<h4>行业趋势</h4>\n<p>行业大模型进入真实控制过程，多装置、多目标协同成为国内工业AI的重要推进方向。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.supcon.com/news/1110.html\">中控技术产品与应用进展</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://supcontpt.supcon.com/help/712886830755909\">中控TPT产品文档</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://jxt.hubei.gov.cn/bmdt/rdjj/202605/t20260518_5937843.shtml\">湖北省经信厅现场应用报道</a>。</p>"
   },
   {
+    "id": "T56",
+    "title": "深城交交通数据与信控：持续更新的数据产品支撑自适应调控",
+    "date": "2026-11-25",
+    "url": "https://sutpc.com/cn/news/297.html",
+    "domains": [
+      "计算机与自动控制",
+      "交通运输"
+    ],
+    "region": "中国",
+    "locations": [
+      "中国广东深圳福田"
+    ],
+    "organization": "深城交科技集团",
+    "operators": [],
+    "stage": "推广应用",
+    "summary": "交通AI的可复制性取决于持续更新的数据产品与信控业务衔接；深城交已把数据治理、状态还原和模型调控连接。",
+    "application_scope": [
+      "数据服务：9种交通方式、434类指标、8个模型",
+      "信控验证：深圳福田"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
+    "category": "计算机与自动控制",
+    "html": "<p><strong>企业：</strong> 深城交科技集团<br />\n<strong>应用地区：</strong> 中国广东深圳福田<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将多模态交通数据整理为训练、微调、评估和测试产品，并用于实时自适应信控与智能体。通过统一治理、智能标注和质量评测形成交通表征，再连接运行状态还原与信号策略生成。</p>\n<h4>最新进展</h4>\n<p>2026-11-25：数据集覆盖9种交通方式、434类指标，已支撑8个大模型训练应用；信控成果在深圳福田核心区域验证后向多城推广。</p>\n<h4>应用规模</h4>\n<p>数据集近三年数据占比超过80%，按实时、天、月及季度更新；现场信控应用已覆盖深圳福田等区域。</p>\n<h4>行业带动</h4>\n<p>数据能力已服务交通、应急、能源和低空模型；信控能力由深圳福田向多座城市复制。</p>\n<h4>行业趋势</h4>\n<p>竞争从拥有交通数据转向持续供给可训练、可评估、可接入控制业务的数据产品。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://sutpc.com/cn/news/297.html\">深城交高质量数据集及训练应用披露</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://sutpc.com/cn/news/290.html\">深城交实时自适应信控应用披露</a>。</p>"
+  },
+  {
     "id": "T41",
     "title": "上海RoadNexus：道路病害识别进入派单、处置与复核",
     "date": "2026-11-19",
@@ -859,6 +939,35 @@
     "benefits_summary": "白云项目累计主动发现并协助处置5起燃气泄漏。",
     "category": "土木建筑",
     "html": "<p><strong>企业：</strong> 辰安科技、合肥泽众智能、清华合肥公共安全研究院<br />\n<strong>应用单位：</strong> 广州市白云区城市生命线系统<br />\n<strong>应用地区：</strong> 中国广东广州白云区；中国安徽合肥<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>燃气、供排水、桥隧等风险感知与AI分析接入城市协同处置流程。物联传感、专业风险模型和大模型辅助研判连接监测、预警、处置及反馈。</p>\n<h4>最新进展</h4>\n<p>2026-04-21：2026年披露的2025年度报告介绍智能化产品矩阵及广州白云区运行案例。</p>\n<h4>应用规模</h4>\n<p>2025年末相关方案覆盖全国近百个地市区县，监测逾10万公里地下管网、近400座桥梁；该规模为整体产品体系。</p>\n<h4>应用时间</h4>\n<p>白云项目：2025-07起</p>\n<h4>应用成效</h4>\n<p>广州白云区系统2025年7月投运，至报告期累计主动发现并协助处置5起燃气泄漏；为具名项目运行结果。</p>\n<h4>行业带动</h4>\n<p>合肥模式相关工程联动300余家科技企业，为生命线项目体系的产业协作成果。</p>\n<h4>行业趋势</h4>\n<p>生命线建设由传感器和平台交付延伸到风险运营与跨部门持续处置。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://static.cninfo.com.cn/finalpage/2026-04-21/1225131530.PDF\">辰安科技2025年度ESG报告</a>。</p>"
+  },
+  {
+    "id": "T66",
+    "title": "苏交科智慧检测：多智能体连接试验业务与机器人连续作业",
+    "date": "2026-11-19",
+    "url": "https://xxgk.mot.gov.cn/2020/jigou/kjs/202611/P020261119536850405478.pdf#page=14",
+    "domains": [
+      "土木建筑",
+      "交通运输",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [
+      "中国新疆（独库高速公路中心试验室）"
+    ],
+    "organization": "苏交科集团检测认证有限公司",
+    "operators": [
+      "苏交科母体试验室",
+      "新疆独库高速公路中心试验室"
+    ],
+    "stage": "推广应用",
+    "summary": "工程咨询检测企业把AI推进到试验生产，专业流程编排与机器人调度共同改变检测交付效率。",
+    "application_scope": [
+      "母体试验室、独库高速中心试验室"
+    ],
+    "application_period": "",
+    "benefits_summary": "案例披露：综合人力成本降约60%，单批次检测周期缩短约40%。",
+    "category": "土木建筑",
+    "html": "<p><strong>企业：</strong> 苏交科集团检测认证有限公司<br />\n<strong>应用单位：</strong> 苏交科母体试验室；新疆独库高速公路中心试验室<br />\n<strong>应用地区：</strong> 中国新疆（独库高速公路中心试验室）<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>以多智能体贯通委托、样品处理、试验、报告和档案，连接机器人连续作业。以Harness编排组织检测业务、行业知识和自动化设备任务。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：系统已在母体试验室及新疆独库高速公路中心试验室应用，连接专业检测流程与机器人连续作业。</p>\n<h4>应用规模</h4>\n<p>覆盖企业试验室与高速公路项目中心试验室两类现场。</p>\n<h4>应用成效</h4>\n<p>应用案例披露综合人力成本降低约60%、单批次检测周期缩短约40%，重复性误差控制在2%以内。</p>\n<h4>行业趋势</h4>\n<p>咨询设计企业的AI化由报告辅助扩展到专业作业与自动化装备协同。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xxgk.mot.gov.cn/2020/jigou/kjs/202611/P020261119536850405478.pdf#page=14\">交通运输部智能体应用案例，PDF第14页</a>。</p>"
   },
   {
     "id": "T18",
@@ -1144,6 +1253,198 @@
     "benefits_summary": "平均应急响应90分钟缩至30分钟内；报告编制2小时缩至1分钟内。",
     "category": "交通运输",
     "html": "<p><strong>企业：</strong> 浙江海事局<br />\n<strong>应用单位：</strong> 浙江海事局<br />\n<strong>应用地区：</strong> 中国浙江台州海域<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>自然语言巡检任务连接航线规划、自主起降、船舶绕飞及水上风险识别。云边协同的多模态模型和无人机任务系统结合海事监管数据。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：2026年11月交通运输部报告确认台州海域应用。</p>\n<h4>应用规模</h4>\n<p>应用区域为台州海域，覆盖巡检与水上应急任务。</p>\n<h4>应用成效</h4>\n<p>案例披露应急平均响应时间由90分钟降至30分钟内，巡检报告编制由2小时降至1分钟内。</p>\n<h4>行业趋势</h4>\n<p>低空行业平台由飞行管理延伸到任务执行和业务结果交付。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xxgk.mot.gov.cn/jigou/kjs/202611/P020261119536850405478.pdf#page=69\">交通运输部第二批智能体案例，第59页</a>。</p>"
+  },
+  {
+    "id": "T57",
+    "title": "深城交具身协同：云端智能体连接无人机、网联车与机器人",
+    "date": "2026-11-19",
+    "url": "https://xxgk.mot.gov.cn/2020/jigou/kjs/202611/P020261119536850405478.pdf#page=78",
+    "domains": [
+      "交通运输",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [
+      "中国广东深圳"
+    ],
+    "organization": "深城交科技集团",
+    "operators": [],
+    "stage": "推广应用",
+    "summary": "城市装备智能化正从单机自动化进入跨设备任务协同；云端规划与端侧执行的连接成为设施运维产品的新能力。",
+    "application_scope": [
+      "深圳新质交通设施",
+      "无人机、网联车、机器人协同"
+    ],
+    "application_period": "",
+    "benefits_summary": "深圳应用：运维效率提升40%以上，成本降低20%—30%。",
+    "category": "交通运输",
+    "html": "<p><strong>企业：</strong> 深城交科技集团<br />\n<strong>应用地区：</strong> 中国广东深圳<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将交通大模型的任务理解与无人机、网联车辆、机器人的端侧能力组合，支持协同运输、巡检和应急任务。云端组织任务、推演时空约束和优化策略，端侧装备完成感知与动作执行。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：异构装备协同平台已在深圳新质交通设施场景应用，覆盖协同运输、交通巡检和应急处置。</p>\n<h4>应用规模</h4>\n<p>接入无人机、网联车辆、机器人等异构装备，应用于深圳新质交通设施的运输、巡检及应急处置。</p>\n<h4>应用成效</h4>\n<p>深圳应用案例披露，运维效率提升40%以上，运维成本降低20%—30%；指标对应所述设施场景。</p>\n<h4>行业趋势</h4>\n<p>交通平台开始同时调度数字业务和物理装备，产品价值延伸至任务执行与运维服务。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xxgk.mot.gov.cn/2020/jigou/kjs/202611/P020261119536850405478.pdf#page=78\">交通运输部智能体应用案例，PDF第78—79页</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.sutpc.com/cn/news/289.html\">深城交异构装备协同应用披露</a>。</p>"
+  },
+  {
+    "id": "T58",
+    "title": "深城交大鹏基地：低空测试运营扩展至海空联合观测",
+    "date": "2026-09-14",
+    "url": "https://sutpc.com/cn/news/263.html",
+    "domains": [
+      "交通运输",
+      "气候变化与自然灾害监测"
+    ],
+    "region": "中国",
+    "locations": [
+      "中国广东深圳大鹏坝光",
+      "中国广东深圳大鹏白沙湾"
+    ],
+    "organization": "深城交科技集团",
+    "operators": [
+      "深圳市深城交低空运营有限公司",
+      "南方科技大学海洋高等研究院"
+    ],
+    "stage": "推广应用",
+    "summary": "低空产业服务已从场地建设进入持续测试运营，并以无人机、无人艇协同观测拓展海洋与气象应用。",
+    "application_scope": [
+      "坝光基地：80余家企业、2000余架次测试",
+      "白沙湾：无人机与无人艇联合观测"
+    ],
+    "application_period": "坝光基地：2025-12起",
+    "benefits_summary": "",
+    "category": "交通运输",
+    "html": "<p><strong>企业：</strong> 深城交科技集团<br />\n<strong>应用单位：</strong> 深圳市深城交低空运营有限公司；南方科技大学海洋高等研究院<br />\n<strong>应用地区：</strong> 中国广东深圳大鹏坝光；中国广东深圳大鹏白沙湾<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>将低空测试场、运营服务与海洋观测任务连接，组织空中和水面装备协同采集环境数据。多架无人机、大气传感器、智能飞行浮标及无人艇分别承担不同高度和介质的数据采集。</p>\n<h4>最新进展</h4>\n<p>2026-09-14：在白沙湾开展海洋低空多维联合观测，形成两个低空高度层与水下环境相衔接的观测体系。</p>\n<h4>应用规模</h4>\n<p>坝光测试基地自2025年12月启用，截至2026年8月累计服务80余家测试企业、安全测试飞行2000余架次。白沙湾联合实验为另一次具名现场任务。</p>\n<h4>应用时间</h4>\n<p>坝光基地：2025-12起</p>\n<h4>应用成效</h4>\n<p>联合实验采集了近海不同高度的大气、流体及海面数据，验证海空跨介质观测方案。</p>\n<h4>行业带动</h4>\n<p>深城交与南方科技大学海洋高等研究院于2026年6月共建人工智能和数字孪生、海洋低空经济两类联合实验室。</p>\n<h4>行业趋势</h4>\n<p>低空基础设施运营向测试验证、环境数据与行业作业服务扩展。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://sutpc.com/cn/news/263.html\">深城交大鹏测试基地运营实绩</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://sutpc.com/cn/news/273.html\">深城交与高校海空联合观测实验</a>。</p>"
+  },
+  {
+    "id": "T60",
+    "title": "佳都AI信控：交通大模型与专业优化进入路口控制",
+    "date": "2026-09-16",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-16/1225566279.PDF#page=2",
+    "domains": [
+      "交通运输",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [
+      "中国广东广州工业大道中及琶洲西区",
+      "中国重庆沙坪坝凤天大道"
+    ],
+    "organization": "佳都科技",
+    "operators": [],
+    "stage": "推广应用",
+    "summary": "交通大模型开始嵌入专业信控产品，竞争重点转为路口效果、调优频率和交付成本。",
+    "application_scope": [
+      "广州、重庆等地合计100个路口"
+    ],
+    "application_period": "",
+    "benefits_summary": "公司披露：路口车均延误降19.64%，路段平均速度升16%。",
+    "category": "交通运输",
+    "html": "<p><strong>企业：</strong> 佳都科技<br />\n<strong>应用地区：</strong> 中国广东广州工业大道中及琶洲西区；中国重庆沙坪坝凤天大道<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>以佳都知行大模型及专业信控能力连接感知、态势预测、方案决策、仿真评价和动态优化。通过智能体与信控一体机把模型分析接入路口优化业务。</p>\n<h4>最新进展</h4>\n<p>2026-09-16：信控智能一体机已在广州、重庆等地100个路口应用；知行模型已迭代至3.0。</p>\n<h4>应用规模</h4>\n<p>具体应用包含广州工业大道中、琶洲西区和重庆沙坪坝凤天大道等主干道及片区；100个路口为多地合计。</p>\n<h4>应用成效</h4>\n<p>公司披露应用路口车均延误降低19.64%、路段平均速度提升16%，调优由小时级缩至分钟级；成本降低40%、燃油消耗减少10%—15%，为其项目统计口径。</p>\n<h4>行业趋势</h4>\n<p>交通AI由单次方案辅助走向可反复运行的信控产品及治理服务。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://static.cninfo.com.cn/finalpage/2026-09-16/1225566279.PDF#page=2\">佳都科技半年度业绩说明会公告</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://static.cninfo.com.cn/finalpage/2026-08-26/1225506900.PDF#page=11\">佳都科技2026年半年度报告</a>。</p>"
+  },
+  {
+    "id": "T61",
+    "title": "佳都交通佳鸿：统一设备底座连接智慧车站与AI运维",
+    "date": "2026-11-11",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506900.PDF#page=11",
+    "domains": [
+      "交通运输",
+      "网络与通信",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [
+      "中国广东深圳红岭南站",
+      "中国广东深圳吉溪站"
+    ],
+    "organization": "佳都科技",
+    "operators": [
+      "深圳地铁"
+    ],
+    "stage": "规模应用",
+    "summary": "轨道AI落地需要统一设备连接与控制底座；佳都把行业操作系统和运维智能体组合为车站产品体系。",
+    "application_scope": [
+      "交通佳鸿：6城、10条线、40余站",
+      "深圳红岭南、吉溪站试点"
+    ],
+    "application_period": "",
+    "benefits_summary": "",
+    "category": "交通运输",
+    "html": "<p><strong>企业：</strong> 佳都科技<br />\n<strong>应用单位：</strong> 深圳地铁<br />\n<strong>应用地区：</strong> 中国广东深圳红岭南站；中国广东深圳吉溪站<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>以交通佳鸿统一多专业设备接入和协同，连接车站控制、移动巡检与运维智能体。OpenHarmony行业系统承担设备互联，AI应用调用设备状态与业务知识，辅助诊断和运维。</p>\n<h4>最新进展</h4>\n<p>2026-11-11：交通佳鸿V2.0已完成OpenHarmony 6.1 LTS适配，运维产品与通过兼容性认证的设备共同组成车站产品体系。</p>\n<h4>应用规模</h4>\n<p>半年报披露交通佳鸿已在6城、10条地铁线路、40余座车站部署；深圳红岭南、吉溪两站开展智慧车站试点。该规模对应操作系统部署。</p>\n<h4>行业带动</h4>\n<p>数十款自研及生态设备通过开源鸿蒙XTS兼容性认证，覆盖监控、边缘计算、感知与车站控制。</p>\n<h4>行业趋势</h4>\n<p>轨道产品竞争由单个智能功能扩展到设备互联、行业操作系统和AI应用的组合交付。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://static.cninfo.com.cn/finalpage/2026-08-26/1225506900.PDF#page=11\">佳都科技2026年半年度报告</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.zgjtb.com/zhitong/2026-11/11/content_544428.html\">中国交通新闻网佳都轨交技术产品报道</a>。</p>"
+  },
+  {
+    "id": "T62",
+    "title": "中城交智枢：隧道事件感知连接处置辅助与设备运维",
+    "date": "2026-11-19",
+    "url": "https://xxgk.mot.gov.cn/2020/jigou/kjs/202611/P020261119536850405478.pdf#page=15",
+    "domains": [
+      "交通运输",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [
+      "中国上海龙耀路隧道"
+    ],
+    "organization": "中城交（上海）科技有限公司",
+    "operators": [],
+    "stage": "研发验证",
+    "summary": "隧道AI由视频告警扩展至处置辅助与设施运维，业务数据和运行系统的衔接决定其工程价值。",
+    "application_scope": [
+      "上海龙耀路隧道等试用场景",
+      "识别22类交通事件"
+    ],
+    "application_period": "",
+    "benefits_summary": "试用现场：事件检测达到秒级响应。",
+    "category": "交通运输",
+    "html": "<p><strong>企业：</strong> 中城交（上海）科技有限公司<br />\n<strong>应用地区：</strong> 中国上海龙耀路隧道<br />\n<strong>应用阶段：</strong> 研发验证</p>\n<h4>关键突破</h4>\n<p>把多模态事件识别、处置方案辅助和设备状态分析组织在同一交通智能体平台中。关联隧道监控视频与设备管理数据，支持事件研判、执行进度展示及专报和月报生成。</p>\n<h4>最新进展</h4>\n<p>2026-11-19：系统已在上海龙耀路隧道等场景上线试用，支持22类事件识别；智枢平台提供知识、模型与智能体管理及本地化部署。</p>\n<h4>应用规模</h4>\n<p>上海龙耀路隧道等运营场景，覆盖22类交通事件识别、处置辅助与设备状态分析。</p>\n<h4>应用成效</h4>\n<p>龙耀路隧道等试用场景中，事件检测实测达到秒级响应。</p>\n<h4>行业趋势</h4>\n<p>依托交通设施建设运营经验的企业，正把行业知识和现场数据转化为可部署的专业智能体。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xxgk.mot.gov.cn/2020/jigou/kjs/202611/P020261119536850405478.pdf#page=15\">交通运输部智能体应用案例，PDF第15页</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.zcjsh.com/products/zhishu/\">中城交智枢当前产品资料</a>。</p>"
+  },
+  {
+    "id": "T63",
+    "title": "千方鲲巢：多智能体信控在北京朝阳持续运行",
+    "date": "2026-10-30",
+    "url": "https://www.ctfo.com/newsDetails?id=2010&source=2",
+    "domains": [
+      "交通运输",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [
+      "中国北京朝阳路沿线及望京地区"
+    ],
+    "organization": "千方科技",
+    "operators": [
+      "北京市公安局公安交通管理局朝阳交通支队"
+    ],
+    "stage": "推广应用",
+    "summary": "信控智能体已进入连续运行，大小模型分工、仿真检验和人工接管共同支撑受约束的自动调优。",
+    "application_scope": [
+      "北京朝阳62个路口",
+      "朝阳路沿线、望京地区"
+    ],
+    "application_period": "2026-06起",
+    "benefits_summary": "试点：路口平均延误降15%以上，动态绿波干线停车次数降25.2%。",
+    "category": "交通运输",
+    "html": "<p><strong>企业：</strong> 千方科技<br />\n<strong>应用单位：</strong> 北京市公安局公安交通管理局朝阳交通支队<br />\n<strong>应用地区：</strong> 中国北京朝阳路沿线及望京地区<br />\n<strong>应用阶段：</strong> 推广应用</p>\n<h4>关键突破</h4>\n<p>把协调、诊断、优化、控制和评估组织为多智能体系统，连接配时方案生成、校验与下发。融合路侧与互联网数据，大模型处理复杂场景，专业算法执行日常优化，交管人员保留接管权。</p>\n<h4>最新进展</h4>\n<p>2026-10-30：朝阳试点持续运行，系统每15—20分钟自动巡检一轮，持续完成诊断、优化、控制和评估。</p>\n<h4>应用规模</h4>\n<p>2026年6月起在朝阳62个路口陆续部署，主要位于朝阳路沿线及望京地区；所述效果为该试点口径。</p>\n<h4>应用时间</h4>\n<p>2026-06起</p>\n<h4>应用成效</h4>\n<p>试点主要路口延误平均降低15%以上、最高30%；动态绿波场景下干线停车次数降低25.2%。</p>\n<h4>行业趋势</h4>\n<p>城市信控服务从定期人工调参向常态化诊断、优化和效果反馈转变。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ctfo.com/newsDetails?id=2010&amp;source=2\">千方科技北京智能交通大会应用披露</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ctfo.com/newsDetails?id=1986&amp;source=1\">千方科技北京朝阳信控运行披露</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://finance.people.com.cn/n1/2026/0921/c1004-40802852.html\">人民网北京朝阳信控现场报道</a>。</p>"
+  },
+  {
+    "id": "T64",
+    "title": "海信信控智能体：常态配时与高峰值守分层运行",
+    "date": "2026-11-25",
+    "url": "https://www.hisense-transtech.com.cn/html/information_center/2026/News_1784.html",
+    "domains": [
+      "交通运输",
+      "计算机与自动控制"
+    ],
+    "region": "中国",
+    "locations": [
+      "中国湖北武汉"
+    ],
+    "organization": "海信网络科技",
+    "operators": [],
+    "stage": "规模应用",
+    "summary": "信控AI开始按常态和非常态任务分工，背景方案与实时调节配合，目标从短期优化转向长期效果保持。",
+    "application_scope": [
+      "武汉常态优化：500余处路口",
+      "武汉高峰值守：12个路口"
+    ],
+    "application_period": "",
+    "benefits_summary": "常态车均延误降近25%；高峰值守平均车速升17%以上。",
+    "category": "交通运输",
+    "html": "<p><strong>企业：</strong> 海信网络科技<br />\n<strong>应用地区：</strong> 中国湖北武汉<br />\n<strong>应用阶段：</strong> 规模应用</p>\n<h4>关键突破</h4>\n<p>将常态配时优化与高峰值守分为两类智能体，分别处理规律性交通和过饱和等复杂场景。路口检测与互联网数据支撑背景方案、动态方案两级优化；多模态模型辅助高峰研判和控制策略选择。</p>\n<h4>最新进展</h4>\n<p>2026-11-25：武汉两类应用已落地：常态优化500余处路口，高峰值守智能体在12个路口运行。</p>\n<h4>应用规模</h4>\n<p>武汉常态优化与高峰值守分别对应500余处和12个路口，两类应用采用独立统计口径。</p>\n<h4>应用成效</h4>\n<p>武汉常态应用车均延误下降近25%、干线不停车通过率提升12%；高峰值守12个路口平均车速提升17%以上。</p>\n<h4>行业趋势</h4>\n<p>交通AI平台由统一算法向分场景智能体组合演进，持续监测与方案更新成为运营能力。</p>\n<p>原始来源：<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.hisense-transtech.com.cn/html/information_center/2026/News_1784.html\">海信网络科技武汉信控应用披露</a>；<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.hisense-transtech.com.cn/html/information_center/2026/News_1768.html\">海信网络科技信控智能体产品发布</a>。</p>"
   },
   {
     "id": "T13",

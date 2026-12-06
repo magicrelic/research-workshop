@@ -148,7 +148,19 @@ def source_items(items, html):
 def industry_items(records, html):
     fields = ["id", "title", "date", "url", "domains", "region", "locations", "organization", "operators", "stage", "summary",
               "application_scope", "application_period", "benefits_summary"]
-    return source_items([{key: item[key] for key in fields} for item in records], html)
+    parts = sections(html, 3)
+    by_title = {part["title"]: part["html"] for part in parts}
+    if len(by_title) != len(parts):
+        raise ValueError("Duplicate industry report heading")
+    result = []
+    for item in records:
+        if item["title"] not in by_title:
+            raise ValueError(f"Missing industry report section: {item['id']}")
+        content = by_title[item["title"]]
+        if item["url"] not in unescape(content):
+            raise ValueError(f"Industry section lacks its primary source: {item['id']}")
+        result.append({key: item[key] for key in fields} | {"category": item["domains"][0], "html": content})
+    return result
 
 
 def progress_items(records, domains):
