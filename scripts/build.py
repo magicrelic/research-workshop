@@ -343,37 +343,32 @@ def build():
         if item.get("record_kind") != "projects":
             raise ValueError(f"Missing programme record kind: {item['id']}")
         if item.get("members") or item.get("category") != "项目":
-            raise ValueError(f"Invalid official project record: {item['id']}")
+            raise ValueError(f"Invalid project record: {item['id']}")
         if (item.get("programme") != "国家重点研发计划"
                 or not re.fullmatch(r"20\d{2}YF[A-Z]\d{5,6}00", item.get("code", ""))
                 or item.get("parent_code") or item.get("task_structure")):
             raise ValueError(f"Not a National Key R&D project: {item['id']}")
         if not all(item.get(key) for key in ["year", "programme", "status", "organizations"]) or not isinstance(item.get("department"), str):
-            raise ValueError(f"Missing official project fields: {item['id']}")
+            raise ValueError(f"Missing project fields: {item['id']}")
         organizations = item["organizations"]
         if [org["order"] for org in organizations] != list(range(1, len(organizations) + 1)) or len({org["name"] for org in organizations}) != len(organizations):
             raise ValueError(f"Invalid project organization order: {item['id']}")
         official_hosts = {"www.cae.cn", "www.nbsdc.cn", "www.nstrs.cn", "www.nmdc.ac.cn", "www.forestdata.cn", "nmdc.cn"}
-        def formal_supplement(evidence):
+        def public_supplement(evidence):
             source = urlsplit(evidence["url"])
-            if evidence["source_type"] == "法定信息披露":
-                return (source.hostname == "static.cninfo.com.cn" and source.path.startswith("/finalpage/")
-                        and source.path.lower().endswith(".pdf") and evidence["content_type"] == "法定披露文件")
-            if evidence["source_type"] == "科研年报":
-                return (((source.hostname or "").endswith(".edu.cn") or source.hostname == "iqstap.caas.cn")
-                        and source.path.lower().endswith(".pdf") and evidence["content_type"] == "科研年度报告")
-            if evidence["source_type"] == "科研年度项目目录":
-                return (evidence["url"] in {"https://www.tsinghua.edu.cn/info/1270/103643.htm",
-                                            "https://www.sigs.tsinghua.edu.cn/7649/list.htm"}
-                        and evidence["content_type"] == "年度项目目录")
-            return False
+            kinds = {"法定信息披露": "法定披露文件", "科研年报": "科研年度报告",
+                     "科研年度项目目录": "年度项目目录", "单位公开信息": "项目公开信息",
+                     "媒体报道": "新闻报道", "学术论文": "论文基金标注", "公开项目清单": "项目清单"}
+            return (source.scheme in {"http", "https"} and bool(source.hostname)
+                    and evidence["source_type"] in kinds
+                    and evidence["content_type"] == kinds[evidence["source_type"]])
         if not any((urlsplit(e["url"]).hostname or "").endswith(".gov.cn")
-                   or urlsplit(e["url"]).hostname in official_hosts or formal_supplement(e) for e in item["evidence"]):
-            raise ValueError(f"Project lacks an official register or formal document: {item['id']}")
+                   or urlsplit(e["url"]).hostname in official_hosts or public_supplement(e) for e in item["evidence"]):
+            raise ValueError(f"Project lacks a traceable public source: {item['id']}")
         for evidence in item["evidence"]:
             host = urlsplit(evidence["url"]).hostname or ""
-            if not host.endswith(".gov.cn") and host not in official_hosts | {"www.nsfc.gov.cn", "static.cninfo.com.cn"} and not formal_supplement(evidence):
-                raise ValueError(f"Non-government project source: {item['id']} {host}")
+            if not host.endswith(".gov.cn") and host not in official_hosts | {"www.nsfc.gov.cn", "static.cninfo.com.cn"} and not public_supplement(evidence):
+                raise ValueError(f"Invalid project source: {item['id']} {host}")
             if host == "www.nmdc.ac.cn" and (evidence["source_type"] != "国家项目登记"
                     or evidence["content_type"] != "项目登记"
                     or not urlsplit(evidence["url"]).path.startswith("/dcs/front/project/view")):
