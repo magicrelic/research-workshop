@@ -46529,6 +46529,79 @@
       "record_kind": "projects"
     },
     {
+      "id": "project-2024yff0504900",
+      "title": "高速光电信息传输器件高性能耦合封装技术",
+      "code": "2024YFF0504900",
+      "year": "2024",
+      "department": "中国工程院",
+      "programme": "国家重点研发计划",
+      "specialty": "工程科学与综合交叉",
+      "category": "项目",
+      "status": "在研",
+      "organizations": [
+        {
+          "name": "中南大学",
+          "role": "项目牵头单位",
+          "order": 1
+        },
+        {
+          "name": "武汉大学",
+          "role": "参与单位",
+          "order": 2
+        },
+        {
+          "name": "武汉光迅科技股份有限公司",
+          "role": "参与单位",
+          "order": 3
+        },
+        {
+          "name": "武汉华工正源光子技术有限公司",
+          "role": "参与单位",
+          "order": 4
+        },
+        {
+          "name": "湖南中南鸿思科技自动化有限公司",
+          "role": "参与单位",
+          "order": 5
+        },
+        {
+          "name": "丽水学院",
+          "role": "参与单位",
+          "order": 6
+        }
+      ],
+      "members": [],
+      "evidence": [
+        {
+          "title": "郑煜—高速光电信息传输器件高性能耦合封装技术",
+          "url": "https://faculty.csu.edu.cn/csuzhengyu/zh_CN/kyxm/14229/content/26530.htm",
+          "issuer": "中南大学",
+          "source_type": "单位公开信息",
+          "content_type": "项目公开信息",
+          "kind": "项目公开信息",
+          "locator": "项目名称、项目编号与承担关系",
+          "published": "2025-03-27",
+          "access": "公开",
+          "publisher": "中南大学"
+        },
+        {
+          "title": "实验室郑煜教授牵头的国家重点研发计划“高速光电信息传输器件高性能耦合封装技术”重点专项项目启动",
+          "url": "https://hpcm.csu.edu.cn/info/1015/1522.htm",
+          "issuer": "中南大学极端服役性能精准制造全国重点实验室",
+          "source_type": "单位公开信息",
+          "content_type": "项目公开信息",
+          "kind": "项目公开信息",
+          "locator": "专项：工程科学与综合交叉；中南大学牵头，六家共同承担单位",
+          "published": "2025-06-20",
+          "access": "公开",
+          "publisher": "中南大学极端服役性能精准制造全国重点实验室"
+        }
+      ],
+      "lead": "郑煜",
+      "period": "2024.12—2029.11",
+      "record_kind": "projects"
+    },
+    {
       "id": "project-2024yfb4303400",
       "title": "自主式道路交通系统自组织运行技术",
       "code": "2024YFB4303400",
@@ -46949,42 +47022,6 @@
       ],
       "lead": "李晓岩",
       "period": "",
-      "record_kind": "projects"
-    },
-    {
-      "id": "project-2024yff0504900",
-      "title": "高速光电信息传输器件高性能耦合封装技术",
-      "code": "2024YFF0504900",
-      "year": "2024",
-      "department": "科技部",
-      "programme": "国家重点研发计划",
-      "specialty": "",
-      "category": "项目",
-      "status": "在研",
-      "organizations": [
-        {
-          "name": "中南大学",
-          "role": "项目承担单位",
-          "order": 1
-        }
-      ],
-      "members": [],
-      "evidence": [
-        {
-          "title": "郑煜—高速光电信息传输器件高性能耦合封装技术",
-          "url": "https://faculty.csu.edu.cn/csuzhengyu/zh_CN/kyxm/14229/content/26530.htm",
-          "issuer": "中南大学",
-          "source_type": "单位公开信息",
-          "content_type": "项目公开信息",
-          "kind": "项目公开信息",
-          "locator": "项目名称、项目编号与承担关系",
-          "published": "2025-03-27",
-          "access": "公开",
-          "publisher": "中南大学"
-        }
-      ],
-      "lead": "郑煜",
-      "period": "2024.12—2029.11",
       "record_kind": "projects"
     },
     {
