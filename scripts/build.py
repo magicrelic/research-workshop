@@ -283,7 +283,7 @@ def sync(source):
                 targets[(owner / archive["path"]).resolve()] = item["url"]
     targets.update({path.resolve(): "#doc/" + key for key, path in docs.items()})
     targets.update({path.resolve(): "#" + key for key, path in reports.items()})
-    targets[(frontier / "README.md").resolve()] = "#research"
+    targets[(frontier / "README.md").resolve()] = "#progress"
     targets[(applications / "README.md").resolve()] = "#applications"
     targets[(frontier / "文献与来源总表.md").resolve()] = "#progress"
     targets[(frontier / "前沿问题.md").resolve()] = "#research"
@@ -486,7 +486,7 @@ def build():
     for item in papers + [item for items in source_sets.values() for item in items]:
         item.pop("reading", None)
     catalogs = public_catalogs(catalogs)
-    progress_view = next(view for tab in config["tabs"] for view in tab.get("children", []) if view["id"] == "progress")
+    progress_view = next(view for tab in config["tabs"] for view in [tab, *tab.get("children", [])] if view["id"] == "progress")
     source_sets["progress"] = progress_items(source_sets["progress"], progress_view["domainOrder"])
     references = [reference for item in source_sets["progress"] for reference in item["references"]]
     frontier_sources = {item["id"]: item for item in [*papers, *source_sets["breakthroughs"], *references]}
