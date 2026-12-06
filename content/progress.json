@@ -1,5 +1,161 @@
 [
   {
+    "id": "F76",
+    "title": "Alpamayo 2 推理动作与跨本体导航",
+    "domains": [
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "NVIDIA"
+    ],
+    "date": "2026-12-03",
+    "summary": "将推理引导的动作模型从驾驶扩展到机器人航点预测，分开检验目标本体微调与闭环导航。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "Alpamayo 2系列连接场景推理与动作输出；Edge Robotics以相机和指令预测导航航点，再由低层控制器执行。按目标本体示范微调，并通过专家及路由训练适配不同驾驶域。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "十二月技术文章分别比较人形导航微调前后闭环目标完成和越野驾驶设置。航点是中间动作表示，不等于模型直接统一输出各种机器人的全部关节控制；户外展示与仿真基准应分别判断。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C16-edge",
+        "title": "Enable Reasoning-Based Robotic Navigation With NVIDIA Alpamayo",
+        "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
+        "year": 2026,
+        "venue": "官方技术文章与评测"
+      },
+      {
+        "id": "C16",
+        "title": "NVIDIA Alpamayo 2 Super",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-alpamayo-2-super-robotaxis",
+        "year": 2026,
+        "venue": "企业研究发布"
+      }
+    ],
+    "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo"
+  },
+  {
+    "id": "F60",
+    "title": "Apollo World 交互式多传感器世界模型",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动",
+      "多网络耦合与多主体协同调控"
+    ],
+    "organizations": [
+      "百度"
+    ],
+    "date": "2026-11-26",
+    "summary": "以可响应的交通智能体驱动世界演化，联合生成多视角相机与激光雷达观测，支持连续闭环驾驶交互。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "Agentic World以显式状态、目标和运动令牌建模交通参与者，依据自车及周围主体动作更新响应，并生成新出现或被遮挡的主体。Generative World通过跨传感器几何注意力，按场景布局或高斯重建条件联合生成相机与激光雷达观测。智能体训练依次采用行为克隆、闭环监督微调和强化微调，传感生成采用因果生成与蒸馏。"
+      },
+      {
+        "title": "模型与运行系统",
+        "text": "运行时检查碰撞、占据穿越、驶离可行驶区域和停滞；预测不合格时由短时空规划器接管，模型恢复有效预测后交还控制。报告另行关闭接管评测模型响应，不能把完整系统的约束效果全部归因于学习模型。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "在报告的仿真评测中，强化微调使主体碰撞率由1.51%降至0.60%、目标达成率由81.4%升至83.4%，但四秒轨迹ADE由0.74米增至0.78米。完整行程展示与组件指标均属于虚拟环境结果。作者指出，区分策略错误与模拟主体不真实响应的可靠评价模型仍需研究。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C01",
+        "title": "Apollo World: Building Driveable Worlds at Scale",
+        "url": "https://arxiv.org/abs/2611.36445v1",
+        "year": 2026,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2611.36445v1",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2611.36445v1"
+  },
+  {
+    "id": "F66",
+    "title": "NWM 3.0 观测与潜空间双闭环",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "蔚来"
+    ],
+    "date": "2026-11-25",
+    "summary": "披露Tubelet四维压缩与观测空间、潜空间双闭环强化学习，以不同空间组织世界推演和策略训练。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "以Tubelet进行时空表征压缩，观测空间闭环生成可供策略交互的感知输入，潜空间闭环加速状态演化；奖励模型为训练提供反馈。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "官方材料披露压缩、双闭环及奖励建模结构。速度和风险变化未附完整统一评测协议，现有依据支持研究架构与训练路线判断，尚不足以据此比较不同公司模型的安全优劣。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C07",
+        "title": "NIO Showcases Its Latest Innovative Technologies at NIO IN 2026",
+        "url": "https://www.nio.com/news/20261125001",
+        "year": 2026,
+        "venue": "企业研究发布"
+      }
+    ],
+    "url": "https://www.nio.com/news/20261125001"
+  },
+  {
+    "id": "F61",
+    "title": "X-World 可控虚拟城市",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "小鹏汽车"
+    ],
+    "date": "2026-11-21",
+    "summary": "X-World 1.6将几何参考、道路布局与动态控制连接到多相机生成，扩展长时、低步数的可控城市推演。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "将交通灯、车道与主体布局转换为跨视角条件，并以三维高斯、点云或图像参考约束VirtualCity的地点外观和几何。采用因果生成与Connected Self-Forcing，使较远未来的预测反馈到历史条件训练；再以奖励引导改进生成。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "不同参考路径采用分别训练的模型，通过共享接口连接，不能解释为同一个全模态检查点。报告展示超过30秒的多视角推演，但长遮挡、超出历史上下文的重访仍可能丢失空间记忆；不一致控制也可能造成时间跳变。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C02",
+        "title": "X-World 1.6: Building Controllable Virtual Cities with World Models",
+        "url": "https://arxiv.org/abs/2611.00596v2",
+        "year": 2026,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2611.00596v2",
+        "pdf_label": "PDF"
+      },
+      {
+        "id": "C02-first",
+        "title": "X-World: Controllable Ego-Centric Multi-Camera World Models for Scalable End-to-End Driving",
+        "url": "https://arxiv.org/abs/2603.19979",
+        "year": 2026,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2603.19979",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2611.00596v2"
+  },
+  {
     "id": "F05",
     "title": "Genie 交互式世界模型",
     "domains": [
@@ -37,6 +193,48 @@
       }
     ],
     "url": "https://deepmind.google/models/model-cards/genie-4/"
+  },
+  {
+    "id": "F77",
+    "title": "OmniDreams／Cosmos-Dreams 实时交互仿真",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "NVIDIA"
+    ],
+    "date": "2026-11-12",
+    "summary": "基于Cosmos视频先验进行驾驶中后训练，以历史画面、仿真状态和即时动作实时生成后续观测。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "自回归生成模型通过AlpaSim接收策略动作及更新后的世界状态，再将生成相机帧回送策略，形成闭环。报告进一步尝试将世界模型后训练为世界动作模型，检验生成表征能否支持策略学习。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "报告v4提供驾驶生成与初步世界动作模型实验，后者在指定NuRec数据设置比较Alpamayo 1.5。OmniDreams后续使用Cosmos-Dreams名称；它与Cosmos通用基础模型、Alpamayo策略模型的角色不同，不能把三者成绩混作一个模型的结果。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C17",
+        "title": "NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation",
+        "url": "https://arxiv.org/abs/2606.03159v4",
+        "year": 2026,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2606.03159v4",
+        "pdf_label": "PDF"
+      },
+      {
+        "id": "C17-project",
+        "title": "NVIDIA OmniDreams / Cosmos-Dreams",
+        "url": "https://research.nvidia.com/labs/sil/projects/omnidreams-blog/index.html",
+        "year": 2026,
+        "venue": "企业研究发布"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2606.03159v4"
   },
   {
     "id": "F02",
@@ -159,6 +357,43 @@
     "url": "https://arxiv.org/abs/2605.17912v2"
   },
   {
+    "id": "F79",
+    "title": "AgiBot World／GO-1 数据与潜动作学习",
+    "domains": [
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "智元机器人",
+      "香港大学",
+      "上海创智学院",
+      "上海人工智能实验室"
+    ],
+    "date": "2026-10-20",
+    "summary": "开放大规模跨任务操作轨迹，以潜动作表征连接多源数据和通用机器人策略，检验数据规模效应。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "AgiBot World Colosseo提供逾百万条、217项任务的操作轨迹及采集验证流程；GO-1通过潜动作表征提高不同数据的利用率，并比较预训练数据规模、来源与真实操作表现。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "报告v5包含域内、域外及精细长序列操作比较。数据规模扩大、任务覆盖与策略结构需要通过各自消融判断；数据集任务数量不能直接解释为一个策略对所有任务均达到同等成功率。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C19",
+        "title": "AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems",
+        "url": "https://arxiv.org/abs/2503.06669v5",
+        "year": 2026,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2503.06669v5",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2503.06669v5"
+  },
+  {
     "id": "F16",
     "title": "可解释网络韧性公式发现",
     "domains": [
@@ -193,6 +428,86 @@
       }
     ],
     "url": "https://www.nature.com/articles/s41467-026-78269-3"
+  },
+  {
+    "id": "F69",
+    "title": "UnifoLM 世界理解与动作模型",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "宇树科技"
+    ],
+    "date": "2026-09-28",
+    "summary": "开放6B级WLA模型及动作专家训练代码，以交互世界建模连接具身理解、桌面操作和全身行动。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "WLA-1.0结合多模态理解预训练、交互中心世界建模与动作专家，使用约2500小时真实机器人数据，覆盖不同末端执行器和全身自由度。系列早期WMA-0探索未来视频与动作的联合建模；两者为不同版本与模型，不能视作同一检查点。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "官方仓库报告一个模型覆盖64项桌面与全身操作任务，并提供模型、训练及微调接口。不同具身推理基准与操作任务的结果分别理解；跨夹爪、灵巧手适配不等于对任意新本体无需校准。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C10",
+        "title": "UnifoLM-WLA-1.0",
+        "url": "https://github.com/unitreerobotics/unifolm-wla",
+        "year": 2026,
+        "venue": "官方研究代码与模型"
+      },
+      {
+        "id": "C10-wma",
+        "title": "UnifoLM-WMA-0",
+        "url": "https://github.com/unitreerobotics/unifolm-world-model-action",
+        "year": 2025,
+        "venue": "官方研究代码与模型"
+      }
+    ],
+    "url": "https://github.com/unitreerobotics/unifolm-wla"
+  },
+  {
+    "id": "F67",
+    "title": "Skild S1 示范条件学习与物理自博弈",
+    "domains": [
+      "开放环境具身学习及可靠自主行动",
+      "多网络耦合与多主体协同调控"
+    ],
+    "organizations": [
+      "Skild AI"
+    ],
+    "date": "2026-09-23",
+    "summary": "同一策略以视频示范适配未见任务，并以物理自博弈探索从通用预训练向交互技能训练扩展。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "S1结合遥操作、手持示范、第一视角视频和仿真数据，推理时以示范视频指定操作方式，无需为每项新任务更新权重。后续物理自博弈在Isaac Sim中设置得分目标和不同版本对手，进行交互训练并展示人形机器人迁移。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "S1长任务比较采用平均累计逐步成功率，并在人为恢复失败后继续计分，主要用于避免VLA基线后续步骤无法评分；所报66%不能解释为长任务全程无接管完成率。足球自博弈是另一个训练阶段的展示，不代表同一检查点已普遍掌握开放对抗。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C08",
+        "title": "Introducing S1: In-Context Learning for Robotics",
+        "url": "https://skild.ai/blogs/s1",
+        "year": 2026,
+        "venue": "企业研究发布"
+      },
+      {
+        "id": "C08-selfplay",
+        "title": "Physical Self-Play",
+        "url": "https://skild.ai/blogs/physical-self-play",
+        "year": 2026,
+        "venue": "企业研究发布"
+      }
+    ],
+    "url": "https://skild.ai/blogs/s1"
   },
   {
     "id": "F42",
@@ -306,6 +621,38 @@
       }
     ],
     "url": "https://worldlabs.ai/blog/atlas"
+  },
+  {
+    "id": "F68",
+    "title": "GEN-1.5 物理示范上下文学习",
+    "domains": [
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "Generalist AI"
+    ],
+    "date": "2026-08-19",
+    "summary": "以数秒物理示范进行零梯度任务适配，并分别检验上下文学习与少量梯度更新的效果。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "在物理经验预训练基础上，把示范直接作为推理条件；同一任务再采用少量示范和梯度更新，比较无需更新权重与快速微调两条适配路径。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "十项短时原子操作中，3—12秒单次示范、零梯度更新的平均成功率为59%±10%标准差；每项约五分钟、约50次示范并更新十步后为83%±9%。两组训练条件不同，均不能外推为复杂长任务的一次示范完成率。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C09",
+        "title": "GEN-1.5: Embodied Foundation Models are One-Shot Learners",
+        "url": "https://generalistai.com/blog/gen-1.5",
+        "year": 2026,
+        "venue": "企业研究发布"
+      }
+    ],
+    "url": "https://generalistai.com/blog/gen-1.5"
   },
   {
     "id": "F58",
@@ -527,6 +874,76 @@
     "url": "https://arxiv.org/abs/2607.07534"
   },
   {
+    "id": "F82",
+    "title": "LingBot-VLA 2.0 跨本体预测动作学习",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "Robbyant（蚂蚁集团）"
+    ],
+    "date": "2026-07-07",
+    "summary": "结合异构机器人与第一视角人类数据，以语义和深度未来预测辅助学习全身动作。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "整理约五万小时、二十种机器人配置轨迹与一万小时第一视角人类视频；扩展头、腰、底盘和灵巧手动作空间，以视频表征及深度模型的未来预测代理任务增强时序推理。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "在GM-100通用策略设置比较数据和模型改动，并在两种机器人平台检验长时移动操作。人类视频与机器人轨迹的动作信息不同，依赖数据处理与动作表示对齐；基准内跨本体结果不能扩展为全部未知机器人的直接控制。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C22",
+        "title": "From Foundation to Application: Improving VLA Models in Practice",
+        "url": "https://arxiv.org/abs/2607.06403v1",
+        "year": 2026,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2607.06403v1",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2607.06403v1"
+  },
+  {
+    "id": "F62",
+    "title": "X-Foresight 预测与动作联合学习",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "小鹏汽车"
+    ],
+    "date": "2026-07-07",
+    "summary": "把未来视觉预测嵌入视觉语言动作模型，以分块自回归兼顾长期预见与即时控制。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "按块组织未来序列，块内密集建模、块间稀疏自回归；课程训练逐步延长预测范围，并按车辆加减速和横向运动进行时间重要性采样，增强关键事件学习。视觉预测保持较大时间跨度，动作输出保留即时控制密度，多视角扩散解码恢复画面。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "报告分别检验未来生成、驾驶策略和结构消融。联合预测带来的闭环收益受训练分布、预测范围与评测环境约束；方法名称中的causal forecasting不构成对真实世界因果机制已被识别的证明。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C03",
+        "title": "X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling",
+        "url": "https://arxiv.org/abs/2605.24892v4",
+        "year": 2026,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2605.24892v4",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2605.24892v4"
+  },
+  {
     "id": "F50",
     "title": "BSC-Nav 结构化空间记忆",
     "domains": [
@@ -643,6 +1060,51 @@
     "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos3/"
   },
   {
+    "id": "F80",
+    "title": "GE-Sim 2.0 可评估的机器人世界仿真",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "智元机器人",
+      "北京航空航天大学",
+      "新加坡国立大学",
+      "天津大学"
+    ],
+    "date": "2026-05-26",
+    "summary": "联合预测多视角视频与本体状态，以世界评判器产生奖励，将生成仿真接入策略评估和学习。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "以动作条件生成未来视频，状态专家从视频潜表征解码关节与夹爪状态，为下一轮策略提供本体输入；世界评判器按任务指令评价生成轨迹并提供奖励，配合加速框架开展长序列闭环训练。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "报告同时比较仿真与真机任务成功率、逐回合成功判别以及模型训练后真机收益。状态条件改善逐回合一致性，但接触丰富任务仍有误报与漏报；奖励判别正确与视频逼真需分别验证。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C20-paper",
+        "title": "GE-Sim 2.0: A Roadmap Towards Comprehensive Closed-loop Video World Simulators for Robotic Manipulation",
+        "url": "https://arxiv.org/abs/2605.27491v1",
+        "year": 2026,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2605.27491v1",
+        "pdf_label": "PDF"
+      },
+      {
+        "id": "C20-project",
+        "title": "Genie Envisioner World Simulator 2.0",
+        "url": "https://ge-sim-v2.github.io",
+        "year": 2026,
+        "venue": "企业研究发布"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2605.27491v1"
+  },
+  {
     "id": "F39",
     "title": "Co-Scientist 多智能体科学假设生成",
     "domains": [
@@ -682,6 +1144,156 @@
       }
     ],
     "url": "https://www.nature.com/articles/s41586-026-10644-y"
+  },
+  {
+    "id": "F81",
+    "title": "MolmoAct2 空间推理与连续动作",
+    "domains": [
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "Allen Institute for AI",
+      "华盛顿大学",
+      "新加坡国立大学",
+      "宾夕法尼亚大学",
+      "约翰斯·霍普金斯大学",
+      "Amazon",
+      "Cortex AI",
+      "密歇根大学",
+      "北卡罗来纳大学教堂山分校"
+    ],
+    "date": "2026-05-08",
+    "summary": "以逐层KV条件连接空间推理视觉语言模型和流匹配动作专家，开放模型、训练代码与操作数据。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "Molmo2-ER先强化具身和空间推理，再回放通用数据保持能力；连续动作专家逐层使用视觉语言主干的键值表征。MolmoAct2-Think只对场景变化区域重新预测深度令牌，降低几何推理成本。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "分别在七项仿真与真实操作基准、十三项具身推理基准评测，基准模型与具体平台微调模型分开提供。动作按固定时长块执行，块内缺少实时重新规划且块间可能不连续，不能把开放权重解释为任意本体开箱可靠。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C21-paper",
+        "title": "MolmoAct2: Action Reasoning Models for Real-world Deployment",
+        "url": "https://arxiv.org/abs/2605.02881v2",
+        "year": 2026,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2605.02881v2",
+        "pdf_label": "PDF"
+      },
+      {
+        "id": "C21",
+        "title": "MolmoAct2 models, data and training code",
+        "url": "https://github.com/allenai/molmoact2",
+        "year": 2026,
+        "venue": "官方研究代码与模型"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2605.02881v2"
+  },
+  {
+    "id": "F73",
+    "title": "Momenta R7 世界模型强化学习",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "Momenta"
+    ],
+    "date": "2026-04-26",
+    "summary": "提出世界模型预训练、闭环仿真与模型内强化学习三阶段路线，用交互反馈训练驾驶策略。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "首先学习环境的状态与演化，再构建可随策略动作改变的闭环训练环境，最后在模型内以奖励反馈优化策略，将世界预测与动作学习衔接。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "官方披露提供路线结构与行为案例，尚无可据此复算的统一公开基准。“理解物理规律”等表述属于企业对模型能力的解释，案例本身不足以证明已识别完整物理或因果规律。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C13",
+        "title": "Momenta R7: The Physical AI Era Begins",
+        "url": "https://momenta.ai/en/article/568.html",
+        "year": 2026,
+        "venue": "企业研究发布"
+      }
+    ],
+    "url": "https://momenta.ai/en/article/568.html"
+  },
+  {
+    "id": "F75",
+    "title": "DriVerse 轨迹条件驾驶视频模型",
+    "domains": [
+      "空间智能驱动的可推演世界模型"
+    ],
+    "organizations": [
+      "百度"
+    ],
+    "date": "2026-04-24",
+    "summary": "将未来轨迹同时转为语言趋势和二维运动先验，提升单图起始的导航视频控制与动态一致性。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "以预设趋势词汇编码轨迹，并把三维轨迹投影为二维空间运动条件；轻量动态运动对齐模块处理物体跨帧一致性，推理时针对快速航向变化调整生成。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "在nuScenes与Waymo数据上检验未来视频生成。输入为单张图像及未来轨迹，与Apollo World的多主体演化、相机和激光雷达联合闭环系统属于不同研究贡献。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C15",
+        "title": "DriVerse: Navigation World Model for Driving Simulation via Multimodal Trajectory Prompting and Motion Alignment",
+        "url": "https://arxiv.org/abs/2504.18576v2",
+        "year": 2026,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2504.18576v2",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2504.18576v2"
+  },
+  {
+    "id": "F72",
+    "title": "WEWA 2.0 交互学习与风险场",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动",
+      "多网络耦合与多主体协同调控"
+    ],
+    "organizations": [
+      "华为"
+    ],
+    "date": "2026-04-23",
+    "summary": "披露世界模型的多智能体博弈、安全风险场，并规划以在线强化学习连接生成、学习与验证。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "云端世界模型引入多智能体博弈，车端行为模型引入安全风险场。四月发布同时提出后续采用在线强化学习，将生成、学习和验证连成循环；规划中的训练机制与当时已披露结构需分别理解。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "官方技术大会说明了云端世界引擎与行为模型的分工。训练加速及风险下降数字未配套完整数据划分、对照和评测协议，因此不能作为与Apollo World、Waymo等模型的直接横向排名依据。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C12-release",
+        "title": "2026华为乾崑技术大会在京举行",
+        "url": "https://auto.huawei.com/cn/news/2026/2026-04-23-jishu",
+        "year": 2026,
+        "venue": "企业研究发布"
+      }
+    ],
+    "url": "https://auto.huawei.com/cn/news/2026/2026-04-23-jishu"
   },
   {
     "id": "F56",
@@ -773,6 +1385,46 @@
       }
     ],
     "url": "https://www.pi.website/blog/pi07"
+  },
+  {
+    "id": "F78",
+    "title": "PonyWorld 2.0 定向自诊断学习",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "小马智行"
+    ],
+    "date": "2026-04-10",
+    "summary": "把意图与行动联合训练、自诊断及定向采样连接起来，使世界模型偏差反向指导新增数据与策略训练。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "意图层随行动共同学习，用于区分意图判断、动作执行和模拟交互偏差；系统依据薄弱条件产生定向采集任务，以新增真实交互数据校准世界模型，再生成针对性训练数据。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "这是世界模型、策略和数据选择相互驱动的训练系统披露，并非单个视频生成模型。循环仍依赖人类组织的真实数据采集；意图表达可读不等于已验证解释忠实，也不能由系统自诊断推断其能自主消除全部分布偏差。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C18-pony",
+        "title": "Pony AI Launches PonyWorld 2.0, a Self-Improving Physical AI Engine",
+        "url": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-launches-ponyworld-20-self-improving-physical-ai",
+        "year": 2026,
+        "venue": "企业研究发布"
+      },
+      {
+        "id": "C18-blog",
+        "title": "The Evolution of Pony.ai’s World Model",
+        "url": "https://blog.pony.ai/the-evolution-of-pony-ais-world-model/",
+        "year": 2026,
+        "venue": "企业研究发布"
+      }
+    ],
+    "url": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-launches-ponyworld-20-self-improving-physical-ai"
   },
   {
     "id": "F55",
@@ -898,6 +1550,109 @@
       }
     ],
     "url": "https://www.anthropic.com/research/AI-assistance-coding-skills"
+  },
+  {
+    "id": "F83",
+    "title": "WeRide GENESIS 场景与智能体闭环仿真",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动",
+      "多网络耦合与多主体协同调控"
+    ],
+    "organizations": [
+      "文远知行"
+    ],
+    "date": "2026-01-27",
+    "summary": "以场景生成、行为智能体、指标评价和诊断四个模块，组织交互式仿真与模型迭代。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "AI Scenarios生成及组合道路和事件条件，AI Agents建模交通参与者行为；AI Metrics按安全、合规、舒适与效率评估动作，AI Diagnosis分析预测和决策薄弱环节，将诊断结果反馈到下一轮验证。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "官方发布披露模块分工与交互思路，未提供足以复算的生成模型结构、开放基准及诊断准确性实验。四模块架构可用于比较世界模型系统的组成，不能由发布中的规模、速度和逼真度主张推断真实安全收益。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C23",
+        "title": "WeRide GENESIS Unites Physical and Generative AI to Redefine Autonomous Driving Simulation",
+        "url": "https://ir.weride.ai/news-releases/news-release-details/weride-genesis-unites-physical-and-generative-ai-redefine",
+        "year": 2026,
+        "venue": "企业研究发布"
+      }
+    ],
+    "url": "https://ir.weride.ai/news-releases/news-release-details/weride-genesis-unites-physical-and-generative-ai-redefine"
+  },
+  {
+    "id": "F63",
+    "title": "TriO 三模态四维占据世界模型",
+    "domains": [
+      "空间智能驱动的可推演世界模型"
+    ],
+    "organizations": [
+      "Waabi",
+      "多伦多大学"
+    ],
+    "date": "2026",
+    "summary": "融合相机、激光雷达与毫米波雷达，以多源自监督联合学习占据、障碍分割、运动流和未来点云。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "把三种传感器融合为体素表征，以视觉基础模型的深度和法向、激光雷达占据与地面估计、雷达多普勒运动构造监督；多分辨率解码联合预测四维空间与运动。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "在Argoverse 2等数据上训练和评测，并在不同道路及传感器数据上检验零样本障碍识别。无需新增人工体素标注仍依赖基础模型与伪标签先验；占据、运动和远期预测分别计分，不能由单项感知成绩推断闭环驾驶安全。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C04",
+        "title": "TriO: Tri-Modal Unsupervised Occupancy World Model for Anything Perception",
+        "url": "https://waabi.ai/research/trio-tri-modal-unsupervised-occupancy-world-model-for-anything-perception",
+        "year": 2026,
+        "venue": "ECCV 2026",
+        "pdf": "https://www.datocms-assets.com/163962/1788195076-trio_eccv.pdf",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://waabi.ai/research/trio-tri-modal-unsupervised-occupancy-world-model-for-anything-perception"
+  },
+  {
+    "id": "F71",
+    "title": "GR-RL 长时精细操作强化学习",
+    "domains": [
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "字节跳动 Seed"
+    ],
+    "date": "2025-12-01",
+    "summary": "以任务进度筛选示范、形态对称增强和在线强化学习，将通用VLA转为特定精细操作专家。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "以稀疏奖励离线强化学习的Q值估计任务进度，保留有效示范转移；加入形态对称增强，再在线学习潜空间噪声预测器，使执行行为与训练目标对齐。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "报告在穿鞋带等毫米级、柔性物体长序列操作中检验多阶段训练。学习目标是任务专长，不能把该任务的精度与成功率扩展为通用模型对全部未见任务的可靠性。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C11-rl-paper",
+        "title": "GR-RL: Going Dexterous and Precise for Long-Horizon Robotic Manipulation",
+        "url": "https://arxiv.org/abs/2512.01801",
+        "year": 2025,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2512.01801",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2512.01801"
   },
   {
     "id": "F36",
@@ -1122,6 +1877,40 @@
       }
     ],
     "url": "https://www.nature.com/articles/s41586-025-09292-5"
+  },
+  {
+    "id": "F70",
+    "title": "GR-3 多源数据通用动作模型",
+    "domains": [
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "字节跳动 Seed"
+    ],
+    "date": "2025-07-21",
+    "summary": "把网页视觉语言知识、人类操作轨迹与机器人示范纳入分阶段训练，学习双臂移动操作策略。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "先结合网页视觉语言数据与动作相关数据训练通用表征，再利用人类VR操作轨迹及真实机器人示范进行动作学习，连接语义理解与双臂移动操作。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "技术报告在ByteMini平台的多类操作与变化条件下比较策略及数据配方。实验反映当时的训练集、硬件与基线，不应把对早期π0的比较改写为对后续所有版本的领先。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C11",
+        "title": "GR-3 Technical Report",
+        "url": "https://arxiv.org/abs/2507.15493",
+        "year": 2025,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2507.15493",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2507.15493"
   },
   {
     "id": "F23",
@@ -1451,6 +2240,43 @@
     "url": "https://www.nature.com/articles/s41586-024-08252-9"
   },
   {
+    "id": "F74",
+    "title": "HoloDrive 相机与点云联合生成",
+    "domains": [
+      "空间智能驱动的可推演世界模型"
+    ],
+    "organizations": [
+      "商汤科技",
+      "上海人工智能实验室",
+      "北京大学",
+      "清华大学"
+    ],
+    "date": "2024-12-03",
+    "summary": "通过相机与鸟瞰空间双向转换，联合生成多视角图像、激光点云及未来时序观测。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "在异构二维和三维生成模型之间建立BEV-to-Camera与Camera-to-BEV转换，并以深度分支消除图像反投影歧义；增加时间结构及渐进训练，形成多传感未来预测。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "论文主要评价单帧、时序生成及世界模型基准的生成指标。跨模态一致性提高不等于已证明策略闭环安全；该研究来自商汤与合作高校实验室。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C14",
+        "title": "HoloDrive: Holistic 2D-3D Multi-Modal Street Scene Generation for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2412.01407v2",
+        "year": 2024,
+        "venue": "技术预印本",
+        "pdf": "https://arxiv.org/pdf/2412.01407v2",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2412.01407v2"
+  },
+  {
     "id": "F47",
     "title": "速率诱导突变的深度学习预警",
     "domains": [
@@ -1713,6 +2539,41 @@
       }
     ],
     "url": "https://doi.org/10.1126/scirobotics.adi8022"
+  },
+  {
+    "id": "F64",
+    "title": "Copilot4D 离散扩散动力模型",
+    "domains": [
+      "空间智能驱动的可推演世界模型"
+    ],
+    "organizations": [
+      "Waabi",
+      "多伦多大学"
+    ],
+    "date": "2024-04-01",
+    "summary": "将激光点云压缩为离散鸟瞰令牌，以动作条件离散扩散预测未来三维观测。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "使用VQ-VAE学习点云的鸟瞰离散表征；在时间因果结构中通过离散扩散并行预测令牌，最后恢复点云。把感知表征、动作条件与未来预测纳入统一训练。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "ICLR 2024研究在nuScenes、KITTI及Argoverse 2进行短期和多秒未来点云预测，并检验跨数据集迁移。依据主要为点云预测误差与结构消融，不能替代真实环境中策略闭环表现。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C05-paper",
+        "title": "Copilot4D: Learning Unsupervised World Models for Autonomous Driving via Discrete Diffusion",
+        "url": "https://arxiv.org/abs/2311.01017v4",
+        "year": 2024,
+        "venue": "ICLR 2024",
+        "pdf": "https://arxiv.org/pdf/2311.01017v4",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2311.01017v4"
   },
   {
     "id": "F14",
@@ -2112,6 +2973,43 @@
       }
     ],
     "url": "https://arxiv.org/abs/2303.04137"
+  },
+  {
+    "id": "F65",
+    "title": "UniSim 神经闭环传感仿真",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "开放环境具身学习及可靠自主行动"
+    ],
+    "organizations": [
+      "Waabi",
+      "多伦多大学",
+      "麻省理工学院"
+    ],
+    "date": "2023",
+    "summary": "从真实记录重建可编辑的静态场景和动态主体，生成随新轨迹改变的相机及激光雷达观测。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "以静态和动态神经特征网格表达道路环境与交通主体，组合渲染相机和激光雷达，并通过对象先验及补全处理新视角。场景编辑、主体运动与传感输出共同接入闭环仿真。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "CVPR 2023研究检验传感生成和闭环策略测试。它依赖已有记录及重建覆盖，视角外区域和大幅轨迹偏离需要补全；这与直接生成任意新世界的技术设定不同。"
+      }
+    ],
+    "references": [
+      {
+        "id": "C06",
+        "title": "UniSim: A Neural Closed-Loop Sensor Simulator",
+        "url": "https://waabi.ai/research/unisim",
+        "year": 2023,
+        "venue": "CVPR 2023",
+        "pdf": "https://www.datocms-assets.com/163962/1755204775-unisim-paper.pdf",
+        "pdf_label": "PDF"
+      }
+    ],
+    "url": "https://waabi.ai/research/unisim"
   },
   {
     "id": "F43",
