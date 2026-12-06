@@ -96,6 +96,28 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             write(f"detail-{view['id']}-{bucket}", body)
         return pack(result)
 
+    def engineering_rows(records, payload, search):
+        parents = [dict(zip(payload["fields"], values)) for values in payload["rows"]]
+        rows = []
+        for raw, parent in zip(records, parents):
+            listings = raw.get("listings", [])
+            if not listings:
+                rows.append(parent)
+                continue
+            rows.append({**parent, "_hidden": True})
+            search.pop(raw["id"], None)
+            covered = {identifier for listing in listings for identifier in listing["record_ids"]}
+            shared = [record for identifier, record in raw["records"].items() if identifier not in covered]
+            for listing in listings:
+                item = {**parent, **{key: listing[key] for key in ["id", "title", "summary", "years", "programme_group"]},
+                        "_parent": raw["id"]}
+                if listing["programme_group"] == raw["title"]:
+                    item["_group_target"] = raw["id"]
+                rows.append(item)
+                selected = [raw["records"][identifier] for identifier in listing["record_ids"]]
+                search[item["id"]] = " ".join(dict.fromkeys(texts([selected, shared, listing.get("evidence", [])])))
+        return pack(rows), sum(not row.get("_hidden", False) for row in rows)
+
     tabs = [view for tab in config["tabs"] for view in [tab, *tab.get("children", [])]]
     for view in tabs:
         identifier, kind = view["id"], view["kind"]
@@ -153,6 +175,8 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             records = catalogs[view["dataset"]]
             search = {} if view["dataset"] in {"carriers", "engineering"} else None
             payload = split_records(view, records, catalog_fields[view["dataset"]], search=search)
+            if view["dataset"] == "engineering":
+                payload, engineering_count = engineering_rows(records, payload, search)
         elif kind == "sources":
             records = source_sets[view["dataset"]]
             search = {} if view["dataset"] == "progress" else None
@@ -171,6 +195,7 @@ def build_site_data(out, config, awards, award_fields, application_regions,
             payload = document
         descriptor = {"count": len(records), "resource": write("list-" + identifier, payload)}
         if kind == "catalog" and view["dataset"] == "engineering":
+            descriptor["count"] = engineering_count
             descriptor["index"] = write("index-engineering", {key: target for record in records for key, target in record["aliases"].items()})
         if search is not None:
             descriptor["search"] = write("search-" + identifier, search)

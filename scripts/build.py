@@ -393,6 +393,7 @@ def build():
                     or evidence["content_type"] != "项目登记" or urlsplit(evidence["url"]).path != "/prodata/project"
                     or "projectno=" not in urlsplit(evidence["url"]).query):
                 raise ValueError(f"Invalid microbiology project register source: {item['id']}")
+    engineering_ids = []
     for item in catalogs["engineering"]:
         if not all(item.get(key) for key in ["title", "summary", "issuers", "records", "batches", "aliases", "evidence"]):
             raise ValueError(f"Incomplete engineering programme: {item['id']}")
@@ -415,9 +416,20 @@ def build():
         for record in item["records"].values():
             if not record["evidence"] or any(not unit.get("name") or not unit.get("role") for unit in record["organizations"]):
                 raise ValueError(f"Invalid engineering object: {record['id']}")
-        sources = [*item["evidence"], *(s for r in item["records"].values() for s in r["evidence"])]
+        for listing in item.get("listings", []):
+            if (not all(listing.get(key) for key in ["id", "title", "programme_group", "record_ids", "years"])
+                    or listing["kind"] not in {"direction", "record", "task"}
+                    or not set(listing["record_ids"]) <= item["records"].keys()
+                    or listing["years"] != sorted({item["records"][i]["year"] for i in listing["record_ids"]}, reverse=True)
+                    or (listing["kind"] == "record" and len(listing["record_ids"]) != 1)):
+                raise ValueError(f"Invalid official engineering listing: {listing['id']}")
+        engineering_ids.extend([entry["id"] for entry in item["listings"]] if item.get("listings") else [item["id"]])
+        sources = [*item["evidence"], *(s for r in item["records"].values() for s in r["evidence"]),
+                   *(s for listing in item.get("listings", []) for s in listing.get("evidence", []))]
         if any(not (urlsplit(source["url"]).hostname or "").endswith(".gov.cn") for source in sources):
             raise ValueError(f"Non-government engineering source: {item['id']}")
+    if len(set(engineering_ids)) != len(engineering_ids):
+        raise ValueError("Duplicate engineering listing identifier")
     for item in catalogs["carriers"]:
         if not all(item.get(key) for key in ["department", "year", "years", "carrier_type", "history", "title"]):
             raise ValueError(f"Incomplete official carrier row: {item['id']}")

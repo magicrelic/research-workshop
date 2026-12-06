@@ -82,11 +82,8 @@ main:focus { outline:none; }
 .catalog-table tbody tr[data-entry] { cursor:pointer; }
 .catalog-table tbody tr[data-entry]:hover { background:#f8fbfd; }
 .catalog-table tbody tr:last-child td { border-bottom:0; }
-.engineering-overview { min-width:760px; font-size:1rem; }
-.engineering-group-heading td { padding:12px; background:var(--wash); border-top:1px solid #b6cbd9; font-weight:650; }
-.engineering-group-member td { background:#fbfcfe; }
-.engineering-group-member .cell-title { padding-left:28px; border-left:2px solid #b6cbd9; }
-.engineering-group-last td { border-bottom:2px solid #b6cbd9; }
+.engineering-overview { min-width:1080px; font-size:1rem; }
+.engineering-parent { color:var(--blue); font-weight:500; }
 .policy-meta.engineering-meta { display:flex; flex-wrap:wrap; gap:8px 28px; margin:12px 0 18px; }
 .policy-meta.engineering-meta > div { display:flex; align-items:baseline; gap:10px; min-width:0; max-width:100%; }
 .policy-meta.engineering-meta dt { flex:none; margin:0; font-size:inherit; }
