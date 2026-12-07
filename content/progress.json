@@ -2234,6 +2234,52 @@
     "url": "https://arxiv.org/abs/2502.20694"
   },
   {
+    "id": "F85",
+    "title": "BIGCity 轨迹与路网状态统一建模",
+    "domains": [
+      "空间智能驱动的可推演世界模型"
+    ],
+    "organizations": [
+      "北京航空航天大学",
+      "华为"
+    ],
+    "date": "2025",
+    "summary": "以路段、交通状态和采样时间定义ST-unit，统一个体轨迹与路网状态的序列表示，并通过任务提示联合学习多类交通时空任务。",
+    "sections": [
+      {
+        "title": "时空单元与编码",
+        "text": "ST-unit由路段静态属性、对应时刻的动态交通状态及时间信息组成。轨迹沿车辆经过的路段采样，交通状态沿固定路段的时间轴采样；静态和动态图编码经融合后，再加入时间戳与采样间隔，形成连续ST-token向量。"
+      },
+      {
+        "title": "序列与任务学习",
+        "text": "将文本提示、ST-token及[CLAS]、[REG]任务标记输入GPT-2主干，以LoRA适配，分类与回归头输出路段标签或连续数值。训练先做掩码重建，再联合进行任务提示调优，覆盖预测、补全、检索和轨迹分析。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "ICDE 2025研究在北京、西安、成都数据上检验八类任务及联合训练效果。跨城实验迁移北京训练的主干，仍需适配目标城tokenizer的末层MLP。这里的ST-token是学习得到的连续表征，离散路段标签和任务标记另行处理。"
+      }
+    ],
+    "references": [
+      {
+        "id": "E01-publication",
+        "title": "BIGCity: A Universal Spatiotemporal Model for Unified Trajectory and Traffic State Data Analysis",
+        "venue": "ICDE 2025",
+        "year": 2025,
+        "url": "https://doi.org/10.1109/ICDE65448.2025.00334",
+        "pdf": "https://arxiv.org/pdf/2412.00953v1",
+        "pdf_label": "公开稿PDF"
+      },
+      {
+        "id": "E01-code",
+        "title": "BIGCity official implementation",
+        "venue": "作者研究代码与方法说明",
+        "year": 2025,
+        "url": "https://github.com/bigscity/BIGCity"
+      }
+    ],
+    "url": "https://doi.org/10.1109/ICDE65448.2025.00334"
+  },
+  {
     "id": "F21",
     "title": "人机反馈与判断偏差演化",
     "domains": [
@@ -2570,6 +2616,55 @@
     "url": "https://arxiv.org/abs/2405.12399"
   },
   {
+    "id": "F86",
+    "title": "Trajeglish 多主体运动序列建模",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "多网络耦合与多主体协同调控"
+    ],
+    "organizations": [
+      "NVIDIA",
+      "多伦多大学",
+      "Vector Institute",
+      "西蒙弗雷泽大学"
+    ],
+    "date": "2024-04-14",
+    "summary": "将相邻时刻的相对位置与航向变化编码为运动token，以时间和主体顺序联合生成车辆、行人与骑行者的交互轨迹。",
+    "sections": [
+      {
+        "title": "运动单元与码本",
+        "text": "用k-disks从真实状态转移中选择相对运动模板，按包围框角点距离匹配token，并以量化后的状态继续编码下一步。384个模板在报告数据上达到约厘米级的平均离散重建误差；这一数值衡量表示损失。"
+      },
+      {
+        "title": "序列与主体交互",
+        "text": "编码初始主体状态与矢量地图，将运动token按时间和主体顺序展开，使用编码器—解码器Transformer预测下一个token。每一步同时利用历史运动和本时刻其他主体已选的动作，使模型可以与外部控制主体交互。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "ICLR 2024研究比较WOMD Sim Agents生成、全主体与部分主体控制、上下文和同帧交互消融，并微调迁移到nuScenes。厘米级离散误差不同于未来预测误差；仿真真实性指标、迁移适配与实际控制安全分别验证。"
+      }
+    ],
+    "references": [
+      {
+        "id": "E02",
+        "title": "Trajeglish: Traffic Modeling as Next-Token Prediction",
+        "venue": "ICLR 2024；公开稿v2",
+        "year": 2024,
+        "url": "https://arxiv.org/abs/2312.04535v2",
+        "pdf": "https://arxiv.org/pdf/2312.04535v2",
+        "pdf_label": "PDF"
+      },
+      {
+        "id": "E02-project",
+        "title": "Trajeglish project and interactive rollouts",
+        "venue": "NVIDIA 作者项目页",
+        "year": 2024,
+        "url": "https://research.nvidia.com/labs/toronto-ai/trajeglish/"
+      }
+    ],
+    "url": "https://arxiv.org/abs/2312.04535v2"
+  },
+  {
     "id": "F12",
     "title": "双足机器人全身技能学习",
     "domains": [
@@ -2711,6 +2806,53 @@
       }
     ],
     "url": "https://arxiv.org/abs/2402.10329"
+  },
+  {
+    "id": "F87",
+    "title": "SMART 道路与运动Token生成",
+    "domains": [
+      "空间智能驱动的可推演世界模型",
+      "多网络耦合与多主体协同调控"
+    ],
+    "organizations": [
+      "商汤科技",
+      "清华大学"
+    ],
+    "date": "2024",
+    "summary": "同时离散道路矢量和主体运动，以道路拓扑及运动的下一token预测学习交通交互，检验跨数据集生成与规模扩展。",
+    "sections": [
+      {
+        "title": "道路与运动码本",
+        "text": "将运动按0.5秒切片，通过k-disks构造显式运动码本；道路矢量切为不超过5米的片段并映射为道路token。训练时扰动已匹配的运动token，再从扰动后的状态匹配后续动作，缓解闭环累积误差。"
+      },
+      {
+        "title": "序列与主体交互",
+        "text": "RoadNet按道路前驱—后继关系学习空间连续性；MotionNet分解时间注意力、主体间注意力和地图—主体注意力，在地图编码条件下预测下一运动token。道路预测与运动预测共同训练，推理时缓存历史表征以减少重复计算。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "NeurIPS 2024论文表2中，仅用NuPlan训练的模型在WOMD 2024 Sim Agents协议下获得0.7210的Realism Meta metric；另行报告目标数据微调。规模实验覆盖约十亿运动token和多种参数规模。地图离散化可能损失精细几何；该得分衡量仿真真实性，单步token推理时间与完整轨迹生成时间口径不同。"
+      }
+    ],
+    "references": [
+      {
+        "id": "E03",
+        "title": "SMART: Scalable Multi-agent Real-time Motion Generation via Next-token Prediction",
+        "venue": "NeurIPS 2024",
+        "year": 2024,
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/cef5c8dec67597b854f0162ad76d92d2-Abstract-Conference.html",
+        "pdf": "https://proceedings.neurips.cc/paper_files/paper/2024/file/cef5c8dec67597b854f0162ad76d92d2-Paper-Conference.pdf",
+        "pdf_label": "PDF"
+      },
+      {
+        "id": "E03-code",
+        "title": "SMART official implementation",
+        "venue": "作者研究代码与模型",
+        "year": 2024,
+        "url": "https://github.com/rainmaker22/SMART"
+      }
+    ],
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/cef5c8dec67597b854f0162ad76d92d2-Abstract-Conference.html"
   },
   {
     "id": "F07",
