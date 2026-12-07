@@ -39,6 +39,70 @@
     "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo"
   },
   {
+    "id": "F84",
+    "title": "CellGemma 细胞干预响应预测",
+    "domains": [
+      "空间智能驱动的可推演世界模型"
+    ],
+    "organizations": [
+      "Google DeepMind",
+      "Google Research",
+      "宾夕法尼亚大学",
+      "密歇根大学"
+    ],
+    "date": "2026-12-01",
+    "summary": "以基因专属令牌和平均响应之上的残差学习预测细胞干预后的转录变化，并通过前瞻湿实验检验部分候选的功能效应。",
+    "sections": [
+      {
+        "title": "技术机制",
+        "text": "基于Gemma 4 E4B，为19,881个基因设置独立令牌，将初始表达排序与药物结构或基因相互作用先验作为条件，预测相对平均响应的上调、下调残差。共享语言模型覆盖多类干预，连续表达重建使用按数据集训练的轻量解码器。"
+      },
+      {
+        "title": "实验结果与适用条件",
+        "text": "在十个数据集的32种留出设置中，Pearson Δ均高于平均响应基线；按实验重复一致性归一化，平均恢复48.9%的可达信号，基线为32.7%。这是转录响应指标。不同指标的排名可变化；已见干预的两种插值设置中Rhaister更强。匹配数据量和计算量的消融表明，干预与细胞背景的多样性比重复采样同类条件更有利于泛化。"
+      },
+      {
+        "title": "前瞻实验",
+        "text": "模型结合遗传和药物虚拟筛选选出五种候选，在三种甲状腺癌细胞系中检验；部分候选提高表面GPNMB并增强CAR T细胞杀伤。TPC-1虽提高GPNMB，杀伤收益仍有限，显示转录、蛋白与功能效应需要逐层验证；证据来自细胞系实验。"
+      },
+      {
+        "title": "研究关联",
+        "text": "为“初始状态—干预—响应”的可推演模型提供跨领域参照，研究对象为细胞转录状态及其干预变化。"
+      }
+    ],
+    "references": [
+      {
+        "id": "D01-report",
+        "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+        "venue": "Google DeepMind 技术报告（PDF）",
+        "year": 2026,
+        "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+      },
+      {
+        "id": "D01-blog",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "venue": "Google DeepMind 研究发布",
+        "year": 2026,
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+      },
+      {
+        "id": "D01-card",
+        "title": "CellGemma model card",
+        "venue": "官方模型卡",
+        "year": 2026,
+        "url": "https://gemma.ai/models/cellgemma/model-card/"
+      },
+      {
+        "id": "D01-weights",
+        "title": "google/cellgemma-e4b",
+        "venue": "官方开放模型",
+        "year": 2026,
+        "url": "https://huggingface.co/google/cellgemma-e4b"
+      }
+    ],
+    "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+  },
+  {
     "id": "F60",
     "title": "Apollo World 交互式多传感器世界模型",
     "domains": [
