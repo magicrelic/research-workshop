@@ -99,8 +99,8 @@
     <text x="30" y="302" class="technology">可信身份关联</text>
     <text x="30" y="331" class="reference">共性底座 · R01</text>
   </a>
-  <path d="M125 344 V380 L193 466" class="leader"/>
-  <circle cx="193" cy="466" r="4" fill="#245d84"/>
+  <path d="M125 344 V404 H236 V472" class="leader"/>
+  <circle cx="236" cy="472" r="4" fill="#245d84"/>
 
   <a href="../research.html#R03">
     <text x="280" y="302" class="technology">出行意图联合预测</text>
@@ -207,6 +207,6 @@
     <text x="970" y="867" class="technology">供需耦合推演</text>
     <text x="970" y="899" class="reference">R03 / R06</text>
   </a>
-  <path d="M944 873 H848" class="leader"/>
-  <circle cx="848" cy="873" r="4" fill="#245d84"/>
+  <path d="M944 873 H810" class="leader"/>
+  <circle cx="810" cy="873" r="4" fill="#245d84"/>
 </svg>
