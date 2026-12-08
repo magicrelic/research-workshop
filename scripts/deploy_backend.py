@@ -13,6 +13,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+from technology import OUTPUT_FILES
+
 ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = "magicrelic/research-workshop"
 PAGES = "https://magicrelic.github.io/research-workshop/"
@@ -95,6 +97,7 @@ def artifact(directory, run_id):
             if not re.fullmatch(r"[a-z][a-z0-9-]*\.js", path.name) or path.read_text() != redirect:
                 raise ValueError("Unexpected data resource in Pages artifact")
             allowed.add(relative)
+    allowed.update("technology/" + name for name in OUTPUT_FILES)
     actual = {str(path.relative_to(public)) for path in public.rglob("*") if path.is_file()}
     if actual != allowed:
         raise ValueError("The artifact contains missing or unexpected files")

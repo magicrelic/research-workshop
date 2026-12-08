@@ -15,6 +15,7 @@ from urllib.parse import unquote, urlsplit
 import markdown
 
 from site_data import build_site_data, compact
+from technology import build_technology
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
@@ -577,6 +578,7 @@ def build():
     for asset, filename in asset_versions.items():
         index = index.replace(f"assets/{asset}", f"assets/{filename}")
     (out / "index.html").write_text(index, encoding="utf-8")
+    build_technology(ROOT, out)
     (out / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
     print(json.dumps({"awards": len(awards), "papers": len(papers), "notes": sum(bool(p["note"]) for p in papers), "sources": {name: len(items) for name, items in source_sets.items()}, "domains": dict(Counter(r["领域分类"] for r in awards)), "output": str(out)}, ensure_ascii=False))
 
