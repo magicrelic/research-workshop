@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title description">
+  <title id="title">主动组织的全链条出行服务</title>
+  <desc id="description">上方以查路线、下单买票、等车和改约表现旅客逐段安排的出行。未来场景中，旅客首次接入后，系统关联身份、预测去向，提前安排住宅接驳与铁路席位，同一凭证连续衔接服务。列车晚点时，后续接驳自动改派。技术引线分别指向身份凭证、预测路线、服务资源、换乘状态和改约分支，标明研究技术编号。群体选择反馈到共享运力调度。图为授权范围内的未来服务设定。</desc>
+  <defs>
+    <style>
+      text { font-family: "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #193b4b; }
+      .heading { font-size: 27px; font-weight: 700; }
+      .action { font-size: 25px; font-weight: 700; fill: #087d78; }
+      .label { font-size: 22px; }
+      .muted { fill: #71858f; }
+      .technology { font-size: 24px; font-weight: 650; fill: #245d84; }
+      .reference { font-size: 20px; fill: #245d84; }
+      .leader { fill: none; stroke: #245d84; stroke-width: 2; }
+      .feedback { fill: none; stroke: #087d78; stroke-width: 3; marker-end: url(#arrow); }
+      .status { font-size: 20px; font-weight: 650; fill: #087d78; }
+      a:hover text { text-decoration: underline; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 5 L0 10 Z" fill="#087d78"/>
+    </marker>
+    <marker id="gray-arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 4 L0 8 Z" fill="#a6b3bb"/>
+    </marker>
+    <symbol id="traveler" viewBox="0 0 60 94">
+      <circle cx="27" cy="13" r="10" fill="#e5b999"/>
+      <path d="M17 12 Q14 -1 29 1 Q41 3 37 15 L33 9 L17 12" fill="#193b4b"/>
+      <path d="M16 31 Q26 22 36 31 L41 61 L13 61 Z" fill="#087d78"/>
+      <path d="M20 61 L18 86 M33 61 L36 86" fill="none" stroke="#193b4b" stroke-width="7" stroke-linecap="round"/>
+      <path d="M16 34 L9 54 M35 34 L44 52" fill="none" stroke="#087d78" stroke-width="7" stroke-linecap="round"/>
+      <path d="M45 48 L45 62" stroke="#b85235" stroke-width="3"/>
+      <rect x="40" y="60" width="17" height="24" rx="3" fill="#bd6347"/>
+      <circle cx="44" cy="87" r="3" fill="#193b4b"/>
+      <circle cx="53" cy="87" r="3" fill="#193b4b"/>
+    </symbol>
+    <symbol id="shuttle" viewBox="0 0 146 76">
+      <rect x="5" y="9" width="136" height="53" rx="14" fill="#087d78" stroke="#193b4b" stroke-width="3"/>
+      <rect x="20" y="19" width="45" height="27" rx="4" fill="#d6e9ed"/>
+      <rect x="75" y="19" width="45" height="27" rx="4" fill="#d6e9ed"/>
+      <circle cx="32" cy="64" r="9" fill="#193b4b"/>
+      <circle cx="115" cy="64" r="9" fill="#193b4b"/>
+      <path d="M59 5 Q73 -3 87 5" fill="none" stroke="#087d78" stroke-width="3"/>
+    </symbol>
+    <symbol id="station" viewBox="0 0 160 124">
+      <path d="M6 34 L80 6 L154 34" fill="none" stroke="#39729d" stroke-width="5" stroke-linecap="round"/>
+      <rect x="14" y="36" width="132" height="82" rx="4" fill="#d9e8ed" stroke="#7c9eac" stroke-width="2"/>
+      <rect x="30" y="52" width="22" height="21" rx="2" fill="#fff"/>
+      <rect x="69" y="52" width="22" height="21" rx="2" fill="#fff"/>
+      <rect x="108" y="52" width="22" height="21" rx="2" fill="#fff"/>
+      <rect x="63" y="86" width="34" height="32" fill="#39729d"/>
+    </symbol>
+    <symbol id="office" viewBox="0 0 130 150">
+      <rect x="16" y="12" width="98" height="132" rx="3" fill="#d9e8ed" stroke="#7c9eac" stroke-width="2"/>
+      <path d="M12 12 H118" stroke="#39729d" stroke-width="5"/>
+      <path d="M34 32 H47 M61 32 H74 M88 32 H101 M34 58 H47 M61 58 H74 M88 58 H101 M34 84 H47 M61 84 H74 M88 84 H101" stroke="#fff" stroke-width="15"/>
+      <rect x="52" y="115" width="26" height="29" fill="#39729d"/>
+    </symbol>
+    <symbol id="phone" viewBox="0 0 42 64">
+      <rect x="3" y="2" width="36" height="60" rx="5" fill="#fff" stroke="#9aaab3" stroke-width="3"/>
+      <path d="M13 10 H29 M18 54 H24" stroke="#9aaab3" stroke-width="2" stroke-linecap="round"/>
+      <path d="M11 22 H31 M11 30 H31 M11 38 H25" stroke="#b8c4ca" stroke-width="3"/>
+    </symbol>
+    <symbol id="credential" viewBox="0 0 44 44">
+      <rect x="1" y="1" width="42" height="42" rx="7" fill="#fff" stroke="#087d78" stroke-width="2"/>
+      <path d="M8 8 H18 V18 H8 Z M26 8 H36 V18 H26 Z M8 26 H18 V36 H8 Z" fill="#087d78"/>
+      <path d="M25 25 H31 V31 H37 V37 H25 Z" fill="#087d78"/>
+    </symbol>
+    <symbol id="check" viewBox="0 0 28 28">
+      <circle cx="14" cy="14" r="13" fill="#e7f4ee" stroke="#087d78" stroke-width="2"/>
+      <path d="M7 14 L12 19 L21 9" fill="none" stroke="#087d78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+
+  <rect width="1400" height="1000" fill="#fff"/>
+
+  <rect x="18" y="12" width="1364" height="116" rx="8" fill="#f2f5f7"/>
+  <text x="40" y="56" class="heading muted">普通出行</text>
+  <text x="40" y="91" class="label muted">旅客逐段安排</text>
+  <g class="muted" text-anchor="middle">
+    <use href="#phone" x="290" y="27" width="33" height="50"/>
+    <text x="307" y="109" class="label muted">查路线</text>
+    <use href="#phone" x="590" y="27" width="33" height="50"/>
+    <text x="607" y="109" class="label muted">下单买票</text>
+    <use href="#phone" x="890" y="27" width="33" height="50"/>
+    <text x="907" y="109" class="label muted">到站等车</text>
+    <use href="#phone" x="1190" y="27" width="33" height="50"/>
+    <text x="1207" y="109" class="label muted">延误后改约</text>
+  </g>
+  <path d="M370 55 H540 M670 55 H840 M970 55 H1140" fill="none" stroke="#a6b3bb" stroke-width="2" marker-end="url(#gray-arrow)"/>
+
+  <text x="30" y="178" class="heading" fill="#087d78">未来出行</text>
+  <text x="205" y="178" class="label muted">授权后，系统主动组织全程服务</text>
+  <path d="M30 197 H1370" stroke="#d0e1e4" stroke-width="2"/>
+
+  <text x="30" y="246" class="action">未下单，接驳已候客</text>
+  <text x="492" y="246" class="action">同一凭证，服务自动接续</text>
+  <text x="1000" y="246" class="action">列车晚点，后段已改约</text>
+
+  <a href="../research.html#R01">
+    <text x="30" y="302" class="technology">可信身份关联</text>
+    <text x="30" y="331" class="reference">共性底座 · R01</text>
+  </a>
+  <path d="M125 344 V380 L193 466" class="leader"/>
+  <circle cx="193" cy="466" r="4" fill="#245d84"/>
+
+  <a href="../research.html#R03">
+    <text x="280" y="302" class="technology">出行意图联合预测</text>
+    <text x="280" y="331" class="reference">R03</text>
+  </a>
+  <path d="M390 344 V375" class="leader"/>
+  <circle cx="390" cy="375" r="4" fill="#245d84"/>
+
+  <a href="../research.html#R02">
+    <text x="670" y="302" class="technology">跨方式状态同步</text>
+    <text x="670" y="331" class="reference">R01 / R02</text>
+  </a>
+  <path d="M773 344 V396 L657 479" class="leader"/>
+  <circle cx="657" cy="479" r="4" fill="#245d84"/>
+
+  <!-- The dashed route represents the inferred destination before the traveler departs. -->
+  <path d="M199 445 Q235 375 390 375 H1150 Q1235 375 1273 424" fill="none" stroke="#087d78" stroke-width="3" stroke-dasharray="9 8" marker-end="url(#arrow)"/>
+  <rect x="436" y="357" width="120" height="32" rx="5" fill="#fff"/>
+  <text x="496" y="381" class="status" text-anchor="middle">预判去向</text>
+
+  <!-- The traveler is at home while the onward resources have already been assigned. -->
+  <path d="M37 471 L92 437 L147 471" fill="none" stroke="#39729d" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="48" y="474" width="88" height="87" rx="3" fill="#d9e8ed" stroke="#7c9eac" stroke-width="2"/>
+  <rect x="62" y="491" width="17" height="22" rx="2" fill="#fff"/>
+  <rect x="102" y="491" width="17" height="22" rx="2" fill="#fff"/>
+  <rect x="82" y="531" width="23" height="30" fill="#39729d"/>
+  <use href="#traveler" x="150" y="454" width="66" height="103"/>
+  <use href="#credential" x="215" y="472" width="42" height="42"/>
+
+  <path d="M267 480 H423 M278 480 V558 M412 480 V558" stroke="#91a9b5" stroke-width="3" fill="none"/>
+  <use href="#shuttle" x="276" y="497" width="142" height="74"/>
+  <use href="#check" x="277" y="445" width="28" height="28"/>
+  <text x="313" y="466" class="status">已候客</text>
+
+  <use href="#station" x="493" y="417" width="160" height="124"/>
+  <path d="M633 503 V544 M676 503 V544 M633 521 H676" fill="none" stroke="#7c9eac" stroke-width="5"/>
+  <use href="#credential" x="637" y="455" width="40" height="40"/>
+  <use href="#check" x="687" y="455" width="28" height="28"/>
+  <text x="722" y="477" class="status">席位已留</text>
+  <g transform="translate(689 495)">
+    <path d="M0 12 Q0 0 14 0 H164 Q183 0 203 27 V61 H0 Z" fill="#39729d" stroke="#193b4b" stroke-width="2"/>
+    <rect x="13" y="12" width="28" height="23" rx="4" fill="#e0eef1"/>
+    <rect x="51" y="12" width="28" height="23" rx="4" fill="#e0eef1"/>
+    <rect x="89" y="12" width="28" height="23" rx="4" fill="#e0eef1"/>
+    <rect x="127" y="12" width="28" height="23" rx="4" fill="#e0eef1"/>
+    <path d="M166 12 H174 L190 35 H166 Z" fill="#e0eef1"/>
+  </g>
+  <use href="#station" x="905" y="434" width="132" height="102"/>
+  <use href="#credential" x="947" y="490" width="36" height="36"/>
+  <use href="#office" x="1252" y="417" width="112" height="130"/>
+
+  <path d="M40 577 H677 M1033 577 H1362" stroke="#b4c6ce" stroke-width="20" stroke-linecap="round"/>
+  <path d="M40 577 H677 M1033 577 H1362" stroke="#fff" stroke-width="2" stroke-dasharray="16 11"/>
+  <path d="M685 568 H1029 M685 586 H1029" stroke="#8ca2af" stroke-width="3"/>
+  <path d="M696 568 V586 M729 568 V586 M762 568 V586 M795 568 V586 M828 568 V586 M861 568 V586 M894 568 V586 M927 568 V586 M960 568 V586 M993 568 V586 M1026 568 V586" stroke="#a6bac4" stroke-width="3"/>
+  <path d="M185 577 H964 V645 H1187 L1304 563" fill="none" stroke="#087d78" stroke-width="7" stroke-linejoin="round" marker-end="url(#arrow)"/>
+
+  <!-- A disrupted onward connection is replaced while the train is still in motion. -->
+  <rect x="1040" y="405" width="204" height="47" rx="6" fill="#fff0e7" stroke="#bd6347" stroke-width="2"/>
+  <text x="1142" y="437" text-anchor="middle" font-size="23" font-weight="700" fill="#b85235">晚点＋20分钟</text>
+  <path d="M1040 428 H866 V492" fill="none" stroke="#bd6347" stroke-width="2"/>
+  <circle cx="866" cy="492" r="4" fill="#bd6347"/>
+  <path d="M1013 544 H1283" stroke="#b9c4cb" stroke-width="4" stroke-dasharray="8 7" fill="none"/>
+  <text x="1129" y="527" class="label muted" text-anchor="middle">原接续</text>
+  <path d="M1254 531 L1280 557 M1280 531 L1254 557" stroke="#bd6347" stroke-width="4" stroke-linecap="round"/>
+  <use href="#shuttle" x="1053" y="588" width="133" height="69"/>
+  <use href="#check" x="1198" y="619" width="28" height="28"/>
+  <text x="1120" y="686" class="status" text-anchor="middle">已改约</text>
+
+  <text x="94" y="620" class="label" text-anchor="middle">住宅</text>
+  <text x="568" y="620" class="label" text-anchor="middle">出发站</text>
+  <text x="883" y="620" class="label" text-anchor="middle">到达站</text>
+  <text x="1310" y="620" class="label" text-anchor="middle">会场</text>
+
+  <a href="../research.html#R04">
+    <text x="250" y="736" class="technology">跨方式资源协同优化</text>
+    <text x="250" y="765" class="reference">R04 / R05</text>
+  </a>
+  <path d="M410 704 V657 L345 571 M410 657 H701 V489" class="leader"/>
+  <circle cx="345" cy="571" r="4" fill="#245d84"/>
+  <circle cx="701" cy="489" r="4" fill="#245d84"/>
+
+  <a href="../research.html#R05">
+    <text x="970" y="736" class="technology">到达风险预测与滚动优化</text>
+    <text x="970" y="765" class="reference">R04 / R05 / R06</text>
+  </a>
+  <path d="M1001 706 L964 645" class="leader"/>
+  <circle cx="964" cy="645" r="5" fill="#245d84"/>
+
+  <path d="M30 803 H1370" stroke="#d0e1e4" stroke-width="2"/>
+  <use href="#traveler" x="269" y="842" width="40" height="63"/>
+  <use href="#traveler" x="311" y="824" width="47" height="74"/>
+  <use href="#traveler" x="360" y="842" width="40" height="63"/>
+  <text x="334" y="944" class="label" text-anchor="middle">更多人改变选择</text>
+  <use href="#shuttle" x="636" y="829" width="99" height="52"/>
+  <use href="#shuttle" x="731" y="852" width="99" height="52"/>
+  <text x="733" y="944" class="label" text-anchor="middle">共享运力重配</text>
+  <path d="M418 863 H616" class="feedback"/>
+  <path d="M635 903 H421" class="feedback"/>
+  <path d="M636 849 H598 V789 H225 V577 H273" class="feedback"/>
+  <text x="525" y="848" class="status" text-anchor="middle">需求变化</text>
+  <text x="525" y="930" class="status" text-anchor="middle">服务反馈</text>
+  <a href="../research.html#R06">
+    <text x="970" y="867" class="technology">供需耦合推演</text>
+    <text x="970" y="899" class="reference">R03 / R06</text>
+  </a>
+  <path d="M944 873 H848" class="leader"/>
+  <circle cx="848" cy="873" r="4" fill="#245d84"/>
+</svg>
