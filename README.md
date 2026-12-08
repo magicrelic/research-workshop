@@ -10,7 +10,7 @@
 
 ## 技术研究独立页
 
-[交通大模型与虚实训练场（公网）](https://transagent.sutpc.com/subapp/research-workshop/technology/) · [GitHub Pages](https://magicrelic.github.io/research-workshop/technology/)。左侧目录依次为总体研究逻辑、未来场景、关键技术问题、科研与技术体系、产业机会与研发布局。公开图文位于 `content/technology/`，与主站一起构建，各章节拥有独立地址。
+[未来场景与技术思路（公网）](https://transagent.sutpc.com/subapp/research-workshop/technology/) · [GitHub Pages](https://magicrelic.github.io/research-workshop/technology/)。左侧目录依次为总体研究逻辑、未来场景、关键技术问题、科研与技术体系、产业机会与研发布局。公开图文位于 `content/technology/`，与主站一起构建，各章节拥有独立地址。
 
 ## 本地构建
 
