@@ -17,7 +17,7 @@ GROUPS = (
     ("科研与技术体系", ("research",)),
     ("产业机会与研发布局", ("industry",)),
 )
-FIGURES = ("scene01_passenger.png", "scene02_freight.png", "scene03_traffic.png",
+FIGURES = ("scene01_passenger_journey.svg", "scene02_freight.png", "scene03_traffic.png",
            "scene04_resilience.png", "research_system.png")
 STATIC = ("reader.css", "reader.js")
 OUTPUT_FILES = ({slug + ".html" for _, slugs in GROUPS for slug in slugs}

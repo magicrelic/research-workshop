@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300" role="img" aria-labelledby="title description">
+  <title id="title">出行者无感按需全链条出行服务</title>
+  <desc id="description">同一旅客从住宅区接入服务，系统关联授权身份、预测去向并提前协调接驳车、铁路席位和换乘。旅客在住宅、接驳点、出发站、到达站及会议地点连续接受服务。列车晚点后二次确认可用资源、调整后续接驳。多人改约引起供需变化，运行结果持续反馈，预测模型经虚实验证后更新。图中时间与费用为情景设定。</desc>
+  <defs>
+    <style>
+      text { font-family: "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #193b4b; }
+      .title { font-size: 34px; font-weight: 700; fill: #fff; }
+      .subtitle { font-size: 24px; fill: #dceaf0; }
+      .section { font-size: 27px; font-weight: 700; }
+      .heading { font-size: 27px; font-weight: 700; }
+      .body { font-size: 24px; }
+      .small { font-size: 22px; }
+      .muted { fill: #557383; }
+      .teal { fill: #087d78; }
+      .warning { fill: #b85235; }
+      .bold { font-weight: 700; }
+      .panel { fill: #f5f8fa; stroke: #cbdbe2; stroke-width: 2; }
+      .resource { fill: #eaf5f2; stroke: #9acac1; stroke-width: 2; }
+      .connection { fill: none; stroke: #087d78; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4 L0 8 Z" fill="#087d78"/>
+    </marker>
+    <marker id="wide-arrow" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L14 6 L0 12 Z" fill="#087d78"/>
+    </marker>
+    <symbol id="traveler" viewBox="0 0 60 94">
+      <circle cx="27" cy="13" r="10" fill="#e5b999"/>
+      <path d="M17 12 Q14 -1 29 1 Q41 3 37 15 L33 9 L17 12" fill="#193b4b"/>
+      <path d="M16 31 Q26 22 36 31 L41 61 L13 61 Z" fill="#087d78"/>
+      <path d="M20 61 L18 86 M33 61 L36 86" fill="none" stroke="#193b4b" stroke-width="7" stroke-linecap="round"/>
+      <path d="M16 34 L9 54 M35 34 L44 52" fill="none" stroke="#087d78" stroke-width="7" stroke-linecap="round"/>
+      <path d="M45 48 L45 62" stroke="#b85235" stroke-width="3"/>
+      <rect x="40" y="60" width="17" height="24" rx="3" fill="#bd6347"/>
+      <circle cx="44" cy="87" r="3" fill="#193b4b"/>
+      <circle cx="53" cy="87" r="3" fill="#193b4b"/>
+    </symbol>
+    <symbol id="home" viewBox="0 0 128 124">
+      <path d="M5 45 L64 10 L123 45" fill="none" stroke="#39729d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="15" y="45" width="98" height="73" rx="3" fill="#d9e8ed" stroke="#7c9eac" stroke-width="2"/>
+      <rect x="28" y="60" width="16" height="20" rx="2" fill="#fff"/>
+      <rect x="53" y="60" width="16" height="20" rx="2" fill="#fff"/>
+      <rect x="78" y="60" width="16" height="20" rx="2" fill="#fff"/>
+      <rect x="52" y="91" width="25" height="27" fill="#39729d"/>
+    </symbol>
+    <symbol id="station" viewBox="0 0 160 124">
+      <path d="M6 34 L80 6 L154 34" fill="none" stroke="#39729d" stroke-width="5" stroke-linecap="round"/>
+      <rect x="14" y="36" width="132" height="82" rx="4" fill="#d9e8ed" stroke="#7c9eac" stroke-width="2"/>
+      <rect x="30" y="52" width="22" height="21" rx="2" fill="#fff"/>
+      <rect x="69" y="52" width="22" height="21" rx="2" fill="#fff"/>
+      <rect x="108" y="52" width="22" height="21" rx="2" fill="#fff"/>
+      <rect x="63" y="86" width="34" height="32" fill="#39729d"/>
+    </symbol>
+    <symbol id="shuttle" viewBox="0 0 146 76">
+      <rect x="5" y="9" width="136" height="53" rx="14" fill="#087d78" stroke="#193b4b" stroke-width="3"/>
+      <rect x="20" y="19" width="45" height="27" rx="4" fill="#d6e9ed"/>
+      <rect x="75" y="19" width="45" height="27" rx="4" fill="#d6e9ed"/>
+      <circle cx="32" cy="64" r="9" fill="#193b4b"/>
+      <circle cx="115" cy="64" r="9" fill="#193b4b"/>
+      <path d="M59 5 Q73 -3 87 5" fill="none" stroke="#087d78" stroke-width="3"/>
+    </symbol>
+    <symbol id="office" viewBox="0 0 130 150">
+      <rect x="16" y="12" width="98" height="132" rx="3" fill="#d9e8ed" stroke="#7c9eac" stroke-width="2"/>
+      <path d="M12 12 H118" stroke="#39729d" stroke-width="5"/>
+      <path d="M34 32 H47 M61 32 H74 M88 32 H101 M34 58 H47 M61 58 H74 M88 58 H101 M34 84 H47 M61 84 H74 M88 84 H101" stroke="#fff" stroke-width="15"/>
+      <rect x="52" y="115" width="26" height="29" fill="#39729d"/>
+    </symbol>
+  </defs>
+
+  <rect width="1800" height="1300" fill="#fff"/>
+  <rect width="1800" height="100" fill="#193b4b"/>
+  <text x="36" y="43" class="title">图景一｜出行者无感按需全链条出行服务</text>
+  <text x="36" y="80" class="subtitle">从首次接入到跨城到达，服务随人连续组织、动态调整</text>
+
+  <text x="36" y="139" class="section">出行前，识别本次需求并提前落实资源</text>
+  <rect x="36" y="158" width="544" height="178" rx="10" class="panel"/>
+  <rect x="628" y="158" width="544" height="178" rx="10" class="panel"/>
+  <rect x="1220" y="158" width="544" height="178" rx="10" class="resource"/>
+
+  <text x="60" y="198" class="heading">首次接入，认出服务对象</text>
+  <text x="60" y="239" class="body">一码／终端凭证 → 本次行程与账户</text>
+  <text x="60" y="277" class="body">关联有效权益、同行及无障碍需求</text>
+  <text x="60" y="313" class="small muted">日程、历史与自动调整按授权使用</text>
+
+  <text x="652" y="198" class="heading">预测去向、时刻与方式</text>
+  <text x="652" y="239" class="body">日程＋历史规律＋当前时空与行为</text>
+  <text x="652" y="277" class="body">生成候选目的地、方式及可信程度</text>
+  <text x="652" y="313" class="small muted">信息不足或候选冲突时请旅客确认</text>
+
+  <text x="1244" y="198" class="heading">协调全程运力与服务</text>
+  <text x="1244" y="239" class="body">接驳车、铁路席位、换乘与接客位</text>
+  <text x="1244" y="277" class="body">预约取得回执，交接预留时间余量</text>
+  <text x="1244" y="313" class="small teal bold">08:55前到达，费用≤300元、少步行</text>
+
+  <path d="M580 247 H620" class="connection"/>
+  <path d="M1172 247 H1212" class="connection"/>
+  <path d="M1492 336 V395" class="connection"/>
+
+  <text x="36" y="379" class="section">同一旅客的连续行程</text>
+  <text x="345" y="379" class="body muted">统一凭证随人通行，分段服务跨运营方交接</text>
+  <rect x="36" y="402" width="1728" height="330" rx="10" class="panel"/>
+
+  <path d="M65 550 V475 H97 V550 M200 550 V450 H233 V550 M328 550 V486 H365 V550 M578 550 V466 H613 V550 M697 550 V491 H725 V550 M1410 550 V461 H1442 V550 M1499 550 V486 H1535 V550 M1715 550 V456 H1743 V550" fill="#e7eef1"/>
+  <use href="#home" x="79" y="426" width="128" height="124"/>
+  <use href="#traveler" x="217" y="464" width="48" height="75"/>
+
+  <path d="M395 451 H541 M405 451 V538 M531 451 V538" fill="none" stroke="#7c9eac" stroke-width="3"/>
+  <rect x="420" y="423" width="98" height="28" rx="3" fill="#d9e8ed"/>
+  <text x="469" y="444" text-anchor="middle" class="small">接驳点</text>
+  <use href="#shuttle" x="410" y="492" width="138" height="72"/>
+  <use href="#traveler" x="553" y="464" width="48" height="75"/>
+
+  <use href="#station" x="726" y="426" width="160" height="124"/>
+  <use href="#traveler" x="884" y="464" width="48" height="75"/>
+  <g transform="translate(957 488)">
+    <path d="M0 12 Q0 0 14 0 H193 Q214 0 230 27 V62 H0 Z" fill="#39729d" stroke="#193b4b" stroke-width="2"/>
+    <rect x="14" y="12" width="30" height="24" rx="4" fill="#e0eef1"/>
+    <rect x="55" y="12" width="30" height="24" rx="4" fill="#e0eef1"/>
+    <rect x="96" y="12" width="30" height="24" rx="4" fill="#e0eef1"/>
+    <rect x="137" y="12" width="30" height="24" rx="4" fill="#e0eef1"/>
+    <path d="M178 12 H196 L212 36 H178 Z" fill="#e0eef1"/>
+    <path d="M5 47 H223" stroke="#b8d3df" stroke-width="3"/>
+  </g>
+
+  <use href="#station" x="1194" y="426" width="160" height="124"/>
+  <use href="#traveler" x="1356" y="464" width="48" height="75"/>
+  <use href="#shuttle" x="1430" y="492" width="138" height="72"/>
+  <use href="#office" x="1596" y="414" width="125" height="144"/>
+  <use href="#traveler" x="1574" y="464" width="48" height="75"/>
+
+  <path d="M83 574 H931 M1379 574 H1720" stroke="#a6bbc4" stroke-width="22" stroke-linecap="round"/>
+  <path d="M83 574 H931 M1379 574 H1720" stroke="#fff" stroke-width="2" stroke-dasharray="17 13"/>
+  <path d="M941 565 H1370 M941 583 H1370" stroke="#7c909c" stroke-width="3"/>
+  <path d="M952 565 V583 M981 565 V583 M1010 565 V583 M1039 565 V583 M1068 565 V583 M1097 565 V583 M1126 565 V583 M1155 565 V583 M1184 565 V583 M1213 565 V583 M1242 565 V583 M1271 565 V583 M1300 565 V583 M1329 565 V583 M1358 565 V583" stroke="#9bafb9" stroke-width="3"/>
+  <path d="M117 574 H1732" stroke="#087d78" stroke-width="6" fill="none" marker-end="url(#wide-arrow)"/>
+  <g fill="#fff" stroke="#087d78" stroke-width="4">
+    <circle cx="151" cy="574" r="8"/>
+    <circle cx="480" cy="574" r="8"/>
+    <circle cx="810" cy="574" r="8"/>
+    <circle cx="1270" cy="574" r="8"/>
+    <circle cx="1646" cy="574" r="8"/>
+  </g>
+
+  <g text-anchor="middle">
+    <text x="200" y="624" class="body bold">07:00　住宅区接入</text>
+    <text x="200" y="665" class="small">凭证接入、关联权益</text>
+    <text x="200" y="700" class="small muted">授权日程进入本次行程</text>
+    <text x="520" y="624" class="body bold">07:10　接驳上车</text>
+    <text x="520" y="665" class="small">车辆已按需求预调度</text>
+    <text x="520" y="700" class="small muted">上车核验，后续服务接续</text>
+    <text x="850" y="624" class="body bold">07:45　城际发车</text>
+    <text x="850" y="665" class="small">07:25已到站，席位有效</text>
+    <text x="850" y="700" class="small muted">凭证通行，记录真实到发</text>
+    <text x="1250" y="624" class="body bold warning">08:35　晚点到站</text>
+    <text x="1250" y="665" class="small">到达端接驳已同步改约</text>
+    <text x="1250" y="700" class="small muted">接车地点与时间随状态更新</text>
+    <text x="1610" y="624" class="body bold teal">08:55　会议地点</text>
+    <text x="1610" y="665" class="small">完成到达与自动结算</text>
+    <text x="1610" y="700" class="small muted">实际选择和履约结果回流</text>
+  </g>
+
+  <text x="36" y="775" class="section">运行中，需求、资源与服务持续相互修正</text>
+  <rect x="36" y="796" width="516" height="252" rx="10" fill="#fff5ef" stroke="#e1b9a8" stroke-width="2"/>
+  <rect x="600" y="796" width="620" height="252" rx="10" class="resource"/>
+  <rect x="1268" y="796" width="496" height="252" rx="10" class="panel"/>
+
+  <text x="60" y="835" class="heading warning">列车预计晚点20分钟</text>
+  <text x="60" y="877" class="body">原地铁接续 → 09:15到达</text>
+  <text x="60" y="916" class="body teal bold">改为接驳直达 → 08:55到达</text>
+  <text x="60" y="955" class="body">全程260元，在授权额度内</text>
+  <text x="60" y="1005" class="small muted">先确认新服务，再处理旧预约</text>
+
+  <text x="624" y="835" class="heading">滚动决策与跨运营协同</text>
+  <text x="624" y="878" class="body">状态更新 → 全程风险评估 → 后续重算</text>
+  <text x="624" y="919" class="body">确认新服务 → 处理旧预约 → 交接执行</text>
+  <path d="M1193 935 V959 H628 V943" class="connection"/>
+  <rect x="800" y="944" width="230" height="32" fill="#eaf5f2"/>
+  <text x="915" y="968" text-anchor="middle" class="small teal">实际回执再次触发更新</text>
+  <text x="624" y="1006" class="small muted">到达时间、费用与预约状态同步更新</text>
+
+  <text x="1292" y="835" class="heading">多人响应后的共享资源调整</text>
+  <text x="1292" y="878" class="body">旅客改约、活动散场 → 新需求</text>
+  <text x="1292" y="919" class="body">重新估计候车、拥堵与可用运力</text>
+  <text x="1292" y="960" class="body">调整派车、班次与上下客位</text>
+  <text x="1292" y="1006" class="small muted">服务变化继续影响旅客选择</text>
+  <path d="M552 912 H592" class="connection"/>
+  <path d="M1220 884 H1260" class="connection"/>
+  <path d="M1268 970 H1228" class="connection"/>
+
+  <rect x="36" y="1090" width="1728" height="64" rx="8" fill="#e9f1f6"/>
+  <text x="60" y="1131" class="body"><tspan class="bold">运行闭环</tspan><tspan dx="24">到发、位置、选择、预约回执 → 更新需求与资源 → 重新安排下一段服务</tspan></text>
+  <path d="M1764 1122 H1784 V247 H1772" class="connection"/>
+  <path d="M1784 354 H900 V336" class="connection"/>
+
+  <rect x="36" y="1178" width="1728" height="90" rx="8" class="panel"/>
+  <text x="60" y="1215" class="body"><tspan class="bold">跨行程学习</tspan><tspan dx="24">预测与履约偏差 → 意图、时间与响应模型校准 → 虚实验证 → 版本更新</tspan></text>
+  <text x="60" y="1250" class="small muted">技术支撑　身份与授权底座／时空表征与状态认知／行为预测／资源计算与约束求解／交互推演与虚实验证</text>
+</svg>

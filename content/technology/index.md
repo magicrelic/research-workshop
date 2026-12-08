@@ -12,7 +12,7 @@
 
 | 运行场景 | 运行中需要解决的问题 | 技术问题 |
 | --- | --- | --- |
-| [出行者无感按需全链条出行服务](passenger.html) | 铁路晚点后，怎样锁定能按时到达的替代接驳？ | [P01–P03](questions-passenger.html) |
+| [出行者无感按需全链条出行服务](passenger.html) | 首次接入后，怎样推断去向、组织全程资源，并持续调整服务？ | [P01–P03](questions-passenger.html) |
 | [全过程低成本高时效无人货运](freight.html) | 干线中断、补能排队时，怎样重排装备与交付任务？ | [P04–P06](questions-freight.html) |
 | [混合交通流与交通空间一体化管控](traffic.html) | 人、车共享路口和路缘时，怎样动态配置空间并核验实际响应？ | [P07–P09](questions-traffic.html) |
 | [交通设施自主运维与系统韧性保障](resilience.html) | 桥梁受损后，还能提供多少服务，应先恢复哪一段？ | [P10–P12](questions-resilience.html) |

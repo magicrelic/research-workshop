@@ -8,7 +8,7 @@
 
 ### R01 交通时空原生表征与动态约束表达 {#R01}
 
-建立运输过程和交通空间占用的统一表达，保留网络拓扑、时间、物理量与动态规则。
+建立运输过程和交通空间占用的统一表达，保留网络拓扑、时间、物理量与动态规则。人员出行中关联个体需求、分段行程、服务资源与授权约束，使跨方式任务能够连续计算。
 
 **验证路径**　在相同轨迹和路网上比较重构误差、计算效率、跨任务迁移及物理约束保持程度。
 
@@ -16,19 +16,19 @@
 
 ### R02 多模态交通认知与不完整观测下的状态重构 {#R02}
 
-融合视频、雷达、轨迹、断面和气象观测，在信息缺失时估计交通状态和可信范围，针对事件疑点组织补充核验。
+融合视频、雷达、轨迹、断面和气象观测，在信息缺失时估计交通状态和可信范围，针对事件疑点组织补充核验。面向出行服务，结合授权终端、到发事件和设施状态识别旅客所处分段及衔接条件。
 
 **验证路径**　用留出的路网和真实异常比较重构误差、误警与漏警、核验时间及标定成本。
 
-**关联问题**　[P07](questions-traffic.html#P07)、[P08](questions-traffic.html#P08)、[P09](questions-traffic.html#P09)、[P10](questions-resilience.html#P10)、[P11](questions-resilience.html#P11)
+**关联问题**　[P03](questions-passenger.html#P03)、[P07](questions-traffic.html#P07)、[P08](questions-traffic.html#P08)、[P09](questions-traffic.html#P09)、[P10](questions-resilience.html#P10)、[P11](questions-resilience.html#P11)
 
 ### R03 异质主体行为学习与跨尺度交通运行规律建模 {#R03}
 
-从可观测的跟驰、换道、出行选择推断异质主体响应，研究个体行为怎样形成路段与路网的容量变化和扰动传播。
+从可观测的跟驰、换道、出行选择推断异质主体响应，研究个体行为怎样形成路段与路网的容量变化和扰动传播。面向连续出行，联合授权日程、历史与当前行为预测目的地、出发时刻和方式，校准可信程度，并学习供给调整后的选择变化。
 
 **验证路径**　在主体组成变化和真实干预条件下，与标定后的机理模型比较预测误差和跨场景迁移能力。
 
-**关联问题**　[P02](questions-passenger.html#P02)、[P03](questions-passenger.html#P03)、[P05](questions-freight.html#P05)、[P07](questions-traffic.html#P07)、[P09](questions-traffic.html#P09)、[P11](questions-resilience.html#P11)
+**关联问题**　[P01](questions-passenger.html#P01)、[P02](questions-passenger.html#P02)、[P03](questions-passenger.html#P03)、[P05](questions-freight.html#P05)、[P07](questions-traffic.html#P07)、[P09](questions-traffic.html#P09)、[P11](questions-resilience.html#P11)
 
 ## 交通科学计算与专业智能体
 
@@ -62,9 +62,9 @@
 
 在可执行环境中比较策略，训练和检验异常、降级条件下的调控与恢复动作，并用现场反馈确定适用范围。
 
-**验证路径**　从相同初始条件出发，对照专家策略与滚动优化，检验通行效率、约束满足情况、重要服务可达性及恢复时间。
+**验证路径**　从相同初始条件出发，对照专家策略与滚动优化，检验通行效率、约束满足情况、重要服务可达性及恢复时间。全链条出行覆盖意图误判、晚点、资源争抢及交接失败，验证全程履约、改约一致性和群体服务分配。
 
-**关联问题**　[P06](questions-freight.html#P06)、[P09](questions-traffic.html#P09)、[P12](questions-resilience.html#P12)
+**关联问题**　[P01](questions-passenger.html#P01)、[P02](questions-passenger.html#P02)、[P03](questions-passenger.html#P03)、[P06](questions-freight.html#P06)、[P09](questions-traffic.html#P09)、[P12](questions-resilience.html#P12)
 
 ## 设施专业合作专项
 
