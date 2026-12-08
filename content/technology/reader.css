@@ -39,12 +39,3 @@ main{min-width:0;padding:30px clamp(22px,4.1vw,72px) 75px}article{max-width:1050
   }
 }
 
-@media(max-width:700px){
-  .passenger table,.passenger table tbody,.passenger table tr,.passenger table td{display:block}
-  .passenger table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
-  .passenger table tr{padding:12px 0;border-bottom:1px solid var(--line)}
-  .passenger table td:first-child{font-weight:650;color:var(--ink)}
-  .passenger table td:nth-child(2)::before,.passenger table td:nth-child(3)::before{display:block;color:var(--muted);font-size:.82rem;margin-top:7px}
-  .passenger table td:nth-child(2)::before{content:"能力要求"}
-  .passenger table td:nth-child(3)::before{content:"对应技术"}
-}
