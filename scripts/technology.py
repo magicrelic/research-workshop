@@ -1,71 +1,101 @@
-"""Build the technology reader from the public-facing workshop material."""
+"""Build the two-level strategy reader from complete source documents."""
 from html import escape
 from pathlib import Path
+import hashlib
+import json
+import re
 import shutil
+import struct
 
 
-SCENES = (
-    ("passenger", "人员出行"), ("freight", "无人货运"),
-    ("traffic", "混合交通与空间"), ("resilience", "设施运维与韧性"),
-)
-TECHNOLOGIES = ("时空原生表征", "多模态状态重构", "异质行为与交通流", "实际服务能力",
-                "专业任务求解", "交互推演", "策略训练与验证", "设施性态与风险")
-GROUPS = (
-    ("总体研究逻辑", ("index",)),
-    ("未来场景", tuple(key for key, label in SCENES)),
-    ("关键技术问题", tuple("questions-" + key for key, label in SCENES)),
-    ("科研与技术体系", ("research",)),
-    ("产业机会与研发布局", ("industry",)),
-)
-FIGURES = ("scene01_passenger_proactive.svg", "scene02_freight_autonomous.svg", "scene03_traffic_adaptive.svg",
-           "scene04_resilience_autonomous.svg", "research_system.png")
-STATIC = ("reader.css", "reader.js")
-OUTPUT_FILES = ({slug + ".html" for _, slugs in GROUPS for slug in slugs}
-                | {"figures/" + f for f in FIGURES} | set(STATIC))
+SOURCE = Path(__file__).resolve().parents[1] / 'content/technology'
+CONFIG = json.loads((SOURCE / 'reader.json').read_text(encoding='utf-8'))
+GROUPS = CONFIG['groups']
+STATIC = ('reader.css', 'reader.js')
 
 
-def navigation(page):
+def versioned(name):
+    path = SOURCE / name
+    return str(Path(name).with_name(path.stem + '.' + hashlib.sha256(path.read_bytes()).hexdigest()[:12] + path.suffix))
+
+
+ASSETS = {name: versioned(name) for name in (*STATIC, *(str(p.relative_to(SOURCE)) for p in sorted((SOURCE / 'images').glob('*.png'))))}
+OUTPUT_FILES = {page['slug'] + '.html' for group in GROUPS for page in group['pages']} | set(ASSETS.values())
+
+
+def navigation(current):
     groups = []
-    for label, slugs in GROUPS:
-        active = page in slugs
+    for group in GROUPS:
+        active = any(page['slug'] == current for page in group['pages'])
         children = []
-        if label == "未来场景" or (label == "关键技术问题" and active):
-            children = [(key + ".html", name) for key, (_, name) in zip(slugs, SCENES)]
-        elif active and page == "research":
-            children = [(f"research.html#R{i:02}", f"R{i:02}　{name}") for i, name in enumerate(TECHNOLOGIES, 1)]
-        elif active and page == "industry":
-            children = [("industry.html#" + anchor, name) for anchor, name in (
-                ("opportunities", "场景与产业角色"), ("near", "近期成果"),
-                ("long", "长期战略研究"), ("conditions", "条件性布局与评价"))]
-        current = ' aria-current="page"' if active and len(slugs) == 1 else ""
-        nested = []
-        for href, name in children:
-            child_current = ' aria-current="page"' if href == page + ".html" else ""
-            nested.append(f'<li><a href="{href}"{child_current}>{name}</a></li>')
-        inner = '<ul class="children">' + "".join(nested) + '</ul>' if nested else ""
-        groups.append(f'<li><a class="group{" selected" if active else ""}" href="{slugs[0]}.html"{current}>{label}</a>{inner}</li>')
-    return '<ul class="groups">' + "".join(groups) + '</ul>'
+        if active:
+            for page in group['pages']:
+                selected = ' aria-current="page"' if page['slug'] == current else ''
+                children.append(f'<li><a href="{page["slug"]}.html"{selected}>{escape(page["label"])}</a></li>')
+        nested = '<ul class="children">' + ''.join(children) + '</ul>' if children else ''
+        groups.append(f'<li><a class="group{" selected" if active else ""}" href="{group["pages"][0]["slug"]}.html">{escape(group["label"])}</a>{nested}</li>')
+    return '<ul class="groups">' + ''.join(groups) + '</ul>'
+
+
+def markdown_sections(text):
+    boundaries = list(re.finditer(r'^## (.+)$', text, re.M))
+    sections = {}
+    for i, match in enumerate(boundaries):
+        stop = boundaries[i + 1].start() if i + 1 < len(boundaries) else len(text)
+        sections[match[1]] = text[match.start():stop]
+    return text[:boundaries[0].start()], sections
+
+
+def decorate(body):
+    body = body.replace('<table>', '<div class="table-scroll" role="region" aria-label="表格" tabindex="0"><table>')
+    body = body.replace('</table>', '</table></div>')
+
+    def image(match):
+        before, name, after = match.groups()
+        asset = ASSETS[name]
+        width, height = struct.unpack('>II', (SOURCE / name).read_bytes()[16:24])
+        return (f'<a class="figure-link" href="{asset}" target="_blank" rel="noopener">'
+                f'<img{before}src="{asset}"{after} width="{width}" height="{height}" loading="lazy" decoding="async"></a>')
+
+    return re.sub(r'<img([^>]*?)src="([^"]+)"([^>]*?)/?>', image, body)
 
 
 def build_technology(root: Path, public: Path):
     import markdown
+    from markdown.extensions.toc import slugify_unicode
 
-    source = root / "content/technology"
-    target = public / "technology"
-    (target / "figures").mkdir(parents=True, exist_ok=True)
-    for name in FIGURES:
-        shutil.copyfile(source / "figures" / name, target / "figures" / name)
-    for name in STATIC:
-        shutil.copyfile(source / name, target / name)
-    template = (source / "reader.template.html").read_text(encoding="utf-8")
-    for section, slugs in GROUPS:
-        for page in slugs:
-            text = (source / (page + ".md")).read_text(encoding="utf-8")
-            heading, lead, body = text.strip().split("\n\n", 2)
-            title = escape(heading.removeprefix("# "))
-            def render(value):
-                return markdown.markdown(value, extensions=["tables", "attr_list", "sane_lists"])
-            context = {"page": page, "title": title, "section": section, "nav": navigation(page),
-                       "lead": render(lead), "body": render(body)}
-            html = template.format_map(context)
-            (target / (page + ".html")).write_text(html, encoding="utf-8")
+    source = root / 'content/technology'
+    target = public / 'technology'
+    target.mkdir(parents=True, exist_ok=True)
+    for original, name in ASSETS.items():
+        path = target / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source / original, path)
+    template = (source / 'reader.template.html').read_text(encoding='utf-8')
+    framework = json.loads((source / 'framework.json').read_text(encoding='utf-8'))
+    preface, sections = markdown_sections((source / 'part-one.md').read_text(encoding='utf-8-sig'))
+    slugs = [p['slug'] for g in GROUPS for p in g['pages']]
+    if len(slugs) != len(set(slugs)):
+        raise ValueError('Duplicate strategy reader page')
+    for group in GROUPS:
+        for page in group['pages']:
+            if page['source'] == 'part-one':
+                text = (preface if page.get('preface') else '') + sections[page['section']]
+                heading = re.match(r'^#{1,2} (.+)\n', text)
+                if heading is None:
+                    raise ValueError('Source section must start with its original heading')
+                title = heading[1]
+                body = markdown.markdown(text[heading.end():], extensions=['tables', 'sane_lists', 'toc'],
+                                         extension_configs={'toc': {'slugify': slugify_unicode}})
+            elif page['source'] == 'framework':
+                section = framework['sections'][page['section']]
+                title, body = section['title'], section['html']
+                if page.get('document_title'):
+                    title = framework['title']
+                    body = '<h2>' + escape(section['title']) + '</h2>' + body
+            else:
+                raise ValueError('Unknown strategy reader source')
+            context = {'page': page['slug'], 'title': escape(title), 'section': escape(group['label']),
+                       'site_title': escape(CONFIG['title']), 'nav': navigation(page['slug']),
+                       'body': decorate(body), 'style': ASSETS['reader.css'], 'script': ASSETS['reader.js']}
+            (target / (page['slug'] + '.html')).write_text(template.format_map(context), encoding='utf-8')

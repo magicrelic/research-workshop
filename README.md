@@ -8,9 +8,11 @@
 
 主导航按既定主题命名。战略主题的二级入口依次为“战略政策”“科研项目”“创新载体”“工程示范”：政策与解读归并；科研项目默认展示按发布时间倒序排列的“指南与通知”，并设“项目”入口，分别计数与筛选。项目清单采用部门、年份、专项、项目、单位五列，牵头及参与单位按来源顺序展示并支持单位筛选。创新载体展示部门、年份、领域、载体类型、官方重点布局方向及依托单位。检索和筛选覆盖专项内的具体任务，点击条目查看，返回时保留阅读位置。
 
-## 技术研究独立页
+## 交通演进与研发战略
 
-[未来场景与技术思路（公网）](https://transagent.sutpc.com/subapp/research-workshop/technology/) · [GitHub Pages](https://magicrelic.github.io/research-workshop/technology/)。左侧目录依次为总体研究逻辑、未来场景、关键技术问题、科研与技术体系、产业机会与研发布局。公开图文位于 `content/technology/`，与主站一起构建，各章节拥有独立地址。
+[交通演进与研发战略（公网）](https://transagent.sutpc.com/subapp/research-workshop/technology/) · [GitHub Pages](https://magicrelic.github.io/research-workshop/technology/)。目录仅设两级：一级为总体框架、交通系统演进、未来运行场景、能力边界与指标、技术体系与地图、研发战略布局；二级按各章内容组织。第一部分保留总体研究框架、回望历史、展望未来和主要研究资料，Word中的章节安排另列章节框架。其余章节展示相应研究框架。
+
+公开来源位于`content/technology/`：`part-one.md`保留第一部分V2完整原文，`framework.json`保留总体框架的段落与表格，`reader.json`维护两级目录及页面来源。深层标题留在正文，不生成第三层标签。构建按原文章节切分页面，保留全部正文、表格、原图、图注、资料链接和文末说明；图片及脚本样式使用内容版本地址。各章节拥有独立地址，与主站一起发布。
 
 ## 本地构建
 

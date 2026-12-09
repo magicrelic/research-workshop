@@ -4,20 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>未来场景与技术思路</title>
+<title>{title} | {site_title}</title>
 <link rel="icon" href="../assets/brand.svg">
-<link rel="stylesheet" href="reader.css">
-<script defer src="reader.js"></script>
+<link rel="stylesheet" href="{style}">
+<script defer src="{script}"></script>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
-<header class="mast"><a class="brand" href="index.html"><img src="../assets/brand.svg" width="32" height="32" alt="">未来场景与技术思路</a>
+<header class="mast"><a class="brand" href="index.html"><img src="../assets/brand.svg" width="32" height="32" alt="">{site_title}</a>
 <a class="library" href="../index.html">科研与产品方向</a>
 <button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
-<div class="shell"><aside id="contents"><nav aria-label="技术研究目录">{nav}</nav></aside>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录">{nav}</nav></aside>
 <main id="main" tabindex="-1" class="reading {page}"><article>
-<header class="intro"><div class="location">技术研究<span>/</span>{section}</div>
-<h1>{title}</h1><div class="lead">{lead}</div></header>
+<header class="intro"><p class="location">{section}</p><h1>{title}</h1></header>
 <div class="body">{body}</div></article></main></div>
 </body>
 </html>

@@ -1,0 +1,103 @@
+{
+  "title": "交通系统演进与研发战略",
+  "groups": [
+    {
+      "label": "总体框架",
+      "pages": [
+        {
+          "slug": "index",
+          "label": "研究逻辑",
+          "source": "framework",
+          "section": 0,
+          "document_title": true
+        },
+        {
+          "slug": "framework-flow",
+          "label": "成果传递",
+          "source": "framework",
+          "section": 6
+        }
+      ]
+    },
+    {
+      "label": "交通系统演进",
+      "pages": [
+        {
+          "slug": "evolution-framework",
+          "label": "总体研究框架",
+          "source": "part-one",
+          "section": "总体研究框架",
+          "preface": true
+        },
+        {
+          "slug": "evolution-history",
+          "label": "回望历史",
+          "source": "part-one",
+          "section": "1.1 回望历史：交通系统变革及演进规律"
+        },
+        {
+          "slug": "evolution-future",
+          "label": "展望未来",
+          "source": "part-one",
+          "section": "1.2 展望未来：交通系统变革及发展研判"
+        },
+        {
+          "slug": "evolution-references",
+          "label": "主要研究资料",
+          "source": "part-one",
+          "section": "主要研究资料"
+        },
+        {
+          "slug": "evolution-plan",
+          "label": "章节框架",
+          "source": "framework",
+          "section": 1
+        }
+      ]
+    },
+    {
+      "label": "未来运行场景",
+      "pages": [
+        {
+          "slug": "scenarios-framework",
+          "label": "研究框架",
+          "source": "framework",
+          "section": 2
+        }
+      ]
+    },
+    {
+      "label": "能力边界与指标",
+      "pages": [
+        {
+          "slug": "capabilities-framework",
+          "label": "研究框架",
+          "source": "framework",
+          "section": 3
+        }
+      ]
+    },
+    {
+      "label": "技术体系与地图",
+      "pages": [
+        {
+          "slug": "technology-framework",
+          "label": "研究框架",
+          "source": "framework",
+          "section": 4
+        }
+      ]
+    },
+    {
+      "label": "研发战略布局",
+      "pages": [
+        {
+          "slug": "strategy-framework",
+          "label": "研究框架",
+          "source": "framework",
+          "section": 5
+        }
+      ]
+    }
+  ]
+}
