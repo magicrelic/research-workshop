@@ -27,6 +27,17 @@
         }
       ],
       "document": "part-one.md"
+    },
+    {
+      "label": "未来交通场景",
+      "document": "freight-stages.md",
+      "pages": [
+        {
+          "slug": "freight-scenarios",
+          "label": "货物运输",
+          "section": "货物运输三阶段演进"
+        }
+      ]
     }
   ]
 }

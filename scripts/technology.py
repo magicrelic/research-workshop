@@ -6,6 +6,7 @@ import json
 import re
 import shutil
 import struct
+import xml.etree.ElementTree as ET
 
 
 SOURCE = Path(__file__).resolve().parents[1] / 'content/technology'
@@ -20,7 +21,9 @@ def versioned(name):
     return str(Path(name).with_name(path.stem + '.' + hashlib.sha256(path.read_bytes()).hexdigest()[:12] + path.suffix))
 
 
-ASSETS = {name: versioned(name) for name in (*STATIC, *(str(p.relative_to(SOURCE)) for p in sorted((SOURCE / 'images').glob('*.png'))))}
+IMAGES = tuple(str(p.relative_to(SOURCE)) for p in sorted((SOURCE / 'images').iterdir())
+               if p.suffix in {'.png', '.svg'})
+ASSETS = {name: versioned(name) for name in (*STATIC, *IMAGES)}
 OUTPUT_FILES = ({page['slug'] + '.html' for group in GROUPS for page in group['pages']}
                 | {slug + '.html' for slug in ALIASES} | set(ASSETS.values()))
 
@@ -55,7 +58,12 @@ def decorate(body):
     def image(match):
         before, name, after = match.groups()
         asset = ASSETS[name]
-        width, height = struct.unpack('>II', (SOURCE / name).read_bytes()[16:24])
+        path = SOURCE / name
+        if path.suffix == '.png':
+            width, height = struct.unpack('>II', path.read_bytes()[16:24])
+        else:
+            svg = ET.parse(path).getroot()
+            width, height = int(svg.attrib['width']), int(svg.attrib['height'])
         return (f'<a class="figure-link" href="{asset}" target="_blank" rel="noopener">'
                 f'<img{before}src="{asset}"{after} width="{width}" height="{height}" loading="lazy" decoding="async"></a>')
 
