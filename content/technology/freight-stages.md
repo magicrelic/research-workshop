@@ -2,8 +2,6 @@
 
 ## 货物运输三阶段演进
 
-由局部自主运行，发展为全链条协同，进一步走向全要素自主运行的货运体系。
-
 <div data-scenario-switcher>
 <div class="scenario-tabs" role="tablist" aria-label="货运自主阶段">
 <button type="button" role="tab" id="freight-tab-1" aria-controls="freight-panel-1" aria-selected="true" tabindex="0">部分自主</button>
@@ -11,19 +9,19 @@
 <button type="button" role="tab" id="freight-tab-3" aria-controls="freight-panel-3" aria-selected="false" tabindex="-1">完全自主</button>
 </div>
 <section class="scenario-panel" role="tabpanel" id="freight-panel-1" aria-labelledby="freight-tab-1">
-<h3>第一阶段：部分自主</h3>
+<h3>部分自主</h3>
 <p>既有运输链接入新装备，自主能力分布在限定通道、场站和配送区，人员负责全程安排与区段间交接。</p>
-<p><img src="images/freight-stage-1.svg" alt="第一阶段：部分自主货物运输运行图景"></p>
+<p><img src="images/freight-stage-1.svg" alt="部分自主货物运输运行图景"></p>
 </section>
 <section class="scenario-panel" role="tabpanel" id="freight-panel-2" aria-labelledby="freight-tab-2" hidden>
-<h3>第二阶段：高度自主</h3>
+<h3>高度自主</h3>
 <p>货主提出交付目标，运力、场站和能源智能体协商拆批、换方式与改路径，联合承诺并执行全链条任务。</p>
-<p><img src="images/freight-stage-2.svg" alt="第二阶段：高度自主货物运输运行图景"></p>
+<p><img src="images/freight-stage-2.svg" alt="高度自主货物运输运行图景"></p>
 </section>
 <section class="scenario-panel" role="tabpanel" id="freight-panel-3" aria-labelledby="freight-tab-3" hidden>
-<h3>第三阶段：完全自主</h3>
-<p>面向全要素自主协同，货物、运力、设施、能源和服务通过智能体连接，支撑开放物流网络和生产—运输—使用联合运行。</p>
-<p><img src="images/freight-stage-3.svg" alt="第三阶段：完全自主货物运输运行图景"></p>
+<h3>完全自主</h3>
+<p>完全自主阶段，货物、运力、设施、能源和服务通过智能体协同，支持运输网络与生产、使用环节的自主运行。</p>
+<p><img src="images/freight-stage-3.svg" alt="完全自主货物运输运行图景"></p>
 </section>
 </div>
 
