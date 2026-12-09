@@ -48,7 +48,7 @@
 </table>
 </section>
 
-[![系统主动组织全程出行，图中标出身份关联、意图预测、状态同步、资源协同优化、风险预测及供需耦合推演的作用位置](figures/scene01_passenger_proactive.svg)](figures/scene01_passenger_proactive.svg)
+[![主动组织的全链条出行服务，P01标注意图识别与出行链可行性，P02标注供需与客流演化，P03标注联程可靠性与接续重配置](figures/scene01_passenger_proactive.svg)](figures/scene01_passenger_proactive.svg)
 
 ## 一次都市圈出行怎样发生
 
@@ -90,6 +90,6 @@
 
 ## 关键技术问题
 
-- [P01 个体出行需求与跨方式服务承诺的可计算性](questions-passenger.html#P01)
-- [P02 需求响应与动态公共运输供给的闭环耦合](questions-passenger.html#P02)
-- [P03 跨运营主体的全过程出行可靠性与动态履约](questions-passenger.html#P03)
+- [P01 个体出行意图识别与多方式出行链可行性计算](questions-passenger.html#P01)
+- [P02 柔性运力供给下的出行选择与客流分布演化](questions-passenger.html#P02)
+- [P03 跨方式联程出行的到达可靠性与接续运力重配置](questions-passenger.html#P03)

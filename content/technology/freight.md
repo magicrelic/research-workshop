@@ -36,7 +36,7 @@
 </table>
 </section>
 
-[![全过程无人货运，图中标出装备能力、跨主体协同、可用网络、运输补能优化、中断重构和末端匹配的技术作用位置](figures/scene02_freight_autonomous.svg)](figures/scene02_freight_autonomous.svg)
+[![全过程无人货运，P04标注异构装备与作业接续，P05标注生产交付变化下的运输能源优化，P06标注受阻货流与运力重构](figures/scene02_freight_autonomous.svg)](figures/scene02_freight_autonomous.svg)
 
 ## 场景运行
 
@@ -48,6 +48,6 @@
 
 ## 关键技术问题
 
-- [P04 异构自主装备的实际运输能力与接续约束](questions-freight.html#P04)
-- [P05 运输任务与能源资源的跨时段耦合](questions-freight.html#P05)
-- [P06 局部中断下运输网络实际可用能力与任务重构](questions-freight.html#P06)
+- [P04 异构无人装备的运输能力与作业接续计算](questions-freight.html#P04)
+- [P05 运输—能源网络耦合下的运力配置与运行优化](questions-freight.html#P05)
+- [P06 运输网络受阻下的货流再分配与运力重构](questions-freight.html#P06)

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1136" viewBox="0 0 1400 1136" role="img" aria-labelledby="title description">
   <title id="title">混合交通流与交通空间一体化管控</title>
-  <desc id="description">未来交通组织融合全域运行状态，在人驾车辆、自动车、公交、行人与骑行者共存的路口预判行为与冲突，通过信号和可协同车辆的动作共同调节。路侧空间在清空并满足使用条件后切换接驳或装卸用途。相邻路口、公交轨道、低空和补能资源共同响应，实际通行反馈修正策略。单独标明全自动且全车可协同区域的分时预约通过条件。六处技术引线指向状态重构、行为预测、混行协同、动态空间容量、网络推演和时空预约。</desc>
+  <desc id="description">人工驾驶、自动驾驶、公交、行人与骑行者共享路口。P07标注不完整观测下的状态重构、异质行为和混合交通流演化。P08连接动态路权及路侧空间用途切换、时空容量和预约冲突校验；路侧清空并核验后切换，人车隔离且全车可控区域采用分时预约。P09连接信号、车辆速度与相邻多方式网络，按实际异质响应滚动调控。三个问题编号可进入问题正文。</desc>
   <defs>
     <style>
       text { font-family: "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #193b4b; }
@@ -8,155 +8,213 @@
       .action { font-size: 25px; font-weight: 700; fill: #087d78; }
       .label { font-size: 22px; }
       .muted { fill: #71858f; }
-      .technology { font-size: 24px; font-weight: 650; fill: #245d84; }
       .reference { font-size: 20px; fill: #245d84; }
       .leader { fill: none; stroke: #245d84; stroke-width: 2; }
       .feedback { fill: none; stroke: #087d78; stroke-width: 3; marker-end: url(#arrow); }
       .status { font-size: 20px; font-weight: 650; fill: #087d78; }
       .warning { fill: #b85235; }
-      a:hover text { text-decoration: underline; }
+      
+    
+      .problem-badge { fill: #245d84; }
+      .problem-number { font-size: 30px; font-weight: 800; fill: #fff; }
+      .problem-title { font-size: 23px; font-weight: 700; fill: #193b4b; }
+      .problem-tech { font-size: 19px; font-weight: 550; fill: #245d84; }
+      .problem-callout:hover .problem-badge { fill: #087d78; }
+      .problem-callout:hover .problem-title { text-decoration: underline; }
+      .problem-callout:focus-visible .problem-badge { stroke: #087d78; stroke-width: 4; }
     </style>
-    <marker id="arrow" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 5 L0 10 Z" fill="#087d78"/></marker>
-    <marker id="gray-arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 4 L0 8 Z" fill="#a6b3bb"/></marker>
+    <marker id="arrow" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 5 L0 10 Z" fill="#087d78" />
+    </marker>
+    <marker id="gray-arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 4 L0 8 Z" fill="#a6b3bb" />
+    </marker>
     <symbol id="car" viewBox="0 0 100 52">
-      <rect x="3" y="5" width="94" height="39" rx="11" fill="currentColor" stroke="#193b4b" stroke-width="2"/>
-      <rect x="23" y="10" width="29" height="28" rx="4" fill="#dbeaf0"/><rect x="64" y="10" width="18" height="28" rx="4" fill="#dbeaf0"/>
-      <path d="M18 3 H31 M70 3 H83 M18 47 H31 M70 47 H83" stroke="#193b4b" stroke-width="5" stroke-linecap="round"/>
+      <rect x="3" y="5" width="94" height="39" rx="11" fill="currentColor" stroke="#193b4b" stroke-width="2" />
+      <rect x="23" y="10" width="29" height="28" rx="4" fill="#dbeaf0" />
+      <rect x="64" y="10" width="18" height="28" rx="4" fill="#dbeaf0" />
+      <path d="M18 3 H31 M70 3 H83 M18 47 H31 M70 47 H83" stroke="#193b4b" stroke-width="5" stroke-linecap="round" />
     </symbol>
     <symbol id="person" viewBox="0 0 32 63">
-      <circle cx="16" cy="8" r="7" fill="#193b4b"/>
-      <path d="M10 23 H22 M16 23 V41 M16 28 L5 39 M16 28 L27 37 M16 41 L7 59 M16 41 L25 59" fill="none" stroke="#39729d" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="16" cy="8" r="7" fill="#193b4b" />
+      <path d="M10 23 H22 M16 23 V41 M16 28 L5 39 M16 28 L27 37 M16 41 L7 59 M16 41 L25 59" fill="none" stroke="#39729d" stroke-width="6" stroke-linecap="round" />
     </symbol>
     <symbol id="signal" viewBox="0 0 30 74">
-      <path d="M15 51 V74" stroke="#7c94a1" stroke-width="4"/>
-      <rect x="2" y="2" width="26" height="51" rx="5" fill="#193b4b"/>
-      <circle cx="15" cy="13" r="6" fill="#c7644e"/><circle cx="15" cy="27" r="6" fill="#837951"/><circle cx="15" cy="41" r="6" fill="#496d63"/>
+      <path d="M15 51 V74" stroke="#7c94a1" stroke-width="4" />
+      <rect x="2" y="2" width="26" height="51" rx="5" fill="#193b4b" />
+      <circle cx="15" cy="13" r="6" fill="#c7644e" />
+      <circle cx="15" cy="27" r="6" fill="#837951" />
+      <circle cx="15" cy="41" r="6" fill="#496d63" />
     </symbol>
     <symbol id="bus" viewBox="0 0 132 64">
-      <rect x="3" y="6" width="126" height="47" rx="9" fill="#39729d" stroke="#193b4b" stroke-width="2"/>
-      <path d="M18 17 H35 M46 17 H63 M74 17 H91 M102 17 H116" stroke="#e0edf2" stroke-width="18"/>
-      <circle cx="28" cy="55" r="8" fill="#193b4b"/><circle cx="106" cy="55" r="8" fill="#193b4b"/>
+      <rect x="3" y="6" width="126" height="47" rx="9" fill="#39729d" stroke="#193b4b" stroke-width="2" />
+      <path d="M18 17 H35 M46 17 H63 M74 17 H91 M102 17 H116" stroke="#e0edf2" stroke-width="18" />
+      <circle cx="28" cy="55" r="8" fill="#193b4b" />
+      <circle cx="106" cy="55" r="8" fill="#193b4b" />
     </symbol>
     <symbol id="drone" viewBox="0 0 84 60">
-      <path d="M3 29 H81 M14 12 L70 46 M14 46 L70 12" stroke="#39729d" stroke-width="3"/>
-      <rect x="31" y="21" width="22" height="16" rx="4" fill="#39729d"/>
-      <g fill="#fff" stroke="#39729d" stroke-width="2"><circle cx="14" cy="12" r="9"/><circle cx="70" cy="12" r="9"/><circle cx="14" cy="46" r="9"/><circle cx="70" cy="46" r="9"/></g>
+      <path d="M3 29 H81 M14 12 L70 46 M14 46 L70 12" stroke="#39729d" stroke-width="3" />
+      <rect x="31" y="21" width="22" height="16" rx="4" fill="#39729d" />
+      <g fill="#fff" stroke="#39729d" stroke-width="2">
+        <circle cx="14" cy="12" r="9" />
+        <circle cx="70" cy="12" r="9" />
+        <circle cx="14" cy="46" r="9" />
+        <circle cx="70" cy="46" r="9" />
+      </g>
     </symbol>
     <symbol id="road-node" viewBox="0 0 70 70">
-      <circle cx="35" cy="35" r="33" fill="#eaf5f2" stroke="#087d78" stroke-width="2"/>
-      <path d="M8 35 H62 M35 8 V62" stroke="#8fa9b5" stroke-width="13"/>
-      <path d="M8 35 H62 M35 8 V62" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>
+      <circle cx="35" cy="35" r="33" fill="#eaf5f2" stroke="#087d78" stroke-width="2" />
+      <path d="M8 35 H62 M35 8 V62" stroke="#8fa9b5" stroke-width="13" />
+      <path d="M8 35 H62 M35 8 V62" stroke="#fff" stroke-width="2" stroke-dasharray="5 4" />
     </symbol>
   </defs>
-  <rect width="1400" height="1120" fill="#fff"/>
-  <rect x="18" y="12" width="1364" height="116" rx="8" fill="#f2f5f7"/>
+  <rect width="1400" height="1136" fill="#fff" />
+  <rect x="18" y="12" width="1364" height="116" rx="8" fill="#f2f5f7" />
   <text x="40" y="56" class="heading muted">分项管控</text>
   <text x="40" y="91" class="label muted">信号与空间分配</text>
-  <use href="#signal" x="366" y="24" width="22" height="53"/>
+  <use href="#signal" x="366" y="24" width="22" height="53" />
   <text x="377" y="109" class="label muted" text-anchor="middle">路口配时</text>
-  <path d="M721 39 H791 M731 39 V68 M781 39 V68" stroke="#a6b3bb" stroke-width="5" fill="none"/>
+  <path d="M721 39 H791 M731 39 V68 M781 39 V68" stroke="#a6b3bb" stroke-width="5" fill="none" />
   <text x="756" y="109" class="label muted" text-anchor="middle">路侧固定用途</text>
-  <g fill="#fff" stroke="#a6b3bb" stroke-width="2"><circle cx="1145" cy="52" r="17"/><circle cx="1203" cy="52" r="17"/></g>
+  <g fill="#fff" stroke="#a6b3bb" stroke-width="2">
+    <circle cx="1145" cy="52" r="17" />
+    <circle cx="1203" cy="52" r="17" />
+  </g>
   <text x="1174" y="109" class="label muted" text-anchor="middle">单点调节</text>
-  <path d="M443 55 H687 M827 55 H1107" stroke="#a6b3bb" stroke-width="2" fill="none" marker-end="url(#gray-arrow)"/>
+  <path d="M443 55 H687 M827 55 H1107" stroke="#a6b3bb" stroke-width="2" fill="none" marker-end="url(#gray-arrow)" />
   <text x="30" y="178" class="heading">未来交通组织</text>
   <text x="260" y="178" class="label muted">人、车、空间与多网络联合组织</text>
-  <path d="M30 197 H1370" stroke="#d0e1e4" stroke-width="2"/>
+  <path d="M30 197 H1370" stroke="#d0e1e4" stroke-width="2" />
   <text x="30" y="242" class="action">混行冲突提前预判</text>
   <text x="970" y="242" class="action">同一路侧按需换用</text>
-  <a href="../research.html#R02"><text x="30" y="300" class="technology">多模态状态重构</text><text x="30" y="330" class="reference">R02</text></a>
-  <a href="../research.html#R03"><text x="545" y="300" class="technology">异质行为预测</text><text x="545" y="330" class="reference">R03</text></a>
-
-  <!-- Open mixed traffic keeps physical signals and protects unconnected road users. -->
-  <rect x="30" y="365" width="875" height="412" rx="8" fill="#f0f5f6"/>
-  <path d="M50 595 H885 M505 365 V777" stroke="#8da2ae" stroke-width="165"/>
-  <path d="M50 595 H885 M505 365 V777" stroke="#fff" stroke-width="2" stroke-dasharray="16 12"/>
-  <rect x="423" y="513" width="165" height="165" fill="#c2dfd6" opacity=".7"/>
+  <rect x="30" y="365" width="875" height="412" rx="8" fill="#f0f5f6" />
+  <path d="M50 595 H885 M505 365 V777" stroke="#8da2ae" stroke-width="165" />
+  <path d="M50 595 H885 M505 365 V777" stroke="#fff" stroke-width="2" stroke-dasharray="16 12" />
+  <rect x="423" y="513" width="165" height="165" fill="#c2dfd6" opacity=".7" />
   <g stroke="#fff" stroke-width="8">
-    <path d="M432 481 V507 M450 481 V507 M468 481 V507 M486 481 V507 M504 481 V507 M522 481 V507 M540 481 V507 M558 481 V507 M576 481 V507"/>
-    <path d="M385 525 H411 M385 544 H411 M385 563 H411 M385 582 H411 M385 601 H411 M385 620 H411 M385 639 H411 M385 658 H411"/>
+    <path d="M432 481 V507 M450 481 V507 M468 481 V507 M486 481 V507 M504 481 V507 M522 481 V507 M540 481 V507 M558 481 V507 M576 481 V507" />
+    <path d="M385 525 H411 M385 544 H411 M385 563 H411 M385 582 H411 M385 601 H411 M385 620 H411 M385 639 H411 M385 658 H411" />
   </g>
-  <path d="M422 472 H493 M518 688 H589" stroke="#fff" stroke-width="5"/>
-  <path d="M326 456 V394 L343 383" fill="none" stroke="#7c94a1" stroke-width="4"/>
-  <path d="M337 377 H363 L369 393 H343 Z" fill="#39729d"/>
-  <path d="M365 394 L424 438 L384 467 Z" fill="#39729d" opacity=".08"/>
-  <use href="#car" x="168" y="544" width="91" height="47" color="#bac6cd"/>
-  <circle cx="203" cy="568" r="6" fill="#71858f"/>
+  <path d="M422 472 H493 M518 688 H589" stroke="#fff" stroke-width="5" />
+  <path d="M326 456 V394 L343 383" fill="none" stroke="#7c94a1" stroke-width="4" />
+  <path d="M337 377 H363 L369 393 H343 Z" fill="#39729d" />
+  <path d="M365 394 L424 438 L384 467 Z" fill="#39729d" opacity=".08" />
+  <use href="#car" x="168" y="544" width="91" height="47" color="#bac6cd" />
+  <circle cx="203" cy="568" r="6" fill="#71858f" />
   <text x="212" y="534" class="label" text-anchor="middle">人驾</text>
-  <path d="M260 568 L541 524 L540 670 Z" fill="#d78a4d" opacity=".14"/>
-  <path d="M260 568 H650 M260 568 Q514 568 514 671" stroke="#bd8057" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
-  <g transform="translate(475 378) rotate(90)"><use href="#car" width="92" height="48" color="#087d78"/></g>
-  <path d="M444 388 Q454 379 464 388" stroke="#087d78" stroke-width="3" fill="none"/>
-  <rect x="506" y="384" width="130" height="36" rx="5" fill="#e7f4ee" stroke="#9bc4bc"/>
+  <path d="M260 568 L541 524 L540 670 Z" fill="#d78a4d" opacity=".14" />
+  <path d="M260 568 H650 M260 568 Q514 568 514 671" stroke="#bd8057" stroke-width="3" stroke-dasharray="7 6" fill="none" />
+  <g transform="translate(475 378) rotate(90)">
+    <use href="#car" width="92" height="48" color="#087d78" />
+  </g>
+  <path d="M444 388 Q454 379 464 388" stroke="#087d78" stroke-width="3" fill="none" />
+  <rect x="506" y="384" width="130" height="36" rx="5" fill="#e7f4ee" stroke="#9bc4bc" />
   <text x="571" y="410" class="status" text-anchor="middle">减速让行</text>
-  <use href="#car" x="283" y="620" width="91" height="47" color="#087d78"/>
+  <use href="#car" x="283" y="620" width="91" height="47" color="#087d78" />
   <text x="241" y="648" class="label" text-anchor="middle">自动</text>
-  <path d="M373 643 H423 Q454 643 454 614 V524" stroke="#087d78" stroke-width="4" stroke-dasharray="7 6" fill="none" marker-end="url(#arrow)"/>
-  <g transform="translate(875 615) scale(-1 1)"><use href="#bus" width="130" height="63"/></g>
+  <path d="M373 643 H423 Q454 643 454 614 V524" stroke="#087d78" stroke-width="4" stroke-dasharray="7 6" fill="none" marker-end="url(#arrow)" />
+  <g transform="translate(875 615) scale(-1 1)">
+    <use href="#bus" width="130" height="63" />
+  </g>
   <text x="811" y="706" class="label" text-anchor="middle">公交</text>
-  <use href="#person" x="357" y="446" width="31" height="61"/>
-  <path d="M380 494 H652" stroke="#c58e54" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
-  <use href="#signal" x="620" y="449" width="30" height="74"/>
+  <use href="#person" x="357" y="446" width="31" height="61" />
+  <path d="M380 494 H652" stroke="#c58e54" stroke-width="3" stroke-dasharray="6 5" fill="none" />
+  <use href="#signal" x="620" y="449" width="30" height="74" />
   <g transform="translate(351 735)">
-    <circle cx="-17" cy="0" r="13" fill="none" stroke="#39729d" stroke-width="3"/><circle cx="23" cy="0" r="13" fill="none" stroke="#39729d" stroke-width="3"/>
-    <path d="M-17 0 L-5 -21 L10 0 H-17 M-5 -21 H13 L23 0 M13 -21 L17 -29" fill="none" stroke="#39729d" stroke-width="3"/>
-    <circle cx="2" cy="-40" r="6" fill="#193b4b"/><path d="M2 -33 L-5 -21 L10 -13" fill="none" stroke="#39729d" stroke-width="5"/>
+    <circle cx="-17" cy="0" r="13" fill="none" stroke="#39729d" stroke-width="3" />
+    <circle cx="23" cy="0" r="13" fill="none" stroke="#39729d" stroke-width="3" />
+    <path d="M-17 0 L-5 -21 L10 0 H-17 M-5 -21 H13 L23 0 M13 -21 L17 -29" fill="none" stroke="#39729d" stroke-width="3" />
+    <circle cx="2" cy="-40" r="6" fill="#193b4b" />
+    <path d="M2 -33 L-5 -21 L10 -13" fill="none" stroke="#39729d" stroke-width="5" />
   </g>
-  <a href="../research.html#R05"><text x="30" y="805" class="technology">混行协同约束求解</text><text x="30" y="835" class="reference">R05</text></a>
-  <path d="M225 778 V761 H635 V502" class="leader"/><circle cx="635" cy="502" r="4" fill="#245d84"/>
-
-  <!-- A curb bay changes use only after it is clear and the operating conditions allow it. -->
-  <g stroke="#9cb8c3" stroke-width="2">
-    <rect x="978" y="346" width="169" height="120" rx="6" fill="#f2f7f8"/>
-    <rect x="1193" y="346" width="169" height="120" rx="6" fill="#f2f7f8"/>
-    <rect x="991" y="360" width="143" height="60" rx="4" fill="#d6ede5"/>
-    <rect x="1206" y="360" width="143" height="60" rx="4" fill="#e8e2d4"/>
+  <g transform="translate(0 55)">
+    <g stroke="#9cb8c3" stroke-width="2">
+      <rect x="978" y="346" width="169" height="120" rx="6" fill="#f2f7f8" />
+      <rect x="1193" y="346" width="169" height="120" rx="6" fill="#f2f7f8" />
+      <rect x="991" y="360" width="143" height="60" rx="4" fill="#d6ede5" />
+      <rect x="1206" y="360" width="143" height="60" rx="4" fill="#e8e2d4" />
+    </g>
+    <path d="M981 441 H1144 M1196 441 H1359" stroke="#a8bbc5" stroke-width="20" />
+    <path d="M981 441 H1144 M1196 441 H1359" stroke="#fff" stroke-width="2" stroke-dasharray="12 8" />
+    <use href="#car" x="1008" y="367" width="108" height="56" color="#087d78" />
+    <use href="#car" x="1218" y="367" width="108" height="56" color="#39729d" />
+    <rect x="1225" y="382" width="33" height="25" fill="#e8c79c" stroke="#a57a48" />
+    <path d="M1155 394 H1184" class="feedback" />
+    <text x="1062" y="499" class="label" text-anchor="middle">接驳优先</text>
+    <text x="1278" y="499" class="label" text-anchor="middle">装卸优先</text>
+    <text x="1170" y="535" class="status" text-anchor="middle">清空并核验后切换</text>
   </g>
-  <path d="M981 441 H1144 M1196 441 H1359" stroke="#a8bbc5" stroke-width="20"/>
-  <path d="M981 441 H1144 M1196 441 H1359" stroke="#fff" stroke-width="2" stroke-dasharray="12 8"/>
-  <use href="#car" x="1008" y="367" width="108" height="56" color="#087d78"/>
-  <use href="#car" x="1218" y="367" width="108" height="56" color="#39729d"/>
-  <rect x="1225" y="382" width="33" height="25" fill="#e8c79c" stroke="#a57a48"/>
-  <path d="M1155 394 H1184" class="feedback"/>
-  <text x="1062" y="499" class="label" text-anchor="middle">接驳</text><text x="1278" y="499" class="label" text-anchor="middle">装卸</text>
-  <text x="1170" y="535" class="status" text-anchor="middle">清空后切换</text>
-  <a href="../research.html#R04"><text x="970" y="583" class="technology">动态空间容量计算</text><text x="970" y="613" class="reference">R01 / R04</text></a>
-  <path d="M1060 550 H957 V466 H1060" class="leader"/><circle cx="1060" cy="466" r="4" fill="#245d84"/>
-
-  <!-- This reservation area explicitly assumes autonomous vehicles with reliable cooperation. -->
-  <text x="970" y="672" class="action">全自动且可协同</text>
+  <text x="970" y="672" class="action" style="font-size:23px">人车隔离且全车可控</text>
   <text x="970" y="702" class="status">分时预约通过</text>
-  <path d="M986 799 H1355 M1170 722 V902" stroke="#d3e0e5" stroke-width="63"/>
-  <rect x="1119" y="748" width="103" height="103" fill="#fff" stroke="#9dbac5" stroke-width="2"/>
-  <path d="M1145 748 V851 M1171 748 V851 M1197 748 V851 M1119 774 H1222 M1119 800 H1222 M1119 826 H1222" stroke="#c2d4dd"/>
-  <rect x="1120" y="775" width="101" height="24" fill="#b6dbca"/>
-  <use href="#car" x="984" y="777" width="84" height="44" color="#087d78"/>
-  <g transform="translate(1192 680) rotate(90)"><use href="#car" width="64" height="34" color="#087d78"/></g>
-  <path d="M1078 788 H1328" class="feedback"/>
-  <path d="M1170 784 V887" stroke="#39729d" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
-  <text x="1000" y="933" class="reference">先行</text><rect x="1055" y="915" width="96" height="19" rx="3" fill="#087d78"/>
-  <text x="1180" y="933" class="reference">后行</text><rect x="1235" y="915" width="96" height="19" rx="3" fill="#39729d"/>
-  <a href="../research.html#R05"><text x="970" y="992" class="technology">时空预约与冲突校验</text><text x="970" y="1022" class="reference">R01 / R05</text></a>
-  <path d="M1100 960 V946 H1351 V850 H1222" class="leader"/><circle cx="1222" cy="850" r="4" fill="#245d84"/>
-
+  <path d="M986 799 H1355 M1170 722 V902" stroke="#d3e0e5" stroke-width="63" />
+  <rect x="1119" y="748" width="103" height="103" fill="#fff" stroke="#9dbac5" stroke-width="2" />
+  <path d="M1145 748 V851 M1171 748 V851 M1197 748 V851 M1119 774 H1222 M1119 800 H1222 M1119 826 H1222" stroke="#c2d4dd" />
+  <rect x="1120" y="775" width="101" height="24" fill="#b6dbca" />
+  <use href="#car" x="984" y="777" width="84" height="44" color="#087d78" />
+  <g transform="translate(1192 680) rotate(90)">
+    <use href="#car" width="64" height="34" color="#087d78" />
+  </g>
+  <path d="M1078 788 H1328" class="feedback" />
+  <path d="M1170 784 V887" stroke="#39729d" stroke-width="3" stroke-dasharray="6 5" fill="none" />
+  <text x="1000" y="933" class="reference">先行</text>
+  <rect x="1055" y="915" width="96" height="19" rx="3" fill="#087d78" />
+  <text x="1180" y="933" class="reference">后行</text>
+  <rect x="1235" y="915" width="96" height="19" rx="3" fill="#39729d" />
   <text x="30" y="882" class="action">路口调整，片区同步响应</text>
-  <path d="M505 777 V851 H330 V914" class="feedback"/>
+  <path d="M505 777 V851 H330 V914" class="feedback" />
   <text x="532" y="853" class="status">实际响应</text>
-  <path d="M110 950 H810" stroke="#a4b9c4" stroke-width="11"/>
-  <path d="M143 935 H775 M775 966 H143" class="feedback"/>
-  <use href="#road-node" x="75" y="915" width="70" height="70"/>
-  <use href="#road-node" x="295" y="915" width="70" height="70"/>
-  <use href="#bus" x="514" y="925" width="91" height="44"/>
-  <use href="#drone" x="768" y="920" width="84" height="60"/>
+  <path d="M110 950 H810" stroke="#a4b9c4" stroke-width="11" />
+  <path d="M143 935 H775 M775 966 H143" class="feedback" />
+  <use href="#road-node" x="75" y="915" width="70" height="70" />
+  <use href="#road-node" x="295" y="915" width="70" height="70" />
+  <use href="#bus" x="514" y="925" width="91" height="44" />
+  <use href="#drone" x="768" y="920" width="84" height="60" />
   <text x="110" y="1011" class="label" text-anchor="middle">本路口</text>
   <text x="330" y="1011" class="label" text-anchor="middle">相邻路口</text>
   <text x="560" y="1011" class="label" text-anchor="middle">公交／轨道</text>
   <text x="810" y="1011" class="label" text-anchor="middle">低空</text>
-  <a href="../research.html#R06"><text x="30" y="1060" class="technology">干预响应推演与协同调控</text><text x="30" y="1090" class="reference">R05 / R06</text></a>
-  <path d="M205 1031 V1022 H380 V985 H330" class="leader"/><circle cx="330" cy="985" r="4" fill="#245d84"/>
-  <path d="M689 1038 L677 1060 H690 L682 1082 L707 1052 H694 L704 1038 Z" fill="#087d78"/>
-  <path d="M693 1035 V1019 H560 V978" class="feedback"/>
+  <path d="M689 1038 L677 1060 H690 L682 1082 L707 1052 H694 L704 1038 Z" fill="#087d78" />
+  <path d="M693 1035 V1019 H560 V978" class="feedback" />
   <text x="729" y="1069" class="label">交能联动</text>
-  <path d="M160 343 V359 H350 V389" class="leader"/><circle cx="350" cy="389" r="4" fill="#245d84"/>
-  <path d="M660 343 V372 H302 V568" class="leader"/><circle cx="302" cy="568" r="4" fill="#245d84"/>
+  <text x="1062" y="395" text-anchor="middle" class="reference">早高峰</text>
+  <text x="1278" y="395" text-anchor="middle" class="reference">配送时窗</text>
+  <path d="M160 364 H350 V389 M400 364 H290 V540 L302 568" class="leader" />
+  <circle cx="350" cy="389" r="4.5" fill="#245d84" />
+  <circle cx="302" cy="568" r="4.5" fill="#245d84" />
+  <path d="M1045 364 H956 V521 H1060 M956 521 V958 H1351 V850 H1222" class="leader" />
+  <circle cx="1060" cy="521" r="4.5" fill="#245d84" />
+  <circle cx="1222" cy="850" r="4.5" fill="#245d84" />
+  <path d="M205 1018 H904 V804 H635 V502 M205 1018 V1019 H380 V985 H330" class="leader" />
+  <circle cx="635" cy="502" r="4.5" fill="#245d84" />
+  <circle cx="330" cy="985" r="4.5" fill="#245d84" />
+  <a href="../questions-traffic.html#P07" class="problem-callout" data-problem="P07" aria-label="P07 异质交通行为与混合交通流跨尺度演化机理">
+    <title>P07 异质交通行为与混合交通流跨尺度演化机理</title>
+    <rect x="30" y="260" width="74" height="62" rx="5" class="problem-badge" />
+    <text x="67" y="304" text-anchor="middle" class="problem-number">P07</text>
+    <text style="font-size:23px" class="problem-title">
+      <tspan x="124" y="287">异质交通行为与混合交通流</tspan>
+      <tspan x="124" y="316">跨尺度演化机理</tspan>
+    </text>
+    <text x="30" y="354" class="problem-tech">状态重构 · 行为预测 · 交通流演化</text>
+  </a>
+  <a href="../questions-traffic.html#P08" class="problem-callout" data-problem="P08" aria-label="P08 混合交通条件下的时空通行能力与空间资源动态配置">
+    <title>P08 混合交通条件下的时空通行能力与空间资源动态配置</title>
+    <rect x="970" y="260" width="74" height="62" rx="5" class="problem-badge" />
+    <text x="1007" y="304" text-anchor="middle" class="problem-number">P08</text>
+    <text style="font-size:21px" class="problem-title">
+      <tspan x="1064" y="287">混合交通条件下的时空通行能力</tspan>
+      <tspan x="1064" y="316">与空间资源动态配置</tspan>
+    </text>
+    <text x="970" y="354" class="problem-tech">动态路权 · 容量计算 · 冲突校验</text>
+  </a>
+  <a href="../questions-traffic.html#P09" class="problem-callout" data-problem="P09" aria-label="P09 人机异质响应条件下的路网协同调控">
+    <title>P09 人机异质响应条件下的路网协同调控</title>
+    <rect x="30" y="1022" width="74" height="62" rx="5" class="problem-badge" />
+    <text x="67" y="1066" text-anchor="middle" class="problem-number">P09</text>
+    <text style="font-size:23px" class="problem-title">
+      <tspan x="124" y="1049">人机异质响应条件下的</tspan>
+      <tspan x="124" y="1078">路网协同调控</tspan>
+    </text>
+    <text x="30" y="1116" class="problem-tech">信号与车速联控 · 干预推演 · 执行反馈</text>
+  </a>
 </svg>

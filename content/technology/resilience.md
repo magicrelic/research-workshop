@@ -53,7 +53,7 @@
 <p><strong>从保障每一个交通设施正常运行，转向保障整个交通系统持续提供服务。</strong>即使部分设施发生损坏，系统仍能通过资源重组和网络重构，维持基本运输功能。</p>
 </section>
 
-[![交通设施自主运维与系统韧性保障，图中标出状态重构、性态反演与风险预测、剩余服务能力、级联影响推演、修复保通求解和恢复验证的技术作用位置](figures/scene04_resilience_autonomous.svg)](figures/scene04_resilience_autonomous.svg)
+[![交通设施自主运维与韧性保障，P10标注性态反演与风险预测，P11标注容量损失及网络影响，P12标注养护保通与服务恢复优化](figures/scene04_resilience_autonomous.svg)](figures/scene04_resilience_autonomous.svg)
 
 ## 场景运行
 
@@ -65,6 +65,6 @@
 
 ## 关键技术问题
 
-- [P10 稀疏异构观测下的设施性态辨识及风险预测](questions-resilience.html#P10)
-- [P11 设施与公共服务能力变化向交通运行的传导](questions-resilience.html#P11)
-- [P12 面向服务恢复的修复与运行资源协同重构](questions-resilience.html#P12)
+- [P10 多源监测下的设施性态反演与灾损风险预测](questions-resilience.html#P10)
+- [P11 设施与保障能力退化引起的路网容量损失及交通影响传播](questions-resilience.html#P11)
+- [P12 多资源约束下的设施养护、应急保通与服务恢复优化](questions-resilience.html#P12)
