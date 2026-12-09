@@ -2,6 +2,52 @@
 
 预判混行冲突，按需配置空间与通行时序，并依据实际响应联动调整相邻路口和片区多方式网络。
 
+<section class="scenario-table" aria-labelledby="scenario-capabilities">
+<h2 id="scenario-capabilities">未来场景与管理价值</h2>
+<table>
+<colgroup><col><col><col></colgroup>
+<thead><tr>
+<th scope="col">未来场景</th>
+<th scope="col">具体表现</th>
+<th scope="col">对交通管理方的价值</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row">全域交通运行透明化</th>
+<td data-label="具体表现">实时掌握人、车、货、设施、环境的运行状态、交互关系及未来演化趋势</td>
+<td data-label="对交通管理方的价值">从局部监测走向全域感知、全局研判</td>
+</tr>
+<tr><th scope="row">人机混行协同化</th>
+<td data-label="具体表现">人驾车辆、自动驾驶车辆、无人配送装备、行人、非机动车安全共存，协同通行、主动避让</td>
+<td data-label="对交通管理方的价值">降低混行冲突，实现不同智能化水平交通参与者的有序运行</td>
+</tr>
+<tr><th scope="row">交通空间柔性重构</th>
+<td data-label="具体表现">车道、路侧空间、停车空间、交叉口、枢纽空间随需求动态调整功能、方向和使用对象</td>
+<td data-label="对交通管理方的价值">突破固定设施供给限制，提高单位空间承载能力</td>
+</tr>
+<tr><th scope="row">交通路权动态分配</th>
+<td data-label="具体表现">根据出行需求、运输任务、安全风险和公共利益，动态分配不同交通参与者的时空通行权</td>
+<td data-label="对交通管理方的价值">从固定路权走向按需分配、多目标统筹</td>
+</tr>
+<tr><th scope="row">全网交通流协同组织</th>
+<td data-label="具体表现">道路、轨道、公交、慢行、低空等交通网络协同运行，动态匹配运输需求与网络容量</td>
+<td data-label="对交通管理方的价值">从单点、单线优化走向跨方式、跨区域的全局优化</td>
+</tr>
+<tr><th scope="row">交通风险主动消解</th>
+<td data-label="具体表现">在拥堵形成、交通冲突和风险扩散之前，主动调整流量、速度、路径和空间供给</td>
+<td data-label="对交通管理方的价值">从事后处置走向事前干预</td>
+</tr>
+<tr><th scope="row">交通能源一体化调度</th>
+<td data-label="具体表现">统筹车辆运行、充换电设施、电网负荷、交通能耗和碳排放</td>
+<td data-label="对交通管理方的价值">实现交通效率与能源效率协同优化</td>
+</tr>
+<tr><th scope="row">交通网络自适应恢复</th>
+<td data-label="具体表现">面对极端天气、设施失效、重大活动等冲击，动态重构交通组织、运输能力和服务网络</td>
+<td data-label="对交通管理方的价值">实现系统自主应变、快速恢复与基本服务持续供给</td>
+</tr>
+</tbody>
+</table>
+</section>
+
 [![混合交通与交通空间一体化管控，图中标出状态重构、行为预测、混行协同、空间容量、网络推演和时空预约的技术作用位置](figures/scene03_traffic_adaptive.svg)](figures/scene03_traffic_adaptive.svg)
 
 ## 场景运行

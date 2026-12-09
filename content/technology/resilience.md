@@ -2,6 +2,57 @@
 
 故障前预测并干预，受损后隔离风险、重组运输网络，协同修复与保通资源，持续保障基本服务并回验恢复效果。
 
+<section class="scenario-table" aria-labelledby="scenario-capabilities">
+<h2 id="scenario-capabilities">当前与未来交通系统对比</h2>
+<table>
+<colgroup><col><col><col></colgroup>
+<thead><tr>
+<th scope="col">维度</th>
+<th scope="col">当前交通系统</th>
+<th scope="col">未来交通系统</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row">设施状态</th>
+<td data-label="当前交通系统">定期巡检、抽样检测</td>
+<td data-label="未来交通系统">全域感知、实时掌握健康状态</td>
+</tr>
+<tr><th scope="row">故障发现</th>
+<td data-label="当前交通系统">故障发生后发现</td>
+<td data-label="未来交通系统">故障发生前预测与干预</td>
+</tr>
+<tr><th scope="row">设施养护</th>
+<td data-label="当前交通系统">定期养护、人工维修</td>
+<td data-label="未来交通系统">按需养护、自主巡检与修复</td>
+</tr>
+<tr><th scope="row">资源配置</th>
+<td data-label="当前交通系统">固定配置、人工调度</td>
+<td data-label="未来交通系统">动态配置、跨设施协同</td>
+</tr>
+<tr><th scope="row">灾害防御</th>
+<td data-label="当前交通系统">被动响应、事后处置</td>
+<td data-label="未来交通系统">风险预演、主动防御</td>
+</tr>
+<tr><th scope="row">系统运行</th>
+<td data-label="当前交通系统">局部故障可能引发系统性瘫痪</td>
+<td data-label="未来交通系统">故障自主隔离、服务降级维持</td>
+</tr>
+<tr><th scope="row">系统恢复</th>
+<td data-label="当前交通系统">人工组织、逐步恢复</td>
+<td data-label="未来交通系统">网络自主重构、协同快速恢复</td>
+</tr>
+<tr><th scope="row">规划建设</th>
+<td data-label="当前交通系统">相对独立于运营维护</td>
+<td data-label="未来交通系统">规划、建设、运营、养护全生命周期闭环优化</td>
+</tr>
+<tr><th scope="row">管理模式</th>
+<td data-label="当前交通系统">人主导、系统辅助</td>
+<td data-label="未来交通系统">系统自主运行、人监督与重大决策</td>
+</tr>
+</tbody>
+</table>
+<p><strong>从保障每一个交通设施正常运行，转向保障整个交通系统持续提供服务。</strong>即使部分设施发生损坏，系统仍能通过资源重组和网络重构，维持基本运输功能。</p>
+</section>
+
 [![交通设施自主运维与系统韧性保障，图中标出状态重构、性态反演与风险预测、剩余服务能力、级联影响推演、修复保通求解和恢复验证的技术作用位置](figures/scene04_resilience_autonomous.svg)](figures/scene04_resilience_autonomous.svg)
 
 ## 场景运行

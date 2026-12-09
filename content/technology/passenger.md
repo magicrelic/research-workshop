@@ -2,6 +2,52 @@
 
 首次接入后，系统预判行程、提前配置全程资源，并随运行变化自动调整后续服务。
 
+<section class="scenario-table" aria-labelledby="scenario-capabilities">
+<h2 id="scenario-capabilities">未来场景与能力变化</h2>
+<table>
+<colgroup><col><col><col></colgroup>
+<thead><tr>
+<th scope="col">未来场景</th>
+<th scope="col">交通管理方及交通系统能够实现的能力</th>
+<th scope="col">与当前的本质区别</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row">全链条出行感知</th>
+<td data-label="交通管理方及交通系统能够实现的能力">贯通公交、地铁、铁路、航空、出租车、共享出行等出行链，识别跨方式、跨区域的出行需求及换乘关系</td>
+<td data-label="与当前的本质区别">从感知交通流量到理解完整出行需求</td>
+</tr>
+<tr><th scope="row">全域出行需求预知</th>
+<td data-label="交通管理方及交通系统能够实现的能力">结合预约、购票、出行意图及历史规律，提前掌握未来各区域、各时段、各交通方式的需求</td>
+<td data-label="与当前的本质区别">从事后统计到事前预知</td>
+</tr>
+<tr><th scope="row">全方式运力动态配置</th>
+<td data-label="交通管理方及交通系统能够实现的能力">根据需求动态调配公交、轨道、无人驾驶车辆、定制客运等运力，优化班次、线路和运力组合</td>
+<td data-label="与当前的本质区别">从固定供给到按需供给</td>
+</tr>
+<tr><th scope="row">全链条运输协同组织</th>
+<td data-label="交通管理方及交通系统能够实现的能力">实现跨方式时刻协调、运力接续、换乘保障、枢纽空间与客流协同组织</td>
+<td data-label="与当前的本质区别">从单段运输最优到全程出行最优</td>
+</tr>
+<tr><th scope="row">全系统供需双向调节</th>
+<td data-label="交通管理方及交通系统能够实现的能力">通过路径推荐、错峰激励、票价优惠、预约服务等手段，引导出行时间、路径和方式选择</td>
+<td data-label="与当前的本质区别">从单向调节供给到供需双向协同</td>
+</tr>
+<tr><th scope="row">非常态出行主动保障</th>
+<td data-label="交通管理方及交通系统能够实现的能力">在极端天气、重大活动、交通事故等场景下，识别受影响的出行链，主动重组路径、调配运力和保障接续</td>
+<td data-label="与当前的本质区别">从恢复交通设施运行到保障人的出行任务完成</td>
+</tr>
+<tr><th scope="row">跨主体一体化运营</th>
+<td data-label="交通管理方及交通系统能够实现的能力">实现跨运营商票务清分、收益分配、服务质量评价、公共交通补贴及联程服务责任协同</td>
+<td data-label="与当前的本质区别">从分主体独立经营到协同提供完整出行服务</td>
+</tr>
+<tr><th scope="row">交通资源精准规划</th>
+<td data-label="交通管理方及交通系统能够实现的能力">基于实际出行链及未满足的需求，动态优化交通设施布局、线路网络、枢纽功能和资源投入</td>
+<td data-label="与当前的本质区别">从基于断面流量规划到基于完整需求规划</td>
+</tr>
+</tbody>
+</table>
+</section>
+
 [![系统主动组织全程出行，图中标出身份关联、意图预测、状态同步、资源协同优化、风险预测及供需耦合推演的作用位置](figures/scene01_passenger_proactive.svg)](figures/scene01_passenger_proactive.svg)
 
 ## 一次都市圈出行怎样发生

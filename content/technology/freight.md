@@ -2,6 +2,40 @@
 
 货物自主交接、补能提前预约、中断后跨方式接运，运输网络随交付需求、生产计划与能源条件共同调整。
 
+<section class="scenario-table" aria-labelledby="scenario-capabilities">
+<h2 id="scenario-capabilities">无人货运的发展层次</h2>
+<table>
+<colgroup><col><col><col></colgroup>
+<thead><tr>
+<th scope="col">发展层次</th>
+<th scope="col">主要特征</th>
+<th scope="col">实现的变化</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row">L1：运输工具无人化</th>
+<td data-label="主要特征">无人重卡、无人配送车、无人船、货运无人机</td>
+<td data-label="实现的变化">单一运输工具自主运行</td>
+</tr>
+<tr><th scope="row">L2：运输节点无人化</th>
+<td data-label="主要特征">自动装卸、自动分拣、自动仓储、自动补能</td>
+<td data-label="实现的变化">港口、场站、物流园区自主作业</td>
+</tr>
+<tr><th scope="row">L3：运输链条无人化</th>
+<td data-label="主要特征">干线运输、支线运输、末端配送自主衔接</td>
+<td data-label="实现的变化">从发货端到收货端的全过程自动化</td>
+</tr>
+<tr><th scope="row">L4：运输网络自主协同</th>
+<td data-label="主要特征">跨区域、跨方式、跨企业运力动态组织</td>
+<td data-label="实现的变化">从局部效率最优走向全网效率最优</td>
+</tr>
+<tr><th scope="row">L5：交通、能源与产业系统协同</th>
+<td data-label="主要特征">货运网络与能源网络、生产网络、供应链联动</td>
+<td data-label="实现的变化">全社会资源高效配置与韧性保障</td>
+</tr>
+</tbody>
+</table>
+</section>
+
 [![全过程无人货运，图中标出装备能力、跨主体协同、可用网络、运输补能优化、中断重构和末端匹配的技术作用位置](figures/scene02_freight_autonomous.svg)](figures/scene02_freight_autonomous.svg)
 
 ## 场景运行
