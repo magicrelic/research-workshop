@@ -2,14 +2,8 @@
   "title": "交通系统演进与研发战略",
   "groups": [
     {
-      "label": "交通系统演进",
+      "label": "第一章　交通系统演进",
       "pages": [
-        {
-          "slug": "index",
-          "label": "总体研究框架",
-          "section": "总体研究框架",
-          "preface": true
-        },
         {
           "slug": "evolution-history",
           "label": "回望历史",
@@ -29,13 +23,65 @@
       "document": "part-one.md"
     },
     {
-      "label": "未来交通场景",
+      "label": "第二章　未来交通场景",
       "document": "freight-stages.md",
       "pages": [
         {
+          "slug": "passenger-scenarios",
+          "label": "客运",
+          "section": "客运",
+          "document": "passenger-stages.md",
+          "layout": "scenario-page"
+        },
+        {
           "slug": "freight-scenarios",
           "label": "货物运输",
-          "section": "货物运输三阶段演进"
+          "section": "货物运输",
+          "layout": "scenario-page"
+        },
+        {
+          "slug": "traffic-scenarios",
+          "label": "交通组织",
+          "section": "交通组织",
+          "document": "traffic-stages.md",
+          "layout": "scenario-page"
+        },
+        {
+          "slug": "infrastructure-scenarios",
+          "label": "交通设施",
+          "section": "交通设施",
+          "document": "infrastructure-stages.md",
+          "layout": "scenario-page"
+        }
+      ]
+    },
+    {
+      "label": "第三章　突破性技术",
+      "pages": [
+        {
+          "slug": "scenario-technologies",
+          "label": "关键技术",
+          "section": "关键技术",
+          "document": "scenario-technologies.md",
+          "layout": "scenario-technologies-page"
+        },
+        {
+          "slug": "research-map",
+          "label": "研发地图",
+          "section": "研发地图",
+          "layout": "research-map-page"
+        }
+      ],
+      "document": "research-map.md"
+    },
+    {
+      "label": "第四章　预期指标",
+      "document": "expected-metrics.md",
+      "pages": [
+        {
+          "slug": "expected-metrics",
+          "label": "指标总表",
+          "section": "预期指标"
         }
       ]
     }

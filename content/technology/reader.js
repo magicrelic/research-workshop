@@ -1,6 +1,14 @@
 const button = document.querySelector('.menu');
 const contents = document.querySelector('#contents');
 const mobile = window.matchMedia('(max-width: 760px)');
+const currentPage = contents.querySelector('[aria-current="page"]');
+if (currentPage && !mobile.matches) {
+  const currentBox = currentPage.getBoundingClientRect();
+  const contentsBox = contents.getBoundingClientRect();
+  if (currentBox.bottom > contentsBox.bottom - 16) {
+    contents.scrollTop += currentBox.bottom - contentsBox.bottom + 16;
+  }
+}
 
 function setMenu(open) {
   button.setAttribute('aria-expanded', String(open));
@@ -18,16 +26,258 @@ document.addEventListener('keydown', event => {
 });
 mobile.addEventListener('change', () => setMenu(false));
 
+document.querySelectorAll('[data-map-viewer]').forEach(viewer => {
+  const toggle = viewer.querySelector('[data-map-fullscreen]');
+  const dialog = document.createElement('dialog');
+  dialog.className = 'map-dialog';
+  dialog.setAttribute('aria-label', '研发地图');
+  document.body.append(dialog);
+  let placeholder;
+  toggle.addEventListener('click', () => {
+    if (dialog.open) { dialog.close(); return; }
+    placeholder = document.createElement('div');
+    placeholder.style.height = viewer.offsetHeight + 'px';
+    viewer.replaceWith(placeholder);
+    dialog.append(viewer);
+    dialog.showModal();
+    document.body.classList.add('diagram-open');
+    toggle.textContent = '退出全屏';
+    toggle.setAttribute('aria-pressed', 'true');
+    toggle.focus();
+  });
+  dialog.addEventListener('close', () => {
+    placeholder.replaceWith(viewer);
+    document.body.classList.remove('diagram-open');
+    toggle.textContent = '全屏查看';
+    toggle.setAttribute('aria-pressed', 'false');
+    toggle.focus({preventScroll: true});
+  });
+});
+
 document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
   const tabs = [...switcher.querySelectorAll('[role="tab"]')];
   const panels = [...switcher.querySelectorAll('[role="tabpanel"]')];
+  const toolbar = switcher.querySelector('.scenario-toolbar');
+  const canvases = panels.map(panel => panel.querySelector('.scenario-canvas'));
+  const scale = switcher.querySelector('[data-viewer-scale]');
+  const tools = Object.fromEntries([...switcher.querySelectorAll('[data-viewer-action]')].map(tool => [tool.dataset.viewerAction, tool]));
+  const dialog = document.createElement('dialog');
+  dialog.className = 'scenario-dialog';
+  dialog.setAttribute('aria-label', document.querySelector('h1').textContent + '场景图');
+  document.body.append(dialog);
+  let selected = 0;
+  let zoom = 1;
+  let placeholder;
+  let opener;
+  const technicalPoints = [...switcher.querySelectorAll('[data-tech-id]')];
+  const technicalTip = document.createElement('div');
+  technicalTip.className = 'tech-tooltip';
+  technicalTip.id = 'diagram-tech-tooltip';
+  technicalTip.setAttribute('role', 'tooltip');
+  technicalTip.hidden = true;
+  switcher.append(technicalTip);
+  let activePoint;
+  let hideTipTimer;
+
+  function hideTechnicalTip() {
+    clearTimeout(hideTipTimer);
+    technicalTip.hidden = true;
+    activePoint?.removeAttribute('aria-describedby');
+    activePoint = null;
+  }
+
+  function showTechnicalTip(point) {
+    clearTimeout(hideTipTimer);
+    activePoint?.removeAttribute('aria-describedby');
+    activePoint = point;
+    technicalTip.replaceChildren();
+    const label = document.createElement('p');
+    label.className = 'tech-tooltip-label';
+    const code = document.createElement('span');
+    code.className = 'tech-tooltip-code';
+    const number = '①②③④⑤⑥⑦⑧'.indexOf(point.dataset.techCode);
+    code.textContent = number < 0 ? point.dataset.techCode : String(number + 1);
+    const category = document.createElement('span');
+    category.textContent = point.dataset.techCategory;
+    label.append(code, category);
+    const heading = document.createElement('h3');
+    heading.textContent = point.dataset.originalTitle;
+    const conditionTags = document.createElement('div');
+    conditionTags.className = 'tech-condition-badges';
+    conditionTags.setAttribute('aria-label', '变革条件');
+    point.dataset.techConditions.split(' ').forEach(condition => {
+      const tag = document.createElement('span');
+      tag.className = 'tech-condition-tag';
+      tag.dataset.condition = condition;
+      tag.textContent = condition;
+      conditionTags.append(tag);
+    });
+    technicalTip.append(label, heading, conditionTags);
+    point.dataset.explanation.split('\n').forEach(text => {
+      const paragraph = document.createElement('p');
+      paragraph.textContent = text;
+      technicalTip.append(paragraph);
+    });
+    technicalTip.style.borderTopColor = getComputedStyle(tabs[selected]).color;
+    technicalTip.hidden = false;
+    point.setAttribute('aria-describedby', technicalTip.id);
+    const anchor = point.getBoundingClientRect();
+    const below = window.innerHeight - anchor.bottom - 22;
+    const above = anchor.top - 22;
+    const placeBelow = below >= Math.min(320, window.innerHeight - 24) || below >= above;
+    technicalTip.style.maxHeight = Math.min(520, window.innerHeight - 24,
+      Math.max(120, placeBelow ? below : above)) + 'px';
+    const box = technicalTip.getBoundingClientRect();
+    const left = Math.min(Math.max(12, anchor.left), window.innerWidth - box.width - 12);
+    const top = placeBelow ? anchor.bottom + 10 : Math.max(12, anchor.top - box.height - 10);
+    technicalTip.style.left = left + 'px';
+    technicalTip.style.top = top + 'px';
+  }
+
+  function scheduleTipHide() {
+    hideTipTimer = setTimeout(hideTechnicalTip, 180);
+  }
+
+  technicalPoints.forEach(point => {
+    if (point instanceof SVGElement) {
+      const title = point.querySelector('title');
+      point.dataset.originalTitle = title.textContent;
+      point.dataset.explanation = point.querySelector('desc').textContent;
+      title.remove();
+    }
+    point.addEventListener('pointerenter', () => showTechnicalTip(point));
+    point.addEventListener('pointerleave', scheduleTipHide);
+    point.addEventListener('focus', () => showTechnicalTip(point));
+    point.addEventListener('blur', scheduleTipHide);
+    point.addEventListener('pointerdown', event => event.stopPropagation());
+    point.addEventListener('click', event => {
+      event.preventDefault();
+      event.stopPropagation();
+      showTechnicalTip(point);
+    });
+    point.addEventListener('keydown', event => {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+      event.preventDefault();
+      event.stopPropagation();
+      showTechnicalTip(point);
+    });
+  });
+  technicalTip.addEventListener('pointerenter', () => clearTimeout(hideTipTimer));
+  technicalTip.addEventListener('pointerleave', scheduleTipHide);
+  switcher.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || technicalTip.hidden) return;
+    event.preventDefault();
+    event.stopPropagation();
+    hideTechnicalTip();
+  });
+  window.addEventListener('scroll', event => {
+    if (!technicalTip.contains(event.target)) hideTechnicalTip();
+  }, true);
+
+  function render(point) {
+    const canvas = canvases[selected];
+    const link = canvas.querySelector('.figure-link');
+    const image = link.querySelector('img, svg');
+    const box = canvas.getBoundingClientRect();
+    if (!box.width || !box.height) return;
+    const before = link.getBoundingClientRect();
+    const focus = point || {x:box.left + canvas.clientWidth / 2, y:box.top + canvas.clientHeight / 2};
+    const fraction = {x:(focus.x - before.left) / before.width, y:(focus.y - before.top) / before.height};
+    const width = Number(image.getAttribute('width'));
+    const height = Number(image.getAttribute('height'));
+    const fit = Math.min((box.width - 8) / width, (box.height - 8) / height);
+    const drawnWidth = width * fit * zoom;
+    const drawnHeight = height * fit * zoom;
+    link.style.width = drawnWidth + 'px';
+    link.style.height = drawnHeight + 'px';
+    link.style.marginTop = Math.max(0, (canvas.clientHeight - drawnHeight) / 2) + 'px';
+    if (zoom === 1) {
+      canvas.scrollLeft = 0;
+      canvas.scrollTop = 0;
+    } else if (before.width && before.height) {
+      const after = link.getBoundingClientRect();
+      canvas.scrollLeft += after.left + fraction.x * drawnWidth - focus.x;
+      canvas.scrollTop += after.top + fraction.y * drawnHeight - focus.y;
+    }
+    canvas.classList.toggle('is-zoomed', zoom > 1);
+    scale.value = Math.round(zoom * 100) + '%';
+    tools.out.disabled = zoom === 1;
+    tools.in.disabled = zoom === 3;
+  }
+
+  function setHeight() {
+    const mast = document.querySelector('.mast').getBoundingClientRect();
+    switcher.style.setProperty('--mast-height', mast.height + 'px');
+    const canvas = canvases[selected];
+    const image = canvas.querySelector('img, svg');
+    const width = Number(image.getAttribute('width'));
+    const height = Number(image.getAttribute('height'));
+    const available = Math.max(180, innerHeight - (dialog.open ? 0 : mast.height) - toolbar.offsetHeight - 24);
+    const natural = (canvas.clientWidth - 8) * height / width + 8;
+    canvas.style.height = (dialog.open ? available : Math.min(available, natural)) + 'px';
+    render();
+  }
+
+  function setZoom(value, point) {
+    hideTechnicalTip();
+    zoom = Math.max(1, Math.min(3, value));
+    render(point);
+  }
+
   function select(index) {
+    selected = index;
     tabs.forEach((tab, i) => {
       tab.setAttribute('aria-selected', String(i === index));
       tab.tabIndex = i === index ? 0 : -1;
       panels[i].hidden = i !== index;
     });
+    hideTechnicalTip();
+    zoom = 1;
+    setHeight();
+    if (!dialog.open) {
+      const panel = panels[selected].getBoundingClientRect();
+      const canvas = canvases[selected].getBoundingClientRect();
+      const top = document.querySelector('.mast').offsetHeight + toolbar.offsetHeight;
+      if (panel.top < top || canvas.top > innerHeight - 120) {
+        window.scrollTo({top:scrollY + panel.top - top - 12, behavior:'instant'});
+      }
+    }
   }
+
+  function expand() {
+    hideTechnicalTip();
+    if (dialog.open) {
+      dialog.close();
+      return;
+    }
+    opener = document.activeElement;
+    placeholder = document.createElement('div');
+    placeholder.style.height = (toolbar.offsetHeight + panels[selected].offsetHeight) + 'px';
+    switcher.replaceWith(placeholder);
+    dialog.append(switcher);
+    document.body.classList.add('diagram-open');
+    dialog.showModal();
+    tools.expand.textContent = '退出全屏';
+    tools.expand.setAttribute('aria-pressed', 'true');
+    zoom = 1;
+    setHeight();
+    tabs[selected].focus();
+  }
+
+  dialog.addEventListener('close', () => {
+    hideTechnicalTip();
+    placeholder.replaceWith(switcher);
+    document.body.classList.remove('diagram-open');
+    tools.expand.textContent = '全屏看图';
+    tools.expand.setAttribute('aria-pressed', 'false');
+    zoom = 1;
+    setHeight();
+    opener.focus({preventScroll:true});
+  });
+  tools.in.addEventListener('click', () => setZoom(zoom + .25));
+  tools.out.addEventListener('click', () => setZoom(zoom - .25));
+  tools.fit.addEventListener('click', () => setZoom(1));
+  tools.expand.addEventListener('click', expand);
   tabs.forEach((tab, index) => {
     tab.addEventListener('click', () => select(index));
     tab.addEventListener('keydown', event => {
@@ -38,4 +288,55 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
       tabs[next].focus();
     });
   });
+
+  canvases.forEach(canvas => {
+    let drag;
+    let dragged = false;
+    const image = canvas.querySelector('img, svg');
+    image.draggable = false;
+    image.addEventListener('load', () => render());
+    canvas.addEventListener('pointerdown', event => {
+      if (zoom === 1 || event.button !== 0) return;
+      drag = {x:event.clientX, y:event.clientY, left:canvas.scrollLeft, top:canvas.scrollTop};
+      dragged = false;
+      canvas.setPointerCapture(event.pointerId);
+      canvas.classList.add('is-panning');
+    });
+    canvas.addEventListener('pointermove', event => {
+      if (!drag) return;
+      const dx = event.clientX - drag.x;
+      const dy = event.clientY - drag.y;
+      if (Math.abs(dx) + Math.abs(dy) > 4) dragged = true;
+      canvas.scrollLeft = drag.left - dx;
+      canvas.scrollTop = drag.top - dy;
+    });
+    function finishDrag(event) {
+      drag = null;
+      canvas.classList.remove('is-panning');
+      if (canvas.hasPointerCapture(event.pointerId)) canvas.releasePointerCapture(event.pointerId);
+      setTimeout(() => { dragged = false; }, 0);
+    }
+    canvas.addEventListener('pointerup', finishDrag);
+    canvas.addEventListener('pointercancel', finishDrag);
+    canvas.addEventListener('click', event => {
+      if (dragged) {
+        event.preventDefault();
+        return;
+      }
+      const figure = event.target.closest('.figure-link');
+      if (!figure) return;
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
+        if (figure.dataset.source) window.open(figure.dataset.source, '_blank', 'noopener');
+        return;
+      }
+      event.preventDefault();
+      if (!dialog.open) expand();
+      else setZoom(zoom === 1 ? 1.5 : 1, {x:event.clientX, y:event.clientY});
+    });
+    new ResizeObserver(() => render()).observe(canvas);
+  });
+  window.addEventListener('resize', setHeight);
+  document.fonts.ready.then(setHeight);
+  select(tabs.findIndex(tab => tab.getAttribute('aria-selected') === 'true'));
+  setHeight();
 });

@@ -21,26 +21,32 @@
 
 ## 发布
 
-当前工作机需具备 Python 3.12 或更新版本、已登录的 GitHub CLI、`rsync` 和可用的 `ssh backend`。backend 复用已有 `transagent-subapp-gateway:1.0.0` Nginx 镜像，使用 Docker Compose 运行独立静态容器。
+默认只更新公网backend，使用本地构建产物，不推送GitHub、不触发Pages。
 
-1. 提交页面变更并推送至 `main`，等待 `Publish research site` 工作流成功。
-2. 在站点源码目录执行：
+公网更新采用快速发布：只核对本次修改的内容、构建产物、实际入口及网关健康，不常规进行全站验收或手机版检查。手机版检查仅在用户明确要求时开展；GitHub Pages仅在用户明确要求同步时发布。
 
-```sh
-python3 scripts/deploy_backend.py
-```
-
-指定已成功发布的运行编号时使用：
+当前工作机需具备Python 3.12或更新版本、`rsync`和可用的`ssh backend`。在站点源码目录构建并发布：
 
 ```sh
-python3 scripts/deploy_backend.py --run-id <运行编号>
+python3 scripts/build.py
+python3 scripts/deploy_backend.py --public-dir public
 ```
 
-内容更新通过原子切换版本目录生效；容器配置没有变化时保持原容器运行。
+只更新技术子页面时使用：
 
-命令从 GitHub Actions 下载 `github-pages` 构建产物，核对 GitHub Pages 当前首页、内容版本及资源校验值，再发布至 backend。只分发该静态产物，不复制研究工作区、内部文档、原始资料、账号或密钥。
+```sh
+python3 scripts/deploy_backend.py --public-dir public --technology-only
+```
 
-GitHub Actions 负责发布 GitHub Pages；公网副本由上述命令更新。每次页面更新均需完成两站发布与验证，不以单站更新代替。
+`--technology-only`要求主站所有文件与当前线上版本逐字节一致。`--expected-release <版本目录名>`可指定本次修改依据的线上版本，防止覆盖后续发布。发布前校验文件白名单、内容版本与资源哈希；记录本地产物来源和内容摘要，并通过原子切换生效。容器配置相同时保持原容器运行。
+
+只有用户明确要求同步GitHub Pages时，才提交推送并等待Pages工作流成功。需要将该已发布产物同步到公网时，可显式指定：
+
+```sh
+python3 scripts/deploy_backend.py --run-id <成功的Pages运行编号>
+```
+
+只分发静态网页产物，不复制整个项目、内部文档、原始资料、账号或密钥。
 
 配置文件：
 
@@ -61,7 +67,7 @@ curl -I https://transagent.sutpc.com/subapp/research-workshop
 curl https://transagent.sutpc.com/subapp/research-workshop/healthz
 ```
 
-同时核对首页、脚本、样式、图标、内容版本、当前栏目及按需加载的数据与 GitHub Pages 相同。浏览器检查专题切换、搜索、筛选计数和详情卡。既有网关健康检查及其他子应用入口保持原有行为。
+按本次变更范围核对实际页面与必要资源是否与本地产物一致，并检查相关交互及既有网关健康；不扩大为全站检查或手机版检查。明确同步Pages时，再比较两站版本。
 
 HTML 和迁移入口要求重新验证缓存，`assets/version.json` 不缓存；含内容哈希的资源可长期缓存。静态文本预生成 gzip，保留原文件与 MIME 类型。不存在的资源返回 404，不用首页冒充缺失脚本。
 

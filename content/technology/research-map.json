@@ -1,0 +1,280 @@
+{
+  "scenarios": [
+    {
+      "name": "客运",
+      "goal": "全链条按需服务",
+      "slug": "passenger-scenarios"
+    },
+    {
+      "name": "货物运输",
+      "goal": "全过程自主交付",
+      "slug": "freight-scenarios"
+    },
+    {
+      "name": "交通组织",
+      "goal": "混合交通与空间一体化组织",
+      "slug": "traffic-scenarios"
+    },
+    {
+      "name": "交通设施",
+      "goal": "自主运维与韧性保障",
+      "slug": "infrastructure-scenarios"
+    }
+  ],
+  "agents": [
+    {
+      "name": "需求与服务智能体",
+      "scope": "出行者代理、货物任务代理"
+    },
+    {
+      "name": "载运与作业智能体",
+      "scope": "人驾与自动驾驶、无人装备"
+    },
+    {
+      "name": "枢纽与设施智能体",
+      "scope": "车站港口、场站、道路桥隧"
+    },
+    {
+      "name": "空间与路权智能体",
+      "scope": "车道、路缘、泊位、通行时隙"
+    },
+    {
+      "name": "能源与保障智能体",
+      "scope": "充换电、储能、巡检抢修装备"
+    },
+    {
+      "name": "区域与网络智能体",
+      "scope": "城市、都市圈、跨方式网络"
+    }
+  ],
+  "agent_unit": [
+    "目标",
+    "状态",
+    "能力",
+    "约束",
+    "记忆",
+    "授权",
+    "服务承诺"
+  ],
+  "layers": [
+    {
+      "id": "coordination",
+      "title": "多智能体交互协同",
+      "modules": [
+        {
+          "title": "互联互通",
+          "items": [
+            {
+              "label": "交通任务与能力语义互认",
+              "focus": "near"
+            },
+            {
+              "label": "身份与消息互操作",
+              "focus": null
+            }
+          ]
+        },
+        {
+          "title": "自主协商",
+          "items": [
+            {
+              "label": "目标约束分解与协商",
+              "focus": "near"
+            },
+            {
+              "label": "服务承诺与资源预留",
+              "focus": "near"
+            }
+          ]
+        },
+        {
+          "title": "动态组队",
+          "items": [
+            {
+              "label": "异构任务分配与接力",
+              "focus": "near"
+            },
+            {
+              "label": "动态联盟与组织重构",
+              "focus": "long"
+            }
+          ]
+        },
+        {
+          "title": "资源协同",
+          "items": [
+            {
+              "label": "运力—时空—能源联合配置",
+              "focus": "near"
+            },
+            {
+              "label": "多主体激励与公平机制",
+              "focus": "long"
+            }
+          ]
+        },
+        {
+          "title": "履约与重组",
+          "items": [
+            {
+              "label": "执行核验与局部重排",
+              "focus": "near"
+            },
+            {
+              "label": "跨网络替代与功能重构",
+              "focus": "long"
+            }
+          ]
+        },
+        {
+          "title": "群体演化",
+          "items": [
+            {
+              "label": "策略交互与持续共适应",
+              "focus": "long"
+            },
+            {
+              "label": "集体动力学与协同稳定性",
+              "focus": "long"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "validation",
+      "title": "虚实训练与验证",
+      "modules": [
+        {
+          "title": "任务与训练",
+          "items": [
+            {
+              "label": "任务构建与样本采样",
+              "focus": "near"
+            },
+            {
+              "label": "通用算法与训练框架",
+              "focus": null
+            },
+            {
+              "label": "多智能体训练与策略部署",
+              "focus": null
+            }
+          ]
+        },
+        {
+          "title": "闭环执行与测评",
+          "items": [
+            {
+              "label": "装备接口与在环测试",
+              "focus": null
+            },
+            {
+              "label": "场景任务与履约评测",
+              "focus": "near"
+            },
+            {
+              "label": "群体效能与安全评测",
+              "focus": "near"
+            }
+          ]
+        },
+        {
+          "title": "迁移与反馈",
+          "items": [
+            {
+              "label": "虚实差异诊断与校准",
+              "focus": "long"
+            },
+            {
+              "label": "能力迁移与适用域辨识",
+              "focus": "long"
+            },
+            {
+              "label": "回放追溯与真实反馈",
+              "focus": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundation",
+      "title": "共性技术底座",
+      "modules": [
+        {
+          "title": "交通认知与世界模型",
+          "items": [
+            {
+              "label": "交通与设施状态反演",
+              "focus": "near"
+            },
+            {
+              "label": "异质主体行为响应学习",
+              "focus": "long"
+            },
+            {
+              "label": "可干预跨尺度世界模型",
+              "focus": "long"
+            }
+          ]
+        },
+        {
+          "title": "交通任务与知识表达",
+          "items": [
+            {
+              "label": "目标约束与交通语义表达",
+              "focus": "near"
+            },
+            {
+              "label": "时空数据与知识底座",
+              "focus": null
+            },
+            {
+              "label": "交通智能体能力封装",
+              "focus": "near"
+            }
+          ]
+        },
+        {
+          "title": "通用智能与计算互联",
+          "items": [
+            {
+              "label": "通用多模态与推理能力",
+              "focus": null
+            },
+            {
+              "label": "运行时协议与工具能力",
+              "focus": null
+            },
+            {
+              "label": "云边端算力与装备接入",
+              "focus": null
+            }
+          ]
+        },
+        {
+          "title": "虚实实验与具身能力",
+          "items": [
+            {
+              "label": "场景生成与交通交互推演",
+              "focus": "near"
+            },
+            {
+              "label": "物理传感与通信仿真",
+              "focus": null
+            },
+            {
+              "label": "交通任务与具身技能迁移",
+              "focus": "long"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "physical": [
+    "人、货、载运装备、设施",
+    "交通网、能源网、信息网、算力网"
+  ]
+}

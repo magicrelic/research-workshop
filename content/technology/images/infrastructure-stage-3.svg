@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1774" height="763" viewBox="45 243 1774 763" role="img" style="--ink:#382D68;--blue:#7865B8;--teal:#5B3CAC;--muted:#6B647F;--line:#DBD5EA;--fill:#EAE5F3;--pale:#F5F2FA;font-family: &quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif" aria-label="交通设施·完全自主">
+<desc id="desc">在目标与规则约束下，多网系统自主防御、维护、恢复并持续演化</desc>
+<rect x="45" y="243" width="1774" height="763" fill="#FFFFFF" data-role="scene-background" /><defs>
+<marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#7865B8" /></marker>
+<symbol id="hospital" viewBox="0 0 180 150"><path d="M8 142V55H48V12H132V55H172V142Z" fill="#EAE5F3" stroke="#7865B8" stroke-width="3" /><path d="M78 24H101V38H115V60H101V74H78V60H64V38H78Z" fill="#5B3CAC" /><path d="M78 142V101H105V142" fill="white" stroke="#7865B8" stroke-width="3" /><path d="M26 78H42M26 100H42M138 78H154M138 100H154" stroke="#7865B8" stroke-width="8" /></symbol>
+<symbol id="hub" viewBox="0 0 180 140"><path d="M5 130V44L90 8L175 44V130Z" fill="#F5F2FA" stroke="#7865B8" stroke-width="3" /><path d="M5 46H175M29 130V75H78V130M106 73H149V92H106Z" fill="#EAE5F3" stroke="#7865B8" stroke-width="3" /><path d="M0 134H180" stroke="#7865B8" stroke-width="4" /></symbol>
+<symbol id="bus" viewBox="0 0 160 75"><rect x="6" y="7" width="146" height="55" rx="10" fill="#EAE5F3" stroke="#382D68" stroke-width="3" /><path d="M20 16H123V39H20Z" fill="white" stroke="#7865B8" stroke-width="2" /><path d="M47 16V39M75 16V39M102 16V39M135 17V54" stroke="#7865B8" stroke-width="2" /><circle cx="34" cy="63" r="10" fill="#382D68" /><circle cx="126" cy="63" r="10" fill="#382D68" /></symbol>
+<symbol id="ambulance" viewBox="0 0 145 82"><path d="M5 6H94V28H119L140 51V70H5Z" fill="white" stroke="#382D68" stroke-width="3" /><path d="M101 35H116L130 51H101Z" fill="#EAE5F3" /><path d="M39 20H54V31H65V46H54V57H39V46H28V31H39Z" fill="#5B3CAC" /><circle cx="32" cy="70" r="10" fill="#382D68" /><circle cx="112" cy="70" r="10" fill="#382D68" /><path d="M100 17H114" stroke="#5B3CAC" stroke-width="7" /></symbol>
+<symbol id="truck" viewBox="0 0 150 80"><path d="M5 8H92V64H5Z" fill="#EAE5F3" stroke="#382D68" stroke-width="3" /><path d="M92 28H122L145 50V64H92Z" fill="#7865B8" stroke="#382D68" stroke-width="3" /><path d="M100 34H119L132 48H100Z" fill="white" /><circle cx="29" cy="67" r="10" fill="#382D68" /><circle cx="116" cy="67" r="10" fill="#382D68" /></symbol>
+<symbol id="drone" viewBox="0 0 140 80"><path d="M30 20L108 60M108 20L30 60" stroke="#7865B8" stroke-width="6" /><rect x="57" y="28" width="25" height="25" rx="5" fill="#5B3CAC" /><g fill="white" stroke="#7865B8" stroke-width="2"><ellipse cx="25" cy="16" rx="23" ry="9" /><ellipse cx="115" cy="16" rx="23" ry="9" /><ellipse cx="25" cy="65" rx="23" ry="9" /><ellipse cx="115" cy="65" rx="23" ry="9" /></g></symbol>
+<symbol id="robot" viewBox="0 0 140 140"><path d="M12 112H127V126H12Z" fill="#EAE5F3" stroke="#7865B8" stroke-width="3" /><circle cx="33" cy="127" r="11" fill="#382D68" /><circle cx="109" cy="127" r="11" fill="#382D68" /><path d="M52 109V74L88 47L114 70L99 94" fill="none" stroke="#7865B8" stroke-width="13" stroke-linejoin="round" /><circle cx="52" cy="74" r="9" fill="white" stroke="#7865B8" stroke-width="3" /><circle cx="88" cy="47" r="9" fill="white" stroke="#7865B8" stroke-width="3" /><path d="M91 93L101 103L112 96" fill="none" stroke="#382D68" stroke-width="4" /></symbol>
+<symbol id="energy" viewBox="0 0 160 140"><path d="M5 131V57H154V131Z" fill="#F5F2FA" stroke="#7865B8" stroke-width="3" /><path d="M16 46L30 12H142L128 46Z" fill="#EAE5F3" stroke="#7865B8" stroke-width="3" /><path d="M56 12L42 46M87 12L73 46M116 12L102 46M23 29H135" stroke="#7865B8" stroke-width="2" /><rect x="25" y="76" width="43" height="55" rx="4" fill="white" stroke="#7865B8" stroke-width="3" /><path d="M102 71L83 104H104L93 126L122 94H103Z" fill="#5B3CAC" /></symbol>
+<symbol id="compute" viewBox="0 0 180 140"><g fill="#EAE5F3" stroke="#7865B8" stroke-width="3"><rect x="5" y="35" width="58" height="98" rx="5" /><rect x="76" y="35" width="58" height="98" rx="5" /></g><path d="M16 54H52M16 75H52M16 96H52M87 54H123M87 75H123M87 96H123M162 53V133M146 133L162 53L178 133" stroke="#7865B8" stroke-width="3" fill="none" /><path d="M145 32Q162 13 179 32M151 42Q162 30 173 42" stroke="#5B3CAC" stroke-width="3" fill="none" /></symbol>
+<symbol id="person" viewBox="0 0 50 80"><circle cx="25" cy="12" r="9" fill="#7865B8" /><path d="M25 27V52M10 41L25 27L40 41M25 52L12 75M25 52L38 75" stroke="#7865B8" stroke-width="7" fill="none" stroke-linecap="round" /></symbol>
+<symbol id="sensor" viewBox="0 0 60 65"><path d="M29 30V63M12 63H46" stroke="#7865B8" stroke-width="3" /><circle cx="29" cy="28" r="9" fill="white" stroke="#7865B8" stroke-width="3" /><path d="M10 17Q29 0 48 17M17 23Q29 11 41 23" fill="none" stroke="#5B3CAC" stroke-width="3" /></symbol>
+</defs>
+<path d="M290 485L720 410L1250 415L1650 490" stroke="#DBD5EA" stroke-width="35" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M290 485L720 410L1250 415L1650 490" stroke="#382D68" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M290 485L620 780L1190 750L1650 490" stroke="#DBD5EA" stroke-width="35" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M290 485L620 780L1190 750L1650 490" stroke="#382D68" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M720 410L1190 750" stroke="#DBD5EA" stroke-width="35" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M720 410L1190 750" stroke="#382D68" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M620 780L1250 415" stroke="#DBD5EA" stroke-width="35" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M620 780L1250 415" stroke="#382D68" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M1250 415L1630 817" stroke="#DBD5EA" stroke-width="35" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1250 415L1630 817" stroke="#382D68" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M1190 750L1630 817" stroke="#DBD5EA" stroke-width="35" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1190 750L1630 817" stroke="#382D68" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<use href="#hub" x="160" y="356" width="180" height="140" />
+<use href="#hospital" x="1595" y="353" width="180" height="150" />
+<use href="#hub" x="1575" y="683" width="180" height="140" />
+<use href="#energy" x="525" y="645" width="160" height="140" />
+<use href="#compute" x="1115" y="622" width="180" height="140" />
+<use href="#drone" x="585" y="296" width="128" height="76" />
+<use href="#sensor" x="1106" y="326" width="48" height="54" />
+<text x="248" y="544" font-size="25" fill="#382D68" font-weight="650" text-anchor="middle">综合服务节点</text>
+<text x="1690" y="549" font-size="25" fill="#382D68" font-weight="650" text-anchor="middle">医疗与公共服务</text>
+<text x="1680" y="869" font-size="25" fill="#382D68" font-weight="650" text-anchor="middle">物资保障节点</text>
+<text x="600" y="833" font-size="24" fill="#382D68" font-weight="650" text-anchor="middle">分布式能源</text>
+<text x="1195" y="804" font-size="24" fill="#382D68" font-weight="650" text-anchor="middle">云边端自治</text>
+<g data-number="10"><circle cx="1083" cy="285" r="20" fill="#382D68" /><text x="1083" y="293" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">10</text></g>
+<g data-tech-id="1" data-tech-code="10" data-tech-category="环节技术" data-tech-conditions="物理 信息" data-tech-label="设施网络自感知、自校准" tabindex="0" role="button" aria-label="10 设施网络自感知、自校准；物理、信息"><title>设施网络自感知、自校准</title><desc>设施网络自感知、自校准
+持续修正设施退化认知模型</desc><rect x="1059" y="261" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<g data-number="12"><circle cx="1495" cy="617" r="20" fill="#382D68" /><text x="1495" y="625" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">12</text></g>
+<g data-tech-id="3" data-tech-code="12" data-tech-category="环节技术" data-tech-conditions="信息 组织" data-tech-label="多网失效下系统自主功能重构" tabindex="0" role="button" aria-label="12 多网失效下系统自主功能重构；信息、组织"><title>多网失效下系统自主功能重构</title><desc>多网失效下系统自主功能重构
+局部道路、桥梁、电网、通信设施失效时，需要判断风险是否会跨网络传播，能否通过其他运输方式、替代通道和资源重配置维持关键服务。
+设施全寿命资源自主配置
+网络结构随风险状态主动调整
+多网系统自主防御、维护及恢复
+跨场景、跨域多目标资源动态配置
+在共享资源有限、各场景目标冲突的条件下，如何实现全系统资源的合理配置？
+这里的资源不只是车辆和道路，还包括时间、路权、枢纽、能源、通信和算力。
+关键突破是异构资源统一建模、跨场景多目标联合优化、动态优先级机制与公平性保障。</desc><rect x="1471" y="593" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<text x="1162" y="578" font-size="24" fill="#5B3CAC" font-weight="650" text-anchor="middle">服务节点与保障资源动态重组</text>
+<use href="#ambulance" x="1420" y="389" width="125" height="76" />
+<use href="#bus" x="764" y="718" width="130" height="65" />
+<use href="#truck" x="1371" y="728" width="126" height="72" />
+<path d="M317 278H1780V925H1006M488 890H1010V322" stroke="#7865B8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8" />
+<text x="1430" y="323" font-size="23" fill="#6B647F" font-weight="400" text-anchor="middle">设施状态、需求与风险持续联动</text>
+<rect x="63" y="598" width="394" height="390" fill="#F5F2FA" stroke="none" />
+<text x="83" y="637" font-size="26" fill="#382D68" font-weight="700" text-anchor="start">设施本体的适应与修复</text>
+<path d="M85 806H423M96 823H410" stroke="#7865B8" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="104" y="768" width="90" height="37" fill="#EAE5F3" stroke="#7865B8" />
+<rect x="210" y="768" width="90" height="37" fill="#EAE5F3" stroke="#7865B8" />
+<rect x="316" y="768" width="90" height="37" fill="#EAE5F3" stroke="#7865B8" />
+<use href="#robot" x="210" y="663" width="113" height="113" />
+<g data-number="11"><circle cx="112" cy="685" r="20" fill="#382D68" /><text x="112" y="693" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">11</text></g>
+<g data-tech-id="2" data-tech-code="11" data-tech-category="环节技术" data-tech-conditions="物理 信息 组织" data-tech-label="更广泛环境下的自主维修与自修复" tabindex="0" role="button" aria-label="11 更广泛环境下的自主维修与自修复；物理、信息、组织"><title>更广泛环境下的自主维修与自修复</title><desc>更广泛环境下的自主维修与自修复
+机器人能够识别裂缝，并不意味着它能自主完成维修。还需要解决装备到达、作业空间组织、工具选择、操作精度、质量检验及作业安全问题。</desc><rect x="88" y="661" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<text x="260" y="867" font-size="23" fill="#5B3CAC" font-weight="650" text-anchor="middle">模块化构件自主替换</text>
+<text x="260" y="910" font-size="23" fill="#6B647F" font-weight="400" text-anchor="middle">局部材料自修复</text>
+<text x="260" y="954" font-size="21" fill="#6B647F" font-weight="400" text-anchor="middle">结构、感知与维护协同设计</text>
+</svg>

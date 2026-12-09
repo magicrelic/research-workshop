@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Deploy the published Pages artifact to backend's static mirror."""
+"""Publish a validated local static build, or an explicit Pages artifact, to backend."""
 import argparse
 import gzip
 import hashlib
 import json
 import re
 import shlex
+import shutil
 import subprocess
 import tarfile
 import tempfile
@@ -70,6 +71,11 @@ def artifact(directory, run_id):
     index = (public / "index.html").read_bytes()
     if fetch(PAGES) != index:
         raise ValueError("Pages changed or its edge cache has not updated; retry with the current successful run")
+    return info["headSha"], public, prepare_public(public)
+
+
+def prepare_public(public):
+    index = (public / "index.html").read_bytes()
     manifest = json.loads(re.search(r"window.RESEARCH_DATA=(.*?);\n", index.decode())[1])
     prefix = manifest["dataPath"]
     if not re.fullmatch(r"assets/data/v\d+", prefix):
@@ -108,26 +114,46 @@ def artifact(directory, run_id):
         hashes[relative] = hashlib.sha256(content).hexdigest()
         if len(content) >= 512:
             path.with_name(path.name + ".gz").write_bytes(gzip.compress(content, compresslevel=6, mtime=0))
-    return info["headSha"], public, hashes
+    return hashes
+
+
+def local_artifact(directory, source):
+    source = source.resolve()
+    if not (source / "index.html").is_file():
+        raise ValueError("Build the site before publishing")
+    if any(path.is_symlink() for path in source.rglob("*")):
+        raise ValueError("Static build must not contain symbolic links")
+    public = directory / "public"
+    shutil.copytree(source, public)
+    hashes = prepare_public(public)
+    digest = hashlib.sha256(json.dumps(hashes, sort_keys=True).encode()).hexdigest()
+    return "local-" + digest[:16], public, hashes
 
 
 def deploy(args):
-    if args.run_id is None:
-        runs = json_command(["gh", "run", "list", "--repo", REPOSITORY, "--workflow", "pages.yml",
-                             "--branch", "main", "--status", "success", "--limit", "1", "--json", "databaseId"])
-        if not runs:
-            raise ValueError("No successful Pages publication exists")
-        args.run_id = runs[0]["databaseId"]
     ssh = ["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=10", args.host]
     with tempfile.TemporaryDirectory(prefix="research-workshop-backend-") as temporary:
         directory = Path(temporary)
-        revision, public, hashes = artifact(directory, args.run_id)
+        if args.run_id is None:
+            revision, public, hashes = local_artifact(directory, args.public_dir or ROOT / "public")
+        else:
+            revision, public, hashes = artifact(directory, args.run_id)
+        base_release = run([*ssh, "readlink " + shlex.quote(REMOTE_ROOT + "/current")], capture=True).decode().strip()
+        if args.expected_release and base_release != "releases/" + args.expected_release:
+            raise ValueError("Backend changed after review; refresh the publication base")
+        if args.technology_only:
+            previous = json.loads(run([*ssh, "cat " + shlex.quote(REMOTE_ROOT + "/current/release.json")], capture=True))
+            old_main = {name: value for name, value in previous["files"].items() if not name.startswith("technology/")}
+            new_main = {name: value for name, value in hashes.items() if not name.startswith("technology/")}
+            if old_main != new_main:
+                raise ValueError("Technology-only publication would change the main site")
         release = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-" + revision[:12]
         remote_release = REMOTE_ROOT + "/releases/" + release
         current = run([*ssh, "cat " + shlex.quote(GATEWAY)], capture=True)
         candidate = directory / "gateway-nginx.conf"
         candidate.write_text(gateway_config(current.decode()))
-        record = {"revision": revision, "pages_run": args.run_id, "pages": PAGES, "public": PUBLIC,
+        record = {"revision": revision, "source": "local" if args.run_id is None else "github-pages",
+                  "pages_run": args.run_id, "pages": PAGES, "public": PUBLIC,
                   "release": release, "files": hashes}
         (directory / "release.json").write_text(json.dumps(record, indent=2) + "\n")
         run([*ssh, "mkdir -p " + shlex.quote(remote_release + "/public") + " " + shlex.quote(REMOTE_ROOT + "/deploy") + " " + shlex.quote(remote_release + "/deploy")])
@@ -151,6 +177,7 @@ docker run --rm --network host --read-only --user 101:101 --cap-drop ALL \
     -v "$root:/srv/workshop:ro,z" -v "$release/deploy/nginx.conf:/etc/nginx/nginx.conf:ro,z" \
     --entrypoint nginx transagent-subapp-gateway:1.0.0 -t
 previous=$(readlink "$root/current" || true)
+[ "$previous" = {shlex.quote(base_release)} ] || {{ echo 'Backend changed during publication; rebuild from its current release' >&2; exit 1; }}
 recreate=
 for name in compose.yaml nginx.conf; do
     if ! cmp -s "$root/deploy/$name" "$release/deploy/$name"; then recreate=--force-recreate; fi
@@ -184,14 +211,18 @@ curl --fail --silent --show-error http://10.10.180.26:8013/healthz
 '''
         run([*ssh, "sh -s"], input=activate.encode())
         if fetch(PUBLIC, direct=True) != (public / "index.html").read_bytes():
-            raise ValueError("Public mirror index does not match the Pages artifact")
+            raise ValueError("Public site does not match the published build")
         print(json.dumps({key: record[key] for key in ["public", "revision", "pages_run", "release"]}, ensure_ascii=False))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--host", default="backend", help="SSH host alias")
-    parser.add_argument("--run-id", type=int, help="Successful Pages workflow run; defaults to the latest")
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument("--public-dir", type=Path, help="Local static build; defaults to public/")
+    source.add_argument("--run-id", type=int, help="Explicit successful Pages run to mirror")
+    parser.add_argument("--technology-only", action="store_true", help="Require the main site to remain byte-identical")
+    parser.add_argument("--expected-release", help="Backend release used as the publication base")
     arguments = parser.parse_args()
     if not re.fullmatch(r"[A-Za-z0-9_.@-]+", arguments.host):
         parser.error("Invalid SSH host")

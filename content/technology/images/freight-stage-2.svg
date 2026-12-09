@@ -1,156 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" role="img" aria-labelledby="title desc">
-<title id="title">货物运输·高度自主</title>
-<desc id="desc">同一交付目标驱动拆批、换方式和改路径，运输、换装与补能联合接续。</desc>
-<defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1852" height="738" viewBox="34 298 1852 738" role="img" aria-label="货物运输·高度自主">
+<desc id="desc">围绕交付目标自主组织全链条物流资源，实现低成本、高时效的可靠运输</desc>
+<rect x="34" y="298" width="1852" height="738" fill="#FFFFFF" data-role="scene-background" /><defs>
 <style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif} .halo{paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round}</style>
-<marker id="arrow-blue" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#6F889B"/></marker>
-<marker id="arrow-gray" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#6F889B"/></marker>
-<symbol id="parcel" viewBox="0 0 52 48"><rect x="2" y="2" width="48" height="44" rx="3" fill="#E4EBF0" stroke="#6F889B" stroke-width="2"/><path d="M26 3V17M17 3V12H35V3" fill="none" stroke="#6F889B" stroke-width="2"/><rect x="17" y="24" width="19" height="14" rx="2" fill="#FFFFFF"/><path d="M21 28V34M25 28V34M29 28V34M32 28V34" stroke="#6F889B" stroke-width="1.5"/></symbol>
-<symbol id="pallet" viewBox="0 0 92 65"><path d="M3 57H89M8 61H84M11 56V64M46 56V64M82 56V64" stroke="#6F889B" stroke-width="3"/><use href="#parcel" x="5" y="8" width="42" height="45"/><use href="#parcel" x="46" y="8" width="42" height="45"/></symbol>
-<symbol id="factory" viewBox="0 0 180 126"><path d="M6 118V51L54 28V51L103 28V51H174V118Z" fill="#E4EBF0" stroke="#6F889B" stroke-width="3"/><path d="M137 50V8H156V50" fill="#E4EBF0" stroke="#6F889B" stroke-width="3"/><path d="M136 7H158" stroke="#6F889B" stroke-width="3"/><path d="M24 69H44V86H24ZM68 69H88V86H68ZM112 69H132V86H112Z" fill="white"/><rect x="121" y="92" width="32" height="26" fill="#6F889B"/><path d="M13 118H180" stroke="#6F889B" stroke-width="3"/></symbol>
-<symbol id="warehouse" viewBox="0 0 190 130"><path d="M7 46L95 8L183 46" fill="none" stroke="#6F889B" stroke-width="4"/><path d="M17 44V120H173V44" fill="#E4EBF0" stroke="#6F889B" stroke-width="2.5"/><rect x="33" y="62" width="35" height="52" rx="2" fill="#6F889B"/><path d="M37 73H64M37 81H64M37 89H64" stroke="white" stroke-width="2"/><rect x="83" y="62" width="35" height="52" rx="2" fill="#6F889B"/><rect x="132" y="62" width="23" height="20" fill="white"/><path d="M12 121H181" stroke="#6F889B" stroke-width="3"/></symbol>
-<symbol id="truck-auto" viewBox="0 0 150 85"><rect x="4" y="18" width="91" height="48" rx="4" fill="#E4EBF0" stroke="#24485F" stroke-width="2.5"/><path d="M99 32H121L144 52V67H99Z" fill="#6F889B" stroke="#24485F" stroke-width="2.5"/><path d="M106 38H119L132 49H106Z" fill="white"/><rect x="109" y="24" width="10" height="5" rx="2" fill="#6F889B"/><path d="M108 19Q114 13 120 19M104 13Q114 3 124 13" fill="none" stroke="#6F889B" stroke-width="2.4"/><circle cx="26" cy="69" r="10" fill="#24485F"/><circle cx="78" cy="69" r="10" fill="#24485F"/><circle cx="126" cy="69" r="10" fill="#24485F"/><use href="#parcel" x="35" y="22" width="42" height="39"/></symbol>
-<symbol id="truck-human" viewBox="0 0 150 85"><rect x="4" y="18" width="91" height="48" rx="4" fill="#E4EBF0" stroke="#6F889B" stroke-width="2.5"/><path d="M99 32H121L144 52V67H99Z" fill="#6F889B" stroke="#6F889B" stroke-width="2.5"/><path d="M106 38H119L132 49H106Z" fill="white"/><circle cx="116" cy="42" r="4" fill="#6F889B"/><path d="M113 45L111 50H122" stroke="#6F889B" stroke-width="3"/><circle cx="26" cy="69" r="10" fill="#6F889B"/><circle cx="78" cy="69" r="10" fill="#6F889B"/><circle cx="126" cy="69" r="10" fill="#6F889B"/></symbol>
-<symbol id="robot-arm" viewBox="0 0 90 85"><path d="M9 77H70M25 74V42L48 18L67 32L78 47" fill="none" stroke="#6F889B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26" cy="42" r="8" fill="#E4EBF0" stroke="#24485F" stroke-width="2"/><circle cx="48" cy="18" r="7" fill="#E4EBF0" stroke="#24485F" stroke-width="2"/><path d="M75 45L68 55M78 47L86 52" stroke="#24485F" stroke-width="3"/></symbol>
-<symbol id="van" viewBox="0 0 105 74"><path d="M4 17H65L95 42V59H4Z" fill="#E4EBF0" stroke="#6F889B" stroke-width="2.7"/><path d="M67 24L85 41H67Z" fill="white"/><path d="M16 17V59M60 18V59" stroke="#6F889B" stroke-width="2"/><rect x="23" y="28" width="26" height="19" rx="3" fill="#6F889B"/><circle cx="23" cy="62" r="8" fill="#24485F"/><circle cx="78" cy="62" r="8" fill="#24485F"/><path d="M42 11Q49 5 56 11M38 5Q49 -4 60 5" fill="none" stroke="#6F889B" stroke-width="2"/></symbol>
-<symbol id="robot" viewBox="0 0 68 82"><rect x="10" y="19" width="48" height="49" rx="8" fill="#F2F5F7" stroke="#6F889B" stroke-width="2.7"/><rect x="18" y="27" width="32" height="24" rx="3" fill="#E4EBF0"/><circle cx="34" cy="11" r="5" fill="#6F889B"/><path d="M34 15V20" stroke="#6F889B" stroke-width="2"/><circle cx="21" cy="69" r="7" fill="#24485F"/><circle cx="49" cy="69" r="7" fill="#24485F"/></symbol>
-<symbol id="drone" viewBox="0 0 140 82"><path d="M30 18L70 40L110 18M30 61L70 40L110 61" stroke="#6F889B" stroke-width="5" fill="none"/><ellipse cx="26" cy="17" rx="22" ry="10" fill="white" stroke="#6F889B" stroke-width="2.5"/><ellipse cx="114" cy="17" rx="22" ry="10" fill="white" stroke="#6F889B" stroke-width="2.5"/><ellipse cx="26" cy="64" rx="22" ry="10" fill="white" stroke="#6F889B" stroke-width="2.5"/><ellipse cx="114" cy="64" rx="22" ry="10" fill="white" stroke="#6F889B" stroke-width="2.5"/><rect x="53" y="30" width="34" height="20" rx="5" fill="#6F889B"/><path d="M69 51V63" stroke="#6F889B" stroke-width="2"/></symbol>
-<symbol id="hospital" viewBox="0 0 95 100"><rect x="10" y="25" width="76" height="69" rx="3" fill="#E4EBF0" stroke="#6F889B" stroke-width="2.5"/><path d="M18 25V9H79V25" fill="#E4EBF0" stroke="#6F889B" stroke-width="2.5"/><path d="M42 31H54V43H66V55H54V67H42V55H30V43H42Z" fill="#6F889B"/><rect x="39" y="76" width="20" height="18" fill="#6F889B"/></symbol>
-<symbol id="shop" viewBox="0 0 110 100"><rect x="12" y="35" width="88" height="59" fill="#E4EBF0" stroke="#6F889B" stroke-width="2.5"/><path d="M7 35L18 14H93L105 35Z" fill="#E4EBF0" stroke="#6F889B" stroke-width="2.5"/><path d="M27 15L23 34M46 15L44 34M65 15L66 34M83 15L88 34" stroke="white" stroke-width="9"/><rect x="23" y="52" width="34" height="23" fill="white"/><rect x="70" y="52" width="20" height="42" fill="#6F889B"/></symbol>
-<symbol id="charge" viewBox="0 0 125 110"><rect x="8" y="13" width="44" height="86" rx="7" fill="white" stroke="#6F889B" stroke-width="3"/><rect x="17" y="23" width="26" height="18" rx="3" fill="#E4EBF0" stroke="#6F889B" stroke-width="2"/><path d="M32 48L20 70H29L25 86L40 62H31Z" fill="#6F889B"/><path d="M52 30H66Q77 30 77 43V77Q77 88 87 88H96V50" fill="none" stroke="#6F889B" stroke-width="3"/><rect x="88" y="38" width="16" height="21" rx="3" fill="#E4EBF0" stroke="#6F889B" stroke-width="2"/><path d="M94 34V39M100 34V39" stroke="#6F889B" stroke-width="2"/><path d="M4 101H120" stroke="#6F889B" stroke-width="3"/></symbol>
-<symbol id="solar" viewBox="0 0 100 77"><path d="M17 9H87L76 52H6Z" fill="#E4EBF0" stroke="#6F889B" stroke-width="2"/><path d="M40 10L29 51M62 10L51 51M12 30H81M43 53V69M30 70H61" stroke="#6F889B" stroke-width="2"/></symbol>
-<symbol id="train" viewBox="0 0 190 65"><path d="M3 52H186M3 60H186" stroke="#6F889B" stroke-width="2"/><path d="M12 51V61M38 51V61M64 51V61M90 51V61M116 51V61M142 51V61M168 51V61" stroke="#6F889B" stroke-width="2"/><path d="M8 40H183V48H8Z" fill="#6F889B"/><rect x="16" y="9" width="69" height="31" rx="3" fill="#E4EBF0" stroke="#6F889B" stroke-width="2"/><rect x="94" y="9" width="69" height="31" rx="3" fill="#E4EBF0" stroke="#6F889B" stroke-width="2"/><path d="M29 13V35M44 13V35M59 13V35M73 13V35M107 13V35M122 13V35M137 13V35M151 13V35" stroke="#6F889B" stroke-width="1.5"/><circle cx="27" cy="48" r="5" fill="#24485F"/><circle cx="77" cy="48" r="5" fill="#24485F"/><circle cx="109" cy="48" r="5" fill="#24485F"/><circle cx="157" cy="48" r="5" fill="#24485F"/></symbol>
-<symbol id="check" viewBox="0 0 28 28"><circle cx="14" cy="14" r="12" fill="#F2F5F7" stroke="#6F889B" stroke-width="2"/><path d="M7 14L12 19L21 9" fill="none" stroke="#6F889B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<marker id="arrow-blue" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#21878A" /></marker>
+<marker id="arrow-gray" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#21878A" /></marker>
+<symbol id="parcel" viewBox="0 0 52 48"><rect x="2" y="2" width="48" height="44" rx="3" fill="#DDEEEE" stroke="#21878A" stroke-width="2" /><path d="M26 3V17M17 3V12H35V3" fill="none" stroke="#21878A" stroke-width="2" /><rect x="17" y="24" width="19" height="14" rx="2" fill="#FFFFFF" /><path d="M21 28V34M25 28V34M29 28V34M32 28V34" stroke="#21878A" stroke-width="1.5" /></symbol>
+<symbol id="pallet" viewBox="0 0 92 65"><path d="M3 57H89M8 61H84M11 56V64M46 56V64M82 56V64" stroke="#21878A" stroke-width="3" /><use href="#parcel" x="5" y="8" width="42" height="45" /><use href="#parcel" x="46" y="8" width="42" height="45" /></symbol>
+<symbol id="factory" viewBox="0 0 180 126"><path d="M6 118V51L54 28V51L103 28V51H174V118Z" fill="#DDEEEE" stroke="#21878A" stroke-width="3" /><path d="M137 50V8H156V50" fill="#DDEEEE" stroke="#21878A" stroke-width="3" /><path d="M136 7H158" stroke="#21878A" stroke-width="3" /><path d="M24 69H44V86H24ZM68 69H88V86H68ZM112 69H132V86H112Z" fill="white" /><rect x="121" y="92" width="32" height="26" fill="#21878A" /><path d="M13 118H180" stroke="#21878A" stroke-width="3" /></symbol>
+<symbol id="warehouse" viewBox="0 0 190 130"><path d="M7 46L95 8L183 46" fill="none" stroke="#21878A" stroke-width="4" /><path d="M17 44V120H173V44" fill="#DDEEEE" stroke="#21878A" stroke-width="2.5" /><rect x="33" y="62" width="35" height="52" rx="2" fill="#21878A" /><path d="M37 73H64M37 81H64M37 89H64" stroke="white" stroke-width="2" /><rect x="83" y="62" width="35" height="52" rx="2" fill="#21878A" /><rect x="132" y="62" width="23" height="20" fill="white" /><path d="M12 121H181" stroke="#21878A" stroke-width="3" /></symbol>
+<symbol id="truck-auto" viewBox="0 0 150 85"><rect x="4" y="18" width="91" height="48" rx="4" fill="#DDEEEE" stroke="#124C55" stroke-width="2.5" /><path d="M99 32H121L144 52V67H99Z" fill="#21878A" stroke="#124C55" stroke-width="2.5" /><path d="M106 38H119L132 49H106Z" fill="white" /><rect x="109" y="24" width="10" height="5" rx="2" fill="#21878A" /><path d="M108 19Q114 13 120 19M104 13Q114 3 124 13" fill="none" stroke="#21878A" stroke-width="2.4" /><circle cx="26" cy="69" r="10" fill="#124C55" /><circle cx="78" cy="69" r="10" fill="#124C55" /><circle cx="126" cy="69" r="10" fill="#124C55" /><use href="#parcel" x="35" y="22" width="42" height="39" /></symbol>
+<symbol id="truck-human" viewBox="0 0 150 85"><rect x="4" y="18" width="91" height="48" rx="4" fill="#DDEEEE" stroke="#21878A" stroke-width="2.5" /><path d="M99 32H121L144 52V67H99Z" fill="#21878A" stroke="#21878A" stroke-width="2.5" /><path d="M106 38H119L132 49H106Z" fill="white" /><circle cx="116" cy="42" r="4" fill="#21878A" /><path d="M113 45L111 50H122" stroke="#21878A" stroke-width="3" /><circle cx="26" cy="69" r="10" fill="#21878A" /><circle cx="78" cy="69" r="10" fill="#21878A" /><circle cx="126" cy="69" r="10" fill="#21878A" /></symbol>
+<symbol id="robot-arm" viewBox="0 0 90 85"><path d="M9 77H70M25 74V42L48 18L67 32L78 47" fill="none" stroke="#21878A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><circle cx="26" cy="42" r="8" fill="#DDEEEE" stroke="#124C55" stroke-width="2" /><circle cx="48" cy="18" r="7" fill="#DDEEEE" stroke="#124C55" stroke-width="2" /><path d="M75 45L68 55M78 47L86 52" stroke="#124C55" stroke-width="3" /></symbol>
+<symbol id="van" viewBox="0 0 105 74"><path d="M4 17H65L95 42V59H4Z" fill="#DDEEEE" stroke="#21878A" stroke-width="2.7" /><path d="M67 24L85 41H67Z" fill="white" /><path d="M16 17V59M60 18V59" stroke="#21878A" stroke-width="2" /><rect x="23" y="28" width="26" height="19" rx="3" fill="#21878A" /><circle cx="23" cy="62" r="8" fill="#124C55" /><circle cx="78" cy="62" r="8" fill="#124C55" /><path d="M42 11Q49 5 56 11M38 5Q49 -4 60 5" fill="none" stroke="#21878A" stroke-width="2" /></symbol>
+<symbol id="robot" viewBox="0 0 68 82"><rect x="10" y="19" width="48" height="49" rx="8" fill="#F0F7F7" stroke="#21878A" stroke-width="2.7" /><rect x="18" y="27" width="32" height="24" rx="3" fill="#DDEEEE" /><circle cx="34" cy="11" r="5" fill="#21878A" /><path d="M34 15V20" stroke="#21878A" stroke-width="2" /><circle cx="21" cy="69" r="7" fill="#124C55" /><circle cx="49" cy="69" r="7" fill="#124C55" /></symbol>
+<symbol id="drone" viewBox="0 0 140 82"><path d="M30 18L70 40L110 18M30 61L70 40L110 61" stroke="#21878A" stroke-width="5" fill="none" /><ellipse cx="26" cy="17" rx="22" ry="10" fill="white" stroke="#21878A" stroke-width="2.5" /><ellipse cx="114" cy="17" rx="22" ry="10" fill="white" stroke="#21878A" stroke-width="2.5" /><ellipse cx="26" cy="64" rx="22" ry="10" fill="white" stroke="#21878A" stroke-width="2.5" /><ellipse cx="114" cy="64" rx="22" ry="10" fill="white" stroke="#21878A" stroke-width="2.5" /><rect x="53" y="30" width="34" height="20" rx="5" fill="#21878A" /><path d="M69 51V63" stroke="#21878A" stroke-width="2" /></symbol>
+<symbol id="hospital" viewBox="0 0 95 100"><rect x="10" y="25" width="76" height="69" rx="3" fill="#DDEEEE" stroke="#21878A" stroke-width="2.5" /><path d="M18 25V9H79V25" fill="#DDEEEE" stroke="#21878A" stroke-width="2.5" /><path d="M42 31H54V43H66V55H54V67H42V55H30V43H42Z" fill="#21878A" /><rect x="39" y="76" width="20" height="18" fill="#21878A" /></symbol>
+<symbol id="shop" viewBox="0 0 110 100"><rect x="12" y="35" width="88" height="59" fill="#DDEEEE" stroke="#21878A" stroke-width="2.5" /><path d="M7 35L18 14H93L105 35Z" fill="#DDEEEE" stroke="#21878A" stroke-width="2.5" /><path d="M27 15L23 34M46 15L44 34M65 15L66 34M83 15L88 34" stroke="white" stroke-width="9" /><rect x="23" y="52" width="34" height="23" fill="white" /><rect x="70" y="52" width="20" height="42" fill="#21878A" /></symbol>
+<symbol id="charge" viewBox="0 0 125 110"><rect x="8" y="13" width="44" height="86" rx="7" fill="white" stroke="#21878A" stroke-width="3" /><rect x="17" y="23" width="26" height="18" rx="3" fill="#DDEEEE" stroke="#21878A" stroke-width="2" /><path d="M32 48L20 70H29L25 86L40 62H31Z" fill="#21878A" /><path d="M52 30H66Q77 30 77 43V77Q77 88 87 88H96V50" fill="none" stroke="#21878A" stroke-width="3" /><rect x="88" y="38" width="16" height="21" rx="3" fill="#DDEEEE" stroke="#21878A" stroke-width="2" /><path d="M94 34V39M100 34V39" stroke="#21878A" stroke-width="2" /><path d="M4 101H120" stroke="#21878A" stroke-width="3" /></symbol>
+<symbol id="solar" viewBox="0 0 100 77"><path d="M17 9H87L76 52H6Z" fill="#DDEEEE" stroke="#21878A" stroke-width="2" /><path d="M40 10L29 51M62 10L51 51M12 30H81M43 53V69M30 70H61" stroke="#21878A" stroke-width="2" /></symbol>
+<symbol id="train" viewBox="0 0 190 65"><path d="M3 52H186M3 60H186" stroke="#21878A" stroke-width="2" /><path d="M12 51V61M38 51V61M64 51V61M90 51V61M116 51V61M142 51V61M168 51V61" stroke="#21878A" stroke-width="2" /><path d="M8 40H183V48H8Z" fill="#21878A" /><rect x="16" y="9" width="69" height="31" rx="3" fill="#DDEEEE" stroke="#21878A" stroke-width="2" /><rect x="94" y="9" width="69" height="31" rx="3" fill="#DDEEEE" stroke="#21878A" stroke-width="2" /><path d="M29 13V35M44 13V35M59 13V35M73 13V35M107 13V35M122 13V35M137 13V35M151 13V35" stroke="#21878A" stroke-width="1.5" /><circle cx="27" cy="48" r="5" fill="#124C55" /><circle cx="77" cy="48" r="5" fill="#124C55" /><circle cx="109" cy="48" r="5" fill="#124C55" /><circle cx="157" cy="48" r="5" fill="#124C55" /></symbol>
+<symbol id="check" viewBox="0 0 28 28"><circle cx="14" cy="14" r="12" fill="#F0F7F7" stroke="#21878A" stroke-width="2" /><path d="M7 14L12 19L21 9" fill="none" stroke="#21878A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></symbol>
 
-<symbol id="person" viewBox="0 0 50 80"><circle cx="25" cy="12" r="9" fill="#6F889B"/><path d="M24 27V52M10 41L24 27L39 41M24 52L12 75M24 52L37 75" stroke="#6F889B" stroke-width="7" fill="none" stroke-linecap="round"/></symbol>
-<symbol id="module" viewBox="0 0 66 58"><rect x="3" y="5" width="60" height="48" rx="5" fill="#E4EBF0" stroke="#24485F" stroke-width="2.5"/><path d="M33 6V22M24 6V16H42V6" stroke="#6F889B" stroke-width="2" fill="none"/><rect x="21" y="30" width="25" height="15" rx="2" fill="white"/><path d="M27 34V41M32 34V41M37 34V41M41 34V41" stroke="#6F889B" stroke-width="2"/></symbol>
-<symbol id="carrier" viewBox="0 0 154 90"><path d="M5 66H148L140 78H12Z" fill="#6F889B" stroke="#24485F" stroke-width="2"/><use href="#module" x="11" y="14" width="65" height="57"/><use href="#module" x="76" y="14" width="65" height="57"/><circle cx="26" cy="79" r="8" fill="#24485F"/><circle cx="124" cy="79" r="8" fill="#24485F"/><path d="M68 9Q77 0 86 9" fill="none" stroke="#6F889B" stroke-width="2"/></symbol>
-<symbol id="microhub" viewBox="0 0 190 130"><path d="M8 118V45L95 9L182 45V118" fill="#F2F5F7" stroke="#6F889B" stroke-width="3"/><path d="M8 47H181" stroke="#6F889B" stroke-width="3"/><use href="#module" x="35" y="64" width="61" height="53"/><use href="#module" x="100" y="64" width="61" height="53"/><path d="M0 121H190" stroke="#6F889B" stroke-width="4"/></symbol>
-<symbol id="module-train" viewBox="0 0 190 65"><path d="M3 52H186M3 60H186" stroke="#6F889B" stroke-width="2"/><path d="M12 51V61M38 51V61M64 51V61M90 51V61M116 51V61M142 51V61M168 51V61" stroke="#6F889B" stroke-width="2"/><path d="M8 42H183V49H8Z" fill="#6F889B"/><use href="#module" x="21" y="0" width="57" height="50"/><use href="#module" x="101" y="0" width="57" height="50"/><circle cx="27" cy="49" r="5" fill="#24485F"/><circle cx="77" cy="49" r="5" fill="#24485F"/><circle cx="109" cy="49" r="5" fill="#24485F"/><circle cx="157" cy="49" r="5" fill="#24485F"/></symbol>
-<marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#6F889B"/></marker>
+<symbol id="person" viewBox="0 0 50 80"><circle cx="25" cy="12" r="9" fill="#21878A" /><path d="M24 27V52M10 41L24 27L39 41M24 52L12 75M24 52L37 75" stroke="#21878A" stroke-width="7" fill="none" stroke-linecap="round" /></symbol>
+<symbol id="module" viewBox="0 0 66 58"><rect x="3" y="5" width="60" height="48" rx="5" fill="#DDEEEE" stroke="#124C55" stroke-width="2.5" /><path d="M33 6V22M24 6V16H42V6" stroke="#21878A" stroke-width="2" fill="none" /><rect x="21" y="30" width="25" height="15" rx="2" fill="white" /><path d="M27 34V41M32 34V41M37 34V41M41 34V41" stroke="#21878A" stroke-width="2" /></symbol>
+<symbol id="carrier" viewBox="0 0 154 90"><path d="M5 66H148L140 78H12Z" fill="#21878A" stroke="#124C55" stroke-width="2" /><use href="#module" x="11" y="14" width="65" height="57" /><use href="#module" x="76" y="14" width="65" height="57" /><circle cx="26" cy="79" r="8" fill="#124C55" /><circle cx="124" cy="79" r="8" fill="#124C55" /><path d="M68 9Q77 0 86 9" fill="none" stroke="#21878A" stroke-width="2" /></symbol>
+<symbol id="microhub" viewBox="0 0 190 130"><path d="M8 118V45L95 9L182 45V118" fill="#F0F7F7" stroke="#21878A" stroke-width="3" /><path d="M8 47H181" stroke="#21878A" stroke-width="3" /><use href="#module" x="35" y="64" width="61" height="53" /><use href="#module" x="100" y="64" width="61" height="53" /><path d="M0 121H190" stroke="#21878A" stroke-width="4" /></symbol>
+<symbol id="module-train" viewBox="0 0 190 65"><path d="M3 52H186M3 60H186" stroke="#21878A" stroke-width="2" /><path d="M12 51V61M38 51V61M64 51V61M90 51V61M116 51V61M142 51V61M168 51V61" stroke="#21878A" stroke-width="2" /><path d="M8 42H183V49H8Z" fill="#21878A" /><use href="#module" x="21" y="0" width="57" height="50" /><use href="#module" x="101" y="0" width="57" height="50" /><circle cx="27" cy="49" r="5" fill="#124C55" /><circle cx="77" cy="49" r="5" fill="#124C55" /><circle cx="109" cy="49" r="5" fill="#124C55" /><circle cx="157" cy="49" r="5" fill="#124C55" /></symbol>
+<marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#21878A" /></marker>
 </defs>
-<rect x="0" y="0" width="1920" height="1200" fill="#FFFFFF" stroke="none" rx="0" stroke-width="1.5" />
-<text x="52" y="67" font-size="39" fill="#24485F" font-weight="750" text-anchor="start" >货物运输  /  高度自主</text>
-<text x="52" y="114" font-size="25" fill="#637887" font-weight="400" text-anchor="start" >同一交付目标驱动拆批、换方式和改路径，运输、换装与补能联合接续</text>
-<path d="M52 139H1868" stroke="#D3DEE6" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="58" y="168" width="470" height="133" fill="#F2F5F7" stroke="none" rx="8" stroke-width="1.5" />
-<text x="82" y="205" font-size="28" fill="#24485F" font-weight="750" text-anchor="start" >货主委托：零部件补给</text>
-<text x="82" y="246" font-size="25" fill="#087F82" font-weight="700" text-anchor="start" >急件先达，余货按到货窗口交付</text>
-<rect x="82" y="260" width="52" height="29" fill="#F2F5F7" stroke="none" rx="4" stroke-width="1.5" />
-<text x="108" y="282" font-size="19" fill="#637887" font-weight="600" text-anchor="middle" >信息</text>
-<rect x="143" y="260" width="52" height="29" fill="#F2F5F7" stroke="none" rx="4" stroke-width="1.5" />
-<text x="169" y="282" font-size="19" fill="#637887" font-weight="600" text-anchor="middle" >组织</text>
-<g data-role="change" data-factors="组织 规则">
-<text x="665" y="198" font-size="28" fill="#087F82" font-weight="750" text-anchor="start" >全链联合承诺资源</text>
-<text x="665" y="235" font-size="23" fill="#637887" font-weight="400" text-anchor="start" >按交付目标组合运力、月台与补能</text>
-<rect x="665" y="250" width="52" height="29" fill="#F2F5F7" stroke="none" rx="4" stroke-width="1.5" />
-<text x="691" y="272" font-size="19" fill="#637887" font-weight="600" text-anchor="middle" >组织</text>
-<rect x="726" y="250" width="52" height="29" fill="#F2F5F7" stroke="none" rx="4" stroke-width="1.5" />
-<text x="752" y="272" font-size="19" fill="#637887" font-weight="600" text-anchor="middle" >规则</text>
-</g>
-<g data-role="change" data-factors="信息 组织">
-<text x="1295" y="198" font-size="28" fill="#087F82" font-weight="750" text-anchor="start" >需求变化或受阻，全程重排</text>
-<text x="1295" y="235" font-size="23" fill="#637887" font-weight="400" text-anchor="start" >任务连续，方式与接续点可以改变</text>
-<rect x="1295" y="250" width="52" height="29" fill="#F2F5F7" stroke="none" rx="4" stroke-width="1.5" />
-<text x="1321" y="272" font-size="19" fill="#637887" font-weight="600" text-anchor="middle" >信息</text>
-<rect x="1356" y="250" width="52" height="29" fill="#F2F5F7" stroke="none" rx="4" stroke-width="1.5" />
-<text x="1382" y="272" font-size="19" fill="#637887" font-weight="600" text-anchor="middle" >组织</text>
-</g>
-<path d="M64 477H340L420 555V821H64Z" stroke="none" stroke-width="2" fill="#F2F5F7" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="1531" y="370" width="337" height="648" fill="#F2F5F7" stroke="none" rx="12" stroke-width="1.5" />
-<path d="M331 716H437L593 502H1103" stroke="#D3DEE6" stroke-width="38" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M331 716H437L593 502H1103" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M331 716H437L593 502H821" stroke="#6F889B" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M437 716L586 875H633" stroke="#D3DEE6" stroke-width="32" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M437 716L586 875H633" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M437 716L586 875H633" stroke="#6F889B" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M633 875H1169" stroke="#D3DEE6" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M633 875H1169" stroke="#6F889B" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 15"/>
+<path d="M64 477H340L420 555V821H64Z" stroke="none" stroke-width="2" fill="#F0F7F7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1531 370H1868V1018H1576L1531 858Z" stroke="none" stroke-width="2" fill="#F0F7F7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M331 716H437L593 502H1103" stroke="#CBDFE0" stroke-width="38" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M331 716H437L593 502H1103" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12" />
+<path d="M331 716H437L593 502H821" stroke="#21878A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M437 716L586 875H633" stroke="#CBDFE0" stroke-width="32" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M437 716L586 875H633" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12" />
+<path d="M437 716L586 875H633" stroke="#21878A" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M633 875H1169" stroke="#CBDFE0" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M633 875H1169" stroke="#21878A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 15" />
 <path d="M633 875H1169" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M1264 505H1446L1648 716" stroke="#D3DEE6" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M1264 505H1446L1648 716" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M1264 505H1446L1648 716" stroke="#6F889B" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1257 867H1434L1648 716" stroke="#D3DEE6" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M1257 867H1434L1648 716" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M1257 867H1434L1648 716" stroke="#6F889B" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M821 502L997 718H1142" stroke="#D3DEE6" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M821 502L997 718H1142" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M821 502L997 718H1142" stroke="#6F889B" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1193 719V550" stroke="#D3DEE6" stroke-width="25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M1193 719V550" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M1193 719V550" stroke="#6F889B" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1264 505H1446L1648 716" stroke="#CBDFE0" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1264 505H1446L1648 716" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12" />
+<path d="M1264 505H1446L1648 716" stroke="#21878A" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M1257 867H1434L1648 716" stroke="#CBDFE0" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1257 867H1434L1648 716" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12" />
+<path d="M1257 867H1434L1648 716" stroke="#21878A" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M821 502L997 718H1047L1114 796" stroke="#CBDFE0" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M821 502L997 718H1047L1114 796" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12" />
+<path d="M821 502L997 718H1047L1114 796" stroke="#21878A" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
 <g data-role="place" data-place="出发地">
-<rect x="74" y="417" width="113" height="44" fill="#E4EBF0" stroke="none" rx="5" stroke-width="1.5" />
-<text x="87" y="448" font-size="29" fill="#24485F" font-weight="750" text-anchor="start" >出发地</text>
+<rect x="74" y="417" width="113" height="44" fill="#DDEEEE" stroke="none" rx="5" stroke-width="1.5" />
+<text x="87" y="448" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">出发地</text>
 </g>
 <g data-role="place" data-place="干线">
-<rect x="565" y="372" width="84" height="44" fill="#E4EBF0" stroke="none" rx="5" stroke-width="1.5" />
-<text x="578" y="403" font-size="29" fill="#24485F" font-weight="750" text-anchor="start" >干线</text>
+<rect x="565" y="372" width="84" height="44" fill="#DDEEEE" stroke="none" rx="5" stroke-width="1.5" />
+<text x="578" y="403" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">干线</text>
 </g>
 <g data-role="place" data-place="枢纽">
-<rect x="1084" y="319" width="84" height="44" fill="#E4EBF0" stroke="none" rx="5" stroke-width="1.5" />
-<text x="1097" y="350" font-size="29" fill="#24485F" font-weight="750" text-anchor="start" >枢纽</text>
+<rect x="1084" y="319" width="84" height="44" fill="#DDEEEE" stroke="none" rx="5" stroke-width="1.5" />
+<text x="1097" y="350" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">枢纽</text>
 </g>
 <g data-role="place" data-place="目的地">
-<rect x="1648" y="320" width="113" height="44" fill="#E4EBF0" stroke="none" rx="5" stroke-width="1.5" />
-<text x="1661" y="351" font-size="29" fill="#24485F" font-weight="750" text-anchor="start" >目的地</text>
+<rect x="1648" y="320" width="113" height="44" fill="#DDEEEE" stroke="none" rx="5" stroke-width="1.5" />
+<text x="1661" y="351" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">目的地</text>
 </g>
-<use href="#factory" x="91" y="532" width="244" height="171"/>
-<use href="#pallet" x="345" y="659" width="78" height="58"/>
-<text x="209" y="771" font-size="26" fill="#24485F" font-weight="650" text-anchor="middle" >零部件产地</text>
-<text x="454" y="782" font-size="22" fill="#637887" font-weight="400" text-anchor="middle" >同批货物按时效分流</text>
-<use href="#truck-auto" x="645" y="419" width="150" height="86"/>
-<text x="736" y="557" font-size="24" fill="#24485F" font-weight="750" text-anchor="middle" >A 急件</text>
-<circle cx="946" cy="503" r="25" fill="#FFFFFF" stroke="#6F889B" stroke-width="2"/>
-<path d="M935 492L957 514M957 492L935 514" stroke="#6F889B" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<text x="947" y="568" font-size="22" fill="#637887" font-weight="400" text-anchor="middle" >原通道受阻</text>
-<use href="#warehouse" x="1088" y="355" width="232" height="159"/>
-<use href="#robot-arm" x="1101" y="453" width="65" height="62"/>
-<text x="1200" y="564" font-size="24" fill="#24485F" font-weight="650" text-anchor="middle" >上枢纽</text>
-<use href="#warehouse" x="1088" y="710" width="232" height="159"/>
-<use href="#robot-arm" x="1098" y="805" width="65" height="62"/>
-<use href="#pallet" x="1198" y="811" width="79" height="59"/>
-<use href="#train" x="727" y="821" width="197" height="67"/>
-<use href="#truck-auto" x="980" y="638" width="123" height="70"/>
-<text x="875" y="926" font-size="24" fill="#24485F" font-weight="650" text-anchor="middle" >B 普货公铁集运</text>
-<text x="1214" y="921" font-size="24" fill="#24485F" font-weight="650" text-anchor="middle" >改由下枢纽接续</text>
-<use href="#charge" x="728" y="648" width="111" height="98"/>
-<text x="780" y="785" font-size="22" fill="#637887" font-weight="400" text-anchor="middle" >联合预留补能</text>
-<use href="#van" x="1331" y="786" width="114" height="81"/>
-<path d="M1307 441H1428V391H1707V525" stroke="#6F889B" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="10 8"/>
-<use href="#drone" x="1460" y="354" width="131" height="77"/>
-<use href="#parcel" x="1511" y="429" width="28" height="27"/>
-<text x="1451" y="483" font-size="22" fill="#637887" font-weight="400" text-anchor="middle" >A 可选急件直送</text>
-<use href="#factory" x="1635" y="544" width="223" height="156"/>
-<use href="#robot" x="1666" y="697" width="56" height="68"/>
-<use href="#check" x="1737" y="709" width="32" height="32"/>
-<text x="1748" y="819" font-size="26" fill="#24485F" font-weight="650" text-anchor="middle" >同一工厂收货</text>
-<text x="1748" y="859" font-size="22" fill="#637887" font-weight="400" text-anchor="middle" >急件先交 · 余货接续</text>
-<path d="M410 405H999V597H780V630M999 597H1485V958H1648V900" stroke="#6F889B" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 9"/>
-<circle cx="410" cy="405" r="10" fill="#FFFFFF" stroke="#6F889B" stroke-width="2"/>
-<circle cx="410" cy="405" r="3" fill="#6F889B" stroke="#6F889B" stroke-width="2"/>
-<circle cx="999" cy="597" r="10" fill="#FFFFFF" stroke="#6F889B" stroke-width="2"/>
-<circle cx="999" cy="597" r="3" fill="#6F889B" stroke="#6F889B" stroke-width="2"/>
-<circle cx="780" cy="630" r="10" fill="#FFFFFF" stroke="#6F889B" stroke-width="2"/>
-<circle cx="780" cy="630" r="3" fill="#6F889B" stroke="#6F889B" stroke-width="2"/>
-<circle cx="1485" cy="958" r="10" fill="#FFFFFF" stroke="#6F889B" stroke-width="2"/>
-<circle cx="1485" cy="958" r="3" fill="#6F889B" stroke="#6F889B" stroke-width="2"/>
-<circle cx="1648" cy="900" r="10" fill="#FFFFFF" stroke="#6F889B" stroke-width="2"/>
-<circle cx="1648" cy="900" r="3" fill="#6F889B" stroke="#6F889B" stroke-width="2"/>
-<text x="720" y="982" font-size="24" fill="#087F82" font-weight="700" text-anchor="middle" >兼容载运单元跨装备交接</text>
-<rect x="966" y="961" width="52" height="29" fill="#F2F5F7" stroke="none" rx="4" stroke-width="1.5" />
-<text x="992" y="983" font-size="19" fill="#637887" font-weight="600" text-anchor="middle" >物理</text>
-<rect x="1027" y="961" width="52" height="29" fill="#F2F5F7" stroke="none" rx="4" stroke-width="1.5" />
-<text x="1053" y="983" font-size="19" fill="#637887" font-weight="600" text-anchor="middle" >规则</text>
-<text x="1586" y="1001" font-size="20" fill="#637887" font-weight="400" text-anchor="middle" >点线：任务与资源协商</text>
-<g id="transport-service" data-role="service" data-factors="组织 规则">
-<rect x="52" y="1040" width="1816" height="132" fill="#F2F5F7" stroke="none" rx="8" stroke-width="1.5" />
-<text x="77" y="1080" font-size="30" fill="#24485F" font-weight="750" text-anchor="start" >运输服务：按交付目标生成全程服务</text>
-<rect x="580" y="1055" width="52" height="29" fill="#F2F5F7" stroke="none" rx="4" stroke-width="1.5" />
-<text x="606" y="1077" font-size="19" fill="#637887" font-weight="600" text-anchor="middle" >组织</text>
-<rect x="641" y="1055" width="52" height="29" fill="#F2F5F7" stroke="none" rx="4" stroke-width="1.5" />
-<text x="667" y="1077" font-size="19" fill="#637887" font-weight="600" text-anchor="middle" >规则</text>
-<text x="77" y="1118" font-size="24" fill="#637887" font-weight="400" text-anchor="start" >从选择固定产品，转向按时效、货物状态与成本组合服务。</text>
-<text x="77" y="1156" font-size="26" fill="#087F82" font-weight="700" text-anchor="start" >交付目标保持连续；拆批、换方式、改路径与资源接续共同调整。</text>
-</g>
+<use href="#factory" x="91" y="532" width="244" height="171" />
+<use href="#pallet" x="345" y="659" width="78" height="58" />
+<text x="209" y="771" font-size="26" fill="#124C55" font-weight="650" text-anchor="middle">零部件产地</text>
+<use href="#truck-auto" x="645" y="419" width="150" height="86" />
+<text x="736" y="557" font-size="24" fill="#124C55" font-weight="750" text-anchor="middle">急件</text>
+<circle cx="946" cy="503" r="25" fill="#FFFFFF" stroke="#21878A" stroke-width="2" />
+<path d="M935 492L957 514M957 492L935 514" stroke="#21878A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="947" y="568" font-size="22" fill="#526F73" font-weight="400" text-anchor="middle">原通道受阻</text>
+<use href="#warehouse" x="1088" y="355" width="232" height="159" />
+<use href="#robot-arm" x="1101" y="453" width="65" height="62" />
+<text x="1200" y="564" font-size="24" fill="#124C55" font-weight="650" text-anchor="middle">原定换装站</text>
+<use href="#warehouse" x="1088" y="710" width="232" height="159" />
+<use href="#robot-arm" x="1098" y="805" width="65" height="62" />
+<use href="#pallet" x="1198" y="811" width="79" height="59" />
+<use href="#train" x="727" y="821" width="197" height="67" />
+<use href="#truck-auto" x="980" y="638" width="123" height="70" />
+<text x="875" y="926" font-size="24" fill="#124C55" font-weight="650" text-anchor="middle">普货公铁集运</text>
+<text x="1214" y="921" font-size="24" fill="#124C55" font-weight="650" text-anchor="middle">下枢纽换装</text>
+<use href="#charge" x="728" y="648" width="111" height="98" />
+<use href="#van" x="1331" y="786" width="114" height="81" />
+<path d="M1307 441H1428V391H1707V525" stroke="#21878A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="10 8" />
+<use href="#drone" x="1460" y="354" width="131" height="77" />
+<use href="#parcel" x="1511" y="429" width="28" height="27" />
+<text x="1451" y="483" font-size="22" fill="#526F73" font-weight="400" text-anchor="middle">急件可选直送</text>
+<use href="#factory" x="1635" y="544" width="223" height="156" />
+<use href="#robot" x="1666" y="697" width="56" height="68" />
+<use href="#check" x="1737" y="709" width="32" height="32" />
+<text x="1748" y="819" font-size="26" fill="#124C55" font-weight="650" text-anchor="middle">同一工厂收货</text>
+<text x="1748" y="859" font-size="22" fill="#526F73" font-weight="400" text-anchor="middle">急件先交 · 余货接续</text>
+<path d="M410 405H999V597H780V630M999 597H1485V958H1648V900" stroke="#21878A" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 9" />
+<circle cx="410" cy="405" r="10" fill="#FFFFFF" stroke="#21878A" stroke-width="2" />
+<circle cx="410" cy="405" r="3" fill="#21878A" stroke="#21878A" stroke-width="2" />
+<circle cx="999" cy="597" r="10" fill="#FFFFFF" stroke="#21878A" stroke-width="2" />
+<circle cx="999" cy="597" r="3" fill="#21878A" stroke="#21878A" stroke-width="2" />
+<circle cx="780" cy="630" r="10" fill="#FFFFFF" stroke="#21878A" stroke-width="2" />
+<circle cx="780" cy="630" r="3" fill="#21878A" stroke="#21878A" stroke-width="2" />
+<circle cx="1485" cy="958" r="10" fill="#FFFFFF" stroke="#21878A" stroke-width="2" />
+<circle cx="1485" cy="958" r="3" fill="#21878A" stroke="#21878A" stroke-width="2" />
+<circle cx="1648" cy="900" r="10" fill="#FFFFFF" stroke="#21878A" stroke-width="2" />
+<circle cx="1648" cy="900" r="3" fill="#21878A" stroke="#21878A" stroke-width="2" />
+<g data-number="4"><circle cx="378" cy="625" r="20" fill="#124C55" /><text x="378" y="633" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">4</text></g>
+<g data-tech-id="1" data-tech-code="4" data-tech-category="环节技术" data-tech-conditions="信息 组织" data-tech-label="多尺度货流聚合与动态集拼优化" tabindex="0" role="button" aria-label="4 多尺度货流聚合与动态集拼优化；信息、组织"><title>多尺度货流聚合与动态集拼优化</title><desc>海量货物具有不同的交付时间、重量、体积、温控、安全要求。如何将个体货物任务动态聚合成干线运输需求，再分解到支线和末端，是全链条无人货运的基础。
+底层突破：货物任务尺度与运输资源尺度之间的动态转换机制。</desc><rect x="354" y="601" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<path d="M378 640V654" stroke="#21878A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<g data-number="5"><circle cx="1080" cy="807" r="20" fill="#124C55" /><text x="1080" y="815" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">5</text></g>
+<g data-tech-id="2" data-tech-code="5" data-tech-category="环节技术" data-tech-conditions="物理 信息 组织 规则" data-tech-label="异构具身装备协同与跨方式时空同步" tabindex="0" role="button" aria-label="5 异构具身装备协同与跨方式时空同步；物理、信息、组织、规则"><title>异构具身装备协同与跨方式时空同步</title><desc>无人重卡、无人配送车、无人机和装卸机器人各自能够运行，不代表它们能够共同完成一个运输任务。真正困难的是不同装备间的时空同步、物理接口适配、货物状态交接与责任转移。
+底层突破：异构具身智能体之间的任务接力与物理协作机制。</desc><rect x="1056" y="783" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<path d="M1095 807L1110 820" stroke="#21878A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<g data-number="6"><circle cx="857" cy="464" r="20" fill="#124C55" /><text x="857" y="472" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">6</text></g>
+<g data-tech-id="3" data-tech-code="6" data-tech-category="环节技术" data-tech-conditions="信息 组织" data-tech-label="同步多式联运与动态货运路径重构" tabindex="0" role="button" aria-label="6 同步多式联运与动态货运路径重构；信息、组织"><title>同步多式联运与动态货运路径重构</title><desc>运输方式不再必须在运输任务开始前确定，而是根据实际运力、枢纽状态、风险与交付要求动态调整。
+底层突破：跨运输方式、跨运营主体的动态网络流优化。
+交通—能源耦合建模与联合优化
+大规模电动无人货运可能同时受到道路容量、货物交付时限、车辆剩余电量、充电功率、电网负荷等多重约束。
+底层突破：将货物流、运力流和能源流纳入统一的耦合系统，实现联合动态配置。
+交通、能源、信息、算力多网耦合与协同运行
+交通系统对其他网络的依赖不断增强，如何实现多网联合优化并防止跨网风险传播？
+需要突破多层异构网络表征、跨网络供需耦合机理、多时间尺度联合调度、跨网级联失效分析以及网络功能重构技术。</desc><rect x="833" y="440" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<path d="M857 479L835 495" stroke="#21878A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
 </svg>
