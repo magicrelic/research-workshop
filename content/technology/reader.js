@@ -60,8 +60,7 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
   const toolbar = switcher.querySelector('.scenario-toolbar');
   const visions = [...toolbar.querySelectorAll('.scenario-vision')];
   const canvases = panels.map(panel => panel.querySelector('.scenario-canvas'));
-  const scale = switcher.querySelector('[data-viewer-scale]');
-  const tools = Object.fromEntries([...switcher.querySelectorAll('[data-viewer-action]')].map(tool => [tool.dataset.viewerAction, tool]));
+  const expandButton = switcher.querySelector('[data-viewer-action="expand"]');
   const dialog = document.createElement('dialog');
   dialog.className = 'scenario-dialog';
   dialog.setAttribute('aria-label', document.querySelector('h1').textContent + '场景图');
@@ -201,9 +200,6 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
       canvas.scrollTop += after.top + fraction.y * drawnHeight - focus.y;
     }
     canvas.classList.toggle('is-zoomed', zoom > 1);
-    scale.value = Math.round(zoom * 100) + '%';
-    tools.out.disabled = zoom === 1;
-    tools.in.disabled = zoom === 3;
   }
 
   function setHeight() {
@@ -259,8 +255,8 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
     dialog.append(switcher);
     document.body.classList.add('diagram-open');
     dialog.showModal();
-    tools.expand.textContent = '退出全屏';
-    tools.expand.setAttribute('aria-pressed', 'true');
+    expandButton.textContent = '退出全屏';
+    expandButton.setAttribute('aria-pressed', 'true');
     zoom = 1;
     setHeight();
     tabs[selected].focus();
@@ -270,16 +266,13 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
     hideTechnicalTip();
     placeholder.replaceWith(switcher);
     document.body.classList.remove('diagram-open');
-    tools.expand.textContent = '全屏看图';
-    tools.expand.setAttribute('aria-pressed', 'false');
+    expandButton.textContent = '全屏看图';
+    expandButton.setAttribute('aria-pressed', 'false');
     zoom = 1;
     setHeight();
     opener.focus({preventScroll:true});
   });
-  tools.in.addEventListener('click', () => setZoom(zoom + .25));
-  tools.out.addEventListener('click', () => setZoom(zoom - .25));
-  tools.fit.addEventListener('click', () => setZoom(1));
-  tools.expand.addEventListener('click', expand);
+  expandButton.addEventListener('click', expand);
   tabs.forEach((tab, index) => {
     tab.addEventListener('click', () => select(index));
     tab.addEventListener('keydown', event => {

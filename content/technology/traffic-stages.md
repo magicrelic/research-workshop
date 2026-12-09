@@ -11,10 +11,6 @@
 </div>
 <div class="scenario-visions" data-scene-visions="traffic" aria-live="polite"></div>
 <div class="scenario-tools" role="group" aria-label="看图工具">
-<button type="button" data-viewer-action="out" aria-label="缩小" title="缩小">−</button>
-<output data-viewer-scale aria-live="polite">100%</output>
-<button type="button" data-viewer-action="in" aria-label="放大" title="放大">+</button>
-<button type="button" data-viewer-action="fit">整图</button>
 <button type="button" data-viewer-action="expand" aria-pressed="false">全屏看图</button>
 </div>
 </div>
