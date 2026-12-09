@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img" aria-labelledby="title description">
+  <title id="title">全链条无人货运与运输网络自主协同</title>
+  <desc id="description">以分段派单、到站补能和中断后重排作参照，未来货运把无人装备、自动装卸节点及发收全程联成一个交付任务。装卸和接续预先安排，车辆前往已预约的补能位。主通道中断后，货物利用已落实的转运和铁路运力继续接运，末端按货物条件选择无人配送或无人机。生产计划、电力资源和交付状态共同反馈到运输安排。六处技术引线指向能力、任务交接、可用网络、补能、任务重构和末端匹配。等待40分钟及绕行15分钟为情景设定。</desc>
+  <defs>
+    <style>
+      text { font-family: "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #193b4b; }
+      .heading { font-size: 27px; font-weight: 700; }
+      .action { font-size: 25px; font-weight: 700; fill: #087d78; }
+      .label { font-size: 22px; }
+      .muted { fill: #71858f; }
+      .technology { font-size: 24px; font-weight: 650; fill: #245d84; }
+      .reference { font-size: 20px; fill: #245d84; }
+      .leader { fill: none; stroke: #245d84; stroke-width: 2; }
+      .feedback { fill: none; stroke: #087d78; stroke-width: 3; marker-end: url(#arrow); }
+      .status { font-size: 20px; font-weight: 650; fill: #087d78; }
+      .warning { fill: #b85235; }
+      .place { font-size: 22px; paint-order: stroke; stroke: #fff; stroke-width: 5px; stroke-linejoin: round; }
+      a:hover text { text-decoration: underline; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 5 L0 10 Z" fill="#087d78"/></marker>
+    <marker id="gray-arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 4 L0 8 Z" fill="#a6b3bb"/></marker>
+    <symbol id="parcel" viewBox="0 0 55 48">
+      <rect x="2" y="2" width="51" height="44" rx="3" fill="#e8c79c" stroke="#a57a48" stroke-width="2"/>
+      <path d="M22 2 H33 V19 L27.5 15 L22 19 Z" fill="#fff0d8"/>
+      <text x="28" y="39" text-anchor="middle" font-size="22" font-weight="700">A</text>
+    </symbol>
+    <symbol id="warehouse" viewBox="0 0 160 130">
+      <path d="M5 35 L80 5 L155 35" fill="none" stroke="#39729d" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="14" y="36" width="132" height="87" rx="3" fill="#d9e8ed" stroke="#7c9eac" stroke-width="2"/>
+      <rect x="31" y="52" width="28" height="20" fill="#fff"/>
+      <rect x="101" y="52" width="28" height="20" fill="#fff"/>
+      <rect x="61" y="83" width="38" height="40" fill="#39729d"/>
+    </symbol>
+    <symbol id="truck" viewBox="0 0 180 92">
+      <rect x="4" y="10" width="104" height="59" rx="4" fill="#d7e8e7" stroke="#193b4b" stroke-width="3"/>
+      <path d="M112 22 H151 L173 44 V70 H112 Z" fill="#087d78" stroke="#193b4b" stroke-width="3"/>
+      <path d="M126 30 H147 L161 45 H126 Z" fill="#dcecf0"/>
+      <circle cx="32" cy="75" r="12" fill="#193b4b"/><circle cx="88" cy="75" r="12" fill="#193b4b"/><circle cx="148" cy="75" r="12" fill="#193b4b"/>
+      <path d="M133 16 Q143 9 153 16" fill="none" stroke="#087d78" stroke-width="3"/>
+    </symbol>
+    <symbol id="robot" viewBox="0 0 105 115">
+      <path d="M10 108 H88" stroke="#193b4b" stroke-width="8" stroke-linecap="round"/>
+      <path d="M39 103 L36 64 L66 30 L90 49" fill="none" stroke="#39729d" stroke-width="12" stroke-linejoin="round"/>
+      <circle cx="36" cy="64" r="9" fill="#d9e8ed" stroke="#193b4b" stroke-width="2"/>
+      <circle cx="66" cy="30" r="9" fill="#d9e8ed" stroke="#193b4b" stroke-width="2"/>
+      <path d="M90 48 L80 61 M90 48 L101 59" stroke="#193b4b" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="charger" viewBox="0 0 68 110">
+      <rect x="3" y="3" width="43" height="99" rx="7" fill="#e6f3ee" stroke="#087d78" stroke-width="3"/>
+      <rect x="12" y="13" width="25" height="22" rx="3" fill="#fff" stroke="#087d78" stroke-width="2"/>
+      <path d="M28 45 L17 68 H27 L21 89 L36 62 H26 Z" fill="#087d78"/>
+      <path d="M46 25 Q62 25 60 51 V81" fill="none" stroke="#087d78" stroke-width="3"/>
+      <path d="M55 79 H65 V91 H55 Z" fill="#087d78"/>
+    </symbol>
+    <symbol id="check" viewBox="0 0 28 28"><circle cx="14" cy="14" r="13" fill="#e7f4ee" stroke="#087d78" stroke-width="2"/><path d="M7 14 L12 19 L21 9" fill="none" stroke="#087d78" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="order" viewBox="0 0 55 60"><rect x="6" y="6" width="43" height="49" rx="4" fill="#fff" stroke="#9aaab3" stroke-width="3"/><path d="M17 20 H39 M17 31 H39 M17 42 H32" stroke="#aebdc5" stroke-width="3"/></symbol>
+  </defs>
+  <rect width="1400" height="1120" fill="#fff"/>
+  <rect x="18" y="12" width="1364" height="116" rx="8" fill="#f2f5f7"/>
+  <text x="40" y="56" class="heading muted">分段货运</text>
+  <text x="40" y="91" class="label muted">各段分别安排</text>
+  <g text-anchor="middle">
+    <use href="#order" x="351" y="25" width="45" height="49"/><text x="374" y="109" class="label muted">分段派单</text>
+    <use href="#order" x="751" y="25" width="45" height="49"/><text x="774" y="109" class="label muted">到站补能</text>
+    <use href="#order" x="1151" y="25" width="45" height="49"/><text x="1174" y="109" class="label muted">中断后重排</text>
+  </g>
+  <path d="M435 55 H706 M835 55 H1106" fill="none" stroke="#a6b3bb" stroke-width="2" marker-end="url(#gray-arrow)"/>
+  <text x="30" y="178" class="heading">未来货运</text>
+  <text x="205" y="178" class="label muted">全程无人接续，统筹交付时限与总成本</text>
+  <path d="M30 197 H1370" stroke="#d0e1e4" stroke-width="2"/>
+  <text x="30" y="242" class="action">货未到，接续已就绪</text>
+  <text x="475" y="242" class="action">车未到，补能位已留</text>
+  <text x="975" y="242" class="action">路被阻，运力已重组</text>
+
+  <a href="../research.html#R04"><text x="30" y="300" class="technology">异构装备能力计算</text><text x="30" y="330" class="reference">R04</text></a>
+  <a href="../research.html#R05"><text x="475" y="300" class="technology">跨主体任务协同求解</text><text x="475" y="330" class="reference">R01 / R05</text></a>
+  <a href="../research.html#R04"><text x="975" y="300" class="technology">剩余网络能力计算</text><text x="975" y="330" class="reference">R04</text></a>
+
+  <use href="#warehouse" x="30" y="390" width="150" height="130"/>
+  <path d="M49 393 V366 H69 V383" fill="#d9e8ed" stroke="#7c9eac" stroke-width="2"/>
+  <use href="#robot" x="180" y="410" width="105" height="115"/>
+  <use href="#parcel" x="250" y="468" width="48" height="42"/>
+  <path d="M187 529 H305 M200 529 V542 M282 529 V542" stroke="#819ba9" stroke-width="4"/>
+  <use href="#truck" x="315" y="455" width="170" height="87"/>
+  <use href="#parcel" x="343" y="466" width="48" height="42"/>
+  <rect x="435" y="432" width="38" height="17" rx="3" fill="#fff" stroke="#087d78" stroke-width="2"/><rect x="438" y="435" width="12" height="11" fill="#c88c35"/><path d="M474 438 H478 V444 H474" fill="#087d78"/>
+  <use href="#warehouse" x="545" y="385" width="155" height="135"/>
+  <use href="#parcel" x="584" y="435" width="52" height="45"/>
+  <use href="#check" x="649" y="433" width="28" height="28"/>
+  <use href="#warehouse" x="1025" y="385" width="155" height="135"/>
+  <use href="#robot" x="1166" y="433" width="70" height="77"/>
+  <use href="#truck" x="1193" y="476" width="111" height="57"/>
+  <use href="#parcel" x="1206" y="484" width="33" height="29"/>
+  <use href="#warehouse" x="1284" y="421" width="98" height="99"/>
+  <path d="M40 552 H1360" stroke="#b4c6ce" stroke-width="20" stroke-linecap="round"/>
+  <path d="M40 552 H1360" stroke="#fff" stroke-width="2" stroke-dasharray="16 11"/>
+  <path d="M105 552 H775" fill="none" stroke="#087d78" stroke-width="7" marker-end="url(#arrow)"/>
+  <path d="M1102 552 H1340" fill="none" stroke="#087d78" stroke-width="7" marker-end="url(#arrow)"/>
+  <rect x="797" y="517" width="71" height="70" rx="5" fill="#fff0e7" stroke="#bd6347" stroke-width="2"/>
+  <path d="M811 531 L854 573 M854 531 L811 573" stroke="#bd6347" stroke-width="6" stroke-linecap="round"/>
+  <text x="834" y="615" class="label warning" text-anchor="middle">通道中断</text>
+
+  <!-- Transport and charging are arranged as one constrained task. -->
+  <path d="M455 552 V650 H184 V709" fill="none" stroke="#b9c4cb" stroke-width="3" stroke-dasharray="8 7"/>
+  <path d="M455 650 V772 H585 V554" fill="none" stroke="#087d78" stroke-width="5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <g opacity=".55"><use href="#charger" x="108" y="678" width="65" height="105"/><use href="#truck" x="180" y="718" width="90" height="46"/><use href="#truck" x="272" y="718" width="90" height="46"/></g>
+  <rect x="398" y="682" width="165" height="106" rx="8" fill="#eaf5f2" stroke="#9bc4bc" stroke-width="2"/>
+  <use href="#charger" x="505" y="689" width="54" height="88"/>
+  <use href="#truck" x="406" y="722" width="97" height="50"/>
+  <path d="M505 742 Q486 735 482 724" fill="none" stroke="#087d78" stroke-width="3"/>
+  <use href="#check" x="414" y="693" width="28" height="28"/>
+  <text x="202" y="819" class="label muted" text-anchor="middle">A 等待40分</text>
+  <text x="482" y="819" class="label" text-anchor="middle">B 已预约</text>
+  <text x="482" y="849" class="reference muted" text-anchor="middle">绕行15分</text>
+
+  <!-- Confirmed interchange and rail capacity keep the shipment moving. -->
+  <path d="M625 552 V650 L735 773 H1071 V553" fill="none" stroke="#087d78" stroke-width="6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M739 761 H1058 M739 785 H1058" stroke="#8ca2af" stroke-width="3"/>
+  <path d="M748 761 V785 M781 761 V785 M814 761 V785 M847 761 V785 M880 761 V785 M913 761 V785 M946 761 V785 M979 761 V785 M1012 761 V785 M1045 761 V785" stroke="#a6bac4" stroke-width="3"/>
+  <path d="M714 738 V666 H787 M736 666 V733 M774 666 V704" fill="none" stroke="#39729d" stroke-width="5"/>
+  <use href="#parcel" x="754" y="698" width="43" height="38"/>
+  <path d="M804 741 H1046 V756 H804 Z" fill="#39729d" stroke="#193b4b" stroke-width="2"/>
+  <circle cx="825" cy="759" r="7" fill="#193b4b"/><circle cx="1026" cy="759" r="7" fill="#193b4b"/>
+  <use href="#parcel" x="821" y="687" width="61" height="53"/><use href="#parcel" x="890" y="687" width="61" height="53"/><use href="#parcel" x="959" y="687" width="61" height="53"/>
+  <use href="#check" x="907" y="637" width="28" height="28"/><text x="945" y="659" class="status">运力已落实</text>
+  <text x="905" y="821" class="label" text-anchor="middle">跨方式接运</text>
+
+  <path d="M1102 552 V642 H1261 V571" fill="none" stroke="#087d78" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+  <g transform="translate(1182 677)">
+    <path d="M0 11 H126 M20 -7 L107 36 M20 36 L107 -7" stroke="#39729d" stroke-width="4" stroke-linecap="round"/>
+    <rect x="47" y="2" width="33" height="20" rx="5" fill="#39729d"/>
+    <g fill="#fff" stroke="#39729d" stroke-width="3"><circle cx="20" cy="-7" r="13"/><circle cx="107" cy="-7" r="13"/><circle cx="20" cy="36" r="13"/><circle cx="107" cy="36" r="13"/></g>
+    <path d="M63 22 V41" stroke="#193b4b" stroke-width="2"/>
+    <use href="#parcel" x="46" y="40" width="34" height="30"/>
+  </g>
+  <text x="1246" y="792" class="label" text-anchor="middle">按货匹配末端</text>
+
+  <a href="../research.html#R05"><text x="30" y="922" class="technology">运输—补能联合优化</text><text x="30" y="952" class="reference">R04 / R05</text></a>
+  <path d="M174 890 V868 H531 V744" class="leader"/><circle cx="531" cy="744" r="4" fill="#245d84"/>
+  <a href="../research.html#R06"><text x="670" y="922" class="technology">中断响应推演与重构</text><text x="670" y="952" class="reference">R05 / R06</text></a>
+  <path d="M824 890 V851 H1071 V773" class="leader"/><circle cx="1071" cy="773" r="4" fill="#245d84"/>
+  <a href="../research.html#R04"><text x="1110" y="922" class="technology">末端任务匹配</text><text x="1110" y="952" class="reference">R04 / R05</text></a>
+  <path d="M1228 890 H1160 V748 H1228" class="leader"/><circle cx="1228" cy="748" r="4" fill="#245d84"/>
+
+  <path d="M30 988 H1370" stroke="#d0e1e4" stroke-width="2"/>
+  <use href="#warehouse" x="55" y="1012" width="66" height="55"/>
+  <text x="143" y="1051" class="label">生产计划</text>
+  <path d="M300 1020 L286 1043 H300 L290 1066 L318 1034 H304 L314 1020 Z" fill="#087d78"/>
+  <text x="340" y="1051" class="label">电力资源</text>
+  <path d="M449 1042 H640 M640 1059 H449" class="feedback"/>
+  <use href="#order" x="675" y="1014" width="46" height="51"/>
+  <text x="745" y="1051" class="label">运输与交付任务</text>
+  <path d="M1138 988 V973 H1082 V852" class="feedback"/>
+  <text x="1000" y="1051" class="status">交接、能耗与到达回流</text>
+  <text x="103" y="591" class="place" text-anchor="middle">工厂</text>
+  <text x="235" y="579" class="status" text-anchor="middle">自动装卸</text>
+  <text x="397" y="591" class="place" text-anchor="middle">无人干线</text>
+  <text x="623" y="591" class="place" text-anchor="middle">区域枢纽</text>
+  <text x="1102" y="591" class="place" text-anchor="middle">城市配送</text>
+  <text x="1332" y="591" class="place" text-anchor="middle">收货点</text>
+  <path d="M160 343 V365 L256 451" class="leader"/><circle cx="256" cy="451" r="4" fill="#245d84"/>
+  <path d="M610 343 V435" class="leader"/><circle cx="610" cy="435" r="4" fill="#245d84"/>
+  <path d="M1090 343 V364 H840 V519" class="leader"/><circle cx="840" cy="519" r="4" fill="#245d84"/>
+</svg>
