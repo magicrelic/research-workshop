@@ -7,8 +7,9 @@
 <div class="scenario-tabs" role="tablist" aria-label="交通组织运行形态">
 <button type="button" role="tab" id="traffic-tab-1" data-phase="current" aria-controls="traffic-panel-1" aria-selected="false" tabindex="-1">现状</button>
 <button type="button" role="tab" id="traffic-tab-2" data-phase="high" aria-controls="traffic-panel-2" aria-selected="true" tabindex="0">高度自主</button>
-<button type="button" role="tab" id="traffic-tab-3" data-phase="full" aria-controls="traffic-panel-3" aria-selected="false" tabindex="-1">完全自主</button>
+<button type="button" role="tab" id="traffic-tab-3" data-phase="full" aria-controls="traffic-panel-3" aria-selected="false" tabindex="-1">系统自主</button>
 </div>
+<div class="scenario-visions" data-scene-visions="traffic" aria-live="polite"></div>
 <div class="scenario-tools" role="group" aria-label="看图工具">
 <button type="button" data-viewer-action="out" aria-label="缩小" title="缩小">−</button>
 <output data-viewer-scale aria-live="polite">100%</output>
@@ -21,19 +22,16 @@
 <div class="scene-technologies" data-scene-techs="traffic-stage-1"></div>
 <div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/traffic-stage-1.svg" alt="交通组织：现状"></div>
 <div class="scene-wide-technologies" data-scene-overall="traffic-stage-1"></div>
-<p class="scenario-vision">人机混行已出现，信号、车道与各运输网络主要按既定方案组织</p>
 </section>
 <section class="scenario-panel" data-phase="high" role="tabpanel" id="traffic-panel-2" aria-labelledby="traffic-tab-2">
 <div class="scene-technologies" data-scene-techs="traffic-stage-2"></div>
 <div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/traffic-stage-2.svg" alt="交通组织：高度自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="traffic-stage-2"></div>
-<p class="scenario-vision">人机长期共存，交通流、通行路权与空间用途跨区域联合组织</p>
 </section>
 <section class="scenario-panel" data-phase="full" role="tabpanel" id="traffic-panel-3" aria-labelledby="traffic-tab-3" hidden>
 <div class="scene-technologies" data-scene-techs="traffic-stage-3"></div>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/traffic-stage-3.svg" alt="交通组织：完全自主"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/traffic-stage-3.svg" alt="交通组织：系统自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="traffic-stage-3"></div>
-<p class="scenario-vision">交通主体与设施自主协商，按运输任务持续调整通行路权、空间用途和服务网络</p>
 </section>
 </div>
 

@@ -85,7 +85,18 @@ def scene_overall(stem):
             '<div><p class="scene-tech-group">整体运行</p>'+scene_technology(data['overall'],stem)+'</div></div>')
 
 
+def scene_visions(scenario):
+    phases = ['current', 'high', 'full']
+    descriptions = ''.join(
+        f'<p class="scenario-vision" data-phase="{phase}"'
+        + (' hidden' if phase != 'high' else '') + '>'
+        + escape(scene_data(f'{scenario}-stage-{index}')['vision']) + '</p>'
+        for index, phase in enumerate(phases, 1))
+    return '<div class="scenario-visions" aria-live="polite">' + descriptions + '</div>'
+
+
 def decorate(body):
+    body=re.sub(r'<div class="scenario-visions" data-scene-visions="([a-z]+)" aria-live="polite"></div>',lambda m:scene_visions(m[1]),body)
     body=re.sub(r'<div class="scene-technologies" data-scene-techs="([a-z]+-stage-[123])"></div>',lambda m:scene_links(m[1]),body)
     body=re.sub(r'<div class="scene-wide-technologies" data-scene-overall="([a-z]+-stage-[123])"></div>',lambda m:scene_overall(m[1]),body)
     body = body.replace('<table>', '<div class="table-scroll" role="region" aria-label="表格" tabindex="0"><table>')

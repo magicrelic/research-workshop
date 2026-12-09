@@ -58,6 +58,7 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
   const tabs = [...switcher.querySelectorAll('[role="tab"]')];
   const panels = [...switcher.querySelectorAll('[role="tabpanel"]')];
   const toolbar = switcher.querySelector('.scenario-toolbar');
+  const visions = [...toolbar.querySelectorAll('.scenario-vision')];
   const canvases = panels.map(panel => panel.querySelector('.scenario-canvas'));
   const scale = switcher.querySelector('[data-viewer-scale]');
   const tools = Object.fromEntries([...switcher.querySelectorAll('[data-viewer-action]')].map(tool => [tool.dataset.viewerAction, tool]));
@@ -230,6 +231,7 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
       tab.setAttribute('aria-selected', String(i === index));
       tab.tabIndex = i === index ? 0 : -1;
       panels[i].hidden = i !== index;
+      visions[i].hidden = i !== index;
     });
     hideTechnicalTip();
     zoom = 1;

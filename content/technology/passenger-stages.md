@@ -7,8 +7,9 @@
 <div class="scenario-tabs" role="tablist" aria-label="客运运行形态">
 <button type="button" role="tab" id="passenger-tab-1" data-phase="current" aria-controls="passenger-panel-1" aria-selected="false" tabindex="-1">现状</button>
 <button type="button" role="tab" id="passenger-tab-2" data-phase="high" aria-controls="passenger-panel-2" aria-selected="true" tabindex="0">高度自主</button>
-<button type="button" role="tab" id="passenger-tab-3" data-phase="full" aria-controls="passenger-panel-3" aria-selected="false" tabindex="-1">完全自主</button>
+<button type="button" role="tab" id="passenger-tab-3" data-phase="full" aria-controls="passenger-panel-3" aria-selected="false" tabindex="-1">系统自主</button>
 </div>
+<div class="scenario-visions" data-scene-visions="passenger" aria-live="polite"></div>
 <div class="scenario-tools" role="group" aria-label="看图工具">
 <button type="button" data-viewer-action="out" aria-label="缩小" title="缩小">−</button>
 <output data-viewer-scale aria-live="polite">100%</output>
@@ -21,19 +22,16 @@
 <div class="scene-technologies" data-scene-techs="passenger-stage-1"></div>
 <div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/passenger-stage-1.svg" alt="客运：现状"></div>
 <div class="scene-wide-technologies" data-scene-overall="passenger-stage-1"></div>
-<p class="scenario-vision">旅客自行组合各段出行，运输与配套服务主要按方式、按主体分别提供</p>
 </section>
 <section class="scenario-panel" data-phase="high" role="tabpanel" id="passenger-panel-2" aria-labelledby="passenger-tab-2">
 <div class="scene-technologies" data-scene-techs="passenger-stage-2"></div>
 <div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/passenger-stage-2.svg" alt="客运：高度自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="passenger-stage-2"></div>
-<p class="scenario-vision">围绕个体到达需求，跨城市、跨方式自主组织连续可靠的全链条出行服务</p>
 </section>
 <section class="scenario-panel" data-phase="full" role="tabpanel" id="passenger-panel-3" aria-labelledby="passenger-tab-3" hidden>
 <div class="scene-technologies" data-scene-techs="passenger-stage-3"></div>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/passenger-stage-3.svg" alt="客运：完全自主"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/passenger-stage-3.svg" alt="客运：系统自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="passenger-stage-3"></div>
-<p class="scenario-vision">出行供给与人的活动安排协同演化，载运单元、接驳节点与服务网络按需自主组合</p>
 </section>
 </div>
 

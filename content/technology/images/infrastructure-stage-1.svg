@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1774" height="694" viewBox="45 302 1774 694" role="img" style="--ink:#344E63;--blue:#6D8397;--teal:#536F87;--muted:#5E7080;--line:#D5DEE6;--fill:#E7EDF2;--pale:#F4F6F8;font-family: &quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif" aria-label="交通设施·现状">
-<desc id="desc">局部监测和自动作业并存，设施养护与异常处置主要由人统筹</desc>
+<desc id="desc">道路、枢纽与感知、通信、算力、能源设施分别建设运营，资源供给和养护主要由人统筹</desc>
 <rect x="45" y="302" width="1774" height="694" fill="#FFFFFF" data-role="scene-background" /><defs>
 <marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#6D8397" /></marker>
 <symbol id="hospital" viewBox="0 0 180 150"><path d="M8 142V55H48V12H132V55H172V142Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="3" /><path d="M78 24H101V38H115V60H101V74H78V60H64V38H78Z" fill="#536F87" /><path d="M78 142V101H105V142" fill="white" stroke="#6D8397" stroke-width="3" /><path d="M26 78H42M26 100H42M138 78H154M138 100H154" stroke="#6D8397" stroke-width="8" /></symbol>
@@ -45,24 +45,18 @@
 <path d="M785 398L827 468" stroke="#6D8397" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8" />
 <use href="#person" x="593" y="427" width="42" height="68" />
 <g data-number="10"><circle cx="670" cy="390" r="20" fill="#344E63" /><text x="670" y="398" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">10</text></g>
-<g data-tech-id="1" data-tech-code="10" data-tech-category="环节技术" data-tech-conditions="物理 信息" data-tech-label="定期巡检、局部在线监测" tabindex="0" role="button" aria-label="10 定期巡检、局部在线监测；物理、信息"><title>定期巡检、局部在线监测</title><desc>定期巡检、局部在线监测
-人工判读、自动病害识别</desc><rect x="646" y="366" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<g data-tech-id="1" data-tech-code="10" data-tech-category="环节技术" data-tech-conditions="物理 信息" data-tech-label="既有设施与材料状态检测" tabindex="0" role="button" aria-label="10 既有设施与材料状态检测；物理、信息"><title>既有设施与材料状态检测</title><desc>道路、桥隧和枢纽按专业设计建设，依靠定期巡检、局部在线监测与人工判读掌握材料和结构状态。</desc><rect x="646" y="366" width="48" height="48" fill="transparent" pointer-events="all" /></g>
 <text x="882" y="431" font-size="24" fill="#5E7080" font-weight="400" text-anchor="start">局部结构异常</text>
 <use href="#bus" x="1055" y="435" width="145" height="73" />
 <use href="#truck" x="1210" y="438" width="140" height="73" />
 <text x="1220" y="577" font-size="24" fill="#5E7080" font-weight="400" text-anchor="middle">封闭、绕行由人协调</text>
 <g data-number="12"><circle cx="1462" cy="574" r="20" fill="#344E63" /><text x="1462" y="582" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">12</text></g>
-<g data-tech-id="3" data-tech-code="12" data-tech-category="环节技术" data-tech-conditions="信息" data-tech-label="单一灾种、单设施预警" tabindex="0" role="button" aria-label="12 单一灾种、单设施预警；信息"><title>单一灾种、单设施预警</title><desc>单一灾种、单设施预警
-人工抢修与恢复调度</desc><rect x="1438" y="550" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<g data-tech-id="3" data-tech-code="12" data-tech-category="环节技术" data-tech-conditions="组织 规则" data-tech-label="人工统筹养护与跨网保障" tabindex="0" role="button" aria-label="12 人工统筹养护与跨网保障；组织、规则"><title>人工统筹养护与跨网保障</title><desc>养护窗口、保通安排和抢修恢复由人协调，通信、算力与能源保障主要依靠分系统预案。</desc><rect x="1438" y="550" width="48" height="48" fill="transparent" pointer-events="all" /></g>
 <use href="#robot" x="482" y="697" width="109" height="109" />
 <use href="#person" x="609" y="739" width="39" height="63" />
 <text x="532" y="880" font-size="24" fill="#5E7080" font-weight="400" text-anchor="middle">局部机器人辅助养护</text>
-<g data-number="11"><circle cx="530" cy="667" r="20" fill="#344E63" /><text x="530" y="675" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">11</text></g>
-<g data-tech-id="2" data-tech-code="11" data-tech-category="环节技术" data-tech-conditions="组织 规则" data-tech-label="定期养护、人工审批" tabindex="0" role="button" aria-label="11 定期养护、人工审批；组织、规则"><title>定期养护、人工审批</title><desc>定期养护、人工审批
-人工作业、机器人辅助
-固定工作流、人工编排
-提前确定参与者、任务分工和协作顺序。
-离线优化、人工更新</desc><rect x="506" y="643" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<g data-number="11"><circle cx="1070" cy="680" r="20" fill="#344E63" /><text x="1070" y="688" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">11</text></g>
+<g data-tech-id="2" data-tech-code="11" data-tech-category="环节技术" data-tech-conditions="物理 信息" data-tech-label="感知通信、算力与能源分别供给" tabindex="0" role="button" aria-label="11 感知通信、算力与能源分别供给；物理、信息"><title>感知通信、算力与能源分别供给</title><desc>传感、通信、计算和充换电设施按各自容量建设和运营，交通任务主要通过固定接口调用资源。</desc><rect x="1046" y="656" width="48" height="48" fill="transparent" pointer-events="all" /></g>
 <use href="#energy" x="100" y="690" width="160" height="140" />
 <text x="182" y="875" font-size="23" fill="#5E7080" font-weight="400" text-anchor="middle">供电分别保障</text>
 <use href="#compute" x="1100" y="692" width="180" height="140" />
