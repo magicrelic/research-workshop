@@ -25,103 +25,82 @@
 <symbol id="signal" viewBox="0 0 56 86"><rect x="12" y="4" width="32" height="61" rx="6" fill="#FFFFFF" stroke="#21878A" stroke-width="2.5" /><circle cx="28" cy="17" r="6" fill="#DDEEEE" stroke="#21878A" stroke-width="1.5" /><circle cx="28" cy="34" r="6" fill="#DDEEEE" stroke="#21878A" stroke-width="1.5" /><circle cx="28" cy="51" r="6" fill="#21878A" /><path d="M28 65V82M13 82H43" stroke="#21878A" stroke-width="3" /></symbol>
 <symbol id="energy" viewBox="0 0 75 86"><rect x="8" y="7" width="44" height="69" rx="5" fill="#FFFFFF" stroke="#21878A" stroke-width="2.5" /><rect x="16" y="15" width="28" height="18" rx="2" fill="#DDEEEE" stroke="#21878A" stroke-width="1.5" /><path d="M34 38L22 56H31L25 69L40 49H30Z" fill="#21878A" /><path d="M53 30H65V62Q65 74 72 74M62 26H69V38H62" fill="none" stroke="#21878A" stroke-width="2.5" /></symbol>
 </defs>
-<path d="M64 375H775L855 448V984H64Z" fill="#F0F7F7" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M1190 375H1868V984H1190Z" fill="#F0F7F7" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 375H360L405 420V984H64Z" fill="#F0F7F7" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1260 375H1868V984H1320L1230 886V530Z" fill="#F0F7F7" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <g data-role="place" data-place="出发地">
 <rect x="74" y="294" width="113" height="44" rx="5" fill="#DDEEEE" />
 <text x="87" y="325" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">出发地</text>
 </g>
 <g data-role="place" data-place="城市与城际出行">
-<rect x="560" y="294" width="229" height="44" rx="5" fill="#DDEEEE" />
-<text x="573" y="325" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">城市与城际出行</text>
+<rect x="540" y="294" width="229" height="44" rx="5" fill="#DDEEEE" />
+<text x="553" y="325" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">城市与城际出行</text>
 </g>
 <g data-role="place" data-place="换乘枢纽">
-<rect x="1220" y="294" width="142" height="44" rx="5" fill="#DDEEEE" />
-<text x="1233" y="325" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">换乘枢纽</text>
+<rect x="1210" y="294" width="142" height="44" rx="5" fill="#DDEEEE" />
+<text x="1223" y="325" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">换乘枢纽</text>
 </g>
 <g data-role="place" data-place="目的地">
-<rect x="1667" y="294" width="113" height="44" rx="5" fill="#DDEEEE" />
-<text x="1680" y="325" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">目的地</text>
+<rect x="1648" y="294" width="113" height="44" rx="5" fill="#DDEEEE" />
+<text x="1661" y="325" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">目的地</text>
 </g>
-<use href="#home" x="85" y="500" width="210" height="175" />
-<use href="#station" x="650" y="518" width="195" height="130" />
-<use href="#station" x="1210" y="518" width="200" height="133" />
-<use href="#hospital" x="1690" y="496" width="147" height="160" />
-<text x="188" y="773" font-size="26" fill="#124C55" font-weight="650" text-anchor="middle">居住地</text>
-<text x="748" y="782" font-size="25" fill="#124C55" font-weight="650" text-anchor="middle">城市A车站</text>
-<text x="1310" y="782" font-size="25" fill="#124C55" font-weight="650" text-anchor="middle">城市B车站</text>
-<text x="1760" y="764" font-size="26" fill="#124C55" font-weight="650" text-anchor="middle">邻城医院</text>
-<text x="100" y="446" font-size="26" fill="#006D73" font-weight="700" text-anchor="start">9:00前到院</text>
-<path d="M744 648V720M1310 651V720M1760 656V720" fill="none" stroke="#CBDFE0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M744 720H1310" fill="none" stroke="#CBDFE0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M744 720H1310" fill="none" stroke="#21878A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 15" />
-<path d="M744 720H1310" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M820 720H1170" fill="none" stroke="#21878A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
-<use href="#train" x="929" y="641" width="250" height="76" />
-<use href="#clock" x="969" y="812" width="33" height="33" />
-<text x="1014" y="838" font-size="24" fill="#526F73" font-weight="400" text-anchor="start">列车晚点</text>
-<g data-role="shared-resources" data-level="system">
-<use href="#signal" x="906" y="413" width="50" height="77" />
-<use href="#energy" x="1071" y="413" width="67" height="77" />
-<text x="931" y="530" font-size="20" fill="#526F73" font-weight="400" text-anchor="middle">客货共享道路</text>
-<text x="1108" y="530" font-size="20" fill="#526F73" font-weight="400" text-anchor="middle">共享补能设施</text>
-<path d="M627 495H893M1148 495H1440V630H1406" fill="none" stroke="#21878A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7" />
-</g>
-<path d="M285 720H390Q430 720 430 677V577Q430 530 478 530H566Q610 530 610 575V670Q610 720 660 720H744" fill="none" stroke="#CBDFE0" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M285 720H390Q430 720 430 677V577Q430 530 478 530H566Q610 530 610 575V670Q610 720 660 720H744" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 12" />
-<path d="M285 720H390Q430 720 430 677V577Q430 530 478 530H566Q610 530 610 575V670Q610 720 660 720H744" fill="none" stroke="#21878A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
-<use href="#home" x="362" y="402" width="109" height="91" />
-<use href="#person" x="477" y="468" width="25" height="53" />
-<use href="#shuttle" x="491" y="448" width="136" height="82" />
-<circle cx="478" cy="530" r="8" fill="#FFFFFF" stroke="#21878A" stroke-width="3" />
-<use href="#wheelchair" x="292" y="650" width="52" height="59" />
-<use href="#phone" x="315" y="557" width="39" height="67" />
-<text x="319" y="831" font-size="24" fill="#006D73" font-weight="700" text-anchor="middle">上门接驳</text>
-<text x="511" y="603" font-size="23" fill="#006D73" font-weight="700" text-anchor="middle">按需合乘</text>
-<text x="748" y="831" font-size="23" fill="#006D73" font-weight="700" text-anchor="middle">接驳对齐车次</text>
-<use href="#check" x="844" y="607" width="28" height="28" />
-<text x="1310" y="477" font-size="24" fill="#006D73" font-weight="700" text-anchor="middle">换乘资源同步就绪</text>
-<use href="#lift" x="1308" y="626" width="52" height="63" />
-<use href="#person" x="1255" y="645" width="29" height="62" />
-<use href="#wheelchair" x="1290" y="659" width="41" height="46" />
-<use href="#check" x="1370" y="660" width="25" height="25" />
-<g opacity="0.3" data-role="previous-connection">
-<path d="M1370 720H1760" fill="none" stroke="#21878A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 9" />
-<use href="#taxi" x="1480" y="646" width="125" height="72" />
-</g>
-<text x="1533" y="772" font-size="22" fill="#526F73" font-weight="400" text-anchor="middle">原接续失配</text>
-<path d="M1310 720Q1400 720 1400 800V834Q1400 874 1440 874H1780Q1840 874 1840 814V720H1760" fill="none" stroke="#CBDFE0" stroke-width="29" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M1310 720Q1400 720 1400 800V834Q1400 874 1440 874H1780Q1840 874 1840 814V720H1760" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 12" />
-<path d="M1310 720Q1400 720 1400 800V834Q1400 874 1440 874H1780Q1840 874 1840 814V720H1760" fill="none" stroke="#21878A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
-<use href="#shuttle" x="1440" y="793" width="135" height="81" />
-<use href="#wheelchair" x="1768" y="666" width="41" height="46" />
-<use href="#check" x="1813" y="678" width="29" height="29" />
-<text x="1760" y="813" font-size="24" fill="#006D73" font-weight="700" text-anchor="middle">接续到门</text>
-<text x="1535" y="945" font-size="24" fill="#006D73" font-weight="700" text-anchor="middle">已改接无障碍车辆</text>
-<path d="M1070 855V906H1360V825" fill="none" stroke="#21878A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="4 8" />
-<g data-number="1"><circle cx="379" cy="588" r="20" fill="#124C55" /><text x="379" y="596" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">1</text></g>
-<g data-number="2"><circle cx="646" cy="658" r="20" fill="#124C55" /><text x="646" y="666" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">2</text></g>
-<g data-number="3"><circle cx="1360" cy="805" r="20" fill="#124C55" /><text x="1360" y="813" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">3</text></g>
-<g data-tech-id="passenger-2-0" data-tech-code="1" data-tech-category="环节技术" data-tech-conditions="信息 规则" data-tech-label="个体意图反演与反馈式交通行为建模" tabindex="0" role="button" aria-label="1 个体意图反演与反馈式交通行为建模；信息、规则"><title>个体意图反演与反馈式交通行为建模</title><desc>现有模型通常预测人会去哪、什么时候出发，但高度自主阶段需要理解人为什么出行、哪些要求不能改变、哪些偏好可以协商，以及系统提供新服务以后人的行为如何变化。
-底层突破：从单向行为预测转向需求识别—服务干预—行为反馈的闭环因果建模。
-跨域可信身份与服务契约执行
-全链条身份互认、授权及自动结算
-不同智能体即使能够通信，也未必能够理解彼此的业务能力，更未必能够作出可以兑现的服务承诺。</desc><rect x="360" y="569" width="38" height="38" fill="transparent" pointer-events="all" /></g>
-<g data-tech-id="passenger-2-1" data-tech-code="2" data-tech-category="环节技术" data-tech-conditions="物理 信息 组织" data-tech-label="大规模个体需求与异构运力双向动态匹配" tabindex="0" role="button" aria-label="2 大规模个体需求与异构运力双向动态匹配；物理、信息、组织"><title>大规模个体需求与异构运力双向动态匹配</title><desc>传统路径规划是在既定供给中寻找路线。未来不仅要调整人的出行方案，还要根据需求调整公交、接驳车辆、共享运力及枢纽服务资源。
-底层突破：从固定供给条件下的路径优化，转向交通需求与运输供给共同变化的动态匹配。
-异构载运装备协同及复杂场景安全执行
-自主接驳与传统骨干运输协同
-广泛运行条件下的自主载运
-异构运输服务语义表达与约束组合求解
-自主组合具有实际运力保障的出行服务
-系统不仅要推荐一条理论上可行的路线，还要协调各运输主体实际提供对应服务，并在任一环节失效时组织替代方案。
-交通、能源、信息、算力多网耦合与协同运行
-交通系统对其他网络的依赖不断增强，如何实现多网联合优化并防止跨网风险传播？
-需要突破多层异构网络表征、跨网络供需耦合机理、多时间尺度联合调度、跨网级联失效分析以及网络功能重构技术。</desc><rect x="627" y="639" width="38" height="38" fill="transparent" pointer-events="all" /></g>
-<g data-tech-id="passenger-2-2" data-tech-code="3" data-tech-category="环节技术" data-tech-conditions="信息 组织 规则" data-tech-label="跨方式运输时空同步与可靠接续" tabindex="0" role="button" aria-label="3 跨方式运输时空同步与可靠接续；信息、组织、规则"><title>跨方式运输时空同步与可靠接续</title><desc>系统不仅要推荐一条理论上可行的路线，还要协调各运输主体实际提供对应服务，并在任一环节失效时组织替代方案。
-底层突破：从路径可行性计算转向具有时空约束、容量约束和可靠性保障的全过程服务组织。
-面向服务承诺的出行链动态重构
-系统自主组织替代运力
-主动识别服务失效并重构供给网络
-跨方式可靠接续与全链条服务保障</desc><rect x="1341" y="786" width="38" height="38" fill="transparent" pointer-events="all" /></g>
+<path d="M255 675H650" fill="none" stroke="#CBDFE0" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M255 675H650" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 12" />
+<path d="M255 675H650" fill="none" stroke="#21878A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<path d="M740 675H1260" fill="none" stroke="#CBDFE0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M740 675H1260" fill="none" stroke="#21878A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 15" />
+<path d="M740 675H1260" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1400 675H1765" fill="none" stroke="#CBDFE0" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1400 675H1765" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 12" />
+<path d="M1400 675H1765" fill="none" stroke="#21878A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<use href="#home" x="100" y="493" width="165" height="138" />
+<use href="#phone" x="285" y="550" width="39" height="67" />
+<use href="#wheelchair" x="274" y="617" width="45" height="51" />
+<text x="190" y="435" font-size="25" fill="#006D73" font-weight="700" text-anchor="middle">9:00前到院</text>
+<text x="190" y="724" font-size="25" fill="#124C55" font-weight="650" text-anchor="middle">居住地</text>
+<text x="190" y="764" font-size="22" fill="#526F73" font-weight="400" text-anchor="middle">时限与服务偏好</text>
+<use href="#shuttle" x="440" y="583" width="145" height="87" />
+<text x="510" y="554" font-size="23" fill="#006D73" font-weight="650" text-anchor="middle">按需接驳与合乘</text>
+<use href="#station" x="626" y="555" width="160" height="110" />
+<text x="705" y="726" font-size="24" fill="#124C55" font-weight="650" text-anchor="middle">城市A枢纽</text>
+<use href="#train" x="900" y="606" width="218" height="67" />
+<text x="1010" y="735" font-size="25" fill="#006D73" font-weight="700" text-anchor="middle">新一代高速运输</text>
+<text x="1010" y="774" font-size="21" fill="#526F73" font-weight="400" text-anchor="middle">班次与接驳联合排程</text>
+<path d="M705 550V440H1330V520" fill="none" stroke="#21878A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="10 8" />
+<use href="#evtol" x="935" y="354" width="150" height="82" />
+<text x="1035" y="492" font-size="23" fill="#006D73" font-weight="650" text-anchor="middle">限定场景低空接续</text>
+<path d="M460 675V885H620V675" fill="none" stroke="#CBDFE0" stroke-width="25" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M460 675V885H620V675" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 12" />
+<path d="M460 675V885H620V675" fill="none" stroke="#21878A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<use href="#pod" x="445" y="813" width="101" height="72" />
+<use href="#pod" x="550" y="813" width="101" height="72" />
+<path d="M543 872H553" fill="none" stroke="#006D73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="547" y="943" font-size="23" fill="#006D73" font-weight="650" text-anchor="middle">发车前自动编组</text>
+<path d="M800 675V875H1230V675" fill="none" stroke="#CBDFE0" stroke-width="25" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M800 675V875H1230V675" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 12" />
+<path d="M800 675V875H1230V675" fill="none" stroke="#21878A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<use href="#pod" x="922" y="799" width="112" height="80" />
+<path d="M865 805Q978 785 1090 805M865 894H1090" fill="none" stroke="#21878A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" />
+<text x="1030" y="943" font-size="23" fill="#006D73" font-weight="650" text-anchor="middle">局部胶囊 / 地下接驳</text>
+<use href="#station" x="1237" y="535" width="182" height="127" />
+<use href="#lift" x="1310" y="601" width="44" height="58" />
+<text x="1328" y="726" font-size="24" fill="#124C55" font-weight="650" text-anchor="middle">城市B枢纽</text>
+<use href="#check" x="1404" y="594" width="28" height="28" />
+<text x="1510" y="535" font-size="22" fill="#006D73" font-weight="650" text-anchor="middle">换乘资源同步就绪</text>
+<use href="#shuttle" x="1492" y="587" width="138" height="83" />
+<use href="#hospital" x="1720" y="529" width="123" height="134" />
+<use href="#wheelchair" x="1666" y="618" width="42" height="48" />
+<use href="#check" x="1822" y="675" width="28" height="28" />
+<text x="1770" y="726" font-size="25" fill="#124C55" font-weight="650" text-anchor="middle">医院到门</text>
+<text x="1555" y="785" font-size="23" fill="#006D73" font-weight="650" text-anchor="middle">晚点后协商等待或改接</text>
+<text x="1555" y="827" font-size="21" fill="#526F73" font-weight="400" text-anchor="middle">确认运力、时窗与接送结果</text>
+<path d="M1347 850H1688V746" fill="none" stroke="#21878A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="5 8" />
+<g data-number="1"><circle cx="338" cy="550" r="20" fill="#124C55" /><text x="338" y="558" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">1</text></g>
+<g data-number="2"><circle cx="670" cy="515" r="20" fill="#124C55" /><text x="670" y="523" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">2</text></g>
+<g data-number="3"><circle cx="1450" cy="725" r="20" fill="#124C55" /><text x="1450" y="733" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">3</text></g>
+<g data-tech-id="passenger-2-0" data-tech-code="1" data-tech-category="环节技术" data-tech-conditions="信息 规则" data-tech-label="个体意图反演与反馈式交通行为建模" tabindex="0" role="button" aria-label="1 个体意图反演与反馈式交通行为建模；信息、规则"><title>个体意图反演与反馈式交通行为建模</title><desc>识别到达时限、无障碍需求等必要条件，以及费用、等候和换乘偏好，形成可执行的出行任务。
+研究旅客对高速运输、限定场景低空及局部胶囊接驳方案的选择响应，将接受、拒绝和实际乘行反馈用于需求更新；保留旅客选择与必要确认。</desc><rect x="319" y="531" width="38" height="38" fill="transparent" pointer-events="all" /></g>
+<g data-tech-id="passenger-2-1" data-tech-code="2" data-tech-category="环节技术" data-tech-conditions="物理 信息 组织" data-tech-label="大规模个体需求与异构运力双向动态匹配" tabindex="0" role="button" aria-label="2 大规模个体需求与异构运力双向动态匹配；物理、信息、组织"><title>大规模个体需求与异构运力双向动态匹配</title><desc>将道路接驳、新一代高速运输、限定场景低空和局部胶囊运输纳入统一运力表达，明确运行域、班次、座位、起降点和接驳容量。
+联合求解按需合乘、接驳调度和运行前自动编组的容量配置，在车辆、站点和安全约束下匹配旅客需求，并预留已受理行程所需资源。</desc><rect x="651" y="496" width="38" height="38" fill="transparent" pointer-events="all" /></g>
+<g data-tech-id="passenger-2-2" data-tech-code="3" data-tech-category="环节技术" data-tech-conditions="信息 组织 规则" data-tech-label="跨方式运输时空同步与可靠接续" tabindex="0" role="button" aria-label="3 跨方式运输时空同步与可靠接续；信息、组织、规则"><title>跨方式运输时空同步与可靠接续</title><desc>联合预测轨道到发、站内移动、低空起降及地面接驳的时间波动，预留换乘、辅助服务与接续运力。
+根据到达时限和实际资源确认结果协调等待、改派与替代接续；超出常规授权范围的方案交由人员确认，并以实际接送结果核验完成。</desc><rect x="1431" y="706" width="38" height="38" fill="transparent" pointer-events="all" /></g>
 </svg>

@@ -161,8 +161,8 @@
 <circle cx="1132" cy="703" r="4" fill="#657783" stroke="#657783" stroke-width="1" />
 <path d="M1132 708L1127 717L1139 719" fill="none" stroke="#657783" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
 <g data-number="7"><circle cx="781" cy="483" r="20" fill="#124C55" /><text x="781" y="491" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">7</text></g>
-<g data-tech-id="high-flow-point" data-tech-code="7" data-tech-category="环节技术" data-tech-conditions="信息 组织" data-tech-label="混合交通流非线性动力学与稳定性优化" tabindex="0" role="button" aria-label="7 混合交通流非线性动力学与稳定性优化；信息、组织"><title>混合交通流非线性动力学与稳定性优化</title><desc>传统交通流理论主要建立在人类驾驶行为基础上。不同自动驾驶渗透率、不同驾驶策略、不同通信条件下的混合交通流，可能具有不同的稳定性、容量和拥堵传播特征。
-底层突破：建立异质交通主体微观交互与宏观交通流状态之间的理论关系。</desc><rect x="757" y="459" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<g data-tech-id="high-flow-point" data-tech-code="7" data-tech-category="环节技术" data-tech-conditions="信息 组织" data-tech-label="混合交通流非线性动力学与稳定性优化" tabindex="0" role="button" aria-label="7 混合交通流非线性动力学与稳定性优化；信息、组织"><title>混合交通流非线性动力学与稳定性优化</title><desc>研究人驾与自动驾驶车辆在跟驰、换道和起步中的交互，辨识参与比例、车辆分布与通信时延对容量、交通波和拥堵传播的影响。
+联合调整可协同车辆的速度与路口信号，保持人驾、行人和慢行交通的明确通行规则，验证局部协同改善整体稳定性的条件。</desc><rect x="757" y="459" width="48" height="48" fill="transparent" pointer-events="all" /></g>
 <text x="1123" y="528" font-size="22" font-weight="400" fill="#566B78" text-anchor="start" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">保留人驾、慢行的明确信号与路权</text>
 <text x="182" y="773" font-size="22" font-weight="400" fill="#566B78" text-anchor="start" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">路缘</text>
 <rect x="278" y="741" width="210" height="53" fill="#DDEEEE" stroke="#21878A" stroke-width="2" rx="0" stroke-dasharray="7 4" />
@@ -172,9 +172,8 @@
 <rect x="672" y="741" width="102" height="53" fill="#DDEEEE" stroke="#21878A" stroke-width="2" rx="0" stroke-dasharray="7 4" />
 <text x="723.0" y="775" font-size="23" font-weight="650" fill="#006D73" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">停靠</text>
 <g data-number="8"><circle cx="786" cy="769" r="20" fill="#124C55" /><text x="786" y="777" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">8</text></g>
-<g data-tech-id="high-space-point" data-tech-code="8" data-tech-category="环节技术" data-tech-conditions="物理 信息 组织 规则" data-tech-label="交通空间可重构表达与安全切换" tabindex="0" role="button" aria-label="8 交通空间可重构表达与安全切换；物理、信息、组织、规则"><title>交通空间可重构表达与安全切换</title><desc>过去道路空间基本是交通流模型的固定边界条件。未来车道用途、路侧功能、装卸区、接驳区等可能在合理约束下动态变化，交通空间本身也将成为决策变量。
-底层突破：从固定交通网络上的流量优化，转向交通流与网络空间结构的联合优化。
-多目标路权配置与安全机制设计</desc><rect x="762" y="745" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<g data-tech-id="high-space-point" data-tech-code="8" data-tech-category="环节技术" data-tech-conditions="物理 信息 组织 规则" data-tech-label="交通空间可重构表达与安全切换" tabindex="0" role="button" aria-label="8 交通空间可重构表达与安全切换；物理、信息、组织、规则"><title>交通空间可重构表达与安全切换</title><desc>统一表达车道、路缘、装卸与接驳空间的用途、容量、时窗和转换条件，联合优化信号、路权与空间分配。
+将行人过街、现场净空、下游排队和作业隔离纳入切换约束，根据客货需求调整空间用途，并核验切换结果。</desc><rect x="762" y="745" width="48" height="48" fill="transparent" pointer-events="all" /></g>
 <text x="278" y="832" font-size="22" font-weight="650" fill="#006D73" text-anchor="start" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">同一段路缘分时服务不同运输任务</text>
 <text x="278" y="871" font-size="21" font-weight="400" fill="#566B78" text-anchor="start" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">清空与过渡条件满足后切换用途</text>
 <path d="M612 444H745V704H624" fill="none" stroke="#006D73" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="7 7" />
@@ -183,27 +182,33 @@
 <circle cx="799" cy="452" r="5" fill="#006D73" stroke="#006D73" stroke-width="2" />
 <circle cx="1105" cy="758" r="5" fill="#006D73" stroke="#006D73" stroke-width="2" />
 <circle cx="1800" cy="758" r="5" fill="#006D73" stroke="#006D73" stroke-width="2" />
-<text x="1218" y="790" font-size="23" font-weight="650" fill="#124C55" text-anchor="start" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">跨片区、多方式动态协调</text>
-<path d="M1250 845L1430 845" fill="none" stroke="#21878A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M1430 845L1610 845" fill="none" stroke="#21878A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M1610 845L1790 845" fill="none" stroke="#21878A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1218" y="790" font-size="23" font-weight="650" fill="#124C55" text-anchor="start" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">在线推演与跨区域联动</text>
+<path d="M1250 845L1385 845" fill="none" stroke="#21878A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1385 845L1520 845" fill="none" stroke="#21878A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1520 845L1655 845" fill="none" stroke="#21878A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1655 845L1790 845" fill="none" stroke="#21878A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
 <circle cx="1250" cy="845" r="9" fill="#006D73" stroke="#21878A" stroke-width="2" />
 <text x="1250" y="875" font-size="20" font-weight="400" fill="#566B78" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">道路</text>
-<circle cx="1430" cy="845" r="9" fill="#006D73" stroke="#21878A" stroke-width="2" />
-<text x="1430" y="875" font-size="20" font-weight="400" fill="#566B78" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">公交</text>
-<circle cx="1610" cy="845" r="9" fill="#006D73" stroke="#21878A" stroke-width="2" />
-<text x="1610" y="875" font-size="20" font-weight="400" fill="#566B78" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">轨道</text>
+<circle cx="1385" cy="845" r="9" fill="#006D73" stroke="#21878A" stroke-width="2" />
+<text x="1385" y="875" font-size="20" font-weight="400" fill="#566B78" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">公交</text>
+<circle cx="1520" cy="845" r="9" fill="#006D73" stroke="#21878A" stroke-width="2" />
+<text x="1520" y="875" font-size="20" font-weight="400" fill="#566B78" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">轨道</text>
+<circle cx="1655" cy="845" r="9" fill="#006D73" stroke="#21878A" stroke-width="2" />
+<text x="1655" y="875" font-size="20" font-weight="400" fill="#566B78" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">低空</text>
 <circle cx="1790" cy="845" r="9" fill="#006D73" stroke="#21878A" stroke-width="2" />
 <text x="1790" y="875" font-size="20" font-weight="400" fill="#566B78" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">邻区</text>
 <path d="M1250 915H1774" fill="none" stroke="#006D73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
-<text x="1512" y="949" font-size="21" font-weight="400" fill="#006D73" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">客流、班次与区域准入联动</text>
+<text x="1512" y="949" font-size="21" font-weight="400" fill="#006D73" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">班次、起降时隙与区域准入联动</text>
+<path d="M1650 425H1820M1672 397L1790 350M1672 350L1790 397" fill="none" stroke="#21878A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="1672" cy="350" r="15" fill="#FFFFFF" stroke="#21878A" stroke-width="2" />
+<circle cx="1790" cy="350" r="15" fill="#FFFFFF" stroke="#21878A" stroke-width="2" />
+<circle cx="1672" cy="397" r="15" fill="#FFFFFF" stroke="#21878A" stroke-width="2" />
+<circle cx="1790" cy="397" r="15" fill="#FFFFFF" stroke="#21878A" stroke-width="2" />
+<rect x="1715" y="358" width="35" height="31" fill="#DDEEEE" stroke="#006D73" stroke-width="2" rx="5" />
+<text x="1735" y="481" font-size="21" font-weight="650" fill="#006D73" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">限定场景起降点</text>
 <g data-number="9"><circle cx="1179" cy="781" r="20" fill="#124C55" /><text x="1179" y="789" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">9</text></g>
-<g data-tech-id="high-network-point" data-tech-code="9" data-tech-category="环节技术" data-tech-conditions="信息 组织" data-tech-label="多尺度交通网络分布式协同优化" tabindex="0" role="button" aria-label="9 多尺度交通网络分布式协同优化；信息、组织"><title>多尺度交通网络分布式协同优化</title><desc>跨区域、跨方式动态协调
-底层突破：从固定交通网络上的流量优化，转向交通流与网络空间结构的联合优化。
-跨场景、跨域多目标资源动态配置
-在共享资源有限、各场景目标冲突的条件下，如何实现全系统资源的合理配置？
-这里的资源不只是车辆和道路，还包括时间、路权、枢纽、能源、通信和算力。
-关键突破是异构资源统一建模、跨场景多目标联合优化、动态优先级机制与公平性保障。</desc><rect x="1155" y="757" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<g data-tech-id="high-network-point" data-tech-code="9" data-tech-category="环节技术" data-tech-conditions="信息 组织" data-tech-label="多尺度交通网络分布式协同优化" tabindex="0" role="button" aria-label="9 多尺度交通网络分布式协同优化；信息、组织"><title>多尺度交通网络分布式协同优化</title><desc>建立车辆、路口、走廊与区域网络之间的状态和容量联系，在线推演局部调控对相邻区域及其他方式的影响。
+联动轨道到发、公交接驳、限定场景低空起降时隙与区域准入，通过智能体辅助协商形成一致方案；常规任务按权限执行，运行反馈用于滚动调整。</desc><rect x="1155" y="757" width="48" height="48" fill="transparent" pointer-events="all" /></g>
 <text x="85" y="938" font-size="21" font-weight="400" fill="#566B78" text-anchor="start" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">人驾车</text>
 <g transform="translate(174 930)">
 <rect x="0" y="-14.5" width="55" height="29" fill="#E9EDF0" stroke="#657783" stroke-width="2" rx="5" />

@@ -68,7 +68,7 @@
 <use href="#pallet" x="345" y="659" width="78" height="58" />
 <text x="209" y="771" font-size="26" fill="#124C55" font-weight="650" text-anchor="middle">零部件产地</text>
 <use href="#truck-auto" x="645" y="419" width="150" height="86" />
-<text x="736" y="557" font-size="24" fill="#124C55" font-weight="750" text-anchor="middle">急件</text>
+<text x="736" y="557" font-size="24" fill="#124C55" font-weight="750" text-anchor="middle">无人干线急运</text>
 <circle cx="946" cy="503" r="25" fill="#FFFFFF" stroke="#21878A" stroke-width="2" />
 <path d="M935 492L957 514M957 492L935 514" stroke="#21878A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
 <text x="947" y="568" font-size="22" fill="#526F73" font-weight="400" text-anchor="middle">原通道受阻</text>
@@ -81,13 +81,16 @@
 <use href="#train" x="727" y="821" width="197" height="67" />
 <use href="#truck-auto" x="980" y="638" width="123" height="70" />
 <text x="875" y="926" font-size="24" fill="#124C55" font-weight="650" text-anchor="middle">普货公铁集运</text>
-<text x="1214" y="921" font-size="24" fill="#124C55" font-weight="650" text-anchor="middle">下枢纽换装</text>
+<text x="1214" y="921" font-size="24" fill="#124C55" font-weight="650" text-anchor="middle">自动装卸与交接</text>
 <use href="#charge" x="728" y="648" width="111" height="98" />
+<text x="780" y="790" font-size="22" fill="#006D73" font-weight="650" text-anchor="middle">订单、电量与补能联排</text>
+<text x="209" y="817" font-size="21" fill="#526F73" font-weight="400" text-anchor="middle">仓储出库与供料时窗</text>
 <use href="#van" x="1331" y="786" width="114" height="81" />
+<text x="1445" y="914" font-size="22" fill="#006D73" font-weight="650" text-anchor="middle">无人末端接力</text>
 <path d="M1307 441H1428V391H1707V525" stroke="#21878A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="10 8" />
 <use href="#drone" x="1460" y="354" width="131" height="77" />
 <use href="#parcel" x="1511" y="429" width="28" height="27" />
-<text x="1451" y="483" font-size="22" fill="#526F73" font-weight="400" text-anchor="middle">急件可选直送</text>
+<text x="1451" y="483" font-size="22" fill="#526F73" font-weight="400" text-anchor="middle">低空急件接续</text>
 <use href="#factory" x="1635" y="544" width="223" height="156" />
 <use href="#robot" x="1666" y="697" width="56" height="68" />
 <use href="#check" x="1737" y="709" width="32" height="32" />
@@ -105,21 +108,15 @@
 <circle cx="1648" cy="900" r="10" fill="#FFFFFF" stroke="#21878A" stroke-width="2" />
 <circle cx="1648" cy="900" r="3" fill="#21878A" stroke="#21878A" stroke-width="2" />
 <g data-number="4"><circle cx="378" cy="625" r="20" fill="#124C55" /><text x="378" y="633" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">4</text></g>
-<g data-tech-id="1" data-tech-code="4" data-tech-category="环节技术" data-tech-conditions="信息 组织" data-tech-label="多尺度货流聚合与动态集拼优化" tabindex="0" role="button" aria-label="4 多尺度货流聚合与动态集拼优化；信息、组织"><title>多尺度货流聚合与动态集拼优化</title><desc>海量货物具有不同的交付时间、重量、体积、温控、安全要求。如何将个体货物任务动态聚合成干线运输需求，再分解到支线和末端，是全链条无人货运的基础。
-底层突破：货物任务尺度与运输资源尺度之间的动态转换机制。</desc><rect x="354" y="601" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<g data-tech-id="1" data-tech-code="4" data-tech-category="环节技术" data-tech-conditions="信息 组织" data-tech-label="多尺度货流聚合与动态集拼优化" tabindex="0" role="button" aria-label="4 多尺度货流聚合与动态集拼优化；信息、组织"><title>多尺度货流聚合与动态集拼优化</title><desc>联合考虑货物体积、重量、温控、仓储出库与生产供料时窗，将订单聚合为干线任务，再分解到支线和末端。
+研究拆批、集拼和配载联动，使货流粒度适配无人货车、公铁联运及限定场景无人机运输的载荷和容量。</desc><rect x="354" y="601" width="48" height="48" fill="transparent" pointer-events="all" /></g>
 <path d="M378 640V654" stroke="#21878A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
 <g data-number="5"><circle cx="1080" cy="807" r="20" fill="#124C55" /><text x="1080" y="815" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">5</text></g>
-<g data-tech-id="2" data-tech-code="5" data-tech-category="环节技术" data-tech-conditions="物理 信息 组织 规则" data-tech-label="异构具身装备协同与跨方式时空同步" tabindex="0" role="button" aria-label="5 异构具身装备协同与跨方式时空同步；物理、信息、组织、规则"><title>异构具身装备协同与跨方式时空同步</title><desc>无人重卡、无人配送车、无人机和装卸机器人各自能够运行，不代表它们能够共同完成一个运输任务。真正困难的是不同装备间的时空同步、物理接口适配、货物状态交接与责任转移。
-底层突破：异构具身智能体之间的任务接力与物理协作机制。</desc><rect x="1056" y="783" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<g data-tech-id="2" data-tech-code="5" data-tech-category="环节技术" data-tech-conditions="物理 信息 组织 规则" data-tech-label="异构具身装备协同与跨方式时空同步" tabindex="0" role="button" aria-label="5 异构具身装备协同与跨方式时空同步；物理、信息、组织、规则"><title>异构具身装备协同与跨方式时空同步</title><desc>研究无人车辆、装卸机器人、场站设备和末端配送装备的到位同步、接口适配、协同操作及实物交接确认。
+将车辆电量、补能时长、工位功率及装卸窗口纳入作业排程，在人员监管和安全隔离条件下连续完成干支末端接力。</desc><rect x="1056" y="783" width="48" height="48" fill="transparent" pointer-events="all" /></g>
 <path d="M1095 807L1110 820" stroke="#21878A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
 <g data-number="6"><circle cx="857" cy="464" r="20" fill="#124C55" /><text x="857" y="472" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">6</text></g>
-<g data-tech-id="3" data-tech-code="6" data-tech-category="环节技术" data-tech-conditions="信息 组织" data-tech-label="同步多式联运与动态货运路径重构" tabindex="0" role="button" aria-label="6 同步多式联运与动态货运路径重构；信息、组织"><title>同步多式联运与动态货运路径重构</title><desc>运输方式不再必须在运输任务开始前确定，而是根据实际运力、枢纽状态、风险与交付要求动态调整。
-底层突破：跨运输方式、跨运营主体的动态网络流优化。
-交通—能源耦合建模与联合优化
-大规模电动无人货运可能同时受到道路容量、货物交付时限、车辆剩余电量、充电功率、电网负荷等多重约束。
-底层突破：将货物流、运力流和能源流纳入统一的耦合系统，实现联合动态配置。
-交通、能源、信息、算力多网耦合与协同运行
-交通系统对其他网络的依赖不断增强，如何实现多网联合优化并防止跨网风险传播？
-需要突破多层异构网络表征、跨网络供需耦合机理、多时间尺度联合调度、跨网级联失效分析以及网络功能重构技术。</desc><rect x="833" y="440" width="48" height="48" fill="transparent" pointer-events="all" /></g>
+<g data-tech-id="3" data-tech-code="6" data-tech-category="环节技术" data-tech-conditions="信息 组织" data-tech-label="同步多式联运与动态货运路径重构" tabindex="0" role="button" aria-label="6 同步多式联运与动态货运路径重构；信息、组织"><title>同步多式联运与动态货运路径重构</title><desc>联合调整运输方式、货运路径和补能计划，满足班次、换装容量、车辆电量、充电功率和交付时窗约束。
+通道受阻或换装资源变化时，保留已执行区段，协调替代枢纽和接收资源，在常规授权范围内重排后续运输链。</desc><rect x="833" y="440" width="48" height="48" fill="transparent" pointer-events="all" /></g>
 <path d="M857 479L835 495" stroke="#21878A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
 </svg>
