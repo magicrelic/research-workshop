@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" role="img" aria-labelledby="title desc">
-<title id="title">货物运输·第3阶段：体系重构</title>
-<desc id="desc">模块化载运单元在开放网络中接力流转，生产、运输与使用共同组织。</desc>
+<title id="title">货物运输·第3阶段：完全自主</title>
+<desc id="desc">面向全要素自主协同，生产、运输、设施、能源与服务通过智能体连接。</desc>
 <defs>
 <style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif} .halo{paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round}</style>
 <marker id="arrow-blue" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#6F889B"/></marker>
@@ -30,9 +30,9 @@
 <marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#6F889B"/></marker>
 </defs>
 <rect x="0" y="0" width="1920" height="1200" fill="#FFFFFF" stroke="none" rx="0" stroke-width="1.5" />
-<text x="52" y="67" font-size="39" fill="#24485F" font-weight="750" text-anchor="start" >货物运输  /  第3阶段  体系重构</text>
-<text x="52" y="114" font-size="25" fill="#637887" font-weight="400" text-anchor="start" >模块化载运单元在开放网络中接力流转，生产、运输与使用共同组织</text>
-<text x="1868" y="64" font-size="25" fill="#087F82" font-weight="700" text-anchor="end" >系统结构变化</text>
+<text x="52" y="67" font-size="39" fill="#24485F" font-weight="750" text-anchor="start" >货物运输  /  第3阶段  完全自主</text>
+<text x="52" y="114" font-size="25" fill="#637887" font-weight="400" text-anchor="start" >面向全要素自主协同，生产、运输、设施、能源与服务通过智能体连接</text>
+<text x="1868" y="64" font-size="25" fill="#087F82" font-weight="700" text-anchor="end" >体系自主运行</text>
 <path d="M52 139H1868" stroke="#D3DEE6" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
 <g data-role="change" data-factors="信息 组织">
 <text x="58" y="188" font-size="28" fill="#087F82" font-weight="750" text-anchor="start" >生产与使用共同决定物流</text>

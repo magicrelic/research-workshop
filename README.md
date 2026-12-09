@@ -10,7 +10,7 @@
 
 ## 交通演进与研发战略
 
-[交通演进与研发战略（公网）](https://transagent.sutpc.com/subapp/research-workshop/technology/) · [GitHub Pages](https://magicrelic.github.io/research-workshop/technology/)。目录仅设两级：“交通系统演进”下为总体研究框架、回望历史、展望未来和主要研究资料；“未来交通场景”下为货物运输。货运页面包含三阶段要素与能力对照表及三张独立SVG，支持按阶段跳转和打开矢量原图。Word总框架仅用于确定目录，不作为网页正文，也不为尚无正文的章节设置入口。
+[交通演进与研发战略（公网）](https://transagent.sutpc.com/subapp/research-workshop/technology/) · [GitHub Pages](https://magicrelic.github.io/research-workshop/technology/)。目录仅设两级：“交通系统演进”下为总体研究框架、回望历史、展望未来和主要研究资料；“未来交通场景”下为货物运输。货运页面包含三阶段要素与能力对照表及三张独立SVG，按部分自主、高度自主、完全自主切换，一次展示一张图，支持打开矢量原图。Word总框架仅用于确定目录，不作为网页正文，也不为尚无正文的章节设置入口。
 
 公开来源位于`content/technology/`：`part-one.md`保留压缩包中的第一部分V2完整原文，`freight-stages.md`维护货运三阶段内容，`reader.json`维护两级目录及Markdown页面来源。深层标题留在正文，不生成第三层标签。构建按原文章节切分页面，保留全部正文、表格、原图、图注、资料链接和文末说明；图片及脚本样式使用内容版本地址。首页直接展示第一部分，各章节拥有独立地址，与主站一起发布。
 
