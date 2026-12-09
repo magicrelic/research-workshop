@@ -18,7 +18,7 @@ GROUPS = (
     ("产业机会与研发布局", ("industry",)),
 )
 FIGURES = ("scene01_passenger_proactive.svg", "scene02_freight_autonomous.svg", "scene03_traffic_adaptive.svg",
-           "scene04_resilience.png", "research_system.png")
+           "scene04_resilience_autonomous.svg", "research_system.png")
 STATIC = ("reader.css", "reader.js")
 OUTPUT_FILES = ({slug + ".html" for _, slugs in GROUPS for slug in slugs}
                 | {"figures/" + f for f in FIGURES} | set(STATIC))

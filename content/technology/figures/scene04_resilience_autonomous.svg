@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img" aria-labelledby="title description">
+  <title id="title">交通设施自主运维与系统韧性保障</title>
+  <desc id="description">未来运维利用设施监测、环境观测和自主巡检预判风险，按需组织养护。暴雨期间桥梁受损，系统依据工程评价和授权条件隔离桥段，计算剩余服务能力，通过备用桥、应急优先和接驳维持医院及社区的基本运输服务。维修装备与保通资源协同安排，工程复核后分段开放，依据实际可达性与服务水平回验恢复效果。规划建设、运营养护与服务回验构成反馈。六处蓝色引线标注状态重构、性态反演与风险预测、剩余能力、级联影响推演、修复保通求解及虚实验证。曲线和运行状态为情景示意。</desc>
+  <defs>
+    <style>
+      text { font-family: "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #193b4b; }
+      .heading { font-size: 27px; font-weight: 700; }
+      .action { font-size: 25px; font-weight: 700; fill: #087d78; }
+      .label { font-size: 22px; }
+      .muted { fill: #71858f; }
+      .technology { font-size: 24px; font-weight: 650; fill: #245d84; }
+      .reference { font-size: 20px; fill: #245d84; }
+      .leader { fill: none; stroke: #245d84; stroke-width: 2; }
+      .feedback { fill: none; stroke: #087d78; stroke-width: 3; marker-end: url(#arrow); }
+      .status { font-size: 20px; font-weight: 650; fill: #087d78; }
+      .warning { fill: #b85235; }
+      .place { font-size: 22px; paint-order: stroke; stroke: #fff; stroke-width: 5px; stroke-linejoin: round; }
+      a:hover text { text-decoration: underline; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 5 L0 10 Z" fill="#087d78"/></marker>
+    <marker id="gray-arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 4 L0 8 Z" fill="#a6b3bb"/></marker>
+    <symbol id="order" viewBox="0 0 55 60"><rect x="6" y="6" width="43" height="49" rx="4" fill="#fff" stroke="#9aaab3" stroke-width="3"/><path d="M17 20 H39 M17 31 H39 M17 42 H32" stroke="#aebdc5" stroke-width="3"/></symbol>
+    <symbol id="drone" viewBox="0 0 108 74">
+      <path d="M4 35 H104 M17 14 L91 57 M17 57 L91 14" stroke="#39729d" stroke-width="4"/>
+      <rect x="40" y="25" width="28" height="21" rx="5" fill="#39729d"/>
+      <path d="M48 46 V58 H60 V46" fill="#193b4b"/>
+      <g fill="#fff" stroke="#39729d" stroke-width="3"><circle cx="17" cy="14" r="12"/><circle cx="91" cy="14" r="12"/><circle cx="17" cy="57" r="12"/><circle cx="91" cy="57" r="12"/></g>
+    </symbol>
+    <symbol id="sensor" viewBox="0 0 34 34"><circle cx="17" cy="17" r="13" fill="#fff" stroke="#087d78" stroke-width="3"/><circle cx="17" cy="17" r="5" fill="#087d78"/><path d="M5 3 Q17 -4 29 3" fill="none" stroke="#087d78" stroke-width="2"/></symbol>
+    <symbol id="van" viewBox="0 0 132 70">
+      <path d="M5 7 H90 L126 32 V54 H5 Z" fill="#087d78" stroke="#193b4b" stroke-width="2"/>
+      <rect x="20" y="16" width="31" height="26" rx="3" fill="#e0edf2"/><path d="M91 17 H96 L116 33 H91 Z" fill="#e0edf2"/>
+      <circle cx="29" cy="59" r="9" fill="#193b4b"/><circle cx="103" cy="59" r="9" fill="#193b4b"/>
+    </symbol>
+    <symbol id="bus" viewBox="0 0 132 64">
+      <rect x="3" y="6" width="126" height="47" rx="9" fill="#39729d" stroke="#193b4b" stroke-width="2"/>
+      <path d="M18 17 H35 M46 17 H63 M74 17 H91 M102 17 H116" stroke="#e0edf2" stroke-width="18"/>
+      <circle cx="28" cy="55" r="8" fill="#193b4b"/><circle cx="106" cy="55" r="8" fill="#193b4b"/>
+    </symbol>
+    <symbol id="barrier" viewBox="0 0 52 64">
+      <path d="M8 15 V61 M44 15 V61" stroke="#7c94a1" stroke-width="4"/>
+      <rect x="2" y="17" width="48" height="16" rx="3" fill="#fff0e7" stroke="#bd6347" stroke-width="2"/>
+      <path d="M7 18 L18 32 M24 18 L35 32 M41 18 L49 28" stroke="#bd6347" stroke-width="5"/>
+    </symbol>
+    <symbol id="check" viewBox="0 0 28 28"><circle cx="14" cy="14" r="13" fill="#e7f4ee" stroke="#087d78" stroke-width="2"/><path d="M7 14 L12 19 L21 9" fill="none" stroke="#087d78" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="worker" viewBox="0 0 40 72">
+      <circle cx="20" cy="12" r="9" fill="#e4b998"/><path d="M8 10 Q8 -3 20 0 Q32 0 32 10 Z" fill="#39729d"/>
+      <path d="M11 29 H29 L33 51 H7 Z" fill="#39729d"/><path d="M15 51 L13 69 M26 51 L28 69" stroke="#193b4b" stroke-width="6" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+  <rect width="1400" height="1120" fill="#fff"/>
+  <rect x="18" y="12" width="1364" height="116" rx="8" fill="#f2f5f7"/>
+  <text x="40" y="56" class="heading muted">常规运维</text>
+  <text x="40" y="91" class="label muted">以设施修复为主</text>
+  <g text-anchor="middle">
+    <use href="#order" x="351" y="25" width="45" height="49"/><text x="374" y="109" class="label muted">定期抽检</text>
+    <use href="#order" x="751" y="25" width="45" height="49"/><text x="774" y="109" class="label muted">故障报修</text>
+    <use href="#order" x="1151" y="25" width="45" height="49"/><text x="1174" y="109" class="label muted">逐段恢复</text>
+  </g>
+  <path d="M435 55 H706 M835 55 H1106" fill="none" stroke="#a6b3bb" stroke-width="2" marker-end="url(#gray-arrow)"/>
+  <text x="30" y="178" class="heading">未来运维与韧性</text>
+  <text x="285" y="178" class="label muted">系统自主执行，人监督并作重大决策</text>
+  <path d="M30 197 H1370" stroke="#d0e1e4" stroke-width="2"/>
+  <text x="30" y="242" class="action">故障前，风险已预警</text>
+  <text x="475" y="242" class="action">设施受损，服务仍接续</text>
+  <text x="970" y="242" class="action">修复后，按服务回验</text>
+
+  <a href="../research.html#R02"><text x="30" y="300" class="technology">多源状态重构</text><text x="30" y="330" class="reference">R02</text></a>
+  <a href="../research.html#R08"><text x="475" y="300" class="technology">性态反演与风险预测</text><text x="475" y="330" class="reference">R08</text></a>
+  <a href="../research.html#R04"><text x="970" y="300" class="technology">剩余服务能力计算</text><text x="970" y="330" class="reference">R04</text></a>
+
+  <!-- A field measurement trend and its forecast inform pre-emptive maintenance. -->
+  <path d="M75 384 V473 H325" stroke="#afc2cc" stroke-width="2" fill="none"/>
+  <path d="M80 464 L120 460 L160 450 L185 443" stroke="#087d78" stroke-width="4" fill="none"/>
+  <path d="M185 443 Q230 420 265 408 L310 392" stroke="#bd6347" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+  <text x="113" y="416" class="reference">实测</text><text x="251" y="385" class="reference warning">预测</text>
+  <rect x="575" y="365" width="180" height="494" rx="8" fill="#dceef4"/>
+  <path d="M586 388 Q619 374 652 388 T742 388 M586 612 Q619 598 652 612 T742 612 M586 839 Q619 825 652 839 T742 839" fill="none" stroke="#a5ccdc" stroke-width="3"/>
+
+  <path d="M70 515 H1338 M260 515 V740 H1295 M1080 740 V515" stroke="#b4c6ce" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M70 515 H1338 M260 515 V740 H1295 M1080 740 V515" stroke="#fff" stroke-width="2" stroke-dasharray="16 11" fill="none"/>
+  <rect x="520" y="488" width="300" height="54" rx="5" fill="#d9e5e9" stroke="#7c9eac" stroke-width="2"/>
+  <path d="M535 498 H805 M535 532 H805" stroke="#7d98a7" stroke-width="4"/>
+  <path d="M552 542 V599 M648 542 V599 M788 542 V599" stroke="#99b5c1" stroke-width="12"/>
+  <path d="M688 488 L671 505 L693 521 L677 542" fill="none" stroke="#bd6347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#sensor" x="532" y="471" width="34" height="34"/>
+  <use href="#sensor" x="772" y="525" width="34" height="34"/>
+  <use href="#drone" x="370" y="379" width="108" height="74"/>
+  <path d="M426 439 L532 485 L472 476 Z" fill="#39729d" opacity=".09"/>
+  <path d="M426 439 L549 488" stroke="#39729d" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+  <use href="#barrier" x="472" y="478" width="48" height="59"/>
+  <use href="#barrier" x="820" y="478" width="48" height="59"/>
+  <text x="670" y="582" class="label warning" text-anchor="middle">受损段已隔离</text>
+
+  <!-- A second bridge preserves essential access while the damaged link is isolated. -->
+  <rect x="520" y="714" width="300" height="55" rx="5" fill="#e0eee9" stroke="#7c9eac" stroke-width="2"/>
+  <path d="M535 724 H805 M535 760 H805" stroke="#7d98a7" stroke-width="4"/>
+  <path d="M552 769 V827 M648 769 V827 M788 769 V827" stroke="#99b5c1" stroke-width="12"/>
+  <path d="M98 515 H260 V740 H1080 V515 H1218" fill="none" stroke="#087d78" stroke-width="7" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M1080 740 H1287" class="feedback"/>
+  <use href="#van" x="644" y="675" width="126" height="67"/>
+  <path d="M714 691 V714 M703 702 H725" stroke="#fff" stroke-width="6"/>
+  <text x="685" y="797" class="status" text-anchor="middle">备用通道，应急优先</text>
+  <rect x="1218" y="404" width="126" height="104" rx="4" fill="#d9e8ed" stroke="#7c9eac" stroke-width="2"/>
+  <path d="M1279 414 V439 M1267 426 H1291" stroke="#39729d" stroke-width="7"/>
+  <path d="M1235 457 H1251 M1265 457 H1281 M1295 457 H1311" stroke="#fff" stroke-width="17"/>
+  <rect x="1262" y="478" width="34" height="30" fill="#39729d"/>
+  <use href="#check" x="1302" y="530" width="28" height="28"/>
+  <text x="1269" y="581" class="place" text-anchor="middle">急救可达</text>
+  <use href="#bus" x="1145" y="678" width="126" height="61"/>
+  <path d="M1298 655 H1348 M1303 655 V730 M1343 655 V730" stroke="#7c9eac" stroke-width="3" fill="none"/>
+  <use href="#check" x="1286" y="713" width="28" height="28"/>
+  <text x="1239" y="781" class="place" text-anchor="middle">公交接续</text>
+
+  <!-- Specialized equipment carries out maintenance with engineering review before reopening. -->
+  <use href="#van" x="921" y="683" width="108" height="57"/>
+  <path d="M967 702 L984 715 M975 699 L963 717" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M973 680 V648 H862" stroke="#087d78" stroke-width="3" stroke-dasharray="6 5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="823" y="630" width="86" height="25" rx="12" fill="#193b4b"/>
+  <path d="M834 643 H897" stroke="#a2b8c2" stroke-width="5" stroke-dasharray="8 5"/>
+  <rect x="841" y="605" width="47" height="25" rx="4" fill="#087d78"/>
+  <path d="M861 610 L843 579 L805 558 L790 542" stroke="#39729d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g fill="#dcecf0" stroke="#193b4b" stroke-width="2"><circle cx="843" cy="579" r="8"/><circle cx="805" cy="558" r="8"/></g>
+  <path d="M790 542 L780 549 M790 542 L795 530" stroke="#193b4b" stroke-width="4" stroke-linecap="round"/>
+  <use href="#worker" x="932" y="581" width="34" height="61"/>
+  <use href="#order" x="970" y="595" width="34" height="38"/>
+  <text x="970" y="663" class="status" text-anchor="middle">工程复核</text>
+  <path d="M1010 619 H1045 V465 H847 V477" class="feedback" stroke-dasharray="6 5"/>
+  <text x="991" y="449" class="reference" text-anchor="middle">复核后分段开放</text>
+
+  <!-- Service performance, including retained basic service, is checked during recovery. -->
+  <path d="M1124 806 V862 H1350" fill="none" stroke="#afc2cc" stroke-width="2"/>
+  <path d="M1135 850 H1181 L1220 840 L1260 832 L1300 821 L1340 811" fill="none" stroke="#087d78" stroke-width="4"/>
+  <path d="M1133 824 H1344" stroke="#9fb5bd" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="1117" y="894" class="reference">服务水平</text>
+
+  <a href="../research.html#R06"><text x="30" y="942" class="technology">级联影响与替代推演</text><text x="30" y="972" class="reference">R04 / R06</text></a>
+  <a href="../research.html#R05"><text x="475" y="942" class="technology">修复与保通协同求解</text><text x="475" y="972" class="reference">R04 / R05</text></a>
+  <a href="../research.html#R07"><text x="970" y="942" class="technology">服务恢复虚实验证</text><text x="970" y="972" class="reference">R07</text></a>
+
+  <path d="M30 1004 H1370" stroke="#d0e1e4" stroke-width="2"/>
+  <rect x="61" y="1030" width="44" height="36" rx="2" fill="#edf4f7" stroke="#39729d" stroke-width="2"/>
+  <path d="M70 1057 V1046 H80 V1038 H94 V1057 M69 1060 H98" fill="none" stroke="#39729d" stroke-width="2"/>
+  <text x="130" y="1056" class="label">规划建设</text>
+  <path d="M369 1033 L380 1044 L365 1062 M372 1031 L362 1036 L367 1046 L378 1046" fill="none" stroke="#087d78" stroke-width="5" stroke-linecap="round"/>
+  <text x="412" y="1056" class="label">运营养护</text>
+  <use href="#check" x="700" y="1034" width="31" height="31"/>
+  <text x="755" y="1056" class="label">服务回验</text>
+  <path d="M250 1046 H340 M531 1046 H680" class="feedback"/>
+  <path d="M905 1046 H1290 V1092 H83 V1074" class="feedback"/>
+  <text x="1080" y="1032" class="status">运行反馈</text>
+
+  <!-- Technical leaders are drawn above the scene to keep their endpoints visible. -->
+  <path d="M160 343 V365 H425 V410" class="leader"/><circle cx="425" cy="410" r="4" fill="#245d84"/>
+  <path d="M610 343 V367 H690 V488" class="leader"/><circle cx="690" cy="488" r="4" fill="#245d84"/>
+  <path d="M1090 343 V365 H1115 V495 L1080 515" class="leader"/><circle cx="1080" cy="515" r="4" fill="#245d84"/>
+  <path d="M164 910 V874 H233 V740 H260" class="leader"/><circle cx="260" cy="740" r="4" fill="#245d84"/>
+  <path d="M610 910 V851 H863 V644" class="leader"/><circle cx="863" cy="644" r="4" fill="#245d84"/>
+  <path d="M1130 910 H1098 V866 H1300 V821" class="leader"/><circle cx="1300" cy="821" r="4" fill="#245d84"/>
+</svg>
