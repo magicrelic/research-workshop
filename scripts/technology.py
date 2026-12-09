@@ -12,6 +12,7 @@ SOURCE = Path(__file__).resolve().parents[1] / 'content/technology'
 CONFIG = json.loads((SOURCE / 'reader.json').read_text(encoding='utf-8'))
 GROUPS = CONFIG['groups']
 STATIC = ('reader.css', 'reader.js')
+ALIASES = {'evolution-framework': 'index'}
 
 
 def versioned(name):
@@ -20,7 +21,8 @@ def versioned(name):
 
 
 ASSETS = {name: versioned(name) for name in (*STATIC, *(str(p.relative_to(SOURCE)) for p in sorted((SOURCE / 'images').glob('*.png'))))}
-OUTPUT_FILES = {page['slug'] + '.html' for group in GROUPS for page in group['pages']} | set(ASSETS.values())
+OUTPUT_FILES = ({page['slug'] + '.html' for group in GROUPS for page in group['pages']}
+                | {slug + '.html' for slug in ALIASES} | set(ASSETS.values()))
 
 
 def navigation(current):
@@ -72,30 +74,28 @@ def build_technology(root: Path, public: Path):
         path.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source / original, path)
     template = (source / 'reader.template.html').read_text(encoding='utf-8')
-    framework = json.loads((source / 'framework.json').read_text(encoding='utf-8'))
-    preface, sections = markdown_sections((source / 'part-one.md').read_text(encoding='utf-8-sig'))
     slugs = [p['slug'] for g in GROUPS for p in g['pages']]
     if len(slugs) != len(set(slugs)):
         raise ValueError('Duplicate strategy reader page')
     for group in GROUPS:
+        preface, sections = markdown_sections((source / group['document']).read_text(encoding='utf-8-sig'))
         for page in group['pages']:
-            if page['source'] == 'part-one':
-                text = (preface if page.get('preface') else '') + sections[page['section']]
-                heading = re.match(r'^#{1,2} (.+)\n', text)
-                if heading is None:
-                    raise ValueError('Source section must start with its original heading')
-                title = heading[1]
-                body = markdown.markdown(text[heading.end():], extensions=['tables', 'sane_lists', 'toc'],
-                                         extension_configs={'toc': {'slugify': slugify_unicode}})
-            elif page['source'] == 'framework':
-                section = framework['sections'][page['section']]
-                title, body = section['title'], section['html']
-                if page.get('document_title'):
-                    title = framework['title']
-                    body = '<h2>' + escape(section['title']) + '</h2>' + body
-            else:
-                raise ValueError('Unknown strategy reader source')
+            text = (preface if page.get('preface') else '') + sections[page['section']]
+            heading = re.match(r'^#{1,2} (.+)\n', text)
+            if heading is None:
+                raise ValueError('Source section must start with its original heading')
+            title = heading[1]
+            body = markdown.markdown(text[heading.end():], extensions=['tables', 'sane_lists', 'toc'],
+                                     extension_configs={'toc': {'slugify': slugify_unicode}})
             context = {'page': page['slug'], 'title': escape(title), 'section': escape(group['label']),
                        'site_title': escape(CONFIG['title']), 'nav': navigation(page['slug']),
                        'body': decorate(body), 'style': ASSETS['reader.css'], 'script': ASSETS['reader.js']}
             (target / (page['slug'] + '.html')).write_text(template.format_map(context), encoding='utf-8')
+    # 已公开的第一部分地址转向同一正文首页；Word框架页面不保留。
+    for old, current in ALIASES.items():
+        (target / (old + '.html')).write_text(
+            '<!doctype html><html lang="zh-CN"><meta charset="utf-8">'
+            f'<meta http-equiv="refresh" content="0;url={current}.html">'
+            f'<title>{escape(CONFIG["title"])}</title>'
+            f'<a href="{current}.html">第一部分　交通系统历史演进与未来发展研判</a></html>',
+            encoding='utf-8')
