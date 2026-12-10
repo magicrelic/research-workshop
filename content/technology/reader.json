@@ -62,7 +62,7 @@
         {
           "slug": "scenario-technologies",
           "label": "关键技术",
-          "section": "关键技术",
+          "section": "3.1 场景关键技术",
           "document": "scenario-technologies.md",
           "layout": "scenario-technologies-page"
         }
@@ -75,32 +75,32 @@
       "pages": [
         {
           "slug": "research-map",
-          "label": "2.5.3 重点攻关地图",
-          "section": "2.5.3 近期及中远期重点攻关地图",
+          "label": "4.1 重点攻关",
+          "section": "4.1 近期及中远期重点攻关",
           "layout": "research-map-page"
         },
         {
           "slug": "research-map-complete",
-          "label": "2.5.1 完整技术地图",
-          "section": "2.5.1 完整技术地图",
+          "label": "4.2 技术体系",
+          "section": "4.2 技术体系与场景应用",
           "layout": "research-map-page"
         },
         {
           "slug": "research-map-model",
-          "label": "2.5.2 交通垂域大模型",
-          "section": "2.5.2 交通垂域大模型驱动自主交通服务",
+          "label": "4.3 大模型与虚实验证",
+          "section": "4.3 交通垂域大模型与虚实训练验证",
           "layout": "research-map-page"
         },
         {
           "slug": "research-map-applications",
-          "label": "2.5.4 业务触达",
-          "section": "2.5.4 重点研发方向的业务触达",
+          "label": "4.4 产品演进",
+          "section": "4.4 现有业务与研发产品演进",
           "layout": "research-map-page"
         },
         {
           "slug": "research-map-indicator-links",
-          "label": "2.5.5 指标与技术支撑链",
-          "section": "2.5.5 指标到技术的支撑链",
+          "label": "4.5 验证路径",
+          "section": "4.5 产品与技术验证路径",
           "layout": "research-map-page"
         }
       ]
@@ -122,8 +122,7 @@
           "document": "expected-metrics-legacy.md",
           "layout": "metrics-page"
         }
-      ],
-      "hidden": true
+      ]
     },
     {
       "label": "研究资料",
@@ -155,7 +154,7 @@
     },
     {
       "id": "full",
-      "label": "组织自主"
+      "label": "体系自主"
     }
   ]
 }

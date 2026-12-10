@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1774" height="694" viewBox="45 302 1774 694" role="img" style="--ink:#344E63;--blue:#6D8397;--teal:#536F87;--muted:#5E7080;--line:#D5DEE6;--fill:#E7EDF2;--pale:#F4F6F8;font-family: &quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif" aria-label="交通设施·环节自主">
-<desc id="desc">分系统保障：道路桥隧、枢纽、通信、算力、能源和养护设备分别建设管理；监测和运维局部智能化。</desc>
+<desc id="desc">道路、通信、计算和能源各自监测维护，作业计划和保通安排由人员协调。</desc>
 <rect x="45" y="302" width="1774" height="694" fill="#FFFFFF" data-role="scene-background"/><defs>
 <marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#6D8397"/></marker>
 <symbol id="hospital" viewBox="0 0 180 150"><path d="M8 142V55H48V12H132V55H172V142Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="3"/><path d="M78 24H101V38H115V60H101V74H78V60H64V38H78Z" fill="#536F87"/><path d="M78 142V101H105V142" fill="white" stroke="#6D8397" stroke-width="3"/><path d="M26 78H42M26 100H42M138 78H154M138 100H154" stroke="#6D8397" stroke-width="8"/></symbol>

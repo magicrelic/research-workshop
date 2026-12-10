@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1791" height="683" viewBox="62 282 1791 683" role="img" aria-label="交通组织·环节自主">
-<desc id="desc">间接调控：车辆按既定规则运行，信号、限速、匝道和诱导设施调节交通流，单车辅助驾驶及局部控制相对独立。</desc>
+<desc id="desc">信号、诱导和局部车路协同分别运行，跨路口、跨方式处置由人员协调。</desc>
 <rect x="62" y="282" width="1791" height="683" fill="#FFFFFF" data-role="scene-background"/><defs>
 <marker id="arrow" viewBox="0 0 12 10" refX="9" refY="5" markerWidth="11" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#536F87"/></marker>
 </defs>

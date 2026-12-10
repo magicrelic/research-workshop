@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1791" height="691" viewBox="62 282 1791 691" role="img" aria-label="交通组织·任务自主">
-<desc id="desc">车路联合运行：人机混合长期共存，部分自主车辆按授权参与协同运动；接驳空间、车道和路缘设施分时组织，支撑客货运输任务。</desc>
+<desc id="desc">保障智能体识别扰动，推演信号、速度及路缘调整方案并执行反馈；运输服务系统接收路况和引导后调整行程。</desc>
 <rect x="62" y="282" width="1791" height="691" fill="#FFFFFF" data-role="scene-background"/><defs>
 <marker id="arrow" viewBox="0 0 12 10" refX="9" refY="5" markerWidth="11" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#006D73"/></marker>
 </defs>
@@ -160,9 +160,9 @@
 <path d="M1120 732L1130 716L1148 732H1120L1135 732L1130 716" fill="none" stroke="#657783" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="1132" cy="703" r="4" fill="#657783" stroke="#657783" stroke-width="1"/>
 <path d="M1132 708L1127 717L1139 719" fill="none" stroke="#657783" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<g data-number="1"><circle cx="781" cy="483" r="20" fill="#124C55"/><text x="781" y="491" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">1</text></g>
-<g data-tech-id="traffic-scene-2-point-1" data-tech-code="图示1" data-tech-category="场景环节" data-tech-conditions="信息 组织" data-tech-label="车辆与交通流协同" tabindex="0" role="button" aria-label="图示1　车辆与交通流协同"><title>车辆与交通流协同</title><desc>研究人驾与自动驾驶车辆在跟驰、换道和起步中的交互，辨识参与比例、车辆分布与通信时延对容量、交通波和拥堵传播的影响。
-联合调整可协同车辆的速度与路口信号，保持人驾、行人和慢行交通的明确通行规则，验证局部协同改善整体稳定性的条件。</desc><rect x="757" y="459" width="48" height="48" fill="transparent" pointer-events="all"/></g>
+<g data-number="1"><circle cx="781" cy="483" r="20" fill="#124C55"/><text x="781" y="491" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">7</text></g>
+<g data-tech-id="traffic-scene-2-point-1" data-tech-code="7" data-tech-category="关键技术" data-tech-conditions="信息 组织" data-tech-label="车辆与交通流协同" tabindex="0" role="button" aria-label="7 混合交通行为响应与稳定性控制"><title>混合交通行为响应与稳定性控制</title><desc>人驾、自动驾驶与慢行主体响应不同，局部速度优化可能诱发交通波或转移冲突。
+学习异质主体对控制动作的响应，辨识安全容量与扰动传播机制，联合优化车速和信号。</desc><rect x="757" y="459" width="48" height="48" fill="transparent" pointer-events="all"/></g>
 <text x="1123" y="528" font-size="22" font-weight="400" fill="#566B78" text-anchor="start" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">保留人驾、慢行的明确信号与路权</text>
 <text x="182" y="773" font-size="22" font-weight="400" fill="#566B78" text-anchor="start" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">路缘</text>
 <rect x="278" y="741" width="210" height="53" fill="#DDEEEE" stroke="#21878A" stroke-width="2" rx="0" stroke-dasharray="7 4"/>
@@ -171,9 +171,9 @@
 <text x="580.0" y="775" font-size="23" font-weight="650" fill="#006D73" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">平峰装卸</text>
 <rect x="672" y="741" width="102" height="53" fill="#DDEEEE" stroke="#21878A" stroke-width="2" rx="0" stroke-dasharray="7 4"/>
 <text x="723.0" y="775" font-size="23" font-weight="650" fill="#006D73" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">停靠</text>
-<g data-number="2"><circle cx="786" cy="769" r="20" fill="#124C55"/><text x="786" y="777" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">2</text></g>
-<g data-tech-id="traffic-scene-2-point-2" data-tech-code="图示2" data-tech-category="场景环节" data-tech-conditions="物理 信息 组织 规则" data-tech-label="交通空间与路权切换" tabindex="0" role="button" aria-label="图示2　交通空间与路权切换"><title>交通空间与路权切换</title><desc>统一表达车道、路缘、装卸与接驳空间的用途、容量、时窗和转换条件，联合优化信号、路权与空间分配。
-将行人过街、现场净空、下游排队和作业隔离纳入切换约束，根据客货需求调整空间用途，并核验切换结果。</desc><rect x="762" y="745" width="48" height="48" fill="transparent" pointer-events="all"/></g>
+<g data-number="2"><circle cx="786" cy="769" r="20" fill="#124C55"/><text x="786" y="777" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">8</text></g>
+<g data-tech-id="traffic-scene-2-point-2" data-tech-code="8" data-tech-category="关键技术" data-tech-conditions="物理 信息 组织 规则" data-tech-label="交通空间与路权切换" tabindex="0" role="button" aria-label="8 交通空间重构与安全切换"><title>交通空间重构与安全切换</title><desc>空间用途可调整，但行人、排队与现场作业使切换存在安全边界。
+建立空间功能、时窗与容量的统一表达，将净空、隔离、过渡和下游排队纳入约束，核验切换结果。</desc><rect x="762" y="745" width="48" height="48" fill="transparent" pointer-events="all"/></g>
 <text x="278" y="832" font-size="22" font-weight="650" fill="#006D73" text-anchor="start" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">同一段路缘分时服务不同运输任务</text>
 <text x="278" y="871" font-size="21" font-weight="400" fill="#566B78" text-anchor="start" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">清空与过渡条件满足后切换用途</text>
 <path d="M612 444H745V704H624" fill="none" stroke="#006D73" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="7 7"/>
@@ -206,9 +206,9 @@
 <circle cx="1790" cy="397" r="15" fill="#FFFFFF" stroke="#21878A" stroke-width="2"/>
 <rect x="1715" y="358" width="35" height="31" fill="#DDEEEE" stroke="#006D73" stroke-width="2" rx="5"/>
 <text x="1735" y="481" font-size="21" font-weight="650" fill="#006D73" text-anchor="middle" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">限定场景起降点</text>
-<g data-number="3"><circle cx="1179" cy="781" r="20" fill="#124C55"/><text x="1179" y="789" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">3</text></g>
-<g data-tech-id="traffic-scene-2-point-3" data-tech-code="图示3" data-tech-category="场景环节" data-tech-conditions="信息 组织" data-tech-label="走廊与区域网络联动" tabindex="0" role="button" aria-label="图示3　走廊与区域网络联动"><title>走廊与区域网络联动</title><desc>建立车辆、路口、走廊与区域网络之间的状态和容量联系，在线推演局部调控对相邻区域及其他方式的影响。
-联动轨道到发、公交接驳、限定场景低空起降时隙与区域准入，通过智能体辅助协商形成一致方案；常规任务按权限执行，运行反馈用于滚动调整。</desc><rect x="1155" y="757" width="48" height="48" fill="transparent" pointer-events="all"/></g>
+<g data-number="3"><circle cx="1179" cy="781" r="20" fill="#124C55"/><text x="1179" y="789" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">9</text></g>
+<g data-tech-id="traffic-scene-2-point-3" data-tech-code="9" data-tech-category="关键技术" data-tech-conditions="信息 组织" data-tech-label="走廊与区域网络联动" tabindex="0" role="button" aria-label="9 跨尺度交通推演与协同决策"><title>跨尺度交通推演与协同决策</title><desc>局部有效的调控未必改善走廊或网络，干预结果难由相关性预测保证。
+研究可干预交通世界模型，联动车辆、路口、走廊和区域状态；以实测响应校准推演，再求解安全约束下的联合控制。</desc><rect x="1155" y="757" width="48" height="48" fill="transparent" pointer-events="all"/></g>
 <text x="85" y="938" font-size="21" font-weight="400" fill="#566B78" text-anchor="start" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">人驾车</text>
 <g transform="translate(174 930)">
 <rect x="0" y="-14.5" width="55" height="29" fill="#E9EDF0" stroke="#657783" stroke-width="2" rx="5"/>

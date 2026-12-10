@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1774" height="705" viewBox="45 292 1774 705" role="img" style="--ink:#124C55;--blue:#21878A;--teal:#006D73;--muted:#526F73;--line:#CBDFE0;--fill:#DDEEEE;--pale:#F0F7F7;font-family: &quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif" aria-label="交通设施·任务自主">
-<desc id="desc">任务驱动保障：新型接驳和起降设施发展，设施状态化养护；资源保障智能体按交通任务联合供给通信、计算、补能及作业资源。</desc>
+<desc id="desc">保障智能体将设施状态转为可用容量，联合安排维护、保通和算网能资源，执行后核验服务恢复。</desc>
 <rect x="45" y="292" width="1774" height="705" fill="#FFFFFF" data-role="scene-background"/><defs>
 <marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#21878A"/></marker>
 <symbol id="hospital" viewBox="0 0 180 150"><path d="M8 142V55H48V12H132V55H172V142Z" fill="#DDEEEE" stroke="#21878A" stroke-width="3"/><path d="M78 24H101V38H115V60H101V74H78V60H64V38H78Z" fill="#006D73"/><path d="M78 142V101H105V142" fill="white" stroke="#21878A" stroke-width="3"/><path d="M26 78H42M26 100H42M138 78H154M138 100H154" stroke="#21878A" stroke-width="8"/></symbol>
@@ -41,23 +41,23 @@
 <use href="#sensor" x="662" y="428" width="48" height="54"/>
 <use href="#drone" x="735" y="322" width="135" height="80"/>
 <path d="M785 398L827 468" stroke="#21878A" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8"/>
-<g data-number="1"><circle cx="670" cy="390" r="20" fill="#124C55"/><text x="670" y="398" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">1</text></g>
-<g data-tech-id="infrastructure-scene-2-point-1" data-tech-code="图示1" data-tech-category="场景环节" data-tech-conditions="物理 信息" data-tech-label="设施状态与可用容量" tabindex="0" role="button" aria-label="图示1　设施状态与可用容量"><title>设施状态与可用容量</title><desc>研究高耐久材料、模块化构件和嵌入式感知的协同应用，面向新型接驳节点、起降设施与专用通道开展设施设计及既有设施改造。
-融合结构响应、荷载、环境和巡检观测，辨识隐蔽损伤与剩余寿命，将材料和结构状态转为可通行容量、复检与养护条件。</desc><rect x="646" y="366" width="48" height="48" fill="transparent" pointer-events="all"/></g>
+<g data-number="1"><circle cx="670" cy="390" r="20" fill="#124C55"/><text x="670" y="398" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">10</text></g>
+<g data-tech-id="infrastructure-scene-2-point-1" data-tech-code="10" data-tech-category="关键技术" data-tech-conditions="物理 信息" data-tech-label="设施状态与可用容量" tabindex="0" role="button" aria-label="10 材料结构状态感知与有效容量辨识"><title>材料结构状态感知与有效容量辨识</title><desc>材料和结构监测量无法直接说明能够承载多少服务、何时必须维护。
+研究材料、构件与嵌入式感知协同，融合荷载和环境辨识损伤，将退化状态映射为可用容量和维护条件。</desc><rect x="646" y="366" width="48" height="48" fill="transparent" pointer-events="all"/></g>
 <text x="850" y="615" font-size="24" fill="#006D73" font-weight="650" text-anchor="middle">材料与感知一体化桥段</text>
 <use href="#robot" x="1015" y="382" width="113" height="113"/>
-<g data-number="2"><circle cx="294" cy="666" r="20" fill="#124C55"/><text x="294" y="674" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">2</text></g>
-<g data-tech-id="infrastructure-scene-2-point-2" data-tech-code="图示2" data-tech-category="场景环节" data-tech-conditions="物理 信息 组织" data-tech-label="通信、算力与能源供给" tabindex="0" role="button" aria-label="图示2　通信、算力与能源供给"><title>通信、算力与能源供给</title><desc>共同表达感知覆盖、通信可靠性、云边端算力和充换电容量，使交通任务能够确认资源能力、可用时段与接入条件。
-按任务时效、带宽、计算负载、电量及供能功率联合预留资源，协调运输、计算与补能时窗，支持运行中的资源调整。</desc><rect x="270" y="642" width="48" height="48" fill="transparent" pointer-events="all"/></g>
+<g data-number="2"><circle cx="294" cy="666" r="20" fill="#124C55"/><text x="294" y="674" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">11</text></g>
+<g data-tech-id="infrastructure-scene-2-point-2" data-tech-code="11" data-tech-category="关键技术" data-tech-conditions="物理 信息 组织" data-tech-label="通信、算力与能源供给" tabindex="0" role="button" aria-label="11 感知通信算力与能源联合配置"><title>感知通信算力与能源联合配置</title><desc>各类资源分别充足不代表同一任务能够在同一时空获得持续保障。
+联合表达覆盖、带宽、时延、算力、功率及可用窗口，按任务安全与时效约束预留并调整资源。</desc><rect x="270" y="642" width="48" height="48" fill="transparent" pointer-events="all"/></g>
 <text x="1185" y="458" font-size="24" fill="#006D73" font-weight="650" text-anchor="start">按窗口养护与自主作业</text>
 <text x="1185" y="492" font-size="22" fill="#526F73" font-weight="400" text-anchor="start">维护、复检与保通联动</text>
 <use href="#bus" x="1220" y="738" width="145" height="75"/>
 <use href="#bus" x="1043" y="745" width="145" height="73"/>
 <use href="#truck" x="1463" y="745" width="140" height="73"/>
 <text x="1170" y="878" font-size="24" fill="#006D73" font-weight="650" text-anchor="middle">设施可用容量保障客货连续运行</text>
-<g data-number="3"><circle cx="1430" cy="700" r="20" fill="#124C55"/><text x="1430" y="708" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">3</text></g>
-<g data-tech-id="infrastructure-scene-2-point-3" data-tech-code="图示3" data-tech-category="场景环节" data-tech-conditions="物理 信息 组织" data-tech-label="养护与跨网络保障" tabindex="0" role="button" aria-label="图示3　养护与跨网络保障"><title>养护与跨网络保障</title><desc>联合安排状态化养护、具身作业、交通保通及资源供给，依据材料退化、养护成本和服务可用性优化维护时机。
-研究交通、通信、算力与能源的依赖和失效传播；扰动下联动风险隔离、替代通道、备用资源与抢修次序，并核验关键服务恢复情况。</desc><rect x="1406" y="676" width="48" height="48" fill="transparent" pointer-events="all"/></g>
+<g data-number="3"><circle cx="1430" cy="700" r="20" fill="#124C55"/><text x="1430" y="708" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">12</text></g>
+<g data-tech-id="infrastructure-scene-2-point-3" data-tech-code="12" data-tech-category="关键技术" data-tech-conditions="物理 信息 组织" data-tech-label="养护与跨网络保障" tabindex="0" role="button" aria-label="12 多网失效推演与服务恢复优化"><title>多网失效推演与服务恢复优化</title><desc>检修和局部故障可能沿交通、通信、算力与能源依赖关系扩散。
+识别跨网依赖及失效传播，联合优化隔离、替代资源、维护顺序和保通安排，以实际服务恢复核验策略。</desc><rect x="1406" y="676" width="48" height="48" fill="transparent" pointer-events="all"/></g>
 <use href="#energy" x="100" y="689" width="160" height="140"/>
 <use href="#compute" x="330" y="689" width="180" height="140"/>
 <text x="180" y="875" font-size="22" fill="#006D73" font-weight="650" text-anchor="middle">充换电与储能</text>

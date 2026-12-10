@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1774" height="763" viewBox="45 243 1774 763" role="img" style="--ink:#382D68;--blue:#7865B8;--teal:#5B3CAC;--muted:#6B647F;--line:#DBD5EA;--fill:#EAE5F3;--pale:#F5F2FA;font-family: &quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif" aria-label="交通设施·组织自主">
-<desc id="desc">跨网自主供给：多资源运营主体按需求动态建立供给关系，设施及装备自主交互，局部失效后通过替代资源维持关键运输服务。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1774" height="763" viewBox="45 243 1774 763" role="img" style="--ink:#382D68;--blue:#7865B8;--teal:#5B3CAC;--muted:#6B647F;--line:#DBD5EA;--fill:#EAE5F3;--pale:#F5F2FA;font-family: &quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif" aria-label="交通设施·体系自主">
+<desc id="desc">设施运营者与运输任务共同决定容量供给、资源配置及维护窗口，跨网失效时协同调整任务和资源，维持关键服务。</desc>
 <rect x="45" y="243" width="1774" height="763" fill="#FFFFFF" data-role="scene-background"/><defs>
 <marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#7865B8"/></marker>
 <symbol id="hospital" viewBox="0 0 180 150"><path d="M8 142V55H48V12H132V55H172V142Z" fill="#EAE5F3" stroke="#7865B8" stroke-width="3"/><path d="M78 24H101V38H115V60H101V74H78V60H64V38H78Z" fill="#5B3CAC"/><path d="M78 142V101H105V142" fill="white" stroke="#7865B8" stroke-width="3"/><path d="M26 78H42M26 100H42M138 78H154M138 100H154" stroke="#7865B8" stroke-width="8"/></symbol>
@@ -39,17 +39,17 @@
 <text x="600" y="833" font-size="24" fill="#382D68" font-weight="650" text-anchor="middle">充储放电协同</text>
 <text x="1195" y="804" font-size="24" fill="#382D68" font-weight="650" text-anchor="middle">通信与云边端算力</text>
 <g data-number="2"><circle cx="1083" cy="620" r="20" fill="#382D68"/><text x="1083" y="628" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">2</text></g>
-<g data-tech-id="infrastructure-scene-3-point-2" data-tech-code="图示2" data-tech-category="场景环节" data-tech-conditions="物理 信息 组织" data-tech-label="设施、通信、算力与能源动态配置" tabindex="0" role="button" aria-label="图示2　设施、通信、算力与能源动态配置"><title>设施、通信、算力与能源动态配置</title><desc>在授权和服务约束下，随交通任务动态配置物理设施容量、感知通信、分布式算力及充储放电能力。
-联动运输任务、计算负载、电网需求与资源供给，支持跨区域联合调度和双向能源协同。</desc><rect x="1059" y="596" width="48" height="48" fill="transparent" pointer-events="all"/></g>
+<g data-tech-id="infrastructure-scene-3-point-2" data-tech-code="图示2" data-tech-category="场景环节" data-tech-conditions="物理 信息 组织" data-tech-label="设施、通信、算力与能源动态配置" tabindex="0" role="button" aria-label="运输需求与服务承诺"><title>运输需求与服务承诺</title><desc>设施运营者与运输任务共同决定容量供给、资源配置及维护窗口，跨网失效时协同调整任务和资源，维持关键服务。
+设施供给随交通需求、退化及风险持续适配。</desc><rect x="1059" y="596" width="48" height="48" fill="transparent" pointer-events="all"/></g>
 <g data-number="3"><circle cx="1495" cy="617" r="20" fill="#382D68"/><text x="1495" y="625" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">3</text></g>
-<g data-tech-id="infrastructure-scene-3-point-3" data-tech-code="图示3" data-tech-category="场景环节" data-tech-conditions="物理 信息 组织" data-tech-label="多网自主维护与服务功能重构" tabindex="0" role="button" aria-label="图示3　多网自主维护与服务功能重构"><title>多网自主维护与服务功能重构</title><desc>根据需求变化、设施退化与风险状态，自主协调维护作业、通行组织和多类保障资源，持续维持有效服务容量。
-跨网失效时动态重构功能和恢复次序，实施过程可核验、可追溯，例外由人监督处置。</desc><rect x="1471" y="593" width="48" height="48" fill="transparent" pointer-events="all"/></g>
-<text x="1162" y="578" font-size="24" fill="#5B3CAC" font-weight="650" text-anchor="middle">服务节点与保障资源动态重组</text>
+<g data-tech-id="infrastructure-scene-3-point-3" data-tech-code="图示3" data-tech-category="场景环节" data-tech-conditions="物理 信息 组织" data-tech-label="多网自主维护与服务功能重构" tabindex="0" role="button" aria-label="共享资源共同协调"><title>共享资源共同协调</title><desc>设施运营者与运输任务共同决定容量供给、资源配置及维护窗口，跨网失效时协同调整任务和资源，维持关键服务。
+设施供给随交通需求、退化及风险持续适配。</desc><rect x="1471" y="593" width="48" height="48" fill="transparent" pointer-events="all"/></g>
+<text x="1162" y="578" font-size="24" fill="#5B3CAC" font-weight="650" text-anchor="middle">运输需求与资源供给共同协调</text>
 <use href="#ambulance" x="1420" y="389" width="125" height="76"/>
 <use href="#bus" x="764" y="718" width="130" height="65"/>
 <use href="#truck" x="1371" y="728" width="126" height="72"/>
 <path d="M317 278H1780V925H1006M488 890H1010V322" stroke="#7865B8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8"/>
-<text x="1430" y="323" font-size="23" fill="#6B647F" font-weight="400" text-anchor="middle">设施状态、需求与风险持续联动</text>
+<text x="1430" y="323" font-size="23" fill="#6B647F" font-weight="400" text-anchor="middle">任务、容量与维护共同调整</text>
 <rect x="63" y="598" width="394" height="390" fill="#F5F2FA" stroke="none"/>
 <text x="83" y="637" font-size="26" fill="#382D68" font-weight="700" text-anchor="start">新材料与自主运行设施</text>
 <path d="M85 806H423M96 823H410" stroke="#7865B8" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -58,8 +58,8 @@
 <rect x="316" y="768" width="90" height="37" fill="#EAE5F3" stroke="#7865B8"/>
 <use href="#robot" x="210" y="663" width="113" height="113"/>
 <g data-number="1"><circle cx="112" cy="685" r="20" fill="#382D68"/><text x="112" y="693" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">1</text></g>
-<g data-tech-id="infrastructure-scene-3-point-1" data-tech-code="图示1" data-tech-category="场景环节" data-tech-conditions="物理 信息" data-tech-label="自主运行设施与空间协同设计" tabindex="0" role="button" aria-label="图示1　自主运行设施与空间协同设计"><title>自主运行设施与空间协同设计</title><desc>面向自主载运装备、立体运输和可组合载运单元，联合设计交通空间、枢纽、材料、构件与嵌入式感知。
-在适用条件得到验证后，以模块化替换、局部材料自修复和状态自校准维持设施有效容量。</desc><rect x="88" y="661" width="48" height="48" fill="transparent" pointer-events="all"/></g>
+<g data-tech-id="infrastructure-scene-3-point-1" data-tech-code="图示1" data-tech-category="场景环节" data-tech-conditions="物理 信息" data-tech-label="自主运行设施与空间协同设计" tabindex="0" role="button" aria-label="运行反馈与公共治理"><title>运行反馈与公共治理</title><desc>设施运营者与运输任务共同决定容量供给、资源配置及维护窗口，跨网失效时协同调整任务和资源，维持关键服务。
+设施供给随交通需求、退化及风险持续适配。</desc><rect x="88" y="661" width="48" height="48" fill="transparent" pointer-events="all"/></g>
 <text x="260" y="867" font-size="23" fill="#5B3CAC" font-weight="650" text-anchor="middle">模块化设施按需配置</text>
 <text x="260" y="910" font-size="23" fill="#6B647F" font-weight="400" text-anchor="middle">局部材料自修复</text>
 <text x="260" y="954" font-size="21" fill="#6B647F" font-weight="400" text-anchor="middle">设施、空间与感知协同设计</text>
