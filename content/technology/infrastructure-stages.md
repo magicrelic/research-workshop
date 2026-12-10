@@ -7,9 +7,9 @@
 <div class="scenario-viewer" data-scenario-switcher>
 <div class="scenario-toolbar">
 <div class="scenario-tabs" role="tablist" aria-label="交通设施运行形态">
-<button type="button" role="tab" id="infrastructure-tab-1" data-phase="current" aria-controls="infrastructure-panel-1" aria-selected="false" tabindex="-1">部分自主</button>
-<button type="button" role="tab" id="infrastructure-tab-2" data-phase="high" aria-controls="infrastructure-panel-2" aria-selected="true" tabindex="0">高度自主</button>
-<button type="button" role="tab" id="infrastructure-tab-3" data-phase="full" aria-controls="infrastructure-panel-3" aria-selected="false" tabindex="-1">完全自主</button>
+<button type="button" role="tab" id="infrastructure-tab-1" data-phase="current" aria-controls="infrastructure-panel-1" aria-selected="false" tabindex="-1">环节自主</button>
+<button type="button" role="tab" id="infrastructure-tab-2" data-phase="high" aria-controls="infrastructure-panel-2" aria-selected="true" tabindex="0">任务自主</button>
+<button type="button" role="tab" id="infrastructure-tab-3" data-phase="full" aria-controls="infrastructure-panel-3" aria-selected="false" tabindex="-1">组织自主</button>
 </div>
 <div class="scenario-visions" data-scene-visions="infrastructure" aria-live="polite"></div>
 <div class="scenario-tools" role="group" aria-label="看图工具">
@@ -18,17 +18,17 @@
 </div>
 <section class="scenario-panel" data-phase="current" role="tabpanel" id="infrastructure-panel-1" aria-labelledby="infrastructure-tab-1" hidden>
 <div class="scene-technologies" data-scene-techs="infrastructure-stage-1"></div>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-1.svg" alt="交通设施：部分自主"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-1.svg" alt="交通设施：环节自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="infrastructure-stage-1"></div>
 </section>
 <section class="scenario-panel" data-phase="high" role="tabpanel" id="infrastructure-panel-2" aria-labelledby="infrastructure-tab-2">
 <div class="scene-technologies" data-scene-techs="infrastructure-stage-2"></div>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-2.svg" alt="交通设施：高度自主"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-2.svg" alt="交通设施：任务自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="infrastructure-stage-2"></div>
 </section>
 <section class="scenario-panel" data-phase="full" role="tabpanel" id="infrastructure-panel-3" aria-labelledby="infrastructure-tab-3" hidden>
 <div class="scene-technologies" data-scene-techs="infrastructure-stage-3"></div>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-3.svg" alt="交通设施：完全自主"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-3.svg" alt="交通设施：组织自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="infrastructure-stage-3"></div>
 </section>
 </div>

@@ -89,10 +89,9 @@ def scene_visions(scenario):
     descriptions = ''.join(
         f'<p class="scenario-vision" data-phase="{stage["id"]}"'
         + (' hidden' if stage['id'] != 'high' else '') + '>'
-        + '<span class="scenario-period">' + escape(stage['period']) + '</span>'
         + '<span class="scenario-vision-text">' + escape(scene_data(f'{scenario}-stage-{index}')['vision']) + '</span></p>'
         for index, stage in enumerate(CONFIG['stages'], 1))
-    return '<div class="scenario-visions" aria-live="polite">' + descriptions + '</div>'
+    return '<div class="scenario-visions" aria-live="polite" aria-label="场景愿景" tabindex="0">' + descriptions + '</div>'
 
 
 def decorate(body):
