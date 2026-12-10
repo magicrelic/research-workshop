@@ -81,9 +81,27 @@
         {
           "slug": "expected-metrics",
           "label": "指标总表",
-          "section": "预期指标"
+          "section": "预期指标",
+          "layout": "metrics-page"
         }
       ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "current",
+      "label": "部分自主",
+      "period": "现状及近期 · 未来3—5年持续深化"
+    },
+    {
+      "id": "high",
+      "label": "高度自主",
+      "period": "中远期 · 未来5—10年重点场景验证"
+    },
+    {
+      "id": "full",
+      "label": "全自主",
+      "period": "中远期持续探索 · 整体实现周期尚不确定"
     }
   ]
 }

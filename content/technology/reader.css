@@ -10,7 +10,7 @@ main{isolation:isolate;min-width:0;padding:32px clamp(22px,4vw,70px) 90px}articl
 .scenario-panel{display:block;min-width:0}.scenario-panel[hidden]{display:none}.scenario-panel[data-phase="current"]{--scene-ink:#344e63;--scene-accent:#536f87}.scenario-panel[data-phase="high"]{--scene-ink:#124c55;--scene-accent:#006d73}.scenario-panel[data-phase="full"]{--scene-ink:#382d68;--scene-accent:#5b3cac}
 .scene-technologies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:14px 0 12px}.scene-tech{display:grid;grid-template-columns:26px minmax(0,1fr);align-items:start;gap:8px;width:100%;min-width:0;margin:0;padding:0;border:0;border-radius:0;background:none;text-align:left;cursor:help;color:var(--scene-ink)}.scene-tech-code{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--scene-ink);color:#fff;font-size:14px;font-weight:700;line-height:1}.scene-tech-copy{display:block;min-width:0}.scene-tech-name{display:block;color:var(--scene-accent);font-size:16px;font-weight:650;line-height:26px;white-space:nowrap}.scene-tech:hover .scene-tech-name{text-decoration:underline;text-underline-offset:3px}.scene-tech-conditions{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}.scene-tech .tech-condition-tag{padding:0 6px;font-size:12px;font-weight:500;line-height:1.65}
 .scenario-canvas{position:relative;height:420px;min-width:0;overflow:auto;padding:0;background:#fff;overscroll-behavior:contain;scrollbar-width:thin;touch-action:pan-x pan-y}.scenario-canvas .figure-link{margin:0 auto;display:block;cursor:zoom-in;background:transparent;user-select:none;-webkit-user-drag:none}.scenario-canvas :is(img,svg){display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}.scenario-canvas.is-zoomed,.scenario-canvas.is-zoomed .figure-link{cursor:grab}.scenario-canvas.is-panning,.scenario-canvas.is-panning .figure-link{cursor:grabbing}
-.scene-wide-technologies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;padding-top:14px;margin-top:12px;border-top:1px solid var(--line)}.scenario-panel .scene-tech-group{margin:0 0 6px;color:var(--muted);font-size:14px;font-weight:600;line-height:1.5}.scenario-visions{min-width:0}.scenario-toolbar .scenario-vision{max-width:none;margin:0;padding:4px 0;color:var(--ink);font-size:16px;line-height:1.65}.scenario-vision[hidden]{display:none}
+.scene-wide-technologies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;padding-top:14px;margin-top:12px;border-top:1px solid var(--line)}.scenario-panel .scene-tech-group{margin:0 0 6px;color:var(--muted);font-size:14px;font-weight:600;line-height:1.5}.scenario-visions{min-width:0}.scenario-toolbar .scenario-vision{max-width:none;margin:0;padding:4px 0;color:var(--ink);font-size:16px;line-height:1.65}.scenario-vision[hidden]{display:none}.scenario-period{display:block;color:var(--muted);font-size:14px;line-height:1.5;margin-bottom:3px}
 .scenario-dialog{inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#fff;color:var(--ink)}.scenario-dialog::backdrop{background:#18364a66}.scenario-dialog .scenario-viewer{display:grid;grid-template-rows:auto minmax(0,1fr);height:100%;min-height:0;padding:0 14px}.scenario-dialog .scenario-toolbar{top:0;padding-top:8px}.scenario-dialog .scene-technologies,.scenario-dialog .scene-wide-technologies{display:none}.diagram-open{overflow:hidden}
 @media(max-width:760px){.scenario-toolbar{grid-template-columns:auto minmax(0,1fr);gap:8px 14px}.scenario-tools{grid-column:1/-1;justify-self:end}.scenario-tabs{gap:12px}}
 @media(max-width:1200px){.scene-technologies,.scene-wide-technologies{grid-template-columns:minmax(0,1fr);gap:12px}.scene-tech-name{white-space:normal}}
@@ -118,7 +118,7 @@ main{isolation:isolate;min-width:0;padding:32px clamp(22px,4vw,70px) 90px}articl
 .research-map-viewer .rd-node { display: flex; flex-direction: column; justify-content: center; align-items: stretch; min-width: 0; min-height: 36px; margin: 0; padding: 6px 7px; border: 1px solid #cbd7e1; border-radius: 3px; background: #f5f7fa; color: #42586a; font-size: 13.5px; line-height: 1.5; overflow-wrap: anywhere; }
 .research-map-viewer .rd-node[data-research-focus] { border-color: var(--rd-near); background: #dceeff; color: #153f5b; }
 .research-map-viewer .rd-node[data-research-focus="long"] { border-color: var(--rd-long); background: #ffe4b5; color: #63400b; }
-.rd-layer[data-layer="coordination"] .rd-modules, .rd-layer[data-layer="validation"] .rd-modules { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.rd-layer[data-layer="coordination"] .rd-modules, .rd-layer[data-layer="foundation"] .rd-modules { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .rd-layer[data-layer="coordination"] .rd-module-title { font-size: 15px; font-weight: 700; }
 .rd-layer[data-layer="coordination"] .rd-layer-title, .rd-layer[data-layer="agents"] .rd-layer-title { border-left-width: 4px; color: #1b4c6b; }
 .rd-scenarios { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
@@ -157,3 +157,12 @@ main{isolation:isolate;min-width:0;padding:32px clamp(22px,4vw,70px) 90px}articl
 @media(max-width:760px) { .rd-toolbar { top: 58px; gap: 8px; } .rd-legend { gap: 6px; } .rd-legend-reuse { flex-basis: 100%; } .map-dialog { padding: 8px 12px 20px; } }
 @media(max-width:520px) { .rd-layer[data-layer] .rd-modules, .rd-agent-roles { grid-template-columns: minmax(0, 1fr); } }
 @media print { .rd-toolbar { position: static; } .rd-toolbar button { display: none; } .rd-layer { break-inside: avoid; } }
+
+.metrics-page { padding: 24px clamp(20px,3vw,48px) 50px; }
+.metrics-page > article { max-width: none; }
+.metrics-page .body > p { max-width: 78em; }
+.metrics-table { table-layout: fixed; min-width: 1050px!important; }
+.metrics-table th, .metrics-table td { min-width: 0!important; }
+.metrics-table .metric-target { font-size: 1.1rem; font-weight: 700; color: #006d73; }
+.metrics-table tbody+tbody tr:first-child > * { border-top: 2px solid #9bb4c4; }
+.metrics-table th[scope="rowgroup"] { background: #edf3f7; }

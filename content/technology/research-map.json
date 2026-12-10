@@ -95,8 +95,8 @@
               "focus": "near"
             },
             {
-              "label": "扰动下协作关系重组",
-              "focus": "long"
+              "label": "局部扰动下协作关系重组",
+              "focus": "near"
             }
           ]
         },
@@ -135,7 +135,7 @@
             },
             {
               "label": "混合交通群体稳定性",
-              "focus": "long"
+              "focus": "near"
             }
           ]
         }
@@ -145,6 +145,23 @@
       "id": "validation",
       "title": "虚实训练与验证",
       "modules": [
+        {
+          "title": "场景构建与仿真实验",
+          "items": [
+            {
+              "label": "混合交通场景生成与在线推演",
+              "focus": "near"
+            },
+            {
+              "label": "物理传感与通信仿真",
+              "focus": null
+            },
+            {
+              "label": "虚实差异诊断与校准",
+              "focus": "near"
+            }
+          ]
+        },
         {
           "title": "任务与训练",
           "items": [
@@ -183,11 +200,11 @@
           "title": "迁移与反馈",
           "items": [
             {
-              "label": "虚实差异诊断与校准",
+              "label": "能力迁移与适用域辨识",
               "focus": "long"
             },
             {
-              "label": "能力迁移与适用域辨识",
+              "label": "交通任务与具身技能迁移",
               "focus": "long"
             },
             {
@@ -211,10 +228,14 @@
             },
             {
               "label": "异质主体行为响应学习",
-              "focus": "long"
+              "focus": "near"
             },
             {
-              "label": "可干预跨尺度世界模型",
+              "label": "集团世界模型的交通适配与验证",
+              "focus": "near"
+            },
+            {
+              "label": "可干预跨尺度推演与泛化",
               "focus": "long"
             }
           ]
@@ -250,23 +271,6 @@
             {
               "label": "感知通信、云边端算力与装备接入",
               "focus": null
-            }
-          ]
-        },
-        {
-          "title": "虚实实验与具身能力",
-          "items": [
-            {
-              "label": "混合交通场景生成与在线推演",
-              "focus": "near"
-            },
-            {
-              "label": "物理传感与通信仿真",
-              "focus": null
-            },
-            {
-              "label": "交通任务与具身技能迁移",
-              "focus": "long"
             }
           ]
         }

@@ -5,9 +5,9 @@
 <div class="scenario-viewer" data-scenario-switcher>
 <div class="scenario-toolbar">
 <div class="scenario-tabs" role="tablist" aria-label="货运运行形态">
-<button type="button" role="tab" id="freight-tab-1" data-phase="current" aria-controls="freight-panel-1" aria-selected="false" tabindex="-1">现状</button>
+<button type="button" role="tab" id="freight-tab-1" data-phase="current" aria-controls="freight-panel-1" aria-selected="false" tabindex="-1">部分自主</button>
 <button type="button" role="tab" id="freight-tab-2" data-phase="high" aria-controls="freight-panel-2" aria-selected="true" tabindex="0">高度自主</button>
-<button type="button" role="tab" id="freight-tab-3" data-phase="full" aria-controls="freight-panel-3" aria-selected="false" tabindex="-1">系统自主</button>
+<button type="button" role="tab" id="freight-tab-3" data-phase="full" aria-controls="freight-panel-3" aria-selected="false" tabindex="-1">全自主</button>
 </div>
 <div class="scenario-visions" data-scene-visions="freight" aria-live="polite"></div>
 <div class="scenario-tools" role="group" aria-label="看图工具">
@@ -16,7 +16,7 @@
 </div>
 <section class="scenario-panel" data-phase="current" role="tabpanel" id="freight-panel-1" aria-labelledby="freight-tab-1" hidden>
 <div class="scene-technologies" data-scene-techs="freight-stage-1"></div>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/freight-stage-1.svg" alt="货物运输：现状"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/freight-stage-1.svg" alt="货物运输：部分自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="freight-stage-1"></div>
 </section>
 <section class="scenario-panel" data-phase="high" role="tabpanel" id="freight-panel-2" aria-labelledby="freight-tab-2">
@@ -26,7 +26,7 @@
 </section>
 <section class="scenario-panel" data-phase="full" role="tabpanel" id="freight-panel-3" aria-labelledby="freight-tab-3" hidden>
 <div class="scene-technologies" data-scene-techs="freight-stage-3"></div>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/freight-stage-3.svg" alt="货物运输：系统自主"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/freight-stage-3.svg" alt="货物运输：全自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="freight-stage-3"></div>
 </section>
 </div>

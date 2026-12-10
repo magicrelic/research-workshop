@@ -86,12 +86,12 @@ def scene_overall(stem):
 
 
 def scene_visions(scenario):
-    phases = ['current', 'high', 'full']
     descriptions = ''.join(
-        f'<p class="scenario-vision" data-phase="{phase}"'
-        + (' hidden' if phase != 'high' else '') + '>'
-        + escape(scene_data(f'{scenario}-stage-{index}')['vision']) + '</p>'
-        for index, phase in enumerate(phases, 1))
+        f'<p class="scenario-vision" data-phase="{stage["id"]}"'
+        + (' hidden' if stage['id'] != 'high' else '') + '>'
+        + '<span class="scenario-period">' + escape(stage['period']) + '</span>'
+        + '<span class="scenario-vision-text">' + escape(scene_data(f'{scenario}-stage-{index}')['vision']) + '</span></p>'
+        for index, stage in enumerate(CONFIG['stages'], 1))
     return '<div class="scenario-visions" aria-live="polite">' + descriptions + '</div>'
 
 
@@ -99,7 +99,7 @@ def decorate(body):
     body=re.sub(r'<div class="scenario-visions" data-scene-visions="([a-z]+)" aria-live="polite"></div>',lambda m:scene_visions(m[1]),body)
     body=re.sub(r'<div class="scene-technologies" data-scene-techs="([a-z]+-stage-[123])"></div>',lambda m:scene_links(m[1]),body)
     body=re.sub(r'<div class="scene-wide-technologies" data-scene-overall="([a-z]+-stage-[123])"></div>',lambda m:scene_overall(m[1]),body)
-    body = body.replace('<table>', '<div class="table-scroll" role="region" aria-label="表格" tabindex="0"><table>')
+    body = re.sub(r'<table(?:\s[^>]*)?>', lambda match: '<div class="table-scroll" role="region" aria-label="表格" tabindex="0">' + match[0], body)
     body = body.replace('</table>', '</table></div>')
 
     def image(match):
