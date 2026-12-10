@@ -7,7 +7,7 @@
 <div class="scenario-tabs" role="tablist" aria-label="交通组织运行形态">
 <button type="button" role="tab" id="traffic-tab-1" data-phase="current" aria-controls="traffic-panel-1" aria-selected="false" tabindex="-1">部分自主</button>
 <button type="button" role="tab" id="traffic-tab-2" data-phase="high" aria-controls="traffic-panel-2" aria-selected="true" tabindex="0">高度自主</button>
-<button type="button" role="tab" id="traffic-tab-3" data-phase="full" aria-controls="traffic-panel-3" aria-selected="false" tabindex="-1">全自主</button>
+<button type="button" role="tab" id="traffic-tab-3" data-phase="full" aria-controls="traffic-panel-3" aria-selected="false" tabindex="-1">完全自主</button>
 </div>
 <div class="scenario-visions" data-scene-visions="traffic" aria-live="polite"></div>
 <div class="scenario-tools" role="group" aria-label="看图工具">
@@ -26,7 +26,7 @@
 </section>
 <section class="scenario-panel" data-phase="full" role="tabpanel" id="traffic-panel-3" aria-labelledby="traffic-tab-3" hidden>
 <div class="scene-technologies" data-scene-techs="traffic-stage-3"></div>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/traffic-stage-3.svg" alt="交通组织：全自主"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/traffic-stage-3.svg" alt="交通组织：完全自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="traffic-stage-3"></div>
 </section>
 </div>

@@ -7,7 +7,7 @@
 <div class="scenario-tabs" role="tablist" aria-label="货运运行形态">
 <button type="button" role="tab" id="freight-tab-1" data-phase="current" aria-controls="freight-panel-1" aria-selected="false" tabindex="-1">部分自主</button>
 <button type="button" role="tab" id="freight-tab-2" data-phase="high" aria-controls="freight-panel-2" aria-selected="true" tabindex="0">高度自主</button>
-<button type="button" role="tab" id="freight-tab-3" data-phase="full" aria-controls="freight-panel-3" aria-selected="false" tabindex="-1">全自主</button>
+<button type="button" role="tab" id="freight-tab-3" data-phase="full" aria-controls="freight-panel-3" aria-selected="false" tabindex="-1">完全自主</button>
 </div>
 <div class="scenario-visions" data-scene-visions="freight" aria-live="polite"></div>
 <div class="scenario-tools" role="group" aria-label="看图工具">
@@ -26,7 +26,7 @@
 </section>
 <section class="scenario-panel" data-phase="full" role="tabpanel" id="freight-panel-3" aria-labelledby="freight-tab-3" hidden>
 <div class="scene-technologies" data-scene-techs="freight-stage-3"></div>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/freight-stage-3.svg" alt="货物运输：全自主"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/freight-stage-3.svg" alt="货物运输：完全自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="freight-stage-3"></div>
 </section>
 </div>

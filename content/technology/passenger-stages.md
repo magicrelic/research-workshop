@@ -7,7 +7,7 @@
 <div class="scenario-tabs" role="tablist" aria-label="客运运行形态">
 <button type="button" role="tab" id="passenger-tab-1" data-phase="current" aria-controls="passenger-panel-1" aria-selected="false" tabindex="-1">部分自主</button>
 <button type="button" role="tab" id="passenger-tab-2" data-phase="high" aria-controls="passenger-panel-2" aria-selected="true" tabindex="0">高度自主</button>
-<button type="button" role="tab" id="passenger-tab-3" data-phase="full" aria-controls="passenger-panel-3" aria-selected="false" tabindex="-1">全自主</button>
+<button type="button" role="tab" id="passenger-tab-3" data-phase="full" aria-controls="passenger-panel-3" aria-selected="false" tabindex="-1">完全自主</button>
 </div>
 <div class="scenario-visions" data-scene-visions="passenger" aria-live="polite"></div>
 <div class="scenario-tools" role="group" aria-label="看图工具">
@@ -26,7 +26,7 @@
 </section>
 <section class="scenario-panel" data-phase="full" role="tabpanel" id="passenger-panel-3" aria-labelledby="passenger-tab-3" hidden>
 <div class="scene-technologies" data-scene-techs="passenger-stage-3"></div>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/passenger-stage-3.svg" alt="客运：全自主"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/passenger-stage-3.svg" alt="客运：完全自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="passenger-stage-3"></div>
 </section>
 </div>

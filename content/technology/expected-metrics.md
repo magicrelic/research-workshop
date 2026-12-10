@@ -14,7 +14,7 @@
 <tr><td>服务：联程联运准时履约率</td><td class="metric-target">≥95%</td><td>受理时已确认运力、资源与时窗的客货任务；按原始承诺时限考核，受理后取消、改约与交接失败计入未履约。</td><td>工程分解目标。将全程逾期风险预算控制在5%以内，分配至受理、运输、换乘换装、交付四个关键环节；结合资源预留与异常改接逐环节核验。</td></tr>
 </tbody>
 <tbody>
-<tr><th scope="rowgroup" rowspan="3">技术性指标</th><td>15分钟路网速度预测误差（MAPE）</td><td class="metric-target">≤10%</td><td>示范快速路、5分钟聚合；训练与测试按日期分离。分别核验峰谷时段；零速及低速样本另核绝对误差。</td><td>公开算法基准。DCRNN作者实现的METR-LA基准为6.84%；复用集团模型与交通专业数据开展场景适配，以本地独立测试集验收。 <a href="https://github.com/liyaguang/DCRNN#metric-for-different-horizons-and-datasets" target="_blank" rel="noopener" title="DCRNN作者实现：METR-LA的15分钟速度预测MAPE为6.84%" aria-label="来源5：DCRNN作者实现：METR-LA的15分钟速度预测MAPE为6.84%">[5]</a></td></tr>
+<tr><th scope="rowgroup" rowspan="3">技术性指标</th><td>15分钟路网速度预测误差（MAPE）</td><td class="metric-target">≤10%</td><td>示范快速路、5分钟聚合；训练与测试按日期分离。分别核验峰谷时段；零速及低速样本另核绝对误差。</td><td>公开算法基准。DCRNN作者实现的METR-LA基准为6.84%；融合交通模型与专业数据开展场景适配，以本地独立测试集验收。 <a href="https://github.com/liyaguang/DCRNN#metric-for-different-horizons-and-datasets" target="_blank" rel="noopener" title="DCRNN作者实现：METR-LA的15分钟速度预测MAPE为6.84%" aria-label="来源5：DCRNN作者实现：METR-LA的15分钟速度预测MAPE为6.84%">[5]</a></td></tr>
 <tr><td>跨主体任务重排时延（P95）</td><td class="metric-target">≤10秒</td><td>单次扰动影响不超过1000项在途任务、100个资源节点；从状态更新至可执行方案下发，计入资源确认与约束校验。</td><td>工程时延预算。状态与资源更新1秒、分区求解及热启动7秒、校验下发2秒；先以历史扰动回放压测，再开展在线示范。</td></tr>
 <tr><td>交通流在线推演加速比</td><td class="metric-target">≥20倍实时</td><td>3000辆同时在网、1秒步长、无图形渲染；固定硬件与已校准模型，计入交通控制和数据接口开销。</td><td>公开性能参照。SUMO复杂路网示例约8万车辆更新/秒，按3000辆折算约26.7倍实时；20倍目标为在线交互预留开销，须以固定工况实测。 <a href="https://sumo.dlr.de/userdoc/FAQ.html#how_fast_can_sumo_run" target="_blank" rel="noopener" title="SUMO官方性能示例：复杂路网约8万车辆更新/秒" aria-label="来源6：SUMO官方性能示例：复杂路网约8万车辆更新/秒">[6]</a></td></tr>
 </tbody>

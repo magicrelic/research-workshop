@@ -9,7 +9,7 @@
 <div class="scenario-tabs" role="tablist" aria-label="交通设施运行形态">
 <button type="button" role="tab" id="infrastructure-tab-1" data-phase="current" aria-controls="infrastructure-panel-1" aria-selected="false" tabindex="-1">部分自主</button>
 <button type="button" role="tab" id="infrastructure-tab-2" data-phase="high" aria-controls="infrastructure-panel-2" aria-selected="true" tabindex="0">高度自主</button>
-<button type="button" role="tab" id="infrastructure-tab-3" data-phase="full" aria-controls="infrastructure-panel-3" aria-selected="false" tabindex="-1">全自主</button>
+<button type="button" role="tab" id="infrastructure-tab-3" data-phase="full" aria-controls="infrastructure-panel-3" aria-selected="false" tabindex="-1">完全自主</button>
 </div>
 <div class="scenario-visions" data-scene-visions="infrastructure" aria-live="polite"></div>
 <div class="scenario-tools" role="group" aria-label="看图工具">
@@ -28,7 +28,7 @@
 </section>
 <section class="scenario-panel" data-phase="full" role="tabpanel" id="infrastructure-panel-3" aria-labelledby="infrastructure-tab-3" hidden>
 <div class="scene-technologies" data-scene-techs="infrastructure-stage-3"></div>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-3.svg" alt="交通设施：全自主"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-3.svg" alt="交通设施：完全自主"></div>
 <div class="scene-wide-technologies" data-scene-overall="infrastructure-stage-3"></div>
 </section>
 </div>
