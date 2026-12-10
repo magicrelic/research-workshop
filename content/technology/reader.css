@@ -166,3 +166,15 @@ main{isolation:isolate;min-width:0;padding:32px clamp(22px,4vw,70px) 90px}articl
 .metrics-table .metric-target { font-size: 1.1rem; font-weight: 700; color: #006d73; }
 .metrics-table tbody+tbody tr:first-child > * { border-top: 2px solid #9bb4c4; }
 .metrics-table th[scope="rowgroup"] { background: #edf3f7; }
+
+
+.p2-map-image { position: relative; margin: 1.5rem 0 .5rem; }
+.p2-map-image > .figure-link { margin: 0; }
+.p2-node-hit { position: absolute; display: block; border-radius: 3px; }
+.p2-node-hit:hover, .p2-node-hit:focus-visible { outline: 2px solid #246b95; outline-offset: -2px; background: rgb(45 125 174 / 10%); }
+.research-map-page details[data-roadmap-node] { border-bottom: 1px solid var(--line); scroll-margin-top: 88px; }
+.research-map-page details[data-roadmap-node] > summary { cursor: pointer; padding: .55em .3em; color: var(--ink); font-weight: 600; }
+.research-map-page details[data-roadmap-node][open] > div { padding: .1em 1em .6em; border-left: 3px solid var(--teal); }
+.research-map-page details[data-roadmap-node] p { margin: .4em 0; }
+.scenario-page .body > p, .research-map-page .body > p { max-width: 80em; }
+.scenario-page .body > p:has(img), .research-map-page .body > p:has(img) { max-width: none; }

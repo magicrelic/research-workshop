@@ -221,7 +221,7 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
     render(point);
   }
 
-  function select(index) {
+  function select(index, scrollToPanel = true) {
     selected = index;
     tabs.forEach((tab, i) => {
       tab.setAttribute('aria-selected', String(i === index));
@@ -232,7 +232,7 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
     hideTechnicalTip();
     zoom = 1;
     setHeight();
-    if (!dialog.open) {
+    if (scrollToPanel && !dialog.open) {
       const panel = panels[selected].getBoundingClientRect();
       const canvas = canvases[selected].getBoundingClientRect();
       const top = document.querySelector('.mast').offsetHeight + toolbar.offsetHeight;
@@ -332,6 +332,72 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
   });
   window.addEventListener('resize', setHeight);
   document.fonts.ready.then(setHeight);
-  select(tabs.findIndex(tab => tab.getAttribute('aria-selected') === 'true'));
+  select(tabs.findIndex(tab => tab.getAttribute('aria-selected') === 'true'), false);
   setHeight();
 });
+
+
+const roadmapPage = document.querySelector('.research-map-page');
+if (roadmapPage) {
+  function revealRoadmapNode(hash) {
+    if (!/^#T[1-7][0-9]{2}$/.test(hash)) return;
+    const target = document.getElementById(hash.slice(1));
+    const details = target && target.closest('details[data-roadmap-node]');
+    if (!details) return;
+    details.open = true;
+    requestAnimationFrame(() => details.scrollIntoView({block: 'start'}));
+  }
+  roadmapPage.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#T"]');
+    if (link) revealRoadmapNode(link.hash);
+  });
+  window.addEventListener('hashchange', () => revealRoadmapNode(location.hash));
+  revealRoadmapNode(location.hash);
+}
+
+
+if (document.querySelector('main.research-map')) {
+  const priorHeadings = new Map([
+    ['251-完整技术地图', 'research-map-complete.html'],
+    ['252-交通垂域大模型驱动自主交通服务', 'research-map-model.html'],
+    ['253-近期及中远期重点攻关地图', 'research-map.html'],
+    ['254-重点研发方向的业务触达', 'research-map-applications.html'],
+    ['255-指标到技术的支撑链', 'research-map-indicator-links.html']
+  ]);
+  function followLegacyMapLink() {
+    const fragment = location.hash.slice(1);
+    if (!fragment) return;
+    let name;
+    try {
+      name = decodeURIComponent(fragment);
+    } catch {
+      return;
+    }
+    const node = /^T[1-7][0-9]{2}$/.test(name);
+    const page = node ? 'research-map-complete.html' : priorHeadings.get(name);
+    if (!page) return;
+    if (page === 'research-map.html') {
+      window.scrollTo(0, 0);
+      return;
+    }
+    const url = new URL(page, location.href);
+    url.search = location.search;
+    if (node) url.hash = name;
+    location.replace(url.href);
+  }
+  window.addEventListener('hashchange', followLegacyMapLink);
+  followLegacyMapLink();
+}
+
+
+if (document.querySelector('main.part-two-overview')) {
+  function followMetricBookmark() {
+    if (!/^#M[1-8]$/.test(location.hash)) return;
+    const target = new URL('expected-metrics.html', location.href);
+    target.search = location.search;
+    target.hash = location.hash;
+    location.replace(target.href);
+  }
+  window.addEventListener('hashchange', followMetricBookmark);
+  followMetricBookmark();
+}

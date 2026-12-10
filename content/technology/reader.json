@@ -13,11 +13,6 @@
           "slug": "evolution-future",
           "label": "展望未来",
           "section": "1.2 展望未来：交通系统变革及发展研判"
-        },
-        {
-          "slug": "evolution-references",
-          "label": "主要研究资料",
-          "section": "主要研究资料"
         }
       ],
       "document": "part-one.md"
@@ -27,29 +22,35 @@
       "document": "freight-stages.md",
       "pages": [
         {
+          "slug": "part-two-overview",
+          "label": "2.0 总体图景",
+          "section": "2.0 任务自主交通体系的总体图景",
+          "document": "part-two-overview.md"
+        },
+        {
           "slug": "passenger-scenarios",
           "label": "客运",
-          "section": "客运",
+          "section": "2.1 客运：全程按需服务",
           "document": "passenger-stages.md",
           "layout": "scenario-page"
         },
         {
           "slug": "freight-scenarios",
           "label": "货物运输",
-          "section": "货物运输",
+          "section": "2.2 货物运输：全过程自主交付",
           "layout": "scenario-page"
         },
         {
           "slug": "traffic-scenarios",
           "label": "交通组织",
-          "section": "交通组织",
+          "section": "2.3 交通组织：高容量安全稳定运行",
           "document": "traffic-stages.md",
           "layout": "scenario-page"
         },
         {
           "slug": "infrastructure-scenarios",
           "label": "交通设施",
-          "section": "交通设施",
+          "section": "2.4 交通设施：任务驱动的资源保障",
           "document": "infrastructure-stages.md",
           "layout": "scenario-page"
         }
@@ -64,18 +65,48 @@
           "section": "关键技术",
           "document": "scenario-technologies.md",
           "layout": "scenario-technologies-page"
-        },
-        {
-          "slug": "research-map",
-          "label": "研发地图",
-          "section": "研发地图",
-          "layout": "research-map-page"
         }
       ],
       "document": "research-map.md"
     },
     {
-      "label": "第四章　预期指标",
+      "label": "第四章　研发地图",
+      "document": "research-map.md",
+      "pages": [
+        {
+          "slug": "research-map",
+          "label": "2.5.3 重点攻关地图",
+          "section": "2.5.3 近期及中远期重点攻关地图",
+          "layout": "research-map-page"
+        },
+        {
+          "slug": "research-map-complete",
+          "label": "2.5.1 完整技术地图",
+          "section": "2.5.1 完整技术地图",
+          "layout": "research-map-page"
+        },
+        {
+          "slug": "research-map-model",
+          "label": "2.5.2 交通垂域大模型",
+          "section": "2.5.2 交通垂域大模型驱动自主交通服务",
+          "layout": "research-map-page"
+        },
+        {
+          "slug": "research-map-applications",
+          "label": "2.5.4 业务触达",
+          "section": "2.5.4 重点研发方向的业务触达",
+          "layout": "research-map-page"
+        },
+        {
+          "slug": "research-map-indicator-links",
+          "label": "2.5.5 指标与技术支撑链",
+          "section": "2.5.5 指标到技术的支撑链",
+          "layout": "research-map-page"
+        }
+      ]
+    },
+    {
+      "label": "预期指标",
       "document": "expected-metrics.md",
       "pages": [
         {
@@ -90,6 +121,25 @@
           "section": "指标总表（旧）",
           "document": "expected-metrics-legacy.md",
           "layout": "metrics-page"
+        }
+      ],
+      "hidden": true
+    },
+    {
+      "label": "研究资料",
+      "document": "part-one.md",
+      "pages": [
+        {
+          "slug": "evolution-references",
+          "label": "第一部分研究资料",
+          "section": "主要研究资料",
+          "document": "part-one.md"
+        },
+        {
+          "slug": "part-two-references",
+          "label": "第二部分研究资料",
+          "section": "第二部分研究资料",
+          "document": "part-two-references.md"
         }
       ]
     }

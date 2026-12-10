@@ -26,6 +26,7 @@ IMAGES = tuple(str(p.relative_to(SOURCE)) for p in sorted((SOURCE / 'images').it
 ASSETS = {name: versioned(name) for name in (*STATIC, *IMAGES)}
 SUPPORT = tuple(str(p.relative_to(SOURCE)) for p in sorted((SOURCE / 'tables').rglob('*'))
                 if p.is_file() and p.suffix in {'.png', '.svg', '.html', '.md'})
+SUPPORT += ('sources/前期交运融合架构.webp',)
 ASSETS.update({name: name for name in SUPPORT})
 OUTPUT_FILES = ({page['slug'] + '.html' for group in GROUPS for page in group['pages']}
                 | {slug + '.html' for slug in ALIASES} | set(ASSETS.values()))
@@ -34,6 +35,8 @@ OUTPUT_FILES = ({page['slug'] + '.html' for group in GROUPS for page in group['p
 def navigation(current):
     groups = []
     for group in GROUPS:
+        if group.get('hidden'):
+            continue
         active = any(page['slug'] == current for page in group['pages'])
         children = []
         for page in group['pages']:
@@ -224,7 +227,7 @@ def build_technology(root: Path, public: Path):
             preface, sections = markdown_sections((source / document).read_text(encoding='utf-8-sig'))
             text = ((preface if page.get('preface') else '')
                     + (sections[page['section']] if page['section'] is not None else ''))
-            if page['slug'] == 'scenario-technologies':
+            if page['slug'] == 'scenario-technologies' and '<!-- SCENARIO_TECHNOLOGIES -->' in text:
                 text = text.replace('<!-- SCENARIO_TECHNOLOGIES -->', scenario_technologies(source))
             heading = re.match(r'^#{1,2} (.+)\n', text)
             if heading is None:

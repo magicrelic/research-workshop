@@ -1,102 +1,102 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1840" height="729" viewBox="46 273 1840 729" role="img" aria-label="客运·环节自主">
-<desc id="desc">旅客自行组合各段出行，运输与配套服务主要按方式、按主体分别提供</desc>
-<rect x="46" y="273" width="1840" height="729" fill="#FFFFFF" data-role="scene-background" /><defs>
+<desc id="desc">分方式出行：固定线路公交、轨道、私家车及网约车分别组织；旅客自行规划、购票、换乘，部分驾驶和服务环节自主化。</desc>
+<rect x="46" y="273" width="1840" height="729" fill="#FFFFFF" data-role="scene-background"/><defs>
 <style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif} .halo{paint-order:stroke;stroke:#FFFFFF;stroke-width:8px;stroke-linejoin:round}</style>
-<marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#6D8397" /></marker>
-<symbol id="home" viewBox="0 0 180 150"><path d="M8 59L61 17L114 59M20 52V139H101V52" fill="#E7EDF2" stroke="#6D8397" stroke-width="3" /><path d="M110 140V12H171V140" fill="#E7EDF2" stroke="#6D8397" stroke-width="3" /><path d="M7 140H179" stroke="#6D8397" stroke-width="3" /><path d="M32 69H49V89H32ZM68 69H85V89H68ZM122 26H135V42H122ZM147 26H160V42H147ZM122 55H135V71H122ZM147 55H160V71H147ZM122 85H135V101H122ZM147 85H160V101H147Z" fill="#FFFFFF" /><path d="M51 107H72V139H51ZM131 117H150V139H131Z" fill="#6D8397" /></symbol>
-<symbol id="person" viewBox="0 0 40 85"><circle cx="20" cy="10" r="8" fill="#344E63" /><path d="M20 25V52M20 32L7 47M20 32L33 47M20 52L9 78M20 52L31 78" stroke="#344E63" stroke-width="7" stroke-linecap="round" fill="none" /></symbol>
-<symbol id="wheelchair" viewBox="0 0 78 88"><circle cx="40" cy="10" r="8" fill="#344E63" /><path d="M38 25V48H58L68 70M39 32H57M39 48H26" stroke="#344E63" stroke-width="6" stroke-linecap="round" fill="none" /><path d="M25 38A22 22 0 1 0 53 62" fill="none" stroke="#6D8397" stroke-width="5" /></symbol>
-<symbol id="phone" viewBox="0 0 50 86"><rect x="4" y="2" width="42" height="82" rx="7" fill="#FFFFFF" stroke="#6D8397" stroke-width="3" /><path d="M16 9H34M20 76H30" stroke="#6D8397" stroke-width="2" /><circle cx="25" cy="35" r="7" fill="#6D8397" /><path d="M12 57Q12 44 25 44Q38 44 38 57Z" fill="#E7EDF2" /><path d="M16 63L22 68L35 55" fill="none" stroke="#344E63" stroke-width="3" /></symbol>
-<symbol id="shuttle" viewBox="0 0 150 90"><path d="M6 24Q6 12 18 12H125Q140 12 143 29V71H6Z" fill="#E7EDF2" stroke="#344E63" stroke-width="2.5" /><rect x="15" y="24" width="24" height="26" rx="3" fill="#FFFFFF" /><rect x="45" y="24" width="24" height="26" rx="3" fill="#FFFFFF" /><path d="M77 24H102V70H77ZM110 24H130L135 50H110Z" fill="#FFFFFF" stroke="#6D8397" stroke-width="1.5" /><path d="M88 3Q95 -2 102 3M84 8Q95 0 106 8" fill="none" stroke="#6D8397" stroke-width="2" /><circle cx="30" cy="72" r="11" fill="#344E63" /><circle cx="119" cy="72" r="11" fill="#344E63" /><path d="M47 61H64M51 57L47 61L51 65" stroke="#6D8397" stroke-width="2" fill="none" /></symbol>
-<symbol id="taxi" viewBox="0 0 130 75"><path d="M7 40L26 14H82L109 40H121V61H5V45Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="2.5" /><path d="M32 22H52V39H20ZM59 22H79L95 39H59Z" fill="#FFFFFF" /><path d="M53 8H70V14H53Z" fill="#6D8397" /><circle cx="27" cy="62" r="9" fill="#344E63" /><circle cx="100" cy="62" r="9" fill="#344E63" /></symbol>
-<symbol id="train" viewBox="0 0 270 82"><path d="M8 12H216Q244 12 265 49V64H8Z" fill="#E7EDF2" stroke="#344E63" stroke-width="2.5" /><path d="M224 24Q238 29 248 44H224Z" fill="#6D8397" /><path d="M18 51H250" stroke="#6D8397" stroke-width="4" /><path d="M24 22H48V40H24ZM63 22H87V40H63ZM102 22H126V40H102ZM141 22H165V40H141ZM180 22H204V40H180Z" fill="#6D8397" /><circle cx="31" cy="66" r="6" fill="#344E63" /><circle cx="89" cy="66" r="6" fill="#344E63" /><circle cx="167" cy="66" r="6" fill="#344E63" /><circle cx="232" cy="66" r="6" fill="#344E63" /></symbol>
-<symbol id="station" viewBox="0 0 240 160"><path d="M9 65L120 14L231 65" fill="#E7EDF2" stroke="#6D8397" stroke-width="4" /><path d="M23 60V149H216V60" fill="#E7EDF2" stroke="#6D8397" stroke-width="3" /><path d="M47 85H73V116H47ZM91 85H117V116H91ZM135 85H161V116H135ZM179 85H196V116H179Z" fill="#FFFFFF" /><path d="M92 129H147V150H92Z" fill="#6D8397" /><path d="M8 151H231M29 131H74M167 131H210" stroke="#6D8397" stroke-width="3" /><circle cx="120" cy="58" r="17" fill="#FFFFFF" stroke="#6D8397" stroke-width="2" /><path d="M120 46V59L130 63" fill="none" stroke="#6D8397" stroke-width="2" /></symbol>
-<symbol id="hospital" viewBox="0 0 110 120"><rect x="8" y="26" width="94" height="86" rx="3" fill="#E7EDF2" stroke="#6D8397" stroke-width="3" /><path d="M23 25V8H88V25" fill="#E7EDF2" stroke="#6D8397" stroke-width="3" /><path d="M48 38H62V50H75V64H62V77H48V64H35V50H48Z" fill="#6D8397" /><path d="M44 89H67V111H44Z" fill="#6D8397" /></symbol>
-<symbol id="office" viewBox="0 0 145 145"><path d="M12 135V39H66V10H130V135Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="3" /><path d="M26 55H40V72H26ZM26 88H40V105H26ZM80 27H94V44H80ZM105 27H119V44H105ZM80 59H94V76H80ZM105 59H119V76H105ZM80 91H94V108H80ZM105 91H119V108H105Z" fill="#FFFFFF" /><path d="M58 114H77V135H58ZM5 136H140" stroke="#6D8397" stroke-width="3" /></symbol>
-<symbol id="airport" viewBox="0 0 170 110"><path d="M8 101V61H124V42H148V101Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="2.7" /><path d="M118 42L125 21H150L158 42Z" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.7" /><path d="M19 75H102M30 76V99M51 76V99M72 76V99M93 76V99" stroke="#FFFFFF" stroke-width="5" /><path d="M39 29L69 22L83 7L92 6L85 21L112 25L112 30L82 29L71 44H64L67 29L40 34Z" fill="#6D8397" /></symbol>
-<symbol id="evtol" viewBox="0 0 165 90"><path d="M34 21L126 64M34 64L126 21" stroke="#6D8397" stroke-width="5" fill="none" /><ellipse cx="28" cy="18" rx="24" ry="9" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5" /><ellipse cx="135" cy="18" rx="24" ry="9" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5" /><ellipse cx="28" cy="68" rx="24" ry="9" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5" /><ellipse cx="135" cy="68" rx="24" ry="9" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5" /><path d="M50 29H105L129 50Q132 61 118 61H54Q41 61 41 49Z" fill="#E7EDF2" stroke="#344E63" stroke-width="2.5" /><path d="M105 35L119 48H105ZM53 36H65V49H53ZM73 36H86V49H73Z" fill="#6D8397" /><path d="M54 63V78H123M114 63V78" stroke="#6D8397" stroke-width="3" fill="none" /></symbol>
-<symbol id="lift" viewBox="0 0 70 85"><rect x="9" y="5" width="52" height="74" rx="4" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5" /><path d="M18 21H52V70H18ZM35 22V70M23 13H30M27 10L23 13L27 16M41 13H48M44 10L48 13L44 16" fill="none" stroke="#6D8397" stroke-width="2" /></symbol>
-<symbol id="check" viewBox="0 0 30 30"><circle cx="15" cy="15" r="13" fill="#FFFFFF" stroke="#6D8397" stroke-width="2" /><path d="M7 15L13 21L23 9" fill="none" stroke="#6D8397" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#6D8397"/></marker>
+<symbol id="home" viewBox="0 0 180 150"><path d="M8 59L61 17L114 59M20 52V139H101V52" fill="#E7EDF2" stroke="#6D8397" stroke-width="3"/><path d="M110 140V12H171V140" fill="#E7EDF2" stroke="#6D8397" stroke-width="3"/><path d="M7 140H179" stroke="#6D8397" stroke-width="3"/><path d="M32 69H49V89H32ZM68 69H85V89H68ZM122 26H135V42H122ZM147 26H160V42H147ZM122 55H135V71H122ZM147 55H160V71H147ZM122 85H135V101H122ZM147 85H160V101H147Z" fill="#FFFFFF"/><path d="M51 107H72V139H51ZM131 117H150V139H131Z" fill="#6D8397"/></symbol>
+<symbol id="person" viewBox="0 0 40 85"><circle cx="20" cy="10" r="8" fill="#344E63"/><path d="M20 25V52M20 32L7 47M20 32L33 47M20 52L9 78M20 52L31 78" stroke="#344E63" stroke-width="7" stroke-linecap="round" fill="none"/></symbol>
+<symbol id="wheelchair" viewBox="0 0 78 88"><circle cx="40" cy="10" r="8" fill="#344E63"/><path d="M38 25V48H58L68 70M39 32H57M39 48H26" stroke="#344E63" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M25 38A22 22 0 1 0 53 62" fill="none" stroke="#6D8397" stroke-width="5"/></symbol>
+<symbol id="phone" viewBox="0 0 50 86"><rect x="4" y="2" width="42" height="82" rx="7" fill="#FFFFFF" stroke="#6D8397" stroke-width="3"/><path d="M16 9H34M20 76H30" stroke="#6D8397" stroke-width="2"/><circle cx="25" cy="35" r="7" fill="#6D8397"/><path d="M12 57Q12 44 25 44Q38 44 38 57Z" fill="#E7EDF2"/><path d="M16 63L22 68L35 55" fill="none" stroke="#344E63" stroke-width="3"/></symbol>
+<symbol id="shuttle" viewBox="0 0 150 90"><path d="M6 24Q6 12 18 12H125Q140 12 143 29V71H6Z" fill="#E7EDF2" stroke="#344E63" stroke-width="2.5"/><rect x="15" y="24" width="24" height="26" rx="3" fill="#FFFFFF"/><rect x="45" y="24" width="24" height="26" rx="3" fill="#FFFFFF"/><path d="M77 24H102V70H77ZM110 24H130L135 50H110Z" fill="#FFFFFF" stroke="#6D8397" stroke-width="1.5"/><path d="M88 3Q95 -2 102 3M84 8Q95 0 106 8" fill="none" stroke="#6D8397" stroke-width="2"/><circle cx="30" cy="72" r="11" fill="#344E63"/><circle cx="119" cy="72" r="11" fill="#344E63"/><path d="M47 61H64M51 57L47 61L51 65" stroke="#6D8397" stroke-width="2" fill="none"/></symbol>
+<symbol id="taxi" viewBox="0 0 130 75"><path d="M7 40L26 14H82L109 40H121V61H5V45Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="2.5"/><path d="M32 22H52V39H20ZM59 22H79L95 39H59Z" fill="#FFFFFF"/><path d="M53 8H70V14H53Z" fill="#6D8397"/><circle cx="27" cy="62" r="9" fill="#344E63"/><circle cx="100" cy="62" r="9" fill="#344E63"/></symbol>
+<symbol id="train" viewBox="0 0 270 82"><path d="M8 12H216Q244 12 265 49V64H8Z" fill="#E7EDF2" stroke="#344E63" stroke-width="2.5"/><path d="M224 24Q238 29 248 44H224Z" fill="#6D8397"/><path d="M18 51H250" stroke="#6D8397" stroke-width="4"/><path d="M24 22H48V40H24ZM63 22H87V40H63ZM102 22H126V40H102ZM141 22H165V40H141ZM180 22H204V40H180Z" fill="#6D8397"/><circle cx="31" cy="66" r="6" fill="#344E63"/><circle cx="89" cy="66" r="6" fill="#344E63"/><circle cx="167" cy="66" r="6" fill="#344E63"/><circle cx="232" cy="66" r="6" fill="#344E63"/></symbol>
+<symbol id="station" viewBox="0 0 240 160"><path d="M9 65L120 14L231 65" fill="#E7EDF2" stroke="#6D8397" stroke-width="4"/><path d="M23 60V149H216V60" fill="#E7EDF2" stroke="#6D8397" stroke-width="3"/><path d="M47 85H73V116H47ZM91 85H117V116H91ZM135 85H161V116H135ZM179 85H196V116H179Z" fill="#FFFFFF"/><path d="M92 129H147V150H92Z" fill="#6D8397"/><path d="M8 151H231M29 131H74M167 131H210" stroke="#6D8397" stroke-width="3"/><circle cx="120" cy="58" r="17" fill="#FFFFFF" stroke="#6D8397" stroke-width="2"/><path d="M120 46V59L130 63" fill="none" stroke="#6D8397" stroke-width="2"/></symbol>
+<symbol id="hospital" viewBox="0 0 110 120"><rect x="8" y="26" width="94" height="86" rx="3" fill="#E7EDF2" stroke="#6D8397" stroke-width="3"/><path d="M23 25V8H88V25" fill="#E7EDF2" stroke="#6D8397" stroke-width="3"/><path d="M48 38H62V50H75V64H62V77H48V64H35V50H48Z" fill="#6D8397"/><path d="M44 89H67V111H44Z" fill="#6D8397"/></symbol>
+<symbol id="office" viewBox="0 0 145 145"><path d="M12 135V39H66V10H130V135Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="3"/><path d="M26 55H40V72H26ZM26 88H40V105H26ZM80 27H94V44H80ZM105 27H119V44H105ZM80 59H94V76H80ZM105 59H119V76H105ZM80 91H94V108H80ZM105 91H119V108H105Z" fill="#FFFFFF"/><path d="M58 114H77V135H58ZM5 136H140" stroke="#6D8397" stroke-width="3"/></symbol>
+<symbol id="airport" viewBox="0 0 170 110"><path d="M8 101V61H124V42H148V101Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="2.7"/><path d="M118 42L125 21H150L158 42Z" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.7"/><path d="M19 75H102M30 76V99M51 76V99M72 76V99M93 76V99" stroke="#FFFFFF" stroke-width="5"/><path d="M39 29L69 22L83 7L92 6L85 21L112 25L112 30L82 29L71 44H64L67 29L40 34Z" fill="#6D8397"/></symbol>
+<symbol id="evtol" viewBox="0 0 165 90"><path d="M34 21L126 64M34 64L126 21" stroke="#6D8397" stroke-width="5" fill="none"/><ellipse cx="28" cy="18" rx="24" ry="9" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5"/><ellipse cx="135" cy="18" rx="24" ry="9" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5"/><ellipse cx="28" cy="68" rx="24" ry="9" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5"/><ellipse cx="135" cy="68" rx="24" ry="9" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5"/><path d="M50 29H105L129 50Q132 61 118 61H54Q41 61 41 49Z" fill="#E7EDF2" stroke="#344E63" stroke-width="2.5"/><path d="M105 35L119 48H105ZM53 36H65V49H53ZM73 36H86V49H73Z" fill="#6D8397"/><path d="M54 63V78H123M114 63V78" stroke="#6D8397" stroke-width="3" fill="none"/></symbol>
+<symbol id="lift" viewBox="0 0 70 85"><rect x="9" y="5" width="52" height="74" rx="4" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5"/><path d="M18 21H52V70H18ZM35 22V70M23 13H30M27 10L23 13L27 16M41 13H48M44 10L48 13L44 16" fill="none" stroke="#6D8397" stroke-width="2"/></symbol>
+<symbol id="check" viewBox="0 0 30 30"><circle cx="15" cy="15" r="13" fill="#FFFFFF" stroke="#6D8397" stroke-width="2"/><path d="M7 15L13 21L23 9" fill="none" stroke="#6D8397" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 
-<symbol id="bus" viewBox="0 0 150 90"><path d="M6 24Q6 12 18 12H125Q140 12 143 29V71H6Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="2.5" /><path d="M16 24H39V50H16ZM46 24H69V50H46ZM78 24H102V70H78ZM110 24H130L135 50H110Z" fill="#FFFFFF" /><circle cx="123" cy="34" r="6" fill="#6D8397" /><circle cx="30" cy="72" r="11" fill="#344E63" /><circle cx="119" cy="72" r="11" fill="#344E63" /></symbol>
-<symbol id="stop" viewBox="0 0 52 105"><path d="M26 7V98M7 99H45" stroke="#6D8397" stroke-width="3" fill="none" /><rect x="6" y="7" width="40" height="47" rx="4" fill="#FFFFFF" stroke="#6D8397" stroke-width="3" /><path d="M15 19H37V37H15ZM17 43H35" stroke="#6D8397" stroke-width="2" fill="none" /></symbol>
-<symbol id="clock" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5" /><path d="M20 9V21L28 26" stroke="#6D8397" stroke-width="2.5" fill="none" stroke-linecap="round" /></symbol>
-<symbol id="pod" viewBox="0 0 112 80"><path d="M9 25Q9 8 27 8H85Q103 8 103 25V62H9Z" fill="#E7EDF2" stroke="#344E63" stroke-width="2.5" /><path d="M20 20H46V45H20ZM55 20H80V61H55ZM87 20H96V44H87Z" fill="#FFFFFF" stroke="#6D8397" stroke-width="1.3" /><circle cx="43" cy="31" r="5" fill="#6D8397" /><path d="M41 39L37 46M41 39L48 46" stroke="#6D8397" stroke-width="2" fill="none" /><path d="M49 3Q57 -3 65 3M4 56H0M108 56H112" stroke="#6D8397" stroke-width="2.5" fill="none" /><circle cx="28" cy="64" r="9" fill="#344E63" /><circle cx="86" cy="64" r="9" fill="#344E63" /></symbol>
-<symbol id="signal" viewBox="0 0 56 86"><rect x="12" y="4" width="32" height="61" rx="6" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5" /><circle cx="28" cy="17" r="6" fill="#E7EDF2" stroke="#6D8397" stroke-width="1.5" /><circle cx="28" cy="34" r="6" fill="#E7EDF2" stroke="#6D8397" stroke-width="1.5" /><circle cx="28" cy="51" r="6" fill="#6D8397" /><path d="M28 65V82M13 82H43" stroke="#6D8397" stroke-width="3" /></symbol>
-<symbol id="energy" viewBox="0 0 75 86"><rect x="8" y="7" width="44" height="69" rx="5" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5" /><rect x="16" y="15" width="28" height="18" rx="2" fill="#E7EDF2" stroke="#6D8397" stroke-width="1.5" /><path d="M34 38L22 56H31L25 69L40 49H30Z" fill="#6D8397" /><path d="M53 30H65V62Q65 74 72 74M62 26H69V38H62" fill="none" stroke="#6D8397" stroke-width="2.5" /></symbol>
+<symbol id="bus" viewBox="0 0 150 90"><path d="M6 24Q6 12 18 12H125Q140 12 143 29V71H6Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="2.5"/><path d="M16 24H39V50H16ZM46 24H69V50H46ZM78 24H102V70H78ZM110 24H130L135 50H110Z" fill="#FFFFFF"/><circle cx="123" cy="34" r="6" fill="#6D8397"/><circle cx="30" cy="72" r="11" fill="#344E63"/><circle cx="119" cy="72" r="11" fill="#344E63"/></symbol>
+<symbol id="stop" viewBox="0 0 52 105"><path d="M26 7V98M7 99H45" stroke="#6D8397" stroke-width="3" fill="none"/><rect x="6" y="7" width="40" height="47" rx="4" fill="#FFFFFF" stroke="#6D8397" stroke-width="3"/><path d="M15 19H37V37H15ZM17 43H35" stroke="#6D8397" stroke-width="2" fill="none"/></symbol>
+<symbol id="clock" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5"/><path d="M20 9V21L28 26" stroke="#6D8397" stroke-width="2.5" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="pod" viewBox="0 0 112 80"><path d="M9 25Q9 8 27 8H85Q103 8 103 25V62H9Z" fill="#E7EDF2" stroke="#344E63" stroke-width="2.5"/><path d="M20 20H46V45H20ZM55 20H80V61H55ZM87 20H96V44H87Z" fill="#FFFFFF" stroke="#6D8397" stroke-width="1.3"/><circle cx="43" cy="31" r="5" fill="#6D8397"/><path d="M41 39L37 46M41 39L48 46" stroke="#6D8397" stroke-width="2" fill="none"/><path d="M49 3Q57 -3 65 3M4 56H0M108 56H112" stroke="#6D8397" stroke-width="2.5" fill="none"/><circle cx="28" cy="64" r="9" fill="#344E63"/><circle cx="86" cy="64" r="9" fill="#344E63"/></symbol>
+<symbol id="signal" viewBox="0 0 56 86"><rect x="12" y="4" width="32" height="61" rx="6" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5"/><circle cx="28" cy="17" r="6" fill="#E7EDF2" stroke="#6D8397" stroke-width="1.5"/><circle cx="28" cy="34" r="6" fill="#E7EDF2" stroke="#6D8397" stroke-width="1.5"/><circle cx="28" cy="51" r="6" fill="#6D8397"/><path d="M28 65V82M13 82H43" stroke="#6D8397" stroke-width="3"/></symbol>
+<symbol id="energy" viewBox="0 0 75 86"><rect x="8" y="7" width="44" height="69" rx="5" fill="#FFFFFF" stroke="#6D8397" stroke-width="2.5"/><rect x="16" y="15" width="28" height="18" rx="2" fill="#E7EDF2" stroke="#6D8397" stroke-width="1.5"/><path d="M34 38L22 56H31L25 69L40 49H30Z" fill="#6D8397"/><path d="M53 30H65V62Q65 74 72 74M62 26H69V38H62" fill="none" stroke="#6D8397" stroke-width="2.5"/></symbol>
 </defs>
-<path d="M64 375H775L855 448V984H64Z" fill="#F4F6F8" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M1190 375H1868V984H1190Z" fill="#F4F6F8" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 375H775L855 448V984H64Z" fill="#F4F6F8" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1190 375H1868V984H1190Z" fill="#F4F6F8" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g data-role="place" data-place="出发地">
-<rect x="74" y="294" width="113" height="44" rx="5" fill="#E7EDF2" />
+<rect x="74" y="294" width="113" height="44" rx="5" fill="#E7EDF2"/>
 <text x="87" y="325" font-size="29" fill="#344E63" font-weight="750" text-anchor="start">出发地</text>
 </g>
 <g data-role="place" data-place="城市与城际出行">
-<rect x="560" y="294" width="229" height="44" rx="5" fill="#E7EDF2" />
+<rect x="560" y="294" width="229" height="44" rx="5" fill="#E7EDF2"/>
 <text x="573" y="325" font-size="29" fill="#344E63" font-weight="750" text-anchor="start">城市与城际出行</text>
 </g>
 <g data-role="place" data-place="换乘枢纽">
-<rect x="1220" y="294" width="142" height="44" rx="5" fill="#E7EDF2" />
+<rect x="1220" y="294" width="142" height="44" rx="5" fill="#E7EDF2"/>
 <text x="1233" y="325" font-size="29" fill="#344E63" font-weight="750" text-anchor="start">换乘枢纽</text>
 </g>
 <g data-role="place" data-place="目的地">
-<rect x="1667" y="294" width="113" height="44" rx="5" fill="#E7EDF2" />
+<rect x="1667" y="294" width="113" height="44" rx="5" fill="#E7EDF2"/>
 <text x="1680" y="325" font-size="29" fill="#344E63" font-weight="750" text-anchor="start">目的地</text>
 </g>
-<use href="#home" x="85" y="500" width="210" height="175" />
-<use href="#station" x="650" y="518" width="195" height="130" />
-<use href="#station" x="1210" y="518" width="200" height="133" />
-<use href="#hospital" x="1690" y="496" width="147" height="160" />
+<use href="#home" x="85" y="500" width="210" height="175"/>
+<use href="#station" x="650" y="518" width="195" height="130"/>
+<use href="#station" x="1210" y="518" width="200" height="133"/>
+<use href="#hospital" x="1690" y="496" width="147" height="160"/>
 <text x="188" y="773" font-size="26" fill="#344E63" font-weight="650" text-anchor="middle">居住地</text>
 <text x="748" y="782" font-size="25" fill="#344E63" font-weight="650" text-anchor="middle">城市A车站</text>
 <text x="1310" y="782" font-size="25" fill="#344E63" font-weight="650" text-anchor="middle">城市B车站</text>
 <text x="1760" y="764" font-size="26" fill="#344E63" font-weight="650" text-anchor="middle">邻城医院</text>
 <text x="100" y="446" font-size="26" fill="#536F87" font-weight="700" text-anchor="start">9:00前到院</text>
-<path d="M744 648V720M1310 651V720M1760 656V720" fill="none" stroke="#D5DEE6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M744 720H1310" fill="none" stroke="#D5DEE6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M744 720H1310" fill="none" stroke="#6D8397" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 15" />
-<path d="M744 720H1310" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M820 720H1170" fill="none" stroke="#6D8397" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
-<use href="#train" x="929" y="641" width="250" height="76" />
-<use href="#clock" x="969" y="812" width="33" height="33" />
+<path d="M744 648V720M1310 651V720M1760 656V720" fill="none" stroke="#D5DEE6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M744 720H1310" fill="none" stroke="#D5DEE6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M744 720H1310" fill="none" stroke="#6D8397" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 15"/>
+<path d="M744 720H1310" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820 720H1170" fill="none" stroke="#6D8397" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<use href="#train" x="929" y="641" width="250" height="76"/>
+<use href="#clock" x="969" y="812" width="33" height="33"/>
 <text x="1014" y="838" font-size="24" fill="#5E7080" font-weight="400" text-anchor="start">列车晚点</text>
 <g data-role="shared-resources" data-level="system">
 <text x="1020" y="393" font-size="23" fill="#5E7080" font-weight="400" text-anchor="middle">道路、设施分别调度</text>
-<use href="#signal" x="906" y="413" width="50" height="77" />
-<use href="#energy" x="1071" y="413" width="67" height="77" />
+<use href="#signal" x="906" y="413" width="50" height="77"/>
+<use href="#energy" x="1071" y="413" width="67" height="77"/>
 <text x="931" y="530" font-size="20" fill="#5E7080" font-weight="400" text-anchor="middle">客货共享道路</text>
 <text x="1108" y="530" font-size="20" fill="#5E7080" font-weight="400" text-anchor="middle">共享补能设施</text>
 </g>
-<path d="M285 720H400" fill="none" stroke="#6D8397" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 7" />
-<path d="M400 720H685" fill="none" stroke="#D5DEE6" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M400 720H685" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 12" />
-<path d="M400 720H685" fill="none" stroke="#6D8397" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
-<use href="#stop" x="383" y="610" width="49" height="99" />
-<use href="#wheelchair" x="292" y="650" width="52" height="59" />
-<use href="#phone" x="315" y="557" width="39" height="67" />
-<use href="#bus" x="474" y="641" width="130" height="78" />
+<path d="M285 720H400" fill="none" stroke="#6D8397" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 7"/>
+<path d="M400 720H685" fill="none" stroke="#D5DEE6" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 720H685" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 12"/>
+<path d="M400 720H685" fill="none" stroke="#6D8397" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<use href="#stop" x="383" y="610" width="49" height="99"/>
+<use href="#wheelchair" x="292" y="650" width="52" height="59"/>
+<use href="#phone" x="315" y="557" width="39" height="67"/>
+<use href="#bus" x="474" y="641" width="130" height="78"/>
 <text x="403" y="831" font-size="24" fill="#5E7080" font-weight="400" text-anchor="middle">自行到站候车</text>
 <text x="748" y="831" font-size="23" fill="#5E7080" font-weight="400" text-anchor="middle">自行确认换乘</text>
-<path d="M1370 720H1760" fill="none" stroke="#D5DEE6" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M1370 720H1760" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 12" />
-<path d="M1370 720H1760" fill="none" stroke="#6D8397" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
-<use href="#taxi" x="1500" y="646" width="125" height="72" />
-<use href="#wheelchair" x="1330" y="652" width="47" height="53" />
-<use href="#phone" x="1410" y="621" width="39" height="67" />
-<use href="#person" x="1455" y="642" width="31" height="66" />
+<path d="M1370 720H1760" fill="none" stroke="#D5DEE6" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1370 720H1760" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 12"/>
+<path d="M1370 720H1760" fill="none" stroke="#6D8397" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<use href="#taxi" x="1500" y="646" width="125" height="72"/>
+<use href="#wheelchair" x="1330" y="652" width="47" height="53"/>
+<use href="#phone" x="1410" y="621" width="39" height="67"/>
+<use href="#person" x="1455" y="642" width="31" height="66"/>
 <text x="1540" y="831" font-size="24" fill="#5E7080" font-weight="400" text-anchor="middle">出站后另约接驳</text>
 <text x="190" y="947" font-size="23" fill="#5E7080" font-weight="400" text-anchor="start">电子票务、路径推荐与部分联程服务已开展</text>
-<g data-number="1"><circle cx="379" cy="588" r="20" fill="#344E63" /><text x="379" y="596" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">1</text></g>
-<g data-number="2"><circle cx="646" cy="658" r="20" fill="#344E63" /><text x="646" y="666" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">2</text></g>
-<g data-number="3"><circle cx="1360" cy="805" r="20" fill="#344E63" /><text x="1360" y="813" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">3</text></g>
-<g data-tech-id="passenger-1-0" data-tech-code="1" data-tech-category="环节技术" data-tech-conditions="信息" data-tech-label="多方式路径推荐" tabindex="0" role="button" aria-label="1 多方式路径推荐；信息"><title>多方式路径推荐</title><desc>人主动输入起终点
+<g data-number="1"><circle cx="379" cy="588" r="20" fill="#344E63"/><text x="379" y="596" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">1</text></g>
+<g data-number="2"><circle cx="646" cy="658" r="20" fill="#344E63"/><text x="646" y="666" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">2</text></g>
+<g data-number="3"><circle cx="1360" cy="805" r="20" fill="#344E63"/><text x="1360" y="813" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">3</text></g>
+<g data-tech-id="passenger-scene-1-point-1" data-tech-code="图示1" data-tech-category="场景环节" data-tech-conditions="信息" data-tech-label="多方式路径推荐" tabindex="0" role="button" aria-label="图示1　多方式路径推荐"><title>多方式路径推荐</title><desc>人主动输入起终点
 多方式路径推荐
-一码支付、分段结算</desc><rect x="360" y="569" width="38" height="38" fill="transparent" pointer-events="all" /></g>
-<g data-tech-id="passenger-1-1" data-tech-code="2" data-tech-category="环节技术" data-tech-conditions="信息 组织" data-tech-label="固定班次、单平台派单" tabindex="0" role="button" aria-label="2 固定班次、单平台派单；信息、组织"><title>固定班次、单平台派单</title><desc>固定班次、单平台派单
+一码支付、分段结算</desc><rect x="360" y="569" width="38" height="38" fill="transparent" pointer-events="all"/></g>
+<g data-tech-id="passenger-scene-1-point-2" data-tech-code="图示2" data-tech-category="场景环节" data-tech-conditions="信息 组织" data-tech-label="固定班次、单平台派单" tabindex="0" role="button" aria-label="图示2　固定班次、单平台派单"><title>固定班次、单平台派单</title><desc>固定班次、单平台派单
 人驾与局部自动驾驶
 固定工作流、人工编排
 提前确定参与者、任务分工和协作顺序。
-离线优化、人工更新</desc><rect x="627" y="639" width="38" height="38" fill="transparent" pointer-events="all" /></g>
-<g data-tech-id="passenger-1-2" data-tech-code="3" data-tech-category="环节技术" data-tech-conditions="组织" data-tech-label="人自行换乘、等待" tabindex="0" role="button" aria-label="3 人自行换乘、等待；组织"><title>人自行换乘、等待</title><desc>人自行换乘、等待
-人重新查询、规划路线</desc><rect x="1341" y="786" width="38" height="38" fill="transparent" pointer-events="all" /></g>
+离线优化、人工更新</desc><rect x="627" y="639" width="38" height="38" fill="transparent" pointer-events="all"/></g>
+<g data-tech-id="passenger-scene-1-point-3" data-tech-code="图示3" data-tech-category="场景环节" data-tech-conditions="组织" data-tech-label="人自行换乘、等待" tabindex="0" role="button" aria-label="图示3　人自行换乘、等待"><title>人自行换乘、等待</title><desc>人自行换乘、等待
+人重新查询、规划路线</desc><rect x="1341" y="786" width="38" height="38" fill="transparent" pointer-events="all"/></g>
 </svg>

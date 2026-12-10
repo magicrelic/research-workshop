@@ -1,21 +1,48 @@
-# 第四章　预期指标
-
 ## 预期指标
 
-<table class="metrics-table">
-<colgroup><col style="width:8%"><col style="width:12%"><col style="width:28%"><col style="width:26%"><col style="width:26%"></colgroup>
-<thead><tr><th scope="col">层次</th><th scope="col">分类</th><th scope="col">关键指标</th><th scope="col">参考工况</th><th scope="col">研发目标</th></tr></thead>
-<tbody>
-<tr><th scope="rowgroup" rowspan="6">效果性<br>指标</th><td class="metric-category" rowspan="2"><strong>通行能力</strong></td><td>单车道稳定通行能力</td><td>2200 pcu/(h·车道)<br>120 km/h设计车速基准 <a href="https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/pjjsdz/202406/W020240607549192973426.pdf#page=34" target="_blank" rel="noopener" title="HJ 1358—2024表C.3：120 km/h高速公路基准通行能力2200 pcu/(h·ln)" aria-label="来源1：HJ 1358—2024表C.3：120 km/h高速公路基准通行能力2200 pcu/(h·ln)">[1]</a> <a href="https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-21-008.pdf#page=112" target="_blank" rel="noopener" title="FHWA-HRT-21-008：协同跟驰、汇入与速度协调的容量研究" aria-label="来源2：FHWA-HRT-21-008：协同跟驰、汇入与速度协调的容量研究">[2]</a></td><td class="metric-target">2600 <br>pcu/(h·车道)</td></tr>
-<tr><td>路口单车道饱和流率</td><td>1900 pcu/(绿灯小时·车道)<br>理想基准 <a href="https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter3.htm#3.3" target="_blank" rel="noopener" title="FHWA交通信号配时手册第3章：理想饱和流率及测量方法" aria-label="来源3：FHWA交通信号配时手册第3章：理想饱和流率及测量方法">[3]</a></td><td class="metric-target">2400 <br>pcu/(绿灯小时·车道)</td></tr>
-<tr><td class="metric-category" rowspan="1"><strong>安全</strong></td><td>异常事件安全避险响应时间</td><td>5分钟<br>设定对照工况 <a href="https://www.mem.gov.cn/xw/yjglbgzdt/202509/t20250928_560012.shtml" target="_blank" rel="noopener" title="应急管理部：特定高速异常事件数秒预警实车测试" aria-label="来源4：应急管理部：特定高速异常事件数秒预警实车测试">[4]</a></td><td class="metric-target">≤10秒</td></tr>
-<tr><td class="metric-category" rowspan="1"><strong>韧性</strong></td><td>必要运输功能恢复时间（替代资源可用）</td><td>2小时<br>设定对照工况 <a href="https://www.nist.gov/publications/advancing-resilience-across-lifeline-infrastructure-systems-need-consistent-guidance" target="_blank" rel="noopener" title="NIST：相互依赖的基础设施服务与功能恢复方法" aria-label="来源5：NIST：相互依赖的基础设施服务与功能恢复方法">[5]</a></td><td class="metric-target">≤30分钟</td></tr>
-<tr><td class="metric-category" rowspan="2"><strong>运输衔接</strong></td><td>客运跨方式接续额外等待时间（P90）</td><td>10分钟<br>设定对照工况 <a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/10/integrating-public-transport-into-mobility-as-a-service_1ef153c8/94052f32-en.pdf" target="_blank" rel="noopener" title="ITF：公共交通与MaaS一体化、实时信息及服务衔接" aria-label="来源6：ITF：公共交通与MaaS一体化、实时信息及服务衔接">[6]</a></td><td class="metric-target">≤3分钟</td></tr>
-<tr><td>多式联运货物换装时间（P90）</td><td>60分钟<br>设定对照工况 <a href="https://xxgk.mot.gov.cn/jigou/ysfws/202610/t20261009_4225580.html" target="_blank" rel="noopener" title="交运发〔2026〕124号：多式联运一小时换装率超过90%及节点设施、信息协同要求" aria-label="来源7：交运发〔2026〕124号：多式联运一小时换装率超过90%及节点设施、信息协同要求">[7]</a></td><td class="metric-target">≤30分钟</td></tr>
-</tbody>
-<tbody>
-<tr><th scope="rowgroup" rowspan="3">技术性<br>指标</th><td class="metric-category" rowspan="1"><strong>稳定控制</strong></td><td>混合交通流扰动传播增益</td><td>G＞1<br>扰动逐车放大的不稳定工况 <a href="https://pure.tue.nl/ws/portalfiles/portal/73899058/Ploeg_2011_Design_and_Experimental_Evaluation_of_Cooperative_Adaptive_Cruise_Control.pdf#page=7" target="_blank" rel="noopener" title="Ploeg等：协同自适应巡航串行稳定性理论与六车实车试验" aria-label="来源8：Ploeg等：协同自适应巡航串行稳定性理论与六车实车试验">[8]</a></td><td class="metric-target">G≤1<br>扰动不再逐车放大</td></tr>
-<tr><td class="metric-category" rowspan="1"><strong>自主协同</strong></td><td>异构运行主体自主协同能力</td><td>单系统、预设协同<br>设定对照工况 <a href="https://arxiv.org/html/2611.17213v1#S5.SS4" target="_blank" rel="noopener" title="异构多机器人迭代聚类分配研究（预印本）：1000机器人、500任务，启发式首轮约3秒" aria-label="来源9：异构多机器人迭代聚类分配研究（预印本）：1000机器人、500任务，启发式首轮约3秒">[9]</a></td><td class="metric-target">千级主体<br>10秒内形成可执行安排</td></tr>
-<tr><td class="metric-category" rowspan="1"><strong>在线推演</strong></td><td>交通系统在线干预推演能力</td><td>万级主体、接近实时推演<br>设定对照工况 <a href="https://arxiv.org/abs/1905.05217" target="_blank" rel="noopener" title="CityFlow：城市级多智能体交通仿真" aria-label="来源10：CityFlow：城市级多智能体交通仿真">[10]</a> <a href="https://arxiv.org/html/2406.10661v2#S5" target="_blank" rel="noopener" title="MOSS：2464950车辆场景、3600步用时42.81秒；硬件及场景见附录C" aria-label="来源11：MOSS：2464950车辆场景、3600步用时42.81秒；硬件及场景见附录C">[11]</a></td><td class="metric-target">百万级主体<br>60秒内推演未来30分钟</td></tr>
-</tbody>
-</table>
+### 2.6.1 效果性指标
+
+| 编号 | 研究对象 | 核心指标 | 研发目标 | 参考工况与统计口径 | 定值依据 |
+| --- | --- | --- | --- | --- | --- |
+| <span id="M1">M1</span> | 客运·服务 | 跨方式联程接续兑现率 | ≥98% | 同一联程服务承诺内的实际接续或满足承诺的替代接续数/应保障接续数；固定服务覆盖与时间容差。 | SBB 2025年接续准点率98.6%；跨独立运营主体和方式的98%为研究外推目标。[[2]](https://reporting.sbb.ch/en/punctuality) [[8]](https://xxgk.mot.gov.cn/2020/jigou/ysfws/202308/t20230802_3879207.html) |
+| <span id="M2">M2</span> | 客运·资源 | 小型共享客运平均有效载客人数 | ≥2人 | 乘客实际周转量/全程车辆公里（含空驶、调位；不计驾驶员）；限定4—6座小型车辆、相同需求覆盖，平均候车≤5分钟并约束绕行。 | 美国2022 NHTS小汽车里程加权乘员数1.40；纽约订单仿真中3000辆4座车可服务98%需求、平均候车2.7分钟；2人为结合有效载客口径提出的攻关值，非论文实测结论。[[3]](https://pmc.ncbi.nlm.nih.gov/articles/PMC5255617/) [[4]](https://www.fhwa.dot.gov/policyinformation/nhstable.cfm) |
+| <span id="M3">M3</span> | 货运·服务 | 都市圈产业集群1小时送达率 | ≥90% | 规定产业集群、订单货类及服务范围内，从货物具备发运条件到实际签收≤60分钟的有效订单占比；等待集拼、换装与交付计时。 | 交办规划〔2026〕76号将该指标纳入必选指标；90%为研究目标，须以集群真实订单、距离、装卸条件校核。[[1]](https://xxgk.mot.gov.cn/2020/jigou/zhghs/202612/t20261204_4229265.html) |
+| <span id="M4">M4</span> | 货运·资源 | 共享货运网络空驶率 | ≤10% | 典型跨企业共享公路货运网络空驶车辆公里/全部货运车辆公里；含调位与返程，保持同等交付要求并核算装载和能耗。 | Eurostat 2025年欧盟21.8%、丹麦7.6%、比利时10.1%；10%具国际运营参照，具体集群须按货类及运距验证。[[5]](https://ec.europa.eu/eurostat/statistics-explained/index.php?stable=1&title=Road_freight_transport_by_journey_characteristics) |
+| <span id="M5">M5</span> | 交通运行·承载 | 单车道稳定通行能力 | ≥2600辆/(h·车道) | 典型连续流高速公路基本路段，以小客车为主，固定车辆组成、协同车辆比例、限速及安全条件；持续稳定通过量，而非短时峰值。 | FHWA全协同工况仿真容量约3600；有限实车数据外推3704—4072辆/(h·车道)。混合交通2600为阶段攻关值，需独立验证。[[6]](https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-21-008.pdf#page=112) |
+| <span id="M6">M6</span> | 交通运行·安全 | 百万车公里伤人事故车辆卷入次数 | ≤1次 | 规定运行域内伤人事故卷入车辆次数/全部机动车行驶里程×100万；同一伤害定义、报告条件和暴露口径，计入人工与自主车辆。 | Waymo特定美国城市2023年714万英里数据与匹配人驾基准分别约0.37、1.74次/百万车公里；混合系统≤1为研究候选值，须以同域实测事故及暴露数据验证。[[7]](https://doi.org/10.1080/15389588.2024.2380786) |
+| <span id="M7">M7</span> | 交通运行·韧性 | 标准局部交通扰动消散时间 | ≤5分钟 | 双车道路段需求3600辆/h、一车道封闭5分钟、封闭期间有效通行能力2200辆/h；障碍解除至附加排队消散并恢复稳定运行。 | 车辆守恒模型：积压约117辆；若解除后有效疏散能力达5200辆/h，理想消散约4.4分钟。需验证容量下降、换道与回溢条件。 |
+| <span id="M8">M8</span> | 系统组织·自主 | 全过程交通任务自主履约率 | ≥90% | 四类规定运行域内全部有效任务中，无需人工重新组织且满足安全、时效与资源约束并核验成功的比例；各类分别达标，拒绝、人工重组、失败均计入分母。 | 任务自主阶段定义及可靠性分解：五个条件成功率均98%的环节，端到端0.98⁵≈90.4%；98%为设计假设，90%为攻关目标，不是行业已达标数据。 |
+
+表中为第二部分 V2 的八项候选目标及定值依据。单车道稳定通行能力 2600 辆/(h·车道) 为该版容量论证值。
+
+### 2.6.2 核心技术性指标（候选工程设计值）
+
+从V5三条重点攻关主线中，选取交通世界模型的干预响应能力和具身智能装备的真实作业能力作为两项技术性指标。前者验证交通垂域大模型是否能支撑可靠决策，后者验证智能体和硬件是否真正具备物理服务能力。智能体全过程自主组织能力已由M8考核，不重复设置相同层次的任务成功率。
+
+| 编号 | 技术指标 | 研发目标 | 参考工况及统计口径 | 定值依据 | 牵引节点 |
+| --- | --- | --- | --- | --- | --- |
+| <span id="E1">E1</span> | 标准扰动干预响应预测相对误差 | ≤10% | 对未参与训练或校准的标准局部扰动试验，固定车辆组成、需求、占道条件和控制动作，预测障碍解除后的实际排队消散时间。以各预设校核工况的重复试验平均消散时长为实测值，对正值计算 \|预测时长−实测时长\|/实测时长，各工况分别达标；不以仿真值作为实测真值。 | M7的理想恢复时间约4.4分钟，若预测4.4分钟且相对实测误差不超过10%，则实测上界约4.89分钟，低于5分钟。10%是从时间裕度反推的工程设计值；实际疏散能力、统计置信度和多工况泛化仍需真实干预试验验证。 | <a href="research-map-complete.html#T402">T402</a>、<a href="research-map-complete.html#T403">T403</a>、<a href="research-map-complete.html#T702">T702</a>、<a href="research-map-complete.html#T703">T703</a> |
+| <span id="E2">E2</span> | 典型具身服务作业自主成功率 | ≥98% | 在规定载具、工位、机械接口、载荷及运行域内，分别测试精准停靠联锁、自动锁固、实物移载、交接确认等代表性物理作业；成功须满足作业质量、安全及任务时限，且实际作业无需人工接管；允许法定安全监督。失败、中止、人工接管计入分母。各类分别统计。 | 以M8端到端90%为目标，五个串联条件成功率均为98%时，整体约90.4%。因此将98%作为关键作业环节的候选可靠性分配值；这不是现有硬件实测结果，也不能单凭具身作业达标证明全过程90%。 | <a href="research-map-complete.html#T503">T503</a>、<a href="research-map-complete.html#T507">T507</a>、<a href="research-map-complete.html#T601">T601</a>、<a href="research-map-complete.html#T603">T603</a>、<a href="research-map-complete.html#T703">T703</a> |
+
+技术性指标为候选设计值，需通过独立工况样本及真实装备试验完成定值校核。60秒在线推演、30秒资源协商作为辅助时延预算继续研究。在线推演和资源落实时延须服从实际运输服务或恢复任务的总时限，采用提前推演、并行计算、现场闭环等方式验证。
+
+### 2.6.3 关键目标的定量关系
+
+**稳定容量与扰动恢复。** 以小客车连续流参考基准2200辆/(h·车道)估算等效平均车头时距为1.64秒；2600目标对应1.385秒。假设人驾车辆对时距1.64秒，短时距协同车辆对1.0秒，则约40%的车辆对达到后者时距才能在简化模型中实现目标；该比例不是自动驾驶渗透率。标准扰动积压车辆 N=(3600−2200)×5/60≈117辆，恢复期若可稳定疏散5200辆/h，则 N/(5200−3600)×60≈4.4分钟。两者分别为稳定通过能力和实际排队疏散能力，必须测定后才能联合成立。[[6]](https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-21-008.pdf#page=112)
+
+**共享客运与服务约束。** 平均有效载客人数以实际乘客周转量除以全部车辆行驶里程。若空驶里程占比为10%，要实现2人目标，载客里程加权平均乘客数需达到2/0.9≈2.22人。在固定车辆规模及需求覆盖下，与5分钟平均候车、合理绕行和联程接续兑现率一起验证。该空驶率仅为计算示例，不新增客运核心指标。
+
+**全过程自主履约。** 五个连续环节分别达到98%条件成功率时，端到端成功概率为0.98⁵≈90.4%。实际任务可能包含不同数量和复杂度的环节；应预先固定有效任务集合、运行域及任务分类。人工监管、法定必要确认或人工驾驶本身不等于人工重新组织；需要人员重新拟定方案、协调资源或改变任务执行安排时计为非自主履约。
+
+**安全与韧性。** 以统一伤害定义和完整运行暴露量统计实际事故率；例如在理想独立泊松假设下，零伤人事故时要使单侧95%置信上界不超过1次/百万车公里，需约300万车公里。实际混合交通应考虑事故相关性与分层工况。短时占道消散采用标准工况验证，不以其替代多网失效及设施恢复试验。
+
+### 2.6.4 软硬一体系统验证路线
+
+| 验证层次 | 验证内容 | 技术对象 |
+| --- | --- | --- |
+| 交通机理及模型 | 时空原生表征、主体响应辨识、干预结果预测、专业计算正确性；在独立真实干预试验中校准。 | <a href="research-map-complete.html#T401">T401</a>—<a href="research-map-complete.html#T406">T406</a>、<a href="research-map-complete.html#T307">T307</a>/<a href="research-map-complete.html#T308">T308</a>；E1 |
+| 智能体组织 | 服务需求转为可执行任务、专业求解程序验证、资源承诺、长程执行及真实履约证据；检查权限、异常恢复及安全退化。 | <a href="research-map-complete.html#T101">T101</a>—<a href="research-map-complete.html#T206">T206</a>、<a href="research-map-complete.html#T307">T307</a>/<a href="research-map-complete.html#T308">T308</a>；M8 |
+| 实体部件及作业 | 载具功能舱、执行模组、换装装置、接驳联锁、设施作业、供能接口；测试机械兼容、物理接触及独立安全保护。 | <a href="research-map-complete.html#T501">T501</a>—<a href="research-map-complete.html#T508">T508</a>、<a href="research-map-complete.html#T601">T601</a>—<a href="research-map-complete.html#T609">T609</a>；E2 |
+| 虚实群体训练验证 | 真实车辆、机器人、转运设备及服务平台接入虚实环境，开展长尾任务生成、干预响应校准、群体协同学习及联合失效试验。 | <a href="research-map-complete.html#T701">T701</a>—<a href="research-map-complete.html#T706">T706</a>；E1/E2、M8 |
+| 典型服务运行域 | 枢纽接驳、园区限时物流、混合交通稳定运行、设施资源保障；按同一场景资源与安全约束开展八项效果指标的相应联合验证。 | M1—M8 |
+| 实际运营反馈 | 实际到达、签收、车辆里程、事故暴露、设备故障及保障任务等数据回流，校准模型并复验服务策略。 | 三条攻关主线持续迭代 |
