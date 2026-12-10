@@ -83,6 +83,13 @@
           "label": "指标总表",
           "section": "预期指标",
           "layout": "metrics-page"
+        },
+        {
+          "slug": "expected-metrics-legacy",
+          "label": "指标总表（旧）",
+          "section": "指标总表（旧）",
+          "document": "expected-metrics-legacy.md",
+          "layout": "metrics-page"
         }
       ]
     }

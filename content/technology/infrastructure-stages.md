@@ -2,8 +2,6 @@
 
 ## 交通设施
 
-新材料、新基础设施、感知、通信、算力、能源等设施与资源的协同供给与持续运行。
-
 <div class="scenario-viewer" data-scenario-switcher>
 <div class="scenario-toolbar">
 <div class="scenario-tabs" role="tablist" aria-label="交通设施运行形态">
