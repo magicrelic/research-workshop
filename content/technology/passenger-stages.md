@@ -7,13 +7,24 @@
 ### 2.1.1 场景演进与新运行机制
 
 <div class="scenario-viewer" data-scenario-switcher>
-<div class="scenario-toolbar" style="display:flex;justify-content:flex-end">
+<div class="scenario-toolbar" style="display:flex;justify-content:space-between;flex-wrap:wrap">
+<div class="scenario-tabs" role="tablist" aria-label="客运自主阶段">
+<button type="button" role="tab" id="passenger-tab-operation" aria-controls="passenger-panel-operation" aria-selected="true" tabindex="0" data-phase="current" style="--phase-color:#286598">环节自主</button>
+<button type="button" role="tab" id="passenger-tab-task" aria-controls="passenger-panel-task" aria-selected="false" tabindex="-1" data-phase="high" style="--phase-color:#286598">任务自主</button>
+<button type="button" role="tab" id="passenger-tab-system" aria-controls="passenger-panel-system" aria-selected="false" tabindex="-1" data-phase="full" style="--phase-color:#12877e">体系自主</button>
+</div>
 <div class="scenario-tools" role="group" aria-label="看图工具">
 <button type="button" data-viewer-action="expand" aria-pressed="false">全屏看图</button>
 </div>
 </div>
-<section class="scenario-panel" aria-label="客运三阶段对照">
-<div class="scenario-canvas" tabindex="0" aria-label="客运三阶段对照图"><img src="images/passenger-service.svg" alt="旅客委托到达目标。道路、轨道、水路、航空等客运运营方从分段载运，到按协议组织联程，再到与枢纽共同协商班次、运力与接续责任。"></div>
+<section class="scenario-panel" role="tabpanel" id="passenger-panel-operation" aria-labelledby="passenger-tab-operation" data-phase="current">
+<div class="scenario-canvas" tabindex="0" aria-label="客运环节自主场景图"><img src="images/passenger-operation.svg" alt="客运：环节自主"></div>
+</section>
+<section class="scenario-panel" role="tabpanel" id="passenger-panel-task" aria-labelledby="passenger-tab-task" data-phase="high" hidden>
+<div class="scenario-canvas" tabindex="0" aria-label="客运任务自主场景图"><img src="images/passenger-task.svg" alt="客运：任务自主"></div>
+</section>
+<section class="scenario-panel" role="tabpanel" id="passenger-panel-system" aria-labelledby="passenger-tab-system" data-phase="full" hidden>
+<div class="scenario-canvas" tabindex="0" aria-label="客运体系自主场景图"><img src="images/passenger-system.svg" alt="客运：体系自主"></div>
 </section>
 </div>
 

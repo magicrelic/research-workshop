@@ -1,6 +1,6 @@
 """Draw freight, traffic and infrastructure comparisons.
 
-The passenger figure is maintained directly in images/passenger-service.svg.
+The passenger stage figures are maintained directly in images/passenger-*.svg.
 """
 from html import escape
 from pathlib import Path

@@ -227,8 +227,8 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
       tab.setAttribute('aria-selected', String(i === index));
       tab.tabIndex = i === index ? 0 : -1;
       panels[i].hidden = i !== index;
-      visions[i].hidden = i !== index;
     });
+    visions.forEach((vision, i) => { vision.hidden = i !== index; });
     hideTechnicalTip();
     zoom = 1;
     setHeight();
