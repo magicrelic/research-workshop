@@ -8,12 +8,12 @@
 <div class="scenario-toolbar">
 <div class="scenario-tabs" role="tablist" aria-label="货运运行形态">
 <button type="button" role="tab" id="freight-tab-1" data-phase="current" aria-controls="freight-panel-1" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M3 5H9L20 15H45L56 4h10 M3 28h7l10-10h25l11 9h10" fill="none" stroke="#b4b9ba" stroke-width="1.4"/><path d="M65 7l-6 8H53l-7 5 11 10h9 M9 2l6 1 5 9h25l6-5" fill="none" stroke="#e1e3e3" stroke-width="1"/><circle cx="6" cy="5" r="3.5" fill="#f8e6c9" stroke="#bc6d1b" stroke-width="2.3"/><circle cx="6" cy="28" r="3.5" fill="#f8e6c9" stroke="#bc6d1b" stroke-width="2.3"/><circle cx="45" cy="16" r="3.5" fill="#f8e6c9" stroke="#bc6d1b" stroke-width="2.3"/></svg>环节自主</button>
-<button type="button" role="tab" id="freight-tab-2" data-phase="high" aria-controls="freight-panel-2" aria-selected="true" tabindex="0"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M3 5H9L20 15H45L56 4h10 M3 28h7l10-10h25l11 9h10" fill="none" stroke="#b4b9ba" stroke-width="1.4"/><path d="M65 7l-6 8H53l-7 5 11 10h9 M9 2l6 1 5 9h25l6-5" fill="none" stroke="#e1e3e3" stroke-width="1"/><path d="M3 5H9L20 15H45L56 4h10 M3 28h7l10-10h25l11 9h10" fill="none" stroke="#087e73" stroke-width="2.6" stroke-linecap="round"/><path d="M3 28h7l10-10h25l11 9h10" fill="none" stroke="white" stroke-width=".8" stroke-dasharray="1.6 2.4"/></svg>任务自主</button>
+<button type="button" role="tab" id="freight-tab-2" data-phase="high" aria-controls="freight-panel-2" aria-selected="true" tabindex="0"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M3 5H9L20 15H45L56 4h10 M3 28h7l10-10h25l11 9h10" fill="none" stroke="#b4b9ba" stroke-width="1.4"/><path d="M65 7l-6 8H53l-7 5 11 10h9 M9 2l6 1 5 9h25l6-5" fill="none" stroke="#e1e3e3" stroke-width="1"/><path d="M3 5H9L20 13H45L56 4h10" fill="none" stroke="#087e73" stroke-width="2.6" stroke-linecap="round"/><path d="M3 28h7l10-8h25l11 7h10" fill="none" stroke="#b34761" stroke-width="2.6" stroke-linecap="round"/><path d="M3 28h7l10-8h25l11 7h10" fill="none" stroke="white" stroke-width=".8" stroke-dasharray="1.6 2.4"/></svg>任务自主</button>
 <button type="button" role="tab" id="freight-tab-3" data-phase="full" aria-controls="freight-panel-3" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M3 5H9L20 15H45L56 4h10 M3 28h7l10-10h25l11 9h10" fill="none" stroke="#b4b9ba" stroke-width="1.4"/><path d="M65 7l-6 8H53l-7 5 11 10h9 M9 2l6 1 5 9h25l6-5" fill="none" stroke="#e1e3e3" stroke-width="1"/><path d="M3 5H9L20 15H45L56 4h10 M3 28h7l10-10h25l11 9h10" fill="none" stroke="#7451a7" stroke-width="2.6" stroke-linecap="round"/><path d="M3 28h7l10-10h25l11 9h10" fill="none" stroke="white" stroke-width=".8" stroke-dasharray="1.6 2.4"/><path d="M9 2l6 1 5 9h25l6-5" fill="none" stroke="#987dbc" stroke-width="2"/><path d="M65 7l-6 8H53l-7 5 11 10h9" fill="none" stroke="#7451a7" stroke-width="2" stroke-dasharray="2 1"/></svg>体系自主</button>
 </div>
 <div class="scenario-visions" aria-live="polite">
 <p class="scenario-vision" data-phase="current" hidden>港仓场站自主作业，人工衔接全程</p>
-<p class="scenario-vision" data-phase="high">完整供料与补货任务自主履约</p>
+<p class="scenario-vision" data-phase="high">工厂供料与门店补货各自全程履约</p>
 <p class="scenario-vision" data-phase="full" hidden>运输承诺与区域集疏运共同协调</p>
 </div>
 <div class="scenario-tools" role="group" aria-label="看图工具">
@@ -34,7 +34,7 @@
 | 阶段 | 货运服务如何组织 | 交通运行如何协调 |
 | --- | --- | --- |
 | 环节自主 | 码头、仓库、枢纽分别完成装卸、拣选和分拨，货主、承运人和场站调度衔接各段。 | 各家发运计划汇成车流，路网与场站按到达情况安排通行和作业。 |
-| 任务自主 | 履约系统接受工厂供料节拍或门店收货窗口，联合编批、配载、换装及补能，凭实际到货确认履约。 | 运输侧报送货量和预计到达时段，交通侧反馈可用容量与通行引导，双方分别完成履约和运行保障。 |
+| 任务自主 | 供料任务按工厂生产节拍配车，补货任务按门店收货窗口发运。两项任务各自预约工位、完成换装，由各自的收货方签收。 | 运输侧报送货量和预计到达时段，交通侧反馈可用容量与通行引导，双方分别完成履约和运行保障。 |
 | 体系自主 | 货主、承运人、枢纽与设施运营者结合可用时窗和容量，共同确定供料、补货与集疏运安排。 | 例如，部分补货在枢纽换装至园区返城车辆。交付承诺随之落实，独立进城车次相应减少，剩余容量又影响下一批任务的承诺。 |
 
 ![图2-3 货物运输关键技术支撑链](images/part2-freight-system.png)
