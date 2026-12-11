@@ -400,13 +400,237 @@ def modal_column(stage, *, freight):
     return items
 
 
+# Passenger panels share one physical map, with progressively broader autonomy overlays.
+PASSENGER_PHASE_INK = ("#386ba8", "#008774", "#7951aa")
+PASSENGER_PHASE_TINT = ("#e5effa", "#d9f1e9", "#eadef5")
+MAP_INK = "#c5cdd1"
+MAP_LABEL = "#81909a"
+PASSENGER_ROUTES = {
+    "west-north": "M46 328Q110 328 164 423",
+    "west-south": "M46 542Q111 542 164 423",
+    "east-north": "M396 423Q450 328 514 328",
+    "east-south": "M396 423Q450 542 514 542",
+    "road": "M164 423H396",
+    "rail": "M164 423Q195 494 244 494H316Q366 494 396 423",
+    "water": "M164 423Q174 575 254 575H307Q388 575 396 423",
+    "air": "M164 423Q184 290 253 290H313Q378 290 396 423",
+}
+PASSENGER_MODES = (
+    ("bus", "道路客运运营", 280, 414),
+    ("train", "轨道客运运营", 280, 486),
+    ("ferry", "水路客运运营", 280, 566),
+    ("plane", "航空客运运营", 280, 280),
+)
+
+
+def passenger_person(x, y, color):
+    return (circle(x,y-10,5,"white",color,2)
+            +path(f"M{x-9} {y+10}v-5q0-9 9-9t9 9v5",color,2))
+
+
+def passenger_pair(d, color, ends):
+    markers = []
+    for x,y,angle in ends:
+        markers.append(f'<path d="M-5 -3L1 0l-6 3" fill="none" stroke="{color}" '
+                       f'stroke-width="1.8" transform="translate({x} {y}) rotate({angle})"/>')
+    return path(d,color,1.8,"4 5")+''.join(markers)
+
+
+def passenger_base():
+    shapes = [box(15,130,530,580,"#f2f4f5",radius=17)]
+    # Low-contrast blocks and a river locate all routes within the same physical area.
+    for x,y,w,h in ((29,367,60,39),(44,433,65,48),(109,272,39,52),
+                     (418,369,77,35),(451,435,67,48),(422,270,62,33),
+                     (185,344,48,34),(336,344,35,34),(196,515,27,31),(359,520,29,29)):
+        shapes.append(box(x,y,w,h,"#eaedef",radius=5))
+    shapes += [path("M132 588Q251 549 418 588L443 608Q251 579 128 618Z",
+                    "none",fill="#e6ecef")]
+    for name,d in PASSENGER_ROUTES.items():
+        shapes.append(path(d,"#dce2e5",12 if name=="road" else 3 if name=="air" else 8,
+                           "5 8" if name=="air" else None))
+        if name!="air":
+            shapes.append(path(d,"#fafbfc",1.2,"5 7"))
+    for x in (164,396):
+        shapes += [circle(x,423,23,"#f9fafb","#d3dce0",1.5),
+                   icon("hub",x,434,MAP_INK,.49)]
+    for x,y in ((46,328),(46,542),(514,328),(514,542)):
+        shapes += [circle(x,y,7,"#f2f4f5",MAP_INK,1.8),
+                   passenger_person(x,y-27,MAP_INK)]
+    return '<g id="passenger-base">'+''.join(shapes)+'</g>'
+
+
+def passenger_service(x, y, stage, color):
+    active=stage>1
+    text_color=color if active else MAP_LABEL
+    return (box(x-59,y-26,118,52,"white",text_color,7,1.5)
+            +diagram_text(x,y-5,"客运服务方",17,text_color,680)
+            +diagram_text(x,y+16,"组织 · 核验",15,text_color,550))
+
+
+def passenger_panel(stage):
+    color=PASSENGER_PHASE_INK[stage-1]
+    tint=PASSENGER_PHASE_TINT[stage-1]
+    secondary="#299ca7" if stage==2 else color
+    items=['<use href="#passenger-base"/>']
+    if stage==3:
+        items += [group("shared-service-network",[
+            box(25,223,510,420,"#e1d1f0",radius=60),
+            path("M76 259Q270 207 478 259L510 554Q295 663 76 611Z",
+                 "none",fill="#f2e8fa")],.55)]
+    # Complete task bands expand through the same operators and hubs.
+    if stage==2:
+        full_one=(PASSENGER_ROUTES["west-north"]+" "+PASSENGER_ROUTES["rail"]
+                  +" "+PASSENGER_ROUTES["east-north"])
+        full_two=(PASSENGER_ROUTES["west-south"]+" "+PASSENGER_ROUTES["water"]
+                  +" "+PASSENGER_ROUTES["east-south"])
+        items += [group("task-one",[path(full_one,"#bce6d8",19)]),
+                  group("task-two",[path(full_two,"#d3edf0",19)])]
+    if stage==3:
+        for name,d in PASSENGER_ROUTES.items():
+            items.append(path(d,tint,19))
+        for name,d in PASSENGER_ROUTES.items():
+            items.append(path(d,color,4.5,"5 7" if name=="air" else None))
+    elif stage==2:
+        for name in ("west-north","rail","east-north"):
+            items.append(path(PASSENGER_ROUTES[name],color,4.8))
+        for name in ("west-south","water","east-south"):
+            items.append(path(PASSENGER_ROUTES[name],secondary,4.8))
+        items.append(path("M242 423h76",color,4))
+    else:
+        # Only autonomous operations are colored. The complete network remains visible in gray.
+        for d in ("M238 423h84","M240 494h81"):
+            items += [path(d,tint,22),path(d,color,5.5)]
+
+    for key,name,x,y in PASSENGER_MODES:
+        active=stage==3 or (stage==2 and key!="plane") or (stage==1 and key in ("bus","train"))
+        mode_color=color if active else MAP_INK
+        if stage==2 and key=="ferry":
+            mode_color=secondary
+        if active:
+            items.append(box(x-62,y-53,124,61,"#f5f1fa" if stage==3 else "white",mode_color,9,1.2))
+        items += [icon(key,x,y-18,mode_color,.64),
+                  diagram_text(x,y+1,name,16,mode_color if active else MAP_LABEL,630)]
+    for x in (164,396):
+        active=stage>1 or x==164
+        hub_color=color if active else MAP_INK
+        items += [circle(x,423,23,tint if active else "#f9fafb",hub_color,2),
+                  icon("hub",x,434,hub_color,.49),
+                  diagram_text(x-9 if x==164 else x+9,465,"枢纽接驳方",16,
+                               hub_color if active else MAP_LABEL,650,"end" if x==164 else "start")]
+
+    for x,y in ((46,328),(46,542),(514,328),(514,542)):
+        ink=color if stage>1 else MAP_INK
+        if stage==2 and y==542:
+            ink=secondary
+        items += [circle(x,y,7,"white",ink,2),passenger_person(x,y-27,MAP_LABEL)]
+    for x,y,name,anchor in ((30,283,"出行需求","start"),(530,283,"到达目标","end"),
+                           (30,587,"出行需求","start"),(530,587,"到达目标","end")):
+        items.append(diagram_text(x,y,name,16,MAP_LABEL,590,anchor))
+
+    items += [passenger_service(89,228,stage,color),
+              passenger_service(89,650,stage,secondary)]
+
+    # Task completion feeds back to its own service provider in the middle panel.
+    if stage==2:
+        for d,ink,tip,angle in (
+            ("M89 254Q59 276 46 299",color,(46,299),115),
+            ("M514 308V228H151",color,(151,228),180),
+            ("M89 624Q55 600 46 568",secondary,(46,568),-105),
+            ("M514 563V650H151",secondary,(151,650),180)):
+            items.append(pointer(d,ink,tip,angle,True))
+        items += [diagram_text(287,218,"到达核验",15,color,560),
+                  diagram_text(285,640,"到达核验",15,secondary,560)]
+    elif stage==1:
+        for d in ("M89 254Q59 276 46 299","M89 624Q55 600 46 568"):
+            items.append(path(d,MAP_INK,1.5,"4 6"))
+    else:
+        # Direct agreements connect demand, service, operation and resource decisions.
+        links=[
+            ("M89 254Q59 276 46 299",((89,254),-65),((46,299),115)),
+            ("M89 624Q55 600 46 568",((89,624),65),((46,568),-105)),
+            ("M149 228Q212 227 248 253",((149,228),180),((248,253),35)),
+            ("M149 650Q210 650 250 617",((149,650),180),((250,617),-40)),
+            ("M340 388Q367 390 380 406",((340,388),180),((380,406),50)),
+            ("M417 438Q457 530 452 663",((417,438),-110),((452,663),90)),
+            ("M385 687Q220 721 111 679",((385,687),-10),((111,679),-155)),
+        ]
+        direct=[]
+        for d,(a,aa),(b,ba) in links:
+            direct.append(passenger_pair(d,color,[(a[0],a[1],aa),(b[0],b[1],ba)]))
+        for top,bottom in ((250,390),(390,462),(462,542)):
+            direct.append(passenger_pair(f"M342 {top}h13V{bottom}h-13",color,
+                          [(342,top,180),(342,bottom,180)]))
+        direct += [diagram_text(261,211,"服务与运力协商",16,color,650),
+                   diagram_text(315,640,"需求与容量协商",16,color,650)]
+        items.append(group("direct-agreement",direct))
+
+    # Traffic resources form a separate operating loop in stage 2 and join negotiations in stage 3.
+    resource_color=color if stage>1 else MAP_LABEL
+    items += [box(317,666,207,31,"white",resource_color,6,1.5),
+              diagram_text(420,687,"交通资源组织方",17,resource_color,650)]
+    control_color=(HUMAN_TEXT,"#5a827b","#adb6bc")[stage-1]
+    control_text=("人工交通组织","自主运行调控","公共治理与安全监督")[stage-1]
+    items += [box(332,157,191,35,"#e9edef" if stage!=2 else "#dcece6",control_color,6,1.4),
+              diagram_text(427,181,control_text,17,control_color,640)]
+    if stage<3:
+        control=[
+            pointer("M530 184h6v498h-9",control_color,(527,682),180),
+            pointer("M417 666Q460 565 410 447",control_color,(410,447),-112),
+        ]
+        if stage==2:
+            control += [path("M324 165H310V196Q376 203 413 218",
+                             control_color,1.7,"4 5"),
+                        diagram_text(367,211,"需求 / 引导",14,control_color,560)]
+        items.append(group("dispatch",control))
+    if stage==3:
+        # A light boundary encloses public supervision, outside ordinary peer coordination.
+        items.append(path("M427 192v11",control_color,1.2,"3 5"))
+    if stage==2:
+        for n,(area,title,desc,conditions) in enumerate((
+            ((29,202,120,52,146,208),"个体出行服务智能体","将旅客的起讫地点、到达时限、换乘偏好和服务需求转为可核验的全程委托。","信息 规则"),
+            ((218,361,124,61,339,367),"客运网络动态重构引擎","在既定合作范围内为已受理行程落实班次、座位与接续时窗，并根据实际到发调整后续安排。","物理 信息 组织"),
+            ((140,398,48,50,185,403),"人车站接续联锁装置","核验旅客、载具和站点的到位状态及设备联锁条件，确认实际乘降和接续结果。","信息 组织 规则"),
+        ),1):
+            items.append(detail(*area,n,title,desc,conditions,scene="passenger-service"))
+    return items
+
+
 def draw_passenger():
-    write_comparison("passenger-service","客运的三个自主阶段",
-                     "旅客委托到达目标。道路、轨道、水路、航空等运营方从分别提供分段运力，到依照既定协议组织联程，"
-                     "再到与枢纽运营方直接协商运力、班次与接续责任，共同承诺全程到达。",
-                     ("分方式出行","全程按需客运","开放客运网络"),
-                     pictograms("bus","train","ferry","plane","platform","hub"),
-                     lambda stage: modal_column(stage,freight=False),extra_height=72,inks=MODE_COLORS)
+    width,height=1680,790
+    elements=[box(0,0,width,height,"white")]
+    subtitles=("局部载运与接续自主","多方式全程任务自主","服务与交通资源自主协商")
+    captions=("人工组织行程，局部作业自主",
+              "各任务分别履约，交通系统协调",
+              "多方共同组织服务与运行资源")
+    for i in range(3):
+        color=PASSENGER_PHASE_INK[i]
+        content=[diagram_text(280,40,PHASES[i],31,DECISION_INK,730),
+                 diagram_text(280,71,subtitles[i],20,color,660),
+                 *passenger_panel(i+1),
+                 diagram_text(280,744,captions[i],21,color,650)]
+        elements.append(f'<g data-stage="{i+1}" transform="translate({i*560} 0)">'
+                        +''.join(content)+'</g>')
+    elements += [box(15,91,1650,26,"#eef2f4",radius=5),
+                 diagram_text(840,110,"公共规则与安全约束",16,HUMAN_TEXT,600)]
+    for x in (560,1120):
+        elements.append(path(f"M{x} 132V750","#d1dce2",1.2,"4 7"))
+    elements += [box(435,769,15,13,"#ebeff1","#c5cdd1",2,1),
+                 diagram_text(459,782,"场景与既有组织",15,HUMAN_TEXT,550,"start"),
+                 box(641,769,15,13,"#008774",radius=2),
+                 diagram_text(665,782,"自主活动及作用范围",15,HUMAN_TEXT,550,"start"),
+                 path("M878 776h35","#7951aa",1.8,"4 4"),
+                 diagram_text(922,782,"需求、承诺与核验",15,HUMAN_TEXT,550,"start")]
+    description=("三栏复用相同的浅灰交通网络及主体位置。蓝色高亮局部载运与接续作业；"
+                 "绿色的两项出行任务分别贯通需求委托、服务组织、多方式载运、枢纽接续和到达核验，"
+                 "交通资源另由自主运行系统协调；紫色高亮服务、运营、枢纽与交通资源之间的自主协商网络，"
+                 "公共治理和安全监督退至外围。旅客保留需求表达与服务授权。")
+    defs=pictograms("bus","train","ferry","plane","hub")+f"<defs>{passenger_base()}</defs>"
+    svg=(f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" '
+         'role="img" aria-label="客运三个自主阶段">'
+         f'<title>客运三个自主阶段</title><desc>{description}</desc>{defs}'
+         '<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">'+''.join(elements)+'</g></svg>')
+    (CONTENT/"images"/"passenger-service.svg").write_text(
+        parseString(svg).documentElement.toprettyxml(indent="  "),encoding="utf-8")
 
 
 def draw_freight():
