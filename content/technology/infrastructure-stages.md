@@ -7,35 +7,19 @@
 ### 2.4.1 场景演进与新运行机制
 
 <div class="scenario-viewer" data-scenario-switcher>
-<div class="scenario-toolbar">
-<div class="scenario-tabs" role="tablist" aria-label="交通设施运行形态">
-<button type="button" role="tab" id="infrastructure-tab-1" data-phase="current" aria-controls="infrastructure-panel-1" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M7 9q4-5 10-5h26q8 0 5 7l-4 2H17Q10 13 7 9Z M5 27h22l6 2h7l4-3h23" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M29 24l15-11 11 5-8 8m-22-20 9 16" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="9" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/><circle cx="26" cy="5" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/><circle cx="46" cy="26" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/></svg>环节自主</button>
-<button type="button" role="tab" id="infrastructure-tab-2" data-phase="high" aria-controls="infrastructure-panel-2" aria-selected="true" tabindex="0"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M7 9q4-5 10-5h26q8 0 5 7l-4 2H17Q10 13 7 9Z M5 27h22l6 2h7l4-3h23" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M29 24l15-11 11 5-8 8m-22-20 9 16" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 9q4-5 10-5h26q8 0 5 7l-4 2H17Q10 13 7 9Z" stroke="#08786f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 27h22l6 2h7l4-3h23" stroke="#ae415e" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 27h22l6 2h7l4-3h23" stroke="white" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/></svg>任务自主</button>
-<button type="button" role="tab" id="infrastructure-tab-3" data-phase="full" aria-controls="infrastructure-panel-3" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M7 9q4-5 10-5h26q8 0 5 7l-4 2H17Q10 13 7 9Z M5 27h22l6 2h7l4-3h23" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M29 24l15-11 11 5-8 8m-22-20 9 16" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 9q4-5 10-5h26q8 0 5 7l-4 2H17Q10 13 7 9Z" stroke="#70509f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 27h22l6 2h7l4-3h23" stroke="#70509f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 27h22l6 2h7l4-3h23" stroke="white" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/><path d="M29 24l15-11 11 5-8 8m-22-20 9 16" stroke="#70509f" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>体系自主</button>
-</div>
-<div class="scenario-visions" aria-live="polite">
-<p class="scenario-vision" data-phase="current" hidden>分系统保障</p>
-<p class="scenario-vision" data-phase="high">任务驱动保障</p>
-<p class="scenario-vision" data-phase="full" hidden>跨网自主供给</p>
-</div>
+<div class="scenario-toolbar" style="display:flex;justify-content:flex-end">
 <div class="scenario-tools" role="group" aria-label="看图工具">
 <button type="button" data-viewer-action="expand" aria-pressed="false">全屏看图</button>
 </div>
 </div>
-<section class="scenario-panel" data-phase="current" role="tabpanel" id="infrastructure-panel-1" aria-labelledby="infrastructure-tab-1" hidden>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-1.svg" alt="交通设施：环节自主"></div>
-</section>
-<section class="scenario-panel" data-phase="high" role="tabpanel" id="infrastructure-panel-2" aria-labelledby="infrastructure-tab-2">
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-2.svg" alt="交通设施：任务自主"></div>
-</section>
-<section class="scenario-panel" data-phase="full" role="tabpanel" id="infrastructure-panel-3" aria-labelledby="infrastructure-tab-3" hidden>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-3.svg" alt="交通设施：体系自主"></div>
+<section class="scenario-panel" aria-label="交通设施三阶段对照">
+<div class="scenario-canvas" tabindex="0" aria-label="交通设施三阶段对照图"><img src="images/infrastructure-supply.svg" alt="交通设施的三个自主阶段：同一桥面、场站与供能网络，从局部检测和充电、两项任务分别交付到共用储能、错峰作业。"></div>
 </section>
 </div>
 
 | 环节自主 | 任务自主 | 体系自主 |
 | --- | --- | --- |
-| 分系统保障：道路桥隧、枢纽、通信、算力、能源和养护设备分别建设管理；监测和运维局部智能化。 | 任务驱动保障：新型接驳和起降设施发展，设施状态化养护；资源保障智能体按交通任务联合供给通信、计算、补能及作业资源。 | 跨网自主供给：多资源运营主体按需求动态建立供给关系，设施及装备自主交互，局部失效后通过替代资源维持关键运输服务。 |
+| 分系统保障。道路桥隧、枢纽、通信、算力和能源设施分别管理。桥面构件自主检测，充电桩执行充电，人员衔接派工、预约和验收。 | 任务驱动保障。养护方利用边缘计算诊断桥面状态，按工单派工更换、复检放行。补能方按车队发车时间落实桩位与功率，核验电量后交付。新型接驳和起降设施也可按任务组织保障。 | 跨网自主供给。养护方、补能方与能源运营方根据道路开放和车队发车时间，共同安排作业时窗与储能功率。图中先保障桥面养护，再为车队集中补能。其他可用资源也可接替供给，维持关键运输服务。 |
 
 ![图2-5 交通设施关键技术支撑链](images/part2-infrastructure-system.png)
 

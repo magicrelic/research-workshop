@@ -7,35 +7,19 @@
 ### 2.1.1 场景演进与新运行机制
 
 <div class="scenario-viewer" data-scenario-switcher>
-<div class="scenario-toolbar">
-<div class="scenario-tabs" role="tablist" aria-label="客运运行形态">
-<button type="button" role="tab" id="passenger-tab-1" data-phase="current" aria-controls="passenger-panel-1" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M4 5h6l11 8h21l12-9h12 M4 29h6l11-12h21l13 12h11" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 15l11 5 9-15m-9 15 9 8" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="5" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/><circle cx="21" cy="14" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/><circle cx="43" cy="14" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/></svg>环节自主</button>
-<button type="button" role="tab" id="passenger-tab-2" data-phase="high" aria-controls="passenger-panel-2" aria-selected="true" tabindex="0"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M4 5h6l11 8h21l12-9h12 M4 29h6l11-12h21l13 12h11" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 15l11 5 9-15m-9 15 9 8" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 5h6l11 8h21l12-9h12" stroke="#08786f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 29h6l11-12h21l13 12h11" stroke="#ae415e" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 29h6l11-12h21l13 12h11" stroke="white" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/></svg>任务自主</button>
-<button type="button" role="tab" id="passenger-tab-3" data-phase="full" aria-controls="passenger-panel-3" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M4 5h6l11 8h21l12-9h12 M4 29h6l11-12h21l13 12h11" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 15l11 5 9-15m-9 15 9 8" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 5h6l11 8h21l12-9h12" stroke="#70509f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 29h6l11-12h21l13 12h11" stroke="#70509f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 29h6l11-12h21l13 12h11" stroke="white" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/><path d="M42 15l11 5 9-15m-9 15 9 8" stroke="#70509f" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>体系自主</button>
-</div>
-<div class="scenario-visions" aria-live="polite">
-<p class="scenario-vision" data-phase="current" hidden>分方式出行</p>
-<p class="scenario-vision" data-phase="high">全程按需客运</p>
-<p class="scenario-vision" data-phase="full" hidden>开放客运网络</p>
-</div>
+<div class="scenario-toolbar" style="display:flex;justify-content:flex-end">
 <div class="scenario-tools" role="group" aria-label="看图工具">
 <button type="button" data-viewer-action="expand" aria-pressed="false">全屏看图</button>
 </div>
 </div>
-<section class="scenario-panel" data-phase="current" role="tabpanel" id="passenger-panel-1" aria-labelledby="passenger-tab-1" hidden>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/passenger-stage-1.svg" alt="客运：环节自主"></div>
-</section>
-<section class="scenario-panel" data-phase="high" role="tabpanel" id="passenger-panel-2" aria-labelledby="passenger-tab-2">
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/passenger-stage-2.svg" alt="客运：任务自主"></div>
-</section>
-<section class="scenario-panel" data-phase="full" role="tabpanel" id="passenger-panel-3" aria-labelledby="passenger-tab-3" hidden>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/passenger-stage-3.svg" alt="客运：体系自主"></div>
+<section class="scenario-panel" aria-label="客运三阶段对照">
+<div class="scenario-canvas" tabindex="0" aria-label="客运三阶段对照图"><img src="images/passenger-service.svg" alt="客运的三个自主阶段：同一片区的通勤和就医接送，从分段出行、两份行程分别履约到共用接驳班次。"></div>
 </section>
 </div>
 
 | 环节自主 | 任务自主 | 体系自主 |
 | --- | --- | --- |
-| 分方式出行：固定线路公交、轨道、私家车及网约车分别组织；旅客自行规划、购票、换乘，部分驾驶和服务环节自主化。 | 全程按需客运：自主接驳车辆、新一代高速运输、限定域低空及局部胶囊运输融入既有网络。旅客一次委托，服务智能体组织运力、合乘和接续，现场装备完成实际接送。 | 开放客运网络：独立运营主体根据活动需求动态形成联合服务关系，开放座位、接驳节点和可组合载运单元，共同兑现全程服务。 |
+| 分方式出行。公交、轨道及网约车等分别运营。旅客自行安排行程和换乘，检票、无障碍登乘等环节可自主执行。 | 全程按需客运。通勤服务方按到岗时间落实接驳和轨道座位，就医接送方按预约时间落实无障碍车辆。每份行程由受托方负责接续。自主接驳车辆、新一代高速运输、限定域低空及局部胶囊运输可接入既有网络。 | 开放客运网络。两方协商无障碍余座、轨道到站时间和接驳班次，重叠区段合乘，分流后分别送达。独立运营主体据此调整班次、开放座位和接驳节点。 |
 
 ![图2-2 客运关键技术支撑链](images/part2-passenger-system.png)
 

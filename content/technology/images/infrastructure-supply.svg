@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="646" viewBox="0 0 1440 646" role="img" aria-label="交通设施的三个自主阶段">
+  <title>交通设施的三个自主阶段</title>
+  <desc>同一桥面、边缘计算节点、养护作业点、场站及充电站，从局部检测和充电，到按养护工单和车队补能委托分别交付，再到协调道路作业时窗并分时使用储能。</desc>
+  <defs>
+    <g id="bridge">
+      <path d="M2 35h76M2 40h76M14 34V10m48 24V10M10 41v11m57-11v11M14 12q23 33 48 0M3 31l11-19m48 0 15 20M24 23v10m12-5v5m14-11v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="robot">
+      <path d="M7 43h50l9 6H5Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M20 42l2-14 17-12 13 3m-3-4 9-5 5 4m-11 4 10-1 5 6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="22" cy="28" r="4" fill="#fafafa" stroke="currentColor" stroke-width="2"/>
+      <circle cx="39" cy="16" r="4" fill="#fafafa" stroke="currentColor" stroke-width="2"/>
+      <circle cx="17" cy="50" r="3" fill="currentColor" stroke="none" stroke-width="2"/>
+      <circle cx="48" cy="50" r="3" fill="currentColor" stroke="none" stroke-width="2"/>
+    </g>
+    <g id="depot">
+      <path d="M2 24L39 7l37 17ZM9 26h58v25H9Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M18 49V32h39v17m-33-12h24m-24 5h24M3 51h72" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="charger">
+      <rect x="12" y="7" width="36" height="42" rx="4" fill="#fafafa" stroke="currentColor" stroke-width="2.8"/>
+      <rect x="18" y="12" width="23" height="10" rx="1" fill="#fafafa" stroke="currentColor" stroke-width="2"/>
+      <path d="M31 26l-7 9h9l-6 9M46 17h7q6 0 6 8v10q0 8 7 8t7-9V22l-5-6M8 51h45" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="server">
+      <rect x="9" y="7" width="52" height="42" rx="3" fill="#fafafa" stroke="currentColor" stroke-width="2.5"/>
+      <path d="M13 20h44m-44 14h44M27 14h23m-23 13h23m-23 14h23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="18" cy="14" r="2" fill="currentColor" stroke="none" stroke-width="2"/>
+      <circle cx="18" cy="27" r="2" fill="currentColor" stroke="none" stroke-width="2"/>
+      <circle cx="18" cy="41" r="2" fill="currentColor" stroke="none" stroke-width="2"/>
+    </g>
+    <g id="power">
+      <path d="M10 51V24l13-6v7l16-9v10h14v25Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M56 49l8-42 8 42m-19-27h22M57 13h14M55 32h18M3 51h73M17 34h12m-12 7h12" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="battery">
+      <rect x="4" y="16" width="59" height="28" rx="3" fill="#fafafa" stroke="currentColor" stroke-width="2.8"/>
+      <rect x="63" y="23" width="6" height="12" rx="0" fill="currentColor" stroke="none" stroke-width="2"/>
+      <path d="M14 23v13m11-13v13m11-13v13m11-13v13" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+    <rect x="0" y="0" width="1440" height="646" rx="0" fill="white" stroke="none" stroke-width="2"/>
+    <text x="240" y="43" text-anchor="middle" font-size="30" font-weight="730" fill="#273e50">环节自主</text>
+    <text x="240" y="73" text-anchor="middle" font-size="18" font-weight="550" fill="#607383">检测与充电自主执行</text>
+    <text x="720" y="43" text-anchor="middle" font-size="30" font-weight="730" fill="#273e50">任务自主</text>
+    <text x="720" y="73" text-anchor="middle" font-size="18" font-weight="550" fill="#607383">养护与补能分别履约</text>
+    <text x="1200" y="43" text-anchor="middle" font-size="30" font-weight="730" fill="#273e50">体系自主</text>
+    <text x="1200" y="73" text-anchor="middle" font-size="18" font-weight="550" fill="#607383">跨网协调设施供给</text>
+    <text x="480" y="32" text-anchor="middle" font-size="17" font-weight="660" fill="#365f90">自主范围扩大</text>
+    <path d="M400 48h160" fill="none" stroke="#8899a5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-8 -5L2 0l-10 5Z" fill="#8899a5" transform="translate(560 48) rotate(0)"/>
+    <text x="960" y="32" text-anchor="middle" font-size="17" font-weight="660" fill="#087f78">运行机制改变</text>
+    <path d="M880 48h160" fill="none" stroke="#8899a5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-8 -5L2 0l-10 5Z" fill="#8899a5" transform="translate(1040 48) rotate(0)"/>
+    <rect x="16" y="93" width="1408" height="32" rx="5" fill="#eff3f5" stroke="none" stroke-width="2"/>
+    <text x="720" y="115" text-anchor="middle" font-size="17" font-weight="620" fill="#516675">公共规则与安全约束</text>
+    <g data-stage="1" transform="translate(0 0)">
+      <g data-layer="first-task" opacity="1">
+        <text x="113" y="157" text-anchor="middle" font-size="19" font-weight="690" fill="#273e50">桥面养护方</text>
+        <path d="M113 209v6" fill="none" stroke="#98a7b0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#98a7b0" transform="translate(113 215) rotate(90)"/>
+        <rect x="48" y="177" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
+        <text x="113" y="199" text-anchor="middle" font-size="17" font-weight="620" fill="white">检测构件</text>
+        <path d="M113 249v6" fill="none" stroke="#98a7b0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#98a7b0" transform="translate(113 255) rotate(90)"/>
+        <rect x="48" y="217" width="130" height="32" rx="5" fill="#eef1f3" stroke="#c4cdd3" stroke-width="1.2"/>
+        <text x="113" y="239" text-anchor="middle" font-size="17" font-weight="620" fill="#607383">派工更换</text>
+        <rect x="48" y="257" width="130" height="32" rx="5" fill="#eef1f3" stroke="#c4cdd3" stroke-width="1.2"/>
+        <text x="113" y="279" text-anchor="middle" font-size="17" font-weight="620" fill="#607383">复检放行</text>
+      </g>
+      <g data-layer="second-task" opacity="1">
+        <text x="367" y="157" text-anchor="middle" font-size="19" font-weight="690" fill="#273e50">车队补能方</text>
+        <path d="M367 209v6" fill="none" stroke="#98a7b0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#98a7b0" transform="translate(367 215) rotate(90)"/>
+        <rect x="302" y="177" width="130" height="32" rx="5" fill="#eef1f3" stroke="#c4cdd3" stroke-width="1.2"/>
+        <text x="367" y="199" text-anchor="middle" font-size="17" font-weight="620" fill="#607383">预约桩位</text>
+        <path d="M367 249v6" fill="none" stroke="#98a7b0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#98a7b0" transform="translate(367 255) rotate(90)"/>
+        <rect x="302" y="217" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
+        <text x="367" y="239" text-anchor="middle" font-size="17" font-weight="620" fill="white">执行充电</text>
+        <rect x="302" y="257" width="130" height="32" rx="5" fill="#eef1f3" stroke="#c4cdd3" stroke-width="1.2"/>
+        <text x="367" y="279" text-anchor="middle" font-size="17" font-weight="620" fill="#607383">确认可发车</text>
+      </g>
+      <g data-layer="service-operation" opacity="1">
+        <use href="#bridge" color="#365f90" transform="translate(29 349.5) scale(0.75)"/>
+        <text x="59" y="407" text-anchor="middle" font-size="16" font-weight="600" fill="#273e50">桥面构件</text>
+        <use href="#robot" color="#607383" transform="translate(385 349.5) scale(0.75)"/>
+        <text x="415" y="407" text-anchor="middle" font-size="16" font-weight="600" fill="#273e50">养护作业点</text>
+        <use href="#depot" color="#6e8190" transform="translate(29 485.5) scale(0.75)"/>
+        <text x="59" y="543" text-anchor="middle" font-size="16" font-weight="600" fill="#273e50">车队场站</text>
+        <use href="#charger" color="#087f78" transform="translate(385 485.5) scale(0.75)"/>
+        <text x="415" y="543" text-anchor="middle" font-size="16" font-weight="600" fill="#273e50">充电站</text>
+        <path d="M92 380H383" fill="none" stroke="#c4cdd3" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+        <path d="M92 516H383" fill="none" stroke="#c4cdd3" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+        <use href="#server" color="#c4cdd3" transform="translate(147.2 341.82) scale(0.67)"/>
+        <use href="#power" color="#c4cdd3" transform="translate(148 478.9) scale(0.65)"/>
+        <text x="173" y="406" text-anchor="middle" font-size="15" font-weight="550" fill="#607383">边缘计算</text>
+        <text x="173" y="542" text-anchor="middle" font-size="15" font-weight="550" fill="#607383">配电节点</text>
+        <circle cx="106" cy="380" r="5.5" fill="white" stroke="#365f90" stroke-width="2.5"/>
+        <circle cx="369" cy="516" r="5.5" fill="white" stroke="#087f78" stroke-width="2.5"/>
+        <path d="M267 380h35" fill="none" stroke="#c4cdd3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#c4cdd3" transform="translate(302 380) rotate(0)"/>
+        <path d="M267 516h35" fill="none" stroke="#c4cdd3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#c4cdd3" transform="translate(302 516) rotate(0)"/>
+        <text x="292" y="370" text-anchor="middle" font-size="15" font-weight="550" fill="#607383">检测与工单</text>
+        <text x="292" y="506" text-anchor="middle" font-size="15" font-weight="550" fill="#607383">桩位与功率</text>
+      </g>
+      <text x="240" y="589" text-anchor="middle" font-size="19" font-weight="640" fill="#607383">局部检测、单桩充电</text>
+    </g>
+    <g data-stage="2" transform="translate(480 0)">
+      <g data-layer="first-task" opacity="1">
+        <text x="113" y="157" text-anchor="middle" font-size="19" font-weight="690" fill="#273e50">桥面养护方</text>
+        <rect x="42" y="170" width="142" height="125" rx="9" fill="#f3f6fa" stroke="#365f90" stroke-width="1.7"/>
+        <path d="M113 209v6" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(113 215) rotate(90)"/>
+        <rect x="48" y="177" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
+        <text x="113" y="199" text-anchor="middle" font-size="17" font-weight="620" fill="white">检测构件</text>
+        <path d="M113 249v6" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(113 255) rotate(90)"/>
+        <rect x="48" y="217" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
+        <text x="113" y="239" text-anchor="middle" font-size="17" font-weight="620" fill="white">派工更换</text>
+        <rect x="48" y="257" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
+        <text x="113" y="279" text-anchor="middle" font-size="17" font-weight="620" fill="white">复检放行</text>
+      </g>
+      <g data-layer="second-task" opacity="1">
+        <text x="367" y="157" text-anchor="middle" font-size="19" font-weight="690" fill="#273e50">车队补能方</text>
+        <rect x="296" y="170" width="142" height="125" rx="9" fill="#f4f9f8" stroke="#087f78" stroke-width="1.7"/>
+        <path d="M367 209v6" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(367 215) rotate(90)"/>
+        <rect x="302" y="177" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
+        <text x="367" y="199" text-anchor="middle" font-size="17" font-weight="620" fill="white">预约桩位</text>
+        <path d="M367 249v6" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(367 255) rotate(90)"/>
+        <rect x="302" y="217" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
+        <text x="367" y="239" text-anchor="middle" font-size="17" font-weight="620" fill="white">执行充电</text>
+        <rect x="302" y="257" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
+        <text x="367" y="279" text-anchor="middle" font-size="17" font-weight="620" fill="white">确认可发车</text>
+      </g>
+      <g data-layer="service-operation" opacity="1">
+        <use href="#bridge" color="#365f90" transform="translate(29 349.5) scale(0.75)"/>
+        <text x="59" y="407" text-anchor="middle" font-size="16" font-weight="600" fill="#273e50">桥面构件</text>
+        <use href="#robot" color="#365f90" transform="translate(385 349.5) scale(0.75)"/>
+        <text x="415" y="407" text-anchor="middle" font-size="16" font-weight="600" fill="#273e50">养护作业点</text>
+        <use href="#depot" color="#6e8190" transform="translate(29 485.5) scale(0.75)"/>
+        <text x="59" y="543" text-anchor="middle" font-size="16" font-weight="600" fill="#273e50">车队场站</text>
+        <use href="#charger" color="#087f78" transform="translate(385 485.5) scale(0.75)"/>
+        <text x="415" y="543" text-anchor="middle" font-size="16" font-weight="600" fill="#273e50">充电站</text>
+        <path d="M92 380H383" fill="none" stroke="#365f90" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M92 516H383" fill="none" stroke="#087f78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <use href="#server" color="#365f90" transform="translate(147.2 341.82) scale(0.67)"/>
+        <use href="#power" color="#087f78" transform="translate(148 478.9) scale(0.65)"/>
+        <text x="173" y="406" text-anchor="middle" font-size="15" font-weight="550" fill="#607383">边缘计算</text>
+        <text x="173" y="542" text-anchor="middle" font-size="15" font-weight="550" fill="#607383">配电节点</text>
+        <circle cx="106" cy="380" r="5.5" fill="white" stroke="#365f90" stroke-width="2.5"/>
+        <circle cx="369" cy="516" r="5.5" fill="white" stroke="#087f78" stroke-width="2.5"/>
+        <path d="M267 380h35" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(302 380) rotate(0)"/>
+        <path d="M267 516h35" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(302 516) rotate(0)"/>
+        <text x="292" y="370" text-anchor="middle" font-size="15" font-weight="550" fill="#365f90">检测与工单</text>
+        <text x="292" y="506" text-anchor="middle" font-size="15" font-weight="550" fill="#087f78">桩位与功率</text>
+      </g>
+      <g data-tech-id="infrastructure-supply-1" data-tech-code="1" data-tech-category="近期研发对象" data-tech-conditions="物理 信息" role="button" tabindex="0" aria-label="自感知可更换桥面构件">
+        <title>自感知可更换桥面构件</title>
+        <desc>嵌入式传感提供状态，模块化接口支持按检测结果实施更换。</desc>
+        <rect x="31" y="347" width="84" height="52" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
+        <circle cx="90" cy="359" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
+        <text x="90" y="363.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
+      </g>
+      <g data-tech-id="infrastructure-supply-2" data-tech-code="2" data-tech-category="近期研发对象" data-tech-conditions="物理 信息 组织" role="button" tabindex="0" aria-label="算网能保障智能体">
+        <title>算网能保障智能体</title>
+        <desc>为这次车队任务落实桩位、可用功率和补能时段，以现场传回的电量核验交付。</desc>
+        <rect x="302" y="177" width="130" height="32" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
+        <circle cx="430" cy="178" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
+        <text x="430" y="182.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
+      </g>
+      <g data-tech-id="infrastructure-supply-3" data-tech-code="3" data-tech-category="近期研发对象" data-tech-conditions="物理 信息 组织" role="button" tabindex="0" aria-label="自主巡检维护机器人">
+        <title>自主巡检维护机器人</title>
+        <desc>定位缺陷，执行限定范围内的检测与维护作业，记录复检结果。</desc>
+        <rect x="382" y="343" width="71" height="53" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
+        <circle cx="446" cy="363" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
+        <text x="446" y="367.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
+      </g>
+      <text x="240" y="589" text-anchor="middle" font-size="19" font-weight="640" fill="#607383">一份养护工单，一份补能委托</text>
+    </g>
+    <g data-stage="3" transform="translate(960 0)">
+      <g data-layer="first-task" opacity="1">
+        <text x="113" y="157" text-anchor="middle" font-size="19" font-weight="690" fill="#273e50">桥面养护方</text>
+        <rect x="42" y="170" width="142" height="125" rx="9" fill="#f3f6fa" stroke="#365f90" stroke-width="1.7"/>
+        <path d="M113 209v6" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(113 215) rotate(90)"/>
+        <rect x="48" y="177" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
+        <text x="113" y="199" text-anchor="middle" font-size="17" font-weight="620" fill="white">检测构件</text>
+        <path d="M113 249v6" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(113 255) rotate(90)"/>
+        <rect x="48" y="217" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
+        <text x="113" y="239" text-anchor="middle" font-size="17" font-weight="620" fill="white">派工更换</text>
+        <rect x="48" y="257" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
+        <text x="113" y="279" text-anchor="middle" font-size="17" font-weight="620" fill="white">复检放行</text>
+      </g>
+      <g data-layer="second-task" opacity="1">
+        <text x="367" y="157" text-anchor="middle" font-size="19" font-weight="690" fill="#273e50">车队补能方</text>
+        <rect x="296" y="170" width="142" height="125" rx="9" fill="#f4f9f8" stroke="#087f78" stroke-width="1.7"/>
+        <path d="M367 209v6" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(367 215) rotate(90)"/>
+        <rect x="302" y="177" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
+        <text x="367" y="199" text-anchor="middle" font-size="17" font-weight="620" fill="white">预约桩位</text>
+        <path d="M367 249v6" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(367 255) rotate(90)"/>
+        <rect x="302" y="217" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
+        <text x="367" y="239" text-anchor="middle" font-size="17" font-weight="620" fill="white">执行充电</text>
+        <rect x="302" y="257" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
+        <text x="367" y="279" text-anchor="middle" font-size="17" font-weight="620" fill="white">确认可发车</text>
+      </g>
+      <text x="240" y="211" text-anchor="middle" font-size="16" font-weight="670" fill="#087f78">功率与时窗</text>
+      <path d="M187 231H292" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(292 231) rotate(0)"/>
+      <path d="M293 231H188" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(188 231) rotate(180)"/>
+      <g data-layer="service-operation" opacity="1">
+        <use href="#bridge" color="#365f90" transform="translate(29 349.5) scale(0.75)"/>
+        <text x="59" y="407" text-anchor="middle" font-size="16" font-weight="600" fill="#273e50">桥面构件</text>
+        <use href="#robot" color="#365f90" transform="translate(385 349.5) scale(0.75)"/>
+        <text x="415" y="407" text-anchor="middle" font-size="16" font-weight="600" fill="#273e50">养护作业点</text>
+        <use href="#depot" color="#6e8190" transform="translate(29 485.5) scale(0.75)"/>
+        <text x="59" y="543" text-anchor="middle" font-size="16" font-weight="600" fill="#273e50">车队场站</text>
+        <use href="#charger" color="#087f78" transform="translate(385 485.5) scale(0.75)"/>
+        <text x="415" y="543" text-anchor="middle" font-size="16" font-weight="600" fill="#273e50">充电站</text>
+        <path d="M92 380H383" fill="none" stroke="#365f90" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M92 516H383" fill="none" stroke="#087f78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <use href="#server" color="#365f90" transform="translate(147.2 341.82) scale(0.67)"/>
+        <use href="#power" color="#087f78" transform="translate(148 478.9) scale(0.65)"/>
+        <text x="173" y="406" text-anchor="middle" font-size="15" font-weight="550" fill="#607383">边缘计算</text>
+        <text x="173" y="542" text-anchor="middle" font-size="15" font-weight="550" fill="#607383">配电节点</text>
+        <circle cx="106" cy="380" r="5.5" fill="white" stroke="#365f90" stroke-width="2.5"/>
+        <circle cx="369" cy="516" r="5.5" fill="white" stroke="#087f78" stroke-width="2.5"/>
+        <rect x="211" y="424" width="109" height="45" rx="6" fill="#eef4f4" stroke="#799b9b" stroke-width="1.5"/>
+        <use href="#battery" color="#273e50" transform="translate(217.8 431.78) scale(0.43)"/>
+        <text x="281" y="453" text-anchor="middle" font-size="17" font-weight="650" fill="#273e50">储能</text>
+        <path d="M291 424L330 380H376" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(376 380) rotate(0)"/>
+        <path d="M291 469L330 516H376" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(376 516) rotate(0)"/>
+        <path d="M196 512L219 472" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(219 472) rotate(-60)"/>
+        <text x="335" y="366" text-anchor="middle" font-size="15" font-weight="650" fill="#365f90">养护时窗</text>
+        <text x="335" y="543" text-anchor="middle" font-size="15" font-weight="650" fill="#087f78">补能时窗</text>
+        <rect x="34" y="431" width="137" height="38" rx="5" fill="#f7f9fa" stroke="#cbd5da" stroke-width="1"/>
+        <text x="71" y="451" text-anchor="middle" font-size="14" font-weight="650" fill="#365f90">先养护</text>
+        <text x="135" y="451" text-anchor="middle" font-size="14" font-weight="650" fill="#087f78">后补能</text>
+        <path d="M42 459h58" fill="none" stroke="#365f90" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M105 459h57" fill="none" stroke="#087f78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="240" y="589" text-anchor="middle" font-size="19" font-weight="640" fill="#087f78">养护与充电错峰，共用储能</text>
+    </g>
+    <path d="M480 144v448" fill="none" stroke="#d2dbe0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+    <path d="M960 144v448" fill="none" stroke="#d2dbe0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+    <path d="M16 607h1408" fill="none" stroke="#d6dee3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="410" y="623" width="14" height="14" rx="2" fill="#365f90" stroke="none" stroke-width="2"/>
+    <rect x="428" y="623" width="14" height="14" rx="2" fill="#087f78" stroke="none" stroke-width="2"/>
+    <text x="452" y="636" text-anchor="start" font-size="16" font-weight="540" fill="#607383">自主决策与执行</text>
+    <rect x="816" y="623" width="14" height="14" rx="2" fill="#eef1f3" stroke="#c4cdd3" stroke-width="1.2"/>
+    <text x="840" y="636" text-anchor="start" font-size="16" font-weight="540" fill="#607383">人工组织与决策</text>
+  </g>
+</svg>

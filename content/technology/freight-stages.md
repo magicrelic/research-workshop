@@ -5,29 +5,13 @@
 ### 2.2.1 场景演进与新运行机制
 
 <div class="scenario-viewer" data-scenario-switcher>
-<div class="scenario-toolbar">
-<div class="scenario-tabs" role="tablist" aria-label="货运运行形态">
-<button type="button" role="tab" id="freight-tab-1" data-phase="current" aria-controls="freight-panel-1" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M3 5H9L20 15H45L56 4h10 M3 28h7l10-10h25l11 9h10" fill="none" stroke="#b4b9ba" stroke-width="1.4"/><path d="M65 7l-6 8H53l-7 5 11 10h9 M9 2l6 1 5 9h25l6-5" fill="none" stroke="#e1e3e3" stroke-width="1"/><circle cx="6" cy="5" r="3.5" fill="#f8e6c9" stroke="#bc6d1b" stroke-width="2.3"/><circle cx="6" cy="28" r="3.5" fill="#f8e6c9" stroke="#bc6d1b" stroke-width="2.3"/><circle cx="45" cy="16" r="3.5" fill="#f8e6c9" stroke="#bc6d1b" stroke-width="2.3"/></svg>环节自主</button>
-<button type="button" role="tab" id="freight-tab-2" data-phase="high" aria-controls="freight-panel-2" aria-selected="true" tabindex="0"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M3 5H9L20 15H45L56 4h10 M3 28h7l10-10h25l11 9h10" fill="none" stroke="#b4b9ba" stroke-width="1.4"/><path d="M65 7l-6 8H53l-7 5 11 10h9 M9 2l6 1 5 9h25l6-5" fill="none" stroke="#e1e3e3" stroke-width="1"/><path d="M3 5H9L20 13H45L56 4h10" fill="none" stroke="#087e73" stroke-width="2.6" stroke-linecap="round"/><path d="M3 28h7l10-8h25l11 7h10" fill="none" stroke="#b34761" stroke-width="2.6" stroke-linecap="round"/><path d="M3 28h7l10-8h25l11 7h10" fill="none" stroke="white" stroke-width=".8" stroke-dasharray="1.6 2.4"/></svg>任务自主</button>
-<button type="button" role="tab" id="freight-tab-3" data-phase="full" aria-controls="freight-panel-3" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M3 5H9L20 15H45L56 4h10 M3 28h7l10-10h25l11 9h10" fill="none" stroke="#b4b9ba" stroke-width="1.4"/><path d="M65 7l-6 8H53l-7 5 11 10h9 M9 2l6 1 5 9h25l6-5" fill="none" stroke="#e1e3e3" stroke-width="1"/><path d="M3 5H9L20 15H45L56 4h10 M3 28h7l10-10h25l11 9h10" fill="none" stroke="#7451a7" stroke-width="2.6" stroke-linecap="round"/><path d="M3 28h7l10-10h25l11 9h10" fill="none" stroke="white" stroke-width=".8" stroke-dasharray="1.6 2.4"/><path d="M9 2l6 1 5 9h25l6-5" fill="none" stroke="#987dbc" stroke-width="2"/><path d="M65 7l-6 8H53l-7 5 11 10h9" fill="none" stroke="#7451a7" stroke-width="2" stroke-dasharray="2 1"/></svg>体系自主</button>
-</div>
-<div class="scenario-visions" aria-live="polite">
-<p class="scenario-vision" data-phase="current" hidden>港仓场站自主作业，人工衔接全程</p>
-<p class="scenario-vision" data-phase="high">工厂供料与门店补货各自全程履约</p>
-<p class="scenario-vision" data-phase="full" hidden>运输承诺与区域集疏运共同协调</p>
-</div>
+<div class="scenario-toolbar" style="display:flex;justify-content:flex-end">
 <div class="scenario-tools" role="group" aria-label="看图工具">
 <button type="button" data-viewer-action="expand" aria-pressed="false">全屏看图</button>
 </div>
 </div>
-<section class="scenario-panel" data-phase="current" role="tabpanel" id="freight-panel-1" aria-labelledby="freight-tab-1" hidden>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/freight-stage-1.svg" alt="货物运输：环节自主"></div>
-</section>
-<section class="scenario-panel" data-phase="high" role="tabpanel" id="freight-panel-2" aria-labelledby="freight-tab-2">
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/freight-stage-2.svg" alt="货物运输：任务自主"></div>
-</section>
-<section class="scenario-panel" data-phase="full" role="tabpanel" id="freight-panel-3" aria-labelledby="freight-tab-3" hidden>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/freight-stage-3.svg" alt="货物运输：体系自主"></div>
+<section class="scenario-panel" aria-label="货物运输三阶段对照">
+<div class="scenario-canvas" tabindex="0" aria-label="货物运输三阶段对照图"><img src="images/freight-service.svg" alt="货物运输的三个自主阶段：同一港区、仓库与集配枢纽，从场内作业、供料与补货分别履约到园区返程车辆换载入城。"></div>
 </section>
 </div>
 
