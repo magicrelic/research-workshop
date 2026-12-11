@@ -1,5 +1,5 @@
 {
-  "release": "20261211T091118Z-local-136876",
+  "release": "20261211T101852Z-local-65c105",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1149,8 +1149,8 @@
     "technology/evolution-references.html.gz": "63ad758d2e006dd4fee93e5145c8cb215cc4760d864cf06b012e3664f49fe403",
     "technology/expected-metrics-legacy.html": "3eae77ce2bb35f68bdf184f17468e14c60c1231ae94fca4b83661cb18813b0a7",
     "technology/expected-metrics.html": "3eae77ce2bb35f68bdf184f17468e14c60c1231ae94fca4b83661cb18813b0a7",
-    "technology/freight-scenarios.html": "a5b62180753f852ab954d3e2e22a156c04698c0266dda989e7114ada7453b5f3",
-    "technology/freight-scenarios.html.gz": "6da56473cee7278a3f1ff41619560f77144ef750ad33bbff4563056199fac6f3",
+    "technology/freight-scenarios.html": "711e63ad0f3f62f9519a8c4f54901c64758ef1213065eff971686a26e98833d2",
+    "technology/freight-scenarios.html.gz": "23c1fd10b7ff014f43fe35b158b7b4017dfe94d84c5d97516fa19a103a8d84a1",
     "technology/freight-stage-figures.html": "6a19ba2672d8ae528db1ea52946c3468fbf895a3a7b8189ef6557f42c9f6f338",
     "technology/images/fig00_framework.93c8e6ceade5.png": "93c8e6ceade5da4ad2be1a4e96bd65c8917fdb913605520e038352a15ed62982",
     "technology/images/fig00_framework.93c8e6ceade5.png.gz": "16a42ae00a2a6215ec7466be877b0100289ccb432b2558ded2914c176e7a95fb",
@@ -1259,8 +1259,8 @@
     "technology/images/traffic-stage-3.fa16b819b344.svg": "fa16b819b344bd6fa5af744f9f1a7c74e4cfba37859dbab37d4c7fa0a04508db",
     "technology/images/traffic-stage-3.fa16b819b344.svg.gz": "9a5fd2fbf9dc4acdfc1d31bac1e66cd71600572bba8a5e918143c453bcd12a6a",
     "technology/index.html": "4f6488cc1f9031c03bd56b83bbe3d68f93110d9bad493cdb23ab7cc99c5f76ae",
-    "technology/infrastructure-scenarios.html": "e1a27e97211fd936ae91477b6eacbc7e73d133d1e192d10be2984e33b60a302b",
-    "technology/infrastructure-scenarios.html.gz": "1cb4b4a09264f2861b41aa35b0d8d501fc3a52b84f41ade21d160728bfb185c1",
+    "technology/infrastructure-scenarios.html": "6b71752ddb53c64c9c994dee609b2045750c8a19357788257b72d5041af42011",
+    "technology/infrastructure-scenarios.html.gz": "201d526bc067c5423275e5f918801748cf49ca87190d8b394ca75b1f1816c593",
     "technology/infrastructure-stage-figures.html": "b44b77af12e326b3d589524163338bacc0c6d6ae299d434af345fad83b58a15d",
     "technology/part-two-evidence.html": "7e35c42269de72e487f2a47e6251494fa26a13dc663e7d78791818db935578cf",
     "technology/part-two-evidence.html.gz": "b78aa12fc2d1783eeb8c83075bd401b747ee2cbf0bf019426c898061cb70da54",
@@ -1269,8 +1269,8 @@
     "technology/part-two-overview.html": "7a996cb765b17a02c28891aeec6cb4d7ae53569cc6c39ed503191592b800e51a",
     "technology/part-two-overview.html.gz": "41b4eb6be2f206335440ed570f66da6f828df530db6867935785a77cba2bbd3d",
     "technology/part-two-references.html": "c66fea1e4a064f5a4892a3fa1f819beb0de485f45de2bec0f63309b1249e9026",
-    "technology/passenger-scenarios.html": "c399bc6a27a03593278846bf8fc12cbb0adac01ee79f512116ae5f38ff81cce5",
-    "technology/passenger-scenarios.html.gz": "694cf77f38c986b83526f1fe6b8ac4a4b19e2371aeb2543d615d72097cd2e5fc",
+    "technology/passenger-scenarios.html": "182ced6a636d8ee00d76aaf1d4f104fe2f128a3705f42fe81291f2b1cce2a7a3",
+    "technology/passenger-scenarios.html.gz": "a4964100518c5411ae783f0ec7bf230ac2f059038c2f95fe01b65d7e8ae17d0c",
     "technology/passenger-stage-figures.html": "a74442aa301116a2fdec128d03e2fa1ee69b34c2919440e3e6dca685657e835d",
     "technology/reader.3da4e95bea32.css": "3da4e95bea32668dfa2507aad10b21124fa03341d6555340d4d2c4977535f51f",
     "technology/reader.3da4e95bea32.css.gz": "c7de3bed6e323bc6b00e2810ab45cf1735736500c0941412d8275cf2f210c9b2",
@@ -1483,12 +1483,12 @@
     "technology/tables/history/历史交通变革总表.md.gz": "3b2d53a8792937dc65a34c4c3524910407226e2a30b2b49de439e56d696ccdf9",
     "technology/tables/history/历史交通变革总表.png": "6b7e31a234a39a40e3eb637090a4bf0d7d0be78567eae8e481fd6b6fa46ce172",
     "technology/tables/history/历史交通变革总表.png.gz": "b45426378309303ba8c7b91b090f8a28ff7ace2302b290e60eda83b62591c1f3",
-    "technology/traffic-scenarios.html": "331a8e35ed5e2b9a9e3caf5da06820ed124aa73cdbf90b8628cc0029922e4408",
-    "technology/traffic-scenarios.html.gz": "f8393d059f8dea852d406f977b5282c85307889542059a88e33385ea1f7a32bc",
+    "technology/traffic-scenarios.html": "b44056f07158591fa23fa78604c5e8e9513128f6bea7aa6ef3acf490a77d9311",
+    "technology/traffic-scenarios.html.gz": "fba895a2e18815279e5c8d1d8f968cc977484ea520aaf3152b1ccc8bb7d698ba",
     "technology/traffic-stage-figures.html": "ef01c4d043828ff1f713d95aa1edc69c063cf2a64fa2811b5a494a7ce3b3f465"
   },
   "preview": {
-    "base_release": "20261211T091118Z-local-136876",
+    "base_release": "20261211T101852Z-local-65c105",
     "sections": [
       "technology/passenger-scenarios.html",
       "technology/freight-scenarios.html",
@@ -1501,22 +1501,22 @@
       "passenger": {
         "asset": "technology/images/passenger-service.e4b884ac7340.svg",
         "sha256": "e4b884ac7340b2a6123b5bb3ba66384e81fe5b68ee47c0bafada74427e2a39a0",
-        "inline_viewer_sha256": "e6472cbd4a167b5f81c63f5601dfbaae15563853a47b59687d3251c8df5635a8"
+        "inline_viewer_sha256": "ec5e50aa5eb6575c333867455433f32f30917b008644ac5679e680257cd98558"
       },
       "freight": {
         "asset": "technology/images/freight-service.37dac8d81178.svg",
         "sha256": "37dac8d81178c21b625355626c9a56f67a69b7e4c4c853b7169d0687546892ff",
-        "inline_viewer_sha256": "01a8880d8f0be6674e4090bc7eae44a727eee6267778282436de1eced0ade65e"
+        "inline_viewer_sha256": "482ecfad95fbd5c0af421d96a579212a801d3173040745231330bff2b7fbb75a"
       },
       "traffic": {
         "asset": "technology/images/traffic-intersection.9a7f9f085dff.svg",
         "sha256": "9a7f9f085dff642f85cabf35b15d33d4119cd29b18c46b134cce439ac6eaf1ad",
-        "inline_viewer_sha256": "733c12a3899271b45d15628d6fb6257aa41ce8ac12d94f42c402d5e4316c3e69"
+        "inline_viewer_sha256": "5def2807b75b799a2e81373c21efc4f07a6e2da0e9f7fab4b064622da2caabb6"
       },
       "infrastructure": {
         "asset": "technology/images/infrastructure-supply.68aefd230b12.svg",
         "sha256": "68aefd230b128c48f351904d77bcd8732fa3dfeb34f2bad39291f23460bbdc27",
-        "inline_viewer_sha256": "b219db3cd31dd86a2284d265e6c0618678ad7ab746e5d475a8806c7d183bcde5"
+        "inline_viewer_sha256": "c36751afc9304a30a4fd5bdd09e9ca0887b5e55f2e679e686d8c40b8b6cd7151"
       }
     }
   }
