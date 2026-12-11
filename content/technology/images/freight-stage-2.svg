@@ -1,122 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1852" height="738" viewBox="34 298 1852 738" role="img" aria-label="货物运输·任务自主">
-<desc id="desc">连续自主联运：在既定物流网络内，生产物流智能体组织订单，异构无人装备自主交接，联合安排运输、场站作业及补能。</desc>
-<rect x="34" y="298" width="1852" height="738" fill="#FFFFFF" data-role="scene-background"/><defs>
-<style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif} .halo{paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round}</style>
-<marker id="arrow-blue" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#21878A"/></marker>
-<marker id="arrow-gray" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#21878A"/></marker>
-<symbol id="parcel" viewBox="0 0 52 48"><rect x="2" y="2" width="48" height="44" rx="3" fill="#DDEEEE" stroke="#21878A" stroke-width="2"/><path d="M26 3V17M17 3V12H35V3" fill="none" stroke="#21878A" stroke-width="2"/><rect x="17" y="24" width="19" height="14" rx="2" fill="#FFFFFF"/><path d="M21 28V34M25 28V34M29 28V34M32 28V34" stroke="#21878A" stroke-width="1.5"/></symbol>
-<symbol id="pallet" viewBox="0 0 92 65"><path d="M3 57H89M8 61H84M11 56V64M46 56V64M82 56V64" stroke="#21878A" stroke-width="3"/><use href="#parcel" x="5" y="8" width="42" height="45"/><use href="#parcel" x="46" y="8" width="42" height="45"/></symbol>
-<symbol id="factory" viewBox="0 0 180 126"><path d="M6 118V51L54 28V51L103 28V51H174V118Z" fill="#DDEEEE" stroke="#21878A" stroke-width="3"/><path d="M137 50V8H156V50" fill="#DDEEEE" stroke="#21878A" stroke-width="3"/><path d="M136 7H158" stroke="#21878A" stroke-width="3"/><path d="M24 69H44V86H24ZM68 69H88V86H68ZM112 69H132V86H112Z" fill="white"/><rect x="121" y="92" width="32" height="26" fill="#21878A"/><path d="M13 118H180" stroke="#21878A" stroke-width="3"/></symbol>
-<symbol id="warehouse" viewBox="0 0 190 130"><path d="M7 46L95 8L183 46" fill="none" stroke="#21878A" stroke-width="4"/><path d="M17 44V120H173V44" fill="#DDEEEE" stroke="#21878A" stroke-width="2.5"/><rect x="33" y="62" width="35" height="52" rx="2" fill="#21878A"/><path d="M37 73H64M37 81H64M37 89H64" stroke="white" stroke-width="2"/><rect x="83" y="62" width="35" height="52" rx="2" fill="#21878A"/><rect x="132" y="62" width="23" height="20" fill="white"/><path d="M12 121H181" stroke="#21878A" stroke-width="3"/></symbol>
-<symbol id="truck-auto" viewBox="0 0 150 85"><rect x="4" y="18" width="91" height="48" rx="4" fill="#DDEEEE" stroke="#124C55" stroke-width="2.5"/><path d="M99 32H121L144 52V67H99Z" fill="#21878A" stroke="#124C55" stroke-width="2.5"/><path d="M106 38H119L132 49H106Z" fill="white"/><rect x="109" y="24" width="10" height="5" rx="2" fill="#21878A"/><path d="M108 19Q114 13 120 19M104 13Q114 3 124 13" fill="none" stroke="#21878A" stroke-width="2.4"/><circle cx="26" cy="69" r="10" fill="#124C55"/><circle cx="78" cy="69" r="10" fill="#124C55"/><circle cx="126" cy="69" r="10" fill="#124C55"/><use href="#parcel" x="35" y="22" width="42" height="39"/></symbol>
-<symbol id="truck-human" viewBox="0 0 150 85"><rect x="4" y="18" width="91" height="48" rx="4" fill="#DDEEEE" stroke="#21878A" stroke-width="2.5"/><path d="M99 32H121L144 52V67H99Z" fill="#21878A" stroke="#21878A" stroke-width="2.5"/><path d="M106 38H119L132 49H106Z" fill="white"/><circle cx="116" cy="42" r="4" fill="#21878A"/><path d="M113 45L111 50H122" stroke="#21878A" stroke-width="3"/><circle cx="26" cy="69" r="10" fill="#21878A"/><circle cx="78" cy="69" r="10" fill="#21878A"/><circle cx="126" cy="69" r="10" fill="#21878A"/></symbol>
-<symbol id="robot-arm" viewBox="0 0 90 85"><path d="M9 77H70M25 74V42L48 18L67 32L78 47" fill="none" stroke="#21878A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26" cy="42" r="8" fill="#DDEEEE" stroke="#124C55" stroke-width="2"/><circle cx="48" cy="18" r="7" fill="#DDEEEE" stroke="#124C55" stroke-width="2"/><path d="M75 45L68 55M78 47L86 52" stroke="#124C55" stroke-width="3"/></symbol>
-<symbol id="van" viewBox="0 0 105 74"><path d="M4 17H65L95 42V59H4Z" fill="#DDEEEE" stroke="#21878A" stroke-width="2.7"/><path d="M67 24L85 41H67Z" fill="white"/><path d="M16 17V59M60 18V59" stroke="#21878A" stroke-width="2"/><rect x="23" y="28" width="26" height="19" rx="3" fill="#21878A"/><circle cx="23" cy="62" r="8" fill="#124C55"/><circle cx="78" cy="62" r="8" fill="#124C55"/><path d="M42 11Q49 5 56 11M38 5Q49 -4 60 5" fill="none" stroke="#21878A" stroke-width="2"/></symbol>
-<symbol id="robot" viewBox="0 0 68 82"><rect x="10" y="19" width="48" height="49" rx="8" fill="#F0F7F7" stroke="#21878A" stroke-width="2.7"/><rect x="18" y="27" width="32" height="24" rx="3" fill="#DDEEEE"/><circle cx="34" cy="11" r="5" fill="#21878A"/><path d="M34 15V20" stroke="#21878A" stroke-width="2"/><circle cx="21" cy="69" r="7" fill="#124C55"/><circle cx="49" cy="69" r="7" fill="#124C55"/></symbol>
-<symbol id="drone" viewBox="0 0 140 82"><path d="M30 18L70 40L110 18M30 61L70 40L110 61" stroke="#21878A" stroke-width="5" fill="none"/><ellipse cx="26" cy="17" rx="22" ry="10" fill="white" stroke="#21878A" stroke-width="2.5"/><ellipse cx="114" cy="17" rx="22" ry="10" fill="white" stroke="#21878A" stroke-width="2.5"/><ellipse cx="26" cy="64" rx="22" ry="10" fill="white" stroke="#21878A" stroke-width="2.5"/><ellipse cx="114" cy="64" rx="22" ry="10" fill="white" stroke="#21878A" stroke-width="2.5"/><rect x="53" y="30" width="34" height="20" rx="5" fill="#21878A"/><path d="M69 51V63" stroke="#21878A" stroke-width="2"/></symbol>
-<symbol id="hospital" viewBox="0 0 95 100"><rect x="10" y="25" width="76" height="69" rx="3" fill="#DDEEEE" stroke="#21878A" stroke-width="2.5"/><path d="M18 25V9H79V25" fill="#DDEEEE" stroke="#21878A" stroke-width="2.5"/><path d="M42 31H54V43H66V55H54V67H42V55H30V43H42Z" fill="#21878A"/><rect x="39" y="76" width="20" height="18" fill="#21878A"/></symbol>
-<symbol id="shop" viewBox="0 0 110 100"><rect x="12" y="35" width="88" height="59" fill="#DDEEEE" stroke="#21878A" stroke-width="2.5"/><path d="M7 35L18 14H93L105 35Z" fill="#DDEEEE" stroke="#21878A" stroke-width="2.5"/><path d="M27 15L23 34M46 15L44 34M65 15L66 34M83 15L88 34" stroke="white" stroke-width="9"/><rect x="23" y="52" width="34" height="23" fill="white"/><rect x="70" y="52" width="20" height="42" fill="#21878A"/></symbol>
-<symbol id="charge" viewBox="0 0 125 110"><rect x="8" y="13" width="44" height="86" rx="7" fill="white" stroke="#21878A" stroke-width="3"/><rect x="17" y="23" width="26" height="18" rx="3" fill="#DDEEEE" stroke="#21878A" stroke-width="2"/><path d="M32 48L20 70H29L25 86L40 62H31Z" fill="#21878A"/><path d="M52 30H66Q77 30 77 43V77Q77 88 87 88H96V50" fill="none" stroke="#21878A" stroke-width="3"/><rect x="88" y="38" width="16" height="21" rx="3" fill="#DDEEEE" stroke="#21878A" stroke-width="2"/><path d="M94 34V39M100 34V39" stroke="#21878A" stroke-width="2"/><path d="M4 101H120" stroke="#21878A" stroke-width="3"/></symbol>
-<symbol id="solar" viewBox="0 0 100 77"><path d="M17 9H87L76 52H6Z" fill="#DDEEEE" stroke="#21878A" stroke-width="2"/><path d="M40 10L29 51M62 10L51 51M12 30H81M43 53V69M30 70H61" stroke="#21878A" stroke-width="2"/></symbol>
-<symbol id="train" viewBox="0 0 190 65"><path d="M3 52H186M3 60H186" stroke="#21878A" stroke-width="2"/><path d="M12 51V61M38 51V61M64 51V61M90 51V61M116 51V61M142 51V61M168 51V61" stroke="#21878A" stroke-width="2"/><path d="M8 40H183V48H8Z" fill="#21878A"/><rect x="16" y="9" width="69" height="31" rx="3" fill="#DDEEEE" stroke="#21878A" stroke-width="2"/><rect x="94" y="9" width="69" height="31" rx="3" fill="#DDEEEE" stroke="#21878A" stroke-width="2"/><path d="M29 13V35M44 13V35M59 13V35M73 13V35M107 13V35M122 13V35M137 13V35M151 13V35" stroke="#21878A" stroke-width="1.5"/><circle cx="27" cy="48" r="5" fill="#124C55"/><circle cx="77" cy="48" r="5" fill="#124C55"/><circle cx="109" cy="48" r="5" fill="#124C55"/><circle cx="157" cy="48" r="5" fill="#124C55"/></symbol>
-<symbol id="check" viewBox="0 0 28 28"><circle cx="14" cy="14" r="12" fill="#F0F7F7" stroke="#21878A" stroke-width="2"/><path d="M7 14L12 19L21 9" fill="none" stroke="#21878A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-
-<symbol id="person" viewBox="0 0 50 80"><circle cx="25" cy="12" r="9" fill="#21878A"/><path d="M24 27V52M10 41L24 27L39 41M24 52L12 75M24 52L37 75" stroke="#21878A" stroke-width="7" fill="none" stroke-linecap="round"/></symbol>
-<symbol id="module" viewBox="0 0 66 58"><rect x="3" y="5" width="60" height="48" rx="5" fill="#DDEEEE" stroke="#124C55" stroke-width="2.5"/><path d="M33 6V22M24 6V16H42V6" stroke="#21878A" stroke-width="2" fill="none"/><rect x="21" y="30" width="25" height="15" rx="2" fill="white"/><path d="M27 34V41M32 34V41M37 34V41M41 34V41" stroke="#21878A" stroke-width="2"/></symbol>
-<symbol id="carrier" viewBox="0 0 154 90"><path d="M5 66H148L140 78H12Z" fill="#21878A" stroke="#124C55" stroke-width="2"/><use href="#module" x="11" y="14" width="65" height="57"/><use href="#module" x="76" y="14" width="65" height="57"/><circle cx="26" cy="79" r="8" fill="#124C55"/><circle cx="124" cy="79" r="8" fill="#124C55"/><path d="M68 9Q77 0 86 9" fill="none" stroke="#21878A" stroke-width="2"/></symbol>
-<symbol id="microhub" viewBox="0 0 190 130"><path d="M8 118V45L95 9L182 45V118" fill="#F0F7F7" stroke="#21878A" stroke-width="3"/><path d="M8 47H181" stroke="#21878A" stroke-width="3"/><use href="#module" x="35" y="64" width="61" height="53"/><use href="#module" x="100" y="64" width="61" height="53"/><path d="M0 121H190" stroke="#21878A" stroke-width="4"/></symbol>
-<symbol id="module-train" viewBox="0 0 190 65"><path d="M3 52H186M3 60H186" stroke="#21878A" stroke-width="2"/><path d="M12 51V61M38 51V61M64 51V61M90 51V61M116 51V61M142 51V61M168 51V61" stroke="#21878A" stroke-width="2"/><path d="M8 42H183V49H8Z" fill="#21878A"/><use href="#module" x="21" y="0" width="57" height="50"/><use href="#module" x="101" y="0" width="57" height="50"/><circle cx="27" cy="49" r="5" fill="#124C55"/><circle cx="77" cy="49" r="5" fill="#124C55"/><circle cx="109" cy="49" r="5" fill="#124C55"/><circle cx="157" cy="49" r="5" fill="#124C55"/></symbol>
-<marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#21878A"/></marker>
-</defs>
-<path d="M64 477H340L420 555V821H64Z" stroke="none" stroke-width="2" fill="#F0F7F7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1531 370H1868V1018H1576L1531 858Z" stroke="none" stroke-width="2" fill="#F0F7F7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M331 716H437L593 502H1103" stroke="#CBDFE0" stroke-width="38" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M331 716H437L593 502H1103" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M331 716H437L593 502H821" stroke="#21878A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M437 716L586 875H633" stroke="#CBDFE0" stroke-width="32" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M437 716L586 875H633" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M437 716L586 875H633" stroke="#21878A" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M633 875H1169" stroke="#CBDFE0" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M633 875H1169" stroke="#21878A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 15"/>
-<path d="M633 875H1169" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1264 505H1446L1648 716" stroke="#CBDFE0" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1264 505H1446L1648 716" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M1264 505H1446L1648 716" stroke="#21878A" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1257 867H1434L1648 716" stroke="#CBDFE0" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1257 867H1434L1648 716" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M1257 867H1434L1648 716" stroke="#21878A" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M821 502L997 718H1047L1114 796" stroke="#CBDFE0" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M821 502L997 718H1047L1114 796" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M821 502L997 718H1047L1114 796" stroke="#21878A" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<g data-role="place" data-place="出发地">
-<rect x="74" y="417" width="113" height="44" fill="#DDEEEE" stroke="none" rx="5" stroke-width="1.5"/>
-<text x="87" y="448" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">出发地</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="665" viewBox="0 0 1280 665" role="img" aria-label="都市圈货运：任务自主"><title>都市圈货运 · 任务自主</title><desc>按产线节拍供料，按门店收货窗口交付</desc><defs><marker id="blue" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" markerWidth="13" markerHeight="13" refX="10.5" refY="6" orient="auto"><path d="M0 0 12 6 0 12 3 6Z" fill="#126779"/></marker><marker id="amber" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" markerWidth="13" markerHeight="13" refX="10.5" refY="6" orient="auto"><path d="M0 0 12 6 0 12 3 6Z" fill="#a45524"/></marker><marker id="violet" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" markerWidth="13" markerHeight="13" refX="10.5" refY="6" orient="auto"><path d="M0 0 12 6 0 12 3 6Z" fill="#665199"/></marker><marker id="stage" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" markerWidth="13" markerHeight="13" refX="10.5" refY="6" orient="auto"><path d="M0 0 12 6 0 12 3 6Z" fill="#00675d"/></marker></defs><g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1280" height="665" rx="5" fill="white" stroke="none"/>
+<text x="22" y="45" font-size="30" fill="#00675d" font-weight="720" text-anchor="start">按产线节拍供料，按门店收货窗口交付</text>
+<path d="M22 62H1256" fill="none" stroke="#ccd9df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="25" y="96" font-size="22" fill="#183c51" font-weight="700" text-anchor="start">都市圈货运网络</text>
+<path d="M270 88h31" fill="none" stroke="#126779" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="310" y="94" font-size="17" fill="#466273" font-weight="500" text-anchor="start">生产供料</text>
+<path d="M425 88h31" fill="none" stroke="#a45524" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 5"/><text x="465" y="94" font-size="17" fill="#466273" font-weight="500" text-anchor="start">商贸补货</text>
+<rect x="21" y="112" width="786" height="387" rx="8" fill="#f3f7f8" stroke="#dbe3e5"/>
+<path d="M22 113H77Q93 162 57 203T42 289Q66 328 22 365Z" fill="#d8eaf1"/>
+<path d="M215 115l70 77 1 102-65 130v73M505 115l14 67 72 53 118 11 95 80M29 326l127-42 118 22 160 27 146 80 72 85" fill="none" stroke="#e0e8e9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M510 497l47-92 33-68 62-64 154-29M768 116l-69 83 0 76 75 134 32 21" fill="none" stroke="#e1e9eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 315l146-43 120 28 139 27 139 85" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240 201H279L320 238" fill="none" stroke="#126779" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+<path d="M487 251L553 187h44" fill="none" stroke="#126779" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+<path d="M240 393H278L320 347" fill="none" stroke="#a45524" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 5" marker-end="url(#amber)"/>
+<path d="M488 329l66 66h43" fill="none" stroke="#a45524" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 5" marker-end="url(#amber)"/>
+<text x="251" y="183" font-size="16" fill="#126779" font-weight="600" text-anchor="start">按批提货</text>
+<text x="512" y="165" font-size="16" fill="#126779" font-weight="600" text-anchor="start">按节拍供料</text>
+<text x="251" y="417" font-size="16" fill="#a45524" font-weight="600" text-anchor="start">按单集拼</text>
+<text x="510" y="418" font-size="16" fill="#a45524" font-weight="600" text-anchor="start">按窗配送</text>
+<rect x="58" y="142" width="182" height="106" rx="7" fill="#ffffff" stroke="#b9cbd2"/><g transform="translate(122 145) scale(.72)" fill="none" stroke="#183c51" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 52H79M14 48V13L62 3V10L23 21V48M18 14L59 8M52 12V27M48 27h8v5h-8zM34 41h32l-6 8H39z"/><path d="M37 40v-6h12v6m2 0v-6h12v6M5 57q6 4 12 0t12 0t12 0t12 0t12 0"/></g><text x="149" y="209" font-size="21" fill="#183c51" font-weight="700" text-anchor="middle">港区集疏运</text><text x="149" y="234" font-size="16" fill="#466273" font-weight="500" text-anchor="middle">按供料批次集港</text>
+<rect x="58" y="340" width="182" height="106" rx="7" fill="#ffffff" stroke="#b9cbd2"/><g transform="translate(122 343) scale(.72)" fill="none" stroke="#183c51" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 27L39 6l35 21M9 26v25h60V26M17 23l22-13 22 13M15 50V31h22v19m4 0V31h22v19M16 38h20m6 0h20M4 54h71"/></g><text x="149" y="407" font-size="21" fill="#183c51" font-weight="700" text-anchor="middle">区域商贸仓</text><text x="149" y="432" font-size="16" fill="#466273" font-weight="500" text-anchor="middle">按门店时窗编批</text>
+<rect x="323" y="233" width="182" height="106" rx="7" fill="#ffffff" stroke="#b9cbd2"/><g transform="translate(387 236) scale(.72)" fill="none" stroke="#183c51" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 33l24-13h26l18 13M10 33v15h57V33M24 45v-9h28v9M8 52h58M11 58h55M19 51l-4 9m18-9-4 9m18-9-4 9m18-9-4 9M18 20V7h39v13M22 14h31"/></g><text x="414" y="300" font-size="21" fill="#183c51" font-weight="700" text-anchor="middle">综合货运枢纽</text><text x="414" y="325" font-size="16" fill="#466273" font-weight="500" text-anchor="middle">预留接力工位</text>
+<rect x="598" y="136" width="182" height="106" rx="7" fill="#ffffff" stroke="#b9cbd2"/><g transform="translate(662 139) scale(.72)" fill="none" stroke="#183c51" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 52h72M8 51V30l18-10v11l18-12v13l17-9v28M54 26V9h8l2 16M14 40h7m7 0h7m8 0h7m4 0h5M60 5q2-6 9-4"/></g><text x="689" y="203" font-size="21" fill="#183c51" font-weight="700" text-anchor="middle">制造产业园</text><text x="689" y="228" font-size="16" fill="#466273" font-weight="500" text-anchor="middle">按产线节拍到料</text>
+<rect x="598" y="341" width="182" height="106" rx="7" fill="#ffffff" stroke="#b9cbd2"/><g transform="translate(662 344) scale(.72)" fill="none" stroke="#183c51" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M3 53h74M8 51V29h35v22M5 29l5-14h30l5 14Zm4 1q4 7 8 0 4 7 8 0 4 7 8 0 5 7 9 0M16 51V39h10v12M47 50V11h21v39M52 19h4m3 0h4m-11 8h4m3 0h4m-11 8h4m3 0h4"/></g><text x="689" y="408" font-size="21" fill="#183c51" font-weight="700" text-anchor="middle">城区门店群</text><text x="689" y="433" font-size="16" fill="#466273" font-weight="500" text-anchor="middle">按约定窗口签收</text>
+<text x="25" y="533" font-size="22" fill="#00675d" font-weight="700" text-anchor="start">任务环节与近期研发对象</text>
+<path d="M823 81V496" fill="none" stroke="#d7e2e6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="845" y="96" font-size="22" fill="#183c51" font-weight="700" text-anchor="start">运输履约与交通保障</text>
+<rect x="846" y="123" width="397" height="75" rx="5" fill="#e5f3ef" stroke="none"/><text x="863" y="154" font-size="22" fill="#00675d" font-weight="700" text-anchor="start">运输履约</text><text x="863" y="181" font-size="18" fill="#183c51" font-weight="500" text-anchor="start">委托、配载、接驳、签收</text>
+<path d="M1204 175v34H875v-9" fill="none" stroke="#00675d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage)"/>
+<path d="M923 220v103" fill="none" stroke="#00675d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage)"/>
+<text x="943" y="260" font-size="18" fill="#183c51" font-weight="500" text-anchor="start">货量</text>
+<text x="943" y="288" font-size="18" fill="#183c51" font-weight="500" text-anchor="start">预计到达</text>
+<path d="M1192 322V221" fill="none" stroke="#00675d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage)"/>
+<text x="1099" y="260" font-size="18" fill="#183c51" font-weight="500" text-anchor="start">分时容量</text>
+<text x="1099" y="288" font-size="18" fill="#183c51" font-weight="500" text-anchor="start">通行引导</text>
+<rect x="846" y="336" width="397" height="75" rx="5" fill="#e5f3ef" stroke="none"/><text x="863" y="367" font-size="22" fill="#00675d" font-weight="700" text-anchor="start">交通保障</text><text x="863" y="394" font-size="18" fill="#183c51" font-weight="500" text-anchor="start">感知流量、组织放行、复核运行</text>
+<path d="M1204 386v38H875v-10" fill="none" stroke="#00675d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage)"/>
+<text x="846" y="483" font-size="19" fill="#183c51" font-weight="500" text-anchor="start">各任务依据交通引导落实交付。</text>
+<g tabindex="0" role="button" aria-label="受理供料与补货委托" data-tech-id="freight-2-1" data-tech-code="1" data-tech-category="近期研发对象" data-tech-conditions="信息 组织"><title>生产物流履约智能体</title><desc>由产线节拍、库存和门店收货窗口生成运输委托，持续核对实际供料与补货结果。</desc>
+<rect x="22" y="551" width="400" height="89" rx="5" fill="#f5f8f9" stroke="#d9e2e6"/>
+<circle cx="50" cy="582" r="14" fill="#00675d"/>
+<text x="50" y="588" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<text x="74" y="588" font-size="21" fill="#183c51" font-weight="700" text-anchor="start">受理供料与补货委托</text>
+<text x="74" y="619" font-size="18" fill="#466273" font-weight="500" text-anchor="start">生产物流履约智能体</text>
 </g>
-<g data-role="place" data-place="干线">
-<rect x="565" y="372" width="84" height="44" fill="#DDEEEE" stroke="none" rx="5" stroke-width="1.5"/>
-<text x="578" y="403" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">干线</text>
+<g tabindex="0" role="button" aria-label="联排车、货、工位" data-tech-id="freight-2-2" data-tech-code="2" data-tech-category="近期研发对象" data-tech-conditions="信息 组织"><title>运输与场站联合排程系统</title><desc>联合求解集拼、运力、班次、工位和补能时窗，并向承运人与场站落实资源。</desc>
+<rect x="439" y="551" width="400" height="89" rx="5" fill="#f5f8f9" stroke="#d9e2e6"/>
+<circle cx="467" cy="582" r="14" fill="#00675d"/>
+<text x="467" y="588" font-size="17" fill="white" font-weight="700" text-anchor="middle">2</text>
+<text x="491" y="588" font-size="21" fill="#183c51" font-weight="700" text-anchor="start">联排车、货、工位</text>
+<text x="491" y="619" font-size="18" fill="#466273" font-weight="500" text-anchor="start">运输与场站联合排程系统</text>
 </g>
-<g data-role="place" data-place="枢纽">
-<rect x="1084" y="319" width="84" height="44" fill="#DDEEEE" stroke="none" rx="5" stroke-width="1.5"/>
-<text x="1097" y="350" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">枢纽</text>
+<g tabindex="0" role="button" aria-label="完成换装并核验交付" data-tech-id="freight-2-3" data-tech-code="3" data-tech-category="近期研发对象" data-tech-conditions="信息 组织"><title>协同换装装置与交接核验终端</title><desc>设备完成定位、对接、移载与锁固，通过箱货身份、到位信号和收货凭证核验交付。</desc>
+<rect x="856" y="551" width="400" height="89" rx="5" fill="#f5f8f9" stroke="#d9e2e6"/>
+<circle cx="884" cy="582" r="14" fill="#00675d"/>
+<text x="884" y="588" font-size="17" fill="white" font-weight="700" text-anchor="middle">3</text>
+<text x="908" y="588" font-size="21" fill="#183c51" font-weight="700" text-anchor="start">完成换装并核验交付</text>
+<text x="908" y="619" font-size="18" fill="#466273" font-weight="500" text-anchor="start">协同换装装置与交接核验终端</text>
 </g>
-<g data-role="place" data-place="目的地">
-<rect x="1648" y="320" width="113" height="44" fill="#DDEEEE" stroke="none" rx="5" stroke-width="1.5"/>
-<text x="1661" y="351" font-size="29" fill="#124C55" font-weight="750" text-anchor="start">目的地</text>
-</g>
-<use href="#factory" x="91" y="532" width="244" height="171"/>
-<use href="#pallet" x="345" y="659" width="78" height="58"/>
-<text x="209" y="771" font-size="26" fill="#124C55" font-weight="650" text-anchor="middle">零部件产地</text>
-<use href="#truck-auto" x="645" y="419" width="150" height="86"/>
-<text x="736" y="557" font-size="24" fill="#124C55" font-weight="750" text-anchor="middle">无人干线急运</text>
-<circle cx="946" cy="503" r="25" fill="#FFFFFF" stroke="#21878A" stroke-width="2"/>
-<path d="M935 492L957 514M957 492L935 514" stroke="#21878A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="947" y="568" font-size="22" fill="#526F73" font-weight="400" text-anchor="middle">原通道受阻</text>
-<use href="#warehouse" x="1088" y="355" width="232" height="159"/>
-<use href="#robot-arm" x="1101" y="453" width="65" height="62"/>
-<text x="1200" y="564" font-size="24" fill="#124C55" font-weight="650" text-anchor="middle">原定换装站</text>
-<use href="#warehouse" x="1088" y="710" width="232" height="159"/>
-<use href="#robot-arm" x="1098" y="805" width="65" height="62"/>
-<use href="#pallet" x="1198" y="811" width="79" height="59"/>
-<use href="#train" x="727" y="821" width="197" height="67"/>
-<use href="#truck-auto" x="980" y="638" width="123" height="70"/>
-<text x="875" y="926" font-size="24" fill="#124C55" font-weight="650" text-anchor="middle">普货公铁集运</text>
-<text x="1214" y="921" font-size="24" fill="#124C55" font-weight="650" text-anchor="middle">自动装卸与交接</text>
-<use href="#charge" x="728" y="648" width="111" height="98"/>
-<text x="780" y="790" font-size="22" fill="#006D73" font-weight="650" text-anchor="middle">订单、电量与补能联排</text>
-<text x="209" y="817" font-size="21" fill="#526F73" font-weight="400" text-anchor="middle">仓储出库与供料时窗</text>
-<use href="#van" x="1331" y="786" width="114" height="81"/>
-<text x="1445" y="914" font-size="22" fill="#006D73" font-weight="650" text-anchor="middle">无人末端接力</text>
-<path d="M1307 441H1428V391H1707V525" stroke="#21878A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="10 8"/>
-<use href="#drone" x="1460" y="354" width="131" height="77"/>
-<use href="#parcel" x="1511" y="429" width="28" height="27"/>
-<text x="1451" y="483" font-size="22" fill="#526F73" font-weight="400" text-anchor="middle">低空急件接续</text>
-<use href="#factory" x="1635" y="544" width="223" height="156"/>
-<use href="#robot" x="1666" y="697" width="56" height="68"/>
-<use href="#check" x="1737" y="709" width="32" height="32"/>
-<text x="1748" y="819" font-size="26" fill="#124C55" font-weight="650" text-anchor="middle">同一工厂收货</text>
-<text x="1748" y="859" font-size="22" fill="#526F73" font-weight="400" text-anchor="middle">急件先交 · 余货接续</text>
-<path d="M410 405H999V597H780V630M999 597H1485V958H1648V900" stroke="#21878A" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 9"/>
-<circle cx="410" cy="405" r="10" fill="#FFFFFF" stroke="#21878A" stroke-width="2"/>
-<circle cx="410" cy="405" r="3" fill="#21878A" stroke="#21878A" stroke-width="2"/>
-<circle cx="999" cy="597" r="10" fill="#FFFFFF" stroke="#21878A" stroke-width="2"/>
-<circle cx="999" cy="597" r="3" fill="#21878A" stroke="#21878A" stroke-width="2"/>
-<circle cx="780" cy="630" r="10" fill="#FFFFFF" stroke="#21878A" stroke-width="2"/>
-<circle cx="780" cy="630" r="3" fill="#21878A" stroke="#21878A" stroke-width="2"/>
-<circle cx="1485" cy="958" r="10" fill="#FFFFFF" stroke="#21878A" stroke-width="2"/>
-<circle cx="1485" cy="958" r="3" fill="#21878A" stroke="#21878A" stroke-width="2"/>
-<circle cx="1648" cy="900" r="10" fill="#FFFFFF" stroke="#21878A" stroke-width="2"/>
-<circle cx="1648" cy="900" r="3" fill="#21878A" stroke="#21878A" stroke-width="2"/>
-<g data-number="1"><circle cx="378" cy="625" r="20" fill="#124C55"/><text x="378" y="633" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">1</text></g>
-<g data-tech-id="freight-scene-2-point-1" data-tech-code="图示1" data-tech-category="场景环节" data-tech-conditions="信息 组织" data-tech-label="货流归集与动态集拼" tabindex="0" role="button" aria-label="图示1　货流归集与动态集拼"><title>货流归集与动态集拼</title><desc>联合考虑货物体积、重量、温控、仓储出库与生产供料时窗，将订单聚合为干线任务，再分解到支线和末端。
-研究拆批、集拼和配载联动，使货流粒度适配无人货车、公铁联运及限定场景无人机运输的载荷和容量。</desc><rect x="354" y="601" width="48" height="48" fill="transparent" pointer-events="all"/></g>
-<path d="M378 640V654" stroke="#21878A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<g data-number="2"><circle cx="1080" cy="807" r="20" fill="#124C55"/><text x="1080" y="815" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">2</text></g>
-<g data-tech-id="freight-scene-2-point-2" data-tech-code="图示2" data-tech-category="场景环节" data-tech-conditions="物理 信息 组织 规则" data-tech-label="异构装备交接" tabindex="0" role="button" aria-label="图示2　异构装备交接"><title>异构装备交接</title><desc>研究无人车辆、装卸机器人、场站设备和末端配送装备的到位同步、接口适配、协同操作及实物交接确认。
-将车辆电量、补能时长、工位功率及装卸窗口纳入作业排程，在人员监管和安全隔离条件下连续完成干支末端接力。</desc><rect x="1056" y="783" width="48" height="48" fill="transparent" pointer-events="all"/></g>
-<path d="M1095 807L1110 820" stroke="#21878A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<g data-number="3"><circle cx="857" cy="464" r="20" fill="#124C55"/><text x="857" y="472" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">3</text></g>
-<g data-tech-id="freight-scene-2-point-3" data-tech-code="图示3" data-tech-category="场景环节" data-tech-conditions="信息 组织" data-tech-label="运输路径与节点协同" tabindex="0" role="button" aria-label="图示3　运输路径与节点协同"><title>运输路径与节点协同</title><desc>联合调整运输方式、货运路径和补能计划，满足班次、换装容量、车辆电量、充电功率和交付时窗约束。
-通道受阻或换装资源变化时，保留已执行区段，协调替代枢纽和接收资源，在常规授权范围内重排后续运输链。</desc><rect x="833" y="440" width="48" height="48" fill="transparent" pointer-events="all"/></g>
-<path d="M857 479L835 495" stroke="#21878A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+</g></svg>
