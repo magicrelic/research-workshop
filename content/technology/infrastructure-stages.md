@@ -6,16 +6,12 @@
 
 ### 2.4.1 场景演进与新运行机制
 
-| 环节自主（现状） | 任务自主（3—5年） | 组织自主（5—10年） |
-| --- | --- | --- |
-| 分系统保障：道路桥隧、枢纽、通信、算力、能源和养护设备分别建设管理；监测和运维局部智能化。 | 任务驱动保障：新型接驳和起降设施发展，设施状态化养护；资源保障智能体按交通任务联合供给通信、计算、补能及作业资源。 | 跨网自主供给：多资源运营主体按需求动态建立供给关系，设施及装备自主交互，局部失效后通过替代资源维持关键运输服务。 |
-
 <div class="scenario-viewer" data-scenario-switcher>
 <div class="scenario-toolbar">
 <div class="scenario-tabs" role="tablist" aria-label="交通设施运行形态">
-<button type="button" role="tab" id="infrastructure-tab-1" data-phase="current" aria-controls="infrastructure-panel-1" aria-selected="false" tabindex="-1">环节自主</button>
-<button type="button" role="tab" id="infrastructure-tab-2" data-phase="high" aria-controls="infrastructure-panel-2" aria-selected="true" tabindex="0">任务自主</button>
-<button type="button" role="tab" id="infrastructure-tab-3" data-phase="full" aria-controls="infrastructure-panel-3" aria-selected="false" tabindex="-1">组织自主</button>
+<button type="button" role="tab" id="infrastructure-tab-1" data-phase="current" aria-controls="infrastructure-panel-1" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M7 9q4-5 10-5h26q8 0 5 7l-4 2H17Q10 13 7 9Z M5 27h22l6 2h7l4-3h23" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M29 24l15-11 11 5-8 8m-22-20 9 16" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="9" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/><circle cx="26" cy="5" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/><circle cx="46" cy="26" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/></svg>环节自主</button>
+<button type="button" role="tab" id="infrastructure-tab-2" data-phase="high" aria-controls="infrastructure-panel-2" aria-selected="true" tabindex="0"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M7 9q4-5 10-5h26q8 0 5 7l-4 2H17Q10 13 7 9Z M5 27h22l6 2h7l4-3h23" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M29 24l15-11 11 5-8 8m-22-20 9 16" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 9q4-5 10-5h26q8 0 5 7l-4 2H17Q10 13 7 9Z" stroke="#08786f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 27h22l6 2h7l4-3h23" stroke="#ae415e" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 27h22l6 2h7l4-3h23" stroke="white" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/></svg>任务自主</button>
+<button type="button" role="tab" id="infrastructure-tab-3" data-phase="full" aria-controls="infrastructure-panel-3" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M7 9q4-5 10-5h26q8 0 5 7l-4 2H17Q10 13 7 9Z M5 27h22l6 2h7l4-3h23" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M29 24l15-11 11 5-8 8m-22-20 9 16" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 9q4-5 10-5h26q8 0 5 7l-4 2H17Q10 13 7 9Z" stroke="#70509f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 27h22l6 2h7l4-3h23" stroke="#70509f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 27h22l6 2h7l4-3h23" stroke="white" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/><path d="M29 24l15-11 11 5-8 8m-22-20 9 16" stroke="#70509f" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>体系自主</button>
 </div>
 <div class="scenario-visions" aria-live="polite">
 <p class="scenario-vision" data-phase="current" hidden>分系统保障</p>
@@ -33,9 +29,13 @@
 <div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-2.svg" alt="交通设施：任务自主"></div>
 </section>
 <section class="scenario-panel" data-phase="full" role="tabpanel" id="infrastructure-panel-3" aria-labelledby="infrastructure-tab-3" hidden>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-3.svg" alt="交通设施：组织自主"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/infrastructure-stage-3.svg" alt="交通设施：体系自主"></div>
 </section>
 </div>
+
+| 环节自主 | 任务自主 | 体系自主 |
+| --- | --- | --- |
+| 分系统保障：道路桥隧、枢纽、通信、算力、能源和养护设备分别建设管理；监测和运维局部智能化。 | 任务驱动保障：新型接驳和起降设施发展，设施状态化养护；资源保障智能体按交通任务联合供给通信、计算、补能及作业资源。 | 跨网自主供给：多资源运营主体按需求动态建立供给关系，设施及装备自主交互，局部失效后通过替代资源维持关键运输服务。 |
 
 ![图2-5 交通设施关键技术支撑链](images/part2-infrastructure-system.png)
 
@@ -47,7 +47,7 @@
 
 **技术体系：** K21提供可感知、可更换的物理设施，K23识别其有效容量；K24组织任务所需算网能资源，K26推演并组织跨资源替代方案；K22和K25完成维护、补能及实体作业。故障、交付和恢复证据用于虚实联合失效试验。
 
-| 关键技术（条件） | 能力瓶颈 | 任务自主：研发内容 | 组织自主：深化方向 | 技术及装备产出 | 支撑指标 / 地图节点 |
+| 关键技术（条件） | 能力瓶颈 | 任务自主：研发内容 | 体系自主：深化方向 | 技术及装备产出 | 支撑指标 / 地图节点 |
 | --- | --- | --- | --- | --- | --- |
 | <span id="K21"></span>**K21 自感知可更换交通设施**（P/I） | 传统结构、交通装备及感知设施分别设计，施工和维护占用运行空间。 | 研究高耐久材料、嵌入式传感、模块化构件及其与自主作业装备的物理兼容；将状态可观测性、部件可更换性和运行安全纳入设施工程设计。 | 面向立体交通和自主载具形成可重构、可快速更换的设施节点，开展地空共享转运及模块化维护适配。 | 自感知设施样件、模块化构件、嵌入式感知部件、转运节点工程方案。 | [M5](part-two-overview.html#M5)、[M6](part-two-overview.html#M6)、[M8](part-two-overview.html#M8)；[T607](research-map-complete.html#T607)、[T605](research-map-complete.html#T605) |
 | <span id="K22"></span>**K22 交通设施自主维护作业装备**（P/I/O） | 巡检间隔长、隐蔽损伤难识别、人工维护影响通行安全和能力。 | 融合多模态认知大模型和自主巡检设备，研究缺陷定位、交通具身VLA大模型适配及限定域维护技能习得；开发检测、作业和安全隔离部件，核验实际维护结果。 | 研究跨设施维护智能体的任务自主组织、模块化部件更换和异常恢复，形成连续运行条件下的自主维护服务。 | 自主巡检维护机器人、缺陷识别模型、作业功能模组、实体维护核验装置。 | [M6](part-two-overview.html#M6)、[M7](part-two-overview.html#M7)、[M8](part-two-overview.html#M8)；[T608](research-map-complete.html#T608)、[T406](research-map-complete.html#T406)、[T506](research-map-complete.html#T506)、[T507](research-map-complete.html#T507) |

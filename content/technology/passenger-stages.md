@@ -6,16 +6,12 @@
 
 ### 2.1.1 场景演进与新运行机制
 
-| 环节自主（现状） | 任务自主（3—5年） | 组织自主（5—10年） |
-| --- | --- | --- |
-| 分方式出行：固定线路公交、轨道、私家车及网约车分别组织；旅客自行规划、购票、换乘，部分驾驶和服务环节自主化。 | 全程按需客运：自主接驳车辆、新一代高速运输、限定域低空及局部胶囊运输融入既有网络。旅客一次委托，服务智能体组织运力、合乘和接续，现场装备完成实际接送。 | 开放客运网络：独立运营主体根据活动需求动态形成联合服务关系，开放座位、接驳节点和可组合载运单元，共同兑现全程服务。 |
-
 <div class="scenario-viewer" data-scenario-switcher>
 <div class="scenario-toolbar">
 <div class="scenario-tabs" role="tablist" aria-label="客运运行形态">
-<button type="button" role="tab" id="passenger-tab-1" data-phase="current" aria-controls="passenger-panel-1" aria-selected="false" tabindex="-1">环节自主</button>
-<button type="button" role="tab" id="passenger-tab-2" data-phase="high" aria-controls="passenger-panel-2" aria-selected="true" tabindex="0">任务自主</button>
-<button type="button" role="tab" id="passenger-tab-3" data-phase="full" aria-controls="passenger-panel-3" aria-selected="false" tabindex="-1">组织自主</button>
+<button type="button" role="tab" id="passenger-tab-1" data-phase="current" aria-controls="passenger-panel-1" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M4 5h6l11 8h21l12-9h12 M4 29h6l11-12h21l13 12h11" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 15l11 5 9-15m-9 15 9 8" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="5" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/><circle cx="21" cy="14" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/><circle cx="43" cy="14" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/></svg>环节自主</button>
+<button type="button" role="tab" id="passenger-tab-2" data-phase="high" aria-controls="passenger-panel-2" aria-selected="true" tabindex="0"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M4 5h6l11 8h21l12-9h12 M4 29h6l11-12h21l13 12h11" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 15l11 5 9-15m-9 15 9 8" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 5h6l11 8h21l12-9h12" stroke="#08786f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 29h6l11-12h21l13 12h11" stroke="#ae415e" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 29h6l11-12h21l13 12h11" stroke="white" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/></svg>任务自主</button>
+<button type="button" role="tab" id="passenger-tab-3" data-phase="full" aria-controls="passenger-panel-3" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M4 5h6l11 8h21l12-9h12 M4 29h6l11-12h21l13 12h11" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 15l11 5 9-15m-9 15 9 8" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 5h6l11 8h21l12-9h12" stroke="#70509f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 29h6l11-12h21l13 12h11" stroke="#70509f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 29h6l11-12h21l13 12h11" stroke="white" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/><path d="M42 15l11 5 9-15m-9 15 9 8" stroke="#70509f" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>体系自主</button>
 </div>
 <div class="scenario-visions" aria-live="polite">
 <p class="scenario-vision" data-phase="current" hidden>分方式出行</p>
@@ -33,9 +29,13 @@
 <div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/passenger-stage-2.svg" alt="客运：任务自主"></div>
 </section>
 <section class="scenario-panel" data-phase="full" role="tabpanel" id="passenger-panel-3" aria-labelledby="passenger-tab-3" hidden>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/passenger-stage-3.svg" alt="客运：组织自主"></div>
+<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/passenger-stage-3.svg" alt="客运：体系自主"></div>
 </section>
 </div>
+
+| 环节自主 | 任务自主 | 体系自主 |
+| --- | --- | --- |
+| 分方式出行：固定线路公交、轨道、私家车及网约车分别组织；旅客自行规划、购票、换乘，部分驾驶和服务环节自主化。 | 全程按需客运：自主接驳车辆、新一代高速运输、限定域低空及局部胶囊运输融入既有网络。旅客一次委托，服务智能体组织运力、合乘和接续，现场装备完成实际接送。 | 开放客运网络：独立运营主体根据活动需求动态形成联合服务关系，开放座位、接驳节点和可组合载运单元，共同兑现全程服务。 |
 
 ![图2-2 客运关键技术支撑链](images/part2-passenger-system.png)
 
@@ -47,7 +47,7 @@
 
 **技术体系：** K03识别真实服务委托；K05求解联合运力，K06落实跨主体服务承诺；K04将运力转成可调用资源，K01和K02提供真实载运及接续能力，K07组织全程执行及异常改接。服务证据进入世界模型和虚实训练，修正需求响应及接续策略。
 
-| 关键技术（条件） | 能力瓶颈 | 任务自主：研发内容 | 组织自主：深化方向 | 技术及装备产出 | 支撑指标 / 地图节点 |
+| 关键技术（条件） | 能力瓶颈 | 任务自主：研发内容 | 体系自主：深化方向 | 技术及装备产出 | 支撑指标 / 地图节点 |
 | --- | --- | --- | --- | --- | --- |
 | <span id="K01"></span>**K01 任务可重构自主客运装备**（P/I/O） | 运力容量、线路与服务边界固定，短途接驳和干线能力错配。 | 在既有自主驾驶底盘上研制可替换的接驳、无障碍服务功能舱及乘员状态传感部件；形成舱体接口、机械锁止、端侧具身执行及车型容量匹配方法。 | 研究异构载运单元的动态组合、编组及跨运营网络适配；按运行域、安全认证及全寿命成本确定机械或电子编组路线。 | 自主接驳载具样机、功能舱、编组控制部件、客运网络设计方法。 | [M2](part-two-overview.html#M2)、[M8](part-two-overview.html#M8)；[T601](research-map-complete.html#T601)、[T301](research-map-complete.html#T301)、[T506](research-map-complete.html#T506)、[T507](research-map-complete.html#T507) |
 | <span id="K02"></span>**K02 智能接驳联锁装备**（P/I/O/R） | 站内步行、上下客、停靠及无障碍服务具有时间波动，数字行程不能保证物理接续。 | 研制精准停靠、自动门/坡板联动、乘客到位识别、机械联锁及现场净空确认装置；以具身作业技能学习适配不同车辆和站点。 | 研究共享接驳节点的异构设备自动对接、动态泊位供给及跨方式接续；延伸至地空转运节点。 | 人车站接续联锁装置、无障碍接驳装备、枢纽接续作业控制器。 | [M1](part-two-overview.html#M1)、[M2](part-two-overview.html#M2)、[M8](part-two-overview.html#M8)；[T602](research-map-complete.html#T602)、[T506](research-map-complete.html#T506)、[T507](research-map-complete.html#T507)、[T605](research-map-complete.html#T605) |

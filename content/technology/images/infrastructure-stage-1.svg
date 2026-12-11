@@ -1,66 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1774" height="694" viewBox="45 302 1774 694" role="img" style="--ink:#344E63;--blue:#6D8397;--teal:#536F87;--muted:#5E7080;--line:#D5DEE6;--fill:#E7EDF2;--pale:#F4F6F8;font-family: &quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif" aria-label="交通设施·环节自主">
-<desc id="desc">分系统保障：道路桥隧、枢纽、通信、算力、能源和养护设备分别建设管理；监测和运维局部智能化。</desc>
-<rect x="45" y="302" width="1774" height="694" fill="#FFFFFF" data-role="scene-background"/><defs>
-<marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#6D8397"/></marker>
-<symbol id="hospital" viewBox="0 0 180 150"><path d="M8 142V55H48V12H132V55H172V142Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="3"/><path d="M78 24H101V38H115V60H101V74H78V60H64V38H78Z" fill="#536F87"/><path d="M78 142V101H105V142" fill="white" stroke="#6D8397" stroke-width="3"/><path d="M26 78H42M26 100H42M138 78H154M138 100H154" stroke="#6D8397" stroke-width="8"/></symbol>
-<symbol id="hub" viewBox="0 0 180 140"><path d="M5 130V44L90 8L175 44V130Z" fill="#F4F6F8" stroke="#6D8397" stroke-width="3"/><path d="M5 46H175M29 130V75H78V130M106 73H149V92H106Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="3"/><path d="M0 134H180" stroke="#6D8397" stroke-width="4"/></symbol>
-<symbol id="bus" viewBox="0 0 160 75"><rect x="6" y="7" width="146" height="55" rx="10" fill="#E7EDF2" stroke="#344E63" stroke-width="3"/><path d="M20 16H123V39H20Z" fill="white" stroke="#6D8397" stroke-width="2"/><path d="M47 16V39M75 16V39M102 16V39M135 17V54" stroke="#6D8397" stroke-width="2"/><circle cx="34" cy="63" r="10" fill="#344E63"/><circle cx="126" cy="63" r="10" fill="#344E63"/></symbol>
-<symbol id="ambulance" viewBox="0 0 145 82"><path d="M5 6H94V28H119L140 51V70H5Z" fill="white" stroke="#344E63" stroke-width="3"/><path d="M101 35H116L130 51H101Z" fill="#E7EDF2"/><path d="M39 20H54V31H65V46H54V57H39V46H28V31H39Z" fill="#536F87"/><circle cx="32" cy="70" r="10" fill="#344E63"/><circle cx="112" cy="70" r="10" fill="#344E63"/><path d="M100 17H114" stroke="#536F87" stroke-width="7"/></symbol>
-<symbol id="truck" viewBox="0 0 150 80"><path d="M5 8H92V64H5Z" fill="#E7EDF2" stroke="#344E63" stroke-width="3"/><path d="M92 28H122L145 50V64H92Z" fill="#6D8397" stroke="#344E63" stroke-width="3"/><path d="M100 34H119L132 48H100Z" fill="white"/><circle cx="29" cy="67" r="10" fill="#344E63"/><circle cx="116" cy="67" r="10" fill="#344E63"/></symbol>
-<symbol id="drone" viewBox="0 0 140 80"><path d="M30 20L108 60M108 20L30 60" stroke="#6D8397" stroke-width="6"/><rect x="57" y="28" width="25" height="25" rx="5" fill="#536F87"/><g fill="white" stroke="#6D8397" stroke-width="2"><ellipse cx="25" cy="16" rx="23" ry="9"/><ellipse cx="115" cy="16" rx="23" ry="9"/><ellipse cx="25" cy="65" rx="23" ry="9"/><ellipse cx="115" cy="65" rx="23" ry="9"/></g></symbol>
-<symbol id="robot" viewBox="0 0 140 140"><path d="M12 112H127V126H12Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="3"/><circle cx="33" cy="127" r="11" fill="#344E63"/><circle cx="109" cy="127" r="11" fill="#344E63"/><path d="M52 109V74L88 47L114 70L99 94" fill="none" stroke="#6D8397" stroke-width="13" stroke-linejoin="round"/><circle cx="52" cy="74" r="9" fill="white" stroke="#6D8397" stroke-width="3"/><circle cx="88" cy="47" r="9" fill="white" stroke="#6D8397" stroke-width="3"/><path d="M91 93L101 103L112 96" fill="none" stroke="#344E63" stroke-width="4"/></symbol>
-<symbol id="energy" viewBox="0 0 160 140"><path d="M5 131V57H154V131Z" fill="#F4F6F8" stroke="#6D8397" stroke-width="3"/><path d="M16 46L30 12H142L128 46Z" fill="#E7EDF2" stroke="#6D8397" stroke-width="3"/><path d="M56 12L42 46M87 12L73 46M116 12L102 46M23 29H135" stroke="#6D8397" stroke-width="2"/><rect x="25" y="76" width="43" height="55" rx="4" fill="white" stroke="#6D8397" stroke-width="3"/><path d="M102 71L83 104H104L93 126L122 94H103Z" fill="#536F87"/></symbol>
-<symbol id="compute" viewBox="0 0 180 140"><g fill="#E7EDF2" stroke="#6D8397" stroke-width="3"><rect x="5" y="35" width="58" height="98" rx="5"/><rect x="76" y="35" width="58" height="98" rx="5"/></g><path d="M16 54H52M16 75H52M16 96H52M87 54H123M87 75H123M87 96H123M162 53V133M146 133L162 53L178 133" stroke="#6D8397" stroke-width="3" fill="none"/><path d="M145 32Q162 13 179 32M151 42Q162 30 173 42" stroke="#536F87" stroke-width="3" fill="none"/></symbol>
-<symbol id="person" viewBox="0 0 50 80"><circle cx="25" cy="12" r="9" fill="#6D8397"/><path d="M25 27V52M10 41L25 27L40 41M25 52L12 75M25 52L38 75" stroke="#6D8397" stroke-width="7" fill="none" stroke-linecap="round"/></symbol>
-<symbol id="sensor" viewBox="0 0 60 65"><path d="M29 30V63M12 63H46" stroke="#6D8397" stroke-width="3"/><circle cx="29" cy="28" r="9" fill="white" stroke="#6D8397" stroke-width="3"/><path d="M10 17Q29 0 48 17M17 23Q29 11 41 23" fill="none" stroke="#536F87" stroke-width="3"/></symbol>
-</defs>
-<path d="M790 320C724 425 855 563 814 643S736 792 792 978H943C883 802 975 739 958 633S930 449 954 320Z" stroke="#F4F6F8" stroke-width="1" fill="#F4F6F8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="865" y="931" font-size="21" fill="#5E7080" font-weight="400" text-anchor="middle">河道</text>
-<path d="M240 512H1670" stroke="#D5DEE6" stroke-width="35" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M240 512H1670" stroke="#6D8397" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M240 820H1670" stroke="#D5DEE6" stroke-width="35" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M240 820H1670" stroke="#6D8397" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M450 512V820" stroke="#D5DEE6" stroke-width="35" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M450 512V820" stroke="#6D8397" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<path d="M1415 512V820" stroke="#D5DEE6" stroke-width="35" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1415 512V820" stroke="#6D8397" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
-<rect x="700" y="485" width="300" height="54" fill="#F4F6F8" stroke="#6D8397"/>
-<path d="M723 492V569" stroke="#6D8397" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M973 492V569" stroke="#6D8397" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M700 477H1000M700 547H1000" stroke="#6D8397" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M846 477L837 500L855 515L839 547" stroke="#344E63" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M807 450L827 470M827 450L807 470" stroke="#344E63" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="700" y="793" width="300" height="54" fill="#F4F6F8" stroke="#6D8397"/>
-<path d="M723 800V877" stroke="#6D8397" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M973 800V877" stroke="#6D8397" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M700 785H1000M700 855H1000" stroke="#6D8397" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<use href="#hub" x="100" y="385" width="190" height="142"/>
-<text x="195" y="565" font-size="25" fill="#344E63" font-weight="650" text-anchor="middle">区域客货枢纽</text>
-<use href="#hospital" x="1620" y="377" width="180" height="150"/>
-<text x="1710" y="568" font-size="25" fill="#344E63" font-weight="650" text-anchor="middle">医院与社区</text>
-<use href="#hub" x="1620" y="684" width="180" height="140"/>
-<text x="1710" y="867" font-size="25" fill="#344E63" font-weight="650" text-anchor="middle">物资保障点</text>
-<use href="#sensor" x="662" y="428" width="48" height="54"/>
-<use href="#drone" x="735" y="322" width="135" height="80"/>
-<path d="M785 398L827 468" stroke="#6D8397" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8"/>
-<use href="#person" x="593" y="427" width="42" height="68"/>
-<g data-number="1"><circle cx="670" cy="390" r="20" fill="#344E63"/><text x="670" y="398" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">1</text></g>
-<g data-tech-id="infrastructure-scene-1-point-1" data-tech-code="图示1" data-tech-category="场景环节" data-tech-conditions="物理 信息" data-tech-label="既有设施与材料状态检测" tabindex="0" role="button" aria-label="图示1　既有设施与材料状态检测"><title>既有设施与材料状态检测</title><desc>道路、桥隧和枢纽按专业设计建设，依靠定期巡检、局部在线监测与人工判读掌握材料和结构状态。</desc><rect x="646" y="366" width="48" height="48" fill="transparent" pointer-events="all"/></g>
-<text x="882" y="431" font-size="24" fill="#5E7080" font-weight="400" text-anchor="start">局部结构异常</text>
-<use href="#bus" x="1055" y="435" width="145" height="73"/>
-<use href="#truck" x="1210" y="438" width="140" height="73"/>
-<text x="1220" y="577" font-size="24" fill="#5E7080" font-weight="400" text-anchor="middle">封闭、绕行由人协调</text>
-<g data-number="3"><circle cx="1462" cy="574" r="20" fill="#344E63"/><text x="1462" y="582" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">3</text></g>
-<g data-tech-id="infrastructure-scene-1-point-3" data-tech-code="图示3" data-tech-category="场景环节" data-tech-conditions="组织 规则" data-tech-label="人工统筹养护与跨网保障" tabindex="0" role="button" aria-label="图示3　人工统筹养护与跨网保障"><title>人工统筹养护与跨网保障</title><desc>养护窗口、保通安排和抢修恢复由人协调，通信、算力与能源保障主要依靠分系统预案。</desc><rect x="1438" y="550" width="48" height="48" fill="transparent" pointer-events="all"/></g>
-<use href="#robot" x="482" y="697" width="109" height="109"/>
-<use href="#person" x="609" y="739" width="39" height="63"/>
-<text x="532" y="880" font-size="24" fill="#5E7080" font-weight="400" text-anchor="middle">局部机器人辅助养护</text>
-<g data-number="2"><circle cx="1070" cy="680" r="20" fill="#344E63"/><text x="1070" y="688" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">2</text></g>
-<g data-tech-id="infrastructure-scene-1-point-2" data-tech-code="图示2" data-tech-category="场景环节" data-tech-conditions="物理 信息" data-tech-label="感知通信、算力与能源分别供给" tabindex="0" role="button" aria-label="图示2　感知通信、算力与能源分别供给"><title>感知通信、算力与能源分别供给</title><desc>传感、通信、计算和充换电设施按各自容量建设和运营，交通任务主要通过固定接口调用资源。</desc><rect x="1046" y="656" width="48" height="48" fill="transparent" pointer-events="all"/></g>
-<use href="#energy" x="100" y="690" width="160" height="140"/>
-<text x="182" y="875" font-size="23" fill="#5E7080" font-weight="400" text-anchor="middle">供电分别保障</text>
-<use href="#compute" x="1100" y="692" width="180" height="140"/>
-<text x="1190" y="877" font-size="23" fill="#5E7080" font-weight="400" text-anchor="middle">通信与算力独立运维</text>
-<path d="M260 725H315M1040 725H1090" stroke="#6D8397" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8"/>
-<text x="413" y="965" font-size="25" fill="#344E63" font-weight="400" text-anchor="middle">按单设施状态组织检测、维修和恢复</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="550" viewBox="0 0 1280 550" role="img" aria-label="交通设施 · 环节自主">
+  <title>交通设施 · 环节自主</title>
+  <desc>桥面传感器、机房和充电设备分别提供本地状态，由养护和场站人员安排后续作业。</desc>
+  <defs>
+    <g id="bus">
+      <path d="M4 41V16q0-6 6-6h52l12 11v20Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M11 18h43v10H11ZM62 17l7 8h-7Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="18" cy="43" r="5" fill="currentColor" stroke="none" stroke-width="2"/>
+      <circle cx="60" cy="43" r="5" fill="currentColor" stroke="none" stroke-width="2"/>
+    </g>
+    <g id="bridge">
+      <path d="M2 35h76M2 40h76M14 34V10m48 24V10M10 41v11m57-11v11M14 12q23 33 48 0M3 31l11-19m48 0 15 20M24 23v10m12-5v5m14-11v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="server">
+      <rect x="9" y="7" width="52" height="42" rx="3" fill="#fafafa" stroke="currentColor" stroke-width="2.5"/>
+      <path d="M13 20h44m-44 14h44M27 14h23m-23 13h23m-23 14h23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="18" cy="14" r="2" fill="currentColor" stroke="none" stroke-width="2"/>
+      <circle cx="18" cy="27" r="2" fill="currentColor" stroke="none" stroke-width="2"/>
+      <circle cx="18" cy="41" r="2" fill="currentColor" stroke="none" stroke-width="2"/>
+    </g>
+    <g id="robot">
+      <path d="M7 43h50l9 6H5Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M20 42l2-14 17-12 13 3m-3-4 9-5 5 4m-11 4 10-1 5 6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="22" cy="28" r="4" fill="#fafafa" stroke="currentColor" stroke-width="2"/>
+      <circle cx="39" cy="16" r="4" fill="#fafafa" stroke="currentColor" stroke-width="2"/>
+      <circle cx="17" cy="50" r="3" fill="currentColor" stroke="none" stroke-width="2"/>
+      <circle cx="48" cy="50" r="3" fill="currentColor" stroke="none" stroke-width="2"/>
+    </g>
+    <g id="power">
+      <path d="M10 51V24l13-6v7l16-9v10h14v25Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M56 49l8-42 8 42m-19-27h22M57 13h14M55 32h18M3 51h73M17 34h12m-12 7h12" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="charger">
+      <rect x="12" y="7" width="36" height="42" rx="4" fill="#fafafa" stroke="currentColor" stroke-width="2.8"/>
+      <rect x="18" y="12" width="23" height="10" rx="1" fill="#fafafa" stroke="currentColor" stroke-width="2"/>
+      <path d="M31 26l-7 9h9l-6 9M46 17h7q6 0 6 8v10q0 8 7 8t7-9V22l-5-6M8 51h45" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="battery">
+      <rect x="4" y="16" width="59" height="28" rx="3" fill="#fafafa" stroke="currentColor" stroke-width="2.8"/>
+      <rect x="63" y="23" width="6" height="12" rx="0" fill="currentColor" stroke="none" stroke-width="2"/>
+      <path d="M14 23v13m11-13v13m11-13v13m11-13v13" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="depot">
+      <path d="M2 24L39 7l37 17ZM9 26h58v25H9Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M18 49V32h39v17m-33-12h24m-24 5h24M3 51h72" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+    <g data-layer="geographic-union" opacity="1">
+      <rect x="0" y="0" width="1280" height="550" rx="8" fill="#f2f3f3" stroke="none" stroke-width="2"/>
+      <path d="M15 98q90 0 161 63t134 83q88 35 71 72t-39 87q-12 42 36 96" fill="none" stroke="#e1e7e8" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M40 172H302" fill="none" stroke="#d8dcdc" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M40 169H302" fill="none" stroke="#ebecec" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M923 83l89 50 227 20m-223 273 140 60M39 311l147-41 131 10" fill="none" stroke="#e3e6e6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M152 171Q201 139 260 140H455Q480 140 499 155H849" fill="none" stroke="#dce0e0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M849 155L866 166Q903 192 881 223Q869 239 835 239H274Q217 239 173 192L154 174" fill="none" stroke="#dce0e0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M149 422H348Q377 422 397 436Q410 445 442 445H692Q717 445 744 427Q765 414 794 414H1148" fill="none" stroke="#dce0e0" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M536 378Q549 341 590 341H735Q776 341 799 366L857 409" fill="none" stroke="#dce0e0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M540 375Q574 292 642 277L774 250Q826 238 858 172" fill="none" stroke="#e7e9e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M864 165Q901 200 966 215L1039 235Q1067 242 1085 280Q1085 350 1012 376L884 413" fill="none" stroke="#e7e9e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M498 158Q495 224 543 252L658 316Q705 341 735 341" fill="none" stroke="#e7e9e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <g data-layer="site-bridge" opacity="0.95">
+        <use href="#bridge" color="#969b9d" transform="translate(93 86) scale(1.5)"/>
+      </g>
+      <g data-layer="site-edge" opacity="0.95">
+        <use href="#server" color="#969b9d" transform="translate(453 91.9) scale(1.15)"/>
+      </g>
+      <g data-layer="site-depot" opacity="0.95">
+        <use href="#robot" color="#969b9d" transform="translate(820 95.9) scale(1.15)"/>
+      </g>
+      <g data-layer="site-fleet" opacity="0.95">
+        <use href="#depot" color="#969b9d" transform="translate(101 352.9) scale(1.15)"/>
+      </g>
+      <g data-layer="site-power" opacity="0.95">
+        <use href="#power" color="#969b9d" transform="translate(490 315.9) scale(1.15)"/>
+      </g>
+      <g data-layer="site-charge" opacity="0.95">
+        <use href="#charger" color="#969b9d" transform="translate(825 345.9) scale(1.15)"/>
+      </g>
+      <g data-layer="site-exit" opacity="0.95">
+        <use href="#bus" color="#969b9d" transform="translate(1106 345.9) scale(1.15)"/>
+      </g>
+      <g data-layer="site-reserve" opacity="0.16">
+        <use href="#battery" color="#969b9d" transform="translate(1039 213.9) scale(1.15)"/>
+      </g>
+    </g>
+    <text x="33" y="46" text-anchor="start" font-size="30" font-weight="720" fill="#34393c" stroke="#f2f3f3" stroke-width="3" paint-order="stroke" stroke-linejoin="round">构件、机房与充电设备各自监测</text>
+    <circle cx="1006" cy="38" r="9" fill="#f6e6cd" stroke="#ad600f" stroke-width="2.8"/>
+    <text x="1034" y="44" text-anchor="start" font-size="18" font-weight="650" fill="#ad600f" stroke="#f2f3f3" stroke-width="3" paint-order="stroke" stroke-linejoin="round">设备本地作业</text>
+    <ellipse cx="153" cy="143" rx="58" ry="42" fill="#f6e6cd" stroke="#ad600f" stroke-width="3.2"/>
+    <path transform="translate(157 101) rotate(0)" d="M-10 -7L6 0l-16 7 4-7Z" fill="#ad600f"/>
+    <use href="#bridge" color="#ad600f" transform="translate(93 86) scale(1.5)"/>
+    <ellipse cx="499" cy="130" rx="58" ry="42" fill="#f6e6cd" stroke="#ad600f" stroke-width="3.2"/>
+    <path transform="translate(503 88) rotate(0)" d="M-10 -7L6 0l-16 7 4-7Z" fill="#ad600f"/>
+    <use href="#server" color="#ad600f" transform="translate(453 91.9) scale(1.15)"/>
+    <ellipse cx="871" cy="384" rx="58" ry="42" fill="#f6e6cd" stroke="#ad600f" stroke-width="3.2"/>
+    <path transform="translate(875 342) rotate(0)" d="M-10 -7L6 0l-16 7 4-7Z" fill="#ad600f"/>
+    <use href="#charger" color="#ad600f" transform="translate(825 345.9) scale(1.15)"/>
+    <text x="147" y="82" text-anchor="middle" font-size="18" font-weight="655" fill="#ad600f" stroke="#f2f3f3" stroke-width="3" paint-order="stroke" stroke-linejoin="round">材料应变检测</text>
+    <text x="496" y="76" text-anchor="middle" font-size="18" font-weight="655" fill="#ad600f" stroke="#f2f3f3" stroke-width="3" paint-order="stroke" stroke-linejoin="round">机房状态监测</text>
+    <text x="867" y="325" text-anchor="middle" font-size="18" font-weight="655" fill="#ad600f" stroke="#f2f3f3" stroke-width="3" paint-order="stroke" stroke-linejoin="round">充电桩自检</text>
+    <text x="151" y="209" text-anchor="middle" font-size="18" font-weight="550" fill="#606669" stroke="#f2f3f3" stroke-width="3" paint-order="stroke" stroke-linejoin="round">桥面构件</text>
+    <text x="499" y="193" text-anchor="middle" font-size="18" font-weight="550" fill="#606669" stroke="#f2f3f3" stroke-width="3" paint-order="stroke" stroke-linejoin="round">边缘机房</text>
+    <text x="871" y="197" text-anchor="middle" font-size="18" font-weight="550" fill="#606669" stroke="#f2f3f3" stroke-width="3" paint-order="stroke" stroke-linejoin="round">养护工区</text>
+    <text x="147" y="456" text-anchor="middle" font-size="18" font-weight="550" fill="#606669" stroke="#f2f3f3" stroke-width="3" paint-order="stroke" stroke-linejoin="round">车队场站</text>
+    <text x="534" y="418" text-anchor="middle" font-size="18" font-weight="550" fill="#606669" stroke="#f2f3f3" stroke-width="3" paint-order="stroke" stroke-linejoin="round">配电站</text>
+    <text x="870" y="453" text-anchor="middle" font-size="18" font-weight="550" fill="#606669" stroke="#f2f3f3" stroke-width="3" paint-order="stroke" stroke-linejoin="round">枢纽充电站</text>
+    <text x="1157" y="453" text-anchor="middle" font-size="18" font-weight="550" fill="#606669" stroke="#f2f3f3" stroke-width="3" paint-order="stroke" stroke-linejoin="round">发车口</text>
+    <g data-tech-id="infrastructure-scene-1-point-1" data-tech-code="1" data-tech-category="环节作业" data-tech-conditions="物理 信息" role="button" tabindex="0" aria-label="自感知材料检测">
+      <title>自感知材料检测</title>
+      <desc>嵌入式传感部件采集桥面构件的局部应变与状态。</desc>
+      <circle cx="219" cy="108" r="14" fill="#ab641b" stroke="#fafafa" stroke-width="2"/>
+      <text x="219" y="114" text-anchor="middle" font-size="16" font-weight="720" fill="white">1</text>
+    </g>
+    <g data-tech-id="infrastructure-scene-1-point-2" data-tech-code="2" data-tech-category="环节作业" data-tech-conditions="物理 信息" role="button" tabindex="0" aria-label="机房设备监测">
+      <title>机房设备监测</title>
+      <desc>边缘机房独立监测设备负载与通信状态。</desc>
+      <circle cx="556" cy="102" r="14" fill="#ab641b" stroke="#fafafa" stroke-width="2"/>
+      <text x="556" y="108" text-anchor="middle" font-size="16" font-weight="720" fill="white">2</text>
+    </g>
+    <g data-tech-id="infrastructure-scene-1-point-3" data-tech-code="3" data-tech-category="环节作业" data-tech-conditions="物理 信息" role="button" tabindex="0" aria-label="充电设备自检">
+      <title>充电设备自检</title>
+      <desc>充电设备核验可用状态，车队人员安排车辆和补能次序。</desc>
+      <circle cx="932" cy="352" r="14" fill="#ab641b" stroke="#fafafa" stroke-width="2"/>
+      <text x="932" y="358" text-anchor="middle" font-size="16" font-weight="720" fill="white">3</text>
+    </g>
+  </g>
 </svg>
