@@ -1,62 +1,175 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="665" viewBox="0 0 1280 665" role="img" aria-label="都市圈货运：体系自主"><title>都市圈货运 · 体系自主</title><desc>多方共同确定交付承诺与区域集疏运节奏</desc><defs><marker id="blue" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" markerWidth="13" markerHeight="13" refX="10.5" refY="6" orient="auto"><path d="M0 0 12 6 0 12 3 6Z" fill="#126779"/></marker><marker id="amber" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" markerWidth="13" markerHeight="13" refX="10.5" refY="6" orient="auto"><path d="M0 0 12 6 0 12 3 6Z" fill="#a45524"/></marker><marker id="violet" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" markerWidth="13" markerHeight="13" refX="10.5" refY="6" orient="auto"><path d="M0 0 12 6 0 12 3 6Z" fill="#665199"/></marker><marker id="stage" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" markerWidth="13" markerHeight="13" refX="10.5" refY="6" orient="auto"><path d="M0 0 12 6 0 12 3 6Z" fill="#604193"/></marker></defs><g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
-<rect x="0" y="0" width="1280" height="665" rx="5" fill="white" stroke="none"/>
-<text x="22" y="45" font-size="30" fill="#604193" font-weight="720" text-anchor="start">多方共同确定交付承诺与区域集疏运节奏</text>
-<path d="M22 62H1256" fill="none" stroke="#ccd9df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="25" y="96" font-size="22" fill="#183c51" font-weight="700" text-anchor="start">都市圈货运网络</text>
-<path d="M270 88h31" fill="none" stroke="#126779" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="310" y="94" font-size="17" fill="#466273" font-weight="500" text-anchor="start">生产供料</text>
-<path d="M425 88h31" fill="none" stroke="#a45524" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 5"/><text x="465" y="94" font-size="17" fill="#466273" font-weight="500" text-anchor="start">商贸补货</text>
-<rect x="21" y="112" width="786" height="387" rx="8" fill="#f3f7f8" stroke="#dbe3e5"/>
-<path d="M22 113H77Q93 162 57 203T42 289Q66 328 22 365Z" fill="#d8eaf1"/>
-<path d="M215 115l70 77 1 102-65 130v73M505 115l14 67 72 53 118 11 95 80M29 326l127-42 118 22 160 27 146 80 72 85" fill="none" stroke="#e0e8e9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M510 497l47-92 33-68 62-64 154-29M768 116l-69 83 0 76 75 134 32 21" fill="none" stroke="#e1e9eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M32 315l146-43 120 28 139 27 139 85" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M577 88h31" fill="none" stroke="#665199" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/><text x="617" y="94" font-size="17" fill="#466273" font-weight="500" text-anchor="start">园区返城运力</text>
-<path d="M240 201H279L320 238" fill="none" stroke="#126779" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
-<path d="M487 251L553 187h44" fill="none" stroke="#126779" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
-<path d="M240 393H278L320 347" fill="none" stroke="#a45524" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 5" marker-end="url(#amber)"/>
-<path d="M488 329l66 66h43" fill="none" stroke="#a45524" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 5" marker-end="url(#amber)"/>
-<path d="M668 242v22l-62 43H510" fill="none" stroke="#665199" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5" marker-end="url(#violet)"/>
-<path d="M506 320l67 56h23" fill="none" stroke="#665199" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5" marker-end="url(#violet)"/>
-<text x="548" y="287" font-size="16" fill="#665199" font-weight="600" text-anchor="start">返城换载</text>
-<text x="251" y="183" font-size="16" fill="#126779" font-weight="600" text-anchor="start">协商批次</text>
-<text x="512" y="165" font-size="16" fill="#126779" font-weight="600" text-anchor="start">落实供料</text>
-<text x="251" y="417" font-size="16" fill="#a45524" font-weight="600" text-anchor="start">联合集拼</text>
-<text x="510" y="418" font-size="16" fill="#a45524" font-weight="600" text-anchor="start">返城合载</text>
-<rect x="58" y="142" width="182" height="106" rx="7" fill="#ffffff" stroke="#b9cbd2"/><g transform="translate(122 145) scale(.72)" fill="none" stroke="#183c51" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 52H79M14 48V13L62 3V10L23 21V48M18 14L59 8M52 12V27M48 27h8v5h-8zM34 41h32l-6 8H39z"/><path d="M37 40v-6h12v6m2 0v-6h12v6M5 57q6 4 12 0t12 0t12 0t12 0t12 0"/></g><text x="149" y="209" font-size="21" fill="#183c51" font-weight="700" text-anchor="middle">港区集疏运</text><text x="149" y="234" font-size="16" fill="#466273" font-weight="500" text-anchor="middle">共享港站可提批次</text>
-<rect x="58" y="340" width="182" height="106" rx="7" fill="#ffffff" stroke="#b9cbd2"/><g transform="translate(122 343) scale(.72)" fill="none" stroke="#183c51" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 27L39 6l35 21M9 26v25h60V26M17 23l22-13 22 13M15 50V31h22v19m4 0V31h22v19M16 38h20m6 0h20M4 54h71"/></g><text x="149" y="407" font-size="21" fill="#183c51" font-weight="700" text-anchor="middle">区域商贸仓</text><text x="149" y="432" font-size="16" fill="#466273" font-weight="500" text-anchor="middle">合并相容的补货订单</text>
-<rect x="323" y="233" width="182" height="106" rx="7" fill="#ffffff" stroke="#b9cbd2"/><g transform="translate(387 236) scale(.72)" fill="none" stroke="#183c51" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 33l24-13h26l18 13M10 33v15h57V33M24 45v-9h28v9M8 52h58M11 58h55M19 51l-4 9m18-9-4 9m18-9-4 9m18-9-4 9M18 20V7h39v13M22 14h31"/></g><text x="414" y="300" font-size="21" fill="#183c51" font-weight="700" text-anchor="middle">综合货运枢纽</text><text x="414" y="325" font-size="16" fill="#466273" font-weight="500" text-anchor="middle">滚动确认换装容量</text>
-<rect x="598" y="136" width="182" height="106" rx="7" fill="#ffffff" stroke="#b9cbd2"/><g transform="translate(662 139) scale(.72)" fill="none" stroke="#183c51" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 52h72M8 51V30l18-10v11l18-12v13l17-9v28M54 26V9h8l2 16M14 40h7m7 0h7m8 0h7m4 0h5M60 5q2-6 9-4"/></g><text x="689" y="203" font-size="21" fill="#183c51" font-weight="700" text-anchor="middle">制造产业园</text><text x="689" y="228" font-size="16" fill="#466273" font-weight="500" text-anchor="middle">报送刚性供料节拍</text>
-<rect x="598" y="341" width="182" height="106" rx="7" fill="#ffffff" stroke="#b9cbd2"/><g transform="translate(662 344) scale(.72)" fill="none" stroke="#183c51" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M3 53h74M8 51V29h35v22M5 29l5-14h30l5 14Zm4 1q4 7 8 0 4 7 8 0 4 7 8 0 5 7 9 0M16 51V39h10v12M47 50V11h21v39M52 19h4m3 0h4m-11 8h4m3 0h4m-11 8h4m3 0h4"/></g><text x="689" y="408" font-size="21" fill="#183c51" font-weight="700" text-anchor="middle">城区门店群</text><text x="689" y="433" font-size="16" fill="#466273" font-weight="500" text-anchor="middle">提供弹性收货窗口</text>
-<text x="25" y="533" font-size="22" fill="#604193" font-weight="700" text-anchor="start">共同形成运输与通行安排</text>
-<path d="M823 81V496" fill="none" stroke="#d7e2e6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="845" y="96" font-size="22" fill="#183c51" font-weight="700" text-anchor="start">运输服务与交通秩序</text>
-<rect x="846" y="121" width="397" height="75" rx="5" fill="#efeaf6" stroke="none"/><text x="863" y="152" font-size="22" fill="#604193" font-weight="700" text-anchor="start">货主、承运人与场站共同承诺</text><text x="863" y="179" font-size="18" fill="#183c51" font-weight="500" text-anchor="start">交付批次、发车时刻、装卸窗口</text>
-<path d="M888 208v50" fill="none" stroke="#604193" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage)"/>
-<text x="907" y="240" font-size="18" fill="#183c51" font-weight="500" text-anchor="start">发车安排形成分时车流</text>
-<rect x="846" y="271" width="397" height="75" rx="5" fill="#efeaf6" stroke="none"/><text x="863" y="302" font-size="22" fill="#604193" font-weight="700" text-anchor="start">共享网络的运行安排</text><text x="863" y="329" font-size="18" fill="#183c51" font-weight="500" text-anchor="start">干线到达节奏、枢纽集散与吞吐</text>
-<path d="M1197 347v33h60V153h-13" fill="none" stroke="#604193" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage)"/>
-<text x="846" y="402" font-size="19" fill="#604193" font-weight="650" text-anchor="start">剩余通行与换装容量约束后续承诺</text>
-<path d="M846 426h392" fill="none" stroke="#d3cadc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="846" y="468" font-size="18" fill="#183c51" font-weight="500" text-anchor="start">公共管理划定准入、安全与通行规则。</text>
-<g tabindex="0" role="button" aria-label="确认可调批次与窗口" data-tech-id="freight-3-1" data-tech-code="1" data-tech-category="体系运行" data-tech-conditions="组织 规则"><title>多主体服务承诺协商</title><desc>制造企业提出供料时限，门店提供可调收货窗口，承运方据此协商批次与交付承诺。</desc>
-<rect x="22" y="551" width="400" height="89" rx="5" fill="#f5f8f9" stroke="#d9e2e6"/>
-<circle cx="50" cy="582" r="14" fill="#604193"/>
-<text x="50" y="588" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
-<text x="74" y="588" font-size="21" fill="#183c51" font-weight="700" text-anchor="start">确认可调批次与窗口</text>
-<text x="74" y="619" font-size="18" fill="#466273" font-weight="500" text-anchor="start">货主与承运人协商</text>
-</g>
-<g tabindex="0" role="button" aria-label="协调廊道与枢纽容量" data-tech-id="freight-3-2" data-tech-code="2" data-tech-category="体系运行" data-tech-conditions="组织 规则"><title>货运需求与共享容量联合配置</title><desc>把跨企业货流、返城运力、客货共用廊道的分时容量和枢纽吞吐联合纳入安排。</desc>
-<rect x="439" y="551" width="400" height="89" rx="5" fill="#f5f8f9" stroke="#d9e2e6"/>
-<circle cx="467" cy="582" r="14" fill="#604193"/>
-<text x="467" y="588" font-size="17" fill="white" font-weight="700" text-anchor="middle">2</text>
-<text x="491" y="588" font-size="21" fill="#183c51" font-weight="700" text-anchor="start">协调廊道与枢纽容量</text>
-<text x="491" y="619" font-size="18" fill="#466273" font-weight="500" text-anchor="start">车辆与设施共同确认</text>
-</g>
-<g tabindex="0" role="button" aria-label="兑现承诺并滚动更新" data-tech-id="freight-3-3" data-tech-code="3" data-tech-category="体系运行" data-tech-conditions="组织 规则"><title>运输履约与路网运行反馈</title><desc>已确认的交付安排改变车辆出发节奏与路网负荷；实到、实载和剩余容量进入下一轮承诺。</desc>
-<rect x="856" y="551" width="400" height="89" rx="5" fill="#f5f8f9" stroke="#d9e2e6"/>
-<circle cx="884" cy="582" r="14" fill="#604193"/>
-<text x="884" y="588" font-size="17" fill="white" font-weight="700" text-anchor="middle">3</text>
-<text x="908" y="588" font-size="21" fill="#183c51" font-weight="700" text-anchor="start">兑现承诺并滚动更新</text>
-<text x="908" y="619" font-size="18" fill="#466273" font-weight="500" text-anchor="start">实载与容量反馈至下一轮</text>
-</g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="550" viewBox="0 0 1280 550" role="img" aria-label="都市圈货运 · 体系自主">
+  <title>都市圈货运 · 体系自主</title>
+  <desc>货流在枢纽汇合后共用干线，返城车辆回到枢纽换载并向多个收货点分流。运输承诺与通行容量相互约束。</desc>
+  <defs>
+    <g id="port">
+      <path d="M3 59h88l-12 10H21Z" fill="#377294" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M22 51h20v8H22zm23 0h19v8H45zm-13-10h21v8H32Z" fill="#e8a766" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M7 66V14L78 2V9L20 24V64M11 16l60-11M61 13V31l-6 3m6-3 4 3" fill="none" stroke="#183e50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M1 72q6 4 12 0t12 0t12 0t12 0t12 0t12 0t12 0" fill="none" stroke="#377294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="warehouse">
+      <path d="M3 30L49 5l46 25v35H3Z" fill="#dae9ea" stroke="#183e50" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M0 30L49 3l49 27M12 29l37-19 37 19" fill="none" stroke="#183e50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="14" y="37" width="33" height="28" rx="0" fill="#fff"/>
+      <rect x="53" y="37" width="28" height="28" rx="0" fill="#fff"/>
+      <path d="M14 64V37h33v27m6 0V37h28v27M16 43h29m10 0h24M16 49h29m10 0h24" fill="none" stroke="#183e50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="15" y="55" width="12" height="9" rx="0" fill="#ce8943"/>
+      <rect x="27" y="55" width="12" height="9" rx="0" fill="#dfae6f"/>
+      <path d="M1 67h96" fill="none" stroke="#183e50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="factory">
+      <path d="M3 65V34l22-13v13l22-13v14l22-13v43Z" fill="#d8e9e8" stroke="#183e50" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M72 65V12h9l4 53Z" fill="#b5cbd3" stroke="#183e50" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M75 6q5-6 11-3M3 66h92" fill="none" stroke="#183e50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="12" y="44" width="8" height="8" rx="0" fill="#087f78"/>
+      <rect x="26" y="44" width="8" height="8" rx="0" fill="#087f78"/>
+      <rect x="40" y="44" width="8" height="8" rx="0" fill="#087f78"/>
+      <rect x="54" y="44" width="8" height="8" rx="0" fill="#087f78"/>
+    </g>
+    <g id="hub">
+      <path d="M3 64V13h79v50M3 19h79M12 14l10 5 10-5 10 5 10-5 10 5 10-5M47 19v12" fill="none" stroke="#183e50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M27 33h38v17H27Z" fill="#c38a45" stroke="#183e50" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M33 35v12m7-12v12m7-12v12m7-12v12" fill="none" stroke="#f5ddba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="14" y="54" width="65" height="7" rx="2" fill="#377294"/>
+      <circle cx="27" cy="64" r="4" fill="#183e50" stroke="none" stroke-width="1"/>
+      <circle cx="66" cy="64" r="4" fill="#183e50" stroke="none" stroke-width="1"/>
+      <path d="M2 70h90" fill="none" stroke="#183e50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="shop">
+      <path d="M4 32h54v33H4Z" fill="#e4edef" stroke="#183e50" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M1 33l7-15h47l8 15Z" fill="#edc390" stroke="#183e50" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M11 19l-3 14m13-14-2 14m13-14v14m10-14 2 14m6-14 4 14" fill="none" stroke="#bc651e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="11" y="42" width="14" height="23" rx="0" fill="#377294"/>
+      <rect x="30" y="42" width="20" height="13" rx="0" fill="white"/>
+      <path d="M64 64V7h21v57Z" fill="#dae6eb" stroke="#183e50" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M69 14h3m4 0h3m-10 9h3m4 0h3m-10 9h3m4 0h3M1 66h89" fill="none" stroke="#183e50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="empty">
+      <path d="M3 23h57v28H3Zm60 10h15l12 15v6H61Z" fill="#f9fcfb" stroke="#183e50" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M8 44V28h46v16" fill="none" stroke="#a793b9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+      <path d="M67 37h8l7 8H68Z" fill="none" stroke="#183e50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="21" cy="56" r="7" fill="#183e50" stroke="none" stroke-width="1"/>
+      <circle cx="70" cy="56" r="7" fill="#183e50" stroke="none" stroke-width="1"/>
+      <circle cx="21" cy="56" r="3" fill="white" stroke="none" stroke-width="1"/>
+      <circle cx="70" cy="56" r="3" fill="white" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="reload">
+      <path d="M3 23h57v28H3Zm60 10h15l12 15v6H61Z" fill="#f9fcfb" stroke="#183e50" stroke-width="2.6" stroke-linejoin="round"/>
+      <rect x="8" y="31" width="13" height="15" rx="1" fill="#e5a462"/>
+      <rect x="23" y="31" width="13" height="15" rx="1" fill="#e5a462"/>
+      <rect x="38" y="31" width="13" height="15" rx="1" fill="#e5a462"/>
+      <path d="M67 37h8l7 8H68Z" fill="none" stroke="#183e50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="21" cy="56" r="7" fill="#183e50" stroke="none" stroke-width="1"/>
+      <circle cx="70" cy="56" r="7" fill="#183e50" stroke="none" stroke-width="1"/>
+      <circle cx="21" cy="56" r="3" fill="white" stroke="none" stroke-width="1"/>
+      <circle cx="70" cy="56" r="3" fill="white" stroke="none" stroke-width="1"/>
+    </g>
+    <g id="bus">
+      <path d="M2 55V29q0-6 7-6h71l8 12v20Z" fill="#dce7f2" stroke="#183e50" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="10" y="30" width="10" height="10" rx="1" fill="#377294"/>
+      <rect x="24" y="30" width="10" height="10" rx="1" fill="#377294"/>
+      <rect x="38" y="30" width="10" height="10" rx="1" fill="#377294"/>
+      <rect x="52" y="30" width="10" height="10" rx="1" fill="#377294"/>
+      <rect x="66" y="30" width="10" height="10" rx="1" fill="#377294"/>
+      <circle cx="17" cy="56" r="6" fill="#183e50" stroke="none" stroke-width="1"/>
+      <circle cx="71" cy="56" r="6" fill="#183e50" stroke="none" stroke-width="1"/>
+    </g>
+  </defs>
+  <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+    <rect x="0" y="0" width="1280" height="550" rx="0" fill="#fff"/>
+    <text x="35" y="45" text-anchor="start" font-size="32" font-weight="730" fill="#183e50" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">供料、补货和返城运力共同组织</text>
+    <circle cx="743" cy="37" r="5" fill="#087f78" stroke="none" stroke-width="1"/>
+    <text x="758" y="42" text-anchor="start" font-size="19" font-weight="650" fill="#087f78" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">生产供料</text>
+    <circle cx="906" cy="37" r="5" fill="#bc651e" stroke="none" stroke-width="1"/>
+    <text x="921" y="42" text-anchor="start" font-size="19" font-weight="650" fill="#bc651e" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">商贸补货</text>
+    <circle cx="1062" cy="37" r="5" fill="#664796" stroke="none" stroke-width="1"/>
+    <text x="1077" y="42" text-anchor="start" font-size="19" font-weight="650" fill="#664796" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">返城运力</text>
+    <path d="M14 154Q143 76 230 115Q375 162 477 107T739 115Q853 139 942 114T1263 133V471Q1103 514 986 478T745 491Q613 509 488 484T225 486Q103 497 14 470Z" fill="#f3f7f6" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M10 184q62-53 150-49t101-19Q201 158 142 155T13 214Z" fill="#d3e7ec" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M217 457l146-78 71-96 136-50 91-107m16 355 37-93 152-79 73-98 292-59" fill="none" stroke="#e1e9e7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M146 245l192 107 162 68 123-17 237-100 188 7 137 53" fill="none" stroke="#e3ebe7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M391 278H732" fill="none" stroke="#cbd7d9" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M391 278H732" fill="none" stroke="#edf1f0" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M170 189H263Q279 189 293 201L386 279" fill="none" stroke="white" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M174 403H256Q272 403 284 391L384 291" fill="none" stroke="white" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M389 278H731Q758 278 775 257L896 143H1058" fill="none" stroke="white" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M386 293H731Q759 293 778 310L884 400H1065" fill="none" stroke="white" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1084 159l-49 86q-12 20-35 20H865q-18 0-33 11l-64 45" fill="none" stroke="white" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M763 322l95 81q12 11 32 11h176" fill="none" stroke="white" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M917 405l29 46q8 13 30 13h125" fill="none" stroke="white" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M266 142h54q16 0 22 16l29 84q7 21 26 21h332q23 0 42-15l28-25q16-13 16-36v-55" fill="none" stroke="white" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M170 189H263Q279 189 293 201L386 279" fill="none" stroke="#087f78" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M174 403H256Q272 403 284 391L384 291" fill="none" stroke="#bc651e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M389 278H731Q758 278 775 257L896 143H1058" fill="none" stroke="#087f78" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M386 293H731Q759 293 778 310L884 400H1065" fill="none" stroke="#bc651e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1084 159l-49 86q-12 20-35 20H865q-18 0-33 11l-64 45" fill="none" stroke="#664796" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+    <path d="M763 322l95 81q12 11 32 11h176" fill="none" stroke="#664796" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M917 405l29 46q8 13 30 13h125" fill="none" stroke="#bc651e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M266 142h54q16 0 22 16l29 84q7 21 26 21h332q23 0 42-15l28-25q16-13 16-36v-55" fill="none" stroke="#377294" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-9 -7L6 0l-15 7 4-7Z" transform="translate(318 223) rotate(42) scale(1.55)" fill="#087f78"/>
+    <path d="M-9 -7L6 0l-15 7 4-7Z" transform="translate(317 358) rotate(-46) scale(1.55)" fill="#bc651e"/>
+    <path d="M-9 -7L6 0l-15 7 4-7Z" transform="translate(557 263) rotate(0) scale(1.55)" fill="#377294"/>
+    <path d="M-9 -7L6 0l-15 7 4-7Z" transform="translate(812 168) rotate(-90) scale(1.55)" fill="#377294"/>
+    <path d="M-9 -7L6 0l-15 7 4-7Z" transform="translate(630 278) rotate(0) scale(1.55)" fill="#087f78"/>
+    <path d="M-9 -7L6 0l-15 7 4-7Z" transform="translate(566 293) rotate(0) scale(1.55)" fill="#bc651e"/>
+    <path d="M-9 -7L6 0l-15 7 4-7Z" transform="translate(870 168) rotate(-45) scale(1.55)" fill="#087f78"/>
+    <path d="M-9 -7L6 0l-15 7 4-7Z" transform="translate(938 265) rotate(180) scale(1.55)" fill="#664796"/>
+    <path d="M-9 -7L6 0l-15 7 4-7Z" transform="translate(948 414) rotate(0) scale(1.55)" fill="#664796"/>
+    <path d="M-9 -7L6 0l-15 7 4-7Z" transform="translate(977 400) rotate(0) scale(1.55)" fill="#bc651e"/>
+    <path d="M-9 -7L6 0l-15 7 4-7Z" transform="translate(1000 464) rotate(0) scale(1.55)" fill="#bc651e"/>
+    <circle cx="387" cy="286" r="14" fill="white" stroke="#183e50" stroke-width="3"/>
+    <circle cx="387" cy="286" r="5" fill="#183e50" stroke="none" stroke-width="1"/>
+    <circle cx="754" cy="286" r="14" fill="white" stroke="#183e50" stroke-width="3"/>
+    <circle cx="754" cy="286" r="5" fill="#183e50" stroke="none" stroke-width="1"/>
+    <use href="#port" transform="translate(67.85 98.85) scale(1.35)"/>
+    <text x="137" y="229" text-anchor="middle" font-size="23" font-weight="680" fill="#183e50" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">港区集疏运</text>
+    <use href="#warehouse" transform="translate(75.63 327.03) scale(1.13)"/>
+    <text x="132" y="439" text-anchor="middle" font-size="23" font-weight="680" fill="#183e50" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">区域商贸仓</text>
+    <use href="#factory" transform="translate(1040.73 65.13) scale(1.23)"/>
+    <text x="1108" y="183" text-anchor="middle" font-size="23" font-weight="680" fill="#183e50" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">制造产业园</text>
+    <use href="#hub" transform="translate(339.43 193.82999999999998) scale(0.93)"/>
+    <text x="389" y="337" text-anchor="middle" font-size="23" font-weight="680" fill="#183e50" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">集拼枢纽</text>
+    <use href="#hub" transform="translate(699.43 192.82999999999998) scale(0.93)"/>
+    <text x="738" y="367" text-anchor="middle" font-size="23" font-weight="680" fill="#183e50" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">换装枢纽</text>
+    <use href="#shop" transform="translate(1059.02 332.62) scale(1.02)"/>
+    <text x="1163" y="421" text-anchor="middle" font-size="19" font-weight="680" fill="#183e50" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">城区门店群</text>
+    <use href="#shop" transform="translate(1100.19 419.39) scale(0.69)"/>
+    <use href="#bus" transform="translate(228.25 90.25) scale(0.75)"/>
+    <text x="271" y="163" text-anchor="middle" font-size="17" font-weight="550" fill="#377294" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">通勤起点</text>
+    <use href="#bus" transform="translate(779.68 86.08) scale(0.68)"/>
+    <text x="805" y="90" text-anchor="middle" font-size="17" font-weight="550" fill="#377294" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">通勤终点</text>
+    <use href="#bus" transform="translate(446.07 221.67000000000002) scale(0.57)"/>
+    <text x="549" y="231" text-anchor="middle" font-size="20" font-weight="680" fill="#183e50" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">客货共用干线</text>
+    <text x="936" y="249" text-anchor="middle" font-size="19" font-weight="650" fill="#664796" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">园区车辆返城</text>
+    <g transform="translate(982 223) scale(-.65 .65) translate(-46 -62)">
+      <use href="#empty" transform="translate(0 0) scale(1)"/>
+    </g>
+    <use href="#reload" transform="translate(872.8 330.8) scale(0.8)"/>
+    <text x="891" y="445" text-anchor="middle" font-size="19" font-weight="650" fill="#664796" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">回程换载</text>
+    <g data-tech-id="freight-3-1" data-tech-code="1" data-tech-category="体系运行" data-tech-conditions="组织 规则" role="button" tabindex="0" aria-label="协商交付窗口">
+      <title>协商交付窗口</title>
+      <desc>制造企业提供刚性供料时刻，门店提供弹性补货窗口，承运方确认可匹配的运力。</desc>
+      <circle cx="1192" cy="374" r="14" fill="#664796" stroke="white" stroke-width="2"/>
+      <text x="1192" y="380" font-size="17" font-weight="750" text-anchor="middle" fill="white">1</text>
+    </g>
+    <g data-tech-id="freight-3-2" data-tech-code="2" data-tech-category="体系运行" data-tech-conditions="组织 规则" role="button" tabindex="0" aria-label="共享廊道与场站容量">
+      <title>共享廊道与场站容量</title>
+      <desc>港站时段、枢纽工位和客货共用廊道的分时通行能力约束哪些服务可以承诺。</desc>
+      <circle cx="628" cy="226" r="14" fill="#664796" stroke="white" stroke-width="2"/>
+      <text x="628" y="232" font-size="17" font-weight="750" text-anchor="middle" fill="white">2</text>
+    </g>
+    <g data-tech-id="freight-3-3" data-tech-code="3" data-tech-category="体系运行" data-tech-conditions="组织 规则" role="button" tabindex="0" aria-label="回程换载与分流">
+      <title>回程换载与分流</title>
+      <desc>园区返城车辆在枢纽接走相容的补货批次，服务承诺共同决定进城班次与流量。</desc>
+      <circle cx="852" cy="362" r="14" fill="#664796" stroke="white" stroke-width="2"/>
+      <text x="852" y="368" font-size="17" font-weight="750" text-anchor="middle" fill="white">3</text>
+    </g>
+    <text x="38" y="523" text-anchor="start" font-size="21" font-weight="620" fill="#183e50" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">货主确认交付窗口</text>
+    <text x="252" y="523" text-anchor="middle" font-size="24" font-weight="550" fill="#664796" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">⇄</text>
+    <text x="286" y="523" text-anchor="start" font-size="21" font-weight="620" fill="#183e50" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">承运人与场站合排班次</text>
+    <text x="576" y="523" text-anchor="middle" font-size="24" font-weight="550" fill="#664796" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">⇄</text>
+    <text x="612" y="523" text-anchor="start" font-size="21" font-weight="620" fill="#183e50" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">路网反馈分时可用容量</text>
+    <text x="1243" y="523" text-anchor="end" font-size="17" font-weight="550" fill="#486572" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">公共规则与安全监督</text>
+  </g>
+</svg>
