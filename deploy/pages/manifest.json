@@ -1250,6 +1250,8 @@
     "technology/images/passenger-service.44a5d5527485.svg.gz": "83078d7b4d126f839e86150326c112d1d54b6425270725d2fdf352c10d2ff158",
     "technology/images/passenger-service.e4b884ac7340.svg": "e4b884ac7340b2a6123b5bb3ba66384e81fe5b68ee47c0bafada74427e2a39a0",
     "technology/images/passenger-service.e4b884ac7340.svg.gz": "db50e74a6dacbac2fe449498f366ab641b13901e43b46e4ae1c384751ae354cb",
+    "technology/images/passenger-service.fa28aa14c4aa.svg": "fa28aa14c4aa5e1ed52766a0476fead012fd7474fd32a00c94134bf4e551e76a",
+    "technology/images/passenger-service.fa28aa14c4aa.svg.gz": "21c909a61e83c33a79feaeb014a46dc9d259a2b45d5271f19f168d231226da36",
     "technology/images/passenger-stage-1.112209824adf.svg": "112209824adf8843efc868855598ae3b1752763e7b013d22612d939f00b36aff",
     "technology/images/passenger-stage-1.112209824adf.svg.gz": "d320cdf58b68ad8ee389db56c4df6a144438410dc5067a5cf2986cc94097f144",
     "technology/images/passenger-stage-2.73aaeccb36fa.svg": "73aaeccb36fa008a5ec50227023e3a5a6419c02217a182a49fac359c5352329c",
@@ -1275,8 +1277,8 @@
     "technology/part-two-overview.html": "7a996cb765b17a02c28891aeec6cb4d7ae53569cc6c39ed503191592b800e51a",
     "technology/part-two-overview.html.gz": "41b4eb6be2f206335440ed570f66da6f828df530db6867935785a77cba2bbd3d",
     "technology/part-two-references.html": "c66fea1e4a064f5a4892a3fa1f819beb0de485f45de2bec0f63309b1249e9026",
-    "technology/passenger-scenarios.html": "72c7b33360c7c8646fe850e5a7e6123e4fb6bcbdfbed903060b1757383c17d13",
-    "technology/passenger-scenarios.html.gz": "2cd587c563c6dd2ddb37b3cb476e81c9d98763bc8a6b88882d4514c5d3a9c188",
+    "technology/passenger-scenarios.html": "61d8c73364292d436843bfeb6b40f17f15fd36e3c79ef41058c4a072c7a4ff27",
+    "technology/passenger-scenarios.html.gz": "85c60702256dea6a8ee1026ea06565275587fa1505ef9c0eda915548913cb153",
     "technology/passenger-stage-figures.html": "a74442aa301116a2fdec128d03e2fa1ee69b34c2919440e3e6dca685657e835d",
     "technology/reader.3da4e95bea32.css": "3da4e95bea32668dfa2507aad10b21124fa03341d6555340d4d2c4977535f51f",
     "technology/reader.3da4e95bea32.css.gz": "c7de3bed6e323bc6b00e2810ab45cf1735736500c0941412d8275cf2f210c9b2",
@@ -1503,9 +1505,9 @@
     ],
     "figures": {
       "passenger": {
-        "asset": "technology/images/passenger-service.44a5d5527485.svg",
-        "sha256": "44a5d5527485dbe208669a661ab099c70929bcae9639e5305e86ed9c8540b262",
-        "inline_viewer_sha256": "95947920ee0d563eafad2b81de13d07e5fe7d205367fcf01420879ffe5f53186",
+        "asset": "technology/images/passenger-service.fa28aa14c4aa.svg",
+        "sha256": "fa28aa14c4aa5e1ed52766a0476fead012fd7474fd32a00c94134bf4e551e76a",
+        "inline_viewer_sha256": "1801de5cf934f20058e1e5ae0fac354b9cfe7dc924c123949b7a449e857fe7b1",
         "source": "content/technology/images/passenger-service.svg"
       },
       "freight": {
