@@ -1,36 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="718" viewBox="0 0 1440 718" role="img" aria-label="交通设施与资源保障的三个自主阶段">
   <title>交通设施与资源保障的三个自主阶段</title>
-  <desc>交通设施与信息、能源资源从分系统配置，到各自按任务承诺容量并核验供给，再到运营主体依据运输需求和实时容量直接协商跨网供给。</desc>
-  <defs>
-    <g id="bridge">
-      <path d="M2 35h76M2 40h76M14 34V10m48 24V10M10 41v11m57-11v11M14 12q23 33 48 0M3 31l11-19m48 0 15 20M24 23v10m12-5v5m14-11v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <g id="depot">
-      <path d="M2 24L39 7l37 17ZM9 26h58v25H9Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M18 49V32h39v17m-33-12h24m-24 5h24M3 51h72" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <g id="radio">
-      <path d="M40 12v38m-12 0h24M40 20l-11 28m11-28 11 28M30 7q-12 9 0 20m20-20q12 9 0 20M24 2Q3 16 23 33m32-31q19 14 0 31" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="40" cy="16" r="4" fill="currentColor" stroke="none" stroke-width="2"/>
-    </g>
-    <g id="server">
-      <rect x="9" y="7" width="52" height="42" rx="3" fill="#fafafa" stroke="currentColor" stroke-width="2.5"/>
-      <path d="M13 20h44m-44 14h44M27 14h23m-23 13h23m-23 14h23" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="18" cy="14" r="2" fill="currentColor" stroke="none" stroke-width="2"/>
-      <circle cx="18" cy="27" r="2" fill="currentColor" stroke="none" stroke-width="2"/>
-      <circle cx="18" cy="41" r="2" fill="currentColor" stroke="none" stroke-width="2"/>
-    </g>
-    <g id="power">
-      <path d="M10 51V24l13-6v7l16-9v10h14v25Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M56 49l8-42 8 42m-19-27h22M57 13h14M55 32h18M3 51h73M17 34h12m-12 7h12" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-  </defs>
+  <desc>客货运输和交通运行提出需求，设施运营与运维、能源、通信和算力运营方提供能力。从分系统配置到按任务兑现联合保障，再到供需双方协商，重配运输作业、运维占用和跨网供给时窗。</desc>
   <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
     <rect x="0" y="0" width="1440" height="718" rx="0" fill="white" stroke="none" stroke-width="2"/>
     <text x="240" y="43" text-anchor="middle" font-size="30" font-weight="730" fill="#273e50">环节自主</text>
     <text x="240" y="73" text-anchor="middle" font-size="18" font-weight="550" fill="#607383">分系统保障</text>
     <text x="720" y="43" text-anchor="middle" font-size="30" font-weight="730" fill="#273e50">任务自主</text>
-    <text x="720" y="73" text-anchor="middle" font-size="18" font-weight="550" fill="#607383">任务驱动保障</text>
+    <text x="720" y="73" text-anchor="middle" font-size="18" font-weight="550" fill="#607383">任务驱动联合保障</text>
     <text x="1200" y="43" text-anchor="middle" font-size="30" font-weight="730" fill="#273e50">体系自主</text>
     <text x="1200" y="73" text-anchor="middle" font-size="18" font-weight="550" fill="#607383">跨网自主供给</text>
     <text x="480" y="32" text-anchor="middle" font-size="17" font-weight="660" fill="#365f90">自主范围扩大</text>
@@ -41,226 +17,315 @@
     <path d="M-8 -5L2 0l-10 5Z" fill="#8899a5" transform="translate(1040 48) rotate(0)"/>
     <rect x="16" y="93" width="1408" height="32" rx="5" fill="#eff3f5" stroke="none" stroke-width="2"/>
     <text x="720" y="115" text-anchor="middle" font-size="17" font-weight="620" fill="#516675">公共规则与安全约束</text>
+    <text x="1200" y="115" text-anchor="middle" font-size="15" font-weight="570" fill="#607383">安全监督与例外处置</text>
     <g data-stage="1" transform="translate(0 0)">
-      <g data-layer="first-task" opacity="1">
-        <text x="113" y="157" text-anchor="middle" font-size="19" font-weight="690" fill="#273e50">交通设施运营方</text>
-        <path d="M113 209v6" fill="none" stroke="#98a7b0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#98a7b0" transform="translate(113 215) rotate(90)"/>
-        <rect x="48" y="177" width="130" height="32" rx="5" fill="#eef1f3" stroke="#c4cdd3" stroke-width="1.2"/>
-        <text x="113" y="199" text-anchor="middle" font-size="17" font-weight="620" fill="#607383">容量评估</text>
-        <path d="M113 249v6" fill="none" stroke="#98a7b0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#98a7b0" transform="translate(113 255) rotate(90)"/>
-        <rect x="48" y="217" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
-        <text x="113" y="239" text-anchor="middle" font-size="17" font-weight="620" fill="white">设施运维</text>
-        <rect x="48" y="257" width="130" height="32" rx="5" fill="#eef1f3" stroke="#c4cdd3" stroke-width="1.2"/>
-        <text x="113" y="279" text-anchor="middle" font-size="17" font-weight="620" fill="#607383">可用状态核验</text>
-      </g>
-      <g data-layer="second-task" opacity="1">
-        <text x="367" y="157" text-anchor="middle" font-size="19" font-weight="690" fill="#273e50">信息与能源运营方</text>
-        <path d="M367 209v6" fill="none" stroke="#98a7b0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#98a7b0" transform="translate(367 215) rotate(90)"/>
-        <rect x="302" y="177" width="130" height="32" rx="5" fill="#eef1f3" stroke="#c4cdd3" stroke-width="1.2"/>
-        <text x="367" y="199" text-anchor="middle" font-size="17" font-weight="620" fill="#607383">资源安排</text>
-        <path d="M367 249v6" fill="none" stroke="#98a7b0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#98a7b0" transform="translate(367 255) rotate(90)"/>
-        <rect x="302" y="217" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
-        <text x="367" y="239" text-anchor="middle" font-size="17" font-weight="620" fill="white">资源供给</text>
-        <rect x="302" y="257" width="130" height="32" rx="5" fill="#eef1f3" stroke="#c4cdd3" stroke-width="1.2"/>
-        <text x="367" y="279" text-anchor="middle" font-size="17" font-weight="620" fill="#607383">供给质量核验</text>
-      </g>
+      <rect x="16.0" y="150" width="219.0" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="16.0" y="155" width="3" height="47" rx="1.5" fill="#365f90" stroke="none" stroke-width="2"/>
+      <text x="125.5" y="173" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">客货运输服务方</text>
+      <text x="125.5" y="196" text-anchor="middle" font-size="15" font-weight="570" fill="#365f90">提出运输需求</text>
+      <rect x="245.0" y="150" width="219.0" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="245.0" y="155" width="3" height="47" rx="1.5" fill="#087f78" stroke="none" stroke-width="2"/>
+      <text x="354.5" y="173" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">交通运行组织方</text>
+      <text x="354.5" y="196" text-anchor="middle" font-size="15" font-weight="570" fill="#087f78">提出运行需求</text>
       <g data-layer="dispatch" opacity="1">
-        <path d="M113 296v39h19" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(132 335) rotate(0)"/>
-        <path d="M367 296v39h-19" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(348 335) rotate(180)"/>
-        <rect x="135" y="315" width="210" height="41" rx="6" fill="#eef1f3" stroke="#607383" stroke-width="1.8"/>
-        <text x="240" y="342" text-anchor="middle" font-size="18" font-weight="660" fill="#607383">各专业人工配置资源</text>
-        <path d="M240 356v18" fill="none" stroke="#607383" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="240" cy="374" r="3" fill="#607383" stroke="none" stroke-width="2"/>
-        <path d="M240 374H113v46" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(113 420) rotate(90)"/>
-        <path d="M240 374H367v46" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(367 420) rotate(90)"/>
+        <path d="M123 223H357" fill="none" stroke="#607383" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M240 223v13" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(240 236) rotate(90)"/>
+        <path d="M123 208v15" fill="none" stroke="#607383" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+        <path d="M357 208v15" fill="none" stroke="#607383" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+        <rect x="113" y="238" width="254" height="36" rx="5" fill="#eef1f3" stroke="#607383" stroke-width="1.5"/>
+        <text x="240" y="262" text-anchor="middle" font-size="17" font-weight="660" fill="#607383">专业人员分别配置资源</text>
+        <path d="M240 274v15M56 289H424" fill="none" stroke="#607383" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M56 289V308" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(56 308) rotate(90)"/>
+        <path d="M148 289V308" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(148 308) rotate(90)"/>
+        <path d="M240 289V308" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(240 308) rotate(90)"/>
+        <path d="M332 289V308" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(332 308) rotate(90)"/>
+        <path d="M424 289V308" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(424 308) rotate(90)"/>
       </g>
-      <g data-layer="service-operation" opacity="1">
-        <path d="M57 470v24h109v-24M113 494v51" fill="none" stroke="#c4cdd3" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
-        <path d="M282 470v24h152v-24m-66 24v-24m0 24v51" fill="none" stroke="#c4cdd3" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
-        <use href="#bridge" color="#365f90" transform="translate(33 419.6) scale(0.6)"/>
-        <text x="57" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#365f90">交通空间</text>
-        <use href="#depot" color="#365f90" transform="translate(142 419.6) scale(0.6)"/>
-        <text x="166" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#365f90">场站设施</text>
-        <use href="#radio" color="#087f78" transform="translate(258 419.6) scale(0.6)"/>
-        <text x="282" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#087f78">通信</text>
-        <use href="#server" color="#087f78" transform="translate(344 419.6) scale(0.6)"/>
-        <text x="368" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#087f78">算力</text>
-        <use href="#power" color="#087f78" transform="translate(410 419.6) scale(0.6)"/>
-        <text x="434" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#087f78">能源</text>
-        <circle cx="113" cy="550" r="5" fill="white" stroke="#365f90" stroke-width="2"/>
-        <text x="113" y="582" text-anchor="middle" font-size="18" font-weight="665" fill="#273e50">客货运输</text>
-        <circle cx="368" cy="550" r="5" fill="white" stroke="#087f78" stroke-width="2"/>
-        <text x="368" y="582" text-anchor="middle" font-size="18" font-weight="665" fill="#273e50">交通运行</text>
+      <rect x="16.0" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="16.0" y="315" width="3" height="47" rx="1.5" fill="#365f90" stroke="none" stroke-width="2"/>
+      <text x="56.8" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">设施运营</text>
+      <text x="56.8" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#365f90">开放容量</text>
+      <rect x="107.6" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="107.6" y="315" width="3" height="47" rx="1.5" fill="#365f90" stroke="none" stroke-width="2"/>
+      <text x="148.39999999999998" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">设施运维</text>
+      <text x="148.39999999999998" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#365f90">作业窗口</text>
+      <rect x="199.2" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="199.2" y="315" width="3" height="47" rx="1.5" fill="#087f78" stroke="none" stroke-width="2"/>
+      <text x="240.0" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">能源运营</text>
+      <text x="240.0" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#087f78">可用功率</text>
+      <rect x="290.79999999999995" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="290.79999999999995" y="315" width="3" height="47" rx="1.5" fill="#087f78" stroke="none" stroke-width="2"/>
+      <text x="331.59999999999997" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">通信运营</text>
+      <text x="331.59999999999997" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#087f78">带宽时延</text>
+      <rect x="382.4" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="382.4" y="315" width="3" height="47" rx="1.5" fill="#795981" stroke="none" stroke-width="2"/>
+      <text x="423.2" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">算力运营</text>
+      <text x="423.2" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#795981">计算负荷</text>
+      <g data-layer="capacity-plan" opacity="1">
+        <path d="M16 389H464" fill="none" stroke="#d4dee3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="240" y="414" text-anchor="middle" font-size="17" font-weight="660" fill="#273e50">运输安排与各网可用时窗</text>
+        <rect x="39" y="431" width="13" height="11" rx="2" fill="#365f90" stroke="none" stroke-width="2"/>
+        <text x="58" y="441" text-anchor="start" font-size="14" font-weight="570" fill="#273e50">客货运输</text>
+        <rect x="167" y="431" width="13" height="11" rx="2" fill="#087f78" stroke="none" stroke-width="2"/>
+        <text x="186" y="441" text-anchor="start" font-size="14" font-weight="570" fill="#273e50">交通运行</text>
+        <rect x="295" y="431" width="13" height="11" rx="2" fill="#e5e8eb" stroke="#7c8d9a" stroke-width="1"/>
+        <text x="314" y="441" text-anchor="start" font-size="14" font-weight="570" fill="#273e50">设施运维占用</text>
+        <text x="124" y="481" text-anchor="end" font-size="16" font-weight="560" fill="#273e50">需求安排</text>
+        <rect x="136" y="469" width="300" height="15" rx="3" fill="#eef2f4" stroke="none" stroke-width="2"/>
+        <rect x="168" y="469" width="66" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="294" y="469" width="76" height="15" rx="3" fill="#087f78" stroke="none" stroke-width="2"/>
+        <text x="124" y="511" text-anchor="end" font-size="16" font-weight="560" fill="#273e50">设施开放</text>
+        <rect x="136" y="499" width="300" height="15" rx="3" fill="#eef2f4" stroke="none" stroke-width="2"/>
+        <rect x="158" y="499" width="102" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="281" y="499" width="62" height="15" rx="3" fill="#087f78" stroke="none" stroke-width="2"/>
+        <rect x="259" y="499" width="24" height="15" rx="2" fill="#e5e8eb" stroke="#7c8d9a" stroke-width="1"/>
+        <path d="M262 511l5-9" fill="none" stroke="#8b99a4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M268 511l5-9" fill="none" stroke="#8b99a4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M274 511l5-9" fill="none" stroke="#8b99a4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="124" y="541" text-anchor="end" font-size="16" font-weight="560" fill="#273e50">能源供给</text>
+        <rect x="136" y="529" width="300" height="15" rx="3" fill="#eef2f4" stroke="none" stroke-width="2"/>
+        <rect x="195" y="529" width="44" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="300" y="529" width="51" height="15" rx="3" fill="#087f78" stroke="none" stroke-width="2"/>
+        <text x="124" y="571" text-anchor="end" font-size="16" font-weight="560" fill="#273e50">通信与算力</text>
+        <rect x="136" y="559" width="300" height="15" rx="3" fill="#eef2f4" stroke="none" stroke-width="2"/>
+        <rect x="166" y="559" width="60" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="287" y="559" width="94" height="15" rx="3" fill="#087f78" stroke="none" stroke-width="2"/>
+        <path d="M136 590H433" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(433 590) rotate(0)"/>
+        <text x="183" y="614" text-anchor="middle" font-size="15" font-weight="560" fill="#607383">服务时段</text>
       </g>
-      <text x="240" y="661" text-anchor="middle" font-size="19" font-weight="650" fill="#607383">单项监测与作业，资源分别配置</text>
+      <text x="240" y="652" text-anchor="middle" font-size="18" font-weight="650" fill="#607383">按专业分别安排，人工衔接</text>
     </g>
     <g data-stage="2" transform="translate(480 0)">
-      <g data-layer="first-task" opacity="1">
-        <text x="113" y="157" text-anchor="middle" font-size="19" font-weight="690" fill="#273e50">交通设施运营方</text>
-        <rect x="42" y="170" width="142" height="125" rx="9" fill="#f3f6fa" stroke="#365f90" stroke-width="1.7"/>
-        <path d="M113 209v6" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(113 215) rotate(90)"/>
-        <rect x="48" y="177" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
-        <text x="113" y="199" text-anchor="middle" font-size="17" font-weight="620" fill="white">容量评估</text>
-        <path d="M113 249v6" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(113 255) rotate(90)"/>
-        <rect x="48" y="217" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
-        <text x="113" y="239" text-anchor="middle" font-size="17" font-weight="620" fill="white">设施运维</text>
-        <rect x="48" y="257" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
-        <text x="113" y="279" text-anchor="middle" font-size="17" font-weight="620" fill="white">可用状态核验</text>
-      </g>
-      <g data-layer="second-task" opacity="1">
-        <text x="367" y="157" text-anchor="middle" font-size="19" font-weight="690" fill="#273e50">信息与能源运营方</text>
-        <rect x="296" y="170" width="142" height="125" rx="9" fill="#f4f9f8" stroke="#087f78" stroke-width="1.7"/>
-        <path d="M367 209v6" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(367 215) rotate(90)"/>
-        <rect x="302" y="177" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
-        <text x="367" y="199" text-anchor="middle" font-size="17" font-weight="620" fill="white">资源安排</text>
-        <path d="M367 249v6" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(367 255) rotate(90)"/>
-        <rect x="302" y="217" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
-        <text x="367" y="239" text-anchor="middle" font-size="17" font-weight="620" fill="white">资源供给</text>
-        <rect x="302" y="257" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
-        <text x="367" y="279" text-anchor="middle" font-size="17" font-weight="620" fill="white">供给质量核验</text>
-      </g>
+      <rect x="16.0" y="150" width="219.0" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="16.0" y="155" width="3" height="47" rx="1.5" fill="#365f90" stroke="none" stroke-width="2"/>
+      <text x="125.5" y="173" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">客货运输服务方</text>
+      <text x="125.5" y="196" text-anchor="middle" font-size="15" font-weight="570" fill="#365f90">委托保障能力</text>
+      <rect x="245.0" y="150" width="219.0" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="245.0" y="155" width="3" height="47" rx="1.5" fill="#087f78" stroke="none" stroke-width="2"/>
+      <text x="354.5" y="173" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">交通运行组织方</text>
+      <text x="354.5" y="196" text-anchor="middle" font-size="15" font-weight="570" fill="#087f78">委托运行保障</text>
       <g data-layer="dispatch" opacity="1">
-        <path d="M113 296v39h19" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(132 335) rotate(0)"/>
-        <path d="M367 296v39h-19" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(348 335) rotate(180)"/>
-        <rect x="135" y="315" width="210" height="41" rx="6" fill="#e7eff8" stroke="#365f90" stroke-width="1.8"/>
-        <text x="240" y="342" text-anchor="middle" font-size="18" font-weight="660" fill="#365f90">设施与资源调度</text>
-        <path d="M240 356v18" fill="none" stroke="#365f90" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="240" cy="374" r="3" fill="#365f90" stroke="none" stroke-width="2"/>
-        <path d="M240 374H113v46" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(113 420) rotate(90)"/>
-        <path d="M240 374H367v46" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(367 420) rotate(90)"/>
+        <path d="M123 223H357" fill="none" stroke="#365f90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M240 223v13" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(240 236) rotate(90)"/>
+        <path d="M123 208v15" fill="none" stroke="#365f90" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M357 208v15" fill="none" stroke="#365f90" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="113" y="238" width="254" height="36" rx="5" fill="#e9f0f8" stroke="#365f90" stroke-width="1.5"/>
+        <text x="240" y="262" text-anchor="middle" font-size="17" font-weight="660" fill="#365f90">按保障任务联合预留、核验资源</text>
+        <path d="M240 274v15M56 289H424" fill="none" stroke="#365f90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M56 289V308" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(56 308) rotate(90)"/>
+        <path d="M148 289V308" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(148 308) rotate(90)"/>
+        <path d="M240 289V308" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(240 308) rotate(90)"/>
+        <path d="M332 289V308" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(332 308) rotate(90)"/>
+        <path d="M424 289V308" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(424 308) rotate(90)"/>
+        <path d="M452 308v-52h-82" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(370 256) rotate(180)"/>
+        <text x="409" y="248" text-anchor="middle" font-size="14" font-weight="560" fill="#087f78">容量反馈</text>
       </g>
-      <g data-layer="service-operation" opacity="1">
-        <path d="M57 470v24h109v-24M113 494v51" fill="none" stroke="#365f90" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M282 470v24h152v-24m-66 24v-24m0 24v51" fill="none" stroke="#087f78" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <use href="#bridge" color="#365f90" transform="translate(33 419.6) scale(0.6)"/>
-        <text x="57" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#365f90">交通空间</text>
-        <use href="#depot" color="#365f90" transform="translate(142 419.6) scale(0.6)"/>
-        <text x="166" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#365f90">场站设施</text>
-        <use href="#radio" color="#087f78" transform="translate(258 419.6) scale(0.6)"/>
-        <text x="282" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#087f78">通信</text>
-        <use href="#server" color="#087f78" transform="translate(344 419.6) scale(0.6)"/>
-        <text x="368" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#087f78">算力</text>
-        <use href="#power" color="#087f78" transform="translate(410 419.6) scale(0.6)"/>
-        <text x="434" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#087f78">能源</text>
-        <path d="M166 494H282" fill="none" stroke="#a7b6c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
-        <text x="222" y="484" text-anchor="middle" font-size="14" font-weight="550" fill="#607383">协议接口</text>
-        <circle cx="113" cy="550" r="5" fill="white" stroke="#365f90" stroke-width="2"/>
-        <text x="113" y="582" text-anchor="middle" font-size="18" font-weight="665" fill="#273e50">客货运输</text>
-        <circle cx="368" cy="550" r="5" fill="white" stroke="#087f78" stroke-width="2"/>
-        <text x="368" y="582" text-anchor="middle" font-size="18" font-weight="665" fill="#273e50">交通运行</text>
+      <rect x="16.0" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="16.0" y="315" width="3" height="47" rx="1.5" fill="#365f90" stroke="none" stroke-width="2"/>
+      <text x="56.8" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">设施运营</text>
+      <text x="56.8" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#365f90">开放容量</text>
+      <rect x="107.6" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="107.6" y="315" width="3" height="47" rx="1.5" fill="#365f90" stroke="none" stroke-width="2"/>
+      <text x="148.39999999999998" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">设施运维</text>
+      <text x="148.39999999999998" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#365f90">作业窗口</text>
+      <rect x="199.2" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="199.2" y="315" width="3" height="47" rx="1.5" fill="#087f78" stroke="none" stroke-width="2"/>
+      <text x="240.0" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">能源运营</text>
+      <text x="240.0" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#087f78">可用功率</text>
+      <rect x="290.79999999999995" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="290.79999999999995" y="315" width="3" height="47" rx="1.5" fill="#087f78" stroke="none" stroke-width="2"/>
+      <text x="331.59999999999997" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">通信运营</text>
+      <text x="331.59999999999997" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#087f78">带宽时延</text>
+      <rect x="382.4" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="382.4" y="315" width="3" height="47" rx="1.5" fill="#795981" stroke="none" stroke-width="2"/>
+      <text x="423.2" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">算力运营</text>
+      <text x="423.2" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#795981">计算负荷</text>
+      <g data-layer="capacity-plan" opacity="1">
+        <path d="M16 389H464" fill="none" stroke="#d4dee3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="240" y="414" text-anchor="middle" font-size="17" font-weight="660" fill="#273e50">运输安排与各网可用时窗</text>
+        <rect x="39" y="431" width="13" height="11" rx="2" fill="#365f90" stroke="none" stroke-width="2"/>
+        <text x="58" y="441" text-anchor="start" font-size="14" font-weight="570" fill="#273e50">客货运输</text>
+        <rect x="167" y="431" width="13" height="11" rx="2" fill="#087f78" stroke="none" stroke-width="2"/>
+        <text x="186" y="441" text-anchor="start" font-size="14" font-weight="570" fill="#273e50">交通运行</text>
+        <rect x="295" y="431" width="13" height="11" rx="2" fill="#e5e8eb" stroke="#7c8d9a" stroke-width="1"/>
+        <text x="314" y="441" text-anchor="start" font-size="14" font-weight="570" fill="#273e50">设施运维占用</text>
+        <text x="124" y="481" text-anchor="end" font-size="16" font-weight="560" fill="#273e50">需求安排</text>
+        <rect x="136" y="469" width="300" height="15" rx="3" fill="#eef2f4" stroke="none" stroke-width="2"/>
+        <rect x="168" y="469" width="92" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="292" y="469" width="91" height="15" rx="3" fill="#087f78" stroke="none" stroke-width="2"/>
+        <text x="124" y="511" text-anchor="end" font-size="16" font-weight="560" fill="#273e50">设施开放</text>
+        <rect x="136" y="499" width="300" height="15" rx="3" fill="#eef2f4" stroke="none" stroke-width="2"/>
+        <rect x="168" y="499" width="92" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="292" y="499" width="91" height="15" rx="3" fill="#087f78" stroke="none" stroke-width="2"/>
+        <rect x="263" y="499" width="24" height="15" rx="2" fill="#e5e8eb" stroke="#7c8d9a" stroke-width="1"/>
+        <path d="M266 511l5-9" fill="none" stroke="#8b99a4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M272 511l5-9" fill="none" stroke="#8b99a4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M278 511l5-9" fill="none" stroke="#8b99a4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="124" y="541" text-anchor="end" font-size="16" font-weight="560" fill="#273e50">能源供给</text>
+        <rect x="136" y="529" width="300" height="15" rx="3" fill="#eef2f4" stroke="none" stroke-width="2"/>
+        <rect x="168" y="529" width="92" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="292" y="529" width="91" height="15" rx="3" fill="#087f78" stroke="none" stroke-width="2"/>
+        <text x="124" y="571" text-anchor="end" font-size="16" font-weight="560" fill="#273e50">通信与算力</text>
+        <rect x="136" y="559" width="300" height="15" rx="3" fill="#eef2f4" stroke="none" stroke-width="2"/>
+        <rect x="168" y="559" width="92" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="292" y="559" width="91" height="15" rx="3" fill="#087f78" stroke="none" stroke-width="2"/>
+        <path d="M136 590H433" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(433 590) rotate(0)"/>
+        <text x="183" y="614" text-anchor="middle" font-size="15" font-weight="560" fill="#607383">服务时段</text>
       </g>
+      <text x="240" y="652" text-anchor="middle" font-size="18" font-weight="650" fill="#607383">各网为同一任务兑现保障窗口</text>
       <g data-tech-id="infrastructure-supply-1" data-tech-code="1" data-tech-category="近期研发对象" data-tech-conditions="物理 信息" role="button" tabindex="0" aria-label="自感知可更换设施构件">
         <title>自感知可更换设施构件</title>
-        <desc>以嵌入式感知获取构件状态，通过模块化接口支持检测、更换和可用能力核验。</desc>
-        <rect x="32" y="415" width="55" height="46" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
-        <circle cx="82" cy="426" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
-        <text x="82" y="430.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
+        <desc>以嵌入式感知识别构件状态，使设施运营方能够核定并更新可供任务使用的容量。</desc>
+        <rect x="16" y="310" width="81" height="57" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
+        <circle cx="93" cy="314" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
+        <text x="93" y="318.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
       </g>
       <g data-tech-id="infrastructure-supply-2" data-tech-code="2" data-tech-category="近期研发对象" data-tech-conditions="物理 信息 组织" role="button" tabindex="0" aria-label="算网能保障智能体">
         <title>算网能保障智能体</title>
-        <desc>根据运输及运行任务的时延、计算负荷和能量需求，预留通信、算力与能源容量，核验实际供给。</desc>
-        <rect x="302" y="177" width="130" height="32" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
-        <circle cx="431" cy="178" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
-        <text x="431" y="182.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
+        <desc>综合时延、计算负荷和能源需求，联合预留资源并核验一项保障任务实际获得的能力。</desc>
+        <rect x="113" y="238" width="254" height="36" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
+        <circle cx="364" cy="240" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
+        <text x="364" y="244.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
       </g>
       <g data-tech-id="infrastructure-supply-3" data-tech-code="3" data-tech-category="近期研发对象" data-tech-conditions="物理 信息 组织" role="button" tabindex="0" aria-label="自主巡检维护机器人">
         <title>自主巡检维护机器人</title>
-        <desc>开展设施状态巡检与授权范围内的维护作业，复检并反馈设施可用状态。</desc>
-        <rect x="48" y="217" width="130" height="32" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
-        <circle cx="177" cy="218" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
-        <text x="177" y="222.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
+        <desc>在授权时窗内执行检测与维护作业，复检并反馈设施恢复的有效服务能力。</desc>
+        <rect x="108" y="310" width="81" height="57" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
+        <circle cx="184" cy="314" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
+        <text x="184" y="318.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
       </g>
-      <text x="240" y="661" text-anchor="middle" font-size="19" font-weight="650" fill="#607383">各网按任务预留容量、核验供给</text>
     </g>
     <g data-stage="3" transform="translate(960 0)">
-      <g data-layer="first-task" opacity="1">
-        <text x="113" y="157" text-anchor="middle" font-size="19" font-weight="690" fill="#273e50">交通设施运营方</text>
-        <rect x="42" y="170" width="142" height="125" rx="9" fill="#f3f6fa" stroke="#365f90" stroke-width="1.7"/>
-        <path d="M113 209v6" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(113 215) rotate(90)"/>
-        <rect x="48" y="177" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
-        <text x="113" y="199" text-anchor="middle" font-size="17" font-weight="620" fill="white">容量评估</text>
-        <path d="M113 249v6" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(113 255) rotate(90)"/>
-        <rect x="48" y="217" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
-        <text x="113" y="239" text-anchor="middle" font-size="17" font-weight="620" fill="white">设施运维</text>
-        <rect x="48" y="257" width="130" height="32" rx="5" fill="#365f90" stroke="#365f90" stroke-width="1.2"/>
-        <text x="113" y="279" text-anchor="middle" font-size="17" font-weight="620" fill="white">可用状态核验</text>
-      </g>
-      <g data-layer="second-task" opacity="1">
-        <text x="367" y="157" text-anchor="middle" font-size="19" font-weight="690" fill="#273e50">信息与能源运营方</text>
-        <rect x="296" y="170" width="142" height="125" rx="9" fill="#f4f9f8" stroke="#087f78" stroke-width="1.7"/>
-        <path d="M367 209v6" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(367 215) rotate(90)"/>
-        <rect x="302" y="177" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
-        <text x="367" y="199" text-anchor="middle" font-size="17" font-weight="620" fill="white">资源安排</text>
-        <path d="M367 249v6" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(367 255) rotate(90)"/>
-        <rect x="302" y="217" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
-        <text x="367" y="239" text-anchor="middle" font-size="17" font-weight="620" fill="white">资源供给</text>
-        <rect x="302" y="257" width="130" height="32" rx="5" fill="#087f78" stroke="#087f78" stroke-width="1.2"/>
-        <text x="367" y="279" text-anchor="middle" font-size="17" font-weight="620" fill="white">供给质量核验</text>
-      </g>
+      <rect x="16.0" y="150" width="219.0" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="16.0" y="155" width="3" height="47" rx="1.5" fill="#365f90" stroke="none" stroke-width="2"/>
+      <text x="125.5" y="173" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">客货运输服务方</text>
+      <text x="125.5" y="196" text-anchor="middle" font-size="15" font-weight="570" fill="#365f90">协商运输规模与时段</text>
+      <rect x="245.0" y="150" width="219.0" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="245.0" y="155" width="3" height="47" rx="1.5" fill="#087f78" stroke="none" stroke-width="2"/>
+      <text x="354.5" y="173" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">交通运行组织方</text>
+      <text x="354.5" y="196" text-anchor="middle" font-size="15" font-weight="570" fill="#087f78">协商通行容量与时窗</text>
       <g data-layer="direct-agreement" opacity="1">
-        <text x="240" y="207" text-anchor="middle" font-size="16" font-weight="680" fill="#087f78">供给协商</text>
-        <path d="M188 228H292" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(292 228) rotate(0)"/>
-        <path d="M292 228H188" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(188 228) rotate(180)"/>
-        <path d="M113 296v124" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(113 420) rotate(90)"/>
-        <path d="M367 296v124" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(367 420) rotate(90)"/>
+        <text x="240" y="257" text-anchor="middle" font-size="17" font-weight="650" fill="#087f78">需求与供给双方协商调整</text>
+        <path d="M123 208V229" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(123 229) rotate(90)"/>
+        <path d="M119 215l4-7 4 7" fill="none" stroke="#087f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M357 208V229" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(357 229) rotate(90)"/>
+        <path d="M353 215l4-7 4 7" fill="none" stroke="#087f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M56 276V308" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(56 308) rotate(90)"/>
+        <path d="M52 283l4-7 4 7" fill="none" stroke="#087f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M148 276V308" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(148 308) rotate(90)"/>
+        <path d="M144 283l4-7 4 7" fill="none" stroke="#087f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M240 276V308" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(240 308) rotate(90)"/>
+        <path d="M236 283l4-7 4 7" fill="none" stroke="#087f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M332 276V308" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(332 308) rotate(90)"/>
+        <path d="M328 283l4-7 4 7" fill="none" stroke="#087f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M424 276V308" fill="none" stroke="#087f78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#087f78" transform="translate(424 308) rotate(90)"/>
+        <path d="M420 283l4-7 4 7" fill="none" stroke="#087f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M123 229H357" fill="none" stroke="#087f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M129 225l-6 4 6 4m222 -8 6 4-6 4" fill="none" stroke="#087f78" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M56 276H424" fill="none" stroke="#087f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M62 272l-6 4 6 4m356 -8 6 4-6 4" fill="none" stroke="#087f78" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M123 229L56 276M357 229L424 276" fill="none" stroke="#087f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
-      <g data-layer="service-operation" opacity="1">
-        <path d="M57 470v24h109v-24M113 494v51" fill="none" stroke="#365f90" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M282 470v24h152v-24m-66 24v-24m0 24v51" fill="none" stroke="#087f78" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <use href="#bridge" color="#365f90" transform="translate(33 419.6) scale(0.6)"/>
-        <text x="57" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#365f90">交通空间</text>
-        <use href="#depot" color="#365f90" transform="translate(142 419.6) scale(0.6)"/>
-        <text x="166" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#365f90">场站设施</text>
-        <use href="#radio" color="#087f78" transform="translate(258 419.6) scale(0.6)"/>
-        <text x="282" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#087f78">通信</text>
-        <use href="#server" color="#087f78" transform="translate(344 419.6) scale(0.6)"/>
-        <text x="368" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#087f78">算力</text>
-        <use href="#power" color="#087f78" transform="translate(410 419.6) scale(0.6)"/>
-        <text x="434" y="472" text-anchor="middle" font-size="15" font-weight="630" fill="#087f78">能源</text>
-        <path d="M166 494H282" fill="none" stroke="#087f78" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-        <text x="222" y="484" text-anchor="middle" font-size="14" font-weight="630" fill="#273e50">容量互认</text>
-        <path d="M113 494Q180 508 356 552" fill="none" stroke="#365f90" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M368 494Q296 511 125 552" fill="none" stroke="#087f78" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="113" cy="550" r="5" fill="white" stroke="#365f90" stroke-width="2"/>
-        <text x="113" y="582" text-anchor="middle" font-size="18" font-weight="665" fill="#273e50">客货运输</text>
-        <circle cx="368" cy="550" r="5" fill="white" stroke="#087f78" stroke-width="2"/>
-        <text x="368" y="582" text-anchor="middle" font-size="18" font-weight="665" fill="#273e50">交通运行</text>
+      <rect x="16.0" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="16.0" y="315" width="3" height="47" rx="1.5" fill="#365f90" stroke="none" stroke-width="2"/>
+      <text x="56.8" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">设施运营</text>
+      <text x="56.8" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#365f90">开放容量</text>
+      <rect x="107.6" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="107.6" y="315" width="3" height="47" rx="1.5" fill="#365f90" stroke="none" stroke-width="2"/>
+      <text x="148.39999999999998" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">设施运维</text>
+      <text x="148.39999999999998" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#365f90">作业窗口</text>
+      <rect x="199.2" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="199.2" y="315" width="3" height="47" rx="1.5" fill="#087f78" stroke="none" stroke-width="2"/>
+      <text x="240.0" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">能源运营</text>
+      <text x="240.0" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#087f78">可用功率</text>
+      <rect x="290.79999999999995" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="290.79999999999995" y="315" width="3" height="47" rx="1.5" fill="#087f78" stroke="none" stroke-width="2"/>
+      <text x="331.59999999999997" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">通信运营</text>
+      <text x="331.59999999999997" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#087f78">带宽时延</text>
+      <rect x="382.4" y="310" width="81.6" height="57" rx="6" fill="#f7f9fa" stroke="#d0dbe1" stroke-width="1.2"/>
+      <rect x="382.4" y="315" width="3" height="47" rx="1.5" fill="#795981" stroke="none" stroke-width="2"/>
+      <text x="423.2" y="333" text-anchor="middle" font-size="17" font-weight="690" fill="#273e50">算力运营</text>
+      <text x="423.2" y="356" text-anchor="middle" font-size="15" font-weight="570" fill="#795981">计算负荷</text>
+      <g data-layer="capacity-plan" opacity="1">
+        <path d="M16 389H464" fill="none" stroke="#d4dee3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="240" y="414" text-anchor="middle" font-size="17" font-weight="660" fill="#273e50">运输安排与各网可用时窗</text>
+        <rect x="39" y="431" width="13" height="11" rx="2" fill="#365f90" stroke="none" stroke-width="2"/>
+        <text x="58" y="441" text-anchor="start" font-size="14" font-weight="570" fill="#273e50">客货运输</text>
+        <rect x="167" y="431" width="13" height="11" rx="2" fill="#087f78" stroke="none" stroke-width="2"/>
+        <text x="186" y="441" text-anchor="start" font-size="14" font-weight="570" fill="#273e50">交通运行</text>
+        <rect x="295" y="431" width="13" height="11" rx="2" fill="#e5e8eb" stroke="#7c8d9a" stroke-width="1"/>
+        <text x="314" y="441" text-anchor="start" font-size="14" font-weight="570" fill="#273e50">设施运维占用</text>
+        <text x="124" y="481" text-anchor="end" font-size="16" font-weight="560" fill="#273e50">需求安排</text>
+        <rect x="136" y="469" width="300" height="15" rx="3" fill="#eef2f4" stroke="none" stroke-width="2"/>
+        <rect x="156" y="469" width="64" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="282" y="469" width="38" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="328" y="469" width="78" height="15" rx="3" fill="#087f78" stroke="none" stroke-width="2"/>
+        <text x="124" y="511" text-anchor="end" font-size="16" font-weight="560" fill="#273e50">设施开放</text>
+        <rect x="136" y="499" width="300" height="15" rx="3" fill="#eef2f4" stroke="none" stroke-width="2"/>
+        <rect x="150" y="499" width="74" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="279" y="499" width="43" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="325" y="499" width="84" height="15" rx="3" fill="#087f78" stroke="none" stroke-width="2"/>
+        <rect x="228" y="499" width="38" height="15" rx="2" fill="#e5e8eb" stroke="#7c8d9a" stroke-width="1"/>
+        <path d="M231 511l5-9" fill="none" stroke="#8b99a4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M237 511l5-9" fill="none" stroke="#8b99a4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M243 511l5-9" fill="none" stroke="#8b99a4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M249 511l5-9" fill="none" stroke="#8b99a4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M255 511l5-9" fill="none" stroke="#8b99a4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M261 511l5-9" fill="none" stroke="#8b99a4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="124" y="541" text-anchor="end" font-size="16" font-weight="560" fill="#273e50">能源供给</text>
+        <rect x="136" y="529" width="300" height="15" rx="3" fill="#eef2f4" stroke="none" stroke-width="2"/>
+        <rect x="152" y="529" width="71" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="274" y="529" width="52" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="326" y="529" width="88" height="15" rx="3" fill="#087f78" stroke="none" stroke-width="2"/>
+        <text x="124" y="571" text-anchor="end" font-size="16" font-weight="560" fill="#273e50">通信与算力</text>
+        <rect x="136" y="559" width="300" height="15" rx="3" fill="#eef2f4" stroke="none" stroke-width="2"/>
+        <rect x="150" y="559" width="76" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="277" y="559" width="47" height="15" rx="3" fill="#365f90" stroke="none" stroke-width="2"/>
+        <rect x="324" y="559" width="84" height="15" rx="3" fill="#087f78" stroke="none" stroke-width="2"/>
+        <path d="M136 590H433" fill="none" stroke="#607383" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8 -5L2 0l-10 5Z" fill="#607383" transform="translate(433 590) rotate(0)"/>
+        <text x="183" y="614" text-anchor="middle" font-size="15" font-weight="560" fill="#607383">服务时段</text>
+        <path d="M278 560h44v13h-44Z" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+        <path d="M298 575v18l15 10" fill="none" stroke="#779099" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="320" y="610" text-anchor="start" font-size="15" font-weight="600" fill="#087f78">替代节点供给</text>
       </g>
-      <text x="240" y="661" text-anchor="middle" font-size="19" font-weight="650" fill="#087f78">按运输需求跨网调配可用容量</text>
+      <text x="240" y="652" text-anchor="middle" font-size="18" font-weight="650" fill="#087f78">运输计划与跨网供给共同调整</text>
     </g>
     <path d="M480 144v520" fill="none" stroke="#d2dbe0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
     <path d="M960 144v520" fill="none" stroke="#d2dbe0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
     <g transform="translate(0 72)">
       <path d="M16 607h1408" fill="none" stroke="#d6dee3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-      <rect x="410" y="623" width="14" height="14" rx="2" fill="#365f90" stroke="none" stroke-width="2"/>
-      <rect x="428" y="623" width="14" height="14" rx="2" fill="#087f78" stroke="none" stroke-width="2"/>
-      <text x="452" y="636" text-anchor="start" font-size="16" font-weight="540" fill="#607383">自主决策与执行</text>
-      <rect x="816" y="623" width="14" height="14" rx="2" fill="#eef1f3" stroke="#c4cdd3" stroke-width="1.2"/>
-      <text x="840" y="636" text-anchor="start" font-size="16" font-weight="540" fill="#607383">人工组织与决策</text>
+      <path d="M80 630h32" fill="none" stroke="#607383" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+      <text x="122" y="636" text-anchor="start" font-size="16" font-weight="540" fill="#607383">人工衔接</text>
+      <path d="M316 630h32" fill="none" stroke="#365f90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-8 -5L2 0l-10 5Z" fill="#365f90" transform="translate(348 630) rotate(0)"/>
+      <text x="362" y="636" text-anchor="start" font-size="16" font-weight="540" fill="#607383">委托与执行</text>
+      <path d="M592 630H632" fill="none" stroke="#087f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M598 626l-6 4 6 4m28 -8 6 4-6 4" fill="none" stroke="#087f78" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="646" y="636" text-anchor="start" font-size="16" font-weight="540" fill="#607383">协商与反馈</text>
+      <text x="1398" y="636" text-anchor="end" font-size="16" font-weight="550" fill="#607383">时窗为运行机制示意</text>
     </g>
   </g>
 </svg>
