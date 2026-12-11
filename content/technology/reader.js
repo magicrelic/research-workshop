@@ -107,7 +107,7 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
       const research = JSON.parse(point.dataset.research);
       const details = document.createElement('dl');
       details.className = 'research-details';
-      for (const [key, name] of [['object', '研发对象'], ['breakthrough', '突破重点']]) {
+      for (const [key, name] of [['change', '场景变化'], ['outcome', '研发产出'], ['breakthrough', '关键突破']]) {
         if (!research[key]) continue;
         const term = document.createElement('dt');
         term.textContent = name;
