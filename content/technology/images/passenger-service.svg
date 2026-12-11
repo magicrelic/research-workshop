@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="814" viewBox="0 0 1800 814" role="img" aria-label="客运三个自主阶段">
-  <title>客运三个自主阶段</title>
-  <desc>同一浅灰空间底图上的三个阶段均明确呈现道路、轨道、水路与民航。第一阶段在四类既有方式中高亮局部自主作业。第二阶段增加自主接驳与高速运输装备、限定场景低空载运及局部胶囊接驳，两组任务自主履约并由交通系统协调。第三阶段服务、载运、枢纽和交通资源通过双向关系协商需求与容量，道路、轨道及胶囊载具按需组合，枢纽协调接续，管理转向公共治理与监督。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="990" viewBox="0 0 1920 990" role="img" aria-label="客运三个自主阶段的主体与协作关系">
+  <title>客运三个自主阶段的主体与协作关系</title>
+  <desc>客运服务、道路客运、轨道客运、水路客运、航空客运、枢纽接续及交通运行在三个阶段保持对应。环节自主时人工组合行程，各方式分别安排运力与接续，载运等局部作业自主执行。任务自主时围绕完整出行目标组织各段运力、载运与接续，并与独立的交通运行调控交换需求和通行引导。体系自主时各客运主体直接协商运力和接续，交通运行参与通行安排协调，需求与服务双向适配。道路、轨道、水路和航空贯穿三个阶段，自主接驳、新一代高速运输及低空载运在后续阶段纳入。</desc>
   <defs>
     <g id="bus">
       <path d="M4 41V16q0-6 6-6h52l12 11v20Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
@@ -21,376 +21,298 @@
     <g id="plane">
       <path d="M4 29l26-6 15-20 7 1-7 21 21-2 8-6 4 1-5 12-28 5-13 16-6-1 6-16-25 2Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="hub">
-      <path d="M3 24L40 6l36 18ZM9 26h61v22H9Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M19 32h16m-5-4 5 4-5 4m28 5H42m5-4-5 4 5 4M4 51h71" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
   </defs>
   <defs>
-    <g id="pod">
+    <g id="passenger-pod">
       <path d="M5 39V21Q5 7 22 7h30q15 0 18 17v15Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M13 16h47v16H13ZM38 16v16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="19" cy="42" r="5" fill="currentColor" stroke="none" stroke-width="2"/>
       <circle cx="58" cy="42" r="5" fill="currentColor" stroke="none" stroke-width="2"/>
     </g>
-    <g id="express">
+    <g id="passenger-express">
       <path d="M3 38V22q0-11 18-11h29q9 0 14 7l13 15q4 5-5 5Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M12 18h36l12 11H12ZM6 45h68" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="21" cy="39" r="3.5" fill="currentColor" stroke="none" stroke-width="2"/>
       <circle cx="57" cy="39" r="3.5" fill="currentColor" stroke="none" stroke-width="2"/>
     </g>
-    <g id="autonomous-ferry">
-      <path d="M3 34h73L63 46H16Zm11-4V19h48v11ZM23 17V9h26v8Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M22 23h10m5 0h10m5 0h5M4 50q9-4 18 0t18 0 18 0 16 0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M36 8V2m-7 1q7-6 14 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <g id="vtol">
+    <g id="passenger-vtol">
       <path d="M22 30l9-16h18l9 16-10 10H32Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M29 23 9 12m42 11 20-11M29 33 9 44m42-11 20 11M8 6v12m-7-6h14M71 6v12m-7-6h14M8 38v12m-7-6h14M71 38v12m-7-6h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="capsule">
-      <path d="M9 38V24q0-14 20-14h22q20 0 20 14v14Z" fill="#fafafa" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M20 18h39v13H20ZM5 44h70" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <marker id="peer-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M1 1L9 5 1 9Z" fill="#7951aa"/>
-    </marker>
   </defs>
   <defs>
-    <g id="passenger-base">
-      <rect x="15" y="106" width="570" height="658" rx="17" fill="#f2f4f5" stroke="none" stroke-width="2"/>
-      <rect x="32" y="355" width="58" height="40" rx="5" fill="#e8edef" stroke="none" stroke-width="2"/>
-      <rect x="32" y="476" width="62" height="51" rx="5" fill="#e8edef" stroke="none" stroke-width="2"/>
-      <rect x="107" y="236" width="35" height="46" rx="5" fill="#e8edef" stroke="none" stroke-width="2"/>
-      <rect x="489" y="355" width="71" height="35" rx="5" fill="#e8edef" stroke="none" stroke-width="2"/>
-      <rect x="499" y="476" width="59" height="50" rx="5" fill="#e8edef" stroke="none" stroke-width="2"/>
-      <rect x="456" y="240" width="42" height="35" rx="5" fill="#e8edef" stroke="none" stroke-width="2"/>
-      <path d="M138 669Q273 630 459 665L469 683Q282 654 128 691Z" fill="#e3ebee" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M57 300Q112 300 153 425" fill="none" stroke="#d9e1e5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M57 594Q112 594 153 425" fill="none" stroke="#d9e1e5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M447 425Q488 300 543 300" fill="none" stroke="#d9e1e5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M447 425Q488 594 543 594" fill="none" stroke="#d9e1e5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425H447" fill="none" stroke="#d9e1e5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425Q188 510 247 510H310Q413 510 447 425" fill="none" stroke="#d9e1e5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425Q165 659 247 659H310Q435 659 447 425" fill="none" stroke="#d9e1e5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425Q165 269 247 269H310Q435 269 447 425" fill="none" stroke="#d9e1e5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
-      <path d="M153 425Q212 349 333 349H377Q424 349 447 425" fill="none" stroke="#eaedef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
-      <path d="M153 425Q202 582 333 582H377Q424 582 447 425" fill="none" stroke="#eaedef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
-    </g>
+    <marker id="passenger-arrow-386ba8" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1 1L9 5 1 9Z" fill="#386ba8"/>
+    </marker>
+    <marker id="passenger-arrow-008774" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1 1L9 5 1 9Z" fill="#008774"/>
+    </marker>
+    <marker id="passenger-arrow-7951aa" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1 1L9 5 1 9Z" fill="#7951aa"/>
+    </marker>
+    <marker id="passenger-arrow-8b9ca8" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1 1L9 5 1 9Z" fill="#8b9ca8"/>
+    </marker>
   </defs>
   <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
-    <rect x="0" y="0" width="1800" height="814" rx="0" fill="white" stroke="none" stroke-width="2"/>
+    <rect x="0" y="0" width="1920" height="990" rx="0" fill="white" stroke="none" stroke-width="2"/>
     <g data-stage="1" transform="translate(0 0)">
-      <text x="300" y="44" text-anchor="middle" font-size="34" font-weight="730" fill="#273e50">环节自主</text>
-      <use href="#passenger-base"/>
-      <path d="M232 269h88" fill="none" stroke="#e6effa" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M232 269h88" fill="none" stroke="#386ba8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M232 425h88" fill="none" stroke="#e6effa" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M232 425h88" fill="none" stroke="#386ba8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M232 510h88" fill="none" stroke="#e6effa" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M232 510h88" fill="none" stroke="#386ba8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M232 659h88" fill="none" stroke="#e6effa" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M232 659h88" fill="none" stroke="#386ba8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="153" cy="425" r="23" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <use href="#hub" color="#596e7c" transform="translate(133.8 410.08) scale(0.48)"/>
-      <text x="153" y="468" text-anchor="middle" font-size="19" font-weight="620" fill="#596e7c">枢纽接续</text>
-      <circle cx="447" cy="425" r="23" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <use href="#hub" color="#596e7c" transform="translate(427.8 410.08) scale(0.48)"/>
-      <text x="447" y="468" text-anchor="middle" font-size="19" font-weight="620" fill="#596e7c">枢纽接续</text>
-      <circle cx="57" cy="300" r="6" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <circle cx="57" cy="266" r="5" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <path d="M48 286v-5q0-10 9-10t9 10v5" fill="none" stroke="#596e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="57" cy="594" r="6" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <circle cx="57" cy="560" r="5" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <path d="M48 580v-5q0-10 9-10t9 10v5" fill="none" stroke="#596e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="543" cy="300" r="6" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <circle cx="543" cy="266" r="5" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <path d="M534 286v-5q0-10 9-10t9 10v5" fill="none" stroke="#596e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="543" cy="594" r="6" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <circle cx="543" cy="560" r="5" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <path d="M534 580v-5q0-10 9-10t9 10v5" fill="none" stroke="#596e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="78" y="284" text-anchor="start" font-size="19" font-weight="590" fill="#596e7c">出行需求</text>
-      <text x="522" y="284" text-anchor="end" font-size="19" font-weight="590" fill="#596e7c">到达</text>
-      <text x="78" y="579" text-anchor="start" font-size="19" font-weight="590" fill="#596e7c">出行需求</text>
-      <text x="496" y="579" text-anchor="end" font-size="19" font-weight="590" fill="#596e7c">到达</text>
-      <rect x="41.0" y="160" width="116" height="34" rx="6" fill="white" stroke="#596e7c" stroke-width="1.5"/>
-      <text x="99" y="184" text-anchor="middle" font-size="20" font-weight="650" fill="#596e7c">客运服务</text>
-      <rect x="41.0" y="695" width="116" height="34" rx="6" fill="white" stroke="#596e7c" stroke-width="1.5"/>
-      <text x="99" y="719" text-anchor="middle" font-size="20" font-weight="650" fill="#596e7c">客运服务</text>
-      <rect x="220.0" y="160" width="156" height="34" rx="6" fill="white" stroke="#596e7c" stroke-width="1.5"/>
-      <text x="298" y="184" text-anchor="middle" font-size="20" font-weight="650" fill="#596e7c">多方式载运</text>
-      <rect x="426.0" y="695" width="122" height="34" rx="6" fill="white" stroke="#596e7c" stroke-width="1.5"/>
-      <text x="487" y="719" text-anchor="middle" font-size="20" font-weight="650" fill="#596e7c">交通资源</text>
-      <g data-layer="dispatch" opacity="1">
-        <path d="M159 177h58" fill="none" stroke="#596e7c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#596e7c" transform="translate(217 177) rotate(0)"/>
-        <path d="M99 195Q57 208 57 270" fill="none" stroke="#596e7c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#596e7c" transform="translate(57 270) rotate(90)"/>
-        <path d="M99 694Q57 682 57 603" fill="none" stroke="#596e7c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#596e7c" transform="translate(57 603) rotate(-90)"/>
-        <path d="M568 126H576V712H552" fill="none" stroke="#596e7c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#596e7c" transform="translate(552 712) rotate(180)"/>
-        <path d="M526 693V425H472" fill="none" stroke="#596e7c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#596e7c" transform="translate(472 425) rotate(180)"/>
-      </g>
-      <rect x="372.5" y="109" width="193" height="34" rx="6" fill="#edf1f3" stroke="#596e7c" stroke-width="1.5"/>
-      <text x="469" y="133" text-anchor="middle" font-size="20" font-weight="650" fill="#596e7c">人工交通组织</text>
-      <rect x="213" y="200" width="122" height="66" rx="8" fill="#fafbfc" stroke="#c1ccd3" stroke-width="1.3"/>
-      <use href="#plane" color="#596e7c" transform="translate(247.6 203.36) scale(0.66)"/>
-      <text x="274" y="261" text-anchor="middle" font-size="19" font-weight="650" fill="#596e7c">民航</text>
-      <rect x="213" y="356" width="122" height="66" rx="8" fill="#fafbfc" stroke="#c1ccd3" stroke-width="1.3"/>
-      <use href="#bus" color="#596e7c" transform="translate(247.6 359.36) scale(0.66)"/>
-      <text x="274" y="417" text-anchor="middle" font-size="19" font-weight="650" fill="#596e7c">道路客运</text>
-      <rect x="213" y="441" width="122" height="66" rx="8" fill="#fafbfc" stroke="#c1ccd3" stroke-width="1.3"/>
-      <use href="#train" color="#596e7c" transform="translate(247.6 444.36) scale(0.66)"/>
-      <text x="274" y="502" text-anchor="middle" font-size="19" font-weight="650" fill="#596e7c">轨道客运</text>
-      <rect x="213" y="590" width="122" height="66" rx="8" fill="#fafbfc" stroke="#c1ccd3" stroke-width="1.3"/>
-      <use href="#ferry" color="#596e7c" transform="translate(247.6 593.36) scale(0.66)"/>
-      <text x="274" y="651" text-anchor="middle" font-size="19" font-weight="650" fill="#596e7c">水路客运</text>
+      <text x="320" y="49" text-anchor="middle" font-size="34" font-weight="730" fill="#273e50">环节自主</text>
+      <rect x="8" y="113" width="624" height="808" rx="16" fill="#f5f7f8" stroke="none" stroke-width="2"/>
+      <rect x="230.0" y="128" width="180" height="52" rx="8" fill="#edf0f2" stroke="#c0cbd2" stroke-width="1.5"/>
+      <text x="320" y="162" text-anchor="middle" font-size="24" font-weight="650" fill="#445d6e">出行需求</text>
+      <path d="M320 182V238" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <text x="340" y="215" text-anchor="start" font-size="20" font-weight="590" fill="#8b9ca8">人工选择行程</text>
+      <path d="M320 293V338" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <path d="M95 338H545" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M95 338V363" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <path d="M95 611V649" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <path d="M245 338V363" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <path d="M245 611V649" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <path d="M395 338V363" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <path d="M395 611V649" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <path d="M545 338V363" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <path d="M545 611V649" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <path d="M95 649H545" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M320 649V669" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <text x="340" y="319" text-anchor="start" font-size="22" font-weight="620" fill="#6b808d">各方式分别安排</text>
+      <path d="M320 822V725" fill="none" stroke="#8b9ca8" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <text x="340" y="782" text-anchor="start" font-size="20" font-weight="590" fill="#8b9ca8">按既有规则通行</text>
+      <rect x="200.0" y="239" width="240" height="52" rx="8" fill="#edf0f2" stroke="#c0cbd2" stroke-width="1.5"/>
+      <text x="320" y="273" text-anchor="middle" font-size="24" font-weight="650" fill="#445d6e">客运服务</text>
+      <rect x="38" y="365" width="114" height="244" rx="9" fill="#edf0f2" stroke="#c0cbd2" stroke-width="1.5"/>
+      <text x="95" y="395" text-anchor="middle" font-size="22" font-weight="670" fill="#445d6e">道路客运</text>
+      <use href="#bus" color="#778c9b" transform="translate(62.2 403.72) scale(0.82)"/>
+      <rect x="45" y="463" width="100" height="35" rx="4" fill="#e4e9ec" stroke="none" stroke-width="2"/>
+      <text x="95" y="488" text-anchor="middle" font-size="20" font-weight="620" fill="#6b808d">运力安排</text>
+      <path d="M95 499v6" fill="none" stroke="#8b9ca8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <rect x="45" y="506" width="100" height="35" rx="4" fill="#386ba8" stroke="none" stroke-width="2"/>
+      <text x="95" y="531" text-anchor="middle" font-size="20" font-weight="620" fill="white">载运执行</text>
+      <path d="M95 542v6" fill="none" stroke="#8b9ca8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <rect x="45" y="549" width="100" height="35" rx="4" fill="#e4e9ec" stroke="none" stroke-width="2"/>
+      <text x="95" y="574" text-anchor="middle" font-size="20" font-weight="620" fill="#6b808d">接续安排</text>
+      <rect x="188" y="365" width="114" height="244" rx="9" fill="#edf0f2" stroke="#c0cbd2" stroke-width="1.5"/>
+      <text x="245" y="395" text-anchor="middle" font-size="22" font-weight="670" fill="#445d6e">轨道客运</text>
+      <use href="#train" color="#778c9b" transform="translate(212.2 403.72) scale(0.82)"/>
+      <rect x="195" y="463" width="100" height="35" rx="4" fill="#e4e9ec" stroke="none" stroke-width="2"/>
+      <text x="245" y="488" text-anchor="middle" font-size="20" font-weight="620" fill="#6b808d">运力安排</text>
+      <path d="M245 499v6" fill="none" stroke="#8b9ca8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <rect x="195" y="506" width="100" height="35" rx="4" fill="#386ba8" stroke="none" stroke-width="2"/>
+      <text x="245" y="531" text-anchor="middle" font-size="20" font-weight="620" fill="white">载运执行</text>
+      <path d="M245 542v6" fill="none" stroke="#8b9ca8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <rect x="195" y="549" width="100" height="35" rx="4" fill="#e4e9ec" stroke="none" stroke-width="2"/>
+      <text x="245" y="574" text-anchor="middle" font-size="20" font-weight="620" fill="#6b808d">接续安排</text>
+      <rect x="338" y="365" width="114" height="244" rx="9" fill="#edf0f2" stroke="#c0cbd2" stroke-width="1.5"/>
+      <text x="395" y="395" text-anchor="middle" font-size="22" font-weight="670" fill="#445d6e">水路客运</text>
+      <use href="#ferry" color="#778c9b" transform="translate(362.2 403.72) scale(0.82)"/>
+      <rect x="345" y="463" width="100" height="35" rx="4" fill="#e4e9ec" stroke="none" stroke-width="2"/>
+      <text x="395" y="488" text-anchor="middle" font-size="20" font-weight="620" fill="#6b808d">运力安排</text>
+      <path d="M395 499v6" fill="none" stroke="#8b9ca8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <rect x="345" y="506" width="100" height="35" rx="4" fill="#386ba8" stroke="none" stroke-width="2"/>
+      <text x="395" y="531" text-anchor="middle" font-size="20" font-weight="620" fill="white">载运执行</text>
+      <path d="M395 542v6" fill="none" stroke="#8b9ca8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <rect x="345" y="549" width="100" height="35" rx="4" fill="#e4e9ec" stroke="none" stroke-width="2"/>
+      <text x="395" y="574" text-anchor="middle" font-size="20" font-weight="620" fill="#6b808d">接续安排</text>
+      <rect x="488" y="365" width="114" height="244" rx="9" fill="#edf0f2" stroke="#c0cbd2" stroke-width="1.5"/>
+      <text x="545" y="395" text-anchor="middle" font-size="22" font-weight="670" fill="#445d6e">航空客运</text>
+      <use href="#plane" color="#778c9b" transform="translate(512.2 403.72) scale(0.82)"/>
+      <rect x="495" y="463" width="100" height="35" rx="4" fill="#e4e9ec" stroke="none" stroke-width="2"/>
+      <text x="545" y="488" text-anchor="middle" font-size="20" font-weight="620" fill="#6b808d">运力安排</text>
+      <path d="M545 499v6" fill="none" stroke="#8b9ca8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <rect x="495" y="506" width="100" height="35" rx="4" fill="#386ba8" stroke="none" stroke-width="2"/>
+      <text x="545" y="531" text-anchor="middle" font-size="20" font-weight="620" fill="white">载运执行</text>
+      <path d="M545 542v6" fill="none" stroke="#8b9ca8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-8b9ca8)"/>
+      <rect x="495" y="549" width="100" height="35" rx="4" fill="#e4e9ec" stroke="none" stroke-width="2"/>
+      <text x="545" y="574" text-anchor="middle" font-size="20" font-weight="620" fill="#6b808d">接续安排</text>
+      <rect x="200.0" y="671" width="240" height="52" rx="8" fill="#edf0f2" stroke="#c0cbd2" stroke-width="1.5"/>
+      <text x="320" y="705" text-anchor="middle" font-size="24" font-weight="650" fill="#445d6e">枢纽接续</text>
+      <rect x="180.0" y="824" width="280" height="52" rx="8" fill="#edf0f2" stroke="#c0cbd2" stroke-width="1.5"/>
+      <text x="320" y="858" text-anchor="middle" font-size="24" font-weight="650" fill="#445d6e">人工交通调控</text>
+      <text x="320" y="960" text-anchor="middle" font-size="25" font-weight="670" fill="#386ba8">局部作业自主执行</text>
     </g>
-    <g data-stage="2" transform="translate(600 0)">
-      <text x="300" y="44" text-anchor="middle" font-size="34" font-weight="730" fill="#273e50">任务自主</text>
-      <use href="#passenger-base"/>
-      <g data-layer="task-1" opacity="1">
-        <path d="M57 300Q112 300 153 425" fill="none" stroke="#c7e8dd" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M57 300Q112 300 153 425" fill="none" stroke="#008774" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M153 425Q188 510 247 510H310Q413 510 447 425" fill="none" stroke="#c7e8dd" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M153 425Q188 510 247 510H310Q413 510 447 425" fill="none" stroke="#008774" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M153 425Q165 269 247 269H310Q435 269 447 425" fill="none" stroke="#c7e8dd" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M153 425Q165 269 247 269H310Q435 269 447 425" fill="none" stroke="#008774" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
-        <path d="M447 425Q488 300 543 300" fill="none" stroke="#c7e8dd" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M447 425Q488 300 543 300" fill="none" stroke="#008774" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      </g>
-      <g data-layer="task-2" opacity="1">
-        <path d="M57 594Q112 594 153 425" fill="none" stroke="#d6edf0" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M57 594Q112 594 153 425" fill="none" stroke="#269ca7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M153 425Q165 659 247 659H310Q435 659 447 425" fill="none" stroke="#d6edf0" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M153 425Q165 659 247 659H310Q435 659 447 425" fill="none" stroke="#269ca7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M153 425Q212 349 333 349H377Q424 349 447 425" fill="none" stroke="#d6edf0" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M153 425Q212 349 333 349H377Q424 349 447 425" fill="none" stroke="#269ca7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
-        <path d="M153 425Q202 582 333 582H377Q424 582 447 425" fill="none" stroke="#d6edf0" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M153 425Q202 582 333 582H377Q424 582 447 425" fill="none" stroke="#269ca7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M447 425Q488 594 543 594" fill="none" stroke="#d6edf0" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M447 425Q488 594 543 594" fill="none" stroke="#269ca7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      </g>
-      <path d="M220 425H328" fill="none" stroke="#008774" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="153" cy="425" r="23" fill="white" stroke="#008774" stroke-width="2"/>
-      <use href="#hub" color="#008774" transform="translate(133.8 410.08) scale(0.48)"/>
-      <text x="153" y="468" text-anchor="middle" font-size="19" font-weight="620" fill="#008774">枢纽接续</text>
-      <circle cx="447" cy="425" r="23" fill="white" stroke="#008774" stroke-width="2"/>
-      <use href="#hub" color="#008774" transform="translate(427.8 410.08) scale(0.48)"/>
-      <text x="447" y="468" text-anchor="middle" font-size="19" font-weight="620" fill="#008774">枢纽接续</text>
-      <circle cx="57" cy="300" r="6" fill="white" stroke="#008774" stroke-width="2"/>
-      <circle cx="57" cy="266" r="5" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <path d="M48 286v-5q0-10 9-10t9 10v5" fill="none" stroke="#596e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="57" cy="594" r="6" fill="white" stroke="#269ca7" stroke-width="2"/>
-      <circle cx="57" cy="560" r="5" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <path d="M48 580v-5q0-10 9-10t9 10v5" fill="none" stroke="#596e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="543" cy="300" r="6" fill="white" stroke="#008774" stroke-width="2"/>
-      <circle cx="543" cy="266" r="5" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <path d="M534 286v-5q0-10 9-10t9 10v5" fill="none" stroke="#596e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="543" cy="594" r="6" fill="white" stroke="#269ca7" stroke-width="2"/>
-      <circle cx="543" cy="560" r="5" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <path d="M534 580v-5q0-10 9-10t9 10v5" fill="none" stroke="#596e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="78" y="284" text-anchor="start" font-size="19" font-weight="590" fill="#596e7c">出行需求</text>
-      <text x="522" y="284" text-anchor="end" font-size="19" font-weight="590" fill="#596e7c">到达</text>
-      <text x="78" y="579" text-anchor="start" font-size="19" font-weight="590" fill="#596e7c">出行需求</text>
-      <text x="496" y="579" text-anchor="end" font-size="19" font-weight="590" fill="#596e7c">到达</text>
-      <rect x="41.0" y="160" width="116" height="34" rx="6" fill="white" stroke="#008774" stroke-width="1.5"/>
-      <text x="99" y="184" text-anchor="middle" font-size="20" font-weight="650" fill="#008774">客运服务</text>
-      <rect x="41.0" y="695" width="116" height="34" rx="6" fill="white" stroke="#269ca7" stroke-width="1.5"/>
-      <text x="99" y="719" text-anchor="middle" font-size="20" font-weight="650" fill="#269ca7">客运服务</text>
-      <rect x="220.0" y="160" width="156" height="34" rx="6" fill="white" stroke="#008774" stroke-width="1.5"/>
-      <text x="298" y="184" text-anchor="middle" font-size="20" font-weight="650" fill="#008774">多方式载运</text>
-      <rect x="426.0" y="695" width="122" height="34" rx="6" fill="white" stroke="#008774" stroke-width="1.5"/>
-      <text x="487" y="719" text-anchor="middle" font-size="20" font-weight="650" fill="#008774">交通资源</text>
-      <g data-layer="dispatch" opacity="1">
-        <path d="M159 177h58" fill="none" stroke="#008774" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#008774" transform="translate(217 177) rotate(0)"/>
-        <path d="M99 195Q57 208 57 270" fill="none" stroke="#008774" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#008774" transform="translate(57 270) rotate(90)"/>
-        <path d="M99 694Q57 682 57 603" fill="none" stroke="#269ca7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#269ca7" transform="translate(57 603) rotate(-90)"/>
-        <path d="M568 126H576V712H552" fill="none" stroke="#596e7c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#596e7c" transform="translate(552 712) rotate(180)"/>
-        <path d="M526 693V425H472" fill="none" stroke="#596e7c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#596e7c" transform="translate(472 425) rotate(180)"/>
-        <path d="M543 260V151H99v7" fill="none" stroke="#008774" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#008774" transform="translate(99 158) rotate(90)"/>
-        <path d="M543 621V745H99v-15" fill="none" stroke="#269ca7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
-        <path d="M-8 -5L2 0l-10 5Z" fill="#269ca7" transform="translate(99 730) rotate(-90)"/>
-      </g>
-      <rect x="372.5" y="109" width="193" height="34" rx="6" fill="#edf1f3" stroke="#596e7c" stroke-width="1.5"/>
-      <text x="469" y="133" text-anchor="middle" font-size="20" font-weight="650" fill="#596e7c">自主交通调控</text>
-      <rect x="213" y="200" width="122" height="66" rx="8" fill="#fafbfc" stroke="#008774" stroke-width="1.3"/>
-      <use href="#plane" color="#008774" transform="translate(247.6 203.36) scale(0.66)"/>
-      <text x="274" y="261" text-anchor="middle" font-size="19" font-weight="650" fill="#008774">民航</text>
-      <rect x="213" y="356" width="122" height="66" rx="8" fill="#fafbfc" stroke="#008774" stroke-width="1.3"/>
-      <use href="#pod" color="#008774" transform="translate(247.6 359.36) scale(0.66)"/>
-      <text x="274" y="417" text-anchor="middle" font-size="19" font-weight="650" fill="#008774">自主接驳</text>
-      <rect x="213" y="441" width="122" height="66" rx="8" fill="#fafbfc" stroke="#008774" stroke-width="1.3"/>
-      <use href="#express" color="#008774" transform="translate(247.6 444.36) scale(0.66)"/>
-      <text x="274" y="502" text-anchor="middle" font-size="19" font-weight="650" fill="#008774">高速运输</text>
-      <rect x="213" y="590" width="122" height="66" rx="8" fill="#fafbfc" stroke="#008774" stroke-width="1.3"/>
-      <use href="#autonomous-ferry" color="#008774" transform="translate(247.6 593.36) scale(0.66)"/>
-      <text x="274" y="651" text-anchor="middle" font-size="19" font-weight="650" fill="#008774">自主水运</text>
-      <rect x="301" y="280" width="122" height="66" rx="8" fill="#fafbfc" stroke="#008774" stroke-width="1.3"/>
-      <use href="#vtol" color="#008774" transform="translate(335.6 283.36) scale(0.66)"/>
-      <text x="362" y="341" text-anchor="middle" font-size="19" font-weight="650" fill="#008774">低空载运</text>
-      <rect x="301" y="513" width="122" height="66" rx="8" fill="#fafbfc" stroke="#008774" stroke-width="1.3"/>
-      <use href="#capsule" color="#008774" transform="translate(335.6 516.36) scale(0.66)"/>
-      <text x="362" y="574" text-anchor="middle" font-size="19" font-weight="650" fill="#008774">胶囊接驳</text>
+    <g data-stage="2" transform="translate(640 0)">
+      <text x="320" y="49" text-anchor="middle" font-size="34" font-weight="730" fill="#273e50">任务自主</text>
+      <rect x="8" y="113" width="624" height="808" rx="16" fill="#f5f7f8" stroke="none" stroke-width="2"/>
+      <rect x="14" y="221" width="612" height="528" rx="18" fill="#e4f2ec" stroke="#008774" stroke-width="1.6"/>
+      <rect x="170" y="799" width="300" height="104" rx="13" fill="#edf4f1" stroke="#86a69b" stroke-width="1.5"/>
+      <rect x="230.0" y="128" width="180" height="52" rx="8" fill="#edf0f2" stroke="#c0cbd2" stroke-width="1.5"/>
+      <text x="320" y="162" text-anchor="middle" font-size="24" font-weight="650" fill="#445d6e">出行需求</text>
+      <path d="M320 182V238" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <text x="340" y="215" text-anchor="start" font-size="20" font-weight="590" fill="#008774">全程目标委托</text>
+      <path d="M320 293V338" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <path d="M95 338H545" fill="none" stroke="#008774" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M95 338V363" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <path d="M95 611V649" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <path d="M245 338V363" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <path d="M245 611V649" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <path d="M395 338V363" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <path d="M395 611V649" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <path d="M545 338V363" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <path d="M545 611V649" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <path d="M95 649H545" fill="none" stroke="#008774" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M320 649V669" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <path d="M198 697H24V265H198" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <text x="340" y="319" text-anchor="start" font-size="22" font-weight="650" fill="#008774">围绕全程出行组织</text>
+      <path d="M320 822V725" fill="none" stroke="#008774" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)" marker-start="url(#passenger-arrow-008774)"/>
+      <text x="340" y="782" text-anchor="start" font-size="20" font-weight="590" fill="#008774">需求反馈与通行引导</text>
+      <rect x="200.0" y="239" width="240" height="52" rx="8" fill="#008774" stroke="#008774" stroke-width="1.5"/>
+      <text x="320" y="273" text-anchor="middle" font-size="24" font-weight="650" fill="white">客运服务</text>
+      <rect x="38" y="365" width="114" height="244" rx="9" fill="#f0f7f4" stroke="#008774" stroke-width="1.5"/>
+      <text x="95" y="395" text-anchor="middle" font-size="22" font-weight="670" fill="#008774">道路客运</text>
+      <use href="#passenger-pod" color="#008774" transform="translate(62.2 403.72) scale(0.82)"/>
+      <rect x="45" y="463" width="100" height="35" rx="4" fill="#008774" stroke="none" stroke-width="2"/>
+      <text x="95" y="488" text-anchor="middle" font-size="20" font-weight="620" fill="white">运力安排</text>
+      <path d="M95 499v6" fill="none" stroke="#008774" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <rect x="45" y="506" width="100" height="35" rx="4" fill="#008774" stroke="none" stroke-width="2"/>
+      <text x="95" y="531" text-anchor="middle" font-size="20" font-weight="620" fill="white">载运执行</text>
+      <path d="M95 542v6" fill="none" stroke="#008774" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <rect x="45" y="549" width="100" height="35" rx="4" fill="#008774" stroke="none" stroke-width="2"/>
+      <text x="95" y="574" text-anchor="middle" font-size="20" font-weight="620" fill="white">接续安排</text>
+      <rect x="188" y="365" width="114" height="244" rx="9" fill="#f0f7f4" stroke="#008774" stroke-width="1.5"/>
+      <text x="245" y="395" text-anchor="middle" font-size="22" font-weight="670" fill="#008774">轨道客运</text>
+      <use href="#passenger-express" color="#008774" transform="translate(212.2 403.72) scale(0.82)"/>
+      <rect x="195" y="463" width="100" height="35" rx="4" fill="#008774" stroke="none" stroke-width="2"/>
+      <text x="245" y="488" text-anchor="middle" font-size="20" font-weight="620" fill="white">运力安排</text>
+      <path d="M245 499v6" fill="none" stroke="#008774" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <rect x="195" y="506" width="100" height="35" rx="4" fill="#008774" stroke="none" stroke-width="2"/>
+      <text x="245" y="531" text-anchor="middle" font-size="20" font-weight="620" fill="white">载运执行</text>
+      <path d="M245 542v6" fill="none" stroke="#008774" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <rect x="195" y="549" width="100" height="35" rx="4" fill="#008774" stroke="none" stroke-width="2"/>
+      <text x="245" y="574" text-anchor="middle" font-size="20" font-weight="620" fill="white">接续安排</text>
+      <rect x="338" y="365" width="114" height="244" rx="9" fill="#f0f7f4" stroke="#008774" stroke-width="1.5"/>
+      <text x="395" y="395" text-anchor="middle" font-size="22" font-weight="670" fill="#008774">水路客运</text>
+      <use href="#ferry" color="#008774" transform="translate(362.2 403.72) scale(0.82)"/>
+      <rect x="345" y="463" width="100" height="35" rx="4" fill="#008774" stroke="none" stroke-width="2"/>
+      <text x="395" y="488" text-anchor="middle" font-size="20" font-weight="620" fill="white">运力安排</text>
+      <path d="M395 499v6" fill="none" stroke="#008774" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <rect x="345" y="506" width="100" height="35" rx="4" fill="#008774" stroke="none" stroke-width="2"/>
+      <text x="395" y="531" text-anchor="middle" font-size="20" font-weight="620" fill="white">载运执行</text>
+      <path d="M395 542v6" fill="none" stroke="#008774" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <rect x="345" y="549" width="100" height="35" rx="4" fill="#008774" stroke="none" stroke-width="2"/>
+      <text x="395" y="574" text-anchor="middle" font-size="20" font-weight="620" fill="white">接续安排</text>
+      <rect x="488" y="365" width="114" height="244" rx="9" fill="#f0f7f4" stroke="#008774" stroke-width="1.5"/>
+      <text x="545" y="395" text-anchor="middle" font-size="22" font-weight="670" fill="#008774">航空客运</text>
+      <use href="#plane" color="#008774" transform="translate(495 415.3) scale(0.55)"/>
+      <use href="#passenger-vtol" color="#008774" transform="translate(550 415.3) scale(0.55)"/>
+      <rect x="495" y="463" width="100" height="35" rx="4" fill="#008774" stroke="none" stroke-width="2"/>
+      <text x="545" y="488" text-anchor="middle" font-size="20" font-weight="620" fill="white">运力安排</text>
+      <path d="M545 499v6" fill="none" stroke="#008774" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <rect x="495" y="506" width="100" height="35" rx="4" fill="#008774" stroke="none" stroke-width="2"/>
+      <text x="545" y="531" text-anchor="middle" font-size="20" font-weight="620" fill="white">载运执行</text>
+      <path d="M545 542v6" fill="none" stroke="#008774" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-008774)"/>
+      <rect x="495" y="549" width="100" height="35" rx="4" fill="#008774" stroke="none" stroke-width="2"/>
+      <text x="545" y="574" text-anchor="middle" font-size="20" font-weight="620" fill="white">接续安排</text>
+      <rect x="200.0" y="671" width="240" height="52" rx="8" fill="#008774" stroke="#008774" stroke-width="1.5"/>
+      <text x="320" y="705" text-anchor="middle" font-size="24" font-weight="650" fill="white">枢纽接续</text>
+      <rect x="180.0" y="824" width="280" height="52" rx="8" fill="#008774" stroke="#008774" stroke-width="1.5"/>
+      <text x="320" y="858" text-anchor="middle" font-size="24" font-weight="650" fill="white">自主交通调控</text>
+      <text x="320" y="960" text-anchor="middle" font-size="25" font-weight="670" fill="#008774">全程出行自主履约</text>
       <g data-tech-id="passenger-service-1" data-tech-code="1" data-tech-category="近期研发对象" data-tech-conditions="信息 规则" role="button" tabindex="0" aria-label="个体出行服务智能体">
         <title>个体出行服务智能体</title>
         <desc>将旅客的起讫地点、到达时限、换乘偏好和服务需求转为可核验的全程委托。</desc>
-        <rect x="41" y="160" width="116" height="34" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
-        <circle cx="160" cy="162" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
-        <text x="160" y="166.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
+        <rect x="199" y="238" width="242" height="54" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
+        <circle cx="439" cy="240" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
+        <text x="439" y="244.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
       </g>
       <g data-tech-id="passenger-service-2" data-tech-code="2" data-tech-category="近期研发对象" data-tech-conditions="物理 信息 组织" role="button" tabindex="0" aria-label="客运网络动态重构引擎">
         <title>客运网络动态重构引擎</title>
         <desc>在既定合作范围内为已受理行程落实班次、座位与接续时窗，并根据实际到发调整后续安排。</desc>
-        <rect x="220" y="160" width="156" height="34" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
-        <circle cx="379" cy="163" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
-        <text x="379" y="167.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
+        <rect x="37" y="364" width="566" height="245" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
+        <circle cx="601" cy="366" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
+        <text x="601" y="370.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
       </g>
       <g data-tech-id="passenger-service-3" data-tech-code="3" data-tech-category="近期研发对象" data-tech-conditions="信息 组织 规则" role="button" tabindex="0" aria-label="人车站接续联锁装置">
         <title>人车站接续联锁装置</title>
         <desc>核验旅客、载具和站点的到位状态及设备联锁条件，确认实际乘降和接续结果。</desc>
-        <rect x="129" y="401" width="48" height="48" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
-        <circle cx="178" cy="402" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
-        <text x="178" y="406.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
+        <rect x="199" y="670" width="242" height="54" rx="0" fill="transparent" stroke="none" stroke-width="2"/>
+        <circle cx="439" cy="672" r="7.8" fill="white" stroke="#657b8c" stroke-width="1.2"/>
+        <text x="439" y="676.5" text-anchor="middle" font-size="13" font-weight="680" fill="#536979">i</text>
       </g>
     </g>
-    <g data-stage="3" transform="translate(1200 0)">
-      <text x="300" y="44" text-anchor="middle" font-size="34" font-weight="730" fill="#273e50">体系自主</text>
-      <use href="#passenger-base"/>
-      <g data-layer="shared-service-network" opacity="0.55">
-        <rect x="32" y="198" width="535" height="489" rx="55" fill="#e8ddf3" stroke="none" stroke-width="2"/>
-      </g>
-      <path d="M57 300Q112 300 153 425" fill="none" stroke="#e0cfee" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M57 300Q112 300 153 425" fill="none" stroke="#7951aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M57 594Q112 594 153 425" fill="none" stroke="#e0cfee" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M57 594Q112 594 153 425" fill="none" stroke="#7951aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M447 425Q488 300 543 300" fill="none" stroke="#e0cfee" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M447 425Q488 300 543 300" fill="none" stroke="#7951aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M447 425Q488 594 543 594" fill="none" stroke="#e0cfee" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M447 425Q488 594 543 594" fill="none" stroke="#7951aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425H447" fill="none" stroke="#e0cfee" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425H447" fill="none" stroke="#7951aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425Q188 510 247 510H310Q413 510 447 425" fill="none" stroke="#e0cfee" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425Q188 510 247 510H310Q413 510 447 425" fill="none" stroke="#7951aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425Q165 659 247 659H310Q435 659 447 425" fill="none" stroke="#e0cfee" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425Q165 659 247 659H310Q435 659 447 425" fill="none" stroke="#7951aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425Q165 269 247 269H310Q435 269 447 425" fill="none" stroke="#e0cfee" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425Q165 269 247 269H310Q435 269 447 425" fill="none" stroke="#7951aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
-      <path d="M153 425Q212 349 333 349H377Q424 349 447 425" fill="none" stroke="#e0cfee" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425Q212 349 333 349H377Q424 349 447 425" fill="none" stroke="#7951aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
-      <path d="M153 425Q202 582 333 582H377Q424 582 447 425" fill="none" stroke="#e0cfee" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M153 425Q202 582 333 582H377Q424 582 447 425" fill="none" stroke="#7951aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="153" cy="425" r="23" fill="white" stroke="#7951aa" stroke-width="2"/>
-      <use href="#hub" color="#7951aa" transform="translate(133.8 410.08) scale(0.48)"/>
-      <text x="153" y="468" text-anchor="middle" font-size="19" font-weight="620" fill="#7951aa">枢纽接续</text>
-      <rect x="133" y="482" width="10" height="10" rx="2" fill="#7951aa" stroke="none" stroke-width="2"/>
-      <rect x="148" y="482" width="10" height="10" rx="2" fill="#7951aa" stroke="none" stroke-width="2"/>
-      <rect x="163" y="482" width="10" height="10" rx="2" fill="#7951aa" stroke="none" stroke-width="2"/>
-      <circle cx="447" cy="425" r="23" fill="white" stroke="#7951aa" stroke-width="2"/>
-      <use href="#hub" color="#7951aa" transform="translate(427.8 410.08) scale(0.48)"/>
-      <text x="447" y="468" text-anchor="middle" font-size="19" font-weight="620" fill="#7951aa">枢纽接续</text>
-      <rect x="427" y="482" width="10" height="10" rx="2" fill="#7951aa" stroke="none" stroke-width="2"/>
-      <rect x="442" y="482" width="10" height="10" rx="2" fill="#7951aa" stroke="none" stroke-width="2"/>
-      <rect x="457" y="482" width="10" height="10" rx="2" fill="#7951aa" stroke="none" stroke-width="2"/>
-      <circle cx="57" cy="300" r="6" fill="white" stroke="#7951aa" stroke-width="2"/>
-      <circle cx="57" cy="266" r="5" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <path d="M48 286v-5q0-10 9-10t9 10v5" fill="none" stroke="#596e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="57" cy="594" r="6" fill="white" stroke="#7951aa" stroke-width="2"/>
-      <circle cx="57" cy="560" r="5" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <path d="M48 580v-5q0-10 9-10t9 10v5" fill="none" stroke="#596e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="543" cy="300" r="6" fill="white" stroke="#7951aa" stroke-width="2"/>
-      <circle cx="543" cy="266" r="5" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <path d="M534 286v-5q0-10 9-10t9 10v5" fill="none" stroke="#596e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="543" cy="594" r="6" fill="white" stroke="#7951aa" stroke-width="2"/>
-      <circle cx="543" cy="560" r="5" fill="white" stroke="#596e7c" stroke-width="2"/>
-      <path d="M534 580v-5q0-10 9-10t9 10v5" fill="none" stroke="#596e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="78" y="284" text-anchor="start" font-size="19" font-weight="590" fill="#596e7c">出行需求</text>
-      <text x="522" y="284" text-anchor="end" font-size="19" font-weight="590" fill="#596e7c">到达</text>
-      <text x="78" y="579" text-anchor="start" font-size="19" font-weight="590" fill="#596e7c">出行需求</text>
-      <text x="496" y="579" text-anchor="end" font-size="19" font-weight="590" fill="#596e7c">到达</text>
-      <rect x="41.0" y="160" width="116" height="34" rx="6" fill="white" stroke="#7951aa" stroke-width="1.5"/>
-      <text x="99" y="184" text-anchor="middle" font-size="20" font-weight="650" fill="#7951aa">客运服务</text>
-      <rect x="41.0" y="695" width="116" height="34" rx="6" fill="white" stroke="#7951aa" stroke-width="1.5"/>
-      <text x="99" y="719" text-anchor="middle" font-size="20" font-weight="650" fill="#7951aa">客运服务</text>
-      <rect x="220.0" y="160" width="156" height="34" rx="6" fill="white" stroke="#7951aa" stroke-width="1.5"/>
-      <text x="298" y="184" text-anchor="middle" font-size="20" font-weight="650" fill="#7951aa">多方式载运</text>
-      <rect x="426.0" y="695" width="122" height="34" rx="6" fill="white" stroke="#7951aa" stroke-width="1.5"/>
-      <text x="487" y="719" text-anchor="middle" font-size="20" font-weight="650" fill="#7951aa">交通资源</text>
-      <g data-layer="direct-agreement" opacity="1">
-        <path d="M160 177H218" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M160 177H218" fill="none" stroke="#7951aa" stroke-width="3.2" stroke-linejoin="round" marker-start="url(#peer-arrow)" marker-end="url(#peer-arrow)"/>
-        <path d="M378 177H576V712H552" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M378 177H576V712H552" fill="none" stroke="#7951aa" stroke-width="3.2" stroke-linejoin="round" marker-start="url(#peer-arrow)" marker-end="url(#peer-arrow)"/>
-        <path d="M39 177H25V712H39" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M39 177H25V712H39" fill="none" stroke="#7951aa" stroke-width="3.2" stroke-linejoin="round" marker-start="url(#peer-arrow)" marker-end="url(#peer-arrow)"/>
-        <path d="M160 712H423" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M160 712H423" fill="none" stroke="#7951aa" stroke-width="3.2" stroke-linejoin="round" marker-start="url(#peer-arrow)" marker-end="url(#peer-arrow)"/>
-        <path d="M526 692V425H472" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M526 692V425H472" fill="none" stroke="#7951aa" stroke-width="3.2" stroke-linejoin="round" marker-start="url(#peer-arrow)" marker-end="url(#peer-arrow)"/>
-        <path d="M99 196Q57 213 57 270" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M99 196Q57 213 57 270" fill="none" stroke="#7951aa" stroke-width="3.2" stroke-linejoin="round" marker-start="url(#peer-arrow)" marker-end="url(#peer-arrow)"/>
-        <path d="M99 694Q57 680 57 603" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M99 694Q57 680 57 603" fill="none" stroke="#7951aa" stroke-width="3.2" stroke-linejoin="round" marker-start="url(#peer-arrow)" marker-end="url(#peer-arrow)"/>
-        <path d="M337 238H435V309H425" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M337 238H435V309H425" fill="none" stroke="#7951aa" stroke-width="3.2" stroke-linejoin="round" marker-start="url(#peer-arrow)" marker-end="url(#peer-arrow)"/>
-        <path d="M336 385H354V470H336" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M336 385H354V470H336" fill="none" stroke="#7951aa" stroke-width="3.2" stroke-linejoin="round" marker-start="url(#peer-arrow)" marker-end="url(#peer-arrow)"/>
-        <path d="M336 475H435V544H425" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M336 475H435V544H425" fill="none" stroke="#7951aa" stroke-width="3.2" stroke-linejoin="round" marker-start="url(#peer-arrow)" marker-end="url(#peer-arrow)"/>
-        <path d="M425 552H437V622H336" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M425 552H437V622H336" fill="none" stroke="#7951aa" stroke-width="3.2" stroke-linejoin="round" marker-start="url(#peer-arrow)" marker-end="url(#peer-arrow)"/>
-        <text x="189" y="153" text-anchor="middle" font-size="18" font-weight="650" fill="#7951aa">协商</text>
-        <rect x="419" y="159" width="115" height="33" rx="4" fill="#f2f4f5" stroke="none" stroke-width="2"/>
-        <text x="476" y="182" text-anchor="middle" font-size="20" font-weight="680" fill="#7951aa">容量协商</text>
-        <rect x="241" y="693" width="111" height="38" rx="4" fill="#f2f4f5" stroke="none" stroke-width="2"/>
-        <text x="296" y="719" text-anchor="middle" font-size="20" font-weight="680" fill="#7951aa">需求协商</text>
-      </g>
-      <rect x="372.5" y="109" width="193" height="34" rx="6" fill="#edf1f3" stroke="#97a5ad" stroke-width="1.5"/>
-      <text x="469" y="133" text-anchor="middle" font-size="20" font-weight="650" fill="#97a5ad">公共治理与监督</text>
-      <rect x="213" y="200" width="122" height="66" rx="8" fill="#fafbfc" stroke="#7951aa" stroke-width="1.3"/>
-      <use href="#plane" color="#7951aa" transform="translate(247.6 203.36) scale(0.66)"/>
-      <text x="274" y="261" text-anchor="middle" font-size="19" font-weight="650" fill="#7951aa">民航</text>
-      <rect x="213" y="356" width="122" height="66" rx="8" fill="#fafbfc" stroke="#7951aa" stroke-width="1.3"/>
-      <use href="#pod" color="#7951aa" transform="translate(231.3 366.38) scale(0.53)"/>
-      <use href="#pod" color="#7951aa" transform="translate(274.3 366.38) scale(0.53)"/>
-      <path d="M238 399h72" fill="none" stroke="#7951aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="274" y="417" text-anchor="middle" font-size="19" font-weight="650" fill="#7951aa">自主接驳</text>
-      <rect x="213" y="441" width="122" height="66" rx="8" fill="#fafbfc" stroke="#7951aa" stroke-width="1.3"/>
-      <use href="#express" color="#7951aa" transform="translate(224.8 456.78) scale(0.43)"/>
-      <use href="#express" color="#7951aa" transform="translate(256.8 456.78) scale(0.43)"/>
-      <use href="#express" color="#7951aa" transform="translate(288.8 456.78) scale(0.43)"/>
-      <path d="M238 484h72" fill="none" stroke="#7951aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="274" y="502" text-anchor="middle" font-size="19" font-weight="650" fill="#7951aa">高速运输</text>
-      <rect x="213" y="590" width="122" height="66" rx="8" fill="#fafbfc" stroke="#7951aa" stroke-width="1.3"/>
-      <use href="#autonomous-ferry" color="#7951aa" transform="translate(247.6 593.36) scale(0.66)"/>
-      <text x="274" y="651" text-anchor="middle" font-size="19" font-weight="650" fill="#7951aa">自主水运</text>
-      <rect x="301" y="280" width="122" height="66" rx="8" fill="#fafbfc" stroke="#7951aa" stroke-width="1.3"/>
-      <use href="#vtol" color="#7951aa" transform="translate(335.6 283.36) scale(0.66)"/>
-      <text x="362" y="341" text-anchor="middle" font-size="19" font-weight="650" fill="#7951aa">低空载运</text>
-      <rect x="301" y="513" width="122" height="66" rx="8" fill="#fafbfc" stroke="#7951aa" stroke-width="1.3"/>
-      <use href="#capsule" color="#7951aa" transform="translate(319.3 523.38) scale(0.53)"/>
-      <use href="#capsule" color="#7951aa" transform="translate(362.3 523.38) scale(0.53)"/>
-      <path d="M326 556h72" fill="none" stroke="#7951aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="362" y="574" text-anchor="middle" font-size="19" font-weight="650" fill="#7951aa">胶囊接驳</text>
+    <g data-stage="3" transform="translate(1280 0)">
+      <text x="320" y="49" text-anchor="middle" font-size="34" font-weight="730" fill="#273e50">体系自主</text>
+      <rect x="8" y="113" width="624" height="808" rx="16" fill="#f5f7f8" stroke="none" stroke-width="2"/>
+      <rect x="14" y="221" width="612" height="690" rx="18" fill="#eee6f7" stroke="#7951aa" stroke-width="1.6"/>
+      <rect x="230.0" y="128" width="180" height="52" rx="8" fill="#edf0f2" stroke="#c0cbd2" stroke-width="1.5"/>
+      <text x="320" y="162" text-anchor="middle" font-size="24" font-weight="650" fill="#445d6e">出行需求</text>
+      <path d="M320 182V238" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <text x="340" y="215" text-anchor="start" font-size="20" font-weight="590" fill="#7951aa">按需协商服务</text>
+      <path d="M320 293V338" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M95 338H545" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M95 338V363" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M95 611V649" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M245 338V363" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M245 611V649" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M395 338V363" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M395 611V649" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M545 338V363" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M545 611V649" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M95 649H545" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M320 649V669" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M154 511H186" fill="none" stroke="#7951aa" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M304 511H336" fill="none" stroke="#7951aa" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M454 511H486" fill="none" stroke="#7951aa" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M37 567H24V850H178" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <path d="M603 567H616V850H462" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <text x="340" y="319" text-anchor="start" font-size="22" font-weight="650" fill="#7951aa">运力互配与接续协商</text>
+      <path d="M320 822V725" fill="none" stroke="#7951aa" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)" marker-start="url(#passenger-arrow-7951aa)"/>
+      <text x="340" y="782" text-anchor="start" font-size="20" font-weight="590" fill="#7951aa">通行与接续协商</text>
+      <rect x="200.0" y="239" width="240" height="52" rx="8" fill="#7951aa" stroke="#7951aa" stroke-width="1.5"/>
+      <text x="320" y="273" text-anchor="middle" font-size="24" font-weight="650" fill="white">客运服务</text>
+      <rect x="38" y="365" width="114" height="244" rx="9" fill="#f3edf9" stroke="#7951aa" stroke-width="1.5"/>
+      <text x="95" y="395" text-anchor="middle" font-size="22" font-weight="670" fill="#7951aa">道路客运</text>
+      <use href="#passenger-pod" color="#7951aa" transform="translate(62.2 403.72) scale(0.82)"/>
+      <rect x="45" y="463" width="100" height="35" rx="4" fill="#7951aa" stroke="none" stroke-width="2"/>
+      <text x="95" y="488" text-anchor="middle" font-size="20" font-weight="620" fill="white">运力安排</text>
+      <path d="M95 499v6" fill="none" stroke="#7951aa" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)"/>
+      <rect x="45" y="506" width="100" height="35" rx="4" fill="#7951aa" stroke="none" stroke-width="2"/>
+      <text x="95" y="531" text-anchor="middle" font-size="20" font-weight="620" fill="white">载运执行</text>
+      <path d="M95 542v6" fill="none" stroke="#7951aa" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)"/>
+      <rect x="45" y="549" width="100" height="35" rx="4" fill="#7951aa" stroke="none" stroke-width="2"/>
+      <text x="95" y="574" text-anchor="middle" font-size="20" font-weight="620" fill="white">接续安排</text>
+      <rect x="188" y="365" width="114" height="244" rx="9" fill="#f3edf9" stroke="#7951aa" stroke-width="1.5"/>
+      <text x="245" y="395" text-anchor="middle" font-size="22" font-weight="670" fill="#7951aa">轨道客运</text>
+      <use href="#passenger-express" color="#7951aa" transform="translate(212.2 403.72) scale(0.82)"/>
+      <rect x="195" y="463" width="100" height="35" rx="4" fill="#7951aa" stroke="none" stroke-width="2"/>
+      <text x="245" y="488" text-anchor="middle" font-size="20" font-weight="620" fill="white">运力安排</text>
+      <path d="M245 499v6" fill="none" stroke="#7951aa" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)"/>
+      <rect x="195" y="506" width="100" height="35" rx="4" fill="#7951aa" stroke="none" stroke-width="2"/>
+      <text x="245" y="531" text-anchor="middle" font-size="20" font-weight="620" fill="white">载运执行</text>
+      <path d="M245 542v6" fill="none" stroke="#7951aa" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)"/>
+      <rect x="195" y="549" width="100" height="35" rx="4" fill="#7951aa" stroke="none" stroke-width="2"/>
+      <text x="245" y="574" text-anchor="middle" font-size="20" font-weight="620" fill="white">接续安排</text>
+      <rect x="338" y="365" width="114" height="244" rx="9" fill="#f3edf9" stroke="#7951aa" stroke-width="1.5"/>
+      <text x="395" y="395" text-anchor="middle" font-size="22" font-weight="670" fill="#7951aa">水路客运</text>
+      <use href="#ferry" color="#7951aa" transform="translate(362.2 403.72) scale(0.82)"/>
+      <rect x="345" y="463" width="100" height="35" rx="4" fill="#7951aa" stroke="none" stroke-width="2"/>
+      <text x="395" y="488" text-anchor="middle" font-size="20" font-weight="620" fill="white">运力安排</text>
+      <path d="M395 499v6" fill="none" stroke="#7951aa" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)"/>
+      <rect x="345" y="506" width="100" height="35" rx="4" fill="#7951aa" stroke="none" stroke-width="2"/>
+      <text x="395" y="531" text-anchor="middle" font-size="20" font-weight="620" fill="white">载运执行</text>
+      <path d="M395 542v6" fill="none" stroke="#7951aa" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)"/>
+      <rect x="345" y="549" width="100" height="35" rx="4" fill="#7951aa" stroke="none" stroke-width="2"/>
+      <text x="395" y="574" text-anchor="middle" font-size="20" font-weight="620" fill="white">接续安排</text>
+      <rect x="488" y="365" width="114" height="244" rx="9" fill="#f3edf9" stroke="#7951aa" stroke-width="1.5"/>
+      <text x="545" y="395" text-anchor="middle" font-size="22" font-weight="670" fill="#7951aa">航空客运</text>
+      <use href="#plane" color="#7951aa" transform="translate(495 415.3) scale(0.55)"/>
+      <use href="#passenger-vtol" color="#7951aa" transform="translate(550 415.3) scale(0.55)"/>
+      <rect x="495" y="463" width="100" height="35" rx="4" fill="#7951aa" stroke="none" stroke-width="2"/>
+      <text x="545" y="488" text-anchor="middle" font-size="20" font-weight="620" fill="white">运力安排</text>
+      <path d="M545 499v6" fill="none" stroke="#7951aa" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)"/>
+      <rect x="495" y="506" width="100" height="35" rx="4" fill="#7951aa" stroke="none" stroke-width="2"/>
+      <text x="545" y="531" text-anchor="middle" font-size="20" font-weight="620" fill="white">载运执行</text>
+      <path d="M545 542v6" fill="none" stroke="#7951aa" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#passenger-arrow-7951aa)"/>
+      <rect x="495" y="549" width="100" height="35" rx="4" fill="#7951aa" stroke="none" stroke-width="2"/>
+      <text x="545" y="574" text-anchor="middle" font-size="20" font-weight="620" fill="white">接续安排</text>
+      <rect x="200.0" y="671" width="240" height="52" rx="8" fill="#7951aa" stroke="#7951aa" stroke-width="1.5"/>
+      <text x="320" y="705" text-anchor="middle" font-size="24" font-weight="650" fill="white">枢纽接续</text>
+      <rect x="180.0" y="824" width="280" height="52" rx="8" fill="#7951aa" stroke="#7951aa" stroke-width="1.5"/>
+      <text x="320" y="858" text-anchor="middle" font-size="24" font-weight="650" fill="white">交通运行协调</text>
+      <text x="320" y="960" text-anchor="middle" font-size="25" font-weight="670" fill="#7951aa">服务与资源自主协商</text>
     </g>
-    <rect x="15" y="65" width="1770" height="27" rx="5" fill="#eef2f4" stroke="none" stroke-width="2"/>
-    <text x="900" y="85" text-anchor="middle" font-size="18" font-weight="600" fill="#607383">公共规则与安全约束</text>
-    <path d="M600 107V764" fill="none" stroke="#d1dce2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
-    <path d="M1200 107V764" fill="none" stroke="#d1dce2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
-    <path d="M591 794h32" fill="none" stroke="#596e7c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="634" y="800" text-anchor="start" font-size="18" font-weight="550" fill="#596e7c">既有运行</text>
-    <path d="M768 794h32" fill="none" stroke="#008774" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="812" y="800" text-anchor="start" font-size="18" font-weight="550" fill="#596e7c">自主运行</text>
-    <path d="M948 794H985" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
-    <path d="M948 794H985" fill="none" stroke="#7951aa" stroke-width="3.2" stroke-linejoin="round" marker-start="url(#peer-arrow)" marker-end="url(#peer-arrow)"/>
-    <text x="997" y="800" text-anchor="start" font-size="18" font-weight="550" fill="#596e7c">自主协商</text>
+    <rect x="14" y="76" width="1892" height="27" rx="5" fill="#eef2f4" stroke="none" stroke-width="2"/>
+    <text x="960" y="97" text-anchor="middle" font-size="19" font-weight="600" fill="#607383">公共规则与安全监督</text>
+    <path d="M640 113V920" fill="none" stroke="#d1dce2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+    <path d="M1280 113V920" fill="none" stroke="#d1dce2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
   </g>
 </svg>
