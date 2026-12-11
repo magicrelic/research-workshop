@@ -100,74 +100,95 @@ def task_stack(x, heading, labels, color, layer, stage, local=1):
 
 
 def intersection_defs():
-    road = (path("M48 444H205V380H275V444H432V508H275V558H205V508H48Z",
-                 "none", fill="#e7edf1")
-            + path("M48 444H205V380 M275 380V444H432 M432 508H275V558 M205 558V508H48",
-                   "#bdcbd3", 1.6)
-            + path("M55 476h144m82 0h144M240 384v54m0 76v38", "#b4c0ca", 1.6, "8 7"))
-    # Top views have different silhouettes as well as different colors.
-    bus = (box(-20,-9,40,18,PASSENGER_BLUE,"white",5,1.2)
-           + box(9,-6,7,12,"#dce7f1",radius=2)
-           + box(-12,-5,15,10,"#b9ccde",radius=2)
-           + path("M-12 -9h7m-7 18h7m15-18h5m-5 18h5","#213d5b",1.5))
-    truck = (box(-20,-9,27,18,FREIGHT_TEAL,"white",2.3,1.2)
-             + box(8,-8,13,16,FREIGHT_TEAL,"white",3,1.2)
-             + box(14,-5,4,10,"#d9ede9",radius=1)
-             + path("M-15 -5H2m-17 5H2m-17 5H2","#8bc1bb",1.3))
+    road = (path("M94 445L135 397L246 491L357 397L398 445L294 532L398 619L357 667L246 573L135 667L94 619L198 532Z",
+                 "#cbd6df", 1.4, fill="#e5ecf1")
+            + path("M120 426L211 503M280 562L373 641M372 426L280 503M211 562L119 641",
+                   "#bbc8d1", 1.3, "7 7"))
+    bus = (box(-19,-9,38,18,PASSENGER_BLUE,radius=3)
+           + box(7,-6,8,12,"#e8f0f6",radius=1)
+           + box(-11,-5,11,10,"#c0d4e5",radius=1))
+    truck = (box(-20,-10,40,20,FREIGHT_TEAL,radius=3)
+             + box(-16,-7,23,14,"white",radius=1)
+             + box(10,-7,6,14,"#e1f1ee",radius=1))
     return (f'<defs><g id="junction">{road}</g><g id="bus-plan">{bus}</g>'
             f'<g id="truck-plan">{truck}</g></defs>')
 
 
-def vehicle(symbol, x, y, angle=0, opacity=1):
-    return f'<use href="#{symbol}" transform="translate({x} {y}) rotate({angle})" opacity="{opacity}"/>'
+def vehicle(symbol, x, y, angle=0):
+    return f'<use href="#{symbol}" transform="translate({x} {y}) rotate({angle})"/>'
 
 
 def light(x, y, green):
-    items = [box(x-8,y-19,16,38,"#344b5a","white",4,1.3)]
-    for i, fill in enumerate(("#dc766a" if not green else "#64747d", "#667780",
-                              "#74c7a5" if green else "#64747d")):
-        items.append(circle(x,y-11+11*i,4.1,fill))
+    items = [box(x-7,y-17,14,34,"#405463",radius=3)]
+    for i, fill in enumerate(("#d46b6c" if not green else "#6d818d", "#71838e",
+                              "#59ae93" if green else "#6d818d")):
+        items.append(circle(x,y-10+10*i,4,fill))
+    return "".join(items)
+
+
+def traffic_stack(x, heading, need, labels, color, stage):
+    items = [diagram_text(x+92,148,heading,20,DECISION_INK,700),
+             diagram_text(x+92,175,need,16,color,450),
+             box(x,189,184,123,"#eef4f9" if color==PASSENGER_BLUE else "#eaf6f3",
+                 color,8,1.5) if stage>1 else box(x,189,184,123,"white","#e1e6ea",8,1)]
+    for i,label in enumerate(labels):
+        y=197+39*i;active=stage>1 or i==1
+        if i<2:
+            items.append(pointer(f"M{x+92} {y+29}v8",color if stage>1 else "#9eabb5",(x+92,y+37),90))
+        items += [box(x+17,y,150,28,color if active else HUMAN_FILL,
+                      color if active else HUMAN_EDGE,3,1),
+                  diagram_text(x+92,y+20,label,16,"white" if active else HUMAN_TEXT,650 if active else 450)]
+    if stage>1:
+        # Each transport service closes its own task loop.
+        left=color==PASSENGER_BLUE
+        edge=x+8 if left else x+176
+        tip=x+17 if left else x+167
+        items.append(pointer(f"M{tip} 289H{edge}V211H{tip}",color,(tip,211),0 if left else 180,True))
     return "".join(items)
 
 
 def control_box(stage):
-    if stage == 3:
-        a, b, y = 184, 296, 232
-        return (diagram_text(240,216,"通行协商",18,FREIGHT_TEAL,670)
-                + pointer(f"M{a+3} {y}H{b}", FREIGHT_TEAL,(b,y))
-                + pointer(f"M{b-3} {y}H{a}", FREIGHT_TEAL,(a,y),180))
-    automatic = stage == 2
-    color = PASSENGER_BLUE if automatic else HUMAN_TEXT
-    label = "自主交通运行调控" if automatic else "人工管理与局部信控"
-    x, y = 128, 320
-    if automatic:
-        icon = (box(x+14,y+9,21,19,"white",color,3,1.6)
-                + path(f"M{x+11} {y+14}h4m-4 8h4m19-8h5m-5 8h5m-20-16v4m10-4v4m-10 18v5m10-5v5",color,1.4)
-                + path(f"M{x+19} {y+19}l4 4 7-8",color,1.8))
-    else:
-        icon = (circle(x+24,y+13,4.1,"none",color,1.6)
-                + path(f"M{x+15} {y+29}v-3q0-7 9-7t9 7v3Z",color,1.6))
-    lead = pointer("M240 359v12H190v30",color,(190,401),90)
-    return (box(x,y,224,39,"#e8f0f9" if automatic else HUMAN_FILL,color,6,1.5)
-            + icon + diagram_text(255,346,label,18,color,650) + lead)
+    if stage==3:
+        return (diagram_text(246,201,"通行协商",16,FREIGHT_TEAL,650)
+                + pointer("M207 213H283",FREIGHT_TEAL,(283,213))
+                + pointer("M283 213H207",FREIGHT_TEAL,(207,213),180)
+                + diagram_text(246,369,"共同确定通行安排",19,FREIGHT_TEAL,700))
+    color=PASSENGER_BLUE if stage==2 else HUMAN_TEXT
+    items=[box(153,343,185,40,"#e8f0f9" if stage==2 else HUMAN_FILL,color,6,1.4),
+           diagram_text(245.5,370,"自主交通运行调控" if stage==2 else "路网级信号协调控制",17,color,650),
+           pointer("M246 384V482",color,(246,482),90)]
+    if stage==2:
+        for x,c in [(186,PASSENGER_BLUE),(305,FREIGHT_TEAL)]:
+            items += [pointer(f"M{x} 314V340",c,(x,340),90),
+                      pointer(f"M{x} 340V314",c,(x,314),-90)]
+        items.append(diagram_text(245.5,333,"需求与引导",14,HUMAN_TEXT,450))
+    return "".join(items)
 
 
 def crossing(stage):
-    a = ['<use href="#junction"/>',
-         pointer("M48 233H20V492H57",PASSENGER_BLUE,(57,492)),
-         pointer("M432 233h28v306H282",FREIGHT_TEAL,(282,539),180)]
-    if stage < 3:
-        a += [light(190,424,True),light(297,515,False),
-              path("M193 478v26m51 12h27","white",3),
-              pointer("M151 492h30",PASSENGER_BLUE,(181,492))]
+    items=['<use href="#junction"/>',
+           pointer("M114 313V391",PASSENGER_BLUE,(114,391),90),
+           pointer("M377 313V391",FREIGHT_TEAL,(377,391),90),
+           diagram_text(89,359,"载运",14,PASSENGER_BLUE,450),
+           diagram_text(402,359,"载运",14,FREIGHT_TEAL,450)]
+    if stage<3:
+        items += [light(170,525,stage==1),light(321,525,stage==2)]
+        if stage==1:
+            items += [pointer("M190 505L208 520",PASSENGER_BLUE,(208,520),40),
+                      vehicle("bus-plan",162,482,40),vehicle("bus-plan",326,620,40),
+                      vehicle("truck-plan",326,445,140),vehicle("truck-plan",290,477,140)]
+        else:
+            items += [pointer("M291 480L275 494",FREIGHT_TEAL,(275,494),140),
+                      vehicle("bus-plan",146,468,40),vehicle("bus-plan",184,500,40),
+                      vehicle("truck-plan",310,460,140),vehicle("truck-plan",145,598,140)]
     else:
-        a += [pointer("M148 492h179",PASSENGER_BLUE,(327,492),0,True),
-              pointer("M258 517v-87",FREIGHT_TEAL,(258,430),-90,True)]
-        for x,y,n,c in [(183,473,"1",PASSENGER_BLUE),(283,510,"2",FREIGHT_TEAL)]:
-            a += [circle(x,y,9.5,"white",c,1.5),diagram_text(x,y+4.8,n,14,c,700)]
-    a += [vehicle("bus-plan",122,492),vehicle("bus-plan",359,492,opacity=.78),
-          vehicle("truck-plan",258,538,-90),vehicle("truck-plan",258,406,-90,.78)]
-    return group("road-operation",a)
+        items += [pointer("M188 501L302 598",PASSENGER_BLUE,(302,598),40,True),
+                  pointer("M318 477L172 601",FREIGHT_TEAL,(172,601),140,True),
+                  vehicle("bus-plan",162,482,40),vehicle("bus-plan",326,620,40),
+                  vehicle("truck-plan",310,456,140),vehicle("truck-plan",146,598,140)]
+        for x,n,c in [(187,"1",PASSENGER_BLUE),(303,"2",FREIGHT_TEAL)]:
+            items += [circle(x,483,10,"white",c,1.1),diagram_text(x,488,n,14,c,500)]
+    return group("road-operation",items)
 
 
 def detail(x,y,w,h,ix,iy,n,title,description,conditions, *, scene="traffic-intersection"):
@@ -213,25 +234,47 @@ def write_comparison(stem, title, desc, subtitles, defs, draw_column, extra_heig
 
 
 def traffic_column(stage):
-    column = [task_stack(48,"客运主体",("行程安排","载客运输","到达确认"),PASSENGER_BLUE,"passenger-task",stage),
-              task_stack(302,"货运主体",("运力安排","货物运输","交付确认"),FREIGHT_TEAL,"freight-task",stage),
-              control_box(stage),crossing(stage)]
-    if stage == 2:
+    column=[traffic_stack(22,"客运主体","按时到达",("行程组织","接驳与载运","到达核验"),PASSENGER_BLUE,stage),
+            traffic_stack(285,"货运主体","按时交付",("运输组织","装卸与载运","交付核验"),FREIGHT_TEAL,stage),
+            crossing(stage),control_box(stage)]
+    if stage==2:
         column += [
-            detail(48,217,130,32,170,220,1,"车辆协同控制器","接收授权通行时窗，为本车生成可执行的速度和起步指令，反馈实际运行状态。","物理 信息 组织"),
-            detail(128,320,224,39,352,320,2,"交通干预推演引擎","利用客货车流的到达状态，推演不同信号方案对排队和通行的影响，支撑路口自主调控。","信息 组织"),
-            detail(165,397,43,47,174,405,3,"独立运行时安全控制器","校验冲突方向的放行状态及安全清空条件，执行互锁后切换信号。","物理 信息 规则")]
-    caption = "信号控制通行" if stage < 3 else "协商时序 · 无信号协同通行"
-    column.append(diagram_text(240,589,caption,19,FREIGHT_TEAL if stage==3 else HUMAN_TEXT,640))
-    return column
+            detail(39,236,150,28,199,244,1,"车辆协同控制器","接收授权通行时窗，为本车生成可执行的速度和起步指令，反馈实际运行状态。","物理 信息 组织"),
+            detail(153,343,185,40,346,344,2,"交通干预推演引擎","利用客货车流的到达状态，推演不同信号方案对排队和通行的影响，支撑路口自主调控。","信息 组织"),
+            detail(160,506,20,38,151,535,3,"独立运行时安全控制器","校验冲突方向的放行状态及安全清空条件，执行互锁后切换信号。","物理 信息 规则")]
+    caption=("路网信号协调放行","面向运输任务的协调放行","协商时序，无信号灯通行")[stage-1]
+    column.append(diagram_text(246,678,caption,19,FREIGHT_TEAL if stage==3 else PASSENGER_BLUE if stage==2 else HUMAN_TEXT,650))
+    return "".join(column)
 
 
 def draw_traffic():
-    title = "交通组织的三个自主阶段"
-    desc = ("同一路口的蓝色客运车辆从西向东行驶，青绿色货运车辆从南向北行驶。"
-            "环节自主时只有载运环节自主执行。任务自主时客货分别履约，独立的交通调控系统用信号安排通行。"
-            "体系自主时，客货主体在公共规则和安全约束下协商通行时序。图中示例为客车先行、货车随后。")
-    write_comparison("traffic-intersection", title, desc, ("交通作业自主执行", "交通任务自主履约", "交通秩序自主形成"), intersection_defs(), traffic_column)
+    title="交通组织的三个自主阶段"
+    desc=("同一交叉口的客运、货运主体分别从局部载运自主演进到完整任务自主履约。"
+          "前两个阶段通过路网信号协调放行及面向运输任务的自主调控组织通行。"
+          "体系自主阶段，客货主体在公共规则与安全约束下协商时序，共同确定通行安排。"
+          "无信号灯通行为具备安全协同条件的限定运行域示意。")
+    items=[box(0,0,1536,740,"white"),box(18,102,1500,28,"#eff3f5",radius=4),
+           diagram_text(768,122,"公共规则与安全约束",16,"#7b8a96",450)]
+    for i,phase in enumerate(PHASES):
+        x=246+512*i
+        items += [diagram_text(x,49,phase,34,DECISION_INK,730),
+                  diagram_text(x,88,("交通作业自主执行","交通任务自主履约","交通秩序自主形成")[i],20,"#7a8994",450),
+                  f'<g data-stage="{i+1}" transform="translate({512*i} 0)">'+traffic_column(i+1)+'</g>']
+    for x,label,c in [(501,"自主范围扩大",PASSENGER_BLUE),(1013,"组织机制改变",FREIGHT_TEAL)]:
+        items += [diagram_text(x,39,label,18,c,650),
+                  pointer(f"M{x-90} 55H{x+90}","#8999a5",(x+90,55)),
+                  path(f"M{x} 147V677","#cdd7df",1.2,"4 6")]
+    items += [path("M18 697H1518","#cbd5dc",1),
+              box(34,708,14,14,PASSENGER_BLUE,radius=2),box(55,708,14,14,FREIGHT_TEAL,radius=2),
+              diagram_text(81,720,"自主决策与执行",15,"#7b8a96",450,"start"),
+              box(247,708,15,14,HUMAN_FILL,HUMAN_EDGE,2,1),
+              diagram_text(273,720,"人工组织或既有控制",15,"#7b8a96",450,"start"),
+              diagram_text(1518,720,"无信号灯通行：具备安全协同条件的限定运行域示意",14,"#7b8a96",450,"end")]
+    svg=(f'<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="740" viewBox="0 0 1536 740" '
+         f'role="img" aria-label="{title}" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">'
+         f'<title>{title}</title><desc>{desc}</desc>'+intersection_defs()+"".join(items)+'</svg>')
+    (CONTENT/"images/traffic-intersection.svg").write_text(parseString(svg).documentElement.toprettyxml(indent="  "),encoding="utf-8")
+
 
 def pictograms(*kinds):
     return '<defs>' + ''.join(f'<g id="{k}">{ICONS[k]}</g>' for k in kinds) + '</defs>'

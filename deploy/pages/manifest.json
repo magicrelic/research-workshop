@@ -1213,8 +1213,8 @@
     "technology/images/part2-traffic-system.e59718786120.png": "e5971878612050b1846fbf41c59fd47fb02c15980317b8619021cf24466c4637",
     "technology/images/passenger-service.e4b884ac7340.svg": "e4b884ac7340b2a6123b5bb3ba66384e81fe5b68ee47c0bafada74427e2a39a0",
     "technology/images/passenger-service.e4b884ac7340.svg.gz": "a3a14f1c312a97a46f400ccd8440cdec300a23d97335abc0cb6538e9a13f73aa",
-    "technology/images/traffic-intersection.cbc529b7ee7d.svg": "cbc529b7ee7d781039f6ed1d057092d3414272fc401d5dc6028e99a313acbc3e",
-    "technology/images/traffic-intersection.cbc529b7ee7d.svg.gz": "b3b5d82cdac5ee5dc0a3116e809b05634aea6ea05d11e64f02f2f0461d97f0be",
+    "technology/images/traffic-intersection.9a7f9f085dff.svg": "9a7f9f085dff642f85cabf35b15d33d4119cd29b18c46b134cce439ac6eaf1ad",
+    "technology/images/traffic-intersection.9a7f9f085dff.svg.gz": "fb3cff30ba7cbaf395a94687f793eb010544818ff1bf76d626b29ec12f69d4dd",
     "technology/index.html": "4f6488cc1f9031c03bd56b83bbe3d68f93110d9bad493cdb23ab7cc99c5f76ae",
     "technology/infrastructure-scenarios.html": "9cc9a4261751cad9e028aebce434a1df92b273fb2c7e31f18da35b8ce07bd791",
     "technology/infrastructure-scenarios.html.gz": "e2755fb4f1cfd29601dea5ee0276a9b3dcea88b4804c949296fa428b0a9ee426",
@@ -1436,8 +1436,8 @@
     "technology/tables/history/历史交通变革总表.md.gz": "3b2d53a8792937dc65a34c4c3524910407226e2a30b2b49de439e56d696ccdf9",
     "technology/tables/history/历史交通变革总表.png": "6b7e31a234a39a40e3eb637090a4bf0d7d0be78567eae8e481fd6b6fa46ce172",
     "technology/tables/history/历史交通变革总表.png.gz": "b45426378309303ba8c7b91b090f8a28ff7ace2302b290e60eda83b62591c1f3",
-    "technology/traffic-scenarios.html": "3f147caa878bc48ad44beb4e412cc5c9b72c13cd68b6f57249bfcae276d72973",
-    "technology/traffic-scenarios.html.gz": "18df0f5d877cbaac3a63adb907fb0414a6c7f9ce413b500fb8c082f0d35cdc48"
+    "technology/traffic-scenarios.html": "03cd6c0234347d8c319e29f9f2b1e751604c19054c16d68625f4be53b9578c72",
+    "technology/traffic-scenarios.html.gz": "22a07dd28605586a196b1d249ab9206bc07ee565104679d2ef9cbee8b6f29adc"
   },
   "preview": {
     "section": "technology/freight-scenarios.html",
