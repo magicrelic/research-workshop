@@ -63,7 +63,7 @@ python3 scripts/build.py --sync
 
 ## GitHub Pages
 
-站点通过 `.github/workflows/pages.yml` 构建和发布，推送到 `main` 后自动更新。仓库的 Pages 发布来源须选择 **GitHub Actions**。
+GitHub Pages 镜像主入口已发布的整站文件。`deploy/pages/site.tar.gz` 保存完整发布快照，`deploy/pages/manifest.json` 记录主入口版本及全部文件的 SHA-256。`.github/workflows/pages.yml` 解包并逐文件校验后发布，推送到 `main` 后自动更新，不重新构建或改写页面。更新镜像时须同时替换快照和清单。仓库的 Pages 发布来源须选择 **GitHub Actions**。
 
 这是公开网站，源码和发布内容均可公开访问。发布目录只包含网页及其数据、脚本与样式；原始研究工作区的其他文件不参与构建。访问权限由托管平台决定，`robots.txt` 和网页 `noindex` 仅用于搜索索引控制。
 

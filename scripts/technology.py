@@ -82,6 +82,12 @@ def scene_technology(item,stem):
 def scene_links(stem):
     return '<div class="scene-technologies">'+''.join(scene_technology(item,stem) for item in scene_data(stem)['technologies'])+'</div>'
 
+def scene_overall(stem):
+    data=scene_data(stem)
+    return ('<div class="scene-wide-technologies"><div><p class="scene-tech-group">共性支撑</p>'+scene_technology(data['common'],stem)+'</div>'
+            '<div><p class="scene-tech-group">整体运行</p>'+scene_technology(data['overall'],stem)+'</div></div>')
+
+
 def scene_visions(scenario):
     descriptions = ''.join(
         f'<p class="scenario-vision" data-phase="{stage["id"]}"'
@@ -94,6 +100,7 @@ def scene_visions(scenario):
 def decorate(body):
     body=re.sub(r'<div class="scenario-visions" data-scene-visions="([a-z]+)" aria-live="polite"></div>',lambda m:scene_visions(m[1]),body)
     body=re.sub(r'<div class="scene-technologies" data-scene-techs="([a-z]+-stage-[123])"></div>',lambda m:scene_links(m[1]),body)
+    body=re.sub(r'<div class="scene-wide-technologies" data-scene-overall="([a-z]+-stage-[123])"></div>',lambda m:scene_overall(m[1]),body)
     body = re.sub(r'<table(?:\s[^>]*)?>', lambda match: '<div class="table-scroll" role="region" aria-label="表格" tabindex="0">' + match[0], body)
     body = body.replace('</table>', '</table></div>')
 
@@ -124,22 +131,79 @@ def decorate(body):
 
 
 def scenario_technologies(source):
+    """Use each scenario diagram's own identifiers and titles for its research rows."""
     data = json.loads((source / 'scenario-technologies.json').read_text(encoding='utf-8'))
-    sections = []
-    for index, scene in enumerate(data['scenarios']):
-        presentation = scene_data(scene['id'] + '-stage-2')['technologies']
-        points = scene['points']
-        if len(points) != 3 or [(p['code'], p['title']) for p in points] != [(p['code'], p['title']) for p in presentation]:
-            raise ValueError('Scene diagram and research technologies must match: ' + scene['id'])
-        rows = ''.join(
-            '<tr id="tech-' + escape(p['code']) + '"><th scope="row">'
-            + escape(p['code'] + ' ' + p['title']) + '</th><td>'
-            + escape(p['bottleneck']) + '</td><td>' + escape(p['research'])
-            + '</td><td>' + escape(p['product']) + '</td></tr>' for p in points)
-        sections.append('<h3>3.1.' + str(index + 1) + ' ' + escape(scene['name']) + '</h3>'
-            + '<table class="key-tech-table"><thead><tr><th>关键技术</th><th>能力瓶颈</th>'
-            + '<th>重点研究内容</th><th>成果载体</th></tr></thead><tbody>' + rows + '</tbody></table>')
-    return ''.join(sections)
+    scenes = data['scenarios']
+    if [scene['id'] for scene in scenes] != ['passenger', 'freight', 'traffic', 'infrastructure']:
+        raise ValueError('Technology scenes must follow the four scenario pages')
+    rows, common_titles = [], set()
+    for index, scene in enumerate(scenes):
+        key = scene['id']
+        identities = {}
+        presentation=json.loads((source/'scene-data'/f'{key}-stage-2.json').read_text(encoding='utf-8'))
+        for item in [*presentation['technologies'],presentation['common'],presentation['overall']]:
+            code=item['code']
+            identity=(item['category'],item['title'])
+            if code in identities and identities[code]!=identity:
+                raise ValueError(f'Conflicting scenario technology: {key}/{code}')
+            identities[code]=identity
+        expected = {point['code'] for point in scene['points']} | {scene['overall']['code'], 'A'}
+        if expected != set(identities) or len(scene['points']) != 3:
+            raise ValueError(f'Research rows must match diagram technologies: {key}')
+        if [point['code'] for point in scene['points']] != [str(index * 3 + n) for n in (1, 2, 3)]:
+            raise ValueError(f'Technology numbering must follow the scenario: {key}')
+        if scene['overall']['code'] != f'B{index + 1}':
+            raise ValueError(f'Overall technology must follow the scenario: {key}')
+        code = scene['overall']['code']
+        if identities[code][0] != '整体运行' or identities['A'][0] != '共性支撑':
+            raise ValueError(f'Scenario overall and common technologies are required: {key}')
+        common_titles.add(identities['A'][1])
+        for position, point in enumerate(scene['points']):
+            code = point['code']
+            category, title = identities[code]
+            if category != '环节技术':
+                raise ValueError(f'Expected a link technology: {key}/{code}')
+            cells = []
+            if position == 0:
+                cells.append(
+                    f'<th rowspan="3" class="kt-scene" id="kt-scene-{key}" headers="kt-h-scene">'
+                    f'<a href="{key}-scenarios.html">{escape(scene["name"])}</a>'
+                    f'<p>{escape(scene["goal"])}</p></th>')
+            cells.append(
+                f'<th scope="row" class="kt-stage" id="kt-stage-{code}" '
+                f'headers="kt-h-stage kt-scene-{key}">{escape(point["stage"])}</th>')
+            cells.append(
+                f'<td class="kt-technology" data-tech-code="{code}" '
+                f'headers="kt-h-technology kt-scene-{key} kt-stage-{code}">'
+                f'<div class="kt-title"><span class="kt-code">{code}</span>'
+                f'<strong>{escape(title)}</strong></div>'
+                f'<p class="kt-direction">{escape(point["direction"])}</p>'
+                f'<details><summary>研究内容</summary><p>{escape(point["research"])}</p></details></td>')
+            if position == 0:
+                overall = scene['overall']['code']
+                cells.append(
+                    f'<td rowspan="3" class="kt-scenario-capability" data-tech-code="{overall}" '
+                    f'headers="kt-h-scenario-capability kt-scene-{key}">'
+                    f'<span class="kt-code">{overall}</span>'
+                    f'<strong>{escape(identities[overall][1])}</strong>'
+                    f'<p>{escape(scene["overall"]["research"])}</p></td>')
+                if index == 0:
+                    mechanisms = ''.join(f'<li>{escape(item)}</li>' for item in data['system']['mechanisms'])
+                    cells.append(
+                        f'<td rowspan="12" class="kt-system-capability" data-tech-code="A" '
+                        f'headers="kt-h-system-capability"><div class="kt-system-content">'
+                        f'<span class="kt-code">A</span><strong>{escape(identities["A"][1])}</strong>'
+                        f'<ul>{mechanisms}</ul></div></td>')
+            rows.append(f'<tr{" class=kt-group-start" if position == 0 else ""}>' + ''.join(cells) + '</tr>')
+    if len(common_titles) != 1:
+        raise ValueError('All four scenarios must share the same system capability')
+    headings = [('scene', '场景'), ('stage', '环节'), ('technology', '环节技术需求'),
+                ('scenario-capability', '场景需求'), ('system-capability', '系统需求')]
+    header = ''.join(f'<th scope="col" id="kt-h-{key}">{label}</th>' for key, label in headings)
+    return ('<div class="kt-matrix"><table>'
+            '<colgroup><col class="kt-col-scene"><col class="kt-col-stage"><col class="kt-col-technology">'
+            '<col class="kt-col-scenario"><col class="kt-col-system"></colgroup>'
+            '<thead><tr>' + header + '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div>')
 
 
 def build_technology(root: Path, public: Path):

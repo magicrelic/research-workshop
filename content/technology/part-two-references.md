@@ -34,7 +34,9 @@
 
 17. [Zheng et al., CBLab: Supporting the Training of Large-scale Traffic Control Policies with Scalable Traffic Simulation, KDD 2023](https://jhc.sjtu.edu.cn/~gjzheng/files/papers/kdd2023_cblab/kdd2023_cblab_paper.pdf)
 
+18. [原网站：四类场景技术源文件](https://raw.githubusercontent.com/magicrelic/research-workshop/main/content/technology/scenario-technologies.json)
 
+19. [原网站：研发地图源文件](https://raw.githubusercontent.com/magicrelic/research-workshop/main/content/technology/research-map.json)
 
 20. [Agent Skills规范](https://agentskills.io/specification)：可复用专业能力封装参照。
 
@@ -47,3 +49,5 @@
 24. [OpenVLA, 2024](https://arxiv.org/abs/2406.09246)：视觉语言动作模型领域适配和具身作业研究参照。
 
 25. [跨城市多方式交通预测LLM研究，Nature Communications 2026](https://www.nature.com/articles/s41467-026-73610-2)：交通时空编码及模型研究参照。
+
+原网页场景及技术内容：[客运](https://raw.githubusercontent.com/magicrelic/research-workshop/main/content/technology/passenger-stages.md) · [货物运输](https://raw.githubusercontent.com/magicrelic/research-workshop/main/content/technology/freight-stages.md) · [交通组织](https://raw.githubusercontent.com/magicrelic/research-workshop/main/content/technology/traffic-stages.md) · [交通设施](https://raw.githubusercontent.com/magicrelic/research-workshop/main/content/technology/infrastructure-stages.md)。

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1852" height="738" viewBox="34 298 1852 738" role="img" aria-label="货物运输·任务自主">
-<desc id="desc">物流智能体依据交付时限联合安排集拼、换装、改道及补能，装备自主交接并确认签收；路网和场站保持各自保障闭环。</desc>
+<desc id="desc">连续自主联运：在既定物流网络内，生产物流智能体组织订单，异构无人装备自主交接，联合安排运输、场站作业及补能。</desc>
 <rect x="34" y="298" width="1852" height="738" fill="#FFFFFF" data-role="scene-background"/><defs>
 <style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif} .halo{paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round}</style>
 <marker id="arrow-blue" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#21878A"/></marker>
@@ -107,16 +107,16 @@
 <circle cx="1485" cy="958" r="3" fill="#21878A" stroke="#21878A" stroke-width="2"/>
 <circle cx="1648" cy="900" r="10" fill="#FFFFFF" stroke="#21878A" stroke-width="2"/>
 <circle cx="1648" cy="900" r="3" fill="#21878A" stroke="#21878A" stroke-width="2"/>
-<g data-number="1"><circle cx="378" cy="625" r="20" fill="#124C55"/><text x="378" y="633" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">4</text></g>
-<g data-tech-id="freight-scene-2-point-1" data-tech-code="4" data-tech-category="关键技术" data-tech-conditions="信息 组织" data-tech-label="货流归集与动态集拼" tabindex="0" role="button" aria-label="4 生产时窗约束的货流聚合与集拼"><title>生产时窗约束的货流聚合与集拼</title><desc>分散订单的重量、体积、温控与供料时窗不同，集拼效率与限时交付相互制约。
-联合优化拆批、集拼、配载和发运时刻，使货流粒度适配干线、支线及末端装备的真实容量。</desc><rect x="354" y="601" width="48" height="48" fill="transparent" pointer-events="all"/></g>
+<g data-number="1"><circle cx="378" cy="625" r="20" fill="#124C55"/><text x="378" y="633" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">1</text></g>
+<g data-tech-id="freight-scene-2-point-1" data-tech-code="图示1" data-tech-category="场景环节" data-tech-conditions="信息 组织" data-tech-label="货流归集与动态集拼" tabindex="0" role="button" aria-label="图示1　货流归集与动态集拼"><title>货流归集与动态集拼</title><desc>联合考虑货物体积、重量、温控、仓储出库与生产供料时窗，将订单聚合为干线任务，再分解到支线和末端。
+研究拆批、集拼和配载联动，使货流粒度适配无人货车、公铁联运及限定场景无人机运输的载荷和容量。</desc><rect x="354" y="601" width="48" height="48" fill="transparent" pointer-events="all"/></g>
 <path d="M378 640V654" stroke="#21878A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<g data-number="2"><circle cx="1080" cy="807" r="20" fill="#124C55"/><text x="1080" y="815" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">5</text></g>
-<g data-tech-id="freight-scene-2-point-2" data-tech-code="5" data-tech-category="关键技术" data-tech-conditions="物理 信息 组织 规则" data-tech-label="异构装备交接" tabindex="0" role="button" aria-label="5 异构装备自主对接与协同移载"><title>异构装备自主对接与协同移载</title><desc>车辆和机器人各自能运行，仍可能因时序、机械接口及实物状态不一致而无法完成交接。
-研究相对定位、接口适配、多装备同步控制与安全联锁，融合实物感知确认移载、锁固及交付状态。</desc><rect x="1056" y="783" width="48" height="48" fill="transparent" pointer-events="all"/></g>
+<g data-number="2"><circle cx="1080" cy="807" r="20" fill="#124C55"/><text x="1080" y="815" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">2</text></g>
+<g data-tech-id="freight-scene-2-point-2" data-tech-code="图示2" data-tech-category="场景环节" data-tech-conditions="物理 信息 组织 规则" data-tech-label="异构装备交接" tabindex="0" role="button" aria-label="图示2　异构装备交接"><title>异构装备交接</title><desc>研究无人车辆、装卸机器人、场站设备和末端配送装备的到位同步、接口适配、协同操作及实物交接确认。
+将车辆电量、补能时长、工位功率及装卸窗口纳入作业排程，在人员监管和安全隔离条件下连续完成干支末端接力。</desc><rect x="1056" y="783" width="48" height="48" fill="transparent" pointer-events="all"/></g>
 <path d="M1095 807L1110 820" stroke="#21878A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<g data-number="3"><circle cx="857" cy="464" r="20" fill="#124C55"/><text x="857" y="472" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">6</text></g>
-<g data-tech-id="freight-scene-2-point-3" data-tech-code="6" data-tech-category="关键技术" data-tech-conditions="信息 组织" data-tech-label="运输路径与节点协同" tabindex="0" role="button" aria-label="6 运输、换装与补能联合排程"><title>运输、换装与补能联合排程</title><desc>改道改变运输时长和能耗，局部重排可能造成换装或供料失约。
-统一求解路径、工位、电量与供料时窗，保留已执行区段，滚动落实替代资源和后续接力。</desc><rect x="833" y="440" width="48" height="48" fill="transparent" pointer-events="all"/></g>
+<g data-number="3"><circle cx="857" cy="464" r="20" fill="#124C55"/><text x="857" y="472" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">3</text></g>
+<g data-tech-id="freight-scene-2-point-3" data-tech-code="图示3" data-tech-category="场景环节" data-tech-conditions="信息 组织" data-tech-label="运输路径与节点协同" tabindex="0" role="button" aria-label="图示3　运输路径与节点协同"><title>运输路径与节点协同</title><desc>联合调整运输方式、货运路径和补能计划，满足班次、换装容量、车辆电量、充电功率和交付时窗约束。
+通道受阻或换装资源变化时，保留已执行区段，协调替代枢纽和接收资源，在常规授权范围内重排后续运输链。</desc><rect x="833" y="440" width="48" height="48" fill="transparent" pointer-events="all"/></g>
 <path d="M857 479L835 495" stroke="#21878A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

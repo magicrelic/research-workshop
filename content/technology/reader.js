@@ -26,6 +26,34 @@ document.addEventListener('keydown', event => {
 });
 mobile.addEventListener('change', () => setMenu(false));
 
+document.querySelectorAll('[data-map-viewer]').forEach(viewer => {
+  const toggle = viewer.querySelector('[data-map-fullscreen]');
+  const dialog = document.createElement('dialog');
+  dialog.className = 'map-dialog';
+  dialog.setAttribute('aria-label', '研发地图');
+  document.body.append(dialog);
+  let placeholder;
+  toggle.addEventListener('click', () => {
+    if (dialog.open) { dialog.close(); return; }
+    placeholder = document.createElement('div');
+    placeholder.style.height = viewer.offsetHeight + 'px';
+    viewer.replaceWith(placeholder);
+    dialog.append(viewer);
+    dialog.showModal();
+    document.body.classList.add('diagram-open');
+    toggle.textContent = '退出全屏';
+    toggle.setAttribute('aria-pressed', 'true');
+    toggle.focus();
+  });
+  dialog.addEventListener('close', () => {
+    placeholder.replaceWith(viewer);
+    document.body.classList.remove('diagram-open');
+    toggle.textContent = '全屏查看';
+    toggle.setAttribute('aria-pressed', 'false');
+    toggle.focus({preventScroll: true});
+  });
+});
+
 document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
   const tabs = [...switcher.querySelectorAll('[role="tab"]')];
   const panels = [...switcher.querySelectorAll('[role="tabpanel"]')];

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="745" viewBox="46 273 1840 745" role="img" aria-label="客运·体系自主">
-<desc id="desc">大量出行任务在生成服务承诺时共同协调道路、站台和接驳时隙；需求、运力与通行安排同步调整，管理侧实施公共治理与例外干预。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="745" viewBox="46 273 1840 745" role="img" aria-label="客运·组织自主">
+<desc id="desc">开放客运网络：独立运营主体根据活动需求动态形成联合服务关系，开放座位、接驳节点和可组合载运单元，共同兑现全程服务。</desc>
 <rect x="46" y="273" width="1840" height="745" fill="#FFFFFF" data-role="scene-background"/><defs>
 <style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif} .halo{paint-order:stroke;stroke:#FFFFFF;stroke-width:8px;stroke-linejoin:round}</style>
 <marker id="arrow" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="12" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 5L0 10Z" fill="#7865B8"/></marker>
@@ -66,12 +66,12 @@
 <use href="#pod" x="914" y="647" width="112" height="80"/>
 <use href="#pod" x="1028" y="647" width="112" height="80"/>
 <path d="M900 703H926M1014 703H1040" fill="none" stroke="#5B3CAC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="966" y="790" font-size="26" fill="#5B3CAC" font-weight="700" text-anchor="middle">需求与通行时隙共同协调</text>
+<text x="966" y="790" font-size="26" fill="#5B3CAC" font-weight="700" text-anchor="middle">同向需求动态编组</text>
 <circle cx="655" cy="720" r="17" fill="#FFFFFF" stroke="#7865B8" stroke-width="3"/>
 <path d="M648 720H662M655 713V727" fill="none" stroke="#7865B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="1195" cy="720" r="17" fill="#FFFFFF" stroke="#7865B8" stroke-width="3"/>
 <path d="M1188 720H1202M1195 713V727" fill="none" stroke="#7865B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1260" y="840" font-size="23" fill="#5B3CAC" font-weight="700" text-anchor="middle" class="halo">行程随共享资源调整</text>
+<text x="1260" y="840" font-size="23" fill="#5B3CAC" font-weight="700" text-anchor="middle" class="halo">到达前解编分流</text>
 <use href="#pod" x="1496" y="572" width="112" height="80"/>
 <use href="#pod" x="1488" y="840" width="112" height="80"/>
 <use href="#pod" x="1494" y="360" width="112" height="80"/>
@@ -91,14 +91,25 @@
 <path d="M550 975H1400" fill="none" stroke="#7865B8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 15"/>
 <path d="M550 975H1400" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <use href="#train" x="905" y="904" width="226" height="69"/>
-<text x="1250" y="966" font-size="23" fill="#6B647F" font-weight="400" text-anchor="middle">服务承诺与通行安排同步</text>
+<text x="1250" y="966" font-size="23" fill="#6B647F" font-weight="400" text-anchor="middle">轨道骨干协同接续</text>
 <g data-number="2"><circle cx="785" cy="676" r="20" fill="#382D68"/><text x="785" y="684" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">2</text></g>
 <g data-number="3"><circle cx="622" cy="675" r="20" fill="#382D68"/><text x="622" y="683" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">3</text></g>
 <g data-number="1"><circle cx="1645" cy="608" r="20" fill="#382D68"/><text x="1645" y="616" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">1</text></g>
-<g data-tech-id="passenger-scene-3-point-2" data-tech-code="图示2" data-tech-category="场景环节" data-tech-conditions="物理 信息 组织" data-tech-label="广泛运行条件下的自主载运" tabindex="0" role="button" aria-label="运输需求与服务承诺"><title>运输需求与服务承诺</title><desc>大量出行任务在生成服务承诺时共同协调道路、站台和接驳时隙；需求、运力与通行安排同步调整，管理侧实施公共治理与例外干预。
-个人行程与全网运行相互适配，保持到达保障。</desc><rect x="766" y="657" width="38" height="38" fill="transparent" pointer-events="all"/></g>
-<g data-tech-id="passenger-scene-3-point-3" data-tech-code="图示3" data-tech-category="场景环节" data-tech-conditions="信息 组织" data-tech-label="全网运行计划与个体行程协同演化" tabindex="0" role="button" aria-label="共享资源共同协调"><title>共享资源共同协调</title><desc>大量出行任务在生成服务承诺时共同协调道路、站台和接驳时隙；需求、运力与通行安排同步调整，管理侧实施公共治理与例外干预。
-个人行程与全网运行相互适配，保持到达保障。</desc><rect x="603" y="656" width="38" height="38" fill="transparent" pointer-events="all"/></g>
-<g data-tech-id="passenger-scene-3-point-1" data-tech-code="图示1" data-tech-category="场景环节" data-tech-conditions="信息 规则" data-tech-label="授权范围内主动发现潜在需求" tabindex="0" role="button" aria-label="运行反馈与公共治理"><title>运行反馈与公共治理</title><desc>大量出行任务在生成服务承诺时共同协调道路、站台和接驳时隙；需求、运力与通行安排同步调整，管理侧实施公共治理与例外干预。
-个人行程与全网运行相互适配，保持到达保障。</desc><rect x="1626" y="589" width="38" height="38" fill="transparent" pointer-events="all"/></g>
+<g data-tech-id="passenger-scene-3-point-2" data-tech-code="图示2" data-tech-category="场景环节" data-tech-conditions="物理 信息 组织" data-tech-label="广泛运行条件下的自主载运" tabindex="0" role="button" aria-label="图示2　广泛运行条件下的自主载运"><title>广泛运行条件下的自主载运</title><desc>广泛运行条件下的自主载运
+运力网络随需求自主调整
+多尺度交通系统动力学与群体协同稳定性
+异质主体交互动力学
+个体决策、交互及群体行为形成机制
+自主协同条件下的收敛性、稳定性与临界条件
+跨场景、跨域多目标资源动态配置
+在共享资源有限、各场景目标冲突的条件下，如何实现全系统资源的合理配置？
+这里的资源不只是车辆和道路，还包括时间、路权、枢纽、能源、通信和算力。
+关键突破是异构资源统一建模、跨场景多目标联合优化、动态优先级机制与公平性保障。</desc><rect x="766" y="657" width="38" height="38" fill="transparent" pointer-events="all"/></g>
+<g data-tech-id="passenger-scene-3-point-3" data-tech-code="图示3" data-tech-category="场景环节" data-tech-conditions="信息 组织" data-tech-label="全网运行计划与个体行程协同演化" tabindex="0" role="button" aria-label="图示3　全网运行计划与个体行程协同演化"><title>全网运行计划与个体行程协同演化</title><desc>全网运行计划与个体行程协同演化
+运力网络随需求自主调整
+交通时空资源动态配置理论
+固定或可重构物理资源如何突破既有服务能力边界？
+供需双向匹配、路权分配、空间重构</desc><rect x="603" y="656" width="38" height="38" fill="transparent" pointer-events="all"/></g>
+<g data-tech-id="passenger-scene-3-point-1" data-tech-code="图示1" data-tech-category="场景环节" data-tech-conditions="信息 规则" data-tech-label="授权范围内主动发现潜在需求" tabindex="0" role="button" aria-label="图示1　授权范围内主动发现潜在需求"><title>授权范围内主动发现潜在需求</title><desc>授权范围内主动发现潜在需求
+服务随社会活动安排持续适配</desc><rect x="1626" y="589" width="38" height="38" fill="transparent" pointer-events="all"/></g>
 </svg>
