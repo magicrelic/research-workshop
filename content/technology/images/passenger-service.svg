@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" aria-label="客运三个自主阶段：局部作业自主、完整任务自主、需求与资源共同组织" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" width="1800" height="1228" viewBox="0 0 1800 1228" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="客运三个自主阶段：局部作业自主、完整任务自主、需求与资源共同组织" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" width="1800" height="1296" viewBox="0 0 1800 1296" role="img">
   <title>客运场景：全程按需出行服务</title>
   <desc>环节自主中，出行者分别联系三个主体，各主体各自管理运行。任务自主中，全程客运服务组织行程，三个主体共同接受自主运行调控。体系自主中，出行者向智能体集群提出需求，各主体直接协商，共同组织运力、接续和通行资源。</desc>
   <defs>
@@ -19,26 +19,26 @@
     </marker>
   </defs>
   <g transform="translate(0 -40)">
-    <rect x="0" y="0" width="1800" height="1268" rx="0" fill="white" stroke="none" stroke-width="1.4" />
+    <rect x="0" y="0" width="1800" height="1336" rx="0" fill="white" stroke="none" stroke-width="1.4" />
     <text x="315" y="92" text-anchor="middle" font-size="34" font-weight="750" fill="#5C788B">环节自主</text>
-    <text x="315" y="128" text-anchor="middle" font-size="20" font-weight="600" fill="#5C788B">人组织行程，装备自主作业</text>
+    <text x="315" y="128" text-anchor="middle" font-size="20" font-weight="650" fill="#5C788B">人组织行程，装备自主作业</text>
     <text x="900" y="92" text-anchor="middle" font-size="34" font-weight="750" fill="#007C7E">任务自主</text>
-    <text x="900" y="128" text-anchor="middle" font-size="20" font-weight="600" fill="#007C7E">各自优化全程，适应交通条件</text>
+    <text x="900" y="128" text-anchor="middle" font-size="20" font-weight="650" fill="#007C7E">各自优化全程，适应交通条件</text>
     <text x="1485" y="92" text-anchor="middle" font-size="34" font-weight="750" fill="#6A5DAA">体系自主</text>
-    <text x="1485" y="128" text-anchor="middle" font-size="20" font-weight="600" fill="#6A5DAA">平等协商，共同组织运行条件</text>
+    <text x="1485" y="128" text-anchor="middle" font-size="20" font-weight="650" fill="#6A5DAA">平等协商，共同组织运行条件</text>
     <path d="M510 83H690" fill="none" stroke="#BAC7D0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)" />
     <path d="M1095 83H1275" fill="none" stroke="#BAC7D0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)" />
     <rect x="30" y="148" width="1740" height="30" rx="5" fill="#EEF2F4" stroke="none" stroke-width="1.4" />
-    <text x="900" y="169" text-anchor="middle" font-size="17" font-weight="500" fill="#6D7E89">公共规则、安全约束与公共监督</text>
+    <text x="900" y="169" text-anchor="middle" font-size="18" font-weight="500" fill="#6D7E89">公共规则、安全约束与公共监督</text>
     <g data-stage="1" transform="translate(30 0)">
-      <rect x="0" y="192" width="570" height="1016" rx="12" fill="#F2F5F7" stroke="none" stroke-width="1.4" />
-      <text x="285" y="222" text-anchor="middle" font-size="21" font-weight="700" fill="#263D4C">出行者</text>
-      <path d="M260 236L95 361" fill="none" stroke="#5C788B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" stroke-dasharray="5 4" />
-      <path d="M285 236V361" fill="none" stroke="#5C788B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" stroke-dasharray="5 4" />
-      <path d="M310 236L475 361" fill="none" stroke="#5C788B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" stroke-dasharray="5 4" />
-      <rect x="166" y="263" width="238" height="35" rx="0" fill="#F2F5F7" stroke="none" stroke-width="1.4" />
-      <text x="285" y="287" text-anchor="middle" font-size="19" font-weight="600" fill="#5C788B">自行组织出行</text>
-      <g data-actor="按需客运主体">
+      <rect x="0" y="192" width="570" height="1092" rx="12" fill="#F2F5F7" stroke="none" stroke-width="1.4" />
+      <text x="285" y="222" text-anchor="middle" font-size="22" font-weight="700" fill="#263D4C" transform="translate(0 14)">出行者</text>
+      <path d="M260 236L95 361" fill="none" stroke="#5C788B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" stroke-dasharray="5 4" transform="translate(0 14)" />
+      <path d="M285 236V361" fill="none" stroke="#5C788B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" stroke-dasharray="5 4" transform="translate(0 14)" />
+      <path d="M310 236L475 361" fill="none" stroke="#5C788B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" stroke-dasharray="5 4" transform="translate(0 14)" />
+      <rect x="166" y="263" width="238" height="35" rx="0" fill="#F2F5F7" stroke="none" stroke-width="1.4" transform="translate(0 14)" />
+      <text x="285" y="287" text-anchor="middle" font-size="18" font-weight="600" fill="#5C788B" transform="translate(0 14)">自行组织出行</text>
+      <g data-actor="按需客运主体" transform="translate(0 14)">
         <rect x="6" y="368" width="178" height="160" rx="8" fill="white" stroke="#CCD7DE" stroke-width="1.4" />
         <text x="95" y="395" text-anchor="middle" font-size="18" font-weight="700" fill="#5C788B">按需客运主体</text>
         <g transform="translate(36 428)" data-glyph="car">
@@ -47,7 +47,7 @@
           <circle cx="-9" cy="7" r="2.7" fill="#5C788B" />
           <circle cx="9" cy="7" r="2.7" fill="#5C788B" />
         </g>
-        <text x="59" y="434" text-anchor="start" font-size="17" font-weight="500" fill="#5C788B">出租与网约车</text>
+        <text x="59" y="434" text-anchor="start" font-size="18" font-weight="500" fill="#5C788B">出租与网约车</text>
         <g transform="translate(36 464)" data-glyph="bus">
           <rect x="-15" y="-8" width="30" height="14" rx="3" fill="white" stroke="#5C788B" stroke-width="1.5" />
           <rect x="-10" y="-5" width="5" height="5" rx="0.6" fill="#5C788B" stroke="none" stroke-width="1.4" />
@@ -56,9 +56,9 @@
           <circle cx="-9" cy="7" r="2.7" fill="#5C788B" />
           <circle cx="9" cy="7" r="2.7" fill="#5C788B" />
         </g>
-        <text x="59" y="470" text-anchor="start" font-size="17" font-weight="500" fill="#5C788B">接驳巴士</text>
+        <text x="59" y="470" text-anchor="start" font-size="18" font-weight="500" fill="#5C788B">接驳巴士</text>
       </g>
-      <g data-actor="骨干客运主体">
+      <g data-actor="骨干客运主体" transform="translate(0 14)">
         <rect x="196" y="368" width="178" height="160" rx="8" fill="white" stroke="#CCD7DE" stroke-width="1.4" />
         <text x="285" y="395" text-anchor="middle" font-size="18" font-weight="700" fill="#5C788B">骨干客运主体</text>
         <g transform="translate(226 428)" data-glyph="busrail">
@@ -70,7 +70,7 @@
           <rect x="5" y="-7" width="9" height="6" rx="1" fill="#5C788B" stroke="none" stroke-width="1.4" />
           <path d="M4 12L7 8M12 8L15 12" fill="none" stroke="#5C788B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="249" y="434" text-anchor="start" font-size="17" font-weight="500" fill="#5C788B">公交与地铁</text>
+        <text x="249" y="434" text-anchor="start" font-size="18" font-weight="500" fill="#5C788B">公交与地铁</text>
         <g transform="translate(226 464)" data-glyph="train">
           <path d="M-16 6V-7H7Q13 -7 17 6Z" fill="none" stroke="#5C788B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
           <rect x="-12" y="-4" width="5" height="5" rx="0.4" fill="#5C788B" stroke="none" stroke-width="1.4" />
@@ -78,14 +78,14 @@
           <rect x="2" y="-4" width="5" height="5" rx="0.4" fill="#5C788B" stroke="none" stroke-width="1.4" />
           <path d="M-17 10H17M-9 7h3M7 7h3" fill="none" stroke="#5C788B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="249" y="470" text-anchor="start" font-size="17" font-weight="500" fill="#5C788B">铁路列车</text>
+        <text x="249" y="470" text-anchor="start" font-size="18" font-weight="500" fill="#5C788B">铁路列车</text>
         <g transform="translate(226 500)" data-glyph="airsea">
           <path d="M-15 -5H15M-4 -6L2 -13M-3 -5L2 0M-11 -6L-8 -10" fill="none" stroke="#5C788B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M-14 4H14L9 11H-9ZM-8 4V0H5V4" fill="none" stroke="#5C788B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="249" y="506" text-anchor="start" font-size="17" font-weight="500" fill="#5C788B">客机与客船</text>
+        <text x="249" y="506" text-anchor="start" font-size="18" font-weight="500" fill="#5C788B">客机与客船</text>
       </g>
-      <g data-actor="枢纽运营主体">
+      <g data-actor="枢纽运营主体" transform="translate(0 14)">
         <rect x="386" y="368" width="178" height="160" rx="8" fill="white" stroke="#CCD7DE" stroke-width="1.4" />
         <text x="475" y="395" text-anchor="middle" font-size="18" font-weight="700" fill="#5C788B">枢纽运营主体</text>
         <g transform="translate(416 428)" data-glyph="station">
@@ -94,7 +94,7 @@
           <path d="M0 -1V8" fill="none" stroke="#5C788B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M8 -1V8" fill="none" stroke="#5C788B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="439" y="434" text-anchor="start" font-size="17" font-weight="500" fill="#5C788B">车站与换乘点</text>
+        <text x="439" y="434" text-anchor="start" font-size="18" font-weight="500" fill="#5C788B">车站与换乘点</text>
         <g transform="translate(416 464)" data-glyph="terminal">
           <path d="M-16 -5L0 -12L16 -5M-13 -4V10H13V-4" fill="none" stroke="#5C788B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M-8 -1V8" fill="none" stroke="#5C788B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
@@ -102,7 +102,7 @@
           <path d="M8 -1V8" fill="none" stroke="#5C788B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M-17 13H17" fill="none" stroke="#5C788B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="439" y="470" text-anchor="start" font-size="17" font-weight="500" fill="#5C788B">机场与码头</text>
+        <text x="439" y="470" text-anchor="start" font-size="18" font-weight="500" fill="#5C788B">机场与码头</text>
         <g transform="translate(416 500)" data-glyph="shuttle">
           <rect x="-15" y="-8" width="30" height="14" rx="3" fill="white" stroke="#5C788B" stroke-width="1.5" />
           <rect x="-10" y="-5" width="5" height="5" rx="0.6" fill="#5C788B" stroke="none" stroke-width="1.4" />
@@ -111,21 +111,21 @@
           <circle cx="-9" cy="7" r="2.7" fill="#5C788B" />
           <circle cx="9" cy="7" r="2.7" fill="#5C788B" />
         </g>
-        <text x="439" y="506" text-anchor="start" font-size="17" font-weight="500" fill="#5C788B">站内接驳</text>
+        <text x="439" y="506" text-anchor="start" font-size="18" font-weight="500" fill="#5C788B">站内接驳</text>
       </g>
-      <rect x="15" y="598" width="160" height="44" rx="7" fill="#E7EDF1" stroke="#B0BFC9" stroke-width="1.3" />
-      <text x="95" y="626" text-anchor="middle" font-size="18" font-weight="600" fill="#5C788B">各自运行管理</text>
-      <path d="M95 594V535" fill="none" stroke="#5C788B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" />
-      <path d="M95 646V700" fill="none" stroke="#5C788B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" />
-      <rect x="205" y="598" width="160" height="44" rx="7" fill="#E7EDF1" stroke="#B0BFC9" stroke-width="1.3" />
-      <text x="285" y="626" text-anchor="middle" font-size="18" font-weight="600" fill="#5C788B">各自运行管理</text>
-      <path d="M285 594V535" fill="none" stroke="#5C788B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" />
-      <path d="M285 646V700" fill="none" stroke="#5C788B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" />
-      <rect x="395" y="598" width="160" height="44" rx="7" fill="#E7EDF1" stroke="#B0BFC9" stroke-width="1.3" />
-      <text x="475" y="626" text-anchor="middle" font-size="18" font-weight="600" fill="#5C788B">各自运行管理</text>
-      <path d="M475 594V535" fill="none" stroke="#5C788B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" />
-      <path d="M475 646V700" fill="none" stroke="#5C788B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" />
-      <g data-layer="operation-comparison" transform="translate(0 715)">
+      <rect x="15" y="598" width="160" height="44" rx="7" fill="#E7EDF1" stroke="#B0BFC9" stroke-width="1.3" transform="translate(0 14)" />
+      <text x="95" y="626" text-anchor="middle" font-size="18" font-weight="600" fill="#5C788B" transform="translate(0 14)">各自运行管理</text>
+      <path d="M95 594V535" fill="none" stroke="#5C788B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" transform="translate(0 14)" />
+      <path d="M95 646V734" fill="none" stroke="#5C788B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" transform="translate(0 14)" />
+      <rect x="205" y="598" width="160" height="44" rx="7" fill="#E7EDF1" stroke="#B0BFC9" stroke-width="1.3" transform="translate(0 14)" />
+      <text x="285" y="626" text-anchor="middle" font-size="18" font-weight="600" fill="#5C788B" transform="translate(0 14)">各自运行管理</text>
+      <path d="M285 594V535" fill="none" stroke="#5C788B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" transform="translate(0 14)" />
+      <path d="M285 646V734" fill="none" stroke="#5C788B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" transform="translate(0 14)" />
+      <rect x="395" y="598" width="160" height="44" rx="7" fill="#E7EDF1" stroke="#B0BFC9" stroke-width="1.3" transform="translate(0 14)" />
+      <text x="475" y="626" text-anchor="middle" font-size="18" font-weight="600" fill="#5C788B" transform="translate(0 14)">各自运行管理</text>
+      <path d="M475 594V535" fill="none" stroke="#5C788B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" transform="translate(0 14)" />
+      <path d="M475 646V734" fill="none" stroke="#5C788B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage1)" transform="translate(0 14)" />
+      <g data-layer="operation-comparison" transform="translate(0 48) translate(0 715)">
         <rect x="14" y="0" width="542" height="445" rx="12" fill="#F2F5F7" stroke="none" stroke-width="1.4" />
         <path d="M61 112H510" fill="none" stroke="#D8E1E6" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
         <path d="M61 112H510" fill="none" stroke="white" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 8" />
@@ -169,7 +169,7 @@
         <rect x="140" y="247" width="12" height="20" rx="2" fill="white" stroke="#A6B8C6" stroke-width="1" />
         <rect x="164" y="247" width="12" height="20" rx="2" fill="white" stroke="#A6B8C6" stroke-width="1" />
         <rect x="140" y="288" width="40" height="12" rx="2" fill="white" stroke="#899AA5" stroke-width="1.2" />
-        <text x="240" y="322" text-anchor="middle" font-size="17" font-weight="400" fill="#738793">接续枢纽</text>
+        <text x="240" y="322" text-anchor="middle" font-size="18" font-weight="400" fill="#738793">接续枢纽</text>
         <rect x="410" y="240" width="50" height="72" rx="7" fill="#EEF1F3" stroke="#B2C1CC" stroke-width="1.4" />
         <rect x="415" y="247" width="12" height="20" rx="2" fill="white" stroke="#A6B8C6" stroke-width="1" />
         <rect x="439" y="247" width="12" height="20" rx="2" fill="white" stroke="#A6B8C6" stroke-width="1" />
@@ -278,19 +278,19 @@
         <circle cx="334" cy="133" r="2.8" fill="#9DAAB1" />
         <circle cx="334" cy="141" r="2.8" fill="#F8F9F9" />
       </g>
-      <rect x="14" y="1168" width="542" height="38" rx="5" fill="#E2EAF0" stroke="none" stroke-width="1.4" />
-      <text x="285" y="1194" text-anchor="middle" font-size="21" font-weight="700" fill="#5C788B">自行组织行程，局部作业自主</text>
+      <rect x="14" y="1236" width="542" height="38" rx="4" fill="#E2EAF0" stroke="none" stroke-width="1.4" />
+      <text x="285" y="1262" text-anchor="middle" font-size="22" font-weight="700" fill="#5C788B">自行组织行程，局部作业自主</text>
     </g>
     <g data-stage="2" transform="translate(615 0)">
-      <rect x="0" y="192" width="570" height="1016" rx="12" fill="#ECF6F6" stroke="none" stroke-width="1.4" />
-      <text x="285" y="222" text-anchor="middle" font-size="21" font-weight="700" fill="#263D4C">出行者</text>
-      <path d="M285 231V261" fill="none" stroke="#007C7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" />
-      <rect x="120" y="266" width="330" height="44" rx="7" fill="#D4EBEB" stroke="#007C7E" stroke-width="1.5" />
-      <text x="285" y="295" text-anchor="middle" font-size="22" font-weight="700" fill="#007C7E">全程客运服务</text>
-      <path d="M185 318L95 361" fill="none" stroke="#007C7E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" marker-start="url(#stage2)" />
-      <path d="M285 318V361" fill="none" stroke="#007C7E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" marker-start="url(#stage2)" />
-      <path d="M385 318L475 361" fill="none" stroke="#007C7E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" marker-start="url(#stage2)" />
-      <g data-actor="按需客运主体">
+      <rect x="0" y="192" width="570" height="1092" rx="12" fill="#ECF6F6" stroke="none" stroke-width="1.4" />
+      <text x="285" y="222" text-anchor="middle" font-size="22" font-weight="700" fill="#263D4C" transform="translate(0 14)">出行者</text>
+      <path d="M285 231V261" fill="none" stroke="#007C7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" transform="translate(0 14)" />
+      <rect x="120" y="266" width="330" height="44" rx="7" fill="#D4EBEB" stroke="#007C7E" stroke-width="1.5" transform="translate(0 14)" />
+      <text x="285" y="295" text-anchor="middle" font-size="22" font-weight="700" fill="#007C7E" transform="translate(0 14)">全程客运服务</text>
+      <path d="M185 318L95 361" fill="none" stroke="#007C7E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" marker-start="url(#stage2)" transform="translate(0 14)" />
+      <path d="M285 318V361" fill="none" stroke="#007C7E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" marker-start="url(#stage2)" transform="translate(0 14)" />
+      <path d="M385 318L475 361" fill="none" stroke="#007C7E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" marker-start="url(#stage2)" transform="translate(0 14)" />
+      <g data-actor="按需客运主体" transform="translate(0 14)">
         <rect x="6" y="368" width="178" height="160" rx="8" fill="white" stroke="#007C7E" stroke-width="1.4" />
         <text x="95" y="395" text-anchor="middle" font-size="18" font-weight="700" fill="#007C7E">按需客运主体</text>
         <rect x="14" y="416" width="162" height="25" rx="4" fill="#D4EBEB" stroke="none" stroke-width="1.4" />
@@ -300,7 +300,7 @@
           <circle cx="-9" cy="7" r="2.7" fill="#007C7E" />
           <circle cx="9" cy="7" r="2.7" fill="#007C7E" />
         </g>
-        <text x="59" y="434" text-anchor="start" font-size="17" font-weight="650" fill="#007C7E">自主接送车</text>
+        <text x="59" y="434" text-anchor="start" font-size="18" font-weight="650" fill="#007C7E">自主接送车</text>
         <rect x="14" y="452" width="162" height="25" rx="4" fill="#D4EBEB" stroke="none" stroke-width="1.4" />
         <g transform="translate(36 464)" data-glyph="bus">
           <rect x="-15" y="-8" width="30" height="14" rx="3" fill="white" stroke="#007C7E" stroke-width="1.5" />
@@ -310,7 +310,7 @@
           <circle cx="-9" cy="7" r="2.7" fill="#007C7E" />
           <circle cx="9" cy="7" r="2.7" fill="#007C7E" />
         </g>
-        <text x="59" y="470" text-anchor="start" font-size="17" font-weight="650" fill="#007C7E">按需接驳巴士</text>
+        <text x="59" y="470" text-anchor="start" font-size="18" font-weight="650" fill="#007C7E">按需接驳巴士</text>
         <rect x="14" y="488" width="162" height="25" rx="4" fill="#D4EBEB" stroke="none" stroke-width="1.4" />
         <g transform="translate(36 500)" data-glyph="vtol">
           <rect x="-6" y="-4" width="12" height="8" rx="2" fill="white" stroke="#007C7E" stroke-width="1.4" />
@@ -318,9 +318,9 @@
           <path d="M7 -7H15M11 -7V-2" fill="none" stroke="#007C7E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M-6 0L-11 -3M6 0L11 -3" fill="none" stroke="#007C7E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="59" y="506" text-anchor="start" font-size="17" font-weight="650" fill="#007C7E">低空接续</text>
+        <text x="59" y="506" text-anchor="start" font-size="18" font-weight="650" fill="#007C7E">低空接续</text>
       </g>
-      <g data-actor="骨干客运主体">
+      <g data-actor="骨干客运主体" transform="translate(0 14)">
         <rect x="196" y="368" width="178" height="160" rx="8" fill="white" stroke="#007C7E" stroke-width="1.4" />
         <text x="285" y="395" text-anchor="middle" font-size="18" font-weight="700" fill="#007C7E">骨干客运主体</text>
         <g transform="translate(226 428)" data-glyph="busrail">
@@ -332,7 +332,7 @@
           <rect x="5" y="-7" width="9" height="6" rx="1" fill="#7C8E99" stroke="none" stroke-width="1.4" />
           <path d="M4 12L7 8M12 8L15 12" fill="none" stroke="#7C8E99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="249" y="434" text-anchor="start" font-size="17" font-weight="500" fill="#7C8E99">公交与地铁</text>
+        <text x="249" y="434" text-anchor="start" font-size="18" font-weight="500" fill="#7C8E99">公交与地铁</text>
         <rect x="204" y="452" width="162" height="25" rx="4" fill="#D4EBEB" stroke="none" stroke-width="1.4" />
         <g transform="translate(226 464)" data-glyph="train">
           <path d="M-16 6V-7H7Q13 -7 17 6Z" fill="none" stroke="#007C7E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
@@ -341,14 +341,14 @@
           <rect x="2" y="-4" width="5" height="5" rx="0.4" fill="#007C7E" stroke="none" stroke-width="1.4" />
           <path d="M-17 10H17M-9 7h3M7 7h3" fill="none" stroke="#007C7E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="249" y="470" text-anchor="start" font-size="17" font-weight="650" fill="#007C7E">新型高速列车</text>
+        <text x="249" y="470" text-anchor="start" font-size="18" font-weight="650" fill="#007C7E">新型高速列车</text>
         <g transform="translate(226 500)" data-glyph="airsea">
           <path d="M-15 -5H15M-4 -6L2 -13M-3 -5L2 0M-11 -6L-8 -10" fill="none" stroke="#7C8E99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M-14 4H14L9 11H-9ZM-8 4V0H5V4" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="249" y="506" text-anchor="start" font-size="17" font-weight="500" fill="#7C8E99">客机与客船</text>
+        <text x="249" y="506" text-anchor="start" font-size="18" font-weight="500" fill="#7C8E99">客机与客船</text>
       </g>
-      <g data-actor="枢纽运营主体">
+      <g data-actor="枢纽运营主体" transform="translate(0 14)">
         <rect x="386" y="368" width="178" height="160" rx="8" fill="white" stroke="#007C7E" stroke-width="1.4" />
         <text x="475" y="395" text-anchor="middle" font-size="18" font-weight="700" fill="#007C7E">枢纽运营主体</text>
         <g transform="translate(416 428)" data-glyph="station">
@@ -357,7 +357,7 @@
           <path d="M0 -1V8" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M8 -1V8" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="439" y="434" text-anchor="start" font-size="17" font-weight="500" fill="#7C8E99">车站与换乘点</text>
+        <text x="439" y="434" text-anchor="start" font-size="18" font-weight="500" fill="#7C8E99">车站与换乘点</text>
         <g transform="translate(416 464)" data-glyph="terminal">
           <path d="M-16 -5L0 -12L16 -5M-13 -4V10H13V-4" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M-8 -1V8" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
@@ -365,7 +365,7 @@
           <path d="M8 -1V8" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M-17 13H17" fill="none" stroke="#7C8E99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="439" y="470" text-anchor="start" font-size="17" font-weight="500" fill="#7C8E99">机场与码头</text>
+        <text x="439" y="470" text-anchor="start" font-size="18" font-weight="500" fill="#7C8E99">机场与码头</text>
         <rect x="394" y="488" width="162" height="25" rx="4" fill="#D4EBEB" stroke="none" stroke-width="1.4" />
         <g transform="translate(416 500)" data-glyph="shuttle">
           <rect x="-15" y="-8" width="30" height="14" rx="3" fill="white" stroke="#007C7E" stroke-width="1.5" />
@@ -375,16 +375,16 @@
           <circle cx="-9" cy="7" r="2.7" fill="#007C7E" />
           <circle cx="9" cy="7" r="2.7" fill="#007C7E" />
         </g>
-        <text x="439" y="506" text-anchor="start" font-size="17" font-weight="650" fill="#007C7E">自主站内接驳</text>
+        <text x="439" y="506" text-anchor="start" font-size="18" font-weight="650" fill="#007C7E">自主站内接驳</text>
       </g>
-      <rect x="155" y="598" width="260" height="44" rx="7" fill="#D4EBEB" stroke="#007C7E" stroke-width="1.5" />
-      <text x="285" y="627" text-anchor="middle" font-size="21" font-weight="700" fill="#007C7E">自主运行调控</text>
-      <path d="M285 598V572M95 572H475" fill="none" stroke="#007C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M95 572V535" fill="none" stroke="#007C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" />
-      <path d="M285 572V535" fill="none" stroke="#007C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" />
-      <path d="M475 572V535" fill="none" stroke="#007C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" />
-      <path d="M285 646V700" fill="none" stroke="#007C7E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" />
-      <g data-layer="operation-comparison" transform="translate(0 715)">
+      <rect x="155" y="598" width="260" height="44" rx="7" fill="#D4EBEB" stroke="#007C7E" stroke-width="1.5" transform="translate(0 14)" />
+      <text x="285" y="627" text-anchor="middle" font-size="22" font-weight="700" fill="#007C7E" transform="translate(0 14)">自主运行调控</text>
+      <path d="M285 598V572M95 572H475" fill="none" stroke="#007C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 14)" />
+      <path d="M95 572V535" fill="none" stroke="#007C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" transform="translate(0 14)" />
+      <path d="M285 572V535" fill="none" stroke="#007C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" transform="translate(0 14)" />
+      <path d="M475 572V535" fill="none" stroke="#007C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" transform="translate(0 14)" />
+      <path d="M285 646V734" fill="none" stroke="#007C7E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage2)" transform="translate(0 14)" />
+      <g data-layer="operation-comparison" transform="translate(0 48) translate(0 715)">
         <rect x="14" y="0" width="542" height="445" rx="12" fill="#ECF6F6" stroke="none" stroke-width="1.4" />
         <path d="M61 112H510" fill="none" stroke="#D8E1E6" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
         <path d="M61 112H510" fill="none" stroke="white" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 8" />
@@ -428,7 +428,7 @@
         <rect x="140" y="247" width="12" height="20" rx="2" fill="white" stroke="#A6B8C6" stroke-width="1" />
         <rect x="164" y="247" width="12" height="20" rx="2" fill="white" stroke="#A6B8C6" stroke-width="1" />
         <rect x="140" y="288" width="40" height="12" rx="2" fill="white" stroke="#899AA5" stroke-width="1.2" />
-        <text x="240" y="322" text-anchor="middle" font-size="17" font-weight="400" fill="#738793">接续枢纽</text>
+        <text x="240" y="322" text-anchor="middle" font-size="18" font-weight="400" fill="#738793">接续枢纽</text>
         <rect x="410" y="240" width="50" height="72" rx="7" fill="#EEF1F3" stroke="#B2C1CC" stroke-width="1.4" />
         <rect x="415" y="247" width="12" height="20" rx="2" fill="white" stroke="#A6B8C6" stroke-width="1" />
         <rect x="439" y="247" width="12" height="20" rx="2" fill="white" stroke="#A6B8C6" stroke-width="1" />
@@ -537,26 +537,26 @@
         <circle cx="334" cy="133" r="2.8" fill="#9DAAB1" />
         <circle cx="334" cy="141" r="2.8" fill="#F8F9F9" />
       </g>
-      <rect x="14" y="1168" width="542" height="38" rx="5" fill="#D4EBEB" stroke="none" stroke-width="1.4" />
-      <text x="285" y="1194" text-anchor="middle" font-size="21" font-weight="700" fill="#007C7E">在既有条件下自主完成全程</text>
+      <rect x="14" y="1236" width="542" height="38" rx="4" fill="#D4EBEB" stroke="none" stroke-width="1.4" />
+      <text x="285" y="1262" text-anchor="middle" font-size="22" font-weight="700" fill="#007C7E">在既有条件下自主完成全程</text>
     </g>
     <g data-stage="3" transform="translate(1200 0)">
-      <rect x="0" y="192" width="570" height="1016" rx="12" fill="#F4F0F9" stroke="none" stroke-width="1.4" />
-      <text x="285" y="222" text-anchor="middle" font-size="21" font-weight="700" fill="#263D4C">出行者</text>
-      <rect x="14" y="266" width="542" height="390" rx="12" fill="#FCFBFE" stroke="#C2B8DC" stroke-width="1.6" />
-      <path d="M285 234V261" fill="none" stroke="#6A5DAA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" />
-      <path d="M242 350H328" fill="none" stroke="#6A5DAA" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" />
-      <path d="M242 570H328" fill="none" stroke="#6A5DAA" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" />
-      <path d="M130 426V493" fill="none" stroke="#6A5DAA" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" />
-      <path d="M440 426V493" fill="none" stroke="#6A5DAA" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" />
-      <path d="M242 430L328 491" fill="none" stroke="#6A5DAA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" />
-      <path d="M328 430L242 491" fill="none" stroke="#FCFBFE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M328 430L242 491" fill="none" stroke="#6A5DAA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" />
-      <text x="285" y="334" text-anchor="middle" font-size="17" font-weight="700" fill="#6A5DAA">运力协商</text>
-      <text x="285" y="554" text-anchor="middle" font-size="17" font-weight="700" fill="#6A5DAA">资源协商</text>
-      <text x="73" y="464" text-anchor="middle" font-size="17" font-weight="700" fill="#6A5DAA">接续协商</text>
-      <text x="497" y="464" text-anchor="middle" font-size="17" font-weight="700" fill="#6A5DAA">通行协商</text>
-      <g data-actor="按需客运主体">
+      <rect x="0" y="192" width="570" height="1092" rx="12" fill="#F4F0F9" stroke="none" stroke-width="1.4" />
+      <text x="285" y="222" text-anchor="middle" font-size="22" font-weight="700" fill="#263D4C" transform="translate(0 14)">出行者</text>
+      <rect x="14" y="266" width="542" height="390" rx="12" fill="#FCFBFE" stroke="#C2B8DC" stroke-width="1.6" transform="translate(0 14)" />
+      <path d="M285 234V261" fill="none" stroke="#6A5DAA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" transform="translate(0 14)" />
+      <path d="M242 350H328" fill="none" stroke="#6A5DAA" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" transform="translate(0 14)" />
+      <path d="M242 570H328" fill="none" stroke="#6A5DAA" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" transform="translate(0 14)" />
+      <path d="M130 426V493" fill="none" stroke="#6A5DAA" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" transform="translate(0 14)" />
+      <path d="M440 426V493" fill="none" stroke="#6A5DAA" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" transform="translate(0 14)" />
+      <path d="M242 430L328 491" fill="none" stroke="#6A5DAA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" transform="translate(0 14)" />
+      <path d="M328 430L242 491" fill="none" stroke="#FCFBFE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 14)" />
+      <path d="M328 430L242 491" fill="none" stroke="#6A5DAA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" transform="translate(0 14)" />
+      <text x="285" y="334" text-anchor="middle" font-size="18" font-weight="700" fill="#6A5DAA" transform="translate(0 14)">运力协商</text>
+      <text x="285" y="554" text-anchor="middle" font-size="18" font-weight="700" fill="#6A5DAA" transform="translate(0 14)">资源协商</text>
+      <text x="73" y="464" text-anchor="middle" font-size="18" font-weight="700" fill="#6A5DAA" transform="translate(0 14)">接续协商</text>
+      <text x="497" y="464" text-anchor="middle" font-size="18" font-weight="700" fill="#6A5DAA" transform="translate(0 14)">通行协商</text>
+      <g data-actor="按需客运主体" transform="translate(0 14)">
         <rect x="25" y="280" width="210" height="140" rx="8" fill="white" stroke="#A89DCB" stroke-width="1.5" />
         <text x="130" y="306" text-anchor="middle" font-size="20" font-weight="700" fill="#6A5DAA">按需客运主体</text>
         <g transform="translate(59 335)" data-glyph="car">
@@ -565,7 +565,7 @@
           <circle cx="-9" cy="7" r="2.7" fill="#7C8E99" />
           <circle cx="9" cy="7" r="2.7" fill="#7C8E99" />
         </g>
-        <text x="82" y="341" text-anchor="start" font-size="17" font-weight="500" fill="#7C8E99">自主接送车</text>
+        <text x="82" y="341" text-anchor="start" font-size="18" font-weight="500" fill="#7C8E99">自主接送车</text>
         <rect x="37" y="353" width="186" height="25" rx="4" fill="#E7E2F0" stroke="none" stroke-width="1.4" />
         <g transform="translate(59 365)" data-glyph="platoon">
           <rect x="-17" y="-6" width="10" height="11" rx="2" fill="white" stroke="#6A5DAA" stroke-width="1.3" />
@@ -579,7 +579,7 @@
           <circle cx="12" cy="7" r="2" fill="#6A5DAA" />
           <path d="M-7 1H-5M5 1H7" fill="none" stroke="#6A5DAA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="82" y="371" text-anchor="start" font-size="17" font-weight="650" fill="#6A5DAA">动态编组接驳</text>
+        <text x="82" y="371" text-anchor="start" font-size="18" font-weight="650" fill="#6A5DAA">动态编组接驳</text>
         <rect x="37" y="383" width="186" height="25" rx="4" fill="#E7E2F0" stroke="none" stroke-width="1.4" />
         <g transform="translate(59 395)" data-glyph="airground">
           <rect x="-6" y="-7" width="12" height="8" rx="2" fill="white" stroke="#6A5DAA" stroke-width="1.4" />
@@ -590,9 +590,9 @@
           <circle cx="-5" cy="13" r="1.5" fill="#6A5DAA" />
           <circle cx="5" cy="13" r="1.5" fill="#6A5DAA" />
         </g>
-        <text x="82" y="401" text-anchor="start" font-size="17" font-weight="650" fill="#6A5DAA">空地联程</text>
+        <text x="82" y="401" text-anchor="start" font-size="18" font-weight="650" fill="#6A5DAA">空地联程</text>
       </g>
-      <g data-actor="骨干客运主体">
+      <g data-actor="骨干客运主体" transform="translate(0 14)">
         <rect x="335" y="280" width="210" height="140" rx="8" fill="white" stroke="#A89DCB" stroke-width="1.5" />
         <text x="440" y="306" text-anchor="middle" font-size="20" font-weight="700" fill="#6A5DAA">骨干客运主体</text>
         <g transform="translate(369 335)" data-glyph="busrail">
@@ -604,7 +604,7 @@
           <rect x="5" y="-7" width="9" height="6" rx="1" fill="#7C8E99" stroke="none" stroke-width="1.4" />
           <path d="M4 12L7 8M12 8L15 12" fill="none" stroke="#7C8E99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="392" y="341" text-anchor="start" font-size="17" font-weight="500" fill="#7C8E99">公交与地铁</text>
+        <text x="392" y="341" text-anchor="start" font-size="18" font-weight="500" fill="#7C8E99">公交与地铁</text>
         <g transform="translate(369 365)" data-glyph="train">
           <path d="M-16 6V-7H7Q13 -7 17 6Z" fill="none" stroke="#7C8E99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
           <rect x="-12" y="-4" width="5" height="5" rx="0.4" fill="#7C8E99" stroke="none" stroke-width="1.4" />
@@ -612,14 +612,14 @@
           <rect x="2" y="-4" width="5" height="5" rx="0.4" fill="#7C8E99" stroke="none" stroke-width="1.4" />
           <path d="M-17 10H17M-9 7h3M7 7h3" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="392" y="371" text-anchor="start" font-size="17" font-weight="500" fill="#7C8E99">新型高速列车</text>
+        <text x="392" y="371" text-anchor="start" font-size="18" font-weight="500" fill="#7C8E99">新型高速列车</text>
         <g transform="translate(369 395)" data-glyph="airsea">
           <path d="M-15 -5H15M-4 -6L2 -13M-3 -5L2 0M-11 -6L-8 -10" fill="none" stroke="#7C8E99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M-14 4H14L9 11H-9ZM-8 4V0H5V4" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="392" y="401" text-anchor="start" font-size="17" font-weight="500" fill="#7C8E99">客机与客船</text>
+        <text x="392" y="401" text-anchor="start" font-size="18" font-weight="500" fill="#7C8E99">客机与客船</text>
       </g>
-      <g data-actor="枢纽运营主体">
+      <g data-actor="枢纽运营主体" transform="translate(0 14)">
         <rect x="25" y="500" width="210" height="140" rx="8" fill="white" stroke="#A89DCB" stroke-width="1.5" />
         <text x="130" y="526" text-anchor="middle" font-size="20" font-weight="700" fill="#6A5DAA">枢纽运营主体</text>
         <g transform="translate(59 555)" data-glyph="station">
@@ -628,7 +628,7 @@
           <path d="M0 -1V8" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M8 -1V8" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="82" y="561" text-anchor="start" font-size="17" font-weight="500" fill="#7C8E99">车站与换乘点</text>
+        <text x="82" y="561" text-anchor="start" font-size="18" font-weight="500" fill="#7C8E99">车站与换乘点</text>
         <g transform="translate(59 585)" data-glyph="terminal">
           <path d="M-16 -5L0 -12L16 -5M-13 -4V10H13V-4" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M-8 -1V8" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
@@ -636,7 +636,7 @@
           <path d="M8 -1V8" fill="none" stroke="#7C8E99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M-17 13H17" fill="none" stroke="#7C8E99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="82" y="591" text-anchor="start" font-size="17" font-weight="500" fill="#7C8E99">机场与码头</text>
+        <text x="82" y="591" text-anchor="start" font-size="18" font-weight="500" fill="#7C8E99">机场与码头</text>
         <rect x="37" y="603" width="186" height="25" rx="4" fill="#E7E2F0" stroke="none" stroke-width="1.4" />
         <g transform="translate(59 615)" data-glyph="shuttle">
           <rect x="-15" y="-8" width="30" height="14" rx="3" fill="white" stroke="#6A5DAA" stroke-width="1.5" />
@@ -646,31 +646,31 @@
           <circle cx="-9" cy="7" r="2.7" fill="#6A5DAA" />
           <circle cx="9" cy="7" r="2.7" fill="#6A5DAA" />
         </g>
-        <text x="82" y="621" text-anchor="start" font-size="17" font-weight="650" fill="#6A5DAA">共享接续资源</text>
+        <text x="82" y="621" text-anchor="start" font-size="18" font-weight="650" fill="#6A5DAA">共享接续资源</text>
       </g>
-      <g data-actor="交通资源主体">
+      <g data-actor="交通资源主体" transform="translate(0 14)">
         <rect x="335" y="500" width="210" height="140" rx="8" fill="white" stroke="#A89DCB" stroke-width="1.5" />
         <text x="440" y="526" text-anchor="middle" font-size="20" font-weight="700" fill="#6A5DAA">交通资源主体</text>
         <g transform="translate(369 555)" data-glyph="road">
           <path d="M-10 -11L-14 12M10 -11L14 12M0 -10V-5M0 -1V4M0 8V12" fill="none" stroke="#7C8E99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="392" y="561" text-anchor="start" font-size="17" font-weight="500" fill="#7C8E99">道路与航路</text>
+        <text x="392" y="561" text-anchor="start" font-size="18" font-weight="500" fill="#7C8E99">道路与航路</text>
         <rect x="347" y="573" width="186" height="25" rx="4" fill="#E7E2F0" stroke="none" stroke-width="1.4" />
         <g transform="translate(369 585)" data-glyph="clock">
           <circle cx="0" cy="0" r="11" fill="white" stroke="#6A5DAA" stroke-width="1.5" />
           <path d="M0 -7V0L6 4" fill="none" stroke="#6A5DAA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="392" y="591" text-anchor="start" font-size="17" font-weight="650" fill="#6A5DAA">协商通行时窗</text>
+        <text x="392" y="591" text-anchor="start" font-size="18" font-weight="650" fill="#6A5DAA">协商通行时窗</text>
         <rect x="347" y="603" width="186" height="25" rx="4" fill="#E7E2F0" stroke="none" stroke-width="1.4" />
         <g transform="translate(369 615)" data-glyph="lane">
           <path d="M-10 -11L-14 12M10 -11L14 12M0 -10V-5M0 -1V4M0 8V12" fill="none" stroke="#6A5DAA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M-10 0H10M-10 0L-6 -3M-10 0L-6 3M10 0L6 -3M10 0L6 3" fill="none" stroke="#6A5DAA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <text x="392" y="621" text-anchor="start" font-size="17" font-weight="650" fill="#6A5DAA">动态共享路权</text>
+        <text x="392" y="621" text-anchor="start" font-size="18" font-weight="650" fill="#6A5DAA">动态共享路权</text>
       </g>
-      <path d="M130 646V700" fill="none" stroke="#6A5DAA" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" />
-      <path d="M440 646V700" fill="none" stroke="#6A5DAA" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" />
-      <g data-layer="operation-comparison" transform="translate(0 715)">
+      <path d="M130 646V734" fill="none" stroke="#6A5DAA" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" transform="translate(0 14)" />
+      <path d="M440 646V734" fill="none" stroke="#6A5DAA" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" transform="translate(0 14)" />
+      <g data-layer="operation-comparison" transform="translate(0 48) translate(0 715)">
         <rect x="14" y="0" width="542" height="445" rx="12" fill="#F4F0F9" stroke="none" stroke-width="1.4" />
         <path d="M61 112H510" fill="none" stroke="#D8E1E6" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
         <path d="M61 112H510" fill="none" stroke="white" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 8" />
@@ -769,9 +769,9 @@
         <text x="244" y="170" text-anchor="middle" font-size="18" font-weight="700" fill="#6A5DAA">接送与接续共同安排</text>
         <path d="M244 182V218H181V235" fill="none" stroke="#6A5DAA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
         <rect x="350" y="184" width="77" height="27" rx="4" fill="#E7E2F0" stroke="#6A5DAA" stroke-width="1.8" />
-        <text x="388" y="204" text-anchor="middle" font-size="17" font-weight="650" fill="#738793">任务 A</text>
+        <text x="388" y="204" text-anchor="middle" font-size="18" font-weight="650" fill="#738793">任务 A</text>
         <rect x="435" y="184" width="108" height="27" rx="4" fill="#E7E2F0" stroke="#6A5DAA" stroke-width="1.8" />
-        <text x="489" y="204" text-anchor="middle" font-size="17" font-weight="600" fill="#738793">其他任务</text>
+        <text x="489" y="204" text-anchor="middle" font-size="18" font-weight="600" fill="#738793">其他任务</text>
         <path d="M350 137V158H362" fill="none" stroke="#6A5DAA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" />
         <text x="445" y="168" text-anchor="middle" font-size="18" font-weight="700" fill="#6A5DAA">通行时窗共同确定</text>
         <text x="280" y="16" text-anchor="middle" font-size="20" font-weight="700" fill="#6A5DAA">协商组织运行条件</text>
@@ -843,47 +843,47 @@
           <rect x="10" y="9" width="5" height="2" rx="1" fill="#96A5AF" stroke="none" stroke-width="1.4" />
         </g>
       </g>
-      <rect x="14" y="1168" width="542" height="38" rx="5" fill="#E7E2F0" stroke="none" stroke-width="1.4" />
-      <text x="285" y="1194" text-anchor="middle" font-size="21" font-weight="700" fill="#6A5DAA">共同组织运力、接续与通行资源</text>
+      <rect x="14" y="1236" width="542" height="38" rx="4" fill="#E7E2F0" stroke="none" stroke-width="1.4" />
+      <text x="285" y="1262" text-anchor="middle" font-size="22" font-weight="700" fill="#6A5DAA">共同组织运力、接续与通行资源</text>
     </g>
-    <path d="M30 1224H1770" fill="none" stroke="#DCE4E8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
-    <rect x="45" y="1238" width="16" height="16" rx="2" fill="#5C788B" stroke="none" stroke-width="1.4" />
-    <rect x="67" y="1238" width="16" height="16" rx="2" fill="#007C7E" stroke="none" stroke-width="1.4" />
-    <rect x="89" y="1238" width="16" height="16" rx="2" fill="#6A5DAA" stroke="none" stroke-width="1.4" />
-    <text x="122" y="1252" text-anchor="start" font-size="17" font-weight="500" fill="#5A7184">阶段重点</text>
-    <rect x="350" y="1237" width="32" height="16" rx="5" fill="white" stroke="#A3B0B9" stroke-width="1.7" />
-    <rect x="356" y="1240" width="18" height="10" rx="2" fill="#A3B0B9" stroke="none" stroke-width="1.4" />
-    <text x="396" y="1252" text-anchor="start" font-size="17" font-weight="500" fill="#788995">背景交通与设施</text>
-    <path d="M1460 1246H1507" fill="none" stroke="#6A5DAA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" />
-    <text x="1524" y="1252" text-anchor="start" font-size="17" font-weight="500" fill="#6A5DAA">主体协商与资源承诺</text>
+    <path d="M30 1294H1770" fill="none" stroke="#DCE4E8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="45" y="1238" width="16" height="16" rx="2" fill="#5C788B" stroke="none" stroke-width="1.4" transform="translate(0 68)" />
+    <rect x="67" y="1238" width="16" height="16" rx="2" fill="#007C7E" stroke="none" stroke-width="1.4" transform="translate(0 68)" />
+    <rect x="89" y="1238" width="16" height="16" rx="2" fill="#6A5DAA" stroke="none" stroke-width="1.4" transform="translate(0 68)" />
+    <text x="122" y="1252" text-anchor="start" font-size="18" font-weight="500" fill="#5A7184" transform="translate(0 68)">阶段重点</text>
+    <rect x="350" y="1237" width="32" height="16" rx="5" fill="white" stroke="#A3B0B9" stroke-width="1.7" transform="translate(0 68)" />
+    <rect x="356" y="1240" width="18" height="10" rx="2" fill="#A3B0B9" stroke="none" stroke-width="1.4" transform="translate(0 68)" />
+    <text x="396" y="1252" text-anchor="start" font-size="18" font-weight="500" fill="#788995" transform="translate(0 68)">背景交通与设施</text>
+    <path d="M1460 1246H1507" fill="none" stroke="#6A5DAA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage3)" marker-start="url(#stage3)" transform="translate(0 68)" />
+    <text x="1524" y="1252" text-anchor="start" font-size="18" font-weight="500" fill="#6A5DAA" transform="translate(0 68)">主体协商与资源承诺</text>
   </g>
-<g class="research-marker" data-tech-id="passenger-research-1" data-tech-code="!" data-tech-category="任务自主研发对象" data-research="{&quot;product&quot;:&quot;可预订、可承诺到达时窗的全程出行服务。&quot;,&quot;system&quot;:&quot;服务委托智能体、全程客运履约智能体与长程执行引擎。&quot;,&quot;equipment&quot;:&quot;服务交互终端与实际到达核验终端。&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T101&quot;,&quot;name&quot;:&quot;多模态服务委托智能体&quot;},{&quot;id&quot;:&quot;T203&quot;,&quot;name&quot;:&quot;交通智能体长程自主执行&quot;},{&quot;id&quot;:&quot;T206&quot;,&quot;name&quot;:&quot;全程运输履约智能体&quot;}],&quot;direction&quot;:&quot;交通智能体互联网、自主服务组织&quot;,&quot;mechanism&quot;:&quot;在既定合作与交通条件下，把到达目标转为任务约束，协调运力与接续，持续调整并核验实际到达。&quot;}" data-research-stage="2" data-research-target="全程客运服务" role="button" tabindex="0" aria-label="研发对象：多智能体任务协同与全程客运履约" transform="translate(989 245)" style="color:#2368A7;cursor:help"><title>多智能体任务协同与全程客运履约</title><desc>研发方向：交通智能体互联网、自主服务组织
+<g class="research-marker" data-tech-id="passenger-research-1" data-tech-code="!" data-tech-category="任务自主研发对象" data-research="{&quot;product&quot;:&quot;可预订、可承诺到达时窗的全程出行服务。&quot;,&quot;system&quot;:&quot;服务委托智能体、全程客运履约智能体与长程执行引擎。&quot;,&quot;equipment&quot;:&quot;服务交互终端与实际到达核验终端。&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T101&quot;,&quot;name&quot;:&quot;多模态服务委托智能体&quot;},{&quot;id&quot;:&quot;T203&quot;,&quot;name&quot;:&quot;交通智能体长程自主执行&quot;},{&quot;id&quot;:&quot;T206&quot;,&quot;name&quot;:&quot;全程运输履约智能体&quot;}],&quot;direction&quot;:&quot;交通智能体互联网、自主服务组织&quot;,&quot;mechanism&quot;:&quot;在既定合作与交通条件下，把到达目标转为任务约束，协调运力与接续，持续调整并核验实际到达。&quot;}" data-research-stage="2" data-research-target="全程客运服务" role="button" tabindex="0" aria-label="研发对象：多智能体任务协同与全程客运履约" transform="translate(989 259)" style="color:#2368A7;cursor:help"><title>多智能体任务协同与全程客运履约</title><desc>研发方向：交通智能体互联网、自主服务组织
 阶段能力：在既定合作与交通条件下，把到达目标转为任务约束，协调运力与接续，持续调整并核验实际到达。
 产品：可预订、可承诺到达时窗的全程出行服务。
 系统与智能体：服务委托智能体、全程客运履约智能体与长程执行引擎。
 装备与装置：服务交互终端与实际到达核验终端。
-关键技术：T101 多模态服务委托智能体；T203 交通智能体长程自主执行；T206 全程运输履约智能体</desc><circle class="research-marker-ring" r="16" fill="#DCEBFA" stroke="#2368A7" stroke-width="2" /><path d="M0 -8V2" fill="none" stroke="#2368A7" stroke-width="3" stroke-linecap="round" aria-hidden="true" /><circle cy="8" r="1.8" fill="#2368A7" aria-hidden="true" /></g><g class="research-marker" data-tech-id="passenger-research-2" data-tech-code="!" data-tech-category="任务自主研发对象" data-research="{&quot;product&quot;:&quot;适配接驳、无障碍服务等不同任务的自主载具。&quot;,&quot;system&quot;:&quot;具身作业策略库与端侧实时执行内核。&quot;,&quot;equipment&quot;:&quot;可替换功能舱、乘员状态传感部件、具身执行模组与安全联锁。&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T601&quot;,&quot;name&quot;:&quot;任务可重构自主载运装备&quot;},{&quot;id&quot;:&quot;T503&quot;,&quot;name&quot;:&quot;具身智能体自主执行模组&quot;},{&quot;id&quot;:&quot;T507&quot;,&quot;name&quot;:&quot;交通具身作业技能自主习得&quot;}],&quot;direction&quot;:&quot;交通具身智能装备、实体装备与现场互操作&quot;}" data-research-stage="2" data-research-target="自主接送车" role="button" tabindex="0" aria-label="研发对象：任务可重构自主接驳载具" transform="translate(782 386.5)" style="color:#2368A7;cursor:help"><title>任务可重构自主接驳载具</title><desc>研发方向：交通具身智能装备、实体装备与现场互操作
+关键技术：T101 多模态服务委托智能体；T203 交通智能体长程自主执行；T206 全程运输履约智能体</desc><circle class="research-marker-ring" r="16" fill="#DCEBFA" stroke="#2368A7" stroke-width="2" /><path d="M0 -8V2" fill="none" stroke="#2368A7" stroke-width="3" stroke-linecap="round" aria-hidden="true" /><circle cy="8" r="1.8" fill="#2368A7" aria-hidden="true" /></g><g class="research-marker" data-tech-id="passenger-research-2" data-tech-code="!" data-tech-category="任务自主研发对象" data-research="{&quot;product&quot;:&quot;适配接驳、无障碍服务等不同任务的自主载具。&quot;,&quot;system&quot;:&quot;具身作业策略库与端侧实时执行内核。&quot;,&quot;equipment&quot;:&quot;可替换功能舱、乘员状态传感部件、具身执行模组与安全联锁。&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T601&quot;,&quot;name&quot;:&quot;任务可重构自主载运装备&quot;},{&quot;id&quot;:&quot;T503&quot;,&quot;name&quot;:&quot;具身智能体自主执行模组&quot;},{&quot;id&quot;:&quot;T507&quot;,&quot;name&quot;:&quot;交通具身作业技能自主习得&quot;}],&quot;direction&quot;:&quot;交通具身智能装备、实体装备与现场互操作&quot;}" data-research-stage="2" data-research-target="自主接送车" role="button" tabindex="0" aria-label="研发对象：任务可重构自主接驳载具" transform="translate(787 400)" style="color:#2368A7;cursor:help"><title>任务可重构自主接驳载具</title><desc>研发方向：交通具身智能装备、实体装备与现场互操作
 产品：适配接驳、无障碍服务等不同任务的自主载具。
 系统与智能体：具身作业策略库与端侧实时执行内核。
 装备与装置：可替换功能舱、乘员状态传感部件、具身执行模组与安全联锁。
-关键技术：T601 任务可重构自主载运装备；T503 具身智能体自主执行模组；T507 交通具身作业技能自主习得</desc><circle class="research-marker-ring" r="16" fill="#DCEBFA" stroke="#2368A7" stroke-width="2" /><path d="M0 -8V2" fill="none" stroke="#2368A7" stroke-width="3" stroke-linecap="round" aria-hidden="true" /><circle cy="8" r="1.8" fill="#2368A7" aria-hidden="true" /></g><g class="research-marker" data-tech-id="passenger-research-3" data-tech-code="!" data-tech-category="任务自主研发对象" data-research="{&quot;product&quot;:&quot;车辆停靠、旅客上下客与站内接驳相衔接的接续服务。&quot;,&quot;system&quot;:&quot;枢纽接续作业控制器与乘客到位核验。&quot;,&quot;equipment&quot;:&quot;精准停靠、自动门与坡板联动、净空确认及接续联锁装置。&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T602&quot;,&quot;name&quot;:&quot;人车站接续联锁装置&quot;},{&quot;id&quot;:&quot;T504&quot;,&quot;name&quot;:&quot;多模态实物交付核验&quot;},{&quot;id&quot;:&quot;T507&quot;,&quot;name&quot;:&quot;交通具身作业技能自主习得&quot;}],&quot;direction&quot;:&quot;交通具身智能装备、实体装备与现场互操作&quot;}" data-research-stage="2" data-research-target="自主站内接驳" role="button" tabindex="0" aria-label="研发对象：人车站实体接续" transform="translate(1178 458.5)" style="color:#2368A7;cursor:help"><title>人车站实体接续</title><desc>研发方向：交通具身智能装备、实体装备与现场互操作
+关键技术：T601 任务可重构自主载运装备；T503 具身智能体自主执行模组；T507 交通具身作业技能自主习得</desc><circle class="research-marker-ring" r="16" fill="#DCEBFA" stroke="#2368A7" stroke-width="2" /><path d="M0 -8V2" fill="none" stroke="#2368A7" stroke-width="3" stroke-linecap="round" aria-hidden="true" /><circle cy="8" r="1.8" fill="#2368A7" aria-hidden="true" /></g><g class="research-marker" data-tech-id="passenger-research-3" data-tech-code="!" data-tech-category="任务自主研发对象" data-research="{&quot;product&quot;:&quot;车辆停靠、旅客上下客与站内接驳相衔接的接续服务。&quot;,&quot;system&quot;:&quot;枢纽接续作业控制器与乘客到位核验。&quot;,&quot;equipment&quot;:&quot;精准停靠、自动门与坡板联动、净空确认及接续联锁装置。&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T602&quot;,&quot;name&quot;:&quot;人车站接续联锁装置&quot;},{&quot;id&quot;:&quot;T504&quot;,&quot;name&quot;:&quot;多模态实物交付核验&quot;},{&quot;id&quot;:&quot;T507&quot;,&quot;name&quot;:&quot;交通具身作业技能自主习得&quot;}],&quot;direction&quot;:&quot;交通具身智能装备、实体装备与现场互操作&quot;}" data-research-stage="2" data-research-target="自主站内接驳" role="button" tabindex="0" aria-label="研发对象：人车站实体接续" transform="translate(1184 472)" style="color:#2368A7;cursor:help"><title>人车站实体接续</title><desc>研发方向：交通具身智能装备、实体装备与现场互操作
 产品：车辆停靠、旅客上下客与站内接驳相衔接的接续服务。
 系统与智能体：枢纽接续作业控制器与乘客到位核验。
 装备与装置：精准停靠、自动门与坡板联动、净空确认及接续联锁装置。
-关键技术：T602 人车站接续联锁装置；T504 多模态实物交付核验；T507 交通具身作业技能自主习得</desc><circle class="research-marker-ring" r="16" fill="#DCEBFA" stroke="#2368A7" stroke-width="2" /><path d="M0 -8V2" fill="none" stroke="#2368A7" stroke-width="3" stroke-linecap="round" aria-hidden="true" /><circle cy="8" r="1.8" fill="#2368A7" aria-hidden="true" /></g><g class="research-marker" data-tech-id="passenger-research-4" data-tech-code="!" data-tech-category="体系自主研发对象" data-research="{&quot;product&quot;:&quot;运力、接续与通行时窗共同承诺的联程服务产品。&quot;,&quot;system&quot;:&quot;交通智能体互联网、联程产品生成引擎与服务交易清分模块。&quot;,&quot;equipment&quot;:&quot;具备能力互认与授权执行接口的载具及接续终端。&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T204&quot;,&quot;name&quot;:&quot;交通智能体互联网动态组网&quot;},{&quot;id&quot;:&quot;T202&quot;,&quot;name&quot;:&quot;多智能体资源承诺机制&quot;},{&quot;id&quot;:&quot;T104&quot;,&quot;name&quot;:&quot;联程产品生成智能体&quot;},{&quot;id&quot;:&quot;T105&quot;,&quot;name&quot;:&quot;智能体服务交易清分&quot;}],&quot;direction&quot;:&quot;交通智能体互联网、自主服务组织、交通专业计算&quot;,&quot;mechanism&quot;:&quot;各运营与资源主体共同调整运力、接续和通行时窗，形成联合服务承诺，使出行安排与运行条件共同确定。&quot;}" data-research-stage="3" data-research-target="运力协商" role="button" tabindex="0" aria-label="研发对象：多智能体协商与客运资源联合组织" transform="translate(1485 248)" style="color:#B47723;cursor:help"><title>多智能体协商与客运资源联合组织</title><desc>研发方向：交通智能体互联网、自主服务组织、交通专业计算
+关键技术：T602 人车站接续联锁装置；T504 多模态实物交付核验；T507 交通具身作业技能自主习得</desc><circle class="research-marker-ring" r="16" fill="#DCEBFA" stroke="#2368A7" stroke-width="2" /><path d="M0 -8V2" fill="none" stroke="#2368A7" stroke-width="3" stroke-linecap="round" aria-hidden="true" /><circle cy="8" r="1.8" fill="#2368A7" aria-hidden="true" /></g><g class="research-marker" data-tech-id="passenger-research-4" data-tech-code="!" data-tech-category="体系自主研发对象" data-research="{&quot;product&quot;:&quot;运力、接续与通行时窗共同承诺的联程服务产品。&quot;,&quot;system&quot;:&quot;交通智能体互联网、联程产品生成引擎与服务交易清分模块。&quot;,&quot;equipment&quot;:&quot;具备能力互认与授权执行接口的载具及接续终端。&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T204&quot;,&quot;name&quot;:&quot;交通智能体互联网动态组网&quot;},{&quot;id&quot;:&quot;T202&quot;,&quot;name&quot;:&quot;多智能体资源承诺机制&quot;},{&quot;id&quot;:&quot;T104&quot;,&quot;name&quot;:&quot;联程产品生成智能体&quot;},{&quot;id&quot;:&quot;T105&quot;,&quot;name&quot;:&quot;智能体服务交易清分&quot;}],&quot;direction&quot;:&quot;交通智能体互联网、自主服务组织、交通专业计算&quot;,&quot;mechanism&quot;:&quot;各运营与资源主体共同调整运力、接续和通行时窗，形成联合服务承诺，使出行安排与运行条件共同确定。&quot;}" data-research-stage="3" data-research-target="运力协商" role="button" tabindex="0" aria-label="研发对象：多智能体协商与客运资源联合组织" transform="translate(1485 261)" style="color:#B47723;cursor:help"><title>多智能体协商与客运资源联合组织</title><desc>研发方向：交通智能体互联网、自主服务组织、交通专业计算
 阶段能力：各运营与资源主体共同调整运力、接续和通行时窗，形成联合服务承诺，使出行安排与运行条件共同确定。
 产品：运力、接续与通行时窗共同承诺的联程服务产品。
 系统与智能体：交通智能体互联网、联程产品生成引擎与服务交易清分模块。
 装备与装置：具备能力互认与授权执行接口的载具及接续终端。
-关键技术：T204 交通智能体互联网动态组网；T202 多智能体资源承诺机制；T104 联程产品生成智能体；T105 智能体服务交易清分</desc><circle class="research-marker-ring" r="16" fill="#FFF0D9" stroke="#B47723" stroke-width="2" /><path d="M0 -8V2" fill="none" stroke="#B47723" stroke-width="3" stroke-linecap="round" aria-hidden="true" /><circle cy="8" r="1.8" fill="#B47723" aria-hidden="true" /></g><g class="research-marker" data-tech-id="passenger-research-5" data-tech-code="!" data-tech-category="体系自主研发对象" data-research="{&quot;product&quot;:&quot;按共同出行需求组合运力的接驳服务。&quot;,&quot;system&quot;:&quot;客运网络重构引擎与跨主体分布式求解引擎。&quot;,&quot;equipment&quot;:&quot;兼容的自主载运单元、编组控制部件与具身执行模组。&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T301&quot;,&quot;name&quot;:&quot;多方式客运网络动态重构&quot;},{&quot;id&quot;:&quot;T303&quot;,&quot;name&quot;:&quot;开放运输网络分布式智能求解&quot;},{&quot;id&quot;:&quot;T601&quot;,&quot;name&quot;:&quot;任务可重构自主载运装备&quot;}],&quot;direction&quot;:&quot;自主服务组织、交通专业计算、实体装备&quot;}" data-research-stage="3" data-research-target="动态编组接驳" role="button" tabindex="0" aria-label="研发对象：跨网络运力组合与动态编组" transform="translate(1407 323.5)" style="color:#B47723;cursor:help"><title>跨网络运力组合与动态编组</title><desc>研发方向：自主服务组织、交通专业计算、实体装备
+关键技术：T204 交通智能体互联网动态组网；T202 多智能体资源承诺机制；T104 联程产品生成智能体；T105 智能体服务交易清分</desc><circle class="research-marker-ring" r="16" fill="#FFF0D9" stroke="#B47723" stroke-width="2" /><path d="M0 -8V2" fill="none" stroke="#B47723" stroke-width="3" stroke-linecap="round" aria-hidden="true" /><circle cy="8" r="1.8" fill="#B47723" aria-hidden="true" /></g><g class="research-marker" data-tech-id="passenger-research-5" data-tech-code="!" data-tech-category="体系自主研发对象" data-research="{&quot;product&quot;:&quot;按共同出行需求组合运力的接驳服务。&quot;,&quot;system&quot;:&quot;客运网络重构引擎与跨主体分布式求解引擎。&quot;,&quot;equipment&quot;:&quot;兼容的自主载运单元、编组控制部件与具身执行模组。&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T301&quot;,&quot;name&quot;:&quot;多方式客运网络动态重构&quot;},{&quot;id&quot;:&quot;T303&quot;,&quot;name&quot;:&quot;开放运输网络分布式智能求解&quot;},{&quot;id&quot;:&quot;T601&quot;,&quot;name&quot;:&quot;任务可重构自主载运装备&quot;}],&quot;direction&quot;:&quot;自主服务组织、交通专业计算、实体装备&quot;}" data-research-stage="3" data-research-target="动态编组接驳" role="button" tabindex="0" aria-label="研发对象：跨网络运力组合与动态编组" transform="translate(1413 337)" style="color:#B47723;cursor:help"><title>跨网络运力组合与动态编组</title><desc>研发方向：自主服务组织、交通专业计算、实体装备
 产品：按共同出行需求组合运力的接驳服务。
 系统与智能体：客运网络重构引擎与跨主体分布式求解引擎。
 装备与装置：兼容的自主载运单元、编组控制部件与具身执行模组。
-关键技术：T301 多方式客运网络动态重构；T303 开放运输网络分布式智能求解；T601 任务可重构自主载运装备</desc><circle class="research-marker-ring" r="16" fill="#FFF0D9" stroke="#B47723" stroke-width="2" /><path d="M0 -8V2" fill="none" stroke="#B47723" stroke-width="3" stroke-linecap="round" aria-hidden="true" /><circle cy="8" r="1.8" fill="#B47723" aria-hidden="true" /></g><g class="research-marker" data-tech-id="passenger-research-6" data-tech-code="!" data-tech-category="体系自主研发对象" data-research="{&quot;product&quot;:&quot;跨运营主体共同保障的换乘与接续服务。&quot;,&quot;system&quot;:&quot;资源能力互认、接续时窗承诺与联合履约。&quot;,&quot;equipment&quot;:&quot;共享接驳节点、人车站接续联锁装置及现场执行终端。&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T202&quot;,&quot;name&quot;:&quot;多智能体资源承诺机制&quot;},{&quot;id&quot;:&quot;T502&quot;,&quot;name&quot;:&quot;异构装备智能体能力互认&quot;},{&quot;id&quot;:&quot;T602&quot;,&quot;name&quot;:&quot;人车站接续联锁装置&quot;}],&quot;direction&quot;:&quot;自主服务组织、现场互操作&quot;}" data-research-stage="3" data-research-target="共享接续资源" role="button" tabindex="0" aria-label="研发对象：共享接续资源的承诺与执行" transform="translate(1407 573.5)" style="color:#B47723;cursor:help"><title>共享接续资源的承诺与执行</title><desc>研发方向：自主服务组织、现场互操作
+关键技术：T301 多方式客运网络动态重构；T303 开放运输网络分布式智能求解；T601 任务可重构自主载运装备</desc><circle class="research-marker-ring" r="16" fill="#FFF0D9" stroke="#B47723" stroke-width="2" /><path d="M0 -8V2" fill="none" stroke="#B47723" stroke-width="3" stroke-linecap="round" aria-hidden="true" /><circle cy="8" r="1.8" fill="#B47723" aria-hidden="true" /></g><g class="research-marker" data-tech-id="passenger-research-6" data-tech-code="!" data-tech-category="体系自主研发对象" data-research="{&quot;product&quot;:&quot;跨运营主体共同保障的换乘与接续服务。&quot;,&quot;system&quot;:&quot;资源能力互认、接续时窗承诺与联合履约。&quot;,&quot;equipment&quot;:&quot;共享接驳节点、人车站接续联锁装置及现场执行终端。&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T202&quot;,&quot;name&quot;:&quot;多智能体资源承诺机制&quot;},{&quot;id&quot;:&quot;T502&quot;,&quot;name&quot;:&quot;异构装备智能体能力互认&quot;},{&quot;id&quot;:&quot;T602&quot;,&quot;name&quot;:&quot;人车站接续联锁装置&quot;}],&quot;direction&quot;:&quot;自主服务组织、现场互操作&quot;}" data-research-stage="3" data-research-target="共享接续资源" role="button" tabindex="0" aria-label="研发对象：共享接续资源的承诺与执行" transform="translate(1413 587)" style="color:#B47723;cursor:help"><title>共享接续资源的承诺与执行</title><desc>研发方向：自主服务组织、现场互操作
 产品：跨运营主体共同保障的换乘与接续服务。
 系统与智能体：资源能力互认、接续时窗承诺与联合履约。
 装备与装置：共享接驳节点、人车站接续联锁装置及现场执行终端。
-关键技术：T202 多智能体资源承诺机制；T502 异构装备智能体能力互认；T602 人车站接续联锁装置</desc><circle class="research-marker-ring" r="16" fill="#FFF0D9" stroke="#B47723" stroke-width="2" /><path d="M0 -8V2" fill="none" stroke="#B47723" stroke-width="3" stroke-linecap="round" aria-hidden="true" /><circle cy="8" r="1.8" fill="#B47723" aria-hidden="true" /></g><g class="research-marker" data-tech-id="passenger-research-operation" data-tech-code="!" data-tech-category="任务自主研发对象" data-research="{&quot;product&quot;:&quot;与全程客运服务相衔接的交通运行保障。&quot;,&quot;system&quot;:&quot;交通运行预判调控系统、可干预世界模型与专业求解能力库。&quot;,&quot;equipment&quot;:&quot;车路协同执行模组、路侧与场站执行终端。&quot;,&quot;mechanism&quot;:&quot;客运服务自主组织行程，运行保障系统依据共享计划与交通状态预判调控；两者分别闭环，并通过需求、引导和执行反馈持续协调。&quot;,&quot;direction&quot;:&quot;交通认知、交通专业计算、自主服务组织&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T403&quot;,&quot;name&quot;:&quot;可干预跨尺度交通世界模型&quot;},{&quot;id&quot;:&quot;T304&quot;,&quot;name&quot;:&quot;混合交通安全约束生成式控制&quot;},{&quot;id&quot;:&quot;T307&quot;,&quot;name&quot;:&quot;交通垂域科学计算大模型&quot;},{&quot;id&quot;:&quot;T703&quot;,&quot;name&quot;:&quot;异构具身智能体虚实群体训练&quot;}]}" data-research-stage="2" data-research-target="自主运行调控" role="button" tabindex="0" aria-label="研发对象：运输服务与交通运行协同调控" transform="translate(986 578.0)" style="color:#2368A7;cursor:help"><title>运输服务与交通运行协同调控</title><desc>研发方向：交通认知、交通专业计算、自主服务组织
+关键技术：T202 多智能体资源承诺机制；T502 异构装备智能体能力互认；T602 人车站接续联锁装置</desc><circle class="research-marker-ring" r="16" fill="#FFF0D9" stroke="#B47723" stroke-width="2" /><path d="M0 -8V2" fill="none" stroke="#B47723" stroke-width="3" stroke-linecap="round" aria-hidden="true" /><circle cy="8" r="1.8" fill="#B47723" aria-hidden="true" /></g><g class="research-marker" data-tech-id="passenger-research-operation" data-tech-code="!" data-tech-category="任务自主研发对象" data-research="{&quot;product&quot;:&quot;与全程客运服务相衔接的交通运行保障。&quot;,&quot;system&quot;:&quot;交通运行预判调控系统、可干预世界模型与专业求解能力库。&quot;,&quot;equipment&quot;:&quot;车路协同执行模组、路侧与场站执行终端。&quot;,&quot;mechanism&quot;:&quot;客运服务自主组织行程，运行保障系统依据共享计划与交通状态预判调控；两者分别闭环，并通过需求、引导和执行反馈持续协调。&quot;,&quot;direction&quot;:&quot;交通认知、交通专业计算、自主服务组织&quot;,&quot;technologies&quot;:[{&quot;id&quot;:&quot;T403&quot;,&quot;name&quot;:&quot;可干预跨尺度交通世界模型&quot;},{&quot;id&quot;:&quot;T304&quot;,&quot;name&quot;:&quot;混合交通安全约束生成式控制&quot;},{&quot;id&quot;:&quot;T307&quot;,&quot;name&quot;:&quot;交通垂域科学计算大模型&quot;},{&quot;id&quot;:&quot;T703&quot;,&quot;name&quot;:&quot;异构具身智能体虚实群体训练&quot;}]}" data-research-stage="2" data-research-target="自主运行调控" role="button" tabindex="0" aria-label="研发对象：运输服务与交通运行协同调控" transform="translate(989 591)" style="color:#2368A7;cursor:help"><title>运输服务与交通运行协同调控</title><desc>研发方向：交通认知、交通专业计算、自主服务组织
 阶段能力：客运服务自主组织行程，运行保障系统依据共享计划与交通状态预判调控；两者分别闭环，并通过需求、引导和执行反馈持续协调。
 产品：与全程客运服务相衔接的交通运行保障。
 系统与智能体：交通运行预判调控系统、可干预世界模型与专业求解能力库。
