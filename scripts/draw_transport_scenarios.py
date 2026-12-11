@@ -1,6 +1,7 @@
-"""Draw freight, traffic and infrastructure comparisons.
+"""Draw freight and traffic comparisons.
 
-The passenger comparison is maintained directly in images/passenger-service.svg.
+Passenger and infrastructure comparisons are maintained directly in
+images/passenger-service.svg and images/infrastructure-supply.svg.
 """
 from html import escape
 from pathlib import Path
@@ -81,22 +82,6 @@ def pointer(points, color, tip, angle=0, dashed=False):
     return (path(points, color, 2.4, "7 5" if dashed else None)
             + f'<path d="M-8 -5L2 0l-10 5Z" fill="{color}" '
               f'transform="translate({x} {y}) rotate({angle})"/>')
-
-
-def task_stack(x, heading, labels, color, layer, stage, local=1):
-    elements = [diagram_text(x+65, 157, heading, 19, DECISION_INK, 690)]
-    if stage > 1:
-        elements.append(box(x-6, 170, 142, 125, "#f4f9f8" if color == FREIGHT_TEAL else "#f3f6fa", color, 9, 1.7))
-    for i, label in enumerate(labels):
-        y = 177 + 40*i
-        active = stage > 1 or i == local
-        if i < 2:
-            elements.append(pointer(f"M{x+65} {y+32}v6", color if stage > 1 else "#98a7b0",
-                                    (x+65, y+38), 90))
-        elements += [box(x, y, 130, 32, color if active else HUMAN_FILL,
-                         color if active else HUMAN_EDGE, 5, 1.2),
-                     diagram_text(x+65, y+22, label, 17, "white" if active else HUMAN_TEXT, 620)]
-    return group(layer, elements)
 
 
 def intersection_defs():
@@ -284,65 +269,8 @@ def route(d, color, stage):
     return path(d,HUMAN_EDGE if stage==1 else color,3.2,"5 6" if stage==1 else None)
 
 
-def assignment(stage, labels):
-    # Above the same two routes, the first two stages allocate through a dispatcher.
-    # In the third, both parties commit directly and execute on their own routes.
-    if stage==3:
-        return group("direct-agreement",[
-            diagram_text(240,207,labels[2],16,FREIGHT_TEAL,680),
-            pointer("M188 228H292",FREIGHT_TEAL,(292,228)),
-            pointer("M292 228H188",FREIGHT_TEAL,(188,228),180),
-            pointer("M113 296v124",PASSENGER_BLUE,(113,420),90),
-            pointer("M367 296v124",FREIGHT_TEAL,(367,420),90)])
-    color = HUMAN_TEXT if stage==1 else PASSENGER_BLUE
-    # Two incoming requests and a forked allocation make the decision point visible.
-    items = [pointer("M113 296v39h19",color,(132,335)),
-             pointer("M367 296v39h-19",color,(348,335),180),
-             box(135,315,210,41,HUMAN_FILL if stage==1 else "#e7eff8",color,6,1.8),
-             diagram_text(240,342,labels[stage-1],18,color,660),
-             path("M240 356v18",color,2.5),circle(240,374,3,color),
-             pointer("M240 374H113v46",color,(113,420),90),
-             pointer("M240 374H367v46",color,(367,420),90)]
-    return group("dispatch",items)
-
-
 def node(x,y,color,r=5):
     return circle(x,y,r,"white",color,2)
-
-
-def infra_map(stage):
-    blue,teal=PASSENGER_BLUE,FREIGHT_TEAL
-    # The upper row contains independently operated resources; the lower row their services.
-    items=[route("M57 470v24h109v-24M113 494v51",blue,stage),
-           route("M282 470v24h152v-24m-66 24v-24m0 24v51",teal,stage)]
-    for x,kind,label,color in [(57,"bridge","交通空间",blue),(166,"depot","场站设施",blue),
-                                (282,"radio","通信",teal),(368,"server","算力",teal),(434,"power","能源",teal)]:
-        items += [icon(kind,x,452,color,.60),diagram_text(x,472,label,15,color,630)]
-    if stage==2:
-        items += [path("M166 494H282","#a7b6c1",2,"4 5"),
-                  diagram_text(222,484,"协议接口",14,HUMAN_TEXT)]
-    if stage==3:
-        items += [path("M166 494H282",teal,2.8),
-                  diagram_text(222,484,"容量互认",14,DECISION_INK,630),
-                  path("M113 494Q180 508 356 552",blue,2.8),
-                  path("M368 494Q296 511 125 552",teal,2.8)]
-    for x,label,color in [(113,"客货运输",blue),(368,"交通运行",teal)]:
-        items += [node(x,550,color),diagram_text(x,582,label,18,DECISION_INK,665)]
-    return items
-
-
-def draw_service(stem, title, desc, subtitles, tracks, decisions, geography, icons, captions, details):
-    def column(stage):
-        items = [task_stack(x,heading,steps,color,layer,stage,local)
-                 for (heading,steps,local),x,color,layer in zip(tracks,(48,302),
-                     (PASSENGER_BLUE,FREIGHT_TEAL),("first-task","second-task"))]
-        items += [assignment(stage,decisions),group("service-operation",geography(stage))]
-        if stage==2:
-            for n,(target,name,description,conditions) in enumerate(details,1):
-                items.append(detail(*target,n,name,description,conditions,scene=stem))
-        items.append(diagram_text(240,661,captions[stage-1],19,FREIGHT_TEAL if stage==3 else HUMAN_TEXT,650))
-        return items
-    write_comparison(stem,title,desc,subtitles,pictograms(*icons),column,extra_height=72)
 
 
 MODE_COLORS = (PASSENGER_BLUE,"#39778c",FREIGHT_TEAL,"#66548b")
@@ -455,21 +383,6 @@ def draw_freight():
                      lambda stage: modal_column(stage,freight=True),extra_height=72,inks=MODE_COLORS)
 
 
-def draw_infrastructure():
-    draw_service(
-        "infrastructure-supply","交通设施与资源保障的三个自主阶段",
-        "交通设施与信息、能源资源从分系统配置，到各自按任务承诺容量并核验供给，再到运营主体依据运输需求和实时容量直接协商跨网供给。",
-        ("分系统保障","任务驱动保障","跨网自主供给"),
-        (("交通设施运营方",("容量评估","设施运维","可用状态核验"),1),
-         ("信息与能源运营方",("资源安排","资源供给","供给质量核验"),1)),
-        ("各专业人工配置资源","设施与资源调度","供给协商"),infra_map,("bridge","depot","radio","server","power"),
-        ("单项监测与作业，资源分别配置","各网按任务预留容量、核验供给","按运输需求跨网调配可用容量"),
-        [((32,415,55,46,82,426),"自感知可更换设施构件","以嵌入式感知获取构件状态，通过模块化接口支持检测、更换和可用能力核验。","物理 信息"),
-         ((302,177,130,32,431,178),"算网能保障智能体","根据运输及运行任务的时延、计算负荷和能量需求，预留通信、算力与能源容量，核验实际供给。","物理 信息 组织"),
-         ((48,217,130,32,177,218),"自主巡检维护机器人","开展设施状态巡检与授权范围内的维护作业，复检并反馈设施可用状态。","物理 信息 组织")])
-
-
 if __name__ == "__main__":
     draw_freight()
     draw_traffic()
-    draw_infrastructure()
