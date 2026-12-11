@@ -1264,6 +1264,8 @@
     "technology/images/traffic-intersection.9a7f9f085dff.svg.gz": "331a1a1284e9bfb6894277ec3695e758b91b46a6452e5efd80e45b72aef14635",
     "technology/images/traffic-intersection.ae8dc0cc9e50.svg": "ae8dc0cc9e501bfb582038bc303f6e843fce639b1d53b7cd29ba0555748ce598",
     "technology/images/traffic-intersection.ae8dc0cc9e50.svg.gz": "9078688b913fdee574f3f0ea34a8a9c38a8a4c4bc901c1393d4c7f7b6964f9e2",
+    "technology/images/traffic-intersection.c9a23f56ea2c.svg": "c9a23f56ea2c84a135ca7d554cd33d93e24e6b708405168d6966b2e40ce436cb",
+    "technology/images/traffic-intersection.c9a23f56ea2c.svg.gz": "3d9ebd1930cfe0eb6b9aa21127792f94e784c3bf08ff9545c4538d7d62173ada",
     "technology/images/traffic-intersection.d1c6ab7412d2.svg": "d1c6ab7412d25861f82e877b429689ebd7d50d47d53237ba6979c3f12763738d",
     "technology/images/traffic-intersection.d1c6ab7412d2.svg.gz": "84fcf22f518c31e12efecf38bdf8e89b66b78eb67ead4a990de04c7baf4c218b",
     "technology/images/traffic-stage-1.666bc5b55124.svg": "666bc5b55124ecea27279afda4d993c0dacedde6a8c83b829fef24096cb078bc",
@@ -1497,8 +1499,8 @@
     "technology/tables/history/历史交通变革总表.md.gz": "3b2d53a8792937dc65a34c4c3524910407226e2a30b2b49de439e56d696ccdf9",
     "technology/tables/history/历史交通变革总表.png": "6b7e31a234a39a40e3eb637090a4bf0d7d0be78567eae8e481fd6b6fa46ce172",
     "technology/tables/history/历史交通变革总表.png.gz": "b45426378309303ba8c7b91b090f8a28ff7ace2302b290e60eda83b62591c1f3",
-    "technology/traffic-scenarios.html": "09c4cc83d6ad188da2c6bd27b64cc3e52e2b017287b6c69e886cd35cdd3f4af9",
-    "technology/traffic-scenarios.html.gz": "bd659640b0523e526c717e567f41cdb26f70de5e1234c32188f1f7ce83cc9c05",
+    "technology/traffic-scenarios.html": "d09c653ccdb3b424c2a03634e6cf6752f7909a4fba2c7d19a43cdf87641eb867",
+    "technology/traffic-scenarios.html.gz": "8ba95b48893bef6aaa81e13645e203634cf4a4ec170dfe503895142e566313b7",
     "technology/traffic-stage-figures.html": "ef01c4d043828ff1f713d95aa1edc69c063cf2a64fa2811b5a494a7ce3b3f465"
   },
   "preview": {
@@ -1523,9 +1525,9 @@
         "source": "content/technology/images/freight-service.svg"
       },
       "traffic": {
-        "asset": "technology/images/traffic-intersection.6ee38b89b14a.svg",
-        "sha256": "6ee38b89b14a790c4d562daf9ae39af319102754f6d7d87f23406f5cdcc65cce",
-        "inline_viewer_sha256": "a1344fd24a24eb049957f030bea7ef9f0113faf3fa3fa96a7447f800aa84c5ca",
+        "asset": "technology/images/traffic-intersection.c9a23f56ea2c.svg",
+        "sha256": "c9a23f56ea2c84a135ca7d554cd33d93e24e6b708405168d6966b2e40ce436cb",
+        "inline_viewer_sha256": "6be319e3622f1b7eb99ced8d158b4e913af4926019020c7ad56c07cb1cb0ecf7",
         "source": "content/technology/images/traffic-intersection.svg"
       },
       "infrastructure": {

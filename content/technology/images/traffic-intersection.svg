@@ -564,7 +564,8 @@
       <rect x="47" y="138" width="176" height="45" fill="#E7E2F0" stroke="#6A5DAA" rx="4" stroke-width="1.6" stroke-dasharray="5 3" />
       <rect x="260" y="135" width="50" height="50" fill="#E7E2F0" stroke="#6A5DAA" rx="4" stroke-width="1.6" stroke-dasharray="5 3" />
       <rect x="349" y="220" width="101" height="58" fill="#E7E2F0" stroke="#6A5DAA" rx="5" stroke-width="1.6" stroke-dasharray="5 3" />
-      <text x="120" y="61" text-anchor="middle" font-size="21" font-weight="700" fill="#6A5DAA">自主协商通行</text>
+      <rect x="25" y="26" width="190" height="54" fill="#E7E2F0" stroke="#6A5DAA" rx="6" stroke-width="1.8" />
+      <text x="120" y="61" text-anchor="middle" font-size="21" font-weight="750" fill="#6A5DAA">自主协商通行</text>
       <path d="M204 151Q216 102 249 111" fill="none" stroke="#6A5DAA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a3)" marker-start="url(#a3)" />
       <text x="190" y="214" text-anchor="middle" font-size="20" font-weight="700" fill="#6A5DAA">共享通道</text>
       <text x="400" y="210" text-anchor="middle" font-size="20" font-weight="700" fill="#6A5DAA">共享到发区</text>
