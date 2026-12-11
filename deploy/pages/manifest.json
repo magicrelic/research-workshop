@@ -1278,6 +1278,8 @@
     "technology/images/traffic-intersection.c9a23f56ea2c.svg.gz": "3d9ebd1930cfe0eb6b9aa21127792f94e784c3bf08ff9545c4538d7d62173ada",
     "technology/images/traffic-intersection.d1c6ab7412d2.svg": "d1c6ab7412d25861f82e877b429689ebd7d50d47d53237ba6979c3f12763738d",
     "technology/images/traffic-intersection.d1c6ab7412d2.svg.gz": "84fcf22f518c31e12efecf38bdf8e89b66b78eb67ead4a990de04c7baf4c218b",
+    "technology/images/traffic-intersection.d6492e7cfb1d.svg": "d6492e7cfb1d200e0a3bbdb53b06b11713a2f16deb4f55324bd5839f5745d110",
+    "technology/images/traffic-intersection.d6492e7cfb1d.svg.gz": "6e61147077f97f0a6b5aeaf93baa1358ffdae32a3e30bfc1d673f3b85704c654",
     "technology/images/traffic-stage-1.666bc5b55124.svg": "666bc5b55124ecea27279afda4d993c0dacedde6a8c83b829fef24096cb078bc",
     "technology/images/traffic-stage-1.666bc5b55124.svg.gz": "54af2081c7b9af6084207e06456d48881f873338b2a63e7f2bb13f3889f45a2c",
     "technology/images/traffic-stage-2.140f242f508b.svg": "140f242f508b98095f070aabf277206d5eafa764b6e9a4618b3add230c707513",
@@ -1509,8 +1511,8 @@
     "technology/tables/history/历史交通变革总表.md.gz": "3b2d53a8792937dc65a34c4c3524910407226e2a30b2b49de439e56d696ccdf9",
     "technology/tables/history/历史交通变革总表.png": "6b7e31a234a39a40e3eb637090a4bf0d7d0be78567eae8e481fd6b6fa46ce172",
     "technology/tables/history/历史交通变革总表.png.gz": "b45426378309303ba8c7b91b090f8a28ff7ace2302b290e60eda83b62591c1f3",
-    "technology/traffic-scenarios.html": "d09c653ccdb3b424c2a03634e6cf6752f7909a4fba2c7d19a43cdf87641eb867",
-    "technology/traffic-scenarios.html.gz": "8ba95b48893bef6aaa81e13645e203634cf4a4ec170dfe503895142e566313b7",
+    "technology/traffic-scenarios.html": "444f8d33c75583790bfdea8b109c3484662c7134c6b5606080258f2939fb5d9e",
+    "technology/traffic-scenarios.html.gz": "0648c68be0c99171597a0eba9d0fc654782b93bf821460b0751d7b0fdb9fbe87",
     "technology/traffic-stage-figures.html": "ef01c4d043828ff1f713d95aa1edc69c063cf2a64fa2811b5a494a7ce3b3f465"
   },
   "preview": {
@@ -1535,9 +1537,9 @@
         "source": "content/technology/images/freight-service.svg"
       },
       "traffic": {
-        "asset": "technology/images/traffic-intersection.c9a23f56ea2c.svg",
-        "sha256": "c9a23f56ea2c84a135ca7d554cd33d93e24e6b708405168d6966b2e40ce436cb",
-        "inline_viewer_sha256": "6be319e3622f1b7eb99ced8d158b4e913af4926019020c7ad56c07cb1cb0ecf7",
+        "asset": "technology/images/traffic-intersection.d6492e7cfb1d.svg",
+        "sha256": "d6492e7cfb1d200e0a3bbdb53b06b11713a2f16deb4f55324bd5839f5745d110",
+        "inline_viewer_sha256": "006f4ea539eed1195992875c939cf310f9f4dd24ec47faa70267371b1eb52c6f",
         "source": "content/technology/images/traffic-intersection.svg"
       },
       "infrastructure": {
