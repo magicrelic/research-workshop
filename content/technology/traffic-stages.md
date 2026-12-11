@@ -7,35 +7,19 @@
 ### 2.3.1 场景演进与新运行机制
 
 <div class="scenario-viewer" data-scenario-switcher>
-<div class="scenario-toolbar">
-<div class="scenario-tabs" role="tablist" aria-label="交通组织运行形态">
-<button type="button" role="tab" id="traffic-tab-1" data-phase="current" aria-controls="traffic-panel-1" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M3 9h64 M13 26h54" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 9l4 7-10 10m10-10 8 1 5 9" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="9" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/><circle cx="22" cy="9" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/><circle cx="37" cy="26" r="3.4" fill="#f6e6cd" stroke="#ad600f" stroke-width="2"/></svg>环节自主</button>
-<button type="button" role="tab" id="traffic-tab-2" data-phase="high" aria-controls="traffic-panel-2" aria-selected="true" tabindex="0"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M3 9h64 M13 26h54" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 9l4 7-10 10m10-10 8 1 5 9" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 9h64" stroke="#08786f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 26h54" stroke="#ae415e" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 26h54" stroke="white" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/></svg>任务自主</button>
-<button type="button" role="tab" id="traffic-tab-3" data-phase="full" aria-controls="traffic-panel-3" aria-selected="false" tabindex="-1"><svg aria-hidden="true" focusable="false" width="62" height="28" viewBox="0 0 70 33" style="display:block;margin:0 auto 3px"><path d="M3 9h64 M13 26h54" stroke="#bac0c0" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 9l4 7-10 10m10-10 8 1 5 9" stroke="#e0e3e3" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 9h64" stroke="#70509f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 26h54" stroke="#70509f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 26h54" stroke="white" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 3"/><path d="M42 9l4 7-10 10m10-10 8 1 5 9" stroke="#70509f" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>体系自主</button>
-</div>
-<div class="scenario-visions" aria-live="polite">
-<p class="scenario-vision" data-phase="current" hidden>间接调控</p>
-<p class="scenario-vision" data-phase="high">车路联合运行</p>
-<p class="scenario-vision" data-phase="full" hidden>跨域协同运行</p>
-</div>
+<div class="scenario-toolbar" style="display:flex;justify-content:flex-end">
 <div class="scenario-tools" role="group" aria-label="看图工具">
 <button type="button" data-viewer-action="expand" aria-pressed="false">全屏看图</button>
 </div>
 </div>
-<section class="scenario-panel" data-phase="current" role="tabpanel" id="traffic-panel-1" aria-labelledby="traffic-tab-1" hidden>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/traffic-stage-1.svg" alt="交通组织：环节自主"></div>
-</section>
-<section class="scenario-panel" data-phase="high" role="tabpanel" id="traffic-panel-2" aria-labelledby="traffic-tab-2">
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/traffic-stage-2.svg" alt="交通组织：任务自主"></div>
-</section>
-<section class="scenario-panel" data-phase="full" role="tabpanel" id="traffic-panel-3" aria-labelledby="traffic-tab-3" hidden>
-<div class="scenario-canvas" tabindex="0" aria-label="场景图"><img src="images/traffic-stage-3.svg" alt="交通组织：体系自主"></div>
+<section class="scenario-panel" aria-label="交通组织三阶段对照">
+<div class="scenario-canvas" tabindex="0" aria-label="交通组织三阶段对照图"><img src="images/traffic-intersection.svg" alt="交通组织的三个自主阶段：同一路口从局部信控、独立自主调控到客货主体协商通行。"></div>
 </section>
 </div>
 
 | 环节自主 | 任务自主 | 体系自主 |
 | --- | --- | --- |
-| 间接调控：车辆按既定规则运行，信号、限速、匝道和诱导设施调节交通流，单车辅助驾驶及局部控制相对独立。 | 车路联合运行：人机混合长期共存，部分自主车辆按授权参与协同运动；接驳空间、车道和路缘设施分时组织，支撑客货运输任务。 | 跨域协同运行：交通主体、空间设施及运营管理系统按任务动态形成协作关系，协调通行时隙、接驳资源和网络运行，在公共规则与安全边界内维持高密度交通。 |
+| 客运与货运各自在载运环节执行指令。人员安排行程、调配运力并确认交付，车辆按路口信号通行。 | 客运从安排行程到确认到达，货运从安排运力到确认交付，两项任务分别自主履约。独立的交通调控系统根据车流分配绿灯。 | 在具备协同通行条件的路口，客货主体在公共规则与安全约束下协商通过时序，并按约定执行。图中客车先行，货车随后。 |
 
 ![图2-4 交通组织关键技术支撑链](images/part2-traffic-system.png)
 

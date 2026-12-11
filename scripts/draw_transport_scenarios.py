@@ -157,7 +157,6 @@ def labeling(x,y,s,col):
 
 CONDITIONS={
     "passenger":[("信息","信息 规则","物理 规则"),("信息 规则","物理 信息 组织","信息 组织 规则"),("信息 组织 规则","物理 信息 组织","信息 组织 规则")],
-    "traffic":[("物理 信息","信息 规则","物理 信息"),("信息 组织","物理 信息 组织 规则","信息 组织"),("信息 组织 规则","物理 组织 规则","信息 组织")],
     "infrastructure":[("物理 信息","物理 信息","物理 信息"),("物理 信息","物理 信息 组织","物理 信息 组织"),("物理 信息 组织","物理 信息 组织","物理 信息 组织")],
 }
 
@@ -201,45 +200,165 @@ def passenger():
     return sites,base,stages
 
 
-def traffic():
-    sites=[
-      Site("west","干线上游","detector",117,198,117,240),Site("west-junction","西路口","signal",390,198,372,243),
-      Site("east-junction","东路口","signal",786,198,789,243),Site("east","干线出口","gantry",1144,198,1142,240),
-      Site("in","枢纽入口","gantry",248,414,248,455),Site("bay","站前泊位","bays",708,414,704,455),
-      Site("out","枢纽出口","gantry",1138,414,1138,455),Site("berth","分时装卸区","bays",983,313,1022,345,True,.94)]
-    main="M85 198H1176"; curb="M218 414H1161"
-    ramp="M779 198Q802 198 813 222L855 319Q866 339 848 352L765 400Q741 414 708 414"
-    loading="M855 319Q907 313 983 313Q1014 313 1026 337L1050 384Q1065 414 1100 414"
-    feedback="M702 394Q690 323 648 313H523Q464 313 434 265L394 206"
-    terrain=[path("M38 80l154 12 90 60m-239 148h227l63 45m545-246 215 16 153-31m-903 416 236-27 197 14 290-23","#e4e7e7",12)]
-    for x in (390,786):
-        terrain += [path(f"M{x} 81V349","#dfe2e2",30),path(f"M{x} 81V349","#f1f2f2",23)]
-    terrain += [path("M14 198H1265","#d9dddd",57),path("M14 198H1265","#eceeee",50),
-                path("M15 213H1265","#c7cccc",2,"15 11"),path("M109 414H1262","#dfe2e2",43),path("M109 414H1262","#eff0f0",37)]
-    base=backdrop(sites,[(ramp,12,True),(loading,10,True),(feedback,3,True)],terrain)
-    stages=[
-      ("路口各自放行，泊位现场管理","路侧检测、路口信号和站前泊位各自运行，司机和现场人员衔接通行与进出站。",
-       [legend("局部控制",1010,AMBER)],[local(sites[i]) for i in (0,1,5)]+[
-        labeling(120,105,"车流检测",AMBER),labeling(387,108,"单点配时",AMBER),labeling(704,326,"泊位检测",AMBER),
-        icon("car",560,194,GRAY,.67),icon("bus",931,410,GRAY,.74)],
-       [(178,134,"路侧车流检测","","检测器统计本路段的车流和车速。"),(452,137,"路口信号控制","","路口按既定规则分配绿灯时间。"),(770,356,"泊位占用检测","","检测器报告占用，由现场人员安排车辆进出。")]),
-      ("干线车流疏导与站前泊位周转分别执行","干线系统根据交通流安排连续放行。站前系统独立完成入场、落客、离位及泊位释放。",
-       [legend("干线车流疏导",838,TEAL),legend("站前泊位周转",1041,ROSE,True)],
-       [group("arterial-flow",[track(main,TEAL),stop(117,198,TEAL),stop(390,198,TEAL),stop(786,198,TEAL),finish(1165,198,TEAL),
-           icon("car",534,198,TEAL,.65),icon("car",598,198,TEAL,.65),arrow(697,198,0,TEAL),labeling(564,128,"按下游车流放行",TEAL)]),
-        group("curb-turnover",[track(curb,ROSE,True),stop(248,414,ROSE,True),stop(708,414,ROSE,True),finish(1160,414,ROSE,True),
-           arrow(460,414,0,ROSE),arrow(934,414,0,ROSE),icon("bus",590,410,ROSE,.75),labeling(407,370,"分配泊位",ROSE),labeling(987,370,"离位释放",ROSE)])],
-       [(559,148,"混合车流协同放行","车辆协同控制器","根据车流和信号状态，向授权车辆下发速度与起步指令，检验连续放行效果。"),
-        (765,359,"落客和离位核验","泊位控制装置","按本站任务预约泊位，核验现场净空并安全释放路缘空间。"),
-        (858,149,"干线走廊控制","交通干预推演引擎","结合上下游队列推演不同放行策略，比较走廊通行能力与排队变化，选取满足安全约束的方案。")]),
-      ("站前可接纳车流决定上游放行节奏","客车到站与货车装卸共同占用站前空间。泊位和路口互报可用时段，调节进入枢纽的车流。",
-       [legend("车流与路权",894,VIOLET),legend("余量反馈",1069,VIOLET,True)],
-       [track(main,VIOLET),track(curb,VIOLET),track(ramp,VIOLET),track(loading,VIOLET),path(feedback,VIOLET,4,"6 7"),
-        arrow(542,198,0,VIOLET),arrow(836,273,65,VIOLET),arrow(784,388,150,VIOLET),arrow(535,313,180,VIOLET),arrow(440,275,-125,VIOLET),
-        junction(779,198),junction(855,319),junction(708,414),icon("bus",551,411,VIOLET,.72),icon("truck",1069,398,VIOLET,.64),
-        labeling(566,295,"泊位余量反馈路口",VIOLET),labeling(1005,245,"客货分时使用",VIOLET)],
-       [(421,134,"上游放行时隙协商","","路口依据下游承载能力与进站任务调整车流放行时间。"),(935,285,"路缘分时共用","","客运接驳和货运装卸依据服务承诺协商可用空间与时段。"),(759,355,"泊位与干线联动","","站前泊位余量反馈给路口，干线通行窗口又约束下一批到站安排。")])]
-    return sites,base,stages
+# All three columns share the same approach lanes, vehicle positions and task order.
+PASSENGER_BLUE = "#365f90"
+FREIGHT_TEAL = "#087f78"
+DECISION_INK = "#273e50"
+HUMAN_FILL = "#eef1f3"
+HUMAN_EDGE = "#c4cdd3"
+HUMAN_TEXT = "#607383"
+
+
+def diagram_text(x, y, value, size=17, color=DECISION_INK, weight=550, anchor="middle"):
+    return (f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}" '
+            f'font-weight="{weight}" fill="{color}">{escape(value)}</text>')
+
+
+def pointer(points, color, tip, angle=0, dashed=False):
+    x, y = tip
+    return (path(points, color, 2.4, "7 5" if dashed else None)
+            + f'<path d="M-8 -5L2 0l-10 5Z" fill="{color}" '
+              f'transform="translate({x} {y}) rotate({angle})"/>')
+
+
+def task_stack(x, freight, stage):
+    color = FREIGHT_TEAL if freight else PASSENGER_BLUE
+    heading = "货运主体" if freight else "客运主体"
+    labels = ("运力安排", "货物运输", "交付确认") if freight else ("行程安排", "载客运输", "到达确认")
+    elements = [diagram_text(x+65, 157, heading, 19, DECISION_INK, 690)]
+    if stage > 1:
+        elements.append(box(x-6, 170, 142, 125, "#f4f9f8" if freight else "#f3f6fa", color, 9, 1.7))
+    for i, label in enumerate(labels):
+        y = 177 + 40*i
+        active = stage > 1 or i == 1
+        if i < 2:
+            elements.append(pointer(f"M{x+65} {y+32}v6", color if stage > 1 else "#98a7b0",
+                                    (x+65, y+38), 90))
+        elements += [box(x, y, 130, 32, color if active else HUMAN_FILL,
+                         color if active else HUMAN_EDGE, 5, 1.2),
+                     diagram_text(x+65, y+22, label, 17, "white" if active else HUMAN_TEXT, 620)]
+    return group("freight-task" if freight else "passenger-task", elements)
+
+
+def intersection_defs():
+    road = (path("M48 444H205V380H275V444H432V508H275V558H205V508H48Z",
+                 "none", fill="#e7edf1")
+            + path("M48 444H205V380 M275 380V444H432 M432 508H275V558 M205 558V508H48",
+                   "#bdcbd3", 1.6)
+            + path("M55 476h144m82 0h144M240 384v54m0 76v38", "#b4c0ca", 1.6, "8 7"))
+    # Top views have different silhouettes as well as different colors.
+    bus = (box(-20,-9,40,18,PASSENGER_BLUE,"white",5,1.2)
+           + box(9,-6,7,12,"#dce7f1",radius=2)
+           + box(-12,-5,15,10,"#b9ccde",radius=2)
+           + path("M-12 -9h7m-7 18h7m15-18h5m-5 18h5","#213d5b",1.5))
+    truck = (box(-20,-9,27,18,FREIGHT_TEAL,"white",2.3,1.2)
+             + box(8,-8,13,16,FREIGHT_TEAL,"white",3,1.2)
+             + box(14,-5,4,10,"#d9ede9",radius=1)
+             + path("M-15 -5H2m-17 5H2m-17 5H2","#8bc1bb",1.3))
+    return (f'<defs><g id="junction">{road}</g><g id="bus-plan">{bus}</g>'
+            f'<g id="truck-plan">{truck}</g></defs>')
+
+
+def vehicle(symbol, x, y, angle=0, opacity=1):
+    return f'<use href="#{symbol}" transform="translate({x} {y}) rotate({angle})" opacity="{opacity}"/>'
+
+
+def light(x, y, green):
+    items = [box(x-8,y-19,16,38,"#344b5a","white",4,1.3)]
+    for i, fill in enumerate(("#dc766a" if not green else "#64747d", "#667780",
+                              "#74c7a5" if green else "#64747d")):
+        items.append(circle(x,y-11+11*i,4.1,fill))
+    return "".join(items)
+
+
+def control_box(stage):
+    if stage == 3:
+        a, b, y = 184, 296, 232
+        return (diagram_text(240,216,"通行协商",18,FREIGHT_TEAL,670)
+                + pointer(f"M{a+3} {y}H{b}", FREIGHT_TEAL,(b,y))
+                + pointer(f"M{b-3} {y}H{a}", FREIGHT_TEAL,(a,y),180))
+    automatic = stage == 2
+    color = PASSENGER_BLUE if automatic else HUMAN_TEXT
+    label = "自主交通运行调控" if automatic else "人工管理与局部信控"
+    x, y = 128, 320
+    if automatic:
+        icon = (box(x+14,y+9,21,19,"white",color,3,1.6)
+                + path(f"M{x+11} {y+14}h4m-4 8h4m19-8h5m-5 8h5m-20-16v4m10-4v4m-10 18v5m10-5v5",color,1.4)
+                + path(f"M{x+19} {y+19}l4 4 7-8",color,1.8))
+    else:
+        icon = (circle(x+24,y+13,4.1,"none",color,1.6)
+                + path(f"M{x+15} {y+29}v-3q0-7 9-7t9 7v3Z",color,1.6))
+    lead = pointer("M240 359v12H190v30",color,(190,401),90)
+    return (box(x,y,224,39,"#e8f0f9" if automatic else HUMAN_FILL,color,6,1.5)
+            + icon + diagram_text(255,346,label,18,color,650) + lead)
+
+
+def crossing(stage):
+    a = ['<use href="#junction"/>',
+         pointer("M48 233H20V492H57",PASSENGER_BLUE,(57,492)),
+         pointer("M432 233h28v306H282",FREIGHT_TEAL,(282,539),180)]
+    if stage < 3:
+        a += [light(190,424,True),light(297,515,False),
+              path("M193 478v26m51 12h27","white",3),
+              pointer("M151 492h30",PASSENGER_BLUE,(181,492))]
+    else:
+        a += [pointer("M148 492h179",PASSENGER_BLUE,(327,492),0,True),
+              pointer("M258 517v-87",FREIGHT_TEAL,(258,430),-90,True)]
+        for x,y,n,c in [(183,473,"1",PASSENGER_BLUE),(283,510,"2",FREIGHT_TEAL)]:
+            a += [circle(x,y,9.5,"white",c,1.5),diagram_text(x,y+4.8,n,14,c,700)]
+    a += [vehicle("bus-plan",122,492),vehicle("bus-plan",359,492,opacity=.78),
+          vehicle("truck-plan",258,538,-90),vehicle("truck-plan",258,406,-90,.78)]
+    return group("road-operation",a)
+
+
+def detail(x,y,w,h,ix,iy,n,title,description,conditions):
+    # Target the illustrated object itself. The information mark stays distinct from
+    # the two numbers that indicate the negotiated crossing order in the third column.
+    return (f'<g data-tech-id="traffic-intersection-{n}" data-tech-code="{n}" data-tech-category="近期研发对象" '
+            f'data-tech-conditions="{conditions}" role="button" tabindex="0" aria-label="{escape(title)}">'
+            f'<title>{escape(title)}</title><desc>{escape(description)}</desc>'
+            + box(x,y,w,h,"transparent") + circle(ix,iy,7.8,"white","#657b8c",1.2)
+            + diagram_text(ix,iy+4.5,"i",13,"#536979",680)+'</g>')
+
+
+def draw_traffic():
+    subtitles = ("交通作业自主执行", "交通任务自主履约", "交通秩序自主形成")
+    headings = [diagram_text(i*480+240,43,stage,30,DECISION_INK,730)
+                + diagram_text(i*480+240,73,subtitles[i],18,HUMAN_TEXT) for i,stage in enumerate(PHASES)]
+    for x, label, color in [(480,"自主范围扩大",PASSENGER_BLUE),(960,"运行机制改变",FREIGHT_TEAL)]:
+        headings += [diagram_text(x,32,label,17,color,660),
+                     pointer(f"M{x-80} 48h160","#8899a5",(x+80,48))]
+    elements = [box(0,0,1440,646,"white"),*headings,
+                box(16,93,1408,32,"#eff3f5",radius=5),
+                diagram_text(720,115,"公共规则与安全约束",17,"#516675",620)]
+    for stage in (1,2,3):
+        column = [task_stack(48,False,stage),task_stack(302,True,stage),
+                  control_box(stage),crossing(stage)]
+        if stage == 2:
+            column += [
+                detail(48,217,130,32,170,220,1,"车辆协同控制器","接收授权通行时窗，为本车生成可执行的速度和起步指令，反馈实际运行状态。","物理 信息 组织"),
+                detail(128,320,224,39,352,320,2,"交通干预推演引擎","利用客货车流的到达状态，推演不同信号方案对排队和通行的影响，支撑路口自主调控。","信息 组织"),
+                detail(165,397,43,47,174,405,3,"独立运行时安全控制器","校验冲突方向的放行状态及安全清空条件，执行互锁后切换信号。","物理 信息 规则")]
+        caption = "信号控制通行" if stage < 3 else "协商时序 · 无信号协同通行"
+        column.append(diagram_text(240,589,caption,19,FREIGHT_TEAL if stage==3 else HUMAN_TEXT,640))
+        elements.append(f'<g data-stage="{stage}" transform="translate({480*(stage-1)} 0)">'
+                        + ''.join(column) + '</g>')
+    for x in (480,960):
+        elements.append(path(f"M{x} 144v448","#d2dbe0",1.3,"4 7"))
+    elements += [path("M16 607h1408","#d6dee3",1),
+                 box(410,623,14,14,PASSENGER_BLUE,radius=2),box(428,623,14,14,FREIGHT_TEAL,radius=2),
+                 diagram_text(452,636,"自主决策与执行",16,HUMAN_TEXT,540,"start"),
+                 box(816,623,14,14,HUMAN_FILL,HUMAN_EDGE,2,1.2),
+                 diagram_text(840,636,"人工组织与决策",16,HUMAN_TEXT,540,"start")]
+    title = "交通组织的三个自主阶段"
+    desc = ("同一路口的蓝色客运车辆从西向东行驶，青绿色货运车辆从南向北行驶。"
+            "环节自主时只有载运环节自主执行。任务自主时客货分别履约，独立的交通调控系统用信号安排通行。"
+            "体系自主时，客货主体在公共规则和安全约束下协商通行时序。图中示例为客车先行、货车随后。")
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="646" viewBox="0 0 1440 646" '
+           f'role="img" aria-label="{title}"><title>{title}</title><desc>{desc}</desc>{intersection_defs()}'
+           '<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">'+''.join(elements)+'</g></svg>')
+    (CONTENT/"images"/"traffic-intersection.svg").write_text(
+        parseString(svg).documentElement.toprettyxml(indent="  "), encoding="utf-8")
 
 
 def infrastructure():
@@ -285,10 +404,11 @@ def infrastructure():
     return sites,base,stages
 
 
-SCENES={"passenger":("客运",passenger),"traffic":("交通组织",traffic),"infrastructure":("交通设施",infrastructure)}
+SCENES={"passenger":("客运",passenger),"infrastructure":("交通设施",infrastructure)}
 
 
 def generate():
+    draw_traffic()
     for key,(name,make_scene) in SCENES.items():
         sites,base,stages=make_scene()
         for number,(heading,description,keys,drawing,points) in enumerate(stages,1):

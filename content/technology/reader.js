@@ -56,7 +56,7 @@ document.querySelectorAll('[data-map-viewer]').forEach(viewer => {
 
 document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
   const tabs = [...switcher.querySelectorAll('[role="tab"]')];
-  const panels = [...switcher.querySelectorAll('[role="tabpanel"]')];
+  const panels = [...switcher.querySelectorAll('.scenario-panel')];
   const toolbar = switcher.querySelector('.scenario-toolbar');
   const visions = [...toolbar.querySelectorAll('.scenario-vision')];
   const canvases = panels.map(panel => panel.querySelector('.scenario-canvas'));
@@ -118,7 +118,7 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
       paragraph.textContent = text;
       technicalTip.append(paragraph);
     });
-    technicalTip.style.borderTopColor = getComputedStyle(tabs[selected]).color;
+    technicalTip.style.borderTopColor = getComputedStyle(tabs[selected] || expandButton).color;
     technicalTip.hidden = false;
     point.setAttribute('aria-describedby', technicalTip.id);
     const anchor = point.getBoundingClientRect();
@@ -259,7 +259,7 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
     expandButton.setAttribute('aria-pressed', 'true');
     zoom = 1;
     setHeight();
-    tabs[selected].focus();
+    (tabs[selected] || expandButton).focus();
   }
 
   dialog.addEventListener('close', () => {
@@ -332,7 +332,7 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
   });
   window.addEventListener('resize', setHeight);
   document.fonts.ready.then(setHeight);
-  select(tabs.findIndex(tab => tab.getAttribute('aria-selected') === 'true'), false);
+  select(tabs.length ? tabs.findIndex(tab => tab.getAttribute('aria-selected') === 'true') : 0, false);
   setHeight();
 });
 
