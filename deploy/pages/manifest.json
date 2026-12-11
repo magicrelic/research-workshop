@@ -1149,8 +1149,8 @@
     "technology/evolution-references.html.gz": "63ad758d2e006dd4fee93e5145c8cb215cc4760d864cf06b012e3664f49fe403",
     "technology/expected-metrics-legacy.html": "3eae77ce2bb35f68bdf184f17468e14c60c1231ae94fca4b83661cb18813b0a7",
     "technology/expected-metrics.html": "3eae77ce2bb35f68bdf184f17468e14c60c1231ae94fca4b83661cb18813b0a7",
-    "technology/freight-scenarios.html": "76c27dffde767251a6c3a1eba10b6399cf7fedcd219a27fe569a877ed217bb97",
-    "technology/freight-scenarios.html.gz": "4cc01ea01897c89c3049db5ae5e5db76f1c7f28c7bf42f170fa734be292e103b",
+    "technology/freight-scenarios.html": "0288ba2737e0347bd980685267cb34961239a5bb48c19edde463189fce501373",
+    "technology/freight-scenarios.html.gz": "629c1fba379135c9f5e7bb94b595d84b31eaa7e887deb01d1701f3cdf123a691",
     "technology/freight-stage-figures.html": "6a19ba2672d8ae528db1ea52946c3468fbf895a3a7b8189ef6557f42c9f6f338",
     "technology/images/fig00_framework.93c8e6ceade5.png": "93c8e6ceade5da4ad2be1a4e96bd65c8917fdb913605520e038352a15ed62982",
     "technology/images/fig00_framework.93c8e6ceade5.png.gz": "16a42ae00a2a6215ec7466be877b0100289ccb432b2558ded2914c176e7a95fb",
@@ -1192,6 +1192,8 @@
     "technology/images/freight-service.ac3a912ea54d.svg.gz": "8960d9cf9f1aa381f690372424c871e43dbbe5ac257fd433a9324c543ed33177",
     "technology/images/freight-service.d65bcb73a61b.svg": "d65bcb73a61b92e39caeb475beb343c456da0d7926b3645c67ae43f0d0a3f49e",
     "technology/images/freight-service.d65bcb73a61b.svg.gz": "3bb538643375c7694d596515fa68c9a5a94d723ed04287b357dc5c8c7e95e3c8",
+    "technology/images/freight-service.e14b18efe5f5.svg": "e14b18efe5f54b7ae2b33053927df99e4ac947555569b359e691f9ce186091cc",
+    "technology/images/freight-service.e14b18efe5f5.svg.gz": "de17352e22722c36603489c5a2755cb3bce2c7cbd3cc116f2fae0945ce20b627",
     "technology/images/freight-stage-1.3690c5b54a28.svg": "3690c5b54a2860d46b865b26c82f4c01330d8a6dbcaa19cd1fef90c9b4f346a1",
     "technology/images/freight-stage-1.3690c5b54a28.svg.gz": "2f2f06f91f2e829ab6e8ecbbd5120b26f6c161303300fd323be8ac878caea0f0",
     "technology/images/freight-stage-2.d0a7a77df3c8.svg": "d0a7a77df3c84745eef322ae47433688450f1f57f19337d0b26ab4b128b3e67a",
@@ -1525,9 +1527,9 @@
         "source": "content/technology/images/passenger-service.svg"
       },
       "freight": {
-        "asset": "technology/images/freight-service.ac3a912ea54d.svg",
-        "sha256": "ac3a912ea54db804dd43e5493ca0084e16543ecfeff5f461298c74c972bcc7e4",
-        "inline_viewer_sha256": "b0eaec8157cca9a7a9c6b73b262244f692983fe9159b05cd92f0f0493d816162",
+        "asset": "technology/images/freight-service.e14b18efe5f5.svg",
+        "sha256": "e14b18efe5f54b7ae2b33053927df99e4ac947555569b359e691f9ce186091cc",
+        "inline_viewer_sha256": "4170657ee4af8a28417d2c0f0905553596692e2966bd9eac6343a25d0ca3d106",
         "source": "content/technology/images/freight-service.svg"
       },
       "traffic": {
