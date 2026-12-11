@@ -1218,6 +1218,8 @@
     "technology/images/infrastructure-stage-2.53584333758c.svg.gz": "6f712722c82709235645a83e8d7cf00e6c29f36f6f870d00e1adf8790c46cf16",
     "technology/images/infrastructure-stage-3.59cd6ee3acb1.svg": "59cd6ee3acb11338d903f2513551afe5d2bf66b86590321a7a89df7a8996e60a",
     "technology/images/infrastructure-stage-3.59cd6ee3acb1.svg.gz": "86b1c915aee2d1b8ded56ed61044eb2a197170a7b5464db35e8cc311e428b2ce",
+    "technology/images/infrastructure-supply.4ab69231e4c6.svg": "4ab69231e4c6d39fe573647c378bd947e8fdbf46915e03433c022da000f90769",
+    "technology/images/infrastructure-supply.4ab69231e4c6.svg.gz": "180b194f6b1333859ce2a14458c3b0cb5be9cc413fdaa25300e4afc013759891",
     "technology/images/infrastructure-supply.68aefd230b12.svg": "68aefd230b128c48f351904d77bcd8732fa3dfeb34f2bad39291f23460bbdc27",
     "technology/images/infrastructure-supply.68aefd230b12.svg.gz": "ce972070278b958453066b001b60e512f77054aafd4798089b9dec4d39c90c67",
     "technology/images/part2-ai-relations.3847764939ad.png": "3847764939adae49ec31ac187f55c983875ac4b63e3464089af712108788aec1",
@@ -1275,8 +1277,8 @@
     "technology/images/traffic-stage-3.fa16b819b344.svg": "fa16b819b344bd6fa5af744f9f1a7c74e4cfba37859dbab37d4c7fa0a04508db",
     "technology/images/traffic-stage-3.fa16b819b344.svg.gz": "9a5fd2fbf9dc4acdfc1d31bac1e66cd71600572bba8a5e918143c453bcd12a6a",
     "technology/index.html": "4f6488cc1f9031c03bd56b83bbe3d68f93110d9bad493cdb23ab7cc99c5f76ae",
-    "technology/infrastructure-scenarios.html": "6b71752ddb53c64c9c994dee609b2045750c8a19357788257b72d5041af42011",
-    "technology/infrastructure-scenarios.html.gz": "201d526bc067c5423275e5f918801748cf49ca87190d8b394ca75b1f1816c593",
+    "technology/infrastructure-scenarios.html": "489b3b9753330b5236e86aa40d88bce86d99373b3376e1f05ddc85028ee0bb21",
+    "technology/infrastructure-scenarios.html.gz": "507db512d09d2f8524673661e488da279366a92a48a35c0a66e9c4d29a350fd8",
     "technology/infrastructure-stage-figures.html": "b44b77af12e326b3d589524163338bacc0c6d6ae299d434af345fad83b58a15d",
     "technology/part-two-evidence.html": "7e35c42269de72e487f2a47e6251494fa26a13dc663e7d78791818db935578cf",
     "technology/part-two-evidence.html.gz": "b78aa12fc2d1783eeb8c83075bd401b747ee2cbf0bf019426c898061cb70da54",
@@ -1531,11 +1533,10 @@
         "source": "content/technology/images/traffic-intersection.svg"
       },
       "infrastructure": {
-        "asset": "technology/images/infrastructure-supply.68aefd230b12.svg",
-        "sha256": "68aefd230b128c48f351904d77bcd8732fa3dfeb34f2bad39291f23460bbdc27",
-        "inline_viewer_sha256": "c36751afc9304a30a4fd5bdd09e9ca0887b5e55f2e679e686d8c40b8b6cd7151",
-        "from_commit": "5f87903ce08f244a2d489b18fc1f27e2271652d7",
-        "from_run": 48746772149
+        "asset": "technology/images/infrastructure-supply.4ab69231e4c6.svg",
+        "sha256": "4ab69231e4c6d39fe573647c378bd947e8fdbf46915e03433c022da000f90769",
+        "inline_viewer_sha256": "35ed9588ce4ed4ec6b4d35666b32228b0a957d188f4272966e519c408b9734e2",
+        "source": "content/technology/images/infrastructure-supply.svg"
       }
     }
   }
