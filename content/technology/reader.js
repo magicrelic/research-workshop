@@ -102,23 +102,52 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
     label.append(code, category);
     const heading = document.createElement('h3');
     heading.textContent = point.dataset.originalTitle;
-    const conditionTags = document.createElement('div');
-    conditionTags.className = 'tech-condition-badges';
-    conditionTags.setAttribute('aria-label', '变革条件');
-    point.dataset.techConditions.split(' ').forEach(condition => {
-      const tag = document.createElement('span');
-      tag.className = 'tech-condition-tag';
-      tag.dataset.condition = condition;
-      tag.textContent = condition;
-      conditionTags.append(tag);
-    });
-    technicalTip.append(label, heading, conditionTags);
-    point.dataset.explanation.split('\n').forEach(text => {
-      const paragraph = document.createElement('p');
-      paragraph.textContent = text;
-      technicalTip.append(paragraph);
-    });
-    technicalTip.style.borderTopColor = getComputedStyle(tabs[selected] || expandButton).color;
+    technicalTip.append(label, heading);
+    if (point.dataset.research) {
+      const research = JSON.parse(point.dataset.research);
+      const details = document.createElement('dl');
+      details.className = 'research-details';
+      for (const [key, name] of [['product', '产品'], ['system', '系统与智能体'], ['equipment', '装备与装置']]) {
+        if (!research[key]) continue;
+        const term = document.createElement('dt');
+        term.textContent = name;
+        const description = document.createElement('dd');
+        description.textContent = research[key];
+        details.append(term, description);
+      }
+      const term = document.createElement('dt');
+      term.textContent = '关键技术';
+      const description = document.createElement('dd');
+      description.className = 'research-technologies';
+      research.technologies.forEach(technology => {
+        const link = document.createElement('a');
+        link.href = 'research-map-complete.html#' + technology.id;
+        link.textContent = technology.id + ' ' + technology.name;
+        description.append(link);
+      });
+      details.append(term, description);
+      technicalTip.append(details);
+    } else {
+      const conditionTags = document.createElement('div');
+      conditionTags.className = 'tech-condition-badges';
+      conditionTags.setAttribute('aria-label', '变革条件');
+      point.dataset.techConditions.split(' ').forEach(condition => {
+        const tag = document.createElement('span');
+        tag.className = 'tech-condition-tag';
+        tag.dataset.condition = condition;
+        tag.textContent = condition;
+        conditionTags.append(tag);
+      });
+      technicalTip.append(conditionTags);
+      point.dataset.explanation.split('\n').forEach(text => {
+        const paragraph = document.createElement('p');
+        paragraph.textContent = text;
+        technicalTip.append(paragraph);
+      });
+    }
+    const accent = getComputedStyle(point.dataset.research ? point : (tabs[selected] || expandButton)).color;
+    technicalTip.style.borderTopColor = accent;
+    technicalTip.style.setProperty('--tooltip-accent', accent);
     technicalTip.hidden = false;
     point.setAttribute('aria-describedby', technicalTip.id);
     const anchor = point.getBoundingClientRect();
@@ -362,7 +391,7 @@ if (document.querySelector('main.research-map')) {
     ['252-交通垂域大模型驱动自主交通服务', 'research-map-model.html'],
     ['253-近期及中远期重点攻关地图', 'research-map.html'],
     ['254-重点研发方向的业务触达', 'research-map-applications.html'],
-    ['255-指标到技术的支撑链', 'research-map-indicator-links.html']
+    ['255-指标到技术的支撑链', 'part-two-indicators.html']
   ]);
   function followLegacyMapLink() {
     const fragment = location.hash.slice(1);
@@ -390,14 +419,25 @@ if (document.querySelector('main.research-map')) {
 }
 
 
-if (document.querySelector('main.part-two-overview')) {
-  function followMetricBookmark() {
-    if (!/^#M[1-8]$/.test(location.hash)) return;
-    const target = new URL('expected-metrics.html', location.href);
+function followResearchBookmark() {
+  const page = document.querySelector('main');
+  if (!page) return;
+  const hash = location.hash;
+  const metric = /^#M[1-8]$/.test(hash);
+  const technology = /^#K(?:0[1-9]|1[0-9]|2[0-6])$/.test(hash);
+  if (page.classList.contains('scenario-technologies') && technology) {
+    const details = document.getElementById(hash.slice(1));
+    if (details) {
+      details.open = true;
+      requestAnimationFrame(() => details.scrollIntoView({block: 'start'}));
+    }
+  } else if ((page.classList.contains('part-two-overview') && metric) ||
+             (page.classList.contains('business-scene') && technology)) {
+    const target = new URL(metric ? 'part-two-indicators.html' : 'scenario-technologies.html', location.href);
     target.search = location.search;
-    target.hash = location.hash;
+    if (technology) target.hash = hash;
     location.replace(target.href);
   }
-  window.addEventListener('hashchange', followMetricBookmark);
-  followMetricBookmark();
 }
+window.addEventListener('hashchange', followResearchBookmark);
+followResearchBookmark();

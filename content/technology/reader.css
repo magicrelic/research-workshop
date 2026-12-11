@@ -48,6 +48,15 @@ main{isolation:isolate;min-width:0;padding:32px clamp(22px,4vw,70px) 90px}articl
 .tech-tooltip-code { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 2em; width: 2em; height: 2em; border-radius: 50%; background: var(--ink); color: #fff; font-size: 1rem; font-weight: 700; line-height: 1; }
 .tech-tooltip h3 { margin: 0 0 12px; font-size: 1.02rem; line-height: 1.65; }
 .tech-tooltip p { margin: 10px 0 0; }
+.tech-tooltip .research-details { margin: 0; }
+.tech-tooltip .research-details dt { margin-top: 12px; color: var(--tooltip-accent); font-weight: 650; }
+.tech-tooltip .research-details dd { margin: 2px 0 0; line-height: 1.65; }
+.tech-tooltip .research-technologies a { display: block; padding: 2px 0; }
+.scenario-canvas .research-marker { cursor: help; }
+.research-marker-ring { filter: drop-shadow(0 1px 2px #18364a22); }
+.research-marker:hover .research-marker-ring,
+.research-marker:focus-visible .research-marker-ring { stroke-width: 3.5; }
+.scenario-canvas .research-marker:focus-visible { outline: none; }
 .tech-tooltip .tech-condition-badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
 .tech-condition-tag { display: inline-block; padding: 1px 7px; border-radius: 3px; background: #f2f5f7; color: #5f7180; font-size: .875rem; font-weight: 500; line-height: 1.7; }
 @media print { .tech-tooltip { display: none; } }
@@ -178,3 +187,25 @@ main{isolation:isolate;min-width:0;padding:32px clamp(22px,4vw,70px) 90px}articl
 .research-map-page details[data-roadmap-node] p { margin: .4em 0; }
 .scenario-page .body > p, .research-map-page .body > p { max-width: 80em; }
 .scenario-page .body > p:has(img), .research-map-page .body > p:has(img) { max-width: none; }
+
+.business-scene article, .business-indicators article, .business-evidence article { max-width: 1120px; }
+.business-scene .body > p, .business-overview .body > p { max-width: 70em; }
+.business-scene .body > p:has(img), .business-overview .body > p:has(img) { max-width: none; }
+.business-scene .table-scroll:first-of-type table { width: 100%; table-layout: fixed; }
+.business-scene .table-scroll:first-of-type thead th { background: #eaf1f5; }
+.business-scene .table-scroll:first-of-type thead th:nth-child(2) { color: #145e64; background: #e1f1ef; }
+.business-scene .table-scroll:first-of-type td:nth-child(2) { background: #f4f9f8; }
+.business-scene .business-chart { max-width: 100%; overflow-x: auto; }
+.business-scene .business-chart picture { display: block; min-width: 880px; }
+.business-indicators tbody td:nth-child(3) { min-width: 9em; }
+.business-evidence .body h3[id] { scroll-margin-top: 88px; }
+@media (max-width: 760px) {
+  .business-scene .table-scroll:first-of-type table { min-width: 0; }
+  .business-scene .table-scroll:first-of-type thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .business-scene .table-scroll:first-of-type :is(tbody,tr,td) { display: block; }
+  .business-scene .table-scroll:first-of-type td + td { border-top: 0; }
+  .business-scene .table-scroll:first-of-type td::before { display: block; font-weight: 700; color: #244957; }
+  .business-scene .table-scroll:first-of-type td:nth-child(1)::before { content: "环节自主"; }
+  .business-scene .table-scroll:first-of-type td:nth-child(2)::before { content: "任务自主"; }
+  .business-scene .table-scroll:first-of-type td:nth-child(3)::before { content: "体系自主"; }
+}
