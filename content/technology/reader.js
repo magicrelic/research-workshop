@@ -98,7 +98,17 @@ document.querySelectorAll('[data-scenario-switcher]').forEach(switcher => {
     const number = '①②③④⑤⑥⑦⑧'.indexOf(point.dataset.techCode);
     code.textContent = number < 0 ? point.dataset.techCode : String(number + 1);
     const category = document.createElement('span');
-    category.textContent = point.dataset.techCategory;
+    if (point.dataset.research) {
+      category.className = 'research-type-tags';
+      point.dataset.techCategory.split(' ').forEach(name => {
+        const tag = document.createElement('span');
+        tag.className = 'research-type-tag';
+        tag.textContent = name;
+        category.append(tag);
+      });
+    } else {
+      category.textContent = point.dataset.techCategory;
+    }
     label.append(code, category);
     const heading = document.createElement('h3');
     heading.textContent = point.dataset.originalTitle;

@@ -48,6 +48,8 @@ main{isolation:isolate;min-width:0;padding:32px clamp(22px,4vw,70px) 90px}articl
 .tech-tooltip-code { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 2em; width: 2em; height: 2em; border-radius: 50%; background: var(--tooltip-accent, var(--ink)); color: #fff; font-size: 1rem; font-weight: 700; line-height: 1; }
 .tech-tooltip h3 { margin: 0 0 12px; font-size: 1.02rem; line-height: 1.65; }
 .tech-tooltip p { margin: 10px 0 0; }
+.research-type-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.research-type-tag { display: inline-flex; padding: 2px 9px; border: 1px solid #d5dfe6; border-radius: 4px; background: #f3f6f8; color: #39576a; font-size: 0.9rem; line-height: 1.5; font-weight: 600; }
 .tech-tooltip .research-details { margin: 0; }
 .tech-tooltip .research-details dt { margin-top: 12px; color: var(--tooltip-accent); font-weight: 650; }
 .tech-tooltip .research-details dd { margin: 2px 0 0; line-height: 1.65; }
