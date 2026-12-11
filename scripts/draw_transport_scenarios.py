@@ -40,9 +40,18 @@ def plate(d):
 ICONS = {
     "bus": plate("M4 41V16q0-6 6-6h52l12 11v20Z") + line("M11 18h43v10H11ZM62 17l7 8h-7Z") + circle(18,43,5,C)+circle(60,43,5,C),
     "train": plate("M2 39V22q2-8 12-10h39q6 0 12 6l12 14q4 7-5 7Z") + line("M12 20h39l9 8H12ZM5 46h68") + circle(21,40,3.8,C)+circle(57,40,3.8,C),
+    "truck": plate("M3 36V12h44v24Zm47 0V21h13l9 10v7H50Z")+line("M10 18h29m-29 6h29M54 25h7l6 7H54Z")+circle(17,39,5,C)+circle(56,39,5,C),
+    "bridge": line("M2 35h76M2 40h76M14 34V10m48 24V10M10 41v11m57-11v11M14 12q23 33 48 0M3 31l11-19m48 0 15 20M24 23v10m12-5v5m14-11v11",3),
+    "server": box(9,7,52,42,W,C,3,2.5)+line("M13 20h44m-44 14h44M27 14h23m-23 13h23m-23 14h23")+circle(18,14,2,C)+circle(18,27,2,C)+circle(18,41,2,C),
+    "power": plate("M10 51V24l13-6v7l16-9v10h14v25Z")+line("M56 49l8-42 8 42m-19-27h22M57 13h14M55 32h18M3 51h73M17 34h12m-12 7h12"),
+    "depot": plate("M2 24L39 7l37 17ZM9 26h58v25H9Z")+line("M18 49V32h39v17m-33-12h24m-24 5h24M3 51h72"),
+    "port": line("M4 49h70M13 47V9h6v38M9 10h57l-6-5H16m3 13 18-8m10 1v13m-3 0h6") + plate("M27 33h30v12H27Z") + line("M33 36v6m7-6v6m7-6v6"),
+    "radio": line("M40 12v38m-12 0h24M40 20l-11 28m11-28 11 28M30 7q-12 9 0 20m20-20q12 9 0 20M24 2Q3 16 23 33m32-31q19 14 0 31") + circle(40,16,4,C),
     "plane": plate("M4 29l26-6 15-20 7 1-7 21 21-2 8-6 4 1-5 12-28 5-13 16-6-1 6-16-25 2Z"),
-    "truck": plate("M2 38V12h46v26Zm48 0V21h13l12 11v6Z")+line("M55 25h7l6 7H55Z")+circle(15,41,5,C)+circle(61,41,5,C),
     "ferry": plate("M3 34h73L63 46H16Zm11-4V19h48v11ZM23 17V9h26v8Z")+line("M22 23h10m5 0h10m5 0h5M4 50q9-4 18 0t18 0 18 0 16 0"),
+    "cargo-ship": plate("M3 33h73L62 45H15Zm6-3V19h18v11Zm21 0V19h17v11Zm20 0V10h14v20Z")+line("M3 50q9-4 18 0t18 0 18 0 16 0M55 15h6"),
+    "platform": line("M6 19l10-8h46l10 8ZM15 21v25m47-25v25M6 49h65M23 35h25m-21 0v6m17-6v6"),
+    "hub": plate("M3 24L40 6l36 18ZM9 26h61v22H9Z")+line("M19 32h16m-5-4 5 4-5 4m28 5H42m5-4-5 4 5 4M4 51h71"),
 }
 
 
@@ -168,13 +177,13 @@ def detail(x,y,w,h,ix,iy,n,title,description,conditions, *, scene="traffic-inter
             + diagram_text(ix,iy+4.5,"i",13,"#536979",680)+'</g>')
 
 
-def write_comparison(stem, title, desc, subtitles, defs, draw_column):
+def write_comparison(stem, title, desc, subtitles, defs, draw_column, extra_height=0, inks=(PASSENGER_BLUE,FREIGHT_TEAL)):
     headings = [diagram_text(i*480+240,43,stage,30,DECISION_INK,730)
                 + diagram_text(i*480+240,73,subtitles[i],18,HUMAN_TEXT) for i,stage in enumerate(PHASES)]
     for x, label, color in [(480,"自主范围扩大",PASSENGER_BLUE),(960,"运行机制改变",FREIGHT_TEAL)]:
         headings += [diagram_text(x,32,label,17,color,660),
                      pointer(f"M{x-80} 48h160","#8899a5",(x+80,48))]
-    elements = [box(0,0,1440,646,"white"),*headings,
+    elements = [box(0,0,1440,646+extra_height,"white"),*headings,
                 box(16,93,1408,32,"#eff3f5",radius=5),
                 diagram_text(720,115,"公共规则与安全约束",17,"#516675",620)]
     for stage in (1,2,3):
@@ -182,15 +191,17 @@ def write_comparison(stem, title, desc, subtitles, defs, draw_column):
         elements.append(f'<g data-stage="{stage}" transform="translate({480*(stage-1)} 0)">'
                         + ''.join(column) + '</g>')
     for x in (480,960):
-        elements.append(path(f"M{x} 144v448","#d2dbe0",1.3,"4 7"))
-    inks = (PASSENGER_BLUE,FREIGHT_TEAL)
+        elements.append(path(f"M{x} 144v{448+extra_height}","#d2dbe0",1.3,"4 7"))
     legend = [path("M16 607h1408","#d6dee3",1),
               *[box(410+i*18,623,14,14,color,radius=2) for i,color in enumerate(inks)],
               diagram_text(416+len(inks)*18,636,"自主决策与执行",16,HUMAN_TEXT,540,"start"),
               box(816,623,14,14,HUMAN_FILL,HUMAN_EDGE,2,1.2),
               diagram_text(840,636,"人工组织与决策",16,HUMAN_TEXT,540,"start")]
-    elements.extend(legend)
-    height = 646
+    if extra_height:
+        elements.append(f'<g transform="translate(0 {extra_height})">'+''.join(legend)+'</g>')
+    else:
+        elements.extend(legend)
+    height = 646+extra_height
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="{height}" viewBox="0 0 1440 {height}" '
            f'role="img" aria-label="{title}"><title>{title}</title><desc>{desc}</desc>{defs}'
            '<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">'+''.join(elements)+'</g></svg>')
@@ -223,267 +234,202 @@ def pictograms(*kinds):
     return '<defs>' + ''.join(f'<g id="{k}">{ICONS[k]}</g>' for k in kinds) + '</defs>'
 
 
-BLUE, PLUM, JADE = PASSENGER_BLUE, "#98526f", "#007f74"
-PAPER, FAINT, SLATE = "#f8fafb", "#dce4e7", "#5d7281"
-TASKS = (BLUE, PLUM)
+def route(d, color, stage):
+    return path(d,HUMAN_EDGE if stage==1 else color,3.2,"5 6" if stage==1 else None)
 
 
-def label(x, y, text, size=16, color=SLATE, weight=550, anchor="middle"):
-    return diagram_text(x, y, text, size, color, weight, anchor)
-
-
-def use_at(name, x, y, scale=1, color=DECISION_INK):
-    return f'<use href="#{name}" color="{color}" transform="translate({x} {y}) scale({scale})"/>'
-
-
-def stroke(points, color, width=4, dashed=False):
-    d = "M" + " L".join(f"{x} {y}" for x, y in points)
-    return path(d, color, width, "4 7" if dashed else None)
-
-
-def dot(x, y, color, r=6):
-    return circle(x,y,r,"white",color,2.8)
-
-
-def symbols(names):
-    drawings = {
-        "traveller": circle(0,-7,4.5,C) + path("M-8 12V8q0-8 8-8t8 8v4",C,2.6),
-        "warehouse": path("M-16 0L0-12 16 0v16h-32Z",C,2,fill="white")
-                     + path("M-7 16V3H7v13M-5 7H5m-10 4H5",C,1.6),
-        "power": path("M2-11l-10 13h7l-1 10 10-15H1Z",C,1.6,fill="white"),
-        "network": path("M-10-3q10-11 20 0m-16 4q6-7 12 0m-9 3q3-3 6 0",C,2.2)+circle(0,8,1.8,C),
-        "compute": box(-7,-7,14,14,"white",C,2,1.7)+box(-3,-3,6,6,"none",C,1,1)
-                   +path("M-4-11v4m8-4v4m-8 14v4m8-4v4m-15-15h4m-4 8h4m14-8h4m-4 8h4",C,1.5),
-    }
-    return "<defs>"+''.join(f'<g id="{k}">{drawings[k]}</g>' for k in names)+"</defs>"
-
-
-def agreement(stage, actors, links, action):
-    # Actor positions are identical in every panel. The third panel has no allocator.
-    color = (SLATE, BLUE, JADE)[stage-1]
-    items = [label(x,132,name,17,DECISION_INK,660) for x,name in actors]
-    xs = [x for x,_ in actors]
-    if stage == 3:
-        for left, right in links:
-            a,b=xs[left],xs[right]
-            # Each arc joins its two decision makers directly.
-            left_tip,right_tip=a+8,b-8
-            items += [path(f"M{left_tip} 146Q{(a+b)/2} 171 {right_tip} 146",color,2.2),
-                      path(f"M{left_tip+3} 153l-3-7 8 1M{right_tip-3} 153l3-7-8 1",color,2.2)]
-        items.append(label(220,187,action,18,color,670))
-    else:
-        items += [path(f"M{xs[0]} 154H{xs[-1]}",color,1.7,"3 6" if stage==1 else None)]
-        items += [path(f"M{x} 144v10",color,1.7) for x in xs]
-        items += [path("M220 154v9",color,1.7),
-                  box(142,162,156,29,"white" if stage==1 else "#eaf1f8",color,5,1.25),
-                  label(220,183,action,17,color,630)]
-    return group("direct-agreement" if stage==3 else "dispatch",items)
-
-
-def surface():
-    return box(12,207,416,228,PAPER,"#e1e8eb",13,1)
-
-
-def write_scene(stem, title, subtitles, description, defs, column, legend=""):
-    width,height=1320,528 if legend else 500
-    items=[box(0,0,width,height,"white"),box(14,73,1292,25,"#f0f4f5",radius=5),
-           label(660,91,"公共规则与安全约束",15,SLATE,550)]
-    for i in range(3):
-        items.append(f'<g data-stage="{i+1}" transform="translate({i*440} 0)">'
-                     +label(220,36,PHASES[i],31,DECISION_INK,740)
-                     +label(220,61,subtitles[i],18,SLATE,570)
-                     +''.join(column(i+1))+'</g>')
-    for x in (440,880):
-        items += [path(f"M{x} 111v369","#d6e0e5",1.2,"4 7")]
-    if legend:
-        items.append(legend)
-    body=(f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
-          f'viewBox="0 0 {width} {height}" role="img" aria-label="{title}">'
-          f'<title>{title}</title><desc>{description}</desc>{defs}'
-          '<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">'+''.join(items)+'</g></svg>')
-    (CONTENT/"images"/f"{stem}.svg").write_text(parseString(body).documentElement.toprettyxml(indent="  "),encoding="utf-8")
-
-
-def outcome(text, stage):
-    return label(220,472,text,20,JADE if stage==3 else DECISION_INK,670)
-
-
-def passenger_column(stage):
-    mode_defs=(("bus","道路",176),("train","轨道",261),("ferry","水路",346))
-    ops = (label(50,130,"旅客",17,DECISION_INK,670)+use_at("traveller",50,159,1.05,SLATE)
-           +label(261,130,"各方式客运运营方",17,DECISION_INK,670))
-    for key,name,x in mode_defs:
-        ops+=icon(key,x,162,BLUE if stage==2 else JADE if stage==3 else SLATE,.49)+label(x,183,name,15)
-    color=(SLATE,BLUE,JADE)[stage-1]
-    ops+=pointer("M73 156h64",color,(137,156),dashed=stage==1)
+def assignment(stage, labels):
+    # Above the same two routes, the first two stages allocate through a dispatcher.
+    # In the third, both parties commit directly and execute on their own routes.
     if stage==3:
-        ops+=pointer("M135 162H74",color,(74,162),180)
-        for x in (206,291):
-            ops+=path(f"M{x-8} 151h18m-5-4 5 4-5 4m-9-8-5 4 5 4",JADE,1.7)
-    ops+=label(103,146,("分段选择","全程委托","供需协商")[stage-1],14,color)
-    items=[group("direct-agreement" if stage==3 else "dispatch",[ops]),surface(),
-           label(54,233,"两份行程",15),label(389,233,"分别到达",15)]
-    ys=(273,371)
-    for i,(y,c) in enumerate(zip(ys,TASKS)):
-        lane=(285,359)[i]
-        route=[(40,y),(83,y),(122,lane),(312,lane),(355,y),(399,y)]
-        items.append(stroke(route,FAINT,2.5,True))
-        if stage==1:
-            items += [stroke([(53,y),(83,y),(100,(y+lane)/2)],c,5),
-                      stroke([(150,lane),(262,lane)],c,5),stroke([(366,y),(387,y)],c,5)]
+        return group("direct-agreement",[
+            diagram_text(240,207,labels[2],16,FREIGHT_TEAL,680),
+            pointer("M188 228H292",FREIGHT_TEAL,(292,228)),
+            pointer("M292 228H188",FREIGHT_TEAL,(188,228),180),
+            pointer("M113 296v124",PASSENGER_BLUE,(113,420),90),
+            pointer("M367 296v124",FREIGHT_TEAL,(367,420),90)])
+    color = HUMAN_TEXT if stage==1 else PASSENGER_BLUE
+    # Two incoming requests and a forked allocation make the decision point visible.
+    items = [pointer("M113 296v39h19",color,(132,335)),
+             pointer("M367 296v39h-19",color,(348,335),180),
+             box(135,315,210,41,HUMAN_FILL if stage==1 else "#e7eff8",color,6,1.8),
+             diagram_text(240,342,labels[stage-1],18,color,660),
+             path("M240 356v18",color,2.5),circle(240,374,3,color),
+             pointer("M240 374H113v46",color,(113,420),90),
+             pointer("M240 374H367v46",color,(367,420),90)]
+    return group("dispatch",items)
+
+
+def node(x,y,color,r=5):
+    return circle(x,y,r,"white",color,2)
+
+
+def infra_map(stage):
+    blue,teal=PASSENGER_BLUE,FREIGHT_TEAL
+    # The upper row contains independently operated resources; the lower row their services.
+    items=[route("M57 470v24h109v-24M113 494v51",blue,stage),
+           route("M282 470v24h152v-24m-66 24v-24m0 24v51",teal,stage)]
+    for x,kind,label,color in [(57,"bridge","交通空间",blue),(166,"depot","场站设施",blue),
+                                (282,"radio","通信",teal),(368,"server","算力",teal),(434,"power","能源",teal)]:
+        items += [icon(kind,x,452,color,.60),diagram_text(x,472,label,15,color,630)]
+    if stage==2:
+        items += [path("M166 494H282","#a7b6c1",2,"4 5"),
+                  diagram_text(222,484,"协议接口",14,HUMAN_TEXT)]
+    if stage==3:
+        items += [path("M166 494H282",teal,2.8),
+                  diagram_text(222,484,"容量互认",14,DECISION_INK,630),
+                  path("M113 494Q180 508 356 552",blue,2.8),
+                  path("M368 494Q296 511 125 552",teal,2.8)]
+    for x,label,color in [(113,"客货运输",blue),(368,"交通运行",teal)]:
+        items += [node(x,550,color),diagram_text(x,582,label,18,DECISION_INK,665)]
+    return items
+
+
+def draw_service(stem, title, desc, subtitles, tracks, decisions, geography, icons, captions, details):
+    def column(stage):
+        items = [task_stack(x,heading,steps,color,layer,stage,local)
+                 for (heading,steps,local),x,color,layer in zip(tracks,(48,302),
+                     (PASSENGER_BLUE,FREIGHT_TEAL),("first-task","second-task"))]
+        items += [assignment(stage,decisions),group("service-operation",geography(stage))]
         if stage==2:
-            items += [stroke(route,c,5),dot(122,lane,c),dot(312,lane,c)]
-        items += [circle(40,y,6.5,c),dot(399,y,c)]
-        if stage<3:
-            items += [icon("bus" if i==0 else "ferry",78,y-5,c,.42),
-                      icon("train",214,lane-6,c,.53)]
-    if stage==3:
-        items += [path("M126 322H310","#cbe6e1",27),
-                  icon("train",196,307,JADE,.73),icon("train",244,307,JADE,.73)]
-        for i,(y,c) in enumerate(zip(ys,TASKS)):
-            trunk=(318,326)[i]
-            items += [stroke([(47,y),(82,y),(126,trunk),(310,trunk),(357,y),(392,y)],c,4.5),
-                      dot(126,trunk,c,4),dot(310,trunk,c,4)]
-        items += [label(218,355,"共用骨干运力",17,JADE,660),
-                  icon("bus",78,266,BLUE,.44),icon("ferry",78,364,PLUM,.44)]
-    items.append(outcome(("各段分别载运，旅客自行衔接","每份行程独立贯通多种方式","各方式按共同客流重配运力")[stage-1],stage))
-    if stage==2:
-        items+=hotspots("passenger-service",[(30,118,106,57,81,122),(155,137,210,50,379,144),(294,267,36,36,328,269)])
-    return items
+            for n,(target,name,description,conditions) in enumerate(details,1):
+                items.append(detail(*target,n,name,description,conditions,scene=stem))
+        items.append(diagram_text(240,661,captions[stage-1],19,FREIGHT_TEAL if stage==3 else HUMAN_TEXT,650))
+        return items
+    write_comparison(stem,title,desc,subtitles,pictograms(*icons),column,extra_height=72)
 
 
-def cargo(x,y,color):
-    return box(x,y,11,12,color,radius=1)+path(f"M{x+5.5} {y+1}v4","white",1.2)
+MODE_COLORS = (PASSENGER_BLUE,"#39778c",FREIGHT_TEAL,"#66548b")
+MODE_X = (62,180,300,418)
 
 
-def lorry(x,y,load):
-    ink=JADE if len(set(load))>1 else load[0]
-    body=box(x-28,y-12,58,22,"white",ink,3,2)
-    body+=path(f"M{x+30} {y-6}h11l8 9v7h-19Z",ink,1.8,fill="white")
-    for dx in (-17,37):
-        body+=circle(x+dx,y+12,4,ink)
-    return body+''.join(cargo(x-23+i*13,y-7,c) for i,c in enumerate(load))
+def modal_column(stage, *, freight):
+    colors = MODE_COLORS
+    if freight:
+        actors = ("公路承运人","铁路承运人","水运承运人","航空承运人")
+        operations = ("运力安排","载货运输","交接核验")
+        demand,contractor = "货主","各段承运人" if stage==1 else "全程承运人或联运经营人"
+        scheduler = ("人工协调分段运输","按既有承运协议排程")
+        agreement = ("运力互认","节点选择","作业时窗")
+        endpoints = ("仓储节点","换装枢纽","集散节点")
+        owner = "仓储与场站运营方"
+        symbols = ("truck","train","cargo-ship","plane")
+        resources = ("depot","port","depot")
+        caption = ("分段运输，人工衔接","按既有承运链组织全程交付","按交付目标跨方式重组承运链")
+    else:
+        actors = ("道路客运方","轨道客运方","水路客运方","航空客运方")
+        operations = ("行程安排","旅客载运","到达核验")
+        demand,contractor = "旅客","分段选择运输服务" if stage==1 else "联程服务方承诺全程到达"
+        scheduler = ("各方式人工排班","按既有联程协议调度")
+        agreement = ("班次衔接","运力互认","接续责任")
+        endpoints = ("接驳站点","综合枢纽","换乘站点")
+        owner = "客运枢纽与站点运营方"
+        symbols = ("bus","train","ferry","plane")
+        resources = ("platform","hub","platform")
+        caption = ("分方式供给，旅客自行衔接","按既有合作关系组织完整行程","多方式共同承诺全程到达")
 
-
-def freight_column(stage):
-    parties=((53,"收发货方"),(163,"物流服务方"),(273,"承运方"),(375,"仓储转运方"))
-    items=[agreement(stage,parties,[(0,1),(1,2),(2,3)],("人工联系各段","按单组织全程","协商配载与收发批次")[stage-1]),
-           surface(), label(59,235,"两批货发运",15),label(220,235,"仓储转运",15),label(389,235,"分别签收",15)]
-    for i,(y,c) in enumerate(zip((277,365),TASKS)):
-        items+=[stroke([(51,y),(391,y)],FAINT,2.2,True)]
-        if stage==1:
-            items+=[path(f"M81 {y}h39m193 0h35",c,5)]
-        elif stage==2:
-            items+=[stroke([(52,y),(386,y)],c,4.6),dot(120,y,c),dot(314,y,c)]
-        else:
-            trunk=319+i*6
-            items+=[stroke([(52,y),(104,y),(161,trunk),(279,trunk),(338,y),(385,y)],c,4.6)]
-        items += [cargo(31,y-6,c),cargo(44,y-6,c),
-                  box(375,y-12,31,26,"white",c,3,1.5),cargo(379,y-6,c),cargo(392,y-6,c)]
-        if stage<3:
-            items += [lorry(161,y,[c,c]),use_at("warehouse",263,y-2,1,c)]
-    if stage==3:
-        items += [lorry(196,322,[BLUE,BLUE,PLUM,PLUM]),use_at("warehouse",267,318,1,JADE),
-                  label(220,368,"两批货共同配载",17,JADE,650),
-                  pointer("M394 385v21H48v-21",JADE,(48,385),-90),
-                  box(140,395,160,20,PAPER),label(220,411,"接货能力反馈至发运",15,JADE,590)]
-    items += [outcome(("载运、仓储各自作业，人工交接","每批货从发运到签收独立履约","共同使用运力，协商收发计划")[stage-1],stage)]
-    if stage==2:
-        items+=hotspots("freight-service",[(119,112,87,30,207,113),(142,162,156,29,301,165),(242,254,42,47,287,257)])
-    return items
-
-
-def service_node(x,y,slots,ink,equipment,local=None):
-    # The four doors show opened facility capacity, separate from the support networks.
-    items=[box(x-49,y-19,98,38,"white",ink,6,1.7)]
-    for i in range(4):
-        items.append(box(x-40+i*21,y-9,16,18,ink if i<slots else "#e5ebee",radius=2))
-    for i,name in enumerate(("power","network","compute")):
-        px=x-31+i*31
-        color=JADE if i==local else equipment
-        items += [circle(px,y+40,12,"#d6f0e8" if i==local else "white",color,1.3),
-                  use_at(name,px,y+40,.75,color)]
-    return ''.join(items)
-
-
-def infrastructure_column(stage):
-    parties=((68,"运输与运行方"),(207,"交通设施运营方"),(361,"能源与信息运营方"))
-    items=[agreement(stage,parties,[(0,1),(1,2)],("各专业分别配置","按任务预留资源","协商运输流向与供给能力")[stage-1]),surface(),
-           label(58,233,"运输需求",15),label(365,233,"设施与配套资源",15)]
-    source=(276,358)
-    sites=(264,357)
-    dests=(0,1) if stage!=2 else (0,0)
-    for y in source:
-        for dest in sites:
-            items.append(stroke([(63,y),(112,y),(214,dest),(255,dest)],FAINT,1.8,True))
-    for i,(y,c) in enumerate(zip(source,TASKS)):
-        end_y=sites[dests[i]] + (6 if i==1 and stage==2 else 0)
-        pts=[(63,y),(112,y),(214,end_y),(255,end_y)]
+    if freight:
+        items = [diagram_text(54,157,demand,19,DECISION_INK,680),
+                 pointer("M82 151h27",HUMAN_TEXT,(109,151)),
+                 diagram_text(230,157,contractor,18,DECISION_INK,630),
+                 pointer("M350 151h27",HUMAN_TEXT,(377,151)),
+                 diagram_text(422,157,"收货方",19,DECISION_INK,680)]
+    else:
+        items = [diagram_text(128,157,demand,20,DECISION_INK,700,"end"),
+                 pointer("M139 151h34",HUMAN_TEXT,(173,151)),
+                 diagram_text(186,157,contractor,18,DECISION_INK,630,"start")]
+    for x,color,actor in zip(MODE_X,colors,actors):
+        items.append(diagram_text(x,197,actor,17,color,680))
         if stage>1:
-            items += [stroke(pts,c,4.8),pointer(f"M237 {end_y}h18",c,(255,end_y))]
-        items += [icon("bus" if i==0 else "truck",61,y-5,c,.48),circle(63,y,5,c)]
-    capacities=((1,1),(4,1),(2,3))[stage-1]
-    for i,y in enumerate(sites):
-        ink=(SLATE if stage==1 else (BLUE,"#a7b8bf")[i] if stage==2 else JADE)
-        if stage==1:
-            equip=SLATE
-        else:
-            equip=ink
-            for x in (282,313,344):
-                items.append(path(f"M{x} {y+19}v9",ink,1.5))
-        items += [service_node(313,y,capacities[i],ink,equip,local=i if stage==1 else None),
-                  label(386,y+5,("节点甲","节点乙")[i],15)]
-    items += [outcome(("局部监测与供给，各网分别运行","各网按同一任务预留保障能力","运输分流，节点同步调整开放容量")[stage-1],stage)]
+            items.append(box(x-51,204,102,99,"#f7f9fa",color,6,1.3))
+        for i,op in enumerate(operations):
+            y=210+i*31
+            active=stage>1 or i==1
+            items += [box(x-45,y,90,25,color if active else HUMAN_FILL,color if active else HUMAN_EDGE,4,1),
+                      diagram_text(x,y+18,op,15,"white" if active else HUMAN_TEXT,610)]
+    if stage<3:
+        color = HUMAN_TEXT if stage==1 else PASSENGER_BLUE
+        control = [path("M62 318H418",color,1.8),pointer("M240 318v12",color,(240,330),90),
+                   box(133,332,214,35,HUMAN_FILL if stage==1 else "#e7eff8",color,5,1.5),
+                   diagram_text(240,356,scheduler[stage-1],18,color,660),
+                   path("M240 368v17M62 385H418",color,2)]
+        for x in MODE_X:
+            control += [path(f"M{x} 304v14",color,1.8),pointer(f"M{x} 385v36",color,(x,421),90)]
+        items.append(group("dispatch",control))
+    else:
+        direct = []
+        for x,color in zip(MODE_X,colors):
+            direct += [pointer(f"M{x} 304v117",color,(x,421),90),node(x,326,color,3.7)]
+        for a,b,label in zip(MODE_X,MODE_X[1:],agreement):
+            direct += [pointer(f"M{a+9} 326H{b-9}",FREIGHT_TEAL,(b-9,326)),
+                       pointer(f"M{b-9} 326H{a+9}",FREIGHT_TEAL,(a+9,326),180),
+                       diagram_text((a+b)//2,355,label,16,FREIGHT_TEAL,650)]
+        # Only the subject-to-subject links and direct execution paths occupy the former dispatch layer.
+        items.append(group("direct-agreement",direct))
+
+    sites=(94,240,386)
+    service=[]
+    for x,color,kind in zip(MODE_X,colors,symbols):
+        service += [icon(kind,x,462,color,.67),node(x,468,color)]
+    # Known transfer interfaces are available to individual end-to-end tasks in the middle column.
+    # Negotiated links make additional nodes available when the actors may revise the service together.
+    fixed=((0,0),(1,0),(1,1),(2,1),(3,2))
+    for mode,site in fixed:
+        x,end=MODE_X[mode],sites[site]
+        service.append(route(f"M{x} 474Q{x} 490 {end} 532",colors[mode],stage))
+    if stage==3:
+        for mode,site in ((0,1),(2,2),(3,1)):
+            x,end=MODE_X[mode],sites[site]
+            service.append(path(f"M{x} 474Q{x} 497 {end} 532",colors[mode],2.6))
+    for x,label,kind in zip(sites,endpoints,resources):
+        service += [node(x,536,DECISION_INK),icon(kind,x,572,"#596f7c",.62),
+                    diagram_text(x,591,label,16,DECISION_INK,620)]
+    service += [path("M62 604v4h356v-4","#b8c4ca",1.4),diagram_text(240,629,owner,17,HUMAN_TEXT,650)]
+    items += [group("service-operation",service),diagram_text(240,664,caption[stage-1],19,FREIGHT_TEAL if stage==3 else HUMAN_TEXT,650)]
     if stage==2:
-        items+=hotspots("infrastructure-supply",[(262,241,97,43,358,246),(269,289,88,29,359,290),(261,333,99,45,358,339)])
+        if freight:
+            points=[((32,131,49,32,80,140),"生产物流履约智能体","将货主的货量、交付时限及作业要求转化为全程运输委托，并核验交付结果。","信息 组织"),
+                    ((133,332,214,35,346,334),"运输与场站联合排程系统","在既有承运链内匹配各方式运力、仓储和换装窗口，随在途进度更新每份委托的排程。","信息 组织"),
+                    ((213,535,60,42,267,545),"协同换装装置与交接核验终端","核对货物和运单，记录跨方式移载、锁固及实物交接状态。","信息 组织")]
+        else:
+            points=[((78,131,59,32,136,139),"个体出行服务智能体","将旅客的起讫地点、到达时限、换乘偏好和服务需求转为可核验的全程委托。","信息 规则"),
+                    ((133,332,214,35,346,334),"客运网络动态重构引擎","在既定合作范围内为已受理行程落实班次、座位与接续时窗，并根据实际到发调整后续安排。","物理 信息 组织"),
+                    ((213,535,60,42,267,545),"人车站接续联锁装置","核验旅客、载具和站点的到位状态及设备联锁条件，确认实际乘降和接续结果。","信息 组织 规则")]
+        for n,(target,title,desc,conditions) in enumerate(points,1):
+            items.append(detail(*target,n,title,desc,conditions,scene="freight-service" if freight else "passenger-service"))
     return items
-
-
-# The task-stage research objects retain their identifiers, titles and source descriptions.
-HOTSPOTS = {
-    "passenger-service": (
-        ("个体出行服务智能体","把旅客的到达时限、起讫点与换乘偏好转化为可核验的出行委托。","信息 规则"),
-        ("客运网络动态重构引擎","在既有合作网络内匹配运力与接续容量，依据运行状态滚动调整受托行程。","物理 信息 组织"),
-        ("人车站接续联锁装置","核验旅客、载具与站点的到位状态，按现场联锁条件确认乘降与接续完成。","信息 组织 规则")),
-    "freight-service": (
-        ("生产物流履约智能体","把发运批量、库存约束、接货能力与交付时限合成同一份委托，跟踪至实物签收。","信息 组织"),
-        ("运输与场站联合排程系统","在约定的承运和场站网络内，把运力、库位、工位及补能时窗排入同一份计划。","信息 组织"),
-        ("协同换装装置与交接核验终端","核对运单、载货单元与交接状态，确认移载锁固和实物转移。","信息 组织")),
-    "infrastructure-supply": (
-        ("自感知可更换设施构件","以嵌入式感知识别构件状态，使设施运营方能够核定并更新可供任务使用的容量。","物理 信息"),
-        ("算网能保障智能体","综合时延、计算负荷和能源需求，联合预留资源并核验一项保障任务实际获得的能力。","物理 信息 组织"),
-        ("自主巡检维护机器人","在授权时窗内执行检测与维护作业，复检并反馈设施恢复的有效服务能力。","物理 信息 组织")),
-}
-
-
-def hotspots(stem, areas):
-    return [detail(*area,n,*data,scene=stem) for n,(area,data) in enumerate(zip(areas,HOTSPOTS[stem],strict=True),1)]
 
 
 def draw_passenger():
-    defs=(symbols(["traveller"])+pictograms("bus","train","ferry"))
-    write_scene("passenger-service","客运的三个自主阶段",
-                ("旅客分段选择服务","多方式完成一次出行","多份行程共同组织运力"),
-                "蓝色和紫色分别代表两份出行需求。分段载运逐步连成两条完整行程。各方式运营方与旅客协商后，两份行程共用骨干运力，分别接续到达。",
-                defs,passenger_column)
+    write_comparison("passenger-service","客运的三个自主阶段",
+                     "旅客委托到达目标。道路、轨道、水路、航空等运营方从分别提供分段运力，到依照既定协议组织联程，"
+                     "再到与枢纽运营方直接协商运力、班次与接续责任，共同承诺全程到达。",
+                     ("分方式出行","全程按需客运","开放客运网络"),
+                     pictograms("bus","train","ferry","plane","platform","hub"),
+                     lambda stage: modal_column(stage,freight=False),extra_height=72,inks=MODE_COLORS)
 
 
 def draw_freight():
-    write_scene("freight-service","货运的三个自主阶段",
-                ("分段发运与交接","按单全程交付","跨订单协商交付"),
-                "两种颜色代表两批货。载运和仓储由人工逐段衔接，继而按单自主履约。体系自主时两批货在场站共同配载，收货能力反馈至发运端，各方共同调整批次。",
-                symbols(["warehouse"]),freight_column)
+    write_comparison("freight-service","货物运输的三个自主阶段",
+                     "货主委托交付目标，联运经营人组织全程运输。公路、铁路、水运、航空等承运人和物流节点运营方从分段作业，"
+                     "到在既有承运链内履约，再到跨企业协商运输方式、运力、交接节点和时窗，按实际容量共同组织交付。",
+                     ("分段运输","全过程自主履约","开放货运网络"),
+                     pictograms("truck","train","cargo-ship","plane","depot","port"),
+                     lambda stage: modal_column(stage,freight=True),extra_height=72,inks=MODE_COLORS)
 
 
 def draw_infrastructure():
-    legend=box(421,495,16,16,JADE,radius=2)+label(447,509,"开放容量",15,SLATE,570,"start")
-    for i,(name,caption) in enumerate(zip(("power","network","compute"),("能源","通信","算力"))):
-        x=558+109*i
-        legend+=use_at(name,x,502,.82,SLATE)+label(x+16,509,caption,15,SLATE,570,"start")
-    write_scene("infrastructure-supply","交通设施的三个自主阶段",
-                ("各网分别供给","面向任务联合保障","运输与各网协商供给"),
-                "两个运输任务使用同一对设施节点。节点内实色单元表示开放容量，节点下分别为能源、通信、算力。各网先独立供给，再按任务预留资源。运输与供给方协商后，部分运输转到另一节点，两处设施和配套资源共同调整供给。",
-                symbols(["power","network","compute"])+pictograms("bus","truck"),infrastructure_column,legend)
+    draw_service(
+        "infrastructure-supply","交通设施与资源保障的三个自主阶段",
+        "交通设施与信息、能源资源从分系统配置，到各自按任务承诺容量并核验供给，再到运营主体依据运输需求和实时容量直接协商跨网供给。",
+        ("分系统保障","任务驱动保障","跨网自主供给"),
+        (("交通设施运营方",("容量评估","设施运维","可用状态核验"),1),
+         ("信息与能源运营方",("资源安排","资源供给","供给质量核验"),1)),
+        ("各专业人工配置资源","设施与资源调度","供给协商"),infra_map,("bridge","depot","radio","server","power"),
+        ("单项监测与作业，资源分别配置","各网按任务预留容量、核验供给","按运输需求跨网调配可用容量"),
+        [((32,415,55,46,82,426),"自感知可更换设施构件","以嵌入式感知获取构件状态，通过模块化接口支持检测、更换和可用能力核验。","物理 信息"),
+         ((302,177,130,32,431,178),"算网能保障智能体","根据运输及运行任务的时延、计算负荷和能量需求，预留通信、算力与能源容量，核验实际供给。","物理 信息 组织"),
+         ((48,217,130,32,177,218),"自主巡检维护机器人","开展设施状态巡检与授权范围内的维护作业，复检并反馈设施可用状态。","物理 信息 组织")])
 
 
 if __name__ == "__main__":
