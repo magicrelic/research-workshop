@@ -1242,6 +1242,8 @@
     "technology/images/part2-traffic-system.6d4a6b86c7b7.png.gz": "db63779b3c5b2dea811d0b7b9f97d151d39bc3b10d5abd73d6ba8f1d73f977aa",
     "technology/images/part2-traffic-system.8b1fe5a2f880.svg": "8b1fe5a2f8801055f3840c28cef94744d59e9b102f1b1df626797f0453319289",
     "technology/images/part2-traffic-system.8b1fe5a2f880.svg.gz": "81198f0ba4815b07255087800dc33781587c7ad3a37126e7a04bf383af43b211",
+    "technology/images/passenger-service.44a5d5527485.svg": "44a5d5527485dbe208669a661ab099c70929bcae9639e5305e86ed9c8540b262",
+    "technology/images/passenger-service.44a5d5527485.svg.gz": "83078d7b4d126f839e86150326c112d1d54b6425270725d2fdf352c10d2ff158",
     "technology/images/passenger-service.e4b884ac7340.svg": "e4b884ac7340b2a6123b5bb3ba66384e81fe5b68ee47c0bafada74427e2a39a0",
     "technology/images/passenger-service.e4b884ac7340.svg.gz": "db50e74a6dacbac2fe449498f366ab641b13901e43b46e4ae1c384751ae354cb",
     "technology/images/passenger-stage-1.112209824adf.svg": "112209824adf8843efc868855598ae3b1752763e7b013d22612d939f00b36aff",
@@ -1269,8 +1271,8 @@
     "technology/part-two-overview.html": "7a996cb765b17a02c28891aeec6cb4d7ae53569cc6c39ed503191592b800e51a",
     "technology/part-two-overview.html.gz": "41b4eb6be2f206335440ed570f66da6f828df530db6867935785a77cba2bbd3d",
     "technology/part-two-references.html": "c66fea1e4a064f5a4892a3fa1f819beb0de485f45de2bec0f63309b1249e9026",
-    "technology/passenger-scenarios.html": "182ced6a636d8ee00d76aaf1d4f104fe2f128a3705f42fe81291f2b1cce2a7a3",
-    "technology/passenger-scenarios.html.gz": "a4964100518c5411ae783f0ec7bf230ac2f059038c2f95fe01b65d7e8ae17d0c",
+    "technology/passenger-scenarios.html": "72c7b33360c7c8646fe850e5a7e6123e4fb6bcbdfbed903060b1757383c17d13",
+    "technology/passenger-scenarios.html.gz": "2cd587c563c6dd2ddb37b3cb476e81c9d98763bc8a6b88882d4514c5d3a9c188",
     "technology/passenger-stage-figures.html": "a74442aa301116a2fdec128d03e2fa1ee69b34c2919440e3e6dca685657e835d",
     "technology/reader.3da4e95bea32.css": "3da4e95bea32668dfa2507aad10b21124fa03341d6555340d4d2c4977535f51f",
     "technology/reader.3da4e95bea32.css.gz": "c7de3bed6e323bc6b00e2810ab45cf1735736500c0941412d8275cf2f210c9b2",
@@ -1495,28 +1497,33 @@
       "technology/traffic-scenarios.html",
       "technology/infrastructure-scenarios.html"
     ],
-    "figures_from_commit": "5f87903ce08f244a2d489b18fc1f27e2271652d7",
-    "figures_from_run": 48746772149,
     "figures": {
       "passenger": {
-        "asset": "technology/images/passenger-service.e4b884ac7340.svg",
-        "sha256": "e4b884ac7340b2a6123b5bb3ba66384e81fe5b68ee47c0bafada74427e2a39a0",
-        "inline_viewer_sha256": "ec5e50aa5eb6575c333867455433f32f30917b008644ac5679e680257cd98558"
+        "asset": "technology/images/passenger-service.44a5d5527485.svg",
+        "sha256": "44a5d5527485dbe208669a661ab099c70929bcae9639e5305e86ed9c8540b262",
+        "inline_viewer_sha256": "95947920ee0d563eafad2b81de13d07e5fe7d205367fcf01420879ffe5f53186",
+        "source": "content/technology/images/passenger-service.svg"
       },
       "freight": {
         "asset": "technology/images/freight-service.37dac8d81178.svg",
         "sha256": "37dac8d81178c21b625355626c9a56f67a69b7e4c4c853b7169d0687546892ff",
-        "inline_viewer_sha256": "482ecfad95fbd5c0af421d96a579212a801d3173040745231330bff2b7fbb75a"
+        "inline_viewer_sha256": "482ecfad95fbd5c0af421d96a579212a801d3173040745231330bff2b7fbb75a",
+        "from_commit": "5f87903ce08f244a2d489b18fc1f27e2271652d7",
+        "from_run": 48746772149
       },
       "traffic": {
         "asset": "technology/images/traffic-intersection.9a7f9f085dff.svg",
         "sha256": "9a7f9f085dff642f85cabf35b15d33d4119cd29b18c46b134cce439ac6eaf1ad",
-        "inline_viewer_sha256": "5def2807b75b799a2e81373c21efc4f07a6e2da0e9f7fab4b064622da2caabb6"
+        "inline_viewer_sha256": "5def2807b75b799a2e81373c21efc4f07a6e2da0e9f7fab4b064622da2caabb6",
+        "from_commit": "5f87903ce08f244a2d489b18fc1f27e2271652d7",
+        "from_run": 48746772149
       },
       "infrastructure": {
         "asset": "technology/images/infrastructure-supply.68aefd230b12.svg",
         "sha256": "68aefd230b128c48f351904d77bcd8732fa3dfeb34f2bad39291f23460bbdc27",
-        "inline_viewer_sha256": "c36751afc9304a30a4fd5bdd09e9ca0887b5e55f2e679e686d8c40b8b6cd7151"
+        "inline_viewer_sha256": "c36751afc9304a30a4fd5bdd09e9ca0887b5e55f2e679e686d8c40b8b6cd7151",
+        "from_commit": "5f87903ce08f244a2d489b18fc1f27e2271652d7",
+        "from_run": 48746772149
       }
     }
   }
