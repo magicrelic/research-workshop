@@ -1,0 +1,1353 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1196" viewBox="0 0 1800 1196" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">未来交通系统总体形态及其演进</title>
+<desc id="desc">相同的城市、产业和交通网络中，环节自主突出载运、装卸等作业。任务自主由客货运输系统组织全程服务，交通运行和资源保障系统按任务调配资源。体系自主下，运输主体和出行、生产、能源、通信、算力等系统双向协商，联合确定运力、时空资源及供给方案。淡色表示未参与联合决策的部分。</desc>
+<defs>
+<linearGradient id="soil" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#E1E8EC"/><stop offset="1" stop-color="#CAD7DF"/></linearGradient>
+<linearGradient id="land" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#F6F9FA"/><stop offset="1" stop-color="#E7EDF0"/></linearGradient>
+<linearGradient id="glass" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#F7FAFC"/><stop offset="1" stop-color="#CBDAE4"/></linearGradient>
+<g id="tree">
+<ellipse cx="2" cy="0" rx="8" ry="3" fill="#90A4B1" stroke="none" stroke-width="1" opacity=".16"/>
+<path d="M0 0V-10" fill="none" stroke="currentColor" stroke-width="1.8" />
+<ellipse cx="0" cy="-12" rx="6.5" ry="10" fill="currentColor" stroke="none" stroke-width="1" opacity=".76"/>
+<ellipse cx="-2" cy="-15" rx="3.2" ry="5" fill="white" stroke="none" stroke-width="1" opacity=".35"/>
+</g>
+<g id="plane">
+<path d="M-39 2L-23 -2L-7 -4L-27 -24L-17 -24L11 -5Q34 -5 41 0Q40 6 10 5L-12 19H-21L-7 5L-33 5L-43 -8L-37 -8Z" fill="currentColor" stroke="white" stroke-width="1.5"/><path d="M27 -1L33 1" stroke="white" stroke-width="2.3"/>
+</g>
+<g id="vtol">
+<path d="M-32 -11V-2L0 8" fill="none" stroke="currentColor" stroke-width="3.5" />
+<ellipse cx="-32" cy="-13" rx="19" ry="4" fill="white" stroke="currentColor" stroke-width="2" />
+<path d="M-32 -9v-7" fill="none" stroke="currentColor" stroke-width="2.6" />
+<path d="M32 -11V-2L0 8" fill="none" stroke="currentColor" stroke-width="3.5" />
+<ellipse cx="32" cy="-13" rx="19" ry="4" fill="white" stroke="currentColor" stroke-width="2" />
+<path d="M32 -9v-7" fill="none" stroke="currentColor" stroke-width="2.6" />
+<path d="M-23 0Q-18 -9 -4 -9H7Q14 -9 26 4Q26 11 16 11H-15Q-23 10 -23 0Z" fill="white" stroke="currentColor" stroke-width="2.5" />
+<path d="M5 -6H9L20 3H5Z" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="-14" y="-5" width="7" height="8" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="-4" y="-5" width="6" height="8" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-12 11V16M12 10V16M-18 16H18" fill="none" stroke="currentColor" stroke-width="2.5" />
+</g>
+<g id="boat">
+<path d="M-42 -9H44L33 4H-32Z" fill="currentColor" stroke="white" stroke-width="1.5" />
+<rect x="-16" y="-19" width="15" height="9" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="1" y="-19" width="15" height="9" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="18" y="-19" width="15" height="9" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="-32" y="-25" width="13" height="16" rx="1" fill="white" stroke="currentColor" stroke-width="1.5" />
+<rect x="-30" y="-22" width="8" height="4" rx="0" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-26 -25V-30M-36 10H34" fill="none" stroke="currentColor" stroke-width="1.5" />
+</g>
+<g id="auto">
+<path d="M-22 1V-4L-15 -7L-8 -15H9L16 -6L24 -3L25 3H-22Z" fill="white" stroke="currentColor" stroke-width="2.6" />
+<path d="M-12 -6L-6 -12H-2V-6ZM2 -12H8L13 -6H2Z" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="-13" cy="4" rx="4" ry="4" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="15" cy="4" rx="4" ry="4" fill="currentColor" stroke="none" stroke-width="1" />
+</g>
+<g id="bus">
+<rect x="-34" y="-22" width="68" height="26" rx="6" fill="white" stroke="currentColor" stroke-width="2.8" />
+<rect x="-23" y="-26" width="24" height="4" rx="2" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="-28" y="-17" width="9" height="11" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="-16" y="-17" width="9" height="11" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="-4" y="-17" width="9" height="11" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="8" y="-17" width="9" height="11" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M21 -17H29V-2H21Z" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-32 -1H14" fill="none" stroke="currentColor" stroke-width="2.5" />
+<ellipse cx="-21" cy="4" rx="5" ry="5" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="-21" cy="4" rx="1.8" ry="1.8" fill="white" stroke="none" stroke-width="1" />
+<ellipse cx="22" cy="4" rx="5" ry="5" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="22" cy="4" rx="1.8" ry="1.8" fill="white" stroke="none" stroke-width="1" />
+</g>
+<g id="truck">
+<rect x="-37" y="-24" width="47" height="26" rx="2" fill="currentColor" stroke="white" stroke-width="1.5" />
+<path d="M-31 -20v17" fill="none" stroke="white" stroke-width="1.3" opacity=".6"/>
+<path d="M-24 -20v17" fill="none" stroke="white" stroke-width="1.3" opacity=".6"/>
+<path d="M-17 -20v17" fill="none" stroke="white" stroke-width="1.3" opacity=".6"/>
+<path d="M-10 -20v17" fill="none" stroke="white" stroke-width="1.3" opacity=".6"/>
+<path d="M-3 -20v17" fill="none" stroke="white" stroke-width="1.3" opacity=".6"/>
+<path d="M4 -20v17" fill="none" stroke="white" stroke-width="1.3" opacity=".6"/>
+<path d="M10 2V-16H24L34 -6V3H9" fill="white" stroke="currentColor" stroke-width="2.4" />
+<path d="M15 -13H22L29 -5H15Z" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-36 3H32" fill="none" stroke="currentColor" stroke-width="3" />
+<ellipse cx="-27" cy="5" rx="5" ry="5" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="-27" cy="5" rx="2" ry="2" fill="white" stroke="none" stroke-width="1" />
+<ellipse cx="-15" cy="5" rx="5" ry="5" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="-15" cy="5" rx="2" ry="2" fill="white" stroke="none" stroke-width="1" />
+<ellipse cx="22" cy="5" rx="5" ry="5" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="22" cy="5" rx="2" ry="2" fill="white" stroke="none" stroke-width="1" />
+</g>
+<g id="pod">
+<path d="M-25 -6Q-25 -24 -13 -24H10Q22 -24 25 -6Q25 2 19 2H-19Q-25 2 -25 -6Z" fill="white" stroke="currentColor" stroke-width="2.4" />
+<path d="M-20 -7Q-20 -20 -11 -20H9Q18 -20 20 -7Z" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-6 -7V-21M6 -7V-21" fill="none" stroke="white" stroke-width="1.7" />
+<ellipse cx="-14" cy="3" rx="4.3" ry="4.3" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="-14" cy="3" rx="1.7" ry="1.7" fill="white" stroke="none" stroke-width="1" />
+<ellipse cx="14" cy="3" rx="4.3" ry="4.3" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="14" cy="3" rx="1.7" ry="1.7" fill="white" stroke="none" stroke-width="1" />
+</g>
+<g id="box">
+<rect x="-18" y="-22" width="36" height="23" rx="3" fill="white" stroke="currentColor" stroke-width="2.4" />
+<rect x="-14" y="-18" width="28" height="15" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-7 -16v10" fill="none" stroke="white" stroke-width="1.3" opacity=".7"/>
+<path d="M0 -16v10" fill="none" stroke="white" stroke-width="1.3" opacity=".7"/>
+<path d="M7 -16v10" fill="none" stroke="white" stroke-width="1.3" opacity=".7"/>
+<path d="M-19 4H19" fill="none" stroke="currentColor" stroke-width="3" />
+</g>
+<g id="signal">
+<path d="M0 5V-25M-6 5H6" fill="none" stroke="currentColor" stroke-width="3" />
+<rect x="-7" y="-40" width="14" height="29" rx="4" fill="currentColor" stroke="white" stroke-width="1.4" />
+<ellipse cx="0" cy="-34" rx="2.7" ry="2.7" fill="white" stroke="none" stroke-width="1" opacity="0.35"/>
+<ellipse cx="0" cy="-26" rx="2.7" ry="2.7" fill="white" stroke="none" stroke-width="1" opacity="0.45"/>
+<ellipse cx="0" cy="-18" rx="2.7" ry="2.7" fill="white" stroke="none" stroke-width="1" opacity="1"/>
+</g>
+<g id="gate">
+<path d="M-27 0V-30H27V0" fill="none" stroke="currentColor" stroke-width="3" />
+<rect x="-32" y="-36" width="64" height="10" rx="1.5" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-26 -33l4 4h-8z" fill="none" stroke="white" stroke-width="1" />
+<path d="M-17 -33l4 4h-8z" fill="none" stroke="white" stroke-width="1" />
+<path d="M-8 -33l4 4h-8z" fill="none" stroke="white" stroke-width="1" />
+<path d="M1 -33l4 4h-8z" fill="none" stroke="white" stroke-width="1" />
+<path d="M10 -33l4 4h-8z" fill="none" stroke="white" stroke-width="1" />
+<path d="M19 -33l4 4h-8z" fill="none" stroke="white" stroke-width="1" />
+<path d="M-6 -26V-19M6 -26V-19" fill="none" stroke="currentColor" stroke-width="1.6" />
+<rect x="-12" y="-18" width="24" height="14" rx="1" fill="white" stroke="currentColor" stroke-width="2" />
+<path d="M-6 -15v8" fill="none" stroke="currentColor" stroke-width="1.6" />
+<path d="M-1 -15v8" fill="none" stroke="currentColor" stroke-width="1.6" />
+<path d="M4 -15v8" fill="none" stroke="currentColor" stroke-width="1.6" />
+</g>
+<g id="station">
+<path d="M-43 1H43V-16L0 -29L-43 -16Z" fill="white" stroke="currentColor" stroke-width="1.8" />
+<rect x="-35" y="-13" width="70" height="14" rx="0" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-30 -14V1" fill="none" stroke="white" stroke-width="2.1" />
+<path d="M-21 -14V1" fill="none" stroke="white" stroke-width="2.1" />
+<path d="M-12 -14V1" fill="none" stroke="white" stroke-width="2.1" />
+<path d="M-3 -14V1" fill="none" stroke="white" stroke-width="2.1" />
+<path d="M6 -14V1" fill="none" stroke="white" stroke-width="2.1" />
+<path d="M15 -14V1" fill="none" stroke="white" stroke-width="2.1" />
+<path d="M24 -14V1" fill="none" stroke="white" stroke-width="2.1" />
+<path d="M33 -14V1" fill="none" stroke="white" stroke-width="2.1" />
+<path d="M-48 -14L0 -31L48 -14" fill="none" stroke="currentColor" stroke-width="3.4" />
+<ellipse cx="0" cy="-20" rx="5.5" ry="5.5" fill="white" stroke="currentColor" stroke-width="1.6" />
+<path d="M0 -23V-20L3 -19" fill="none" stroke="currentColor" stroke-width="1.2" />
+</g>
+<g id="energy">
+<rect x="-31" y="-17" width="32" height="36" rx="4" fill="white" stroke="currentColor" stroke-width="2.4" />
+<rect x="-22" y="-21" width="14" height="4" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-12 -13L-23 2H-17L-20 14L-7 -3H-14Z" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M0 12H5Q10 12 10 7V-4H18" fill="none" stroke="currentColor" stroke-width="2" />
+<rect x="14" y="-17" width="17" height="36" rx="2" fill="white" stroke="currentColor" stroke-width="2.2" />
+<rect x="18" y="-11" width="9" height="4" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="18" y="-5" width="9" height="4" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="18" y="1" width="9" height="4" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="18" y="7" width="9" height="4" rx="1" fill="currentColor" stroke="none" stroke-width="1" />
+</g>
+<g id="tower">
+<path d="M-13 17L0 -13L13 17ZM-9 12L5 0H-5L9 12Z M-19 17H19" fill="none" stroke="currentColor" stroke-width="2.3" />
+<ellipse cx="0" cy="-12" rx="4" ry="4" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M7.6 -19.0q7.5 7.0 0 14.0" fill="none" stroke="currentColor" stroke-width="2.2" />
+<path d="M12.92 -23.9q12.75 11.899999999999999 0 23.799999999999997" fill="none" stroke="currentColor" stroke-width="2.2" />
+<path d="M-7.6 -19.0q-7.5 7.0 0 14.0" fill="none" stroke="currentColor" stroke-width="2.2" />
+<path d="M-12.92 -23.9q-12.75 11.899999999999999 0 23.799999999999997" fill="none" stroke="currentColor" stroke-width="2.2" />
+</g>
+<g id="compute">
+<rect x="-23" y="-20" width="46" height="12" rx="2.5" fill="white" stroke="currentColor" stroke-width="2" />
+<ellipse cx="-17" cy="-14" rx="1.8" ry="1.8" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="-11" cy="-14" rx="1.8" ry="1.8" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-1 -14H16" fill="none" stroke="currentColor" stroke-width="2" />
+<rect x="-23" y="-6" width="46" height="12" rx="2.5" fill="white" stroke="currentColor" stroke-width="2" />
+<ellipse cx="-17" cy="0" rx="1.8" ry="1.8" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="-11" cy="0" rx="1.8" ry="1.8" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-1 0H16" fill="none" stroke="currentColor" stroke-width="2" />
+<rect x="-23" y="8" width="46" height="12" rx="2.5" fill="white" stroke="currentColor" stroke-width="2" />
+<ellipse cx="-17" cy="14" rx="1.8" ry="1.8" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="-11" cy="14" rx="1.8" ry="1.8" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-1 14H16" fill="none" stroke="currentColor" stroke-width="2" />
+</g>
+<g id="mobile">
+<rect x="-24" y="-12" width="32" height="21" rx="2" fill="white" stroke="currentColor" stroke-width="2.3" />
+<path d="M8 -7H17L24 1V9H8Z" fill="white" stroke="currentColor" stroke-width="2.4" />
+<ellipse cx="-15" cy="10" rx="4.3" ry="4.3" fill="currentColor" stroke="none" stroke-width="1" />
+<ellipse cx="15" cy="10" rx="4.3" ry="4.3" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-5 -10L-15 0H-8L-11 7L-1 -3H-7Z" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-7 -14V-18M-12 -20q5 -6 10 0M-16 -24q9 -10 18 0" fill="none" stroke="currentColor" stroke-width="2" />
+</g>
+<g id="people">
+<g transform="translate(-13 -1) scale(0.75)" >
+<ellipse cx="0" cy="-9" rx="7" ry="7" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-11 14V8Q-11 1 0 1Q11 1 11 8V14Z" fill="currentColor" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(8 -5) scale(1)" >
+<ellipse cx="0" cy="-9" rx="7" ry="7" fill="currentColor" stroke="none" stroke-width="1" />
+<path d="M-11 14V8Q-11 1 0 1Q11 1 11 8V14Z" fill="currentColor" stroke="none" stroke-width="1" />
+</g>
+</g>
+<g id="factory">
+<path d="M-21 12V-6L-8 -15V-6L5 -15V-6L14 -12V-21H20V12Z" fill="none" stroke="currentColor" stroke-width="2.7" />
+<rect x="-15" y="0" width="6" height="6" rx="0.7" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="-5" y="0" width="6" height="6" rx="0.7" fill="currentColor" stroke="none" stroke-width="1" />
+<rect x="5" y="0" width="6" height="6" rx="0.7" fill="currentColor" stroke="none" stroke-width="1" />
+</g>
+</defs>
+<rect x="0" y="0" width="1800" height="1196" rx="0" fill="white" stroke="none" stroke-width="1" />
+<path d="M515 43 L685 43" fill="none" stroke="#97A9B5" stroke-width="2" />
+<path d="M1 0L-10 -5.5V5.5Z" fill="#97A9B5" stroke="none" stroke-width="1" transform="translate(685 43) rotate(0.0)"/>
+<path d="M1100 43 L1270 43" fill="none" stroke="#97A9B5" stroke-width="2" />
+<path d="M1 0L-10 -5.5V5.5Z" fill="#97A9B5" stroke="none" stroke-width="1" transform="translate(1270 43) rotate(0.0)"/>
+<g transform="translate(30 0) scale(1)" >
+<text x="285" y="52" text-anchor="middle" font-size="35" font-weight="750" fill="#5C788B" >环节自主</text>
+<text x="285" y="88" text-anchor="middle" font-size="23" font-weight="680" fill="#5C788B" >装备自主执行单项作业</text>
+<rect x="0" y="107" width="570" height="849" rx="11" fill="#F2F5F7" stroke="none" stroke-width="1" />
+<use href="#people" color="#9AAAB5" transform="translate(78 148) scale(0.97)" />
+<text x="159" y="154" text-anchor="middle" font-size="23" font-weight="650" fill="#9AAAB5" >生活出行</text>
+<path d="M144 170 L144 196" fill="none" stroke="#8196A4" stroke-width="2.3" />
+<path d="M1 0L-10 -5.5V5.5Z" fill="#8196A4" stroke="none" stroke-width="1" transform="translate(144 196) rotate(90.0)"/>
+<text x="144" y="221" text-anchor="middle" font-size="21" font-weight="600" fill="#8196A4" >分段选乘</text>
+<use href="#factory" color="#9AAAB5" transform="translate(360 148) scale(0.97)" />
+<text x="441" y="154" text-anchor="middle" font-size="23" font-weight="650" fill="#9AAAB5" >生产经营</text>
+<path d="M426 170 L426 196" fill="none" stroke="#8196A4" stroke-width="2.3" />
+<path d="M1 0L-10 -5.5V5.5Z" fill="#8196A4" stroke="none" stroke-width="1" transform="translate(426 196) rotate(90.0)"/>
+<text x="426" y="221" text-anchor="middle" font-size="21" font-weight="600" fill="#8196A4" >分段托运</text>
+<path d="M19 238H551" fill="none" stroke="#CBD9E0" stroke-width="1.4" />
+<g transform="translate(0 257) scale(1)" >
+<ellipse cx="285" cy="489" rx="253" ry="12" fill="#94A9B8" stroke="none" stroke-width="1" opacity=".14"/>
+<path d="M12 392H558V468L530 491H40L12 468Z" fill="url(#soil)" stroke="#BDCDD6" stroke-width="1.6" />
+<path d="M12 389L69 98H501L558 389L534 405H36Z" fill="url(#land)" stroke="#C8D5DD" stroke-width="1.6" />
+<path d="M12 389L36 405V488L12 468Z M558 389L534 405V488L558 468Z" fill="#BFCED8" stroke="none" stroke-width="1" />
+<path d="M36 405H534V413H36Z" fill="#BBCBD5" stroke="none" stroke-width="1" />
+<g transform="translate(0 -25) scale(1)" >
+<path d="M73 85L498 85L513 134H58Z" fill="#D9E8EF" stroke="none" stroke-width="1" />
+<path d="M86 95h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M145 95h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M204 95h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M263 95h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M322 95h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M381 95h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M440 95h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M91 109h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M150 109h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M209 109h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M268 109h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M327 109h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M386 109h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M445 109h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M96 123h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M155 123h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M214 123h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M273 123h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M332 123h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M391 123h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M450 123h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<use href="#boat" color="#8196A4" transform="translate(282 118) scale(0.75)" />
+<path d="M59 135H511" fill="none" stroke="#C1D0D9" stroke-width="5" />
+<path d="M58 133H512" fill="none" stroke="#FDFEFE" stroke-width="2" />
+</g>
+<rect x="160" y="118" width="13" height="14" rx="1" fill="#EAF0F4" stroke="none" stroke-width="1" />
+<path d="M160 119v11" fill="none" stroke="#AFBFC9" stroke-width="2" />
+<rect x="340" y="118" width="13" height="14" rx="1" fill="#EAF0F4" stroke="none" stroke-width="1" />
+<path d="M340 119v11" fill="none" stroke="#AFBFC9" stroke-width="2" />
+<rect x="371" y="109" width="13" height="23" rx="1" fill="#EAF0F4" stroke="none" stroke-width="1" />
+<path d="M371 119v11" fill="none" stroke="#AFBFC9" stroke-width="2" />
+<rect x="198" y="112" width="13" height="20" rx="1" fill="#EAF0F4" stroke="none" stroke-width="1" />
+<path d="M198 119v11" fill="none" stroke="#AFBFC9" stroke-width="2" />
+<g transform="translate(0 0) scale(1)" >
+<path d="M76 114H177L166 148H65Z" fill="#D8E2E8" stroke="none" stroke-width="1" />
+<path d="M39 307H146L134 380H22Z" fill="#CFDCE4" stroke="none" stroke-width="1" />
+<path d="M60 178L31 356M166 150L151 196M25 389H155M150 354L149 389" fill="none" stroke="#C6D3DB" stroke-width="9" />
+<path d="M61 178L31 357M25 389H155" fill="none" stroke="#FFF" stroke-width="1.5" stroke-dasharray="6 7"/>
+<use href="#tree" color="#A4B6BD" transform="translate(68 143) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(78 143) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(156 146) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(172 147) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(132 378) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(144 375) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(29 380) scale(0.87)" />
+</g>
+<g transform="translate(570 0) scale(1)" >
+<g transform="scale(-1 1)">
+<path d="M76 114H177L166 148H65Z" fill="#D8E2E8" stroke="none" stroke-width="1" />
+<path d="M39 307H146L134 380H22Z" fill="#CFDCE4" stroke="none" stroke-width="1" />
+<path d="M60 178L31 356M166 150L151 196M25 389H155M150 354L149 389" fill="none" stroke="#C6D3DB" stroke-width="9" />
+<path d="M61 178L31 357M25 389H155" fill="none" stroke="#FFF" stroke-width="1.5" stroke-dasharray="6 7"/>
+<use href="#tree" color="#A4B6BD" transform="translate(68 143) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(78 143) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(156 146) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(172 147) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(132 378) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(144 375) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(29 380) scale(0.87)" />
+</g>
+</g>
+<path d="M214 151H356 M194 173H379 M196 348H374 M185 373H385" fill="none" stroke="#C6D3DB" stroke-width="7" />
+<path d="M277 138V203 M308 138V199 M263 314V391 M300 326V392" fill="none" stroke="#C6D3DB" stroke-width="7" />
+<g transform="translate(0 -25) scale(1)" >
+<path d="M94 147v-53h32v53z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M126 147l12 -6.6000000000000005v-53l-12 6.6000000000000005z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M94 94l12 -6.6000000000000005h32l-12 6.6000000000000005z" fill="#FFFFFF" stroke="#AFBFC9" stroke-width="1.4" />
+<rect x="99" y="125" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="99" y="113" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="99" y="101" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="109" y="125" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="109" y="113" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="109" y="101" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="119" y="125" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="119" y="113" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="119" y="101" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="106.0" y="137" width="8" height="10" rx="0" fill="#AFBFC9" stroke="none" stroke-width="1" />
+<path d="M131 157v-66h29v66z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M160 157l11 -6.050000000000001v-66l-11 6.050000000000001z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M131 91l11 -6.050000000000001h29l-11 6.050000000000001z" fill="#FFFFFF" stroke="#AFBFC9" stroke-width="1.4" />
+<rect x="136" y="135" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="136" y="123" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="136" y="111" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="136" y="99" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="146" y="135" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="146" y="123" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="146" y="111" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="146" y="99" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="141.5" y="147" width="8" height="10" rx="0" fill="#AFBFC9" stroke="none" stroke-width="1" />
+<path d="M140.38 88v-4h14.5v4z" fill="#CED9E0" stroke="none" stroke-width="1" />
+<path d="M154.88 88l5.5 -3.0250000000000004v-4l-5.5 3.0250000000000004z" fill="#AFBFC9" stroke="none" stroke-width="1" />
+<path d="M140.38 84l5.5 -3.0250000000000004h14.5l-5.5 3.0250000000000004z" fill="#F9FBFC" stroke="none" stroke-width="1" />
+<path d="M76 161v-44h36v44z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M112 161l12 -6.6000000000000005v-44l-12 6.6000000000000005z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M76 117l12 -6.6000000000000005h36l-12 6.6000000000000005z" fill="#FFFFFF" stroke="#AFBFC9" stroke-width="1.4" />
+<rect x="81" y="139" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="81" y="127" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="91" y="139" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="91" y="127" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="101" y="139" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="101" y="127" width="5" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="90.0" y="151" width="8" height="10" rx="0" fill="#AFBFC9" stroke="none" stroke-width="1" />
+<path d="M386 153v-59h36v59z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M422 153l15 -8.25v-59l-15 8.25z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M386 94l15 -8.25h36l-15 8.25z" fill="#FFFFFF" stroke="#AFBFC9" stroke-width="1.4" />
+<rect x="391" y="100" width="26" height="46" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<path d="M394 100V146" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M403 100V146" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M412 100V146" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M391 141h26" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M391 128h26" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M391 115h26" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<rect x="400.0" y="143" width="8" height="10" rx="0" fill="#AFBFC9" stroke="none" stroke-width="1" />
+<path d="M434 145v-77h32v77z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M466 145l12 -6.6000000000000005v-77l-12 6.6000000000000005z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M434 68l12 -6.6000000000000005h32l-12 6.6000000000000005z" fill="#FFFFFF" stroke="#AFBFC9" stroke-width="1.4" />
+<rect x="439" y="74" width="22" height="64" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<path d="M442 74V138" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M451 74V138" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M439 133h22" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M439 120h22" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M439 107h22" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M439 94h22" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M439 81h22" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<rect x="446.0" y="135" width="8" height="10" rx="0" fill="#AFBFC9" stroke="none" stroke-width="1" />
+<path d="M444.04 65v-4h16.0v4z" fill="#CED9E0" stroke="none" stroke-width="1" />
+<path d="M460.04 65l6.0 -3.3000000000000003v-4l-6.0 3.3000000000000003z" fill="#AFBFC9" stroke="none" stroke-width="1" />
+<path d="M444.04 61l6.0 -3.3000000000000003h16.0l-6.0 3.3000000000000003z" fill="#F9FBFC" stroke="none" stroke-width="1" />
+<path d="M454 160v-55h33v55z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M487 160l13 -7.15v-55l-13 7.15z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M454 105l13 -7.15h33l-13 7.15z" fill="#FFFFFF" stroke="#AFBFC9" stroke-width="1.4" />
+<rect x="459" y="111" width="23" height="42" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<path d="M462 111V153" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M471 111V153" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M480 111V153" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M459 148h23" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M459 135h23" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<path d="M459 122h23" fill="none" stroke="#F9FBFC" stroke-width="1.8" />
+<rect x="466.5" y="150" width="8" height="10" rx="0" fill="#AFBFC9" stroke="none" stroke-width="1" />
+<path d="M458 62V49" fill="none" stroke="#AFBFC9" stroke-width="2.3" />
+</g>
+<path d="M42 350v-49h9v49z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.1" />
+<path d="M51 350l4 -2.2v-49l-4 2.2z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.1" />
+<path d="M42 301l4 -2.2h9l-4 2.2z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.1" />
+<rect x="42" y="309" width="9" height="4" rx="0" fill="#AFBFC9" stroke="none" stroke-width="1" />
+<path d="M57 350v-50h9v50z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.1" />
+<path d="M66 350l4 -2.2v-50l-4 2.2z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.1" />
+<path d="M57 300l4 -2.2h9l-4 2.2z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.1" />
+<rect x="57" y="308" width="9" height="4" rx="0" fill="#AFBFC9" stroke="none" stroke-width="1" />
+<path d="M33 371v-29h77v29z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M110 371l17 -9.350000000000001v-29l-17 9.350000000000001z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M33 342l17 -9.350000000000001h77l-17 9.350000000000001z" fill="white" stroke="#AFBFC9" stroke-width="1.4" />
+<path d="M33.0 342v-15l25.7 15Z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.5" />
+<path d="M33.0 327l17 -10l25.7 15l-17 10Z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.1" />
+<rect x="39.0" y="350" width="13" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<path d="M58.7 342v-15l25.7 15Z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.5" />
+<path d="M58.7 327l17 -10l25.7 15l-17 10Z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.1" />
+<rect x="64.7" y="350" width="13" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<path d="M84.4 342v-15l25.7 15Z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.5" />
+<path d="M84.4 327l17 -10l25.7 15l-17 10Z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.1" />
+<rect x="90.4" y="350" width="13" height="7" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<rect x="88" y="355" width="15" height="16" rx="0" fill="#AFBFC9" stroke="none" stroke-width="1" />
+<path d="M447 370v-38h72v38z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.3" />
+<path d="M519 370l18 -9.9v-38l-18 9.9z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.3" />
+<path d="M447 332l18 -9.9h72l-18 9.9z" fill="#fff" stroke="#AFBFC9" stroke-width="1.3" />
+<path d="M447 332L483 312L519 332Z" fill="#F9FBFC" stroke="#AFBFC9" stroke-width="1.6" />
+<path d="M483 312L501 302L537 322L519 332Z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="1.4" />
+<rect x="454" y="345" width="15" height="25" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<path d="M454 350h15" fill="none" stroke="#AFBFC9" stroke-width="1" />
+<path d="M454 354h15" fill="none" stroke="#AFBFC9" stroke-width="1" />
+<path d="M454 358h15" fill="none" stroke="#AFBFC9" stroke-width="1" />
+<path d="M454 362h15" fill="none" stroke="#AFBFC9" stroke-width="1" />
+<rect x="476" y="345" width="15" height="25" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<path d="M476 350h15" fill="none" stroke="#AFBFC9" stroke-width="1" />
+<path d="M476 354h15" fill="none" stroke="#AFBFC9" stroke-width="1" />
+<path d="M476 358h15" fill="none" stroke="#AFBFC9" stroke-width="1" />
+<path d="M476 362h15" fill="none" stroke="#AFBFC9" stroke-width="1" />
+<rect x="498" y="345" width="15" height="25" rx="0" fill="#CED9E0" stroke="none" stroke-width="1" />
+<path d="M498 350h15" fill="none" stroke="#AFBFC9" stroke-width="1" />
+<path d="M498 354h15" fill="none" stroke="#AFBFC9" stroke-width="1" />
+<path d="M498 358h15" fill="none" stroke="#AFBFC9" stroke-width="1" />
+<path d="M498 362h15" fill="none" stroke="#AFBFC9" stroke-width="1" />
+<path d="M435 372v-13h24v13z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="0.8" />
+<path d="M459 372l7 -3.8500000000000005v-13l-7 3.8500000000000005z" fill="#AFBFC9" stroke="#AFBFC9" stroke-width="0.8" />
+<path d="M435 359l7 -3.8500000000000005h24l-7 3.8500000000000005z" fill="white" stroke="#AFBFC9" stroke-width="0.8" />
+<path d="M439 361v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M444 361v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M449 361v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M454 361v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M456 380v-13h24v13z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="0.8" />
+<path d="M480 380l7 -3.8500000000000005v-13l-7 3.8500000000000005z" fill="#AFBFC9" stroke="#AFBFC9" stroke-width="0.8" />
+<path d="M456 367l7 -3.8500000000000005h24l-7 3.8500000000000005z" fill="white" stroke="#AFBFC9" stroke-width="0.8" />
+<path d="M460 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M465 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M470 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M475 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M490 380v-13h24v13z" fill="#CED9E0" stroke="#AFBFC9" stroke-width="0.8" />
+<path d="M514 380l7 -3.8500000000000005v-13l-7 3.8500000000000005z" fill="#AFBFC9" stroke="#AFBFC9" stroke-width="0.8" />
+<path d="M490 367l7 -3.8500000000000005h24l-7 3.8500000000000005z" fill="white" stroke="#AFBFC9" stroke-width="0.8" />
+<path d="M494 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M499 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M504 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M509 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M30 64Q55 26 92 21Q154 0 209 14" fill="none" stroke="#B9C9D5" stroke-width="2.1" stroke-dasharray="9 9"/>
+<use href="#plane" color="#9BB0BE" transform="translate(108 17) scale(0.73)" />
+<text x="285" y="17" text-anchor="middle" font-size="21" font-weight="650" fill="#8196A4" stroke="#F2F5F7" stroke-width="7" paint-order="stroke">航空运输</text>
+<path d="M35 251H535M97 190L80 304M473 190L490 304" fill="none" stroke="white" stroke-width="15" />
+<path d="M35 251H535M97 190L80 304M473 190L490 304" fill="none" stroke="#C9D6DE" stroke-width="11" />
+<path d="M35 251H535M97 190L80 304M473 190L490 304" fill="none" stroke="white" stroke-width="2" stroke-dasharray="8 11"/>
+<path d="M57 190H102Q119 190 139 210L149 219Q160 230 179 230H391Q410 230 421 219L431 210Q451 190 468 190H513" fill="none" stroke="white" stroke-width="30" />
+<path d="M57 190H102Q119 190 139 210L149 219Q160 230 179 230H391Q410 230 421 219L431 210Q451 190 468 190H513" fill="none" stroke="#C9D6DE" stroke-width="26" />
+<path d="M57 190H102Q119 190 139 210L149 219Q160 230 179 230H391Q410 230 421 219L431 210Q451 190 468 190H513" fill="none" stroke="white" stroke-width="2" stroke-dasharray="8 11"/>
+<path d="M46 304H93Q115 304 142 291L155 284Q166 278 184 278H386Q404 278 415 284L428 291Q455 304 477 304H524" fill="none" stroke="white" stroke-width="32" />
+<path d="M46 304H93Q115 304 142 291L155 284Q166 278 184 278H386Q404 278 415 284L428 291Q455 304 477 304H524" fill="none" stroke="#C9D6DE" stroke-width="28" />
+<path d="M46 304H93Q115 304 142 291L155 284Q166 278 184 278H386Q404 278 415 284L428 291Q455 304 477 304H524" fill="none" stroke="white" stroke-width="2" stroke-dasharray="8 11"/>
+<path d="M185 193V326" fill="none" stroke="#C9D6DE" stroke-width="16" />
+<path d="M185 214V326" fill="none" stroke="white" stroke-width="1.5" stroke-dasharray="8 12"/>
+<path d="M385 193V326" fill="none" stroke="#C9D6DE" stroke-width="16" />
+<path d="M385 214V326" fill="none" stroke="white" stroke-width="1.5" stroke-dasharray="8 12"/>
+<use href="#station" color="#8196A4" transform="translate(185 199) scale(0.82)" />
+<use href="#station" color="#8196A4" transform="translate(385 199) scale(0.82)" />
+<text x="106" y="158" text-anchor="middle" font-size="20" font-weight="550" fill="#8699A5" stroke="#F7FAFA" stroke-width="7" paint-order="stroke">居住区</text>
+<text x="462" y="158" text-anchor="middle" font-size="20" font-weight="550" fill="#8699A5" stroke="#F7FAFA" stroke-width="7" paint-order="stroke">就业区</text>
+<text x="77" y="401" text-anchor="middle" font-size="20" font-weight="550" fill="#8699A5" stroke="#F7FAFA" stroke-width="7" paint-order="stroke">产业园</text>
+<text x="485" y="401" text-anchor="middle" font-size="20" font-weight="550" fill="#8699A5" stroke="#F7FAFA" stroke-width="7" paint-order="stroke">物流园</text>
+<path d="M160 379v-35h28v35z" fill="#F9FBFC" stroke="#8196A4" stroke-width="1" />
+<path d="M188 379l6 -3.3000000000000003v-35l-6 3.3000000000000003z" fill="#C6D4DD" stroke="#8196A4" stroke-width="1" />
+<path d="M160 344l6 -3.3000000000000003h28l-6 3.3000000000000003z" fill="white" stroke="#8196A4" stroke-width="1" />
+<rect x="166" y="359" width="16" height="20" rx="0" fill="#C6D3DB" stroke="none" stroke-width="1" />
+<rect x="165" y="350" width="18" height="5" rx="0" fill="#8196A4" stroke="none" stroke-width="1" />
+<path d="M378 379v-35h28v35z" fill="#F9FBFC" stroke="#8196A4" stroke-width="1" />
+<path d="M406 379l6 -3.3000000000000003v-35l-6 3.3000000000000003z" fill="#C6D4DD" stroke="#8196A4" stroke-width="1" />
+<path d="M378 344l6 -3.3000000000000003h28l-6 3.3000000000000003z" fill="white" stroke="#8196A4" stroke-width="1" />
+<rect x="384" y="359" width="16" height="20" rx="0" fill="#C6D3DB" stroke="none" stroke-width="1" />
+<rect x="383" y="350" width="18" height="5" rx="0" fill="#8196A4" stroke="none" stroke-width="1" />
+<ellipse cx="267" cy="226" rx="47" ry="32" fill="#DCE7EE" stroke="#5C788B" stroke-width="1.7" stroke-dasharray="6 5"/>
+<ellipse cx="355" cy="276" rx="47" ry="32" fill="#DCE7EE" stroke="#5C788B" stroke-width="1.7" stroke-dasharray="6 5"/>
+<ellipse cx="133" cy="311" rx="38" ry="25" fill="#DCE7EE" stroke="#5C788B" stroke-width="1.7" stroke-dasharray="6 5"/>
+<use href="#bus" color="#5C788B" transform="translate(266 230) scale(1.07)" />
+<use href="#auto" color="#8196A4" transform="translate(114 199) scale(0.88)" />
+<use href="#auto" color="#8196A4" transform="translate(447 205) scale(0.92)" />
+<use href="#truck" color="#5C788B" transform="translate(355 279) scale(0.96)" />
+<use href="#truck" color="#8196A4" transform="translate(243 282) scale(0.83)" />
+<use href="#gate" color="#5C788B" transform="translate(133 322) scale(0.9)" />
+<use href="#box" color="#8196A4" transform="translate(461 307) scale(0.82)" />
+<use href="#signal" color="#5C788B" transform="translate(201 248) scale(0.9)" />
+<use href="#signal" color="#5C788B" transform="translate(426 272) scale(0.91)" />
+<text x="285" y="185" text-anchor="middle" font-size="23" font-weight="700" fill="#38576C" stroke="#F6F9FB" stroke-width="7" paint-order="stroke">自主载运</text>
+<text x="285" y="342" text-anchor="middle" font-size="23" font-weight="700" fill="#38576C" stroke="#F6F9FB" stroke-width="7" paint-order="stroke">自动装卸</text>
+<path d="M150 312L173 335H228" fill="none" stroke="#5C788B" stroke-width="1.8" />
+<rect x="37" y="419" width="496" height="59" rx="9" fill="#F9FBFC" stroke="#BCCCD6" stroke-width="2" />
+<path d="M50 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M82 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M114 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M146 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M178 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M210 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M242 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M274 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M306 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M338 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M370 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M402 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M434 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M466 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M498 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M45 467H526M45 473H526" fill="none" stroke="#8196A4" stroke-width="1.6" />
+<rect x="213" y="432" width="98" height="29" rx="5" fill="white" stroke="#8196A4" stroke-width="2" />
+<rect x="213" y="450" width="98" height="4" rx="0" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="219" y="437" width="11" height="10" rx="1" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="234" y="437" width="11" height="10" rx="1" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="249" y="437" width="11" height="10" rx="1" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="264" y="437" width="11" height="10" rx="1" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="279" y="437" width="11" height="10" rx="1" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="294" y="437" width="11" height="10" rx="1" fill="#8196A4" stroke="none" stroke-width="1" />
+<ellipse cx="229" cy="462" rx="4" ry="4" fill="#8196A4" stroke="none" stroke-width="1" />
+<ellipse cx="293" cy="462" rx="4" ry="4" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="314" y="432" width="98" height="29" rx="5" fill="white" stroke="#8196A4" stroke-width="2" />
+<rect x="314" y="450" width="98" height="4" rx="0" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="320" y="437" width="11" height="10" rx="1" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="335" y="437" width="11" height="10" rx="1" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="350" y="437" width="11" height="10" rx="1" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="365" y="437" width="11" height="10" rx="1" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="380" y="437" width="11" height="10" rx="1" fill="#8196A4" stroke="none" stroke-width="1" />
+<rect x="395" y="437" width="11" height="10" rx="1" fill="#8196A4" stroke="none" stroke-width="1" />
+<ellipse cx="330" cy="462" rx="4" ry="4" fill="#8196A4" stroke="none" stroke-width="1" />
+<ellipse cx="394" cy="462" rx="4" ry="4" fill="#8196A4" stroke="none" stroke-width="1" />
+<text x="109" y="456" text-anchor="middle" font-size="21" font-weight="650" fill="#8196A4" >地下轨道</text>
+</g>
+<g transform="translate(0 753) scale(1)" >
+<path d="M88 56 L88 -3" fill="none" stroke="#AFBFC9" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M1 0L-10 -5.5V5.5Z" fill="#AFBFC9" stroke="none" stroke-width="1" transform="translate(88 -3) rotate(-90.0)"/>
+<path d="M285 56 L285 -3" fill="none" stroke="#AFBFC9" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M1 0L-10 -5.5V5.5Z" fill="#AFBFC9" stroke="none" stroke-width="1" transform="translate(285 -3) rotate(-90.0)"/>
+<path d="M482 56 L482 -3" fill="none" stroke="#AFBFC9" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M1 0L-10 -5.5V5.5Z" fill="#AFBFC9" stroke="none" stroke-width="1" transform="translate(482 -3) rotate(-90.0)"/>
+<ellipse cx="88" cy="76" rx="42" ry="30" fill="white" stroke="#8196A4" stroke-width="1.6" />
+<use href="#energy" color="#8196A4" transform="translate(88 77) scale(0.95)" />
+<text x="88" y="132" text-anchor="middle" font-size="21" font-weight="600" fill="#8196A4" >能源网</text>
+<ellipse cx="285" cy="76" rx="42" ry="30" fill="white" stroke="#8196A4" stroke-width="1.6" />
+<use href="#tower" color="#8196A4" transform="translate(285 77) scale(0.95)" />
+<text x="285" y="132" text-anchor="middle" font-size="21" font-weight="600" fill="#8196A4" >感知通信网</text>
+<ellipse cx="482" cy="76" rx="42" ry="30" fill="white" stroke="#8196A4" stroke-width="1.6" />
+<use href="#compute" color="#8196A4" transform="translate(482 77) scale(0.95)" />
+<text x="482" y="132" text-anchor="middle" font-size="21" font-weight="600" fill="#8196A4" >算力网</text>
+<text x="285" y="173" text-anchor="middle" font-size="23" font-weight="700" fill="#38576C" >各网独立供给</text>
+</g>
+</g>
+<g transform="translate(615 0) scale(1)" >
+<text x="285" y="52" text-anchor="middle" font-size="35" font-weight="750" fill="#007C7E" >任务自主</text>
+<text x="285" y="88" text-anchor="middle" font-size="23" font-weight="680" fill="#007C7E" >运输自主履约，交通自主调控</text>
+<rect x="0" y="107" width="570" height="849" rx="11" fill="#EDF7F6" stroke="none" stroke-width="1" />
+<use href="#people" color="#889DAA" transform="translate(78 148) scale(0.97)" />
+<text x="159" y="154" text-anchor="middle" font-size="23" font-weight="650" fill="#889DAA" >生活出行</text>
+<path d="M144 170 L144 196" fill="none" stroke="#007C7E" stroke-width="2.3" />
+<path d="M1 0L-10 -5.5V5.5Z" fill="#007C7E" stroke="none" stroke-width="1" transform="translate(144 196) rotate(90.0)"/>
+<text x="144" y="221" text-anchor="middle" font-size="21" font-weight="600" fill="#075F62" >委托全程出行</text>
+<use href="#factory" color="#889DAA" transform="translate(360 148) scale(0.97)" />
+<text x="441" y="154" text-anchor="middle" font-size="23" font-weight="650" fill="#889DAA" >生产经营</text>
+<path d="M426 170 L426 196" fill="none" stroke="#007C7E" stroke-width="2.3" />
+<path d="M1 0L-10 -5.5V5.5Z" fill="#007C7E" stroke="none" stroke-width="1" transform="translate(426 196) rotate(90.0)"/>
+<text x="426" y="221" text-anchor="middle" font-size="21" font-weight="600" fill="#075F62" >委托全程交付</text>
+<path d="M19 238H551" fill="none" stroke="#CBD9E0" stroke-width="1.4" />
+<g transform="translate(0 257) scale(1)" >
+<ellipse cx="285" cy="489" rx="253" ry="12" fill="#94A9B8" stroke="none" stroke-width="1" opacity=".14"/>
+<path d="M12 392H558V468L530 491H40L12 468Z" fill="url(#soil)" stroke="#BDCDD6" stroke-width="1.6" />
+<path d="M12 389L69 98H501L558 389L534 405H36Z" fill="url(#land)" stroke="#C8D5DD" stroke-width="1.6" />
+<path d="M12 389L36 405V488L12 468Z M558 389L534 405V488L558 468Z" fill="#BFCED8" stroke="none" stroke-width="1" />
+<path d="M36 405H534V413H36Z" fill="#BBCBD5" stroke="none" stroke-width="1" />
+<g transform="translate(0 -25) scale(1)" >
+<path d="M73 85L498 85L513 134H58Z" fill="#D9E8EF" stroke="none" stroke-width="1" />
+<path d="M86 95h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M145 95h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M204 95h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M263 95h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M322 95h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M381 95h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M440 95h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M91 109h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M150 109h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M209 109h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M268 109h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M327 109h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M386 109h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M445 109h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M96 123h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M155 123h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M214 123h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M273 123h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M332 123h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M391 123h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M450 123h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<use href="#boat" color="#8196A4" transform="translate(282 118) scale(0.75)" />
+<path d="M59 135H511" fill="none" stroke="#C1D0D9" stroke-width="5" />
+<path d="M58 133H512" fill="none" stroke="#FDFEFE" stroke-width="2" />
+</g>
+<rect x="160" y="118" width="13" height="14" rx="1" fill="#EAF0F4" stroke="none" stroke-width="1" />
+<path d="M160 119v11" fill="none" stroke="#AFBFC9" stroke-width="2" />
+<rect x="340" y="118" width="13" height="14" rx="1" fill="#EAF0F4" stroke="none" stroke-width="1" />
+<path d="M340 119v11" fill="none" stroke="#AFBFC9" stroke-width="2" />
+<rect x="371" y="109" width="13" height="23" rx="1" fill="#EAF0F4" stroke="none" stroke-width="1" />
+<path d="M371 119v11" fill="none" stroke="#AFBFC9" stroke-width="2" />
+<rect x="198" y="112" width="13" height="20" rx="1" fill="#EAF0F4" stroke="none" stroke-width="1" />
+<path d="M198 119v11" fill="none" stroke="#AFBFC9" stroke-width="2" />
+<g transform="translate(0 0) scale(1)" >
+<path d="M76 114H177L166 148H65Z" fill="#D8E2E8" stroke="none" stroke-width="1" />
+<path d="M39 307H146L134 380H22Z" fill="#CFDCE4" stroke="none" stroke-width="1" />
+<path d="M60 178L31 356M166 150L151 196M25 389H155M150 354L149 389" fill="none" stroke="#C6D3DB" stroke-width="9" />
+<path d="M61 178L31 357M25 389H155" fill="none" stroke="#FFF" stroke-width="1.5" stroke-dasharray="6 7"/>
+<use href="#tree" color="#A4B6BD" transform="translate(68 143) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(78 143) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(156 146) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(172 147) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(132 378) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(144 375) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(29 380) scale(0.87)" />
+</g>
+<g transform="translate(570 0) scale(1)" >
+<g transform="scale(-1 1)">
+<path d="M76 114H177L166 148H65Z" fill="#D8E2E8" stroke="none" stroke-width="1" />
+<path d="M39 307H146L134 380H22Z" fill="#CFDCE4" stroke="none" stroke-width="1" />
+<path d="M60 178L31 356M166 150L151 196M25 389H155M150 354L149 389" fill="none" stroke="#C6D3DB" stroke-width="9" />
+<path d="M61 178L31 357M25 389H155" fill="none" stroke="#FFF" stroke-width="1.5" stroke-dasharray="6 7"/>
+<use href="#tree" color="#A4B6BD" transform="translate(68 143) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(78 143) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(156 146) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(172 147) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(132 378) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(144 375) scale(0.87)" />
+<use href="#tree" color="#A4B6BD" transform="translate(29 380) scale(0.87)" />
+</g>
+</g>
+<path d="M214 151H356 M194 173H379 M196 348H374 M185 373H385" fill="none" stroke="#C6D3DB" stroke-width="7" />
+<path d="M277 138V203 M308 138V199 M263 314V391 M300 326V392" fill="none" stroke="#C6D3DB" stroke-width="7" />
+<g transform="translate(0 -25) scale(1)" >
+<path d="M94 147v-53h32v53z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M126 147l12 -6.6000000000000005v-53l-12 6.6000000000000005z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M94 94l12 -6.6000000000000005h32l-12 6.6000000000000005z" fill="#FFFFFF" stroke="#8EA6B1" stroke-width="1.4" />
+<rect x="99" y="125" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="99" y="113" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="99" y="101" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="109" y="125" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="109" y="113" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="109" y="101" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="119" y="125" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="119" y="113" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="119" y="101" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="106.0" y="137" width="8" height="10" rx="0" fill="#8EA6B1" stroke="none" stroke-width="1" />
+<path d="M131 157v-66h29v66z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M160 157l11 -6.050000000000001v-66l-11 6.050000000000001z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M131 91l11 -6.050000000000001h29l-11 6.050000000000001z" fill="#FFFFFF" stroke="#8EA6B1" stroke-width="1.4" />
+<rect x="136" y="135" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="136" y="123" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="136" y="111" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="136" y="99" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="146" y="135" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="146" y="123" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="146" y="111" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="146" y="99" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="141.5" y="147" width="8" height="10" rx="0" fill="#8EA6B1" stroke="none" stroke-width="1" />
+<path d="M140.38 88v-4h14.5v4z" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<path d="M154.88 88l5.5 -3.0250000000000004v-4l-5.5 3.0250000000000004z" fill="#8EA6B1" stroke="none" stroke-width="1" />
+<path d="M140.38 84l5.5 -3.0250000000000004h14.5l-5.5 3.0250000000000004z" fill="#F8FBFC" stroke="none" stroke-width="1" />
+<path d="M76 161v-44h36v44z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M112 161l12 -6.6000000000000005v-44l-12 6.6000000000000005z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M76 117l12 -6.6000000000000005h36l-12 6.6000000000000005z" fill="#FFFFFF" stroke="#8EA6B1" stroke-width="1.4" />
+<rect x="81" y="139" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="81" y="127" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="91" y="139" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="91" y="127" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="101" y="139" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="101" y="127" width="5" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="90.0" y="151" width="8" height="10" rx="0" fill="#8EA6B1" stroke="none" stroke-width="1" />
+<path d="M386 153v-59h36v59z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M422 153l15 -8.25v-59l-15 8.25z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M386 94l15 -8.25h36l-15 8.25z" fill="#FFFFFF" stroke="#8EA6B1" stroke-width="1.4" />
+<rect x="391" y="100" width="26" height="46" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<path d="M394 100V146" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M403 100V146" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M412 100V146" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M391 141h26" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M391 128h26" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M391 115h26" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<rect x="400.0" y="143" width="8" height="10" rx="0" fill="#8EA6B1" stroke="none" stroke-width="1" />
+<path d="M434 145v-77h32v77z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M466 145l12 -6.6000000000000005v-77l-12 6.6000000000000005z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M434 68l12 -6.6000000000000005h32l-12 6.6000000000000005z" fill="#FFFFFF" stroke="#8EA6B1" stroke-width="1.4" />
+<rect x="439" y="74" width="22" height="64" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<path d="M442 74V138" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M451 74V138" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M439 133h22" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M439 120h22" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M439 107h22" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M439 94h22" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M439 81h22" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<rect x="446.0" y="135" width="8" height="10" rx="0" fill="#8EA6B1" stroke="none" stroke-width="1" />
+<path d="M444.04 65v-4h16.0v4z" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<path d="M460.04 65l6.0 -3.3000000000000003v-4l-6.0 3.3000000000000003z" fill="#8EA6B1" stroke="none" stroke-width="1" />
+<path d="M444.04 61l6.0 -3.3000000000000003h16.0l-6.0 3.3000000000000003z" fill="#F8FBFC" stroke="none" stroke-width="1" />
+<path d="M454 160v-55h33v55z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M487 160l13 -7.15v-55l-13 7.15z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M454 105l13 -7.15h33l-13 7.15z" fill="#FFFFFF" stroke="#8EA6B1" stroke-width="1.4" />
+<rect x="459" y="111" width="23" height="42" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<path d="M462 111V153" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M471 111V153" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M480 111V153" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M459 148h23" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M459 135h23" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<path d="M459 122h23" fill="none" stroke="#F8FBFC" stroke-width="1.8" />
+<rect x="466.5" y="150" width="8" height="10" rx="0" fill="#8EA6B1" stroke="none" stroke-width="1" />
+<path d="M458 62V49" fill="none" stroke="#8EA6B1" stroke-width="2.3" />
+</g>
+<path d="M42 350v-49h9v49z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.1" />
+<path d="M51 350l4 -2.2v-49l-4 2.2z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.1" />
+<path d="M42 301l4 -2.2h9l-4 2.2z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.1" />
+<rect x="42" y="309" width="9" height="4" rx="0" fill="#8EA6B1" stroke="none" stroke-width="1" />
+<path d="M57 350v-50h9v50z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.1" />
+<path d="M66 350l4 -2.2v-50l-4 2.2z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.1" />
+<path d="M57 300l4 -2.2h9l-4 2.2z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.1" />
+<rect x="57" y="308" width="9" height="4" rx="0" fill="#8EA6B1" stroke="none" stroke-width="1" />
+<path d="M33 371v-29h77v29z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M110 371l17 -9.350000000000001v-29l-17 9.350000000000001z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M33 342l17 -9.350000000000001h77l-17 9.350000000000001z" fill="white" stroke="#8EA6B1" stroke-width="1.4" />
+<path d="M33.0 342v-15l25.7 15Z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.5" />
+<path d="M33.0 327l17 -10l25.7 15l-17 10Z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.1" />
+<rect x="39.0" y="350" width="13" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<path d="M58.7 342v-15l25.7 15Z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.5" />
+<path d="M58.7 327l17 -10l25.7 15l-17 10Z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.1" />
+<rect x="64.7" y="350" width="13" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<path d="M84.4 342v-15l25.7 15Z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.5" />
+<path d="M84.4 327l17 -10l25.7 15l-17 10Z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.1" />
+<rect x="90.4" y="350" width="13" height="7" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<rect x="88" y="355" width="15" height="16" rx="0" fill="#8EA6B1" stroke="none" stroke-width="1" />
+<path d="M447 370v-38h72v38z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.3" />
+<path d="M519 370l18 -9.9v-38l-18 9.9z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.3" />
+<path d="M447 332l18 -9.9h72l-18 9.9z" fill="#fff" stroke="#8EA6B1" stroke-width="1.3" />
+<path d="M447 332L483 312L519 332Z" fill="#F8FBFC" stroke="#8EA6B1" stroke-width="1.6" />
+<path d="M483 312L501 302L537 322L519 332Z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="1.4" />
+<rect x="454" y="345" width="15" height="25" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<path d="M454 350h15" fill="none" stroke="#8EA6B1" stroke-width="1" />
+<path d="M454 354h15" fill="none" stroke="#8EA6B1" stroke-width="1" />
+<path d="M454 358h15" fill="none" stroke="#8EA6B1" stroke-width="1" />
+<path d="M454 362h15" fill="none" stroke="#8EA6B1" stroke-width="1" />
+<rect x="476" y="345" width="15" height="25" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<path d="M476 350h15" fill="none" stroke="#8EA6B1" stroke-width="1" />
+<path d="M476 354h15" fill="none" stroke="#8EA6B1" stroke-width="1" />
+<path d="M476 358h15" fill="none" stroke="#8EA6B1" stroke-width="1" />
+<path d="M476 362h15" fill="none" stroke="#8EA6B1" stroke-width="1" />
+<rect x="498" y="345" width="15" height="25" rx="0" fill="#C1D2DA" stroke="none" stroke-width="1" />
+<path d="M498 350h15" fill="none" stroke="#8EA6B1" stroke-width="1" />
+<path d="M498 354h15" fill="none" stroke="#8EA6B1" stroke-width="1" />
+<path d="M498 358h15" fill="none" stroke="#8EA6B1" stroke-width="1" />
+<path d="M498 362h15" fill="none" stroke="#8EA6B1" stroke-width="1" />
+<path d="M435 372v-13h24v13z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="0.8" />
+<path d="M459 372l7 -3.8500000000000005v-13l-7 3.8500000000000005z" fill="#8EA6B1" stroke="#8EA6B1" stroke-width="0.8" />
+<path d="M435 359l7 -3.8500000000000005h24l-7 3.8500000000000005z" fill="white" stroke="#8EA6B1" stroke-width="0.8" />
+<path d="M439 361v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M444 361v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M449 361v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M454 361v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M456 380v-13h24v13z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="0.8" />
+<path d="M480 380l7 -3.8500000000000005v-13l-7 3.8500000000000005z" fill="#8EA6B1" stroke="#8EA6B1" stroke-width="0.8" />
+<path d="M456 367l7 -3.8500000000000005h24l-7 3.8500000000000005z" fill="white" stroke="#8EA6B1" stroke-width="0.8" />
+<path d="M460 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M465 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M470 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M475 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M490 380v-13h24v13z" fill="#C1D2DA" stroke="#8EA6B1" stroke-width="0.8" />
+<path d="M514 380l7 -3.8500000000000005v-13l-7 3.8500000000000005z" fill="#8EA6B1" stroke="#8EA6B1" stroke-width="0.8" />
+<path d="M490 367l7 -3.8500000000000005h24l-7 3.8500000000000005z" fill="white" stroke="#8EA6B1" stroke-width="0.8" />
+<path d="M494 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M499 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M504 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M509 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M30 64Q55 26 92 21Q154 0 209 14" fill="none" stroke="#B9C9D5" stroke-width="2.1" stroke-dasharray="9 9"/>
+<use href="#plane" color="#9BB0BE" transform="translate(108 17) scale(0.73)" />
+<path d="M186 143C224 31 348 31 384 143" fill="none" stroke="white" stroke-width="6" />
+<path d="M186 143C224 31 348 31 384 143" fill="none" stroke="#007C7E" stroke-width="3.8" stroke-dasharray="10 7"/>
+<use href="#vtol" color="#007C7E" transform="translate(284 52) scale(0.74)" />
+<ellipse cx="186" cy="143" rx="17" ry="6" fill="white" stroke="#007C7E" stroke-width="2" />
+<path d="M181 140v5M191 140v5M182 143h9" fill="none" stroke="#007C7E" stroke-width="1.5" />
+<ellipse cx="384" cy="143" rx="17" ry="6" fill="white" stroke="#007C7E" stroke-width="2" />
+<path d="M379 140v5M389 140v5M380 143h9" fill="none" stroke="#007C7E" stroke-width="1.5" />
+<text x="285" y="17" text-anchor="middle" font-size="21" font-weight="650" fill="#075F62" stroke="#EDF7F6" stroke-width="7" paint-order="stroke">低空接驳</text>
+<path d="M35 251H535M97 190L80 304M473 190L490 304" fill="none" stroke="white" stroke-width="15" />
+<path d="M35 251H535M97 190L80 304M473 190L490 304" fill="none" stroke="#C9D6DE" stroke-width="11" />
+<path d="M35 251H535M97 190L80 304M473 190L490 304" fill="none" stroke="white" stroke-width="2" stroke-dasharray="8 11"/>
+<path d="M57 190H102Q119 190 139 210L149 219Q160 230 179 230H391Q410 230 421 219L431 210Q451 190 468 190H513" fill="none" stroke="white" stroke-width="30" />
+<path d="M57 190H102Q119 190 139 210L149 219Q160 230 179 230H391Q410 230 421 219L431 210Q451 190 468 190H513" fill="none" stroke="#C9D6DE" stroke-width="26" />
+<path d="M57 190H102Q119 190 139 210L149 219Q160 230 179 230H391Q410 230 421 219L431 210Q451 190 468 190H513" fill="none" stroke="white" stroke-width="2" stroke-dasharray="8 11"/>
+<path d="M46 304H93Q115 304 142 291L155 284Q166 278 184 278H386Q404 278 415 284L428 291Q455 304 477 304H524" fill="none" stroke="white" stroke-width="32" />
+<path d="M46 304H93Q115 304 142 291L155 284Q166 278 184 278H386Q404 278 415 284L428 291Q455 304 477 304H524" fill="none" stroke="#C9D6DE" stroke-width="28" />
+<path d="M46 304H93Q115 304 142 291L155 284Q166 278 184 278H386Q404 278 415 284L428 291Q455 304 477 304H524" fill="none" stroke="white" stroke-width="2" stroke-dasharray="8 11"/>
+<path d="M185 193V326" fill="none" stroke="#C9D6DE" stroke-width="16" />
+<path d="M185 214V326" fill="none" stroke="white" stroke-width="1.5" stroke-dasharray="8 12"/>
+<path d="M385 193V326" fill="none" stroke="#C9D6DE" stroke-width="16" />
+<path d="M385 214V326" fill="none" stroke="white" stroke-width="1.5" stroke-dasharray="8 12"/>
+<use href="#station" color="#007C7E" transform="translate(185 199) scale(0.82)" />
+<use href="#station" color="#007C7E" transform="translate(385 199) scale(0.82)" />
+<text x="106" y="158" text-anchor="middle" font-size="20" font-weight="550" fill="#8699A5" stroke="#F7FAFA" stroke-width="7" paint-order="stroke">居住区</text>
+<text x="462" y="158" text-anchor="middle" font-size="20" font-weight="550" fill="#8699A5" stroke="#F7FAFA" stroke-width="7" paint-order="stroke">就业区</text>
+<text x="77" y="401" text-anchor="middle" font-size="20" font-weight="550" fill="#8699A5" stroke="#F7FAFA" stroke-width="7" paint-order="stroke">产业园</text>
+<text x="485" y="401" text-anchor="middle" font-size="20" font-weight="550" fill="#8699A5" stroke="#F7FAFA" stroke-width="7" paint-order="stroke">物流园</text>
+<path d="M160 379v-35h28v35z" fill="#F9FBFC" stroke="#8196A4" stroke-width="1" />
+<path d="M188 379l6 -3.3000000000000003v-35l-6 3.3000000000000003z" fill="#C6D4DD" stroke="#8196A4" stroke-width="1" />
+<path d="M160 344l6 -3.3000000000000003h28l-6 3.3000000000000003z" fill="white" stroke="#8196A4" stroke-width="1" />
+<rect x="166" y="359" width="16" height="20" rx="0" fill="#C6D3DB" stroke="none" stroke-width="1" />
+<rect x="165" y="350" width="18" height="5" rx="0" fill="#8196A4" stroke="none" stroke-width="1" />
+<path d="M378 379v-35h28v35z" fill="#F9FBFC" stroke="#8196A4" stroke-width="1" />
+<path d="M406 379l6 -3.3000000000000003v-35l-6 3.3000000000000003z" fill="#C6D4DD" stroke="#8196A4" stroke-width="1" />
+<path d="M378 344l6 -3.3000000000000003h28l-6 3.3000000000000003z" fill="white" stroke="#8196A4" stroke-width="1" />
+<rect x="384" y="359" width="16" height="20" rx="0" fill="#C6D3DB" stroke="none" stroke-width="1" />
+<rect x="383" y="350" width="18" height="5" rx="0" fill="#8196A4" stroke="none" stroke-width="1" />
+<path d="M57 190H102Q119 190 139 210L149 219Q160 230 179 230H391Q410 230 421 219L431 210Q451 190 468 190H513" fill="none" stroke="white" stroke-width="14" />
+<path d="M57 190H102Q119 190 139 210L149 219Q160 230 179 230H391Q410 230 421 219L431 210Q451 190 468 190H513" fill="none" stroke="#007C7E" stroke-width="8.5" />
+<path d="M46 304H93Q115 304 142 291L155 284Q166 278 184 278H386Q404 278 415 284L428 291Q455 304 477 304H524" fill="none" stroke="white" stroke-width="14" />
+<path d="M46 304H93Q115 304 142 291L155 284Q166 278 184 278H386Q404 278 415 284L428 291Q455 304 477 304H524" fill="none" stroke="#007C7E" stroke-width="8.5" />
+<ellipse cx="62" cy="190" rx="8" ry="8" fill="white" stroke="#007C7E" stroke-width="4" />
+<ellipse cx="180" cy="230" rx="8" ry="8" fill="white" stroke="#007C7E" stroke-width="4" />
+<ellipse cx="390" cy="230" rx="8" ry="8" fill="white" stroke="#007C7E" stroke-width="4" />
+<ellipse cx="511" cy="190" rx="8" ry="8" fill="white" stroke="#007C7E" stroke-width="4" />
+<ellipse cx="49" cy="304" rx="8" ry="8" fill="white" stroke="#007C7E" stroke-width="4" />
+<ellipse cx="180" cy="278" rx="8" ry="8" fill="white" stroke="#007C7E" stroke-width="4" />
+<ellipse cx="390" cy="278" rx="8" ry="8" fill="white" stroke="#007C7E" stroke-width="4" />
+<ellipse cx="521" cy="304" rx="8" ry="8" fill="white" stroke="#007C7E" stroke-width="4" />
+<path d="M-6 -7L5 0L-6 7" fill="none" stroke="white" stroke-width="3.2" transform="translate(145 216) rotate(36)"/>
+<path d="M-6 -7L5 0L-6 7" fill="none" stroke="white" stroke-width="3.2" transform="translate(432 206) rotate(-36)"/>
+<path d="M-6 -7L5 0L-6 7" fill="none" stroke="white" stroke-width="3.2" transform="translate(220 230) rotate(0)"/>
+<path d="M-6 -7L5 0L-6 7" fill="none" stroke="white" stroke-width="3.2" transform="translate(357 230) rotate(0)"/>
+<path d="M-6 -7L5 0L-6 7" fill="none" stroke="white" stroke-width="3.2" transform="translate(212 278) rotate(0)"/>
+<path d="M-6 -7L5 0L-6 7" fill="none" stroke="white" stroke-width="3.2" transform="translate(348 278) rotate(0)"/>
+<path d="M-6 -7L5 0L-6 7" fill="none" stroke="white" stroke-width="3.2" transform="translate(118 299) rotate(-20)"/>
+<path d="M-6 -7L5 0L-6 7" fill="none" stroke="white" stroke-width="3.2" transform="translate(439 293) rotate(20)"/>
+<use href="#pod" color="#007C7E" transform="translate(97 190) scale(0.84)" />
+<use href="#bus" color="#007C7E" transform="translate(285 229) scale(1.1)" />
+<use href="#pod" color="#007C7E" transform="translate(478 190) scale(0.84)" />
+<use href="#truck" color="#007C7E" transform="translate(276 277) scale(1.02)" />
+<use href="#gate" color="#007C7E" transform="translate(82 297) scale(0.86)" />
+<use href="#truck" color="#007C7E" transform="translate(492 301) scale(0.73)" />
+<use href="#signal" color="#007C7E" transform="translate(203 263) scale(0.75)" />
+<path d="M196 230q7 -7 14 0M192 225q11 -11 22 0" fill="none" stroke="#007C7E" stroke-width="2.4" />
+<use href="#signal" color="#007C7E" transform="translate(367 263) scale(0.75)" />
+<path d="M360 230q7 -7 14 0M356 225q11 -11 22 0" fill="none" stroke="#007C7E" stroke-width="2.4" />
+<text x="285" y="185" text-anchor="middle" font-size="23" font-weight="700" fill="#075F62" stroke="#F6F9FB" stroke-width="7" paint-order="stroke">全程客运</text>
+<text x="285" y="342" text-anchor="middle" font-size="23" font-weight="700" fill="#075F62" stroke="#F6F9FB" stroke-width="7" paint-order="stroke">全程货运</text>
+<path d="M284 290V316" fill="none" stroke="#007C7E" stroke-width="2.5" />
+<rect x="37" y="419" width="496" height="59" rx="9" fill="#F9FBFC" stroke="#BCCCD6" stroke-width="2" />
+<path d="M50 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M82 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M114 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M146 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M178 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M210 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M242 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M274 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M306 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M338 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M370 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M402 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M434 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M466 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M498 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M45 467H526M45 473H526" fill="none" stroke="#8196A4" stroke-width="1.6" />
+<path d="M194 459L206 434H369Q404 434 435 457L438 460Z" fill="white" stroke="#007C7E" stroke-width="2.5" />
+<rect x="212" y="440" width="13" height="10" rx="2" fill="#007C7E" stroke="none" stroke-width="1" />
+<rect x="230" y="440" width="13" height="10" rx="2" fill="#007C7E" stroke="none" stroke-width="1" />
+<rect x="248" y="440" width="13" height="10" rx="2" fill="#007C7E" stroke="none" stroke-width="1" />
+<rect x="266" y="440" width="13" height="10" rx="2" fill="#007C7E" stroke="none" stroke-width="1" />
+<rect x="284" y="440" width="13" height="10" rx="2" fill="#007C7E" stroke="none" stroke-width="1" />
+<rect x="302" y="440" width="13" height="10" rx="2" fill="#007C7E" stroke="none" stroke-width="1" />
+<rect x="320" y="440" width="13" height="10" rx="2" fill="#007C7E" stroke="none" stroke-width="1" />
+<rect x="338" y="440" width="13" height="10" rx="2" fill="#007C7E" stroke="none" stroke-width="1" />
+<rect x="356" y="440" width="13" height="10" rx="2" fill="#007C7E" stroke="none" stroke-width="1" />
+<path d="M375 440H391L413 451H384Z" fill="#007C7E" stroke="none" stroke-width="1" />
+<path d="M197 455H415" fill="none" stroke="#007C7E" stroke-width="2" />
+<ellipse cx="231" cy="463" rx="3" ry="3" fill="#007C7E" stroke="none" stroke-width="1" />
+<ellipse cx="288" cy="463" rx="3" ry="3" fill="#007C7E" stroke="none" stroke-width="1" />
+<ellipse cx="332" cy="463" rx="3" ry="3" fill="#007C7E" stroke="none" stroke-width="1" />
+<ellipse cx="393" cy="463" rx="3" ry="3" fill="#007C7E" stroke="none" stroke-width="1" />
+<text x="109" y="456" text-anchor="middle" font-size="21" font-weight="650" fill="#075F62" >高速干线</text>
+</g>
+<g transform="translate(0 753) scale(1)" >
+<path d="M88 61V32H482V61M285 32V61" fill="none" stroke="#007C7E" stroke-width="3.5" />
+<path d="M285 32 L285 -3" fill="none" stroke="#007C7E" stroke-width="3.5" />
+<path d="M1 0L-10 -5.5V5.5Z" fill="#007C7E" stroke="none" stroke-width="1" transform="translate(285 -3) rotate(-90.0)"/>
+<ellipse cx="88" cy="32" rx="4" ry="4" fill="#007C7E" stroke="none" stroke-width="1" />
+<ellipse cx="285" cy="32" rx="4" ry="4" fill="#007C7E" stroke="none" stroke-width="1" />
+<ellipse cx="482" cy="32" rx="4" ry="4" fill="#007C7E" stroke="none" stroke-width="1" />
+<ellipse cx="88" cy="76" rx="42" ry="30" fill="white" stroke="#007C7E" stroke-width="1.6" />
+<use href="#energy" color="#007C7E" transform="translate(88 77) scale(0.95)" />
+<text x="88" y="132" text-anchor="middle" font-size="21" font-weight="600" fill="#007C7E" >能源网</text>
+<ellipse cx="285" cy="76" rx="42" ry="30" fill="white" stroke="#007C7E" stroke-width="1.6" />
+<use href="#tower" color="#007C7E" transform="translate(285 77) scale(0.95)" />
+<text x="285" y="132" text-anchor="middle" font-size="21" font-weight="600" fill="#007C7E" >感知通信网</text>
+<ellipse cx="482" cy="76" rx="42" ry="30" fill="white" stroke="#007C7E" stroke-width="1.6" />
+<use href="#compute" color="#007C7E" transform="translate(482 77) scale(0.95)" />
+<text x="482" y="132" text-anchor="middle" font-size="21" font-weight="600" fill="#007C7E" >算力网</text>
+<text x="285" y="173" text-anchor="middle" font-size="23" font-weight="700" fill="#075F62" >按运输任务调配资源</text>
+</g>
+</g>
+<g transform="translate(1200 0) scale(1)" >
+<text x="285" y="52" text-anchor="middle" font-size="35" font-weight="750" fill="#6A5DAA" >体系自主</text>
+<text x="285" y="88" text-anchor="middle" font-size="23" font-weight="680" fill="#6A5DAA" >多主体协商运力与通行资源</text>
+<rect x="0" y="107" width="570" height="849" rx="11" fill="#F4F1F9" stroke="none" stroke-width="1" />
+<use href="#people" color="#6A5DAA" transform="translate(78 148) scale(0.97)" />
+<text x="159" y="154" text-anchor="middle" font-size="23" font-weight="650" fill="#6A5DAA" >生活出行</text>
+<path d="M144 170 L144 196" fill="none" stroke="#6A5DAA" stroke-width="2.3" />
+<path d="M1 0L-10 -5.5V5.5Z" fill="#6A5DAA" stroke="none" stroke-width="1" transform="translate(144 196) rotate(90.0)"/>
+<path d="M1 0L-10 -5.5V5.5Z" fill="#6A5DAA" stroke="none" stroke-width="1" transform="translate(144 170) rotate(270.0)"/>
+<text x="144" y="221" text-anchor="middle" font-size="21" font-weight="600" fill="#4B3F8C" >协商出行时段</text>
+<use href="#factory" color="#6A5DAA" transform="translate(360 148) scale(0.97)" />
+<text x="441" y="154" text-anchor="middle" font-size="23" font-weight="650" fill="#6A5DAA" >生产经营</text>
+<path d="M426 170 L426 196" fill="none" stroke="#6A5DAA" stroke-width="2.3" />
+<path d="M1 0L-10 -5.5V5.5Z" fill="#6A5DAA" stroke="none" stroke-width="1" transform="translate(426 196) rotate(90.0)"/>
+<path d="M1 0L-10 -5.5V5.5Z" fill="#6A5DAA" stroke="none" stroke-width="1" transform="translate(426 170) rotate(270.0)"/>
+<text x="426" y="221" text-anchor="middle" font-size="21" font-weight="600" fill="#4B3F8C" >协同安排生产与交付</text>
+<path d="M19 238H551" fill="none" stroke="#CBD9E0" stroke-width="1.4" />
+<g transform="translate(0 257) scale(1)" >
+<ellipse cx="285" cy="489" rx="253" ry="12" fill="#94A9B8" stroke="none" stroke-width="1" opacity=".14"/>
+<path d="M12 392H558V468L530 491H40L12 468Z" fill="url(#soil)" stroke="#BDCDD6" stroke-width="1.6" />
+<path d="M12 389L69 98H501L558 389L534 405H36Z" fill="url(#land)" stroke="#C8D5DD" stroke-width="1.6" />
+<path d="M12 389L36 405V488L12 468Z M558 389L534 405V488L558 468Z" fill="#BFCED8" stroke="none" stroke-width="1" />
+<path d="M36 405H534V413H36Z" fill="#BBCBD5" stroke="none" stroke-width="1" />
+<g transform="translate(0 -25) scale(1)" >
+<path d="M73 85L498 85L513 134H58Z" fill="#D9E8EF" stroke="none" stroke-width="1" />
+<path d="M86 95h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M145 95h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M204 95h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M263 95h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M322 95h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M381 95h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M440 95h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M91 109h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M150 109h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M209 109h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M268 109h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M327 109h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M386 109h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M445 109h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M96 123h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M155 123h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M214 123h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M273 123h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M332 123h18" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M391 123h24" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M450 123h30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<use href="#boat" color="#6A5DAA" transform="translate(282 118) scale(0.75)" />
+<path d="M59 135H511" fill="none" stroke="#C1D0D9" stroke-width="5" />
+<path d="M58 133H512" fill="none" stroke="#FDFEFE" stroke-width="2" />
+</g>
+<rect x="160" y="118" width="13" height="14" rx="1" fill="#EAF0F4" stroke="none" stroke-width="1" />
+<path d="M160 119v11" fill="none" stroke="#AFBFC9" stroke-width="2" />
+<rect x="340" y="118" width="13" height="14" rx="1" fill="#EAF0F4" stroke="none" stroke-width="1" />
+<path d="M340 119v11" fill="none" stroke="#AFBFC9" stroke-width="2" />
+<rect x="371" y="109" width="13" height="23" rx="1" fill="#EAF0F4" stroke="none" stroke-width="1" />
+<path d="M371 119v11" fill="none" stroke="#AFBFC9" stroke-width="2" />
+<rect x="198" y="112" width="13" height="20" rx="1" fill="#EAF0F4" stroke="none" stroke-width="1" />
+<path d="M198 119v11" fill="none" stroke="#AFBFC9" stroke-width="2" />
+<g transform="translate(0 0) scale(1)" >
+<path d="M76 114H177L166 148H65Z" fill="#D8E2E8" stroke="none" stroke-width="1" />
+<path d="M39 307H146L134 380H22Z" fill="#CFDCE4" stroke="none" stroke-width="1" />
+<path d="M60 178L31 356M166 150L151 196M25 389H155M150 354L149 389" fill="none" stroke="#C6D3DB" stroke-width="9" />
+<path d="M61 178L31 357M25 389H155" fill="none" stroke="#FFF" stroke-width="1.5" stroke-dasharray="6 7"/>
+<use href="#tree" color="#9F9BC2" transform="translate(68 143) scale(0.87)" />
+<use href="#tree" color="#9F9BC2" transform="translate(78 143) scale(0.87)" />
+<use href="#tree" color="#9F9BC2" transform="translate(156 146) scale(0.87)" />
+<use href="#tree" color="#9F9BC2" transform="translate(172 147) scale(0.87)" />
+<use href="#tree" color="#9F9BC2" transform="translate(132 378) scale(0.87)" />
+<use href="#tree" color="#9F9BC2" transform="translate(144 375) scale(0.87)" />
+<use href="#tree" color="#9F9BC2" transform="translate(29 380) scale(0.87)" />
+</g>
+<g transform="translate(570 0) scale(1)" >
+<g transform="scale(-1 1)">
+<path d="M76 114H177L166 148H65Z" fill="#D8E2E8" stroke="none" stroke-width="1" />
+<path d="M39 307H146L134 380H22Z" fill="#CFDCE4" stroke="none" stroke-width="1" />
+<path d="M60 178L31 356M166 150L151 196M25 389H155M150 354L149 389" fill="none" stroke="#C6D3DB" stroke-width="9" />
+<path d="M61 178L31 357M25 389H155" fill="none" stroke="#FFF" stroke-width="1.5" stroke-dasharray="6 7"/>
+<use href="#tree" color="#9F9BC2" transform="translate(68 143) scale(0.87)" />
+<use href="#tree" color="#9F9BC2" transform="translate(78 143) scale(0.87)" />
+<use href="#tree" color="#9F9BC2" transform="translate(156 146) scale(0.87)" />
+<use href="#tree" color="#9F9BC2" transform="translate(172 147) scale(0.87)" />
+<use href="#tree" color="#9F9BC2" transform="translate(132 378) scale(0.87)" />
+<use href="#tree" color="#9F9BC2" transform="translate(144 375) scale(0.87)" />
+<use href="#tree" color="#9F9BC2" transform="translate(29 380) scale(0.87)" />
+</g>
+</g>
+<path d="M214 151H356 M194 173H379 M196 348H374 M185 373H385" fill="none" stroke="#C6D3DB" stroke-width="7" />
+<path d="M277 138V203 M308 138V199 M263 314V391 M300 326V392" fill="none" stroke="#C6D3DB" stroke-width="7" />
+<g transform="translate(0 -25) scale(1)" >
+<path d="M94 147v-53h32v53z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M126 147l12 -6.6000000000000005v-53l-12 6.6000000000000005z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M94 94l12 -6.6000000000000005h32l-12 6.6000000000000005z" fill="#FFFFFF" stroke="#6A5DAA" stroke-width="1.4" />
+<rect x="99" y="125" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="99" y="113" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="99" y="101" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="109" y="125" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="109" y="113" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="109" y="101" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="119" y="125" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="119" y="113" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="119" y="101" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="106.0" y="137" width="8" height="10" rx="0" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<path d="M131 157v-66h29v66z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M160 157l11 -6.050000000000001v-66l-11 6.050000000000001z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M131 91l11 -6.050000000000001h29l-11 6.050000000000001z" fill="#FFFFFF" stroke="#6A5DAA" stroke-width="1.4" />
+<rect x="136" y="135" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="136" y="123" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="136" y="111" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="136" y="99" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="146" y="135" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="146" y="123" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="146" y="111" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="146" y="99" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="141.5" y="147" width="8" height="10" rx="0" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<path d="M140.38 88v-4h14.5v4z" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<path d="M154.88 88l5.5 -3.0250000000000004v-4l-5.5 3.0250000000000004z" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<path d="M140.38 84l5.5 -3.0250000000000004h14.5l-5.5 3.0250000000000004z" fill="#FBFAFE" stroke="none" stroke-width="1" />
+<path d="M76 161v-44h36v44z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M112 161l12 -6.6000000000000005v-44l-12 6.6000000000000005z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M76 117l12 -6.6000000000000005h36l-12 6.6000000000000005z" fill="#FFFFFF" stroke="#6A5DAA" stroke-width="1.4" />
+<rect x="81" y="139" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="81" y="127" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="91" y="139" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="91" y="127" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="101" y="139" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="101" y="127" width="5" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="90.0" y="151" width="8" height="10" rx="0" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<path d="M386 153v-59h36v59z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M422 153l15 -8.25v-59l-15 8.25z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M386 94l15 -8.25h36l-15 8.25z" fill="#FFFFFF" stroke="#6A5DAA" stroke-width="1.4" />
+<rect x="391" y="100" width="26" height="46" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<path d="M394 100V146" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M403 100V146" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M412 100V146" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M391 141h26" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M391 128h26" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M391 115h26" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<rect x="400.0" y="143" width="8" height="10" rx="0" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<path d="M434 145v-77h32v77z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M466 145l12 -6.6000000000000005v-77l-12 6.6000000000000005z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M434 68l12 -6.6000000000000005h32l-12 6.6000000000000005z" fill="#FFFFFF" stroke="#6A5DAA" stroke-width="1.4" />
+<rect x="439" y="74" width="22" height="64" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<path d="M442 74V138" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M451 74V138" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M439 133h22" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M439 120h22" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M439 107h22" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M439 94h22" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M439 81h22" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<rect x="446.0" y="135" width="8" height="10" rx="0" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<path d="M444.04 65v-4h16.0v4z" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<path d="M460.04 65l6.0 -3.3000000000000003v-4l-6.0 3.3000000000000003z" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<path d="M444.04 61l6.0 -3.3000000000000003h16.0l-6.0 3.3000000000000003z" fill="#FBFAFE" stroke="none" stroke-width="1" />
+<path d="M454 160v-55h33v55z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M487 160l13 -7.15v-55l-13 7.15z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M454 105l13 -7.15h33l-13 7.15z" fill="#FFFFFF" stroke="#6A5DAA" stroke-width="1.4" />
+<rect x="459" y="111" width="23" height="42" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<path d="M462 111V153" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M471 111V153" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M480 111V153" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M459 148h23" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M459 135h23" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<path d="M459 122h23" fill="none" stroke="#FBFAFE" stroke-width="1.8" />
+<rect x="466.5" y="150" width="8" height="10" rx="0" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<path d="M458 62V49" fill="none" stroke="#6A5DAA" stroke-width="2.3" />
+</g>
+<path d="M42 350v-49h9v49z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.1" />
+<path d="M51 350l4 -2.2v-49l-4 2.2z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.1" />
+<path d="M42 301l4 -2.2h9l-4 2.2z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.1" />
+<rect x="42" y="309" width="9" height="4" rx="0" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<path d="M57 350v-50h9v50z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.1" />
+<path d="M66 350l4 -2.2v-50l-4 2.2z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.1" />
+<path d="M57 300l4 -2.2h9l-4 2.2z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.1" />
+<rect x="57" y="308" width="9" height="4" rx="0" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<path d="M33 371v-29h77v29z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M110 371l17 -9.350000000000001v-29l-17 9.350000000000001z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M33 342l17 -9.350000000000001h77l-17 9.350000000000001z" fill="white" stroke="#6A5DAA" stroke-width="1.4" />
+<path d="M33.0 342v-15l25.7 15Z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.5" />
+<path d="M33.0 327l17 -10l25.7 15l-17 10Z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.1" />
+<rect x="39.0" y="350" width="13" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<path d="M58.7 342v-15l25.7 15Z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.5" />
+<path d="M58.7 327l17 -10l25.7 15l-17 10Z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.1" />
+<rect x="64.7" y="350" width="13" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<path d="M84.4 342v-15l25.7 15Z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.5" />
+<path d="M84.4 327l17 -10l25.7 15l-17 10Z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.1" />
+<rect x="90.4" y="350" width="13" height="7" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<rect x="88" y="355" width="15" height="16" rx="0" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<path d="M447 370v-38h72v38z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.3" />
+<path d="M519 370l18 -9.9v-38l-18 9.9z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.3" />
+<path d="M447 332l18 -9.9h72l-18 9.9z" fill="#fff" stroke="#6A5DAA" stroke-width="1.3" />
+<path d="M447 332L483 312L519 332Z" fill="#FBFAFE" stroke="#6A5DAA" stroke-width="1.6" />
+<path d="M483 312L501 302L537 322L519 332Z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="1.4" />
+<rect x="454" y="345" width="15" height="25" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<path d="M454 350h15" fill="none" stroke="#6A5DAA" stroke-width="1" />
+<path d="M454 354h15" fill="none" stroke="#6A5DAA" stroke-width="1" />
+<path d="M454 358h15" fill="none" stroke="#6A5DAA" stroke-width="1" />
+<path d="M454 362h15" fill="none" stroke="#6A5DAA" stroke-width="1" />
+<rect x="476" y="345" width="15" height="25" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<path d="M476 350h15" fill="none" stroke="#6A5DAA" stroke-width="1" />
+<path d="M476 354h15" fill="none" stroke="#6A5DAA" stroke-width="1" />
+<path d="M476 358h15" fill="none" stroke="#6A5DAA" stroke-width="1" />
+<path d="M476 362h15" fill="none" stroke="#6A5DAA" stroke-width="1" />
+<rect x="498" y="345" width="15" height="25" rx="0" fill="#BAAFDF" stroke="none" stroke-width="1" />
+<path d="M498 350h15" fill="none" stroke="#6A5DAA" stroke-width="1" />
+<path d="M498 354h15" fill="none" stroke="#6A5DAA" stroke-width="1" />
+<path d="M498 358h15" fill="none" stroke="#6A5DAA" stroke-width="1" />
+<path d="M498 362h15" fill="none" stroke="#6A5DAA" stroke-width="1" />
+<path d="M435 372v-13h24v13z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="0.8" />
+<path d="M459 372l7 -3.8500000000000005v-13l-7 3.8500000000000005z" fill="#6A5DAA" stroke="#6A5DAA" stroke-width="0.8" />
+<path d="M435 359l7 -3.8500000000000005h24l-7 3.8500000000000005z" fill="white" stroke="#6A5DAA" stroke-width="0.8" />
+<path d="M439 361v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M444 361v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M449 361v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M454 361v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M456 380v-13h24v13z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="0.8" />
+<path d="M480 380l7 -3.8500000000000005v-13l-7 3.8500000000000005z" fill="#6A5DAA" stroke="#6A5DAA" stroke-width="0.8" />
+<path d="M456 367l7 -3.8500000000000005h24l-7 3.8500000000000005z" fill="white" stroke="#6A5DAA" stroke-width="0.8" />
+<path d="M460 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M465 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M470 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M475 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M490 380v-13h24v13z" fill="#BAAFDF" stroke="#6A5DAA" stroke-width="0.8" />
+<path d="M514 380l7 -3.8500000000000005v-13l-7 3.8500000000000005z" fill="#6A5DAA" stroke="#6A5DAA" stroke-width="0.8" />
+<path d="M490 367l7 -3.8500000000000005h24l-7 3.8500000000000005z" fill="white" stroke="#6A5DAA" stroke-width="0.8" />
+<path d="M494 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M499 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M504 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M509 369v9" fill="none" stroke="white" stroke-width="1" />
+<path d="M30 64Q55 26 92 21Q154 0 209 14" fill="none" stroke="#B9C9D5" stroke-width="2.1" stroke-dasharray="9 9"/>
+<use href="#plane" color="#9BB0BE" transform="translate(108 17) scale(0.73)" />
+<path d="M186 143C182 26 388 26 384 143" fill="none" stroke="white" stroke-width="6" />
+<path d="M186 143C182 26 388 26 384 143" fill="none" stroke="#6A5DAA" stroke-width="3.8" stroke-dasharray="10 7"/>
+<path d="M213 82L227 111H339L362 82" fill="none" stroke="#9985D0" stroke-width="2.7" stroke-dasharray="6 6"/>
+<use href="#vtol" color="#6A5DAA" transform="translate(284 49) scale(0.74)" />
+<ellipse cx="186" cy="143" rx="17" ry="6" fill="white" stroke="#6A5DAA" stroke-width="2" />
+<path d="M181 140v5M191 140v5M182 143h9" fill="none" stroke="#6A5DAA" stroke-width="1.5" />
+<ellipse cx="384" cy="143" rx="17" ry="6" fill="white" stroke="#6A5DAA" stroke-width="2" />
+<path d="M379 140v5M389 140v5M380 143h9" fill="none" stroke="#6A5DAA" stroke-width="1.5" />
+<text x="285" y="17" text-anchor="middle" font-size="21" font-weight="650" fill="#4B3F8C" stroke="#F4F1F9" stroke-width="7" paint-order="stroke">空地协同</text>
+<path d="M35 251H535M97 190L80 304M473 190L490 304" fill="none" stroke="white" stroke-width="15" />
+<path d="M35 251H535M97 190L80 304M473 190L490 304" fill="none" stroke="#C9D6DE" stroke-width="11" />
+<path d="M35 251H535M97 190L80 304M473 190L490 304" fill="none" stroke="white" stroke-width="2" stroke-dasharray="8 11"/>
+<path d="M57 190H102Q119 190 139 210L149 219Q160 230 179 230H391Q410 230 421 219L431 210Q451 190 468 190H513" fill="none" stroke="white" stroke-width="30" />
+<path d="M57 190H102Q119 190 139 210L149 219Q160 230 179 230H391Q410 230 421 219L431 210Q451 190 468 190H513" fill="none" stroke="#C9D6DE" stroke-width="26" />
+<path d="M57 190H102Q119 190 139 210L149 219Q160 230 179 230H391Q410 230 421 219L431 210Q451 190 468 190H513" fill="none" stroke="white" stroke-width="2" stroke-dasharray="8 11"/>
+<path d="M46 304H93Q115 304 142 291L155 284Q166 278 184 278H386Q404 278 415 284L428 291Q455 304 477 304H524" fill="none" stroke="white" stroke-width="32" />
+<path d="M46 304H93Q115 304 142 291L155 284Q166 278 184 278H386Q404 278 415 284L428 291Q455 304 477 304H524" fill="none" stroke="#C9D6DE" stroke-width="28" />
+<path d="M46 304H93Q115 304 142 291L155 284Q166 278 184 278H386Q404 278 415 284L428 291Q455 304 477 304H524" fill="none" stroke="white" stroke-width="2" stroke-dasharray="8 11"/>
+<path d="M185 193V326" fill="none" stroke="#C9D6DE" stroke-width="16" />
+<path d="M185 214V326" fill="none" stroke="white" stroke-width="1.5" stroke-dasharray="8 12"/>
+<path d="M385 193V326" fill="none" stroke="#C9D6DE" stroke-width="16" />
+<path d="M385 214V326" fill="none" stroke="white" stroke-width="1.5" stroke-dasharray="8 12"/>
+<text x="106" y="158" text-anchor="middle" font-size="20" font-weight="550" fill="#4B3F8C" stroke="#F7FAFA" stroke-width="7" paint-order="stroke">居住区</text>
+<text x="462" y="158" text-anchor="middle" font-size="20" font-weight="550" fill="#4B3F8C" stroke="#F7FAFA" stroke-width="7" paint-order="stroke">就业区</text>
+<text x="77" y="401" text-anchor="middle" font-size="20" font-weight="550" fill="#4B3F8C" stroke="#F7FAFA" stroke-width="7" paint-order="stroke">产业园</text>
+<text x="485" y="401" text-anchor="middle" font-size="20" font-weight="550" fill="#4B3F8C" stroke="#F7FAFA" stroke-width="7" paint-order="stroke">物流园</text>
+<path d="M176 279V445" fill="none" stroke="white" stroke-width="28" />
+<path d="M176 278V445" fill="none" stroke="#6A5DAA" stroke-width="21" />
+<path d="M176 278V445" fill="none" stroke="#E3DCF5" stroke-width="14" />
+<path d="M176 280V439" fill="none" stroke="#6A5DAA" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M171 344l5 5l5 -5" fill="none" stroke="#6A5DAA" stroke-width="2.4" transform="rotate(0 176 348)"/>
+<path d="M171 373l5 5l5 -5" fill="none" stroke="#6A5DAA" stroke-width="2.4" transform="rotate(0 176 377)"/>
+<path d="M171 413l5 5l5 -5" fill="none" stroke="#6A5DAA" stroke-width="2.4" transform="rotate(0 176 417)"/>
+<path d="M394 279V445" fill="none" stroke="white" stroke-width="28" />
+<path d="M394 278V445" fill="none" stroke="#6A5DAA" stroke-width="21" />
+<path d="M394 278V445" fill="none" stroke="#E3DCF5" stroke-width="14" />
+<path d="M394 280V439" fill="none" stroke="#6A5DAA" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M389 344l5 5l5 -5" fill="none" stroke="#6A5DAA" stroke-width="2.4" transform="rotate(180 394 348)"/>
+<path d="M389 373l5 5l5 -5" fill="none" stroke="#6A5DAA" stroke-width="2.4" transform="rotate(180 394 377)"/>
+<path d="M389 413l5 5l5 -5" fill="none" stroke="#6A5DAA" stroke-width="2.4" transform="rotate(180 394 417)"/>
+<path d="M55 191H104C146 191 128 254 184 254H386C442 254 424 191 466 191H515" fill="none" stroke="#FFFFFF" stroke-width="25" />
+<path d="M46 303H98C141 303 131 254 184 254H386C439 254 429 303 472 303H524" fill="none" stroke="#FFFFFF" stroke-width="25" />
+<path d="M186 150Q186 158 209 161Q229 170 229 246" fill="none" stroke="#FFFFFF" stroke-width="17.0" />
+<path d="M384 150Q384 158 361 161Q341 170 341 246" fill="none" stroke="#FFFFFF" stroke-width="17.0" />
+<path d="M176 307V254H394V307" fill="none" stroke="#FFFFFF" stroke-width="17.0" />
+<path d="M55 191H104C146 191 128 254 184 254H386C442 254 424 191 466 191H515" fill="none" stroke="#E3DCF5" stroke-width="19" />
+<path d="M46 303H98C141 303 131 254 184 254H386C439 254 429 303 472 303H524" fill="none" stroke="#E3DCF5" stroke-width="19" />
+<path d="M186 150Q186 158 209 161Q229 170 229 246" fill="none" stroke="#E3DCF5" stroke-width="12.920000000000002" />
+<path d="M384 150Q384 158 361 161Q341 170 341 246" fill="none" stroke="#E3DCF5" stroke-width="12.920000000000002" />
+<path d="M176 307V254H394V307" fill="none" stroke="#E3DCF5" stroke-width="12.920000000000002" />
+<path d="M55 191H104C146 191 128 254 184 254H386C442 254 424 191 466 191H515" fill="none" stroke="#6A5DAA" stroke-width="7" />
+<path d="M46 303H98C141 303 131 254 184 254H386C439 254 429 303 472 303H524" fill="none" stroke="#6A5DAA" stroke-width="7" />
+<path d="M186 150Q186 158 209 161Q229 170 229 246" fill="none" stroke="#6A5DAA" stroke-width="4.760000000000001" />
+<path d="M384 150Q384 158 361 161Q341 170 341 246" fill="none" stroke="#6A5DAA" stroke-width="4.760000000000001" />
+<path d="M176 307V254H394V307" fill="none" stroke="#6A5DAA" stroke-width="4.760000000000001" />
+<rect x="157" y="224" width="256" height="60" rx="27" fill="#E3DCF5" stroke="#6A5DAA" stroke-width="2.5" stroke-dasharray="8 6"/>
+<path d="M168 254H405" fill="none" stroke="#6A5DAA" stroke-width="8" />
+<ellipse cx="176" cy="254" rx="12" ry="12" fill="white" stroke="#6A5DAA" stroke-width="4" />
+<ellipse cx="176" cy="254" rx="5" ry="5" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<ellipse cx="394" cy="254" rx="12" ry="12" fill="white" stroke="#6A5DAA" stroke-width="4" />
+<ellipse cx="394" cy="254" rx="5" ry="5" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<use href="#pod" color="#6A5DAA" transform="translate(231 261) scale(1.04)" />
+<use href="#pod" color="#6A5DAA" transform="translate(285 261) scale(1.04)" />
+<use href="#pod" color="#6A5DAA" transform="translate(339 261) scale(1.04)" />
+<use href="#station" color="#6A5DAA" transform="translate(185 199) scale(0.75)" />
+<use href="#station" color="#6A5DAA" transform="translate(385 199) scale(0.75)" />
+<use href="#pod" color="#6A5DAA" transform="translate(92 191) scale(0.8)" />
+<use href="#pod" color="#6A5DAA" transform="translate(476 191) scale(0.8)" />
+<use href="#box" color="#6A5DAA" transform="translate(95 302) scale(0.88)" />
+<use href="#box" color="#6A5DAA" transform="translate(473 302) scale(0.88)" />
+<use href="#box" color="#6A5DAA" transform="translate(146 284) scale(0.77)" />
+<use href="#box" color="#6A5DAA" transform="translate(422 284) scale(0.77)" />
+<text x="285" y="185" text-anchor="middle" font-size="23" font-weight="700" fill="#4B3F8C" stroke="#F6F9FB" stroke-width="7" paint-order="stroke">动态编组</text>
+<text x="285" y="342" text-anchor="middle" font-size="23" font-weight="700" fill="#4B3F8C" stroke="#F6F9FB" stroke-width="7" paint-order="stroke">协商通行时段</text>
+<rect x="221" y="296" width="31" height="12" rx="2" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<rect x="254" y="296" width="31" height="12" rx="2" fill="#9985D0" stroke="none" stroke-width="1" />
+<rect x="287" y="296" width="31" height="12" rx="2" fill="#9985D0" stroke="none" stroke-width="1" />
+<rect x="320" y="296" width="31" height="12" rx="2" fill="#6A5DAA" stroke="none" stroke-width="1" />
+<rect x="37" y="419" width="496" height="59" rx="9" fill="#F9FBFC" stroke="#BCCCD6" stroke-width="2" />
+<path d="M50 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M82 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M114 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M146 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M178 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M210 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M242 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M274 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M306 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M338 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M370 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M402 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M434 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M466 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M498 465v6" fill="none" stroke="#91A7B6" stroke-width="3" />
+<path d="M45 467H526M45 473H526" fill="none" stroke="#8196A4" stroke-width="1.6" />
+<path d="M175 423V443Q175 449 189 449H381Q395 449 395 439V423" fill="none" stroke="#6A5DAA" stroke-width="4" />
+<rect x="200" y="428" width="171" height="35" rx="17" fill="#E3DCF5" stroke="#6A5DAA" stroke-width="2" />
+<use href="#box" color="#6A5DAA" transform="translate(234 453) scale(0.88)" />
+<use href="#box" color="#6A5DAA" transform="translate(285 453) scale(0.88)" />
+<use href="#box" color="#6A5DAA" transform="translate(336 453) scale(0.88)" />
+<use href="#box" color="#9985D0" transform="translate(412 457) scale(0.72)" />
+<use href="#box" color="#9985D0" transform="translate(458 457) scale(0.72)" />
+<text x="109" y="456" text-anchor="middle" font-size="21" font-weight="650" fill="#4B3F8C" >地下货运</text>
+</g>
+<g transform="translate(0 753) scale(1)" >
+<path d="M88 42 L88 -3" fill="none" stroke="#6A5DAA" stroke-width="3.4" />
+<path d="M1 0L-10 -5.5V5.5Z" fill="#6A5DAA" stroke="none" stroke-width="1" transform="translate(88 -3) rotate(-90.0)"/>
+<path d="M1 0L-10 -5.5V5.5Z" fill="#6A5DAA" stroke="none" stroke-width="1" transform="translate(88 42) rotate(90.0)"/>
+<path d="M285 42 L285 -3" fill="none" stroke="#6A5DAA" stroke-width="3.4" />
+<path d="M1 0L-10 -5.5V5.5Z" fill="#6A5DAA" stroke="none" stroke-width="1" transform="translate(285 -3) rotate(-90.0)"/>
+<path d="M1 0L-10 -5.5V5.5Z" fill="#6A5DAA" stroke="none" stroke-width="1" transform="translate(285 42) rotate(90.0)"/>
+<path d="M482 42 L482 -3" fill="none" stroke="#6A5DAA" stroke-width="3.4" />
+<path d="M1 0L-10 -5.5V5.5Z" fill="#6A5DAA" stroke="none" stroke-width="1" transform="translate(482 -3) rotate(-90.0)"/>
+<path d="M1 0L-10 -5.5V5.5Z" fill="#6A5DAA" stroke="none" stroke-width="1" transform="translate(482 42) rotate(90.0)"/>
+<path d="M88 75L185 31L285 75L380 31L482 75H88" fill="none" stroke="#6A5DAA" stroke-width="3" />
+<path d="M185 32H265M305 32H380" fill="none" stroke="#9985D0" stroke-width="2.5" stroke-dasharray="6 6"/>
+<ellipse cx="185" cy="31" rx="33" ry="24" fill="white" stroke="#6A5DAA" stroke-width="2" />
+<use href="#mobile" color="#6A5DAA" transform="translate(185 34) scale(0.93)" />
+<ellipse cx="380" cy="31" rx="33" ry="24" fill="white" stroke="#6A5DAA" stroke-width="2" />
+<use href="#mobile" color="#6A5DAA" transform="translate(380 34) scale(0.93)" />
+<ellipse cx="88" cy="76" rx="42" ry="30" fill="white" stroke="#6A5DAA" stroke-width="1.6" />
+<use href="#energy" color="#6A5DAA" transform="translate(88 77) scale(0.95)" />
+<text x="88" y="132" text-anchor="middle" font-size="21" font-weight="600" fill="#6A5DAA" >能源网</text>
+<ellipse cx="285" cy="76" rx="42" ry="30" fill="white" stroke="#6A5DAA" stroke-width="1.6" />
+<use href="#tower" color="#6A5DAA" transform="translate(285 77) scale(0.95)" />
+<text x="285" y="132" text-anchor="middle" font-size="21" font-weight="600" fill="#6A5DAA" >感知通信网</text>
+<ellipse cx="482" cy="76" rx="42" ry="30" fill="white" stroke="#6A5DAA" stroke-width="1.6" />
+<use href="#compute" color="#6A5DAA" transform="translate(482 77) scale(0.95)" />
+<text x="482" y="132" text-anchor="middle" font-size="21" font-weight="600" fill="#6A5DAA" >算力网</text>
+<text x="285" y="173" text-anchor="middle" font-size="23" font-weight="700" fill="#4B3F8C" >固定设施与移动装备自主组网</text>
+</g>
+</g>
+<text x="600" y="28" text-anchor="middle" font-size="20" font-weight="600" fill="#415E71" >自主范围扩大</text>
+<text x="1185" y="28" text-anchor="middle" font-size="20" font-weight="600" fill="#415E71" >组织机制改变</text>
+<rect x="30" y="966" width="1740" height="36" rx="6" fill="#EEF2F5" stroke="none" stroke-width="1" />
+<text x="900" y="992" text-anchor="middle" font-size="22" font-weight="650" fill="#415E71" >技术与制度条件</text>
+<g transform="translate(30 0) scale(1)" >
+<rect x="0" y="1010" width="570" height="39" rx="4" fill="#F2F5F7" stroke="none" stroke-width="1" />
+<text x="25" y="1037" text-anchor="start" font-size="21" font-weight="550" fill="#8196A4" >装备与设施</text>
+<path d="M156 1018v23" fill="none" stroke="#C3D3DC" stroke-width="1.4" />
+<text x="360" y="1037" text-anchor="middle" font-size="22" font-weight="620" fill="#5C788B" >自动驾驶、自动装卸</text>
+<rect x="0" y="1053" width="570" height="39" rx="4" fill="#F2F5F7" stroke="none" stroke-width="1" />
+<text x="25" y="1080" text-anchor="start" font-size="21" font-weight="550" fill="#8196A4" >感知与通信</text>
+<path d="M156 1061v23" fill="none" stroke="#C3D3DC" stroke-width="1.4" />
+<text x="360" y="1080" text-anchor="middle" font-size="22" font-weight="620" fill="#5C788B" >设备感知、状态上报</text>
+<rect x="0" y="1096" width="570" height="39" rx="4" fill="#F2F5F7" stroke="none" stroke-width="1" />
+<text x="25" y="1123" text-anchor="start" font-size="21" font-weight="550" fill="#8196A4" >计算与智能</text>
+<path d="M156 1104v23" fill="none" stroke="#C3D3DC" stroke-width="1.4" />
+<text x="360" y="1123" text-anchor="middle" font-size="22" font-weight="620" fill="#5C788B" >局部感知与控制</text>
+<rect x="0" y="1139" width="570" height="39" rx="4" fill="#F2F5F7" stroke="none" stroke-width="1" />
+<text x="25" y="1166" text-anchor="start" font-size="21" font-weight="550" fill="#8196A4" >协作规则</text>
+<path d="M156 1147v23" fill="none" stroke="#C3D3DC" stroke-width="1.4" />
+<text x="360" y="1166" text-anchor="middle" font-size="22" font-weight="620" fill="#5C788B" >既定路权、分段履约</text>
+</g>
+<g transform="translate(615 0) scale(1)" >
+<rect x="0" y="1010" width="570" height="39" rx="4" fill="#EDF7F6" stroke="none" stroke-width="1" />
+<text x="25" y="1037" text-anchor="start" font-size="21" font-weight="550" fill="#8196A4" >装备与设施</text>
+<path d="M156 1018v23" fill="none" stroke="#C3D3DC" stroke-width="1.4" />
+<text x="343" y="1037" text-anchor="middle" font-size="22" font-weight="620" fill="#007C7E" >自主载运、自动换装</text>
+<g transform="translate(536 1029) scale(1)" class="research-marker" tabindex="0" role="button" data-tech-id="evolution-1-0" data-tech-code="!" data-tech-category="任务自主　装备与设施" data-tech-conditions="物理条件 组织运行" aria-label="异构装备接力运输">
+<title>异构装备接力运输</title><desc>标准化接口使同一载货单元能在不同运输装备之间换装。运输系统根据到达时间，提前安排下一段运力、场站工位和补能时段。</desc>
+<rect x="-22" y="-20" width="44" height="40" rx="0" fill="transparent" stroke="none" stroke-width="1" />
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="#DCEBFA" stroke="#2368A7" stroke-width="2" class="research-marker-ring"/>
+<path d="M0 -7V2" fill="none" stroke="#2368A7" stroke-width="3.3" />
+<ellipse cx="0" cy="7" rx="2" ry="2" fill="#2368A7" stroke="none" stroke-width="1" />
+</g>
+<rect x="0" y="1053" width="570" height="39" rx="4" fill="#EDF7F6" stroke="none" stroke-width="1" />
+<text x="25" y="1080" text-anchor="start" font-size="21" font-weight="550" fill="#8196A4" >感知与通信</text>
+<path d="M156 1061v23" fill="none" stroke="#C3D3DC" stroke-width="1.4" />
+<text x="343" y="1080" text-anchor="middle" font-size="22" font-weight="620" fill="#007C7E" >多源感知、意图共享</text>
+<g transform="translate(536 1072) scale(1)" class="research-marker" tabindex="0" role="button" data-tech-id="evolution-1-1" data-tech-code="!" data-tech-category="任务自主　感知与通信" data-tech-conditions="信息与计算 组织运行" aria-label="运输计划如何参与交通调控">
+<title>运输计划如何参与交通调控</title><desc>运营系统共享运输计划，载具和场站反馈位置、到达意图及作业能力。交通运行系统据此提前预判车流变化，协调通行和接续。</desc>
+<rect x="-22" y="-20" width="44" height="40" rx="0" fill="transparent" stroke="none" stroke-width="1" />
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="#DCEBFA" stroke="#2368A7" stroke-width="2" class="research-marker-ring"/>
+<path d="M0 -7V2" fill="none" stroke="#2368A7" stroke-width="3.3" />
+<ellipse cx="0" cy="7" rx="2" ry="2" fill="#2368A7" stroke="none" stroke-width="1" />
+</g>
+<rect x="0" y="1096" width="570" height="39" rx="4" fill="#EDF7F6" stroke="none" stroke-width="1" />
+<text x="25" y="1123" text-anchor="start" font-size="21" font-weight="550" fill="#8196A4" >计算与智能</text>
+<path d="M156 1104v23" fill="none" stroke="#C3D3DC" stroke-width="1.4" />
+<text x="343" y="1123" text-anchor="middle" font-size="22" font-weight="620" fill="#007C7E" >大模型与智能体互联网</text>
+<g transform="translate(536 1115) scale(1)" class="research-marker" tabindex="0" role="button" data-tech-id="evolution-1-2" data-tech-code="!" data-tech-category="任务自主　计算与智能" data-tech-conditions="信息与计算 组织运行" aria-label="智能体如何组织完整任务">
+<title>智能体如何组织完整任务</title><desc>交通任务智能体根据到达或交付目标，调用不同运营系统的服务，落实运力和接续资源。世界模型推演方案的影响，执行中持续核验履约结果。</desc>
+<rect x="-22" y="-20" width="44" height="40" rx="0" fill="transparent" stroke="none" stroke-width="1" />
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="#DCEBFA" stroke="#2368A7" stroke-width="2" class="research-marker-ring"/>
+<path d="M0 -7V2" fill="none" stroke="#2368A7" stroke-width="3.3" />
+<ellipse cx="0" cy="7" rx="2" ry="2" fill="#2368A7" stroke="none" stroke-width="1" />
+</g>
+<rect x="0" y="1139" width="570" height="39" rx="4" fill="#EDF7F6" stroke="none" stroke-width="1" />
+<text x="25" y="1166" text-anchor="start" font-size="21" font-weight="550" fill="#8196A4" >协作规则</text>
+<path d="M156 1147v23" fill="none" stroke="#C3D3DC" stroke-width="1.4" />
+<text x="343" y="1166" text-anchor="middle" font-size="22" font-weight="620" fill="#007C7E" >任务授权、全程履约</text>
+<g transform="translate(536 1158) scale(1)" class="research-marker" tabindex="0" role="button" data-tech-id="evolution-1-3" data-tech-code="!" data-tech-category="任务自主　协作规则" data-tech-conditions="标准与制度" aria-label="跨运营主体的全程履约">
+<title>跨运营主体的全程履约</title><desc>运营主体按约定开放运力和接续时段。全程服务系统在授权范围内组织运输，并按预先约定的责任处理改签、改配和补偿。</desc>
+<rect x="-22" y="-20" width="44" height="40" rx="0" fill="transparent" stroke="none" stroke-width="1" />
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="#DCEBFA" stroke="#2368A7" stroke-width="2" class="research-marker-ring"/>
+<path d="M0 -7V2" fill="none" stroke="#2368A7" stroke-width="3.3" />
+<ellipse cx="0" cy="7" rx="2" ry="2" fill="#2368A7" stroke="none" stroke-width="1" />
+</g>
+</g>
+<g transform="translate(1200 0) scale(1)" >
+<rect x="0" y="1010" width="570" height="39" rx="4" fill="#F4F1F9" stroke="none" stroke-width="1" />
+<text x="25" y="1037" text-anchor="start" font-size="21" font-weight="550" fill="#8196A4" >装备与设施</text>
+<path d="M156 1018v23" fill="none" stroke="#C3D3DC" stroke-width="1.4" />
+<text x="343" y="1037" text-anchor="middle" font-size="22" font-weight="620" fill="#6A5DAA" >载具动态编组、移动供能</text>
+<g transform="translate(536 1029) scale(1)" class="research-marker" tabindex="0" role="button" data-tech-id="evolution-2-0" data-tech-code="!" data-tech-category="体系自主　装备与设施" data-tech-conditions="物理条件 组织运行" aria-label="编组规模和资源供给如何共同变化">
+<title>编组规模和资源供给如何共同变化</title><desc>轻量化材料和标准化连接接口为载运单元灵活编组提供条件。编组规模会改变通道占用和供能需求，固定设施、移动储能及载运装备可共同调整资源供给。</desc>
+<rect x="-22" y="-20" width="44" height="40" rx="0" fill="transparent" stroke="none" stroke-width="1" />
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="#FFF0D9" stroke="#B47723" stroke-width="2" class="research-marker-ring"/>
+<path d="M0 -7V2" fill="none" stroke="#B47723" stroke-width="3.3" />
+<ellipse cx="0" cy="7" rx="2" ry="2" fill="#B47723" stroke="none" stroke-width="1" />
+</g>
+<rect x="0" y="1053" width="570" height="39" rx="4" fill="#F4F1F9" stroke="none" stroke-width="1" />
+<text x="25" y="1080" text-anchor="start" font-size="21" font-weight="550" fill="#8196A4" >感知与通信</text>
+<path d="M156 1061v23" fill="none" stroke="#C3D3DC" stroke-width="1.4" />
+<text x="343" y="1080" text-anchor="middle" font-size="22" font-weight="620" fill="#6A5DAA" >空天地一体化通信</text>
+<g transform="translate(536 1072) scale(1)" class="research-marker" tabindex="0" role="button" data-tech-id="evolution-2-1" data-tech-code="!" data-tech-category="体系自主　感知与通信" data-tech-conditions="信息与计算 物理条件" aria-label="跨空间连续协同">
+<title>跨空间连续协同</title><desc>在低空、地面和地下接续处，通信覆盖和感知连续性关系到不同载具能否及时交换意图。6G等技术需要验证跨网切换时延、可靠性和失联时的安全运行能力。</desc>
+<rect x="-22" y="-20" width="44" height="40" rx="0" fill="transparent" stroke="none" stroke-width="1" />
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="#FFF0D9" stroke="#B47723" stroke-width="2" class="research-marker-ring"/>
+<path d="M0 -7V2" fill="none" stroke="#B47723" stroke-width="3.3" />
+<ellipse cx="0" cy="7" rx="2" ry="2" fill="#B47723" stroke="none" stroke-width="1" />
+</g>
+<rect x="0" y="1096" width="570" height="39" rx="4" fill="#F4F1F9" stroke="none" stroke-width="1" />
+<text x="25" y="1123" text-anchor="start" font-size="21" font-weight="550" fill="#8196A4" >计算与智能</text>
+<path d="M156 1104v23" fill="none" stroke="#C3D3DC" stroke-width="1.4" />
+<text x="343" y="1123" text-anchor="middle" font-size="22" font-weight="620" fill="#6A5DAA" >跨系统推演与分布式求解</text>
+<g transform="translate(536 1115) scale(1)" class="research-marker" tabindex="0" role="button" data-tech-id="evolution-2-2" data-tech-code="!" data-tech-category="体系自主　计算与智能" data-tech-conditions="信息与计算 组织运行" aria-label="跨系统协商如何在运行时限内完成">
+<title>跨系统协商如何在运行时限内完成</title><desc>不同主体保留决策权，智能体系统推演编组、路径、通行时段和能源分配的相互影响，协商各自可执行的方案。量子计算等新方法能否在同样时限内改善求解质量，仍需对比验证。</desc>
+<rect x="-22" y="-20" width="44" height="40" rx="0" fill="transparent" stroke="none" stroke-width="1" />
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="#FFF0D9" stroke="#B47723" stroke-width="2" class="research-marker-ring"/>
+<path d="M0 -7V2" fill="none" stroke="#B47723" stroke-width="3.3" />
+<ellipse cx="0" cy="7" rx="2" ry="2" fill="#B47723" stroke="none" stroke-width="1" />
+</g>
+<rect x="0" y="1139" width="570" height="39" rx="4" fill="#F4F1F9" stroke="none" stroke-width="1" />
+<text x="25" y="1166" text-anchor="start" font-size="21" font-weight="550" fill="#8196A4" >协作规则</text>
+<path d="M156 1147v23" fill="none" stroke="#C3D3DC" stroke-width="1.4" />
+<text x="343" y="1166" text-anchor="middle" font-size="22" font-weight="620" fill="#6A5DAA" >动态通行权、利益协调</text>
+<g transform="translate(536 1158) scale(1)" class="research-marker" tabindex="0" role="button" data-tech-id="evolution-2-3" data-tech-code="!" data-tech-category="体系自主　协作规则" data-tech-conditions="标准与制度 组织运行" aria-label="共同形成通行秩序">
+<title>共同形成通行秩序</title><desc>运营主体在公共规则和安全边界内协商时空占用，依据资源承诺安排通行。公共治理侧重规则制定、安全监督和例外仲裁。</desc>
+<rect x="-22" y="-20" width="44" height="40" rx="0" fill="transparent" stroke="none" stroke-width="1" />
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="#FFF0D9" stroke="#B47723" stroke-width="2" class="research-marker-ring"/>
+<path d="M0 -7V2" fill="none" stroke="#B47723" stroke-width="3.3" />
+<ellipse cx="0" cy="7" rx="2" ry="2" fill="#B47723" stroke="none" stroke-width="1" />
+</g>
+</g>
+</svg>
