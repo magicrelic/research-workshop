@@ -622,7 +622,7 @@
 </g>
 <use href="#bus" xlink:href="#bus" color="#533d9c" transform="translate(64 29) scale(0.72)"/>
 </g>
-<text x="1666" y="429" text-anchor="start" font-size="31" font-weight="650" fill="#533d9c" >跨系统协商</text>
+<text x="1666" y="428" text-anchor="start" font-size="28" font-weight="650" fill="#533d9c" >跨系统智能体群组协商</text>
 <path d="M1420 466h540" fill="none" stroke="#d0c5ef" stroke-width="1.5" />
 <g transform="translate(1550 514) scale(1)" >
 <rect x="-76" y="-25" width="113" height="52" fill="#ffffff" rx="5" stroke="#533d9c" stroke-width="3.1" />
