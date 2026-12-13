@@ -4,7 +4,7 @@
 
 ### 1.2.1 未来交通系统演进的驱动因素
 
-![需求与使能技术驱动下的交通系统变革](images/fig08_social_transport.svg)
+![需求与使能技术驱动下的交通系统变革](images/fig08_social_transport.png)
 
 *图5　需求与使能技术驱动下的交通系统变革*
 
