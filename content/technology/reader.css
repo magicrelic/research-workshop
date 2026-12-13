@@ -227,3 +227,58 @@ main{isolation:isolate;min-width:0;padding:32px clamp(22px,4vw,70px) 90px}articl
 @media(max-width:900px){.research-kpis.metric-five{grid-template-columns:repeat(2,minmax(0,1fr))}.research-kpis.single .research-kpi{grid-template-columns:1fr 1fr}.research-kpis.single .research-kpi p{grid-column:1/-1}}
 @media(max-width:560px){.research-kpis{grid-template-columns:1fr}.research-kpis.metric-five{grid-template-columns:1fr 1fr}.research-kpis.single .research-kpi{grid-template-columns:1fr}.research-kpi{padding:10px}.research-lead{padding:11px 12px}.research-kpis.single .research-kpi p{grid-column:auto}}
 @media print{.research-lead,.research-kpi{break-inside:avoid}}
+
+.body .long-term-outlook {
+  padding: 14px 20px 16px;
+  border-left: 4px solid #a3abb4;
+  background: #f4f5f6;
+  color: #555e67;
+  break-inside: avoid;
+}
+.body .long-term-outlook p {
+  margin: 0;
+  max-width: none;
+  line-height: 1.7;
+}
+.body .long-term-outlook p + p { margin-top: 8px; }
+.body .long-term-outlook strong { color: #414b55; }
+
+.body .outlook-scenes {
+  padding: 0;
+  margin: 16px 0;
+  max-width: none;
+  list-style: none;
+}
+.body .outlook-scenes li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  line-height: 1.7;
+}
+.body .outlook-scenes li + li { margin-top: 9px; }
+.outlook-scenes svg {
+  flex: none;
+  margin-top: .16em;
+  color: #637482;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  fill: none;
+}
+.outlook-scenes li > span {
+  flex: 1;
+  display: flex;
+  align-items: baseline;
+  gap: 1em;
+}
+.outlook-scenes strong { flex: 0 0 4em; }
+@media (max-width: 40rem) {
+  .outlook-scenes li > span { display: block; }
+  .outlook-scenes strong { margin-right: .7em; }
+}
+.part-two-overview .long-term-outlook > p strong { margin-right: 18px; }
+.long-term-outlook .reserve {
+  padding-top: 11px;
+  border-top: 1px solid #d6dade;
+}
