@@ -1,5 +1,5 @@
-<svg class="te-chart" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2000" height="1239" viewBox="0 0 2000 1239" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="group" aria-labelledby="title desc">
-<title id="title">未来交通系统变革机理与典型场景</title><desc id="desc">社会经济活动与物理、信息与计算、组织运行、标准与制度规则四类条件共同驱动交通变革。交通方式、运输组织与运输服务相互牵引。交通由单项作业自主执行，走向完整任务自主履约，进而由交通、社会、制造和能源系统协商配置资源，支撑客运、货运、交通组织和设施保障。</desc>
+<svg class="te-chart" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2000" height="1036" viewBox="0 0 2000 1036" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="group" aria-label="交通系统三个自主阶段对比" aria-describedby="desc">
+<desc id="desc">社会经济活动与物理、信息与计算、组织运行、标准与制度规则四类条件共同驱动交通变革。交通方式、运输组织与运输服务相互牵引。交通由单项作业自主执行，走向完整任务自主履约，进而由交通、社会、制造和能源系统协商配置资源。</desc>
 <defs>
 <g id="plane">
 <path d="M-39 2L-23 -2L-7 -4L-27 -24L-17 -24L11 -5Q34 -5 41 0Q40 6 10 5L-12 19H-21L-7 5L-33 5L-43 -8L-37 -8Z" fill="currentColor" stroke="white" stroke-width="1.5"/><path d="M27 -1L33 1" stroke="white" stroke-width="2.3"/>
@@ -279,8 +279,8 @@
 <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fcfbff" stop-opacity="0"/><stop offset="1" stop-color="#e6e4f8"/></linearGradient>
 <linearGradient id="street" x1="0" y1="0" x2="0.25" y2="1"><stop stop-color="#e7f1f6"/><stop offset="1" stop-color="#c8dbe6"/></linearGradient>
 <linearGradient id="tube" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#475974"/><stop offset="1" stop-color="#2e425e"/></linearGradient></defs>
-<rect x="0" y="0" width="2000" height="1239" fill="#ffffff" rx="0" stroke="none" stroke-width="1" />
-<text x="1000" y="59" text-anchor="middle" font-size="42" font-weight="800" fill="#16354c" >未来交通系统变革机理与典型场景</text>
+<rect x="0" y="0" width="2000" height="1036" fill="#ffffff" rx="0" stroke="none" stroke-width="1" />
+<g transform="translate(0 -72) scale(1)" >
 <rect x="25" y="86" width="1950" height="77" fill="#faf5eb" rx="12" stroke="none" stroke-width="1" />
 <text x="123" y="134" text-anchor="middle" font-size="28" font-weight="700" fill="#815228" >社会经济活动</text>
 <g transform="translate(273 124) scale(1.03)" >
@@ -433,8 +433,8 @@
 <rect x="200" y="542" width="168" height="32" fill="#e1f4f2" rx="10" stroke="none" stroke-width="1" />
 <text x="284" y="566" text-anchor="middle" font-size="24" font-weight="700" fill="#006e70" >智能体互联网</text>
 <text x="266" y="672" text-anchor="middle" font-size="26" font-weight="700" fill="#006e70" >交通系统内互联，分别履约</text>
-<g transform="translate(450 663) scale(1)" tabindex="0" role="button" aria-label="交通智能体如何互联" data-tech-id="evolution-1-0" data-tech-code="!" data-tech-category="任务自主" data-tech-conditions="信息与计算 组织运行" class="research-marker">
-<title>交通智能体如何互联</title><desc>客运和货运智能体共享任务计划，运行调控和设施保障智能体反馈通行能力、工位和可用时段。客运、货运各自调整全程安排，生产计划和用能条件仍由外部系统给定。</desc>
+<g transform="translate(450 663) scale(1)" tabindex="0" role="button" aria-label="交通智能体共享任务计划" data-tech-id="evolution-1-0" data-tech-code="!" data-tech-category="任务自主" data-tech-conditions="信息与计算 组织运行" class="research-marker">
+<title>交通智能体共享任务计划</title><desc>客运和货运智能体分别组织全程运输。运行调控和设施保障智能体反馈通行能力、作业工位和可用时段，供客货运智能体调整方案。生产计划和用能条件仍由外部系统给定。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#e4f2ff" stroke="#2269aa" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#2269aa" stroke-width="3.3" />
@@ -499,8 +499,8 @@
 <text x="26" y="8" text-anchor="middle" font-size="24" font-weight="700" fill="#006e70" >交通系统</text>
 </g>
 <text x="266" y="672" text-anchor="middle" font-size="26" font-weight="700" fill="#533d9c" >分布式智能支持跨系统协商</text>
-<g transform="translate(462 663) scale(1)" tabindex="0" role="button" aria-label="分布式智能如何组织跨系统协作" data-tech-id="evolution-2-1" data-tech-code="!" data-tech-category="体系自主" data-tech-conditions="信息与计算 组织运行 标准与制度" class="research-marker">
-<title>分布式智能如何组织跨系统协作</title><desc>居民、企业和公共服务机构提出活动地点、时间及可调整范围。各系统的智能体结合生产计划、可用运力和能源供给，协商活动时段、生产节奏与运输安排。</desc>
+<g transform="translate(462 663) scale(1)" tabindex="0" role="button" aria-label="各系统共同确定活动与运输安排" data-tech-id="evolution-2-1" data-tech-code="!" data-tech-category="体系自主" data-tech-conditions="信息与计算 组织运行 标准与制度" class="research-marker">
+<title>各系统共同确定活动与运输安排</title><desc>居民、企业和公共服务机构提出活动地点、时间及可调整范围。各系统的智能体结合生产计划、可用运力和能源供给，协商活动时段、生产节奏与运输安排。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#fff5e2" stroke="#b66908" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#b66908" stroke-width="3.3" />
@@ -1058,8 +1058,8 @@
 <circle cx="64" cy="1" r="4" fill="#435e79" stroke="white" stroke-width="0.8"/>
 </g>
 <text x="282" y="76" text-anchor="middle" font-size="23" font-weight="700" fill="#006e70" stroke="#ffffff" stroke-width="6" paint-order="stroke">联程接续</text>
-<g transform="translate(361 68) scale(1)" tabindex="0" role="button" aria-label="既有网络如何保障全程出行" data-tech-id="evolution-1-2" data-tech-code="!" data-tech-category="任务自主　运输组织" data-tech-conditions="信息与计算 组织运行" class="research-marker">
-<title>既有网络如何保障全程出行</title><desc>服务智能体在各运营主体提供的运力和既定通行条件下安排接驳、换乘和到达。各运营主体分别优化本方任务，运行调控系统负责不同任务的协调。</desc>
+<g transform="translate(361 68) scale(1)" tabindex="0" role="button" aria-label="客运服务智能体安排全程接续" data-tech-id="evolution-1-2" data-tech-code="!" data-tech-category="任务自主　运输组织" data-tech-conditions="信息与计算 组织运行" class="research-marker">
+<title>客运服务智能体安排全程接续</title><desc>客运服务智能体根据可用运力和既定通行条件安排接驳、换乘和到达。各运营主体分别优化本方任务，运行调控系统负责协调不同任务。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#e4f2ff" stroke="#2269aa" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#2269aa" stroke-width="3.3" />
@@ -1071,8 +1071,8 @@
 <use href="#truck" xlink:href="#truck" color="#006e70" transform="translate(187 227) scale(1)"/>
 <use href="#gate" xlink:href="#gate" color="#006e70" transform="translate(400 228) scale(0.97)"/>
 <text x="303" y="223" text-anchor="middle" font-size="23" font-weight="700" fill="#006e70" stroke="#ffffff" stroke-width="6" paint-order="stroke">自主换装</text>
-<g transform="translate(336 293) scale(1)" tabindex="0" role="button" aria-label="货物如何跨装备连续流转" data-tech-id="evolution-1-3" data-tech-code="!" data-tech-category="任务自主　交通方式" data-tech-conditions="物理条件 组织运行 标准与制度" class="research-marker">
-<title>货物如何跨装备连续流转</title><desc>标准货箱在不同载具间直接换装。货运服务智能体按交付时间协调车辆、工位和干线运力，完成接力运输。</desc>
+<g transform="translate(336 293) scale(1)" tabindex="0" role="button" aria-label="标准货箱支持跨载具换装" data-tech-id="evolution-1-3" data-tech-code="!" data-tech-category="任务自主　交通方式" data-tech-conditions="物理条件 组织运行 标准与制度" class="research-marker">
+<title>标准货箱支持跨载具换装</title><desc>货运服务智能体按交付时间协调车辆、作业工位和干线运力。货箱在不同载具间整体转移，减少重复装卸。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#e4f2ff" stroke="#2269aa" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#2269aa" stroke-width="3.3" />
@@ -1276,8 +1276,8 @@
 <path d="M114 49l-4 8m16 -8l-4 8m-10 -4h12" fill="none" stroke="#533d9c" stroke-width="2" />
 <use href="#fly" xlink:href="#fly" color="#533d9c" transform="translate(218 27) scale(0.63)"/>
 <text x="72" y="24" text-anchor="middle" font-size="23" font-weight="700" fill="#375f94" stroke="#ffffff" stroke-width="6" paint-order="stroke">空间计算</text>
-<g transform="translate(145 16) scale(1)" tabindex="0" role="button" aria-label="座舱如何从空中直达楼层" data-tech-id="evolution-2-4" data-tech-code="!" data-tech-category="体系自主　空间计算" data-tech-conditions="物理条件 信息与计算" class="research-marker">
-<title>座舱如何从空中直达楼层</title><desc>空间计算把飞行器、楼顶平台和升降井的位置与运动轨迹实时对齐。飞行器和楼宇协商交接时刻，标准化座舱脱离飞行平台，由楼内升降设备接运至目标楼层。</desc>
+<g transform="translate(145 16) scale(1)" tabindex="0" role="button" aria-label="空间计算支持座舱精准对接" data-tech-id="evolution-2-4" data-tech-code="!" data-tech-category="体系自主　空间计算" data-tech-conditions="物理条件 信息与计算" class="research-marker">
+<title>空间计算支持座舱精准对接</title><desc>空间计算实时追踪飞行器与楼顶平台的相对位置。飞行器和楼宇协商交接时刻，标准化座舱脱离飞行平台，由楼内升降设备接运至目标楼层。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#fff5e2" stroke="#b66908" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#b66908" stroke-width="3.3" />
@@ -1314,8 +1314,8 @@
 </g>
 <path d="M466 131H500" fill="none" stroke="#884574" stroke-width="3.4" />
 <text x="343" y="21" text-anchor="middle" font-size="22" font-weight="700" fill="#884574" stroke="#ffffff" stroke-width="6" paint-order="stroke">空地换载</text>
-<g transform="translate(407 13) scale(1)" tabindex="0" role="button" aria-label="楼宇怎样接入交通网络" data-tech-id="evolution-2-5" data-tech-code="!" data-tech-category="体系自主　建筑与交通" data-tech-conditions="物理条件 组织运行 标准与制度" class="research-marker">
-<title>楼宇怎样接入交通网络</title><desc>楼顶停靠位、楼层和地面道路通过可接驳座舱的升降设备连通。楼宇可根据到达需求预留升降时段，载具可据此改变到达时间和换载位置。</desc>
+<g transform="translate(407 13) scale(1)" tabindex="0" role="button" aria-label="楼宇升降设备衔接空地运输" data-tech-id="evolution-2-5" data-tech-code="!" data-tech-category="体系自主　建筑与交通" data-tech-conditions="物理条件 组织运行 标准与制度" class="research-marker">
+<title>楼宇升降设备衔接空地运输</title><desc>可接驳座舱的升降设备连通楼顶停靠位、楼层和地面道路。楼宇可根据到达需求预留升降时段，载具可据此改变到达时间和换载位置。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#fff5e2" stroke="#b66908" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#b66908" stroke-width="3.3" />
@@ -1348,8 +1348,8 @@
 <ellipse cx="273" cy="123.5" rx="7.9" ry="2.5" fill="url(#fill)" stroke="#ab722e" stroke-width="1" />
 <ellipse cx="273" cy="130" rx="6.2" ry="2.5" fill="url(#fill)" stroke="#ab722e" stroke-width="1" />
 <text x="238" y="85" text-anchor="middle" font-size="21" font-weight="700" fill="#533d9c" stroke="#ffffff" stroke-width="6" paint-order="stroke">量子计算辅助排程</text>
-<g transform="translate(342 77) scale(1)" tabindex="0" role="button" aria-label="生产工序、通行时段和供能如何共同排程" data-tech-id="evolution-2-6" data-tech-code="!" data-tech-category="体系自主　量子计算" data-tech-conditions="信息与计算 组织运行" class="research-marker">
-<title>生产工序、通行时段和供能如何共同排程</title><desc>制造工序可以在工厂或运输途中完成，能源供给和通行空间也随时段变化。量子与经典混合算法可作为候选方法，比较不同的工序分配、路径和供能方案。求解效果取决于问题规模和硬件条件。</desc>
+<g transform="translate(342 77) scale(1)" tabindex="0" role="button" aria-label="量子计算可辅助跨系统排程" data-tech-id="evolution-2-6" data-tech-code="!" data-tech-category="体系自主　量子计算" data-tech-conditions="信息与计算 组织运行" class="research-marker">
+<title>量子计算可辅助跨系统排程</title><desc>部分工序可在工厂或运输途中完成。量子与经典混合算法可用于比较工序分配、运输路径和供能时段的不同组合，求解效果取决于问题规模和硬件条件。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#fff5e2" stroke="#b66908" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#b66908" stroke-width="3.3" />
@@ -1412,16 +1412,16 @@
 <text x="177" y="244" text-anchor="middle" font-size="21" font-weight="700" fill="#087d9f" stroke="#ffffff" stroke-width="6" paint-order="stroke">类脑芯片</text>
 <path d="M151 232L131 216" fill="none" stroke="#087d9f" stroke-width="1.8" />
 <use href="#chip" xlink:href="#chip" color="#087d9f" transform="translate(120 219) scale(0.64)"/>
-<g transform="translate(241 236) scale(1)" tabindex="0" role="button" aria-label="移动加工舱如何感知振动和偏移" data-tech-id="evolution-2-7" data-tech-code="!" data-tech-category="体系自主　类脑计算" data-tech-conditions="物理条件 信息与计算" class="research-marker">
-<title>移动加工舱如何感知振动和偏移</title><desc>类脑芯片可在设备端处理视觉与触觉信号的瞬时变化，帮助作业机器人识别振动造成的偏移，就地调整抓取和装配动作。</desc>
+<g transform="translate(241 236) scale(1)" tabindex="0" role="button" aria-label="类脑芯片辅助作业机器人实时纠偏" data-tech-id="evolution-2-7" data-tech-code="!" data-tech-category="体系自主　类脑计算" data-tech-conditions="物理条件 信息与计算" class="research-marker">
+<title>类脑芯片辅助作业机器人实时纠偏</title><desc>类脑芯片可在设备端处理视觉与触觉信号的瞬时变化，帮助机器人识别振动造成的偏移，就地调整抓取和装配动作。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#fff5e2" stroke="#b66908" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#b66908" stroke-width="3.3" />
 <circle cx="0" cy="6.5" r="1.85" fill="#b66908" stroke="none" stroke-width="1"/>
 </g>
 <text x="334" y="244" text-anchor="middle" font-size="22" font-weight="700" fill="#a5590a" stroke="#ffffff" stroke-width="6" paint-order="stroke">无线供能</text>
-<g transform="translate(397 236) scale(1)" tabindex="0" role="button" aria-label="车辆如何边行驶边取电" data-tech-id="evolution-2-8" data-tech-code="!" data-tech-category="体系自主　物理条件" data-tech-conditions="物理条件 组织运行" class="research-marker">
-<title>车辆如何边行驶边取电</title><desc>沿线线圈向移动中的载具无线供能。电网可根据储能、发电和交通负荷调整供电路段与功率，载具则可改变编组、路线和受电时段。</desc>
+<g transform="translate(397 236) scale(1)" tabindex="0" role="button" aria-label="道路为行驶中的车辆无线供能" data-tech-id="evolution-2-8" data-tech-code="!" data-tech-category="体系自主　物理条件" data-tech-conditions="物理条件 组织运行" class="research-marker">
+<title>道路为行驶中的车辆无线供能</title><desc>沿线线圈向移动中的载具传输电能。电网可根据储能、发电和交通负荷调整供电路段与功率，载具则可改变编组、路线和受电时段。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#fff5e2" stroke="#b66908" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#b66908" stroke-width="3.3" />
@@ -1519,79 +1519,34 @@
 <circle cx="64" cy="1" r="4" fill="#435e79" stroke="white" stroke-width="0.8"/>
 </g>
 <text x="170" y="285" text-anchor="middle" font-size="21" font-weight="700" fill="#dcffff" stroke="#2f4b68" stroke-width="6" paint-order="stroke">低时延光网络</text>
-<g transform="translate(253 278) scale(1)" tabindex="0" role="button" aria-label="数字工艺如何随货物转移" data-tech-id="evolution-2-9" data-tech-code="!" data-tech-category="体系自主　信息与计算" data-tech-conditions="物理条件 信息与计算" class="research-marker">
-<title>数字工艺如何随货物转移</title><desc>低时延光网络连接工厂、沿线边缘节点与楼宇。产品模型和工艺参数随货物传到下一设备，制造系统可根据在途检测结果修改后续工序。</desc>
+<g transform="translate(253 278) scale(1)" tabindex="0" role="button" aria-label="工艺参数随货物传至下一工位" data-tech-id="evolution-2-9" data-tech-code="!" data-tech-category="体系自主　信息与计算" data-tech-conditions="物理条件 信息与计算" class="research-marker">
+<title>工艺参数随货物传至下一工位</title><desc>低时延光网络连接工厂、沿线边缘节点与楼宇。下一工位可提前接收产品模型和工艺参数，制造系统可根据在途检测结果调整后续工序。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#fff5e2" stroke="#b66908" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#b66908" stroke-width="3.3" />
 <circle cx="0" cy="6.5" r="1.85" fill="#b66908" stroke="none" stroke-width="1"/>
 </g>
 <text x="352" y="285" text-anchor="middle" font-size="21" font-weight="700" fill="#ffde9c" stroke="#2f4b68" stroke-width="6" paint-order="stroke">移动加工舱</text>
-<g transform="translate(428 278) scale(1)" tabindex="0" role="button" aria-label="哪些工序可以转移到运输途中" data-tech-id="evolution-2-10" data-tech-code="!" data-tech-category="体系自主　制造与运输" data-tech-conditions="物理条件 组织运行" class="research-marker">
-<title>哪些工序可以转移到运输途中</title><desc>原料进入地下运输舱，舱内设备在运行平稳的区段完成部分成形、加工或装配工序，成品直接送到楼宇。工厂和载具依据振动、能源和交付时间协商各自承担的工序。</desc>
+<g transform="translate(428 278) scale(1)" tabindex="0" role="button" aria-label="移动加工舱在运输途中完成部分工序" data-tech-id="evolution-2-10" data-tech-code="!" data-tech-category="体系自主　制造与运输" data-tech-conditions="物理条件 组织运行" class="research-marker">
+<title>移动加工舱在运输途中完成部分工序</title><desc>舱内设备可在运行平稳的区段成形、加工或装配零件。工厂和载具根据振动条件、可用能源和交付时间协商各自承担的工序。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#fff5e2" stroke="#b66908" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#b66908" stroke-width="3.3" />
 <circle cx="0" cy="6.5" r="1.85" fill="#b66908" stroke="none" stroke-width="1"/>
 </g>
 <text x="342" y="367" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff" >立体地下空间</text>
-<g transform="translate(438 359) scale(1)" tabindex="0" role="button" aria-label="交通如何延伸到建筑与产线内部" data-tech-id="evolution-2-11" data-tech-code="!" data-tech-category="体系自主　物理条件" data-tech-conditions="物理条件 组织运行" class="research-marker">
-<title>交通如何延伸到建筑与产线内部</title><desc>地下空间分层布置快速客运、移动加工舱通道与通信网络。货运升降口直连生产线和楼内收货点，使运输、加工和交接连续进行。</desc>
+<g transform="translate(438 359) scale(1)" tabindex="0" role="button" aria-label="地下货运通道直连产线和收货点" data-tech-id="evolution-2-11" data-tech-code="!" data-tech-category="体系自主　物理条件" data-tech-conditions="物理条件 组织运行" class="research-marker">
+<title>地下货运通道直连产线和收货点</title><desc>地下空间分层布置快速客运、移动加工舱通道与通信网络。货运升降设备衔接生产线和楼内收货点，使运输、加工和交接连续进行。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#fff5e2" stroke="#b66908" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#b66908" stroke-width="3.3" />
 <circle cx="0" cy="6.5" r="1.85" fill="#b66908" stroke="none" stroke-width="1"/>
 </g>
 </g>
-<g transform="translate(0 -66) scale(1)" >
-<path d="M25 1202H1975" fill="none" stroke="#cddce5" stroke-width="1.7" />
-<path d="M267 1202h28l-14 12Z" fill="#acc3d2" stroke="none" stroke-width="1" />
-<path d="M642 1202h28l-14 12Z" fill="#acc3d2" stroke="none" stroke-width="1" />
-<path d="M1182 1202h28l-14 12Z" fill="#acc3d2" stroke="none" stroke-width="1" />
-<path d="M1567 1202h28l-14 12Z" fill="#acc3d2" stroke="none" stroke-width="1" />
-<text x="123" y="1274" text-anchor="middle" font-size="30" font-weight="700" fill="#16354c" >典型场景</text>
-<circle cx="281" cy="1262" r="34" fill="#ebf2f9" stroke="none" stroke-width="1"/>
-<g transform="translate(281 1262) scale(1.12)" >
-<circle cx="-8" cy="-9" r="6" fill="none" stroke="#35638e" stroke-width="2.7"/>
-<path d="M-19 15V10Q-19 1 -9 1Q-5 1 -3 2" fill="none" stroke="#35638e" stroke-width="2.8" />
-<circle cx="10" cy="6" r="11" fill="none" stroke="#35638e" stroke-width="2.6"/>
-<path d="M10 0V6L15 9" fill="none" stroke="#35638e" stroke-width="2.8" />
-</g>
-<text x="333" y="1255" text-anchor="start" font-size="29" font-weight="700" fill="#35638e" >客运</text>
-<text x="333" y="1293" text-anchor="start" font-size="23" font-weight="500" fill="#16354c" >按需组织全程出行</text>
-<circle cx="656" cy="1262" r="34" fill="#ebf2f9" stroke="none" stroke-width="1"/>
-<g transform="translate(656 1262) scale(1.12)" >
-<path d="M0 -19L18 -10V10L0 19L-18 10V-10ZM-18 -10L0 -1L18 -10M0 -1V19M-9 -14L9 -5V2" fill="none" stroke="#35638e" stroke-width="2.8" />
-</g>
-<text x="708" y="1255" text-anchor="start" font-size="29" font-weight="700" fill="#35638e" >货运</text>
-<text x="708" y="1293" text-anchor="start" font-size="23" font-weight="500" fill="#16354c" >低库存条件下连续供货</text>
-<circle cx="1196" cy="1262" r="34" fill="#e5f5f3" stroke="none" stroke-width="1"/>
-<g transform="translate(1196 1262) scale(1.12)" >
-<path d="M-15 -12V-4Q-15 3 -8 3H9Q16 3 16 10V15M-15 15V11M16 -12V-7" fill="none" stroke="#007878" stroke-width="2.8" />
-<circle cx="-15" cy="-12" r="5" fill="#ffffff" stroke="#007878" stroke-width="2.5"/>
-<circle cx="16" cy="15" r="5" fill="#ffffff" stroke="#007878" stroke-width="2.5"/>
-<path d="M10 -14L16 -8L22 -14M-21 14L-15 8L-9 14" fill="none" stroke="#007878" stroke-width="2.8" />
-</g>
-<text x="1248" y="1255" text-anchor="start" font-size="29" font-weight="700" fill="#007878" >交通组织</text>
-<text x="1248" y="1293" text-anchor="start" font-size="23" font-weight="500" fill="#16354c" >动态配置交通时空资源</text>
-<circle cx="1581" cy="1262" r="34" fill="#e5f5f3" stroke="none" stroke-width="1"/>
-<g transform="translate(1581 1262) scale(1.12)" >
-<path d="M-20 18V-6L-6 -15L8 -6V2M-13 17V6H-2V17M-23 18H-1" fill="none" stroke="#007878" stroke-width="2.8" />
-<path d="M15 -12L5 4H13L10 19L23 -1H16L20 -12Z" fill="#007878" stroke="none" stroke-width="1" />
-</g>
-<text x="1633" y="1255" text-anchor="start" font-size="29" font-weight="700" fill="#007878" >设施保障</text>
-<text x="1633" y="1293" text-anchor="start" font-size="23" font-weight="500" fill="#16354c" >固定设施与移动装备联合供给</text>
-<text x="1042" y="1256" text-anchor="middle" font-size="22" font-weight="600" fill="#405f74" >共同支撑</text>
-<path d="M1110 1275L994 1275" fill="none" stroke="#7897ac" stroke-width="3" />
-<path transform="translate(980 1275) rotate(180) scale(1.4)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#7897ac"/>
 </g>
 </g>
-<g class="evolution-topic" data-tech-id="evolution-body-12" data-tech-code="P" data-tech-category="变革条件" data-tech-conditions="物理条件" role="button" tabindex="0" aria-label="物理条件"><title>物理条件</title><desc>标准化接口让载运舱脱离固定底盘。不同方向的单元可在干线合并、在支线拆分，部分出行者可以随舱换线，减少换乘。</desc><rect x="237" y="174" width="403" height="75" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
-<g class="evolution-topic" data-tech-id="evolution-body-13" data-tech-code="I" data-tech-category="变革条件" data-tech-conditions="信息与计算" role="button" tabindex="0" aria-label="信息与计算"><title>信息与计算</title><desc>空间计算描述可用通道和占用时段，类脑计算支持设备就地感知。量子计算与经典算法结合，有望辅助求解生产、能源和运输的联合排程问题。分布式智能让各系统自主协商可执行的方案。</desc><rect x="668" y="174" width="403" height="75" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
-<g class="evolution-topic" data-tech-id="evolution-body-14" data-tech-code="O" data-tech-category="变革条件" data-tech-conditions="组织运行" role="button" tabindex="0" aria-label="组织运行"><title>组织运行</title><desc>在智能体互联网中，客货运服务可以调用不同运营主体的资源。进一步把供电和生产的可调时段纳入协商，运力与供能计划便能共同形成。</desc><rect x="1099" y="174" width="403" height="75" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
-<g class="evolution-topic" data-tech-id="evolution-body-15" data-tech-code="R" data-tech-category="变革条件" data-tech-conditions="标准与制度" role="button" tabindex="0" aria-label="标准与制度规则"><title>标准与制度规则</title><desc>载运单元的跨网换装需要统一接口。多主体共同调用资源还需明确数据授权、资源使用权和履约责任，使协商安排能够实际执行。</desc><rect x="1530" y="174" width="403" height="75" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
-<g class="evolution-topic" data-tech-id="evolution-body-16" data-tech-code="!" data-tech-category="典型场景" data-tech-conditions="信息与计算 组织运行" role="button" tabindex="0" aria-label="客运"><title>客运</title><desc>客运服务先在既有班次和线路间安排接续。进一步由各运营主体根据出行者的到达时间、换乘偏好和可接受成本，协商车辆编组、接续和通行时段。</desc><rect x="236" y="1130" width="360" height="89" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
-<g class="evolution-topic" data-tech-id="evolution-body-17" data-tech-code="!" data-tech-category="典型场景" data-tech-conditions="物理条件 组织运行" role="button" tabindex="0" aria-label="货运"><title>货运</title><desc>交付时限决定各运输段如何接力。制造设备进入运输舱后，工厂与运输舱可分担制造工序，在途时间能用于加工，减少中转和中间库存。</desc><rect x="613" y="1130" width="354" height="89" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
-<g class="evolution-topic" data-tech-id="evolution-body-18" data-tech-code="!" data-tech-category="典型场景" data-tech-conditions="信息与计算 组织运行 标准与制度" role="button" tabindex="0" aria-label="交通组织"><title>交通组织</title><desc>交通运行系统先根据运输计划与交通状态安排通行。进一步由各主体在公共规则和安全边界内协商空间占用及通行时序，减少常态直接管控。</desc><rect x="1151" y="1130" width="365" height="89" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
-<g class="evolution-topic" data-tech-id="evolution-body-19" data-tech-code="!" data-tech-category="典型场景" data-tech-conditions="物理条件 信息与计算 组织运行" role="button" tabindex="0" aria-label="设施保障"><title>设施保障</title><desc>先按完整运输任务调配现有资源。进一步由载具、建筑和固定设施共同提供能源、感知和算力，资源供给与运行安排相互调整。</desc><rect x="1537" y="1130" width="430" height="89" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
+<g class="evolution-topic" data-tech-id="evolution-body-12" data-tech-code="P" data-tech-category="变革条件" data-tech-conditions="物理条件" role="button" tabindex="0" aria-label="物理条件"><title>物理条件</title><desc>标准化接口让载运舱脱离固定底盘。不同方向的单元可在干线合并、在支线拆分，部分出行者可以随舱换线，减少换乘。</desc><rect x="237" y="102" width="403" height="75" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
+<g class="evolution-topic" data-tech-id="evolution-body-13" data-tech-code="I" data-tech-category="变革条件" data-tech-conditions="信息与计算" role="button" tabindex="0" aria-label="信息与计算"><title>信息与计算</title><desc>空间计算描述可用通道和占用时段，类脑计算支持设备就地感知。量子计算与经典算法结合，有望辅助求解生产、能源和运输的联合排程问题。分布式智能让各系统自主协商可执行的方案。</desc><rect x="668" y="102" width="403" height="75" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
+<g class="evolution-topic" data-tech-id="evolution-body-14" data-tech-code="O" data-tech-category="变革条件" data-tech-conditions="组织运行" role="button" tabindex="0" aria-label="组织运行"><title>组织运行</title><desc>在智能体互联网中，客货运服务可以调用不同运营主体的资源。进一步把供电和生产的可调时段纳入协商，运力与供能计划便能共同形成。</desc><rect x="1099" y="102" width="403" height="75" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
+<g class="evolution-topic" data-tech-id="evolution-body-15" data-tech-code="R" data-tech-category="变革条件" data-tech-conditions="标准与制度" role="button" tabindex="0" aria-label="标准与制度规则"><title>标准与制度规则</title><desc>载运单元的跨网换装需要统一接口。多主体共同调用资源还需明确数据授权、资源使用权和履约责任，使协商安排能够实际执行。</desc><rect x="1530" y="102" width="403" height="75" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
 </svg>
