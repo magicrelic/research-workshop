@@ -1,5 +1,5 @@
 {
-  "release": "20261213T030138Z-pages-e6ad3913",
+  "release": "20261213T031240Z-pages-be0eb327",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1143,8 +1143,8 @@
     "technology/evolution-analysis-details.html": "340901470ed9bfcbb164bb7be7deeea6085e42d92be4fa605986b1fea42eb6c1",
     "technology/evolution-analysis-details.html.gz": "dbf7990b3ea8d80542cca5c9b833e810dd8108f29ee9ffb824457b27106a9d45",
     "technology/evolution-framework.html": "4f6488cc1f9031c03bd56b83bbe3d68f93110d9bad493cdb23ab7cc99c5f76ae",
-    "technology/evolution-future.html": "e6ad3913d4ec3be0cb743fa59b57eb6a9058a4d4f44d345d47274e24def211fb",
-    "technology/evolution-future.html.gz": "3a5cbb83756671e74b61c0d99a0b117f6f1af027fb2d26878273c685b7a6f10c",
+    "technology/evolution-future.html": "be0eb327bae97beff50bc07f8fa938abd05feffcc889085b92fe0f0f94fb92f0",
+    "technology/evolution-future.html.gz": "084b3739872ac0e3d9faa9e5f942bc85557ca369d8b8536365aa992c212fa847",
     "technology/evolution-history.html": "a8f708de290f9c1011b883e8d329885d92e934524cd8d5b91750820ef946d369",
     "technology/evolution-history.html.gz": "21807163ec12ca33c76c6aecae43380ed660a7a1e763fdd4496647f530101d8e",
     "technology/evolution-references.html": "0a4f5a7ad4af6247459be03d192df6c76a13a608bca32dedcb6fdc97b87942ce",
@@ -1390,6 +1390,8 @@
     "technology/images/transport-evolution.7fcff1d1f2e3.svg.gz": "da3396b02b9b8edbdc23bdc59884fa71f973a85a9b71c301578367707f18bebc",
     "technology/images/transport-evolution.f91c6c35a03b.svg": "f91c6c35a03be5f26de2bf60d5eb55fd97cd7b77cb740eea36677160180ce9ba",
     "technology/images/transport-evolution.f91c6c35a03b.svg.gz": "38c70889e1b91821e51b17fa18120185e80428a8cb79059be8355dfcce61c669",
+    "technology/images/transport-evolution.ff1ca65ede70.svg": "ff1ca65ede706466e873cb9319e2de94534e70035e466d382b6be206f12078ae",
+    "technology/images/transport-evolution.ff1ca65ede70.svg.gz": "47e7c07107079a988fcea199b2a9dddf4b87b8df0931151fcc3487846d2091fd",
     "technology/images/transport-evolution.ff69ac725b1f.svg": "ff69ac725b1f5b8204443388016a1794e18824b8e21e5361b6cca6a066910540",
     "technology/images/transport-evolution.ff69ac725b1f.svg.gz": "bdc7cb6a9803f03f2c2e4a008718b1c3ee1fc8dfaec2692d7f281e9d9715fa89",
     "technology/index.html": "4f6488cc1f9031c03bd56b83bbe3d68f93110d9bad493cdb23ab7cc99c5f76ae",
