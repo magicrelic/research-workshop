@@ -585,7 +585,7 @@
 <circle cx="43" cy="0" r="4.6" fill="#533d9c" stroke="none" stroke-width="1"/>
 <circle cx="72" cy="-7" r="3.5" fill="#533d9c" stroke="none" stroke-width="1"/>
 </g>
-<text x="1666" y="333" text-anchor="start" font-size="31" font-weight="650" fill="#533d9c" >类脑计算、量子计算</text>
+<text x="1666" y="333" text-anchor="start" font-size="31" font-weight="650" fill="#533d9c" >跨系统分布式智能</text>
 <path d="M1420 370h540" fill="none" stroke="#d0c5ef" stroke-width="1.5" />
 <g transform="translate(1550 418) scale(1)" >
 <path d="M-24 -19L24 -19" fill="none" stroke="#533d9c" stroke-width="3" />
@@ -654,7 +654,7 @@
 <g transform="translate(238 0) scale(1)" >
 <rect x="0" y="379" width="568" height="738" fill="#eff4f7" rx="11" stroke="none" stroke-width="0" opacity=".5"/>
 <text x="284" y="352" text-anchor="middle" font-size="40" font-weight="800" fill="#405f77" >环节自主</text>
-<text x="284" y="435" text-anchor="middle" font-size="28" font-weight="700" fill="#405f77" >装备自主完成单项作业</text>
+<text x="284" y="435" text-anchor="middle" font-size="28" font-weight="700" fill="#405f77" >分段提供载运与作业服务</text>
 <path d="M18 470H550" fill="none" stroke="#cddce5" stroke-width="1.5" />
 </g>
 <path d="M695 337L918 337" fill="none" stroke="#70a9aa" stroke-width="3.2" />
@@ -662,7 +662,7 @@
 <g transform="translate(822 0) scale(1)" >
 <rect x="0" y="379" width="568" height="738" fill="#e6f6f4" rx="11" stroke="none" stroke-width="0" opacity=".5"/>
 <text x="284" y="352" text-anchor="middle" font-size="40" font-weight="800" fill="#006e70" >任务自主</text>
-<text x="284" y="435" text-anchor="middle" font-size="28" font-weight="700" fill="#006e70" >在既有网络中自主完成全程任务</text>
+<text x="284" y="435" text-anchor="middle" font-size="28" font-weight="700" fill="#006e70" >保障全程到达与按时交付</text>
 <path d="M18 470H550" fill="none" stroke="#cddce5" stroke-width="1.5" />
 </g>
 <path d="M1279 337L1502 337" fill="none" stroke="#9c8acb" stroke-width="3.2" />
@@ -670,7 +670,7 @@
 <g transform="translate(1406 0) scale(1)" >
 <rect x="0" y="379" width="568" height="738" fill="#f0edfb" rx="11" stroke="none" stroke-width="0" opacity=".5"/>
 <text x="284" y="352" text-anchor="middle" font-size="40" font-weight="800" fill="#533d9c" >体系自主</text>
-<text x="284" y="435" text-anchor="middle" font-size="28" font-weight="700" fill="#533d9c" >跨系统协商，按需组网</text>
+<text x="284" y="435" text-anchor="middle" font-size="28" font-weight="700" fill="#533d9c" >保障活动衔接与连续供货</text>
 <path d="M18 470H550" fill="none" stroke="#cddce5" stroke-width="1.5" />
 </g>
 <text x="119" y="433" text-anchor="middle" font-size="30" font-weight="700" fill="#16354c" >运输服务</text>
@@ -746,7 +746,7 @@
 <text x="449" y="604" text-anchor="start" font-size="22" font-weight="650" fill="#006e70" >设施保障</text>
 <rect x="200" y="542" width="168" height="32" fill="#e1f4f2" rx="10" stroke="none" stroke-width="1" />
 <text x="284" y="566" text-anchor="middle" font-size="24" font-weight="700" fill="#006e70" >智能体互联网</text>
-<text x="266" y="672" text-anchor="middle" font-size="26" font-weight="700" fill="#006e70" >交通系统内互联，分别履约</text>
+<text x="266" y="672" text-anchor="middle" font-size="26" font-weight="700" fill="#006e70" >系统自主组织全程任务</text>
 <g transform="translate(450 663) scale(1)" tabindex="0" role="button" aria-label="交通智能体共享任务计划" data-tech-id="evolution-1-0" data-tech-code="!" data-tech-category="任务自主" data-tech-conditions="信息与计算 组织运行" class="research-marker">
 <title>交通智能体共享任务计划</title><desc>客运和货运智能体分别组织全程运输。运行调控和设施保障智能体反馈通行能力、作业工位和可用时段，供客货运智能体调整方案。生产计划和用能条件仍由外部系统给定。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
@@ -812,7 +812,7 @@
 <use href="#chip" xlink:href="#chip" color="#006e70" transform="translate(-44 -11) scale(0.46)"/>
 <text x="26" y="8" text-anchor="middle" font-size="24" font-weight="700" fill="#006e70" >交通系统</text>
 </g>
-<text x="266" y="672" text-anchor="middle" font-size="26" font-weight="700" fill="#533d9c" >分布式智能支持跨系统协商</text>
+<text x="266" y="672" text-anchor="middle" font-size="26" font-weight="700" fill="#533d9c" >跨系统协商，按需组网</text>
 <g transform="translate(462 663) scale(1)" tabindex="0" role="button" aria-label="各系统共同确定活动与运输安排" data-tech-id="evolution-2-1" data-tech-code="!" data-tech-category="体系自主" data-tech-conditions="信息与计算 组织运行 标准与制度" class="research-marker">
 <title>各系统共同确定活动与运输安排</title><desc>居民、企业和公共服务机构提出活动地点、时间及可调整范围。各系统的智能体结合生产计划、可用运力和能源供给，协商活动时段、生产节奏与运输安排。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
@@ -1735,7 +1735,7 @@
 </g>
 <text x="334" y="244" text-anchor="middle" font-size="22" font-weight="700" fill="#a5590a" stroke="#ffffff" stroke-width="6" paint-order="stroke">无线供能</text>
 <g transform="translate(397 236) scale(1)" tabindex="0" role="button" aria-label="道路为行驶中的车辆无线供能" data-tech-id="evolution-2-8" data-tech-code="!" data-tech-category="体系自主　物理条件" data-tech-conditions="物理条件 组织运行" class="research-marker">
-<title>道路为行驶中的车辆无线供能</title><desc>沿线线圈向移动中的载具传输电能。电网可根据储能、发电和交通负荷调整供电路段与功率，载具则可改变编组、路线和受电时段。</desc>
+<title>道路为行驶中的车辆无线供能</title><desc>车辆在供能路段行驶时可同步受电，减少停车补能。车队和电网可根据交付时限、储能和负荷共同安排路线、受电时段及功率。</desc>
 <circle cx="0" cy="0" r="19" fill="transparent" stroke="none" stroke-width="1"/>
 <circle class="research-marker-ring" cx="0" cy="0" r="14" fill="#fff5e2" stroke="#b66908" stroke-width="2.2"/>
 <path d="M0 -7V1" fill="none" stroke="#b66908" stroke-width="3.3" />
@@ -1858,7 +1858,7 @@
 </g>
 </g>
 </g>
-<g class="evolution-topic" data-tech-id="evolution-body-12" data-tech-code="P" data-tech-category="变革条件" data-tech-conditions="物理条件" role="button" tabindex="0" aria-label="物理条件"><title>物理条件</title><desc>电动载具和自动装卸装备可独立作业。高比能电池拓展无人载具和低空飞行器的续航。标准接口让载运舱能在地面底盘和飞行平台之间转接，无线供能与立体地下空间进一步拓展运行范围。</desc><rect x="60" y="178" width="162" height="96" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
+<g class="evolution-topic" data-tech-id="evolution-body-12" data-tech-code="P" data-tech-category="变革条件" data-tech-conditions="物理条件" role="button" tabindex="0" aria-label="物理条件"><title>物理条件</title><desc>电动载具和自动装卸装备可独立作业。高比能电池可拓展无人载具和低空飞行器的续航。如果载运单元可组合、舱体可跨平台转接，干线与支线就能共用载运单元，部分旅客可免于换乘。</desc><rect x="60" y="178" width="162" height="96" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
 <g class="evolution-topic" data-tech-id="evolution-body-13" data-tech-code="I" data-tech-category="变革条件" data-tech-conditions="信息与计算" role="button" tabindex="0" aria-label="信息与计算"><title>信息与计算</title><desc>卫星定位和移动互联网支持单机感知。大模型与空间智能支撑交通智能体协作。空天地通感融合和空间计算让各系统共享运行状态，类脑芯片可就地处理感知数据，量子计算有望辅助跨系统排程。</desc><rect x="60" y="274" width="162" height="96" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
 <g class="evolution-topic" data-tech-id="evolution-body-14" data-tech-code="O" data-tech-category="变革条件" data-tech-conditions="组织运行" role="button" tabindex="0" aria-label="组织运行"><title>组织运行</title><desc>各运营主体分别调度自己的设备。在智能体互联网中，服务智能体可调用多家运营主体的运力来完成全程任务。生产、能源和交通系统进一步协商排程，按需组网。</desc><rect x="60" y="370" width="162" height="96" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
 <g class="evolution-topic" data-tech-id="evolution-body-15" data-tech-code="R" data-tech-category="变革条件" data-tech-conditions="标准与制度" role="button" tabindex="0" aria-label="标准与制度规则"><title>标准与制度规则</title><desc>固定路权和行业准入界定通行与经营范围。智能体按授权调用资源，多个运营主体共同履约。路权数字化后，通行空间和其他资源的使用权可按时段动态分配。</desc><rect x="60" y="466" width="162" height="96" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>

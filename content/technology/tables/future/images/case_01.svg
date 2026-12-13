@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="142" viewBox="0 0 1050 142" role="img" aria-label="道路载运装备限定域自主运行演进关系" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif"><title>道路载运装备限定域自主运行</title><desc>交通方式：现场人工驾驶→限定域L4运营；运输组织：逐车现场值守→车队远程监管；不再依赖随车驾驶；；无人运输首先改变装备执行和车队组织；不能仅凭无人化认定客货服务产品发生根本变化。</desc><defs><marker id="ar" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L8 4.5L0 9Z" fill="#315d88"/></marker></defs><rect x="16" y="5" width="354" height="130" rx="7" fill="#eaf2fa" stroke="#315d88" stroke-width="1.4"/><text x="193.0" y="26" font-size="19" font-weight="600" text-anchor="middle" fill="#315d88">交通方式</text><text x="193.0" y="56" font-size="24" font-weight="400" text-anchor="middle" fill="#66788a">现场人工驾驶</text><path d="M193.0 66 v9 l-4 -4 m4 4 l4 -4" stroke="#315d88" stroke-width="1.5" fill="none"/><text x="193.0" y="112" font-size="29" font-weight="700" text-anchor="middle" fill="#203a50">限定域L4运营</text><text x="525.0" y="65" font-size="20" font-weight="500" text-anchor="middle" fill="#315d88">不再依赖随车驾驶</text><path d="M379 94 H671" stroke="#315d88" stroke-width="2" fill="none" marker-end="url(#ar)"/><rect x="680" y="5" width="354" height="130" rx="7" fill="#f3f6fa" stroke="#b8c9dc" stroke-width="1.4"/><text x="857.0" y="26" font-size="19" font-weight="600" text-anchor="middle" fill="#315d88">运输组织</text><text x="857.0" y="56" font-size="24" font-weight="400" text-anchor="middle" fill="#66788a">逐车现场值守</text><path d="M857.0 66 v9 l-4 -4 m4 4 l4 -4" stroke="#315d88" stroke-width="1.5" fill="none"/><text x="857.0" y="112" font-size="29" font-weight="700" text-anchor="middle" fill="#203a50">车队远程监管</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="154" viewBox="0 0 1050 154" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle" role="img" aria-label="原生无人载运装备"><title>原生无人载运装备</title><desc>交通方式从驾驶员随车操作转向限定域自主载运，运输组织从逐车配备驾驶员转向远程监护多车作业</desc>
+<rect x="23" y="2" width="360" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
+<text x="203" y="33" font-size="25" font-weight="650" fill="#2c567d">交通方式</text>
+<text x="203" y="72" font-size="27" font-weight="450" fill="#5a6f82">驾驶员随车操作</text>
+<path d="M203 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
+<text x="203" y="136" font-size="31" font-weight="750" fill="#1e4d76">限定域自主载运</text>
+<rect x="667" y="2" width="360" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
+<text x="847" y="33" font-size="25" font-weight="650" fill="#2c567d">运输组织</text>
+<text x="847" y="72" font-size="27" font-weight="450" fill="#5a6f82">逐车配备驾驶员</text>
+<path d="M847 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
+<text x="847" y="136" font-size="31" font-weight="750" fill="#1e4d76">远程监护多车作业</text>
+<text x="525" y="73" font-size="25" font-weight="550" fill="#2c567d">人车分离</text>
+<path stroke="#2c567d" stroke-width="3" d="M393 93H647"/><path fill="#2c567d" d="M657 93l-16 -8v16z"/>
+</svg>
