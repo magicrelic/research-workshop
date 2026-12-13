@@ -49,6 +49,7 @@ main{isolation:isolate;min-width:0;padding:32px clamp(22px,4vw,70px) 90px}articl
 .research-type-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .research-type-tag { display: inline-flex; padding: 2px 9px; border: 1px solid #d5dfe6; border-radius: 4px; background: #f3f6f8; color: #39576a; font-size: 0.9rem; line-height: 1.5; font-weight: 600; }
 .tech-tooltip:has(.research-details) { padding: 14px 18px; overscroll-behavior: contain; }
+.scenario-viewer:has([data-research-primary][aria-describedby]) .tech-tooltip { width: min(452px, calc(100vw - 24px)); }
 .tech-tooltip:has(.research-details) :is(.tech-tooltip-label, h3) { margin: 0 0 8px; }
 .tech-tooltip .research-details { margin: 0; }
 .tech-tooltip .research-details dt { margin-top: 8px; color: var(--tooltip-accent); font-weight: 650; }
