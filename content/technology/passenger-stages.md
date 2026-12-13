@@ -7,13 +7,8 @@
 ### 2.1.1 场景演进与新运行机制
 
 <div class="scenario-viewer" data-scenario-switcher>
-<div class="scenario-toolbar" style="display:flex;justify-content:flex-end">
-<div class="scenario-tools" role="group" aria-label="看图工具">
-<button type="button" data-viewer-action="expand" aria-pressed="false">全屏看图</button>
-</div>
-</div>
 <section class="scenario-panel" aria-label="客运三阶段对照">
-<div class="scenario-canvas" tabindex="0" aria-label="客运三阶段对照图"><img src="images/passenger-service.svg" alt="旅客委托到达目标。道路、轨道、水路、航空等客运运营方从分段载运，到按协议组织联程，再到与枢纽共同协商班次、运力与接续责任。"></div>
+<div class="scenario-canvas" aria-label="客运三阶段对照图"><img src="images/passenger-service.svg" alt="旅客委托到达目标。道路、轨道、水路、航空等客运运营方从分段载运，到按协议组织联程，再到与枢纽共同协商班次、运力与接续责任。"></div>
 </section>
 </div>
 

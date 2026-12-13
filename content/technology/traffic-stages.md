@@ -7,13 +7,8 @@
 ### 2.3.1 场景演进与新运行机制
 
 <div class="scenario-viewer" data-scenario-switcher>
-<div class="scenario-toolbar" style="display:flex;justify-content:flex-end">
-<div class="scenario-tools" role="group" aria-label="看图工具">
-<button type="button" data-viewer-action="expand" aria-pressed="false">全屏看图</button>
-</div>
-</div>
 <section class="scenario-panel" aria-label="交通组织三阶段对照">
-<div class="scenario-canvas" tabindex="0" aria-label="交通组织三阶段对照图"><img src="images/traffic-intersection.svg" alt="交通组织的三个自主阶段：同一路口从局部信控、独立自主调控到客货主体协商通行。"></div>
+<div class="scenario-canvas" aria-label="交通组织三阶段对照图"><img src="images/traffic-intersection.svg" alt="交通组织的三个自主阶段：同一路口从局部信控、独立自主调控到客货主体协商通行。"></div>
 </section>
 </div>
 

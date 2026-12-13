@@ -5,13 +5,8 @@
 ### 2.2.1 场景演进与新运行机制
 
 <div class="scenario-viewer" data-scenario-switcher>
-<div class="scenario-toolbar" style="display:flex;justify-content:flex-end">
-<div class="scenario-tools" role="group" aria-label="看图工具">
-<button type="button" data-viewer-action="expand" aria-pressed="false">全屏看图</button>
-</div>
-</div>
 <section class="scenario-panel" aria-label="货物运输三阶段对照">
-<div class="scenario-canvas" tabindex="0" aria-label="货物运输三阶段对照图"><img src="images/freight-service.svg" alt="货主委托交付目标，承运人或多式联运经营人对全程履约负责。各方式承运人与物流节点运营方从按计划交接，演进至直接协商运力、路径和时窗，向收货方共同兑现交付。"></div>
+<div class="scenario-canvas" aria-label="货物运输三阶段对照图"><img src="images/freight-service.svg" alt="货主委托交付目标，承运人或多式联运经营人对全程履约负责。各方式承运人与物流节点运营方从按计划交接，演进至直接协商运力、路径和时窗，向收货方共同兑现交付。"></div>
 </section>
 </div>
 

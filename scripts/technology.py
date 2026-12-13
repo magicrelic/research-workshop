@@ -123,9 +123,9 @@ def decorate(body):
                                 lambda item: 'aria-labelledby="' + ' '.join(prefix + key for key in item[1].split()) + '"',
                                 markup)
                 markup = markup.replace('role="img"', 'role="group"', 1)
-                return f'<div class="figure-link" data-source="{asset}">{markup}</div>'
-        return (f'<a class="figure-link" href="{asset}" target="_blank" rel="noopener">'
-                f'<img{before}src="{asset}"{after} width="{width}" height="{height}" loading="lazy" decoding="async"></a>')
+                return f'<div class="figure-frame" data-source="{asset}">{markup}</div>'
+        return (f'<span class="figure-frame">'
+                f'<img{before}src="{asset}"{after} width="{width}" height="{height}" loading="lazy" decoding="async"></span>')
 
     return re.sub(r'<img([^>]*?)src="([^"]+)"([^>]*?)/?>', image, body)
 

@@ -7,13 +7,8 @@
 ### 2.4.1 场景演进与新运行机制
 
 <div class="scenario-viewer" data-scenario-switcher>
-<div class="scenario-toolbar" style="display:flex;justify-content:flex-end">
-<div class="scenario-tools" role="group" aria-label="看图工具">
-<button type="button" data-viewer-action="expand" aria-pressed="false">全屏看图</button>
-</div>
-</div>
 <section class="scenario-panel" aria-label="交通设施三阶段对照">
-<div class="scenario-canvas" tabindex="0" aria-label="交通设施三阶段对照图"><img src="images/infrastructure-supply.svg" alt="交通设施和信息、能源资源由分系统配置，发展到按任务预留能力，再到运营主体依据运输需求与安全容量直接协商跨网供给。"></div>
+<div class="scenario-canvas" aria-label="交通设施三阶段对照图"><img src="images/infrastructure-supply.svg" alt="交通设施和信息、能源资源由分系统配置，发展到按任务预留能力，再到运营主体依据运输需求与安全容量直接协商跨网供给。"></div>
 </section>
 </div>
 
