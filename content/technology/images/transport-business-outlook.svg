@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="746" viewBox="0 0 1440 746" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+<title id="title">三个自主阶段的交通业务与代表性产品</title>
+<desc id="desc">以生产线连续供料为例，设备自主装卸、物流系统按约交付、工厂车队电网协商排程。下表分客运、货运、交通组织和设施保障四行对比各阶段的业务和产品。</desc>
+<defs>
+  <g id="truck" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-35 12v-31H8v31ZM8-11h14l12 13v10H8Z" fill="white"/>
+    <path d="M14-6h6l7 8H14Z" stroke="none" fill="currentColor"/>
+    <path d="M-27-12v17m9-17v17m9-17v17m9-17v17" opacity=".54"/>
+    <g fill="currentColor" stroke="white" stroke-width="1.5"><circle cx="-22" cy="13" r="6.5"/><circle cx="0" cy="13" r="6.5"/><circle cx="23" cy="13" r="6.5"/></g>
+  </g>
+  <g id="factory" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-32 22v-23l20-12v12L7-13v12h8v-23h10v23h6v23Z" fill="white"/>
+    <path d="M-24 6h9v6h-9zm15 0h9v6h-9zm15 0h16v16H6z" fill="currentColor" stroke="none"/>
+    <path d="M-37 22h74M15-17h10"/>
+  </g>
+  <g id="storage" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-29 21v-27l29-16 29 16v27Z" fill="white"/><path d="M-36-4 0-24 36-4M-35 21h70M-19 21V1h38v20M-19 6h38M-19 11h38M-4-7h8"/>
+  </g>
+  <g id="forklift" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-36 14V-1h8v-18h22L1-1v15Z" fill="white"/><path d="M-28-1h29M8-21V13h32M0 9h8"/>
+    <path d="M-35 2h34v11h-34Z" stroke="none" fill="currentColor"/>
+    <g fill="currentColor" stroke="white" stroke-width="1.6"><circle cx="-27" cy="14" r="6"/><circle cx="-4" cy="14" r="7"/></g>
+    <path d="M14-12h22V8H14Z" fill="#fff0d3" stroke="#bd731b"/><path d="M25-12v8" stroke="#bd731b"/>
+  </g>
+  <g id="grid" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" fill="none">
+    <path d="M-15 23-3-22h6l12 45M-21 23h42M-19-10h38l-15-7h-8ZM-23 2h46L8-5H-8ZM-19-10v5m38-5v5m-42 7v6m46-6v6M-11 22 8 3M11 22-8 3"/>
+  </g>
+  <g id="passenger" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-26" y="-18" width="52" height="33" rx="9" fill="white"/><path d="M-19 16v3m38-3v3M-4-13h8"/>
+    <path d="M-20-8h40V4h-40Z" fill="currentColor" stroke="none"/><path d="M0-7V3" stroke="white"/>
+    <path d="M-18 10h4m28 0h4"/>
+  </g>
+  <g id="junction" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-10-21v6q0 5-5 5h-9M10-21v6q0 5 5 5h9M-10 21v-6q0-5-5-5h-9M10 21v-6q0-5 5-5h9"/>
+    <path d="M0-21V21M-24 0h48" stroke-width="2" stroke-dasharray="4 6"/>
+  </g>
+  <g id="facility" stroke="currentColor" stroke-width="2.5" fill="white" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-20" y="-20" width="29" height="39" rx="4"/><path d="M-25 19h40M10-4q7 0 7 6v6q0 4 4 4t4-4V-8l-6-6"/>
+    <path d="M-3-14-13 1h8l-3 12L3-3h-9Z" fill="currentColor" stroke="none"/>
+  </g>
+</defs>
+<g id="structure">
+<rect x="0" y="0" width="1440" height="746" fill="white"/>
+<rect x="0" y="0" width="180" height="746" fill="#f2f6f9"/>
+<rect x="0" y="0" width="180" height="92" fill="#e7eef4"/>
+<rect x="0" y="92" width="180" height="206" fill="#eff4f8"/>
+<rect x="180" y="0" width="420" height="92" fill="#e9f0f6"/>
+<rect x="180" y="92" width="420" height="206" fill="#f6f9fb"/>
+<rect x="180" y="0" width="420" height="5" fill="#415f7b"/>
+<rect x="180" y="410" width="420" height="112" fill="#f9fbfc"/>
+<rect x="180" y="634" width="420" height="112" fill="#f9fbfc"/>
+<rect x="600" y="0" width="420" height="92" fill="#dff2f0"/>
+<rect x="600" y="92" width="420" height="206" fill="#f2faf9"/>
+<rect x="600" y="0" width="420" height="5" fill="#006d70"/>
+<rect x="600" y="410" width="420" height="112" fill="#f9fbfc"/>
+<rect x="600" y="634" width="420" height="112" fill="#f9fbfc"/>
+<rect x="1020" y="0" width="420" height="92" fill="#eeebf9"/>
+<rect x="1020" y="92" width="420" height="206" fill="#f8f7fc"/>
+<rect x="1020" y="0" width="420" height="5" fill="#554099"/>
+<rect x="1020" y="410" width="420" height="112" fill="#f9fbfc"/>
+<rect x="1020" y="634" width="420" height="112" fill="#f9fbfc"/>
+<path d="M0 1h180M1 1v744h1438V5M180 0v746M600 5v741M1020 5v741M0 92H1440M0 298h1440M0 410h1440M0 522h1440M0 634h1440" stroke="#d1dfe7" stroke-width="1.6" fill="none"/>
+</g>
+<g id="stages">
+<text x="90" y="56" fill="#29495e" font-size="26" font-weight="700">业务重心</text>
+<text x="390" y="42" fill="#415f7b" font-size="31" font-weight="760">环节自主</text>
+<text x="390" y="76" fill="#29495e" font-size="23" font-weight="550">提高单项作业效率</text>
+<text x="810" y="42" fill="#006d70" font-size="31" font-weight="760">任务自主</text>
+<text x="810" y="76" fill="#29495e" font-size="23" font-weight="550">保障全程履约</text>
+<text x="1230" y="42" fill="#554099" font-size="31" font-weight="760">体系自主</text>
+<text x="1230" y="76" fill="#29495e" font-size="23" font-weight="550">跨系统协商运行条件</text>
+<circle cx="600" cy="48" r="19" fill="white" stroke="#d1dfe7"/><path d="M591 48h18m-7-7 7 7-7 7" fill="none" stroke="#638197" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+<circle cx="1020" cy="48" r="19" fill="white" stroke="#d1dfe7"/><path d="M1011 48h18m-7-7 7 7-7 7" fill="none" stroke="#638197" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+</g>
+<g id="production-example">
+<text x="90" y="185" fill="#29495e" font-size="26" font-weight="700">连续供料</text>
+<text x="90" y="221" fill="#3a5569" font-size="21" font-weight="500">场景示例</text>
+<rect x="333" y="115" width="114" height="119" rx="14" stroke="#415f7b" stroke-width="2.2" stroke-dasharray="7 5" fill="#e2ebf4"/>
+<use xlink:href="#storage" transform="translate(251 171) scale(1.05)" color="#849cad"/>
+<text x="251" y="223" fill="#617a8e" font-size="21" font-weight="600">仓库</text>
+<use xlink:href="#forklift" transform="translate(390 171) scale(1.05)" color="#415f7b"/>
+<text x="390" y="223" fill="#415f7b" font-size="21" font-weight="600">装卸</text>
+<use xlink:href="#factory" transform="translate(529 171) scale(1.05)" color="#849cad"/>
+<text x="529" y="223" fill="#617a8e" font-size="21" font-weight="600">工厂</text>
+<g transform="translate(296 171) rotate(0.000)" fill="#96aabc"><path d="M0 0 H40.0" stroke="#96aabc" stroke-width="3" stroke-dasharray="5 5"/><path d="M46.0 0l-10-5v10Z"/>
+</g>
+<g transform="translate(439 171) rotate(0.000)" fill="#96aabc"><path d="M0 0 H41.0" stroke="#96aabc" stroke-width="3" stroke-dasharray="5 5"/><path d="M47.0 0l-10-5v10Z"/>
+</g>
+<text x="390" y="275" fill="#415f7b" font-size="24" font-weight="700">设备按指令装卸物料</text>
+<path d="M671 146V126h278v20" stroke="#006d70" stroke-width="2.5" fill="none"/>
+<rect x="726" y="105" width="168" height="40" fill="#f2faf9"/>
+<text x="810" y="134" fill="#006d70" font-size="22" font-weight="650">交付时段已定</text>
+<use xlink:href="#storage" transform="translate(671 171) scale(1.05)" color="#006d70"/>
+<text x="671" y="223" fill="#006d70" font-size="21" font-weight="600">仓库</text>
+<use xlink:href="#truck" transform="translate(810 171) scale(1.05)" color="#006d70"/>
+<text x="810" y="223" fill="#006d70" font-size="21" font-weight="600">运输</text>
+<use xlink:href="#factory" transform="translate(949 171) scale(1.05)" color="#006d70"/>
+<text x="949" y="223" fill="#006d70" font-size="21" font-weight="600">工厂</text>
+<g transform="translate(716 171) rotate(0.000)" fill="#006d70"><path d="M0 0 H40.0" stroke="#006d70" stroke-width="3"/><path d="M46.0 0l-10-5v10Z"/>
+</g>
+<g transform="translate(859 171) rotate(0.000)" fill="#006d70"><path d="M0 0 H41.0" stroke="#006d70" stroke-width="3"/><path d="M47.0 0l-10-5v10Z"/>
+</g>
+<text x="810" y="275" fill="#006d70" font-size="24" font-weight="700">物流系统按约组织全程交付</text>
+<use xlink:href="#factory" transform="translate(1230 126) scale(0.92)" color="#554099"/>
+<text x="1230" y="177" fill="#554099" font-size="21" font-weight="600">工厂</text>
+<use xlink:href="#truck" transform="translate(1091 186) scale(1)" color="#554099"/>
+<text x="1091" y="232" fill="#554099" font-size="21" font-weight="600">车队</text>
+<use xlink:href="#grid" transform="translate(1369 184) scale(1)" color="#554099"/>
+<text x="1369" y="232" fill="#554099" font-size="21" font-weight="600">电网</text>
+<g transform="translate(1131 162) rotate(-27.378)" fill="#554099"><path d="M6 0 H57.06" stroke="#554099" stroke-width="3"/><path d="M63.06 0l-10-5v10Z"/>
+<path d="M0 0l10-5v10Z"/>
+</g>
+<g transform="translate(1273 133) rotate(26.175)" fill="#554099"><path d="M6 0 H59.739999999999995" stroke="#554099" stroke-width="3"/><path d="M65.74 0l-10-5v10Z"/>
+<path d="M0 0l10-5v10Z"/>
+</g>
+<g transform="translate(1138 206) rotate(0.000)" fill="#554099"><path d="M6 0 H180.0" stroke="#554099" stroke-width="3"/><path d="M186.0 0l-10-5v10Z"/>
+<path d="M0 0l10-5v10Z"/>
+</g>
+<rect x="1174" y="185" width="112" height="39" fill="#f8f7fc"/>
+<text x="1230" y="214" fill="#554099" font-size="23" font-weight="700">自主协商</text>
+<text x="1230" y="275" fill="#554099" font-size="24" font-weight="700">共同确定生产、发运和供电计划</text>
+</g>
+<g id="business-1">
+<use xlink:href="#passenger" transform="translate(90 334) scale(1)" color="#48687e"/>
+<text x="90" y="390" fill="#29495e" font-size="25" font-weight="700">客运</text>
+<text x="390" y="343" fill="#415f7b" font-size="25" font-weight="700">自动检票设备</text>
+<text x="390" y="380" fill="#3a5569" font-size="21" font-weight="500">核验车票，快速放行</text>
+<text x="810" y="343" fill="#006d70" font-size="25" font-weight="700">全程出行服务系统</text>
+<text x="810" y="380" fill="#3a5569" font-size="21" font-weight="500">按到达要求安排接送和换乘</text>
+<text x="1230" y="343" fill="#554099" font-size="25" font-weight="700">就诊出行联合预约服务</text>
+<text x="1230" y="380" fill="#3a5569" font-size="21" font-weight="500">患者、医院和车队协商就诊与接送时间</text>
+</g>
+<g id="business-2">
+<use xlink:href="#truck" transform="translate(90 446) scale(0.8)" color="#48687e"/>
+<text x="90" y="502" fill="#29495e" font-size="25" font-weight="700">货运</text>
+<text x="390" y="455" fill="#415f7b" font-size="25" font-weight="700">自主装卸装备</text>
+<text x="390" y="492" fill="#3a5569" font-size="21" font-weight="500">完成物料装卸和转运</text>
+<text x="810" y="455" fill="#006d70" font-size="25" font-weight="700">全程货运调度系统</text>
+<text x="810" y="492" fill="#3a5569" font-size="21" font-weight="500">按交付时限安排集拼、换装和配送</text>
+<text x="1230" y="455" fill="#554099" font-size="25" font-weight="700">生产物流协同排程系统</text>
+<text x="1230" y="492" fill="#3a5569" font-size="21" font-weight="500">协调生产节拍、发运批次和用电时段</text>
+</g>
+<g id="business-3">
+<use xlink:href="#junction" transform="translate(90 558) scale(1)" color="#48687e"/>
+<text x="90" y="614" fill="#29495e" font-size="25" font-weight="700">交通组织</text>
+<text x="390" y="567" fill="#415f7b" font-size="25" font-weight="700">交通信号协调系统</text>
+<text x="390" y="604" fill="#3a5569" font-size="21" font-weight="500">依据交通流量协调沿线信号</text>
+<text x="810" y="567" fill="#006d70" font-size="25" font-weight="700">交通运行自主调控系统</text>
+<text x="810" y="604" fill="#3a5569" font-size="21" font-weight="500">根据运输计划预判车流并提前调控</text>
+<text x="1230" y="567" fill="#554099" font-size="25" font-weight="700">通行权协商服务</text>
+<text x="1230" y="604" fill="#3a5569" font-size="21" font-weight="500">客货运主体协商通行时段和空间</text>
+</g>
+<g id="business-4">
+<use xlink:href="#facility" transform="translate(90 670) scale(1)" color="#48687e"/>
+<text x="90" y="726" fill="#29495e" font-size="25" font-weight="700">设施保障</text>
+<text x="390" y="679" fill="#415f7b" font-size="25" font-weight="700">自主巡检装备</text>
+<text x="390" y="716" fill="#3a5569" font-size="21" font-weight="500">识别设施异常并定位故障</text>
+<text x="810" y="679" fill="#006d70" font-size="25" font-weight="700">多类资源联合调度系统</text>
+<text x="810" y="716" fill="#3a5569" font-size="21" font-weight="500">为运输任务调配场站、能源和算力</text>
+<text x="1230" y="679" fill="#554099" font-size="25" font-weight="700">复合资源组网服务</text>
+<text x="1230" y="716" fill="#3a5569" font-size="21" font-weight="500">车辆与场站组网，共享电能和算力</text>
+</g>
+</svg>
