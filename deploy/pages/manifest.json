@@ -1,5 +1,5 @@
 {
-  "release": "20261213T055529Z-pages-adcfef1d",
+  "release": "20261213T055749Z-pages-68f57d66",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1438,6 +1438,8 @@
     "technology/images/transport-research-landscape.0b5e0edf18f5.svg.gz": "4463b9f2900946ad8eb217d3a92fd3a671dd4b437f5b566a7c2ce5b9e0a59847",
     "technology/images/transport-research-landscape.2a09a85d1f9d.svg": "2a09a85d1f9d1fba44acee2d94df6da67e3373bc0755bbf993aabf67441f8da1",
     "technology/images/transport-research-landscape.2a09a85d1f9d.svg.gz": "08cddc0a3737654f01924a68385f2ca9b850f6c25fa44bec950d52cb3538fef2",
+    "technology/images/transport-research-landscape.83c862cd1641.svg": "83c862cd164155cafb4621a2e3b509f4fe874fc08d8fdaadad80c07524b3f855",
+    "technology/images/transport-research-landscape.83c862cd1641.svg.gz": "edf13901b6830ad63d1bb0084f331f6410bc106f1c08a1b2df86103b8ad9dbd2",
     "technology/index.html": "4f6488cc1f9031c03bd56b83bbe3d68f93110d9bad493cdb23ab7cc99c5f76ae",
     "technology/infrastructure-scenarios.html": "adcfef1d5ba893fe205432799b511afd97e6bc413faf249784490026ea9ceb1a",
     "technology/infrastructure-scenarios.html.gz": "46c4b83bfebe858f2d27c367067fa3965103dd44f66ae6dee0d1af932f5aa3c5",
@@ -1495,8 +1497,8 @@
     "technology/research-map-indicator-links.html": "3eae77ce2bb35f68bdf184f17468e14c60c1231ae94fca4b83661cb18813b0a7",
     "technology/research-map-model.html": "959de0cc8bee19169704333dc3d37192b4bf09dae2fbb990f891a0d22c8700be",
     "technology/research-map-model.html.gz": "78fc242a9eceb6a516492bda9c1dec304aa1f4d34fa3151a0ebad26720780464",
-    "technology/research-map.html": "05645b72342614f376ebcb241216e496fea50927820083d69852d5955687640c",
-    "technology/research-map.html.gz": "b6aa3933c5026a74aa970eedf72df34b4ac976887757582d5407587484994a94",
+    "technology/research-map.html": "68f57d6689cd21126bafee08bca291390b0a0378db7aafda022fc13f1659c55d",
+    "technology/research-map.html.gz": "ca97e7101ccd3e694141ea06066c5c883db9ddc53ef25d58eb1265b2d00e7447",
     "technology/research-tables.3dc92914acf5.css": "3dc92914acf5e6353764fafc97f918d7a975206460173de762109ad3e96f6b41",
     "technology/research-tables.3dc92914acf5.css.gz": "78fa1be03d729c4df5d4dad323ecbc6ea0cce01bae3f6de0b857242b95e620e9",
     "technology/research-tables.9338efd752ac.css": "9338efd752ac3ed355a2a79e28625d45a7e5e8f574680e834cb5898d03aca3c5",
