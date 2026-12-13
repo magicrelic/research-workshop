@@ -101,6 +101,8 @@ def decorate(body):
     body=re.sub(r'<div class="scenario-visions" data-scene-visions="([a-z]+)" aria-live="polite"></div>',lambda m:scene_visions(m[1]),body)
     body=re.sub(r'<div class="scene-technologies" data-scene-techs="([a-z]+-stage-[123])"></div>',lambda m:scene_links(m[1]),body)
     body=re.sub(r'<div class="scene-wide-technologies" data-scene-overall="([a-z]+-stage-[123])"></div>',lambda m:scene_overall(m[1]),body)
+    if '<!-- TRANSPORT_OUTLOOK -->' in body:
+        body = body.replace('<!-- TRANSPORT_OUTLOOK -->', (SOURCE / 'transport-business-outlook.html').read_text(encoding='utf-8'))
     body = re.sub(r'<table(?:\s[^>]*)?>', lambda match: '<div class="table-scroll" role="region" aria-label="表格" tabindex="0">' + match[0], body)
     body = body.replace('</table>', '</table></div>')
 
