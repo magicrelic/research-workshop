@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>表3　未来交通变革总表</title><style>
 .change-grid{max-width:100%;overflow:auto;overscroll-behavior-x:contain;margin:12px 0 16px}
-.change-grid table.transitions{border-collapse:collapse;width:100%;min-width:990px;table-layout:fixed;font-size:clamp(14px,1.03vw,16px);line-height:1.54;color:#1c3e59}
+.change-grid table.transitions{border-collapse:collapse;width:100%;min-width:920px;table-layout:fixed;font-size:clamp(14px,1.03vw,16px);line-height:1.54;color:#1c3e59}
 .change-grid .transitions :is(th,td):nth-child(n){min-width:0;border:1px solid #c9d7e3;padding:8px;vertical-align:middle}
 .change-grid .transitions th{background:#e9f0f7;color:#294b68;text-align:center;font-weight:650}
 .change-grid .transitions th[colspan]{white-space:nowrap}
@@ -16,8 +16,25 @@
 .change-grid .transitions .dot{font-size:1.08em;color:#6b8194}
 .change-grid .transitions .major{color:#2a5e88}
 .change-grid .transitions .minor{color:#b6c6d2}
-.change-grid .transitions td.flow:nth-child(n){padding:8px 5px}
-.change-grid .transitions .flow img{display:block;width:100%;height:auto}
+.change-grid .transitions td.flow:nth-child(n){padding:8px 6px;text-align:center}
+.diagram-frame{container-type:inline-size}
+.flow .chain{display:grid;align-items:center;position:relative;margin:0 1%;font-size:clamp(13px,2.65cqw,22px);line-height:1.36;color:#2c567d}
+.flow .node{border:1px solid #b7ccdd;background:#f1f6fa;border-radius:5px;padding:.28em .12em .36em;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.flow .node b{font-weight:650;font-size:.95em}
+.flow .prior{color:#5a6f82;margin-top:.14em;font-size:.98em;white-space:nowrap}
+.flow .next{color:#1e4d76;font-size:1.04em;font-weight:700;display:block;white-space:nowrap}
+.flow .node .next::before{display:block;content:"↓";line-height:1;font-weight:450;color:#7392aa;font-size:.85em;margin-bottom:.08em}
+.flow .reason{text-wrap:balance;position:relative;font-size:.88em;font-weight:550;line-height:1.25}
+.flow .reason::after{content:"";width:100%;background:#315d88;height:.67em;clip-path:polygon(0 43%,calc(100% - .65em) 43%,calc(100% - .65em) 0,100% 50%,calc(100% - .65em) 100%,calc(100% - .65em) 58%,0 58%);grid-row:2}
+.flow .future.double{grid-template-columns:35% 30% 35%}
+.flow .future.triple{grid-template-columns:24.8% 12.8% 24.8% 12.8% 24.8%}
+.flow .future .next.long{font-size:.95em}
+.flow .future .reason{display:grid;grid-template-rows:1fr auto 1fr;grid-template-columns:minmax(0,1fr);align-self:stretch;align-items:end;justify-items:center;margin-inline:.15em;gap:.35em}
+.flow .future.triple .reason{font-size:.85em}
+.flow .future .reason span+span{grid-row:3;align-self:start}
+.flow .future .reason span{line-height:1.3;word-break:keep-all}
+@media print{.flow .future{font-size:2.45cqw}}
+
 .change-grid .transitions tr.newgroup{border-top:2px solid #90a9ba}
 .change-grid .transitions td:nth-child(n){overflow-wrap:normal;line-break:strict}
 .changekey{display:flex;align-items:baseline;gap:.3em 1.2em;flex-wrap:wrap;font-size:.91em;color:#49677f;line-height:1.7}
@@ -34,49 +51,49 @@
 <td class="dot major">●</td>
 <td class="dot support">○</td>
 <td class="dot support">○</td>
-<td class="flow"><img src="images/case_01.svg?v=6ee83b1fc2" width="1050" height="154" alt="自主感知与决策、远程监督与接管。交通方式从驾驶员随车操作转向限定域自主载运，运输组织从逐车配备驾驶员转向车队集中值守"></td><td class="impact">运力调配可减少对随车驾驶人员排班的依赖</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="自主感知与决策、远程监督与接管。交通方式从驾驶员随车操作转向限定域自主载运，运输组织从逐车配备驾驶员转向车队集中值守"><div class="chain future double"><span class="node"><b>交通方式</b><span class="prior">驾驶员随车操作</span><span class="next">限定域自主载运</span></span><span class="reason"><span>自主感知与决策</span><span>远程监督与接管</span></span><span class="node"><b>运输组织</b><span class="prior">逐车配备驾驶员</span><span class="next">车队集中值守</span></span></div></div></td><td class="impact">运力调配可减少对随车驾驶人员排班的依赖</td></tr>
 <tr>
 <td class="event"><span style="display:inline-block">小型载运单元</span><span style="display:inline-block">弹性编组</span><span class="citations"><a href="../../evolution-references.html#F7">[F7]</a><a href="../../evolution-references.html#F20">[F20]</a><a href="../../evolution-references.html#F21">[F21]</a></span></td>
 <td class="dot major">●</td>
 <td class="dot support">○</td>
 <td class="dot major">●</td>
 <td class="dot support">○</td>
-<td class="flow"><img src="images/case_02.svg?v=0b48189e45" width="1050" height="154" alt="模块化制造、自主对接。交通方式从车型容量固定转向小型单元可分合，运输组织从整车按线运行转向干线合编、支线解编，运输服务从旅客换车转向随原单元换线"></td><td class="impact">同向客流共用干线，分流后减少旅客换乘</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="模块化制造、自主对接。交通方式从车型容量固定转向小型单元可分合，运输组织从整车按线运行转向干线合编、支线解编，运输服务从旅客换车转向随原单元换线"><div class="chain future triple"><span class="node"><b>交通方式</b><span class="prior">车型容量固定</span><span class="next">小型单元可分合</span></span><span class="reason"><span>模块化制造</span></span><span class="node"><b>运输组织</b><span class="prior">整车按线运行</span><span class="next long">干线合编、支线解编</span></span><span class="reason"><span>自主对接</span></span><span class="node"><b>运输服务</b><span class="prior">旅客换车</span><span class="next">随原单元换线</span></span></div></div></td><td class="impact">同向客流共用干线，分流后减少旅客换乘</td></tr>
 <tr>
 <td class="event"><span style="display:inline-block">分层立体</span><span style="display:inline-block">交通网络</span><span class="citations"><a href="../../evolution-references.html#F4">[F4]</a><a href="../../evolution-references.html#F5">[F5]</a><a href="../../evolution-references.html#F6">[F6]</a></span></td>
 <td class="dot major">●</td>
 <td class="dot support">○</td>
 <td class="dot support">○</td>
 <td class="dot major">●</td>
-<td class="flow"><img src="images/case_03.svg?v=485587e81c" width="1050" height="154" alt="低空航路规划、立体地下空间开发。交通方式从地面通道为主转向低空、地面、地下分层成网，运输组织从地面客货混行转向分层分流与接续"></td><td class="impact">为快速客运和高频配送提供独立通道，释放地面空间</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="低空航路规划、立体地下空间开发。交通方式从地面通道为主转向低空、地面、地下分层成网，运输组织从地面客货混行转向分层分流与接续"><div class="chain future double"><span class="node"><b>交通方式</b><span class="prior">地面通道为主</span><span class="next long">低空、地面、地下分层成网</span></span><span class="reason"><span>低空航路规划</span><span>立体地下空间开发</span></span><span class="node"><b>运输组织</b><span class="prior">地面客货混行</span><span class="next">分层分流与接续</span></span></div></div></td><td class="impact">为快速客运和高频配送提供独立通道，释放地面空间</td></tr>
 <tr>
 <td class="event"><span style="display:inline-block">载运舱</span><span style="display:inline-block">跨平台换载</span><span class="citations"><a href="../../evolution-references.html#F20">[F20]</a><a href="../../evolution-references.html#F22">[F22]</a></span></td>
 <td class="dot major">●</td>
 <td class="dot support">○</td>
 <td class="dot support">○</td>
 <td class="dot major">●</td>
-<td class="flow"><img src="images/case_04.svg?v=852b877267" width="1050" height="154" alt="轻质材料、标准接口。交通方式从舱体与底盘一体转向标准舱体可转接，运输组织从人货更换载具转向平台接力运送舱体，运输服务从换乘或倒装转向同舱连续运送"></td><td class="impact">同一载运舱可经不同平台接续，减少换乘和重复装卸</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="轻质材料、标准接口。交通方式从舱体与底盘一体转向标准舱体可转接，运输组织从人货更换载具转向平台接力运送舱体，运输服务从换乘或倒装转向同舱连续运送"><div class="chain future triple"><span class="node"><b>交通方式</b><span class="prior">舱体与底盘一体</span><span class="next">标准舱体可转接</span></span><span class="reason"><span>轻质材料</span></span><span class="node"><b>运输组织</b><span class="prior">人货更换载具</span><span class="next">平台接力运送舱体</span></span><span class="reason"><span>标准接口</span></span><span class="node"><b>运输服务</b><span class="prior">换乘或倒装</span><span class="next">同舱连续运送</span></span></div></div></td><td class="impact">同一载运舱可经不同平台接续，减少换乘和重复装卸</td></tr>
 <tr>
 <td class="event"><span style="display:inline-block">交通与能源</span><span style="display:inline-block">网络物理融合</span><span class="citations"><a href="../../evolution-references.html#F18">[F18]</a><a href="../../evolution-references.html#F23">[F23]</a></span></td>
 <td class="dot major">●</td>
 <td class="dot support">○</td>
 <td class="dot major">●</td>
 <td class="dot support">○</td>
-<td class="flow"><img src="images/case_05.svg?v=bd257d3a53" width="1050" height="154" alt="无线供能、分布式储能。交通方式从定点停车补能转向行驶途中受电，运输组织从分别安排充电转向按供电能力排程，运输服务从停车等待充电转向连续运输"></td><td class="impact">沿线储能可补充高峰供电，车辆在途中受电，减少停站时间</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="无线供能、分布式储能。交通方式从定点停车补能转向行驶途中受电，运输组织从分别安排充电转向按供电能力排程，运输服务从停车等待充电转向连续运输"><div class="chain future triple"><span class="node"><b>交通方式</b><span class="prior">定点停车补能</span><span class="next">行驶途中受电</span></span><span class="reason"><span>无线供能</span></span><span class="node"><b>运输组织</b><span class="prior">分别安排充电</span><span class="next">按供电能力排程</span></span><span class="reason"><span>分布式储能</span></span><span class="node"><b>运输服务</b><span class="prior">停车等待充电</span><span class="next">连续运输</span></span></div></div></td><td class="impact">沿线储能可补充高峰供电，车辆在途中受电，减少停站时间</td></tr>
 <tr>
 <td class="event"><span style="display:inline-block">设施自主维护</span><span style="display:inline-block">与容量恢复</span><span class="citations"><a href="../../evolution-references.html#F16">[F16]</a><a href="../../evolution-references.html#F17">[F17]</a></span></td>
 <td class="dot major">●</td>
 <td class="dot major">●</td>
 <td class="dot support">○</td>
 <td class="dot support">○</td>
-<td class="flow"><img src="images/case_06.svg?v=d1ef0f317a" width="1050" height="154" alt="嵌入式感知、模块化构件。交通方式从整体式设施转向带传感器的可换构件，运输组织从定期集中检修转向按损伤程度分段更换"></td><td class="impact">分区维护受损构件，保留其他区段的通行能力</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="嵌入式感知、模块化构件。交通方式从整体式设施转向带传感器的可换构件，运输组织从定期集中检修转向按损伤程度分段更换"><div class="chain future double"><span class="node"><b>交通方式</b><span class="prior">整体式设施</span><span class="next">带传感器的可换构件</span></span><span class="reason"><span>嵌入式感知</span><span>模块化构件</span></span><span class="node"><b>运输组织</b><span class="prior">定期集中检修</span><span class="next">按损伤程度分段更换</span></span></div></div></td><td class="impact">分区维护受损构件，保留其他区段的通行能力</td></tr>
 <tr>
 <td class="event"><span style="display:inline-block">交通与信息</span><span style="display:inline-block">计算网络融合</span><span class="citations"><a href="../../evolution-references.html#F24">[F24]</a><a href="../../evolution-references.html#F25">[F25]</a><a href="../../evolution-references.html#F30">[F30]</a></span></td>
 <td class="dot major">●</td>
 <td class="dot major">●</td>
 <td class="dot support">○</td>
 <td class="dot support">○</td>
-<td class="flow"><img src="images/case_07.svg?v=eaf4db19ae" width="1050" height="154" alt="6G通感融合、低时延光网络。交通方式从车辆使用沿线网络转向车辆参与感知与计算，运输组织从固定节点处理信息转向车路协同处理信息，运输服务从分段获取状态转向跨区连续跟踪"></td><td class="impact">车辆就近处理感知数据，沿线节点接力跟踪跨区运行的载具</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="6G通感融合、低时延光网络。交通方式从车辆使用沿线网络转向车辆参与感知与计算，运输组织从固定节点处理信息转向车路协同处理信息，运输服务从分段获取状态转向跨区连续跟踪"><div class="chain future triple"><span class="node"><b>交通方式</b><span class="prior">车辆使用沿线网络</span><span class="next long">车辆参与感知与计算</span></span><span class="reason"><span>6G<wbr>通感融合</span></span><span class="node"><b>运输组织</b><span class="prior">固定节点处理信息</span><span class="next">车路协同处理信息</span></span><span class="reason"><span>低时延<wbr>光网络</span></span><span class="node"><b>运输服务</b><span class="prior">分段获取状态</span><span class="next">跨区连续跟踪</span></span></div></div></td><td class="impact">车辆就近处理感知数据，沿线节点接力跟踪跨区运行的载具</td></tr>
 <tr class="newgroup">
 <td class="origin" rowspan="5">运输<br>组织</td>
 <td class="event"><span style="display:inline-block">面向服务目标</span><span style="display:inline-block">的运输自主组织</span><span class="citations"><a href="../../evolution-references.html#F8">[F8]</a><a href="../../evolution-references.html#F14">[F14]</a><a href="../../evolution-references.html#F15">[F15]</a></span></td>
@@ -84,35 +101,35 @@
 <td class="dot major">●</td>
 <td class="dot major">●</td>
 <td class="dot major">●</td>
-<td class="flow"><img src="images/case_08.svg?v=07b3c162d4" width="1050" height="154" alt="智能体互联网、交通世界模型。运输组织从逐段下达作业转向智能体按目标协作，运输服务从用户衔接各段转向全程到达或交付"></td><td class="impact">系统可推演接续方案，在授权范围内预留运力、调整接续时刻</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="智能体互联网、交通世界模型。运输组织从逐段下达作业转向智能体按目标协作，运输服务从用户衔接各段转向全程到达或交付"><div class="chain future double"><span class="node"><b>运输组织</b><span class="prior">逐段下达作业</span><span class="next">智能体按目标协作</span></span><span class="reason"><span>智能体互联网</span><span>交通世界模型</span></span><span class="node"><b>运输服务</b><span class="prior">用户衔接各段</span><span class="next">全程到达或交付</span></span></div></div></td><td class="impact">系统可推演接续方案，在授权范围内预留运力、调整接续时刻</td></tr>
 <tr>
 <td class="event"><span style="display:inline-block">开放运输网络</span><span class="citations"><a href="../../evolution-references.html#F12">[F12]</a><a href="../../evolution-references.html#F15">[F15]</a></span></td>
 <td class="dot support">○</td>
 <td class="dot support">○</td>
 <td class="dot major">●</td>
 <td class="dot major">●</td>
-<td class="flow"><img src="images/case_09.svg?v=ae7d6075f5" width="1050" height="154" alt="身份互认、跨主体授权、资源互操作。运输组织从企业内部调度转向跨企业接力承运，交通方式从货物随车中转转向标准单元跨网流转，运输服务从分段托运转向全程连续交付"></td><td class="impact">货物可独立于原载具流转，利用不同网络的剩余运力</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="身份互认、跨主体授权、资源互操作。运输组织从企业内部调度转向跨企业接力承运，交通方式从货物随车中转转向标准单元跨网流转，运输服务从分段托运转向全程连续交付"><div class="chain future triple"><span class="node"><b>运输组织</b><span class="prior">企业内部调度</span><span class="next">跨企业接力承运</span></span><span class="reason"><span>身份互认</span><span>跨主体授权</span></span><span class="node"><b>交通方式</b><span class="prior">货物随车中转</span><span class="next">标准单元跨网流转</span></span><span class="reason"><span>资源互操作</span></span><span class="node"><b>运输服务</b><span class="prior">分段托运</span><span class="next">全程连续交付</span></span></div></div></td><td class="impact">货物可独立于原载具流转，利用不同网络的剩余运力</td></tr>
 <tr>
 <td class="event"><span style="display:inline-block">交通空间与</span><span style="display:inline-block">运输任务</span><span style="display:inline-block">联合组织</span><span class="citations"><a href="../../evolution-references.html#F9">[F9]</a><a href="../../evolution-references.html#A2">[A2]</a><a href="../../evolution-references.html#A5">[A5]</a></span></td>
 <td class="dot support">○</td>
 <td class="dot major">●</td>
 <td class="dot major">●</td>
 <td class="dot major">●</td>
-<td class="flow"><img src="images/case_10.svg?v=fc4135744c" width="1050" height="154" alt="数字化路权、通行时序协商。运输组织从按既定路权选路转向协商时空使用权，运输服务从依据路况预计到达转向约定通行和到达时窗"></td><td class="impact">多项任务共同安排通行顺序，减少对常态集中调控的依赖</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="数字化路权、通行时序协商。运输组织从按既定路权选路转向协商时空使用权，运输服务从依据路况预计到达转向约定通行和到达时窗"><div class="chain future double"><span class="node"><b>运输组织</b><span class="prior">按既定路权选路</span><span class="next">协商时空使用权</span></span><span class="reason"><span>数字化路权</span><span>通行时序协商</span></span><span class="node"><b>运输服务</b><span class="prior">依据路况预计到达</span><span class="next">约定通行和到达时窗</span></span></div></div></td><td class="impact">多项任务共同安排通行顺序，减少对常态集中调控的依赖</td></tr>
 <tr>
 <td class="event"><span style="display:inline-block">固定设施与</span><span style="display:inline-block">移动装备</span><span style="display:inline-block">动态组网</span><span class="citations"><a href="../../evolution-references.html#F8">[F8]</a><a href="../../evolution-references.html#F16">[F16]</a><a href="../../evolution-references.html#F18">[F18]</a></span></td>
 <td class="dot major">●</td>
 <td class="dot major">●</td>
 <td class="dot major">●</td>
 <td class="dot support">○</td>
-<td class="flow"><img src="images/case_11.svg?v=5862340609" width="1050" height="154" alt="标准化接口、移动储能。运输组织从各类资源独立供给转向供需双方协商组网，交通方式从固定站点供给转向移动保障装备接入，运输服务从依赖站点覆盖转向沿途连续保障"></td><td class="impact">移动储能和作业装备可随任务转移，延伸固定设施的服务范围</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="标准化接口、移动储能。运输组织从各类资源独立供给转向供需双方协商组网，交通方式从固定站点供给转向移动保障装备接入，运输服务从依赖站点覆盖转向沿途连续保障"><div class="chain future triple"><span class="node"><b>运输组织</b><span class="prior">各类资源独立供给</span><span class="next">供需双方协商组网</span></span><span class="reason"><span>标准化接口</span></span><span class="node"><b>交通方式</b><span class="prior">固定站点供给</span><span class="next">移动保障装备接入</span></span><span class="reason"><span>移动储能</span></span><span class="node"><b>运输服务</b><span class="prior">依赖站点覆盖</span><span class="next">沿途连续保障</span></span></div></div></td><td class="impact">移动储能和作业装备可随任务转移，延伸固定设施的服务范围</td></tr>
 <tr>
 <td class="event"><span style="display:inline-block">社会经济活动</span><span style="display:inline-block">与交通联合安排</span><span class="citations"><a href="../../evolution-references.html#S6">[S6]</a><a href="../../evolution-references.html#F31">[F31]</a><a href="../../evolution-references.html#F32">[F32]</a></span></td>
 <td class="dot minor">—</td>
 <td class="dot support">○</td>
 <td class="dot major">●</td>
 <td class="dot major">●</td>
-<td class="flow"><img src="images/case_12.svg?v=da76f23a30" width="1050" height="154" alt="共享可调时段、跨系统联合排程。运输组织从按既定日程派车转向活动与行程共同安排，运输服务从适应固定时窗转向协商到达与交付时间"></td><td class="impact">在可接受的时间范围内调整日程和生产节拍，减少等待和运力闲置</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="共享可调时段、跨系统联合排程。运输组织从按既定日程派车转向活动与行程共同安排，运输服务从适应固定时窗转向协商到达与交付时间"><div class="chain future double"><span class="node"><b>运输组织</b><span class="prior">按既定日程派车</span><span class="next">活动与行程共同安排</span></span><span class="reason"><span>共享可调时段</span><span>跨系统联合排程</span></span><span class="node"><b>运输服务</b><span class="prior">适应固定时窗</span><span class="next">协商到达与交付时间</span></span></div></div></td><td class="impact">在可接受的时间范围内调整日程和生产节拍，减少等待和运力闲置</td></tr>
 <tr class="newgroup">
 <td class="origin" rowspan="3">运输<br>服务</td>
 <td class="event"><span style="display:inline-block">客运从位移服务</span><span style="display:inline-block">走向活动保障</span><span class="citations"><a href="../../evolution-references.html#S6">[S6]</a><a href="../../evolution-references.html#F10">[F10]</a><a href="../../evolution-references.html#F19">[F19]</a></span></td>
@@ -120,19 +137,19 @@
 <td class="dot support">○</td>
 <td class="dot major">●</td>
 <td class="dot major">●</td>
-<td class="flow"><img src="images/case_13.svg?v=030a627341" width="1050" height="154" alt="倒排行程、按需派车。运输服务从分段购票转向按活动时间到达，运输组织从按班次安排行程转向协调日程与接续，交通方式从固定接驳线路转向小型载具按需接驳"></td><td class="impact">减少换乘等候，缩短为准时到达预留的时间</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="倒排行程、按需派车。运输服务从分段购票转向按活动时间到达，运输组织从按班次安排行程转向协调日程与接续，交通方式从固定接驳线路转向小型载具按需接驳"><div class="chain future triple"><span class="node"><b>运输服务</b><span class="prior">分段购票</span><span class="next">按活动时间到达</span></span><span class="reason"><span>倒排行程</span></span><span class="node"><b>运输组织</b><span class="prior">按班次安排行程</span><span class="next">协调日程与接续</span></span><span class="reason"><span>按需派车</span></span><span class="node"><b>交通方式</b><span class="prior">固定接驳线路</span><span class="next">小型载具按需接驳</span></span></div></div></td><td class="impact">减少换乘等候，缩短为准时到达预留的时间</td></tr>
 <tr>
 <td class="event"><span style="display:inline-block">货运从订单交付</span><span style="display:inline-block">走向连续供货</span><span class="citations"><a href="../../evolution-references.html#F12">[F12]</a><a href="../../evolution-references.html#F29">[F29]</a></span></td>
 <td class="dot support">○</td>
 <td class="dot support">○</td>
 <td class="dot major">●</td>
 <td class="dot support">○</td>
-<td class="flow"><img src="images/case_14.svg?v=fe4c3cbf9a" width="1050" height="154" alt="消耗预测、滚动配载。运输服务从按订单交货转向保障连续供料，运输组织从库存触发补货转向按消耗节拍发运，交通方式从整批入库中转转向小批量直送工位"></td><td class="impact">在途货物承担部分库存缓冲，降低缺料和积压风险</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="消耗预测、滚动配载。运输服务从按订单交货转向保障连续供料，运输组织从库存触发补货转向按消耗节拍发运，交通方式从整批入库中转转向小批量直送工位"><div class="chain future triple"><span class="node"><b>运输服务</b><span class="prior">按订单交货</span><span class="next">保障连续供料</span></span><span class="reason"><span>消耗预测</span></span><span class="node"><b>运输组织</b><span class="prior">库存触发补货</span><span class="next">按消耗节拍发运</span></span><span class="reason"><span>滚动配载</span></span><span class="node"><b>交通方式</b><span class="prior">整批入库中转</span><span class="next">小批量直送工位</span></span></div></div></td><td class="impact">在途货物承担部分库存缓冲，降低缺料和积压风险</td></tr>
 <tr>
 <td class="event"><span style="display:inline-block">运输与</span><span style="display:inline-block">生产工序融合</span><span class="citations"><a href="../../evolution-references.html#F25">[F25]</a><a href="../../evolution-references.html#F28">[F28]</a></span></td>
 <td class="dot major">●</td>
 <td class="dot major">●</td>
 <td class="dot major">●</td>
 <td class="dot support">○</td>
-<td class="flow"><img src="images/case_15.svg?v=900615f4cd" width="1050" height="154" alt="增材制造、作业机器人。运输服务从完工后发货转向交付时完成加工，运输组织从先生产后运输转向工序与路线协同安排，交通方式从普通载货舱转向移动加工舱"></td><td class="impact">部分检测和加工可在途中完成，缩短生产至交付的总时间</td></tr>
+<td class="flow"><div class="diagram-frame" role="group" aria-label="增材制造、作业机器人。运输服务从完工后发货转向交付时完成加工，运输组织从先生产后运输转向工序与路线协同安排，交通方式从普通载货舱转向移动加工舱"><div class="chain future triple"><span class="node"><b>运输服务</b><span class="prior">完工后发货</span><span class="next">交付时完成加工</span></span><span class="reason"><span>增材制造</span></span><span class="node"><b>运输组织</b><span class="prior">先生产后运输</span><span class="next long">工序与路线协同安排</span></span><span class="reason"><span>作业机器人</span></span><span class="node"><b>交通方式</b><span class="prior">普通载货舱</span><span class="next">移动加工舱</span></span></div></div></td><td class="impact">部分检测和加工可在途中完成，缩短生产至交付的总时间</td></tr>
 </tbody></table></div></main></html>
