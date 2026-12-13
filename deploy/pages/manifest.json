@@ -1,5 +1,5 @@
 {
-  "release": "20261213T092712Z-pages-8c153ff5",
+  "release": "20261213T094151Z-pages-a1940e12",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1151,8 +1151,8 @@
     "technology/evolution-references.html.gz": "cb6ea138043644c31ca4cb0a274dc41f320910f512cdd2336345576b63adeb38",
     "technology/expected-metrics-legacy.html": "3eae77ce2bb35f68bdf184f17468e14c60c1231ae94fca4b83661cb18813b0a7",
     "technology/expected-metrics.html": "3eae77ce2bb35f68bdf184f17468e14c60c1231ae94fca4b83661cb18813b0a7",
-    "technology/freight-scenarios.html": "4b6d51bced8ed00a9bc89a353193a69abcde5c527cc63f0d9466b41b4828f49a",
-    "technology/freight-scenarios.html.gz": "d92e8482675280e19fd52080ae6428438047dd50f71558ba942517b0c0b67393",
+    "technology/freight-scenarios.html": "bcf6c518399983766dcdaaab77f510b018d6e4130d474afab45beacfb5076d26",
+    "technology/freight-scenarios.html.gz": "ff019ce277f4dc250105d1861a1794f6fc05a79df8970d356c211f4a72921272",
     "technology/freight-stage-figures.html": "6a19ba2672d8ae528db1ea52946c3468fbf895a3a7b8189ef6557f42c9f6f338",
     "technology/images/fig00_framework.93c8e6ceade5.png": "93c8e6ceade5da4ad2be1a4e96bd65c8917fdb913605520e038352a15ed62982",
     "technology/images/fig00_framework.93c8e6ceade5.png.gz": "16a42ae00a2a6215ec7466be877b0100289ccb432b2558ded2914c176e7a95fb",
@@ -1453,8 +1453,8 @@
     "technology/images/transport-research-landscape.83c862cd1641.svg": "83c862cd164155cafb4621a2e3b509f4fe874fc08d8fdaadad80c07524b3f855",
     "technology/images/transport-research-landscape.83c862cd1641.svg.gz": "edf13901b6830ad63d1bb0084f331f6410bc106f1c08a1b2df86103b8ad9dbd2",
     "technology/index.html": "4f6488cc1f9031c03bd56b83bbe3d68f93110d9bad493cdb23ab7cc99c5f76ae",
-    "technology/infrastructure-scenarios.html": "27a01ce67a0136df6f0b555e235267230caf84c35a2683841cdd286e36e80513",
-    "technology/infrastructure-scenarios.html.gz": "dbf03500119e957f32c536c5345896fdfa69e26f4118c9243adb649260f51fa2",
+    "technology/infrastructure-scenarios.html": "6a50d7fc9bda422d3671ddbfe481978865f954aa46dbed9d81336e6c6c5b2c24",
+    "technology/infrastructure-scenarios.html.gz": "66acd9abc36c469352d2c59ba548f91d75e97a9041772f41cd3d25850afcd3fe",
     "technology/infrastructure-stage-figures.html": "b44b77af12e326b3d589524163338bacc0c6d6ae299d434af345fad83b58a15d",
     "technology/market-demand-details.html": "c1f42f0035d1f5335b3ee33e9c901ea55e8922f9247cb6dc20a015766ecdbe0f",
     "technology/market-demand-details.html.gz": "263d6d58db3ffd8bcc93711801688a797891a68c1869f7d2cbee51ea526e8255",
@@ -1465,8 +1465,8 @@
     "technology/part-two-overview.html": "8c153ff5db91976a33be6de67ad08a581040933a771d5f3101d0bc35460fe1b7",
     "technology/part-two-overview.html.gz": "6a0aa78af82710418dfaffcda5522c04b2f2e8e25f2fd73e410a75d2b99a81e8",
     "technology/part-two-references.html": "c66fea1e4a064f5a4892a3fa1f819beb0de485f45de2bec0f63309b1249e9026",
-    "technology/passenger-scenarios.html": "b962896766d8faf524d3af3f77987d58844df19a2ca22d406f6d990fcd12016f",
-    "technology/passenger-scenarios.html.gz": "48b83f7bc5bfc4557f786527da411bebd05292bd8340fc51291ba70cbf8267b0",
+    "technology/passenger-scenarios.html": "a1940e129ff16260e657fbd33da916c32a097d3812cd836ea62553f15f7d606d",
+    "technology/passenger-scenarios.html.gz": "fb9b3145367225fc1296e912e1137beb59ea014c88cd55e067862d600866bf48",
     "technology/passenger-stage-figures.html": "a74442aa301116a2fdec128d03e2fa1ee69b34c2919440e3e6dca685657e835d",
     "technology/rd-task-details.html": "d1040909f8f2727903f16ddf581356ab4265c38d3795ec1b9b3253196cdb0ff9",
     "technology/rd-task-details.html.gz": "af815be32dc9706f08f0641a91739b5191c6b811f6573616e62c36eacbea17c5",
@@ -1719,8 +1719,8 @@
     "technology/tables/history/历史交通变革总表.md.gz": "3b2d53a8792937dc65a34c4c3524910407226e2a30b2b49de439e56d696ccdf9",
     "technology/tables/history/历史交通变革总表.png": "6b7e31a234a39a40e3eb637090a4bf0d7d0be78567eae8e481fd6b6fa46ce172",
     "technology/tables/history/历史交通变革总表.png.gz": "b45426378309303ba8c7b91b090f8a28ff7ace2302b290e60eda83b62591c1f3",
-    "technology/traffic-scenarios.html": "3d2c07e7dc3b195e91f215df6d0488513b89ed0c10abf5025b4febf4a1079274",
-    "technology/traffic-scenarios.html.gz": "ac9ae75674ec7e6e78dcb1066710ee4fcd64b03216ebf39af264f9223b44876f",
+    "technology/traffic-scenarios.html": "001e5548a169f191a2194dc2ed8561b3498eacf7d9716c9613263e7aa63b1c54",
+    "technology/traffic-scenarios.html.gz": "4eb43558674352a464949defe0b641863f6233dfde223b1086275111ae052bc7",
     "technology/traffic-stage-figures.html": "ef01c4d043828ff1f713d95aa1edc69c063cf2a64fa2811b5a494a7ce3b3f465"
   }
 }
