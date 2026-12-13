@@ -1,5 +1,5 @@
 {
-  "release": "20261213T080520Z-pages-af7d0ba4",
+  "release": "20261213T080727Z-pages-55a853d1",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1140,11 +1140,11 @@
     "index.html": "a2c1f69042f86f66983836dd29df1812bee5e3f3faf1bfb6041fce6a77613e12",
     "index.html.gz": "f2e325412819432dc53978817a10d684ae70391bd7b385939113ed037c71aa5e",
     "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
-    "technology/evolution-analysis-details.html": "077350ecfc7de24a24f9c9daacaa6546feedceb66e10bb9a77a32f825144a50b",
-    "technology/evolution-analysis-details.html.gz": "3e7ee5379b37aaee70430d02964e98c4b068c08bbdeb40aa396cc4b9c1a89090",
+    "technology/evolution-analysis-details.html": "fd0a2099b93853be01cb76e6223259485c8ef5547e36389b3f7dcb47ad1ec59d",
+    "technology/evolution-analysis-details.html.gz": "5fd47c40d50ff491f9afd15423bd864a7046d6967d751e5d8cc27ceaf94451b4",
     "technology/evolution-framework.html": "4f6488cc1f9031c03bd56b83bbe3d68f93110d9bad493cdb23ab7cc99c5f76ae",
-    "technology/evolution-future.html": "af7d0ba4b9806d1f8021947d7ad915c2d19c63e235e990efb20fff93cc418c4f",
-    "technology/evolution-future.html.gz": "ae70ef41d2a997fedff8c04d80b2f848bbf8ed2ee57b345490c83e5131688b9c",
+    "technology/evolution-future.html": "55a853d16a3be47e85588ab34bd846826406e4f15bacf72063670899d3045407",
+    "technology/evolution-future.html.gz": "697714f8c19918a91f7198a0817e0c352028ea52078da883ba81fb8f0f353f03",
     "technology/evolution-history.html": "7e2d437cc7501835242fc49f0de783be2467b080c80b499c49d823cb24e3db5c",
     "technology/evolution-history.html.gz": "6ef615ab810cb0b2baf484bbdf436e31d777b54ead3f9b5bc2158af671dd3341",
     "technology/evolution-references.html": "63f244ef19de65c6bbca9994e27816c415a4172aa4ba785bc277dd2b349edf64",
