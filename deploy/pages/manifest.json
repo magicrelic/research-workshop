@@ -1,5 +1,5 @@
 {
-  "release": "20261213T140531Z-pages-3b0a961d",
+  "release": "20261213T140612Z-pages-00610d9a",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1543,8 +1543,8 @@
     "technology/research-map-complete.html": "5648f48bd6b383db76fca7223013b80d05285d188a3452c0d4a82db92298331a",
     "technology/research-map-complete.html.gz": "f85cb9ae4249eea463c18861465c12579b34c5d62d337c59c79eadebdf2066ee",
     "technology/research-map-indicator-links.html": "70eb6b87caeeacc2d0bf35ab54b1562426d49f311890ad8ebd920a3e0c6ac2d0",
-    "technology/research-map-model.html": "3b0a961d2d24fefb798b55d69f7155b4d367c4153978661320d6521702c462cd",
-    "technology/research-map-model.html.gz": "808408b46fdb23ae89c49c1b0692979cba259dc9c15f06cebcd885cef775143b",
+    "technology/research-map-model.html": "00610d9a71b4f42d1f65607e5cb1ef084648aaf15e10fee4a94122a5557794a4",
+    "technology/research-map-model.html.gz": "041f302bb18df9d02524f251f14ba545f05d7056d531b62698ffac544174efc9",
     "technology/research-map.html": "69dc48bf0d601166bb49f2de10cb5cfa9ec9759c5e1a9af83c9b5346214e5e77",
     "technology/research-map.html.gz": "55b7bc17a330dc9814ed8e6e74a7ab5ce14da3fe30d0bd53e8192e59ee8ffec0",
     "technology/research-tables.3dc92914acf5.css": "3dc92914acf5e6353764fafc97f918d7a975206460173de762109ad3e96f6b41",
