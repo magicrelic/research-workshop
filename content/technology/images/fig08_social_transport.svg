@@ -1,1 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="635" viewBox="0 0 1320 635" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif"><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9Z" fill="#315d88"/></marker><marker id="teal" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9Z" fill="#14857c"/></marker></defs><rect width="1320" height="635" fill="white"/><rect x="35" y="15" width="1250" height="108" rx="9" fill="#edf3f9" stroke="#315d88" stroke-width="1.5" /><text x="660" y="48" font-size="29" font-weight="700" fill="#315d88" text-anchor="middle">技术进步与产业变革</text><rect x="55" y="66" width="280" height="42" rx="5" fill="#ffffff" stroke="#b6c9dc" stroke-width="1.5" /><text x="195" y="94" font-size="23" font-weight="500" fill="#25394e" text-anchor="middle">物理条件</text><rect x="365" y="66" width="280" height="42" rx="5" fill="#ffffff" stroke="#b6c9dc" stroke-width="1.5" /><text x="505" y="94" font-size="23" font-weight="500" fill="#25394e" text-anchor="middle">信息与计算条件</text><rect x="675" y="66" width="280" height="42" rx="5" fill="#ffffff" stroke="#b6c9dc" stroke-width="1.5" /><text x="815" y="94" font-size="23" font-weight="500" fill="#25394e" text-anchor="middle">组织运行方式</text><rect x="985" y="66" width="280" height="42" rx="5" fill="#ffffff" stroke="#b6c9dc" stroke-width="1.5" /><text x="1125" y="94" font-size="23" font-weight="500" fill="#25394e" text-anchor="middle">标准与制度规则</text><path d="M330 124 V158" fill="none" stroke="#315d88" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#arr)" /><path d="M990 124 V158" fill="none" stroke="#315d88" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#arr)" /><rect x="40" y="160" width="540" height="270" rx="9" fill="#f5f8fc" stroke="#315d88" stroke-width="1.5" /><rect x="740" y="160" width="540" height="270" rx="9" fill="#f5f8fc" stroke="#315d88" stroke-width="1.5" /><text x="310" y="202" font-size="30" font-weight="700" fill="#315d88" text-anchor="middle">社会经济活动 A</text><text x="1010" y="202" font-size="30" font-weight="700" fill="#315d88" text-anchor="middle">交通运输系统 T</text><text x="310" y="244" font-size="25" font-weight="500" fill="#25394e" text-anchor="middle">弹性工作与跨区域生活</text><text x="310" y="284" font-size="25" font-weight="500" fill="#25394e" text-anchor="middle">虚实融合与远程协作</text><text x="310" y="324" font-size="25" font-weight="500" fill="#25394e" text-anchor="middle">柔性生产与分布式制造</text><text x="310" y="364" font-size="25" font-weight="500" fill="#25394e" text-anchor="middle">即时消费与小批量供货</text><text x="310" y="404" font-size="25" font-weight="500" fill="#25394e" text-anchor="middle">分布式能源与储能共享</text><rect x="760" y="222" width="500" height="59" rx="5" fill="#ffffff" stroke="#b6c9dc" stroke-width="1.5" /><text x="1010" y="245" font-size="23" font-weight="700" fill="#315d88" text-anchor="middle">交通方式</text><text x="1010" y="270" font-size="21" font-weight="500" fill="#25394e" text-anchor="middle">载运单元可组合，交通空间分层利用</text><rect x="760" y="289" width="500" height="59" rx="5" fill="#ffffff" stroke="#b6c9dc" stroke-width="1.5" /><text x="1010" y="312" font-size="23" font-weight="700" fill="#315d88" text-anchor="middle">运输组织</text><text x="1010" y="337" font-size="21" font-weight="500" fill="#25394e" text-anchor="middle">运力、生产节拍与能源供给协同安排</text><rect x="760" y="356" width="500" height="59" rx="5" fill="#ffffff" stroke="#b6c9dc" stroke-width="1.5" /><text x="1010" y="379" font-size="23" font-weight="700" fill="#315d88" text-anchor="middle">运输服务</text><text x="1010" y="404" font-size="21" font-weight="500" fill="#25394e" text-anchor="middle">保障个人活动衔接与生产连续供料</text><path d="M580 248 H740" fill="none" stroke="#315d88" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#arr)" /><text x="660" y="232" font-size="21" font-weight="600" fill="#315d88" text-anchor="middle">需求牵引</text><path d="M740 360 H580" fill="none" stroke="#315d88" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#arr)" /><text x="660" y="343" font-size="21" font-weight="600" fill="#315d88" text-anchor="middle">能力反馈</text><path d="M310 430 V454 H660 V475" fill="none" stroke="#315d88" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#arr)" /><path d="M1010 430 V454 H660" fill="none" stroke="#315d88" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"   /><rect x="270" y="477" width="780" height="77" rx="9" fill="#eaf6f3" stroke="#14857c" stroke-width="1.5" /><text x="660" y="508" font-size="30" font-weight="700" fill="#14857c" text-anchor="middle">客货运输流 F</text><text x="660" y="537" font-size="24" font-weight="500" fill="#25394e" text-anchor="middle">需求规模、时空分布、方式选择及流动格局</text><path d="M270 515 H14 V294 H38" fill="none" stroke="#14857c" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#teal)" stroke-dasharray="6 5"/><path d="M1050 515 H1306 V294 H1282" fill="none" stroke="#14857c" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#teal)" stroke-dasharray="6 5"/><text x="660" y="599" font-size="24" font-weight="500" fill="#5a7187" text-anchor="middle">可靠出行扩大活动范围，连续供货改变库存配置与生产布局</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="714" viewBox="0 0 1440 714" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">需求与使能技术如何推动交通系统变革</title>
+<desc id="desc">生产生活需求提出新的服务要求，使能技术拓展交通供给能力。物理能力、信息与计算能力、组织能力的边界随之变化，推动交通方式、运输组织和运输服务相互牵引。标准与制度决定资源使用和协作的条件。</desc>
+<defs>
+  <marker id="arr" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" refX="10" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 1 11 6 0 11Z" fill="#577995"/></marker>
+  <style>
+    text{fill:#203f55;font-size:24px}
+    .h{font-weight:700;font-size:31px}
+    .sub{font-weight:650;font-size:27px}
+    .demand{fill:#285a83}.tech{fill:#056e70}
+    .connector{fill:none;stroke:#577995;stroke-width:3;marker-end:url(#arr)}
+    .key{font-weight:650}
+    .caption{font-size:23px;fill:#3e5b70}
+  </style>
+</defs>
+<rect width="1440" height="714" fill="white"/>
+<rect x="4" y="4" width="699" height="235" rx="10" fill="#f4f8fc" stroke="#b5cde1" stroke-width="2"/>
+<rect x="737" y="4" width="699" height="235" rx="10" fill="#f0f8f7" stroke="#a3cfcc" stroke-width="2"/>
+<g text-anchor="middle">
+  <text x="353" y="48" class="h demand">需求驱动</text>
+  <text x="1087" y="48" class="h tech">使能技术驱动</text>
+</g>
+<path d="M29 67H678" stroke="#c8d9e9" stroke-width="2"/>
+<path d="M762 67H1411" stroke="#bbdbd6" stroke-width="2"/>
+<g>
+  <text x="39" y="105" class="demand key">人的活动</text><text x="239" y="105">跨区域出行、可靠接续与准时到达</text>
+  <text x="39" y="144" class="demand key">生产与供应链</text><text x="239" y="144">柔性生产、低库存与连续供料</text>
+  <text x="39" y="183" class="demand key">消费与公共服务</text><text x="239" y="183">即时配送、个性化出行与普惠服务</text>
+  <text x="39" y="222" class="demand key">社会运行</text><text x="239" y="222">安全可靠、节约能源与降低成本</text>
+  <text x="771" y="105" class="tech key">材料与制造</text><text x="998" y="105">轻质高强材料、增材制造、机器人</text>
+  <text x="771" y="144" class="tech key">能源与动力</text><text x="998" y="144">高比能电池、无线供能、新型动力</text>
+  <text x="771" y="183" class="tech key">空间开发</text><text x="998" y="183">低空飞行、地下空间开发与建造</text>
+  <text x="771" y="222" class="tech key">信息与智能</text><text x="998" y="222">通感融合、新型计算、人工智能</text>
+</g>
+<path d="M353 240V264H1087V240" stroke="#577995" stroke-width="3" fill="none"/>
+<path class="connector" d="M720 264V290"/>
+<rect x="4" y="294" width="1432" height="195" rx="10" fill="#f4f7fa" stroke="#b6c8d6" stroke-width="2"/>
+<g text-anchor="middle">
+  <text class="h" x="720" y="339">交通系统能力边界的变化</text>
+  <path d="M480 359V432M960 359V432" stroke="#c6d7e2" stroke-width="2"/>
+  <text class="sub demand" x="242" y="384">物理能力</text>
+  <text class="sub demand" x="720" y="384">信息与计算能力</text>
+  <text class="sub demand" x="1198" y="384">组织能力</text>
+  <text class="caption" x="242" y="423">载运容量可组合，通行空间可拓展</text>
+  <text class="caption" x="720" y="423">跨域感知状态，提前推演方案</text>
+  <text class="caption" x="1198" y="423">跨主体调用资源，共同安排任务</text>
+  <rect x="22" y="439" width="1396" height="40" rx="5" fill="#e4edf5"/>
+  <text class="caption" x="720" y="468"><tspan class="key">标准与制度</tspan>　明确接口、资源使用权、授权范围和履约责任</text>
+</g>
+<path class="connector" d="M720 490V535"/>
+<rect x="4" y="539" width="1432" height="171" rx="10" fill="#f0f8f7" stroke="#a3cfcc" stroke-width="2"/>
+<g text-anchor="middle">
+  <text class="h tech" x="720" y="585">交通系统的结构性变革</text>
+  <text class="sub tech" x="242" y="637">交通方式变革</text>
+  <text class="sub tech" x="720" y="637">运输组织变革</text>
+  <text class="sub tech" x="1198" y="637">运输服务变革</text>
+  <path class="connector" marker-start="url(#arr)" d="M368 627H594"/>
+  <path class="connector" marker-start="url(#arr)" d="M846 627H1072"/>
+  <text x="242" y="681">模块化载运，立体通行</text>
+  <text x="720" y="681">按需组合运力，跨系统协商</text>
+  <text x="1198" y="681">保障活动衔接和生产连续运行</text>
+</g>
+</svg>

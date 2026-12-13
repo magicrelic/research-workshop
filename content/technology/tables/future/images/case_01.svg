@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="154" viewBox="0 0 1050 154" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle" role="img" aria-label="原生无人载运装备"><title>原生无人载运装备</title><desc>交通方式从驾驶员随车操作转向限定域自主载运，运输组织从逐车配备驾驶员转向远程监护多车作业</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="154" viewBox="0 0 1050 154" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle" role="img" aria-label="原生无人载运装备"><title>原生无人载运装备</title><desc>交通方式从驾驶员随车操作转向限定域自主载运，运输组织从逐车配备驾驶员转向车队集中值守</desc>
 <rect x="23" y="2" width="360" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
 <text x="203" y="33" font-size="25" font-weight="650" fill="#2c567d">交通方式</text>
 <text x="203" y="72" font-size="27" font-weight="450" fill="#5a6f82">驾驶员随车操作</text>
@@ -8,7 +8,7 @@
 <text x="847" y="33" font-size="25" font-weight="650" fill="#2c567d">运输组织</text>
 <text x="847" y="72" font-size="27" font-weight="450" fill="#5a6f82">逐车配备驾驶员</text>
 <path d="M847 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
-<text x="847" y="136" font-size="31" font-weight="750" fill="#1e4d76">远程监护多车作业</text>
-<text x="525" y="73" font-size="25" font-weight="550" fill="#2c567d">人车分离</text>
+<text x="847" y="136" font-size="31" font-weight="750" fill="#1e4d76">车队集中值守</text>
+<text x="525" y="73" font-size="25" font-weight="550" fill="#2c567d">远程接管与监督</text>
 <path stroke="#2c567d" stroke-width="3" d="M393 93H647"/><path fill="#2c567d" d="M657 93l-16 -8v16z"/>
 </svg>

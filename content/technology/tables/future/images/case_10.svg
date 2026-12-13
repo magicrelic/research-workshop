@@ -1,21 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="154" viewBox="0 0 1050 154" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle" role="img" aria-label="固定设施与移动装备动态组网"><title>固定设施与移动装备动态组网</title><desc>运输组织从各类资源独立供给转向供需双方协商组网，交通方式从固定站点供给转向车载储能与算力接入，运输服务从依赖站点覆盖转向沿途连续保障</desc>
-<rect x="4" y="2" width="258" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
-<text x="133" y="33" font-size="25" font-weight="650" fill="#2c567d">运输组织</text>
-<text x="133" y="72" font-size="27" font-weight="450" fill="#5a6f82">各类资源独立供给</text>
-<path d="M133 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
-<text x="133" y="136" font-size="30" font-weight="750" fill="#1e4d76">供需双方协商组网</text>
-<rect x="396" y="2" width="258" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
-<text x="525" y="33" font-size="25" font-weight="650" fill="#2c567d">交通方式</text>
-<text x="525" y="72" font-size="27" font-weight="450" fill="#5a6f82">固定站点供给</text>
-<path d="M525 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
-<text x="525" y="136" font-size="26" font-weight="750" fill="#1e4d76">车载储能与算力接入</text>
-<text x="329" y="73" font-size="25" font-weight="550" fill="#2c567d">按需接入</text>
-<path stroke="#2c567d" stroke-width="3" d="M272 93H376"/><path fill="#2c567d" d="M386 93l-16 -8v16z"/>
-<rect x="788" y="2" width="258" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
-<text x="917" y="33" font-size="25" font-weight="650" fill="#2c567d">运输服务</text>
-<text x="917" y="72" font-size="27" font-weight="450" fill="#5a6f82">依赖站点覆盖</text>
-<path d="M917 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
-<text x="917" y="136" font-size="31" font-weight="750" fill="#1e4d76">沿途连续保障</text>
-<text x="721" y="73" font-size="25" font-weight="550" fill="#2c567d">补足覆盖</text>
-<path stroke="#2c567d" stroke-width="3" d="M664 93H768"/><path fill="#2c567d" d="M778 93l-16 -8v16z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="154" viewBox="0 0 1050 154" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle" role="img" aria-label="交通空间与运输任务联合组织"><title>交通空间与运输任务联合组织</title><desc>运输组织从按既定路权选路转向协商时空使用权，运输服务从依据路况预计到达转向约定通行和到达时窗</desc>
+<rect x="23" y="2" width="360" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
+<text x="203" y="33" font-size="25" font-weight="650" fill="#2c567d">运输组织</text>
+<text x="203" y="72" font-size="27" font-weight="450" fill="#5a6f82">按既定路权选路</text>
+<path d="M203 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
+<text x="203" y="136" font-size="31" font-weight="750" fill="#1e4d76">协商时空使用权</text>
+<rect x="667" y="2" width="360" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
+<text x="847" y="33" font-size="25" font-weight="650" fill="#2c567d">运输服务</text>
+<text x="847" y="72" font-size="27" font-weight="450" fill="#5a6f82">依据路况预计到达</text>
+<path d="M847 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
+<text x="847" y="136" font-size="31" font-weight="750" fill="#1e4d76">约定通行和到达时窗</text>
+<text x="525" y="73" font-size="25" font-weight="550" fill="#2c567d">同步确定路径与时序</text>
+<path stroke="#2c567d" stroke-width="3" d="M393 93H647"/><path fill="#2c567d" d="M657 93l-16 -8v16z"/>
 </svg>

@@ -1,21 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="154" viewBox="0 0 1050 154" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle" role="img" aria-label="开放运输网络"><title>开放运输网络</title><desc>运输组织从企业内部调度转向跨企业接力承运，交通方式从货物随车中转转向标准单元跨网流转，运输服务从分段托运转向全程连续交付</desc>
-<rect x="4" y="2" width="258" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
-<text x="133" y="33" font-size="25" font-weight="650" fill="#2c567d">运输组织</text>
-<text x="133" y="72" font-size="27" font-weight="450" fill="#5a6f82">企业内部调度</text>
-<path d="M133 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
-<text x="133" y="136" font-size="31" font-weight="750" fill="#1e4d76">跨企业接力承运</text>
-<rect x="396" y="2" width="258" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
-<text x="525" y="33" font-size="25" font-weight="650" fill="#2c567d">交通方式</text>
-<text x="525" y="72" font-size="27" font-weight="450" fill="#5a6f82">货物随车中转</text>
-<path d="M525 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
-<text x="525" y="136" font-size="30" font-weight="750" fill="#1e4d76">标准单元跨网流转</text>
-<text x="329" y="73" font-size="25" font-weight="550" fill="#2c567d">接口互认</text>
-<path stroke="#2c567d" stroke-width="3" d="M272 93H376"/><path fill="#2c567d" d="M386 93l-16 -8v16z"/>
-<rect x="788" y="2" width="258" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
-<text x="917" y="33" font-size="25" font-weight="650" fill="#2c567d">运输服务</text>
-<text x="917" y="72" font-size="27" font-weight="450" fill="#5a6f82">分段托运</text>
-<path d="M917 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
-<text x="917" y="136" font-size="31" font-weight="750" fill="#1e4d76">全程连续交付</text>
-<text x="721" y="73" font-size="25" font-weight="550" fill="#2c567d">整体换装</text>
-<path stroke="#2c567d" stroke-width="3" d="M664 93H768"/><path fill="#2c567d" d="M778 93l-16 -8v16z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="154" viewBox="0 0 1050 154" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle" role="img" aria-label="面向服务目标的运输自主组织"><title>面向服务目标的运输自主组织</title><desc>运输组织从逐段下达作业转向智能体按目标协作，运输服务从用户衔接各段转向全程到达或交付</desc>
+<rect x="23" y="2" width="360" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
+<text x="203" y="33" font-size="25" font-weight="650" fill="#2c567d">运输组织</text>
+<text x="203" y="72" font-size="27" font-weight="450" fill="#5a6f82">逐段下达作业</text>
+<path d="M203 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
+<text x="203" y="136" font-size="31" font-weight="750" fill="#1e4d76">智能体按目标协作</text>
+<rect x="667" y="2" width="360" height="150" rx="8" fill="#f1f6fa" stroke="#b7ccdd" stroke-width="2"/>
+<text x="847" y="33" font-size="25" font-weight="650" fill="#2c567d">运输服务</text>
+<text x="847" y="72" font-size="27" font-weight="450" fill="#5a6f82">用户衔接各段</text>
+<path d="M847 82v17m-7 -7l7 7 7 -7" fill="none" stroke="#7997af" stroke-width="2.5"/>
+<text x="847" y="136" font-size="31" font-weight="750" fill="#1e4d76">全程到达或交付</text>
+<text x="525" y="73" font-size="25" font-weight="550" fill="#2c567d">资源预留与改配</text>
+<path stroke="#2c567d" stroke-width="3" d="M393 93H647"/><path fill="#2c567d" d="M657 93l-16 -8v16z"/>
 </svg>
