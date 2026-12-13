@@ -56,14 +56,6 @@ document.querySelectorAll('[data-scenario-switcher]').forEach((switcher, index) 
   }
 
   function alignTechnicalTip(y) {
-    if (activePoint?.dataset.researchPrimary) {
-      const margin = 12;
-      technicalTip.style.maxHeight = (window.innerHeight - 2 * margin) + 'px';
-      const height = technicalTip.offsetHeight;
-      const top = Math.min(y - height / 2, window.innerHeight - height - margin);
-      technicalTip.style.top = Math.max(margin, top) + 'px';
-      return;
-    }
     technicalTip.style.top = y + 'px';
     technicalTip.style.maxHeight = Math.max(0, Math.min(520, window.innerHeight - y - 12)) + 'px';
   }
@@ -100,11 +92,9 @@ document.querySelectorAll('[data-scenario-switcher]').forEach((switcher, index) 
       const details = document.createElement('dl');
       details.className = 'research-details';
       const fields = [
-        ['stage', '阶段'], ['change', '场景变化'], ['need', '新增需求'],
-        ['problem', '技术问题'], ['technologies', '关键技术'], ['outcome', '研发产出']
+        ['technologies', '关联技术'], ['problem', '技术问题'], ['outcome', '研发产出']
       ];
       for (const [key, name] of fields) {
-        if (!research[key]) continue;
         const term = document.createElement('dt');
         term.textContent = name;
         const description = document.createElement('dd');
@@ -119,11 +109,7 @@ document.querySelectorAll('[data-scenario-switcher]').forEach((switcher, index) 
         } else {
           description.textContent = research[key];
         }
-        if (point.dataset.researchPrimary && key === 'technologies') {
-          details.prepend(term, description);
-        } else {
-          details.append(term, description);
-        }
+        details.append(term, description);
       }
       technicalTip.append(details);
     } else {
