@@ -657,6 +657,7 @@
 <text x="284" y="435" text-anchor="middle" font-size="28" font-weight="700" fill="#405f77" >分段提供载运与作业服务</text>
 <path d="M18 470H550" fill="none" stroke="#cddce5" stroke-width="1.5" />
 </g>
+<text x="814" y="324" text-anchor="middle" font-size="30" font-weight="700" fill="#006e70">第一次跃迁</text>
 <path d="M695 337L918 337" fill="none" stroke="#70a9aa" stroke-width="3.2" />
 <path transform="translate(933 337) rotate(0) scale(1.5)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#70a9aa"/>
 <g transform="translate(822 0) scale(1)" >
@@ -665,6 +666,7 @@
 <text x="284" y="435" text-anchor="middle" font-size="28" font-weight="700" fill="#006e70" >保障全程到达与按时交付</text>
 <path d="M18 470H550" fill="none" stroke="#cddce5" stroke-width="1.5" />
 </g>
+<text x="1398" y="324" text-anchor="middle" font-size="30" font-weight="700" fill="#533d9c">第二次跃迁</text>
 <path d="M1279 337L1502 337" fill="none" stroke="#9c8acb" stroke-width="3.2" />
 <path transform="translate(1517 337) rotate(0) scale(1.5)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#9c8acb"/>
 <g transform="translate(1406 0) scale(1)" >
