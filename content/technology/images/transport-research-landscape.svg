@@ -155,32 +155,32 @@
 <path d="M802 628H842" stroke="#6788a1" stroke-width="2.6" fill="none" marker-end="url(#b)"/>
 <text x="123" y="635.0" text-anchor="middle" fill="#305e81" font-weight="700" font-size="21.5">交通运行机理</text>
 <rect x="207" y="594" width="582" height="68" rx="5" fill="#ffffff" stroke="#a6d0ca" stroke-width="1.6"/>
-<path d="M486 612v32" stroke="#a6d0ca" stroke-width="1.6" fill="none"/>
-<text x="346" y="636" text-anchor="middle" fill="#006e71" font-weight="620" font-size="21.5">混合交通流动力学</text>
-<text x="637" y="636" text-anchor="middle" fill="#006e71" font-weight="620" font-size="21.5">需求响应与运力匹配建模</text>
+<path d="M455 612v32" stroke="#a6d0ca" stroke-width="1.6" fill="none"/>
+<text x="331" y="636" text-anchor="middle" fill="#006e71" font-weight="620" font-size="21.5">人机混合交通流协调</text>
+<text x="622" y="636" text-anchor="middle" fill="#006e71" font-weight="620" font-size="21.5">大规模需求响应与多方资源协调</text>
 <rect x="855" y="594" width="582" height="68" rx="5" fill="#ffffff" stroke="#cfc4eb" stroke-width="1.6"/>
 <path d="M1134 612v32" stroke="#cfc4eb" stroke-width="1.6" fill="none"/>
-<text x="994" y="636" text-anchor="middle" fill="#59419e" font-weight="620" font-size="21.5">跨系统耦合建模</text>
-<text x="1285" y="636" text-anchor="middle" fill="#59419e" font-weight="620" font-size="21.5">群体行为与秩序演化</text>
+<text x="994" y="636" text-anchor="middle" fill="#59419e" font-weight="620" font-size="21.5">跨系统运行机理</text>
+<text x="1285" y="636" text-anchor="middle" fill="#59419e" font-weight="620" font-size="21.5">跨系统耦合演化</text>
 <rect x="54" y="670" width="138" height="72" rx="4" fill="#f1f6f9" stroke="none" stroke-width="1.6"/>
 <path d="M802 706H842" stroke="#6788a1" stroke-width="2.6" fill="none" marker-end="url(#b)"/>
 <text x="123" y="713.0" text-anchor="middle" fill="#305e81" font-weight="700" font-size="21.5">计算与智能</text>
 <rect x="207" y="672" width="582" height="68" rx="5" fill="#ffffff" stroke="#a6d0ca" stroke-width="1.6"/>
 <path d="M486 690v32" stroke="#a6d0ca" stroke-width="1.6" fill="none"/>
 <text x="346" y="714" text-anchor="middle" fill="#006e71" font-weight="620" font-size="21.5">交通世界模型</text>
-<text x="637" y="714" text-anchor="middle" fill="#006e71" font-weight="620" font-size="21.5">任务编排与专业求解</text>
+<text x="637" y="714" text-anchor="middle" fill="#006e71" font-weight="620" font-size="21.5">智能体互联网</text>
 <rect x="855" y="672" width="582" height="68" rx="5" fill="#ffffff" stroke="#cfc4eb" stroke-width="1.6"/>
 <path d="M1134 690v32" stroke="#cfc4eb" stroke-width="1.6" fill="none"/>
-<text x="994" y="714" text-anchor="middle" fill="#59419e" font-weight="620" font-size="21.5">多智能体分布式求解</text>
-<text x="1285" y="714" text-anchor="middle" fill="#59419e" font-weight="620" font-size="21.5">资源承诺与冲突消解</text>
+<text x="994" y="714" text-anchor="middle" fill="#59419e" font-weight="620" font-size="21.5">跨系统智能体分组协商</text>
+<text x="1285" y="714" text-anchor="middle" fill="#59419e" font-weight="620" font-size="21.5">跨系统资源动态重构</text>
 <rect x="54" y="748" width="138" height="72" rx="4" fill="#f1f6f9" stroke="none" stroke-width="1.6"/>
 <path d="M802 784H842" stroke="#6788a1" stroke-width="2.6" fill="none" marker-end="url(#b)"/>
 <text x="123" y="778.0" text-anchor="middle" fill="#305e81" font-weight="700" font-size="21.5">虚实融合</text>
 <text x="123" y="804.0" text-anchor="middle" fill="#305e81" font-weight="700" font-size="21.5">训练与验证</text>
 <rect x="207" y="750" width="582" height="68" rx="5" fill="#ffffff" stroke="#a6d0ca" stroke-width="1.6"/>
 <path d="M486 768v32" stroke="#a6d0ca" stroke-width="1.6" fill="none"/>
-<text x="346" y="792" text-anchor="middle" fill="#006e71" font-weight="620" font-size="21.5">全程任务闭环训练</text>
-<text x="637" y="792" text-anchor="middle" fill="#006e71" font-weight="620" font-size="21.5">虚实一致性校验</text>
+<text x="346" y="792" text-anchor="middle" fill="#006e71" font-weight="620" font-size="21.5">多智能体闭环训练</text>
+<text x="637" y="792" text-anchor="middle" fill="#006e71" font-weight="620" font-size="21.5">系统级在环测评</text>
 <rect x="855" y="750" width="582" height="68" rx="5" fill="#ffffff" stroke="#cfc4eb" stroke-width="1.6"/>
 <path d="M1134 768v32" stroke="#cfc4eb" stroke-width="1.6" fill="none"/>
 <text x="994" y="792" text-anchor="middle" fill="#59419e" font-weight="620" font-size="21.5">跨系统联合推演</text>
