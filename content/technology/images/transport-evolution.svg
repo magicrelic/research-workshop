@@ -1,5 +1,5 @@
-<svg class="te-chart" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2000" height="1036" viewBox="0 0 2000 1036" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="group" aria-label="交通系统三个自主阶段对比" aria-describedby="desc">
-<desc id="desc">社会经济活动与物理、信息与计算、组织运行、标准与制度规则四类条件共同驱动交通变革。交通方式、运输组织与运输服务相互牵引。交通由单项作业自主执行，走向完整任务自主履约，进而由交通、社会、制造和能源系统协商配置资源。</desc>
+<svg class="te-chart" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2000" height="1231" viewBox="0 0 2000 1231" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="group" aria-label="交通系统三个自主阶段对比" aria-describedby="desc">
+<desc id="desc">社会经济活动、四类变革条件和交通系统相互影响。交通方式、运输组织与运输服务相互牵引。交通由单项作业自主执行，走向完整任务自主履约，进而由交通、社会、制造和能源系统协商配置资源。</desc>
 <defs>
 <g id="plane">
 <path d="M-39 2L-23 -2L-7 -4L-27 -24L-17 -24L11 -5Q34 -5 41 0Q40 6 10 5L-12 19H-21L-7 5L-33 5L-43 -8L-37 -8Z" fill="currentColor" stroke="white" stroke-width="1.5"/><path d="M27 -1L33 1" stroke="white" stroke-width="2.3"/>
@@ -279,62 +279,87 @@
 <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fcfbff" stop-opacity="0"/><stop offset="1" stop-color="#e6e4f8"/></linearGradient>
 <linearGradient id="street" x1="0" y1="0" x2="0.25" y2="1"><stop stop-color="#e7f1f6"/><stop offset="1" stop-color="#c8dbe6"/></linearGradient>
 <linearGradient id="tube" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#475974"/><stop offset="1" stop-color="#2e425e"/></linearGradient></defs>
-<rect x="0" y="0" width="2000" height="1036" fill="#ffffff" rx="0" stroke="none" stroke-width="1" />
-<g transform="translate(0 -72) scale(1)" >
-<rect x="25" y="86" width="1950" height="77" fill="#faf5eb" rx="12" stroke="none" stroke-width="1" />
-<text x="123" y="134" text-anchor="middle" font-size="28" font-weight="700" fill="#815228" >社会经济活动</text>
-<g transform="translate(273 124) scale(1.03)" >
-<circle cx="-8" cy="-9" r="6" fill="none" stroke="#986930" stroke-width="2.7"/>
-<path d="M-19 15V10Q-19 1 -9 1Q-5 1 -3 2" fill="none" stroke="#986930" stroke-width="2.8" />
-<circle cx="10" cy="6" r="11" fill="none" stroke="#986930" stroke-width="2.6"/>
-<path d="M10 0V6L15 9" fill="none" stroke="#986930" stroke-width="2.8" />
-</g>
-<text x="315" y="134" text-anchor="start" font-size="27" font-weight="600" fill="#73502d" >跨城工作与生活</text>
-<g transform="translate(704 124) scale(1.03)" >
-<path d="M0 -14L-16 11H16ZM-16 11L0 1L16 11M0 1V-14" fill="none" stroke="#986930" stroke-width="2.8" />
-<circle cx="0" cy="-14" r="4.7" fill="white" stroke="#986930" stroke-width="2.3"/>
-<circle cx="-16" cy="11" r="4.7" fill="white" stroke="#986930" stroke-width="2.3"/>
-<circle cx="16" cy="11" r="4.7" fill="white" stroke="#986930" stroke-width="2.3"/>
-<circle cx="0" cy="1" r="4.7" fill="white" stroke="#986930" stroke-width="2.3"/>
-</g>
-<text x="746" y="134" text-anchor="start" font-size="27" font-weight="600" fill="#73502d" >跨地域人机协作</text>
-<g transform="translate(1135 124) scale(1.03)" >
-<path d="M-20 15V-4L-6 -12V-4L8 -12V-4L12 -6V-18H18L20 15Z M-13 5V9M-5 5V9M3 5V9M11 5V9" fill="none" stroke="#986930" stroke-width="2.8" />
-</g>
-<text x="1177" y="134" text-anchor="start" font-size="27" font-weight="600" fill="#73502d" >个性化定制生产</text>
-<g transform="translate(1566 124) scale(1.03)" >
-<path d="M-17 14V-13H16V14ZM-9 -19H8" fill="none" stroke="#986930" stroke-width="2.8" />
-<path d="M2 -10L-6 2H-1L-3 11L7 -3H2Z" fill="#986930" stroke="none" stroke-width="1" />
-</g>
-<text x="1608" y="134" text-anchor="start" font-size="27" font-weight="600" fill="#73502d" >分布式能源共享</text>
-<text x="123" y="239" text-anchor="middle" font-size="28" font-weight="700" fill="#16354c" >变革条件</text>
-<circle cx="273" cy="211" r="23" fill="#e4eff6" stroke="none" stroke-width="1"/>
-<text x="273" y="220" text-anchor="middle" font-size="25" font-weight="800" fill="#376487" >P</text>
-<text x="315" y="221" text-anchor="start" font-size="27" font-weight="700" fill="#16354c" >物理条件</text>
-<path d="M658 187v49" fill="none" stroke="#cddce5" stroke-width="1.8" />
-<circle cx="704" cy="211" r="23" fill="#e4eff6" stroke="none" stroke-width="1"/>
-<text x="704" y="220" text-anchor="middle" font-size="25" font-weight="800" fill="#376487" >I</text>
-<text x="746" y="221" text-anchor="start" font-size="27" font-weight="700" fill="#16354c" >信息与计算</text>
-<path d="M1089 187v49" fill="none" stroke="#cddce5" stroke-width="1.8" />
-<circle cx="1135" cy="211" r="23" fill="#e4eff6" stroke="none" stroke-width="1"/>
-<text x="1135" y="220" text-anchor="middle" font-size="25" font-weight="800" fill="#376487" >O</text>
-<text x="1177" y="221" text-anchor="start" font-size="27" font-weight="700" fill="#16354c" >组织运行</text>
-<path d="M1520 187v49" fill="none" stroke="#cddce5" stroke-width="1.8" />
-<circle cx="1566" cy="211" r="23" fill="#e4eff6" stroke="none" stroke-width="1"/>
-<text x="1566" y="220" text-anchor="middle" font-size="25" font-weight="800" fill="#376487" >R</text>
-<text x="1608" y="221" text-anchor="start" font-size="27" font-weight="700" fill="#16354c" >标准与制度规则</text>
-<path d="M25 258H1975" fill="none" stroke="#cddce5" stroke-width="2" />
-<path d="M508 258h28l-14 12Z" fill="#acc3d2" stroke="none" stroke-width="1" />
-<path d="M1092 258h28l-14 12Z" fill="#acc3d2" stroke="none" stroke-width="1" />
-<path d="M1676 258h28l-14 12Z" fill="#acc3d2" stroke="none" stroke-width="1" />
-<path d="M31 172L31 191" fill="none" stroke="#aa844f" stroke-width="2" />
-<path transform="translate(31 201) rotate(90) scale(1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#aa844f"/>
-<path d="M138 201L138 182" fill="none" stroke="#aa844f" stroke-width="2" />
-<path transform="translate(138 172) rotate(-90) scale(1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#aa844f"/>
-<text x="79" y="192" text-anchor="middle" font-size="18" font-weight="550" fill="#805021" >需求牵引</text>
-<text x="187" y="192" text-anchor="middle" font-size="18" font-weight="550" fill="#805021" >能力反馈</text>
-<g transform="translate(0 -23) scale(1)" >
-<text x="123" y="350" text-anchor="middle" font-size="28" font-weight="700" fill="#16354c" >自主阶段</text>
+<rect x="0" y="0" width="2000" height="1231" fill="#ffffff" rx="0" stroke="none" stroke-width="1" />
+<rect x="16" y="14" width="206" height="69" fill="#faf3e7" rx="10" stroke="#e4d6c1" stroke-width="1.5" />
+<text x="119" y="58" text-anchor="middle" font-size="28" font-weight="700" fill="#805023" >社会经济活动</text>
+<rect x="16" y="137" width="206" height="232" fill="#f5f8fb" rx="10" stroke="#b6ccda" stroke-width="1.7" />
+<text x="39" y="207" text-anchor="middle" font-size="24" font-weight="700" fill="#16354c" >变</text>
+<text x="39" y="242" text-anchor="middle" font-size="24" font-weight="700" fill="#16354c" >革</text>
+<text x="39" y="277" text-anchor="middle" font-size="24" font-weight="700" fill="#16354c" >条</text>
+<text x="39" y="312" text-anchor="middle" font-size="24" font-weight="700" fill="#16354c" >件</text>
+<path d="M59 149V357" fill="none" stroke="#bfd0df" stroke-width="1.6" />
+<circle cx="81" cy="166" r="15" fill="#dfeaf2" stroke="none" stroke-width="1"/>
+<text x="81" y="173" text-anchor="middle" font-size="19" font-weight="700" fill="#335e82" >P</text>
+<text x="102" y="173" text-anchor="start" font-size="21" font-weight="650" fill="#16354c" >物理条件</text>
+<circle cx="81" cy="224" r="15" fill="#dfeaf2" stroke="none" stroke-width="1"/>
+<text x="81" y="231" text-anchor="middle" font-size="19" font-weight="700" fill="#335e82" >I</text>
+<text x="102" y="231" text-anchor="start" font-size="21" font-weight="650" fill="#16354c" >信息与计算</text>
+<path d="M59 195H218" fill="none" stroke="#c8d9e4" stroke-width="1.4" />
+<circle cx="81" cy="282" r="15" fill="#dfeaf2" stroke="none" stroke-width="1"/>
+<text x="81" y="289" text-anchor="middle" font-size="19" font-weight="700" fill="#335e82" >O</text>
+<text x="102" y="289" text-anchor="start" font-size="21" font-weight="650" fill="#16354c" >组织运行</text>
+<path d="M59 253H218" fill="none" stroke="#c8d9e4" stroke-width="1.4" />
+<circle cx="81" cy="340" r="15" fill="#dfeaf2" stroke="none" stroke-width="1"/>
+<text x="81" y="347" text-anchor="middle" font-size="19" font-weight="700" fill="#335e82" >R</text>
+<text x="148" y="332" text-anchor="middle" font-size="19" font-weight="650" fill="#16354c" >标准与</text>
+<text x="148" y="362" text-anchor="middle" font-size="19" font-weight="650" fill="#16354c" >制度规则</text>
+<path d="M59 311H218" fill="none" stroke="#c8d9e4" stroke-width="1.4" />
+<rect x="238" y="14" width="568" height="69" fill="#fbf6ed" rx="10" stroke="#ebdecb" stroke-width="1.35" />
+<text x="522" y="57" text-anchor="middle" font-size="27" font-weight="650" fill="#764d26" >集中生产、规模消费、固定通勤</text>
+<rect x="238" y="137" width="568" height="232" fill="#eff4f7" rx="10" stroke="#9ab3c5" stroke-width="1.8" fill-opacity=".65"/>
+<text x="522" y="175" text-anchor="middle" font-size="25" font-weight="570" fill="#405f77" >电动载具、自动装卸装备</text>
+<path d="M252 195h540" fill="none" stroke="#9ab3c5" stroke-width="1.35" opacity=".52"/>
+<text x="522" y="233" text-anchor="middle" font-size="25" font-weight="570" fill="#405f77" >卫星定位、移动互联网、单机智能</text>
+<path d="M252 253h540" fill="none" stroke="#9ab3c5" stroke-width="1.35" opacity=".52"/>
+<text x="522" y="291" text-anchor="middle" font-size="25" font-weight="570" fill="#405f77" >各运营主体独立调度</text>
+<path d="M252 311h540" fill="none" stroke="#9ab3c5" stroke-width="1.35" opacity=".52"/>
+<text x="522" y="349" text-anchor="middle" font-size="25" font-weight="570" fill="#405f77" >固定路权、行业准入</text>
+<path d="M522 101L522 119" fill="none" stroke="#5d7f98" stroke-width="3" />
+<path transform="translate(522 131) rotate(90) scale(1.2)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#5d7f98"/>
+<path transform="translate(522 89) rotate(270) scale(1.2)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#5d7f98"/>
+<path d="M522 386L522 396" fill="none" stroke="#5d7f98" stroke-width="3" />
+<path transform="translate(522 407) rotate(90) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#5d7f98"/>
+<path transform="translate(522 375) rotate(270) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#5d7f98"/>
+<rect x="822" y="14" width="568" height="69" fill="#fbf6ed" rx="10" stroke="#ebdecb" stroke-width="1.35" />
+<text x="1106" y="57" text-anchor="middle" font-size="27" font-weight="650" fill="#764d26" >柔性生产、即时消费、跨域协作</text>
+<rect x="822" y="137" width="568" height="232" fill="#e6f6f4" rx="10" stroke="#71b8b4" stroke-width="1.8" fill-opacity=".65"/>
+<text x="1106" y="175" text-anchor="middle" font-size="25" font-weight="570" fill="#006e70" >原生无人载具、高比能电池、低空飞行器</text>
+<path d="M836 195h540" fill="none" stroke="#71b8b4" stroke-width="1.35" opacity=".52"/>
+<text x="1106" y="233" text-anchor="middle" font-size="25" font-weight="570" fill="#006e70" >大模型、空间智能、智能体互联网</text>
+<path d="M836 253h540" fill="none" stroke="#71b8b4" stroke-width="1.35" opacity=".52"/>
+<text x="1106" y="291" text-anchor="middle" font-size="25" font-weight="570" fill="#006e70" >智能体自主组织全程任务</text>
+<path d="M836 311h540" fill="none" stroke="#71b8b4" stroke-width="1.35" opacity=".52"/>
+<text x="1106" y="349" text-anchor="middle" font-size="25" font-weight="570" fill="#006e70" >智能体授权、跨主体履约</text>
+<path d="M1106 101L1106 119" fill="none" stroke="#008683" stroke-width="3" />
+<path transform="translate(1106 131) rotate(90) scale(1.2)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#008683"/>
+<path transform="translate(1106 89) rotate(270) scale(1.2)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#008683"/>
+<path d="M1106 386L1106 396" fill="none" stroke="#008683" stroke-width="3" />
+<path transform="translate(1106 407) rotate(90) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#008683"/>
+<path transform="translate(1106 375) rotate(270) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#008683"/>
+<rect x="1406" y="14" width="568" height="69" fill="#fbf6ed" rx="10" stroke="#ebdecb" stroke-width="1.35" />
+<text x="1690" y="57" text-anchor="middle" font-size="27" font-weight="650" fill="#764d26" >分布式制造、虚实融合、能源共享</text>
+<rect x="1406" y="137" width="568" height="232" fill="#f0edfb" rx="10" stroke="#aba1dd" stroke-width="1.8" fill-opacity=".65"/>
+<text x="1690" y="175" text-anchor="middle" font-size="25" font-weight="570" fill="#533d9c" >可重构载运单元、无线供能、立体地下空间</text>
+<path d="M1420 195h540" fill="none" stroke="#aba1dd" stroke-width="1.35" opacity=".52"/>
+<text x="1690" y="233" text-anchor="middle" font-size="25" font-weight="570" fill="#533d9c" >类脑计算、量子计算、空天地通感融合</text>
+<path d="M1420 253h540" fill="none" stroke="#aba1dd" stroke-width="1.35" opacity=".52"/>
+<text x="1690" y="291" text-anchor="middle" font-size="25" font-weight="570" fill="#533d9c" >跨系统自主协商、动态组网</text>
+<path d="M1420 311h540" fill="none" stroke="#aba1dd" stroke-width="1.35" opacity=".52"/>
+<text x="1690" y="349" text-anchor="middle" font-size="25" font-weight="570" fill="#533d9c" >数字化路权、动态资源使用权</text>
+<path d="M1690 101L1690 119" fill="none" stroke="#7357bf" stroke-width="3" />
+<path transform="translate(1690 131) rotate(90) scale(1.2)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#7357bf"/>
+<path transform="translate(1690 89) rotate(270) scale(1.2)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#7357bf"/>
+<path d="M1690 386L1690 396" fill="none" stroke="#7357bf" stroke-width="3" />
+<path transform="translate(1690 407) rotate(90) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#7357bf"/>
+<path transform="translate(1690 375) rotate(270) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#7357bf"/>
+<path d="M119 102L119 118" fill="none" stroke="#8aa5b8" stroke-width="3.5" />
+<path transform="translate(119 131) rotate(90) scale(1.3)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#8aa5b8"/>
+<path transform="translate(119 89) rotate(270) scale(1.3)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#8aa5b8"/>
+<path d="M119 389L119 457" fill="none" stroke="#8aa5b8" stroke-width="3.5" />
+<path transform="translate(119 470) rotate(90) scale(1.3)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#8aa5b8"/>
+<path transform="translate(119 376) rotate(270) scale(1.3)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#8aa5b8"/>
+<g transform="translate(0 100) scale(1)" >
+<rect x="16" y="379" width="206" height="738" fill="#f7fafc" rx="12" stroke="#91acbf" stroke-width="2.2" />
 <g transform="translate(238 0) scale(1)" >
 <rect x="0" y="379" width="568" height="738" fill="#eff4f7" rx="11" stroke="none" stroke-width="0" opacity=".5"/>
 <text x="284" y="352" text-anchor="middle" font-size="40" font-weight="800" fill="#405f77" >环节自主</text>
@@ -357,16 +382,16 @@
 <text x="284" y="435" text-anchor="middle" font-size="28" font-weight="700" fill="#533d9c" >跨系统协商，按需组网</text>
 <path d="M18 470H550" fill="none" stroke="#cddce5" stroke-width="1.5" />
 </g>
-<text x="123" y="433" text-anchor="middle" font-size="30" font-weight="700" fill="#16354c" >运输服务</text>
-<text x="123" y="555" text-anchor="middle" font-size="30" font-weight="700" fill="#16354c" >运输组织</text>
-<text x="123" y="858" text-anchor="middle" font-size="30" font-weight="700" fill="#16354c" >交通方式</text>
-<path d="M123 471L123 498" fill="none" stroke="#87a5b9" stroke-width="2.8" />
-<path transform="translate(123 509) rotate(90) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#87a5b9"/>
-<path transform="translate(123 460) rotate(270) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#87a5b9"/>
-<path d="M123 591L123 795" fill="none" stroke="#87a5b9" stroke-width="2.8" />
-<path transform="translate(123 806) rotate(90) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#87a5b9"/>
-<path transform="translate(123 580) rotate(270) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#87a5b9"/>
-<text x="123" y="692" text-anchor="middle" font-size="21" font-weight="500" fill="#405f74" stroke="white" stroke-width="6" paint-order="stroke">相互牵引</text>
+<text x="119" y="433" text-anchor="middle" font-size="30" font-weight="700" fill="#16354c" >运输服务</text>
+<text x="119" y="555" text-anchor="middle" font-size="30" font-weight="700" fill="#16354c" >运输组织</text>
+<text x="119" y="858" text-anchor="middle" font-size="30" font-weight="700" fill="#16354c" >交通方式</text>
+<path d="M119 471L119 498" fill="none" stroke="#87a5b9" stroke-width="2.8" />
+<path transform="translate(119 509) rotate(90) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#87a5b9"/>
+<path transform="translate(119 460) rotate(270) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#87a5b9"/>
+<path d="M119 591L119 795" fill="none" stroke="#87a5b9" stroke-width="2.8" />
+<path transform="translate(119 806) rotate(90) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#87a5b9"/>
+<path transform="translate(119 580) rotate(270) scale(1.1)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#87a5b9"/>
+<text x="119" y="692" text-anchor="middle" font-size="21" font-weight="500" fill="#405f74" stroke="white" stroke-width="6" paint-order="stroke">相互牵引</text>
 <g transform="translate(238 0) scale(1)" >
 <ellipse cx="94" cy="551" rx="71" ry="60" fill="none" stroke="#96b0c2" stroke-width="2.3" stroke-dasharray="6 7"/>
 <g transform="translate(94 532) scale(1.36)" >
@@ -1542,9 +1567,8 @@
 </g>
 </g>
 </g>
-</g>
-<g class="evolution-topic" data-tech-id="evolution-body-12" data-tech-code="P" data-tech-category="变革条件" data-tech-conditions="物理条件" role="button" tabindex="0" aria-label="物理条件"><title>物理条件</title><desc>标准化接口让载运舱脱离固定底盘。不同方向的单元可在干线合并、在支线拆分，部分出行者可以随舱换线，减少换乘。</desc><rect x="237" y="102" width="403" height="75" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
-<g class="evolution-topic" data-tech-id="evolution-body-13" data-tech-code="I" data-tech-category="变革条件" data-tech-conditions="信息与计算" role="button" tabindex="0" aria-label="信息与计算"><title>信息与计算</title><desc>空间计算描述可用通道和占用时段，类脑计算支持设备就地感知。量子计算与经典算法结合，有望辅助求解生产、能源和运输的联合排程问题。分布式智能让各系统自主协商可执行的方案。</desc><rect x="668" y="102" width="403" height="75" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
-<g class="evolution-topic" data-tech-id="evolution-body-14" data-tech-code="O" data-tech-category="变革条件" data-tech-conditions="组织运行" role="button" tabindex="0" aria-label="组织运行"><title>组织运行</title><desc>在智能体互联网中，客货运服务可以调用不同运营主体的资源。进一步把供电和生产的可调时段纳入协商，运力与供能计划便能共同形成。</desc><rect x="1099" y="102" width="403" height="75" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
-<g class="evolution-topic" data-tech-id="evolution-body-15" data-tech-code="R" data-tech-category="变革条件" data-tech-conditions="标准与制度" role="button" tabindex="0" aria-label="标准与制度规则"><title>标准与制度规则</title><desc>载运单元的跨网换装需要统一接口。多主体共同调用资源还需明确数据授权、资源使用权和履约责任，使协商安排能够实际执行。</desc><rect x="1530" y="102" width="403" height="75" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
+<g class="evolution-topic" data-tech-id="evolution-body-12" data-tech-code="P" data-tech-category="变革条件" data-tech-conditions="物理条件" role="button" tabindex="0" aria-label="物理条件"><title>物理条件</title><desc>标准化接口让载运舱脱离固定底盘。不同方向的单元可在干线合并、在支线拆分，部分出行者可以随舱换线，减少换乘。</desc><rect x="60" y="137" width="162" height="58" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
+<g class="evolution-topic" data-tech-id="evolution-body-13" data-tech-code="I" data-tech-category="变革条件" data-tech-conditions="信息与计算" role="button" tabindex="0" aria-label="信息与计算"><title>信息与计算</title><desc>空间计算描述可用通道和占用时段，类脑计算支持设备就地感知。量子计算与经典算法结合，有望辅助求解生产、能源和运输的联合排程问题。分布式智能让各系统自主协商可执行的方案。</desc><rect x="60" y="195" width="162" height="58" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
+<g class="evolution-topic" data-tech-id="evolution-body-14" data-tech-code="O" data-tech-category="变革条件" data-tech-conditions="组织运行" role="button" tabindex="0" aria-label="组织运行"><title>组织运行</title><desc>在智能体互联网中，客货运服务可以调用不同运营主体的资源。进一步把供电和生产的可调时段纳入协商，运力与供能计划便能共同形成。</desc><rect x="60" y="253" width="162" height="58" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
+<g class="evolution-topic" data-tech-id="evolution-body-15" data-tech-code="R" data-tech-category="变革条件" data-tech-conditions="标准与制度" role="button" tabindex="0" aria-label="标准与制度规则"><title>标准与制度规则</title><desc>载运单元的跨网换装需要统一接口。多主体共同调用资源还需明确数据授权、资源使用权和履约责任，使协商安排能够实际执行。</desc><rect x="60" y="311" width="162" height="58" rx="8" fill="transparent" stroke="transparent" stroke-width="2"/></g>
 </svg>
