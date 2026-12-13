@@ -1,5 +1,5 @@
 {
-  "release": "20261213T132656Z-pages-0550cbaf",
+  "release": "20261213T133348Z-pages-a013e0a4",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1543,8 +1543,8 @@
     "technology/research-map-indicator-links.html": "70eb6b87caeeacc2d0bf35ab54b1562426d49f311890ad8ebd920a3e0c6ac2d0",
     "technology/research-map-model.html": "e88a6d69654c6cf8f8d8398a86f4f77887f585c44f757691ecdae683bc1373eb",
     "technology/research-map-model.html.gz": "74a8c3fd48d272b7a381fdd68589f0d048be184bb748aa250ef2461ed5f51d2a",
-    "technology/research-map.html": "0550cbaf2f4d96e15bb9f0a3ac8d49e27e71545c76ac2af882cbf5f00cdbbade",
-    "technology/research-map.html.gz": "3ef9105673eea2e736f827f723033ce180882eb54204304cffda6fa735a73a02",
+    "technology/research-map.html": "a013e0a40389a52f94c1004705bbcbce7cfdc21d6f2d5b9a9a09de87b329ad77",
+    "technology/research-map.html.gz": "fa6fd53f881d5749fc30d370821104555e60ce18d82202b70f29ac153ac2f7a2",
     "technology/research-tables.3dc92914acf5.css": "3dc92914acf5e6353764fafc97f918d7a975206460173de762109ad3e96f6b41",
     "technology/research-tables.3dc92914acf5.css.gz": "78fa1be03d729c4df5d4dad323ecbc6ea0cce01bae3f6de0b857242b95e620e9",
     "technology/research-tables.9338efd752ac.css": "9338efd752ac3ed355a2a79e28625d45a7e5e8f574680e834cb5898d03aca3c5",
@@ -1749,6 +1749,8 @@
     "technology/tables/history/历史交通变革总表.png.gz": "b45426378309303ba8c7b91b090f8a28ff7ace2302b290e60eda83b62591c1f3",
     "technology/tech-names.587a26f8f3b7.js": "587a26f8f3b7498e22446c19f9194ed3e315c910205ed5b77361723bf5db42b9",
     "technology/tech-names.587a26f8f3b7.js.gz": "af5b2b0bf12f8811fe5bf67cbbc56be052eb968b5e98d48ecd62490cd100b7c4",
+    "technology/tech-names.d164b17c14fd.js": "d164b17c14fdda2e94142027080e12fc74d4883693db6a120dd17b48bab090a0",
+    "technology/tech-names.d164b17c14fd.js.gz": "fc11ecc85d702625985a51fa8c46bddbb2625620828078e98420751e2e077e36",
     "technology/tech-names.f9246cff9267.css": "f9246cff92677205f53946a3c502eb41b8ca847a1e41d6205fd72130b2bae44e",
     "technology/tech-names.f9246cff9267.css.gz": "9ebba36bfa09803bb647bafecdfc7b2c09c615dfdedeaadba7245d28477e857e",
     "technology/traffic-scenarios.html": "1811eca85e3a906cff09bc9c00186af583b1c82e6e373aed46a77dcba3f5887d",
