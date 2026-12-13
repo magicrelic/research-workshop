@@ -214,6 +214,14 @@ main{isolation:isolate;min-width:0;padding:32px clamp(22px,4vw,70px) 90px}articl
 .research-kpis.metric-five{grid-template-columns:repeat(3,minmax(0,1fr))}.research-kpis.rd-choices .research-kpi>strong{font-size:1.25rem}
 .body h3{margin-top:25px}.body .table-scroll{margin:13px 0 20px}.body th,.body td{padding:10px 12px;line-height:1.62}.body table{font-size:.96rem}.body h4{margin:17px 0 8px}.body .research-kpis+ p{margin-top:10px}
 .business-scene .body h3{margin-top:26px}.business-scene .body p:has(img){margin-top:14px}
+@media screen {
+  :is(.evolution-history, .evolution-future, .evolution-analysis-details) .body > h3 {
+    font-size: clamp(1.375rem, 1.2rem + .4vw, 1.5rem);
+  }
+  :is(.evolution-analysis-details, .rd-task-details) .body > h4[id]:not([id^="table"]) {
+    font-size: 1.3125rem;
+  }
+}
 .evolution-history article,.evolution-future article{max-width:1160px}.evolution-history .figure-frame:has(img[src*="fig01_evolution_model"]){max-width:760px;margin-inline:auto}
 .research-map-page .figure-frame{width:100%}.research-map-page .body p:has(img){margin:12px 0 18px}
 @media(max-width:900px){.research-kpis.metric-five{grid-template-columns:repeat(2,minmax(0,1fr))}.research-kpis.single .research-kpi{grid-template-columns:1fr 1fr}.research-kpis.single .research-kpi p{grid-column:1/-1}}
