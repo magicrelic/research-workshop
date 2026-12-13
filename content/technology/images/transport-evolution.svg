@@ -531,7 +531,7 @@
 </g>
 </g>
 <text x="1525" y="80" text-anchor="start" font-size="29" font-weight="650" fill="#764d26" >分布式制造</text>
-<g transform="translate(1760 70) scale(1)" >
+<g transform="translate(1748 70) scale(1)" >
 <path d="M-29 -19H-16V20H-29ZM-16 -9H-4V20H-16ZM-32 22H-1" fill="#ffffff" stroke="#965d1c" stroke-width="3" />
 <path d="M-24 -11h3" fill="none" stroke="#965d1c" stroke-width="2.3" />
 <path d="M-24 -3h3" fill="none" stroke="#965d1c" stroke-width="2.3" />
@@ -540,7 +540,7 @@
 <path d="M3 -9L19 -18L35 -9V10L19 19L3 10ZM3 -9L19 0L35 -9M19 0V19" fill="#f4dfb9" stroke="#965d1c" stroke-width="2.7" />
 <path d="M-9 -17L15 -27L32 -19M-11 10H1" fill="none" stroke="#965d1c" stroke-width="2.5" stroke-dasharray="4 5"/>
 </g>
-<text x="1812" y="80" text-anchor="start" font-size="29" font-weight="650" fill="#764d26" >虚实融合</text>
+<text x="1800" y="80" text-anchor="start" font-size="29" font-weight="650" fill="#764d26" >跨系统融合</text>
 <rect x="1406" y="178" width="568" height="384" fill="#f0edfb" rx="10" stroke="#aba1dd" stroke-width="1.8" fill-opacity=".62"/>
 <g transform="translate(1550 226) scale(1)" >
 <path d="M-88 30h176" fill="none" stroke="#836bce" stroke-width="3.2" />
