@@ -14,4 +14,5 @@
 .research-map .rd-catalog{padding:6px 16px 15px}
 .research-map .rd-catalog ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:6px 18px;max-width:none;margin:8px 0;padding:0;list-style:none}
 .research-map .rd-catalog li{margin:0;padding:0}
+.research-map #长期研究方向面向体系自主 .rd-catalog ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr))}
 @media print{.research-map .rd-plan{min-width:0;font-size:9pt}.research-map .body h3{break-after:avoid}}

@@ -56,6 +56,14 @@ document.querySelectorAll('[data-scenario-switcher]').forEach((switcher, index) 
   }
 
   function alignTechnicalTip(y) {
+    if (activePoint?.dataset.researchPrimary) {
+      const margin = 12;
+      technicalTip.style.maxHeight = (window.innerHeight - 2 * margin) + 'px';
+      const height = technicalTip.offsetHeight;
+      const top = Math.min(y - height / 2, window.innerHeight - height - margin);
+      technicalTip.style.top = Math.max(margin, top) + 'px';
+      return;
+    }
     technicalTip.style.top = y + 'px';
     technicalTip.style.maxHeight = Math.max(0, Math.min(520, window.innerHeight - y - 12)) + 'px';
   }
@@ -111,7 +119,11 @@ document.querySelectorAll('[data-scenario-switcher]').forEach((switcher, index) 
         } else {
           description.textContent = research[key];
         }
-        details.append(term, description);
+        if (point.dataset.researchPrimary && key === 'technologies') {
+          details.prepend(term, description);
+        } else {
+          details.append(term, description);
+        }
       }
       technicalTip.append(details);
     } else {
