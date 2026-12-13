@@ -341,7 +341,6 @@
 <text x="284" y="435" text-anchor="middle" font-size="28" font-weight="700" fill="#405f77" >装备自主完成单项作业</text>
 <path d="M18 470H550" fill="none" stroke="#cddce5" stroke-width="1.5" />
 </g>
-<text x="814" y="316" text-anchor="middle" font-size="22" font-weight="600" fill="#008683" >自主完成全程</text>
 <path d="M695 337L918 337" fill="none" stroke="#70a9aa" stroke-width="3.2" />
 <path transform="translate(933 337) rotate(0) scale(1.5)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#70a9aa"/>
 <g transform="translate(822 0) scale(1)" >
@@ -350,7 +349,6 @@
 <text x="284" y="435" text-anchor="middle" font-size="28" font-weight="700" fill="#006e70" >在既有网络中自主完成全程任务</text>
 <path d="M18 470H550" fill="none" stroke="#cddce5" stroke-width="1.5" />
 </g>
-<text x="1398" y="316" text-anchor="middle" font-size="22" font-weight="600" fill="#7357bf" >跨系统协商</text>
 <path d="M1279 337L1502 337" fill="none" stroke="#9c8acb" stroke-width="3.2" />
 <path transform="translate(1517 337) rotate(0) scale(1.5)" d="M0 0L-11 -5L-9 0L-11 5Z" fill="#9c8acb"/>
 <g transform="translate(1406 0) scale(1)" >
