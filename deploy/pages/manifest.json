@@ -1,5 +1,5 @@
 {
-  "release": "20261214T030720Z-pages-145e40b0",
+  "release": "20261214T031403Z-pages-755484a4",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1536,8 +1536,8 @@
     "technology/infrastructure-stage-figures.html": "b44b77af12e326b3d589524163338bacc0c6d6ae299d434af345fad83b58a15d",
     "technology/market-demand-details.html": "3df9a6bc7b24a8317dc6a864e501b12701a4777a9c86000abda326a624186d1d",
     "technology/market-demand-details.html.gz": "7116ce8790272df4063756d7b8bd47b41c32185a6d4cc2a4b0241649928deab8",
-    "technology/part-two-evidence.html": "a7241b85464251da5ef3e9a0cd13b7fe33e403b04f758d2281f1e95689343755",
-    "technology/part-two-evidence.html.gz": "0788fa0055ecf5d553ee83423be8093b6deb871cca1909499f2116945d6f4f78",
+    "technology/part-two-evidence.html": "755484a4d07341ca200f458c2c79ef33824b9c6955d09d3ea51371d934a36a4a",
+    "technology/part-two-evidence.html.gz": "3f9e79eafe164ea12e9f1db177689610a74f3f77a9e2651488b0c395487562b1",
     "technology/part-two-indicators.html": "0a23f45e80105ec395831e32bb5e05bced0f5d2afbba59f11b325f54005c55a1",
     "technology/part-two-indicators.html.gz": "85ddc344d41286c68fb44460f67982c20dac5d1fce2a01734aaa50da8673e0e0",
     "technology/part-two-overview.html": "f9a26354ce6250862ff372a25493be92ab50ea4f46102c3ef7e755893cd0c5a2",
