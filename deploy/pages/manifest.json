@@ -1,5 +1,5 @@
 {
-  "release": "20261214T144317Z-pages-36ee52cb",
+  "release": "20261214T145736Z-pages-521df2a7",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1626,6 +1626,8 @@
     "technology/infrastructure-scenarios.html": "05b2965fd96d61e0982c108bbe89dc7e29ebc534d4ed8021f6b921866d68a662",
     "technology/infrastructure-scenarios.html.gz": "4445b5ff4d8e35417d1052e633ed8757a95a265440eda74ef23c0f1ba7fd7257",
     "technology/infrastructure-stage-figures.html": "b44b77af12e326b3d589524163338bacc0c6d6ae299d434af345fad83b58a15d",
+    "technology/market-demand-20261214.html": "71d2d39c9dc57943fa5c069cdfb3b92f424c7aec0d49fcf16c88984e9d8e2127",
+    "technology/market-demand-20261214.html.gz": "5827597ebff2f1600ff90909baf2c7dde6678766e40953cad06723e549460f60",
     "technology/market-demand-details.html": "763b3f0a3c3bfa1e5eef65d3652b3e7045152c08ac99d3834573fef50d71e829",
     "technology/market-demand-details.html.gz": "55d5dbc8fa84cf8577e5a35dcc8ee8fcc50fa0a9b7f3b83f522883506b4a0e2a",
     "technology/part-two-evidence.html": "70eb6b87caeeacc2d0bf35ab54b1562426d49f311890ad8ebd920a3e0c6ac2d0",
@@ -1667,8 +1669,8 @@
     "technology/reader.f51af0c72910.css.gz": "7e85931a7e5839f3d712d132cae747a7046881629b1a9771d0b1fd5e663c8805",
     "technology/reader.fc1bab74a604.js": "fc1bab74a60412a2e270523020465b84bb10d0287d45ec67ee3024c4eb17e050",
     "technology/reader.fc1bab74a604.js.gz": "65b6ba8c8f541f99bb8b41aa8db9fd193d7d99d27e30c6116c651adfb36f06b6",
-    "technology/research-map-applications.html": "61ddaaa45da800dee5476ce05d50ae0029e3282cf726e8469052189f570d26d9",
-    "technology/research-map-applications.html.gz": "3e0140de189922d3795f31670cc76517b3496bfbd25746f99ad3a6439dc8feef",
+    "technology/research-map-applications.html": "84801d730eaed0e2b0e1a587919b98d8a286d85f8f18d9d0015de040b81ef8db",
+    "technology/research-map-applications.html.gz": "2bbac0dc9042e31317d3444fd9ecaa3a676de933722b48dd11cb36e1d35fc8d0",
     "technology/research-map-complete.html": "b1ab8c0311e26df5b24f3ad0aeb531b35d7dd106bf1a8506c2f5a8a4e7198d2f",
     "technology/research-map-complete.html.gz": "48aae1871e1e363c319f44a45e3deea5c4571ba728db770359ed93c5e4063235",
     "technology/research-map-indicator-links.html": "70eb6b87caeeacc2d0bf35ab54b1562426d49f311890ad8ebd920a3e0c6ac2d0",
