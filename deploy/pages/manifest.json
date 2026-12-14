@@ -1,5 +1,5 @@
 {
-  "release": "20261214T142211Z-pages-8eaba1b7",
+  "release": "20261214T143318Z-pages-b39839c3",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1155,8 +1155,8 @@
     "technology/evolution-references.html.gz": "fbdc52ecaa796888732a3b058c99b2eef89e79b9e26a9141022f47cd1c714b5f",
     "technology/expected-metrics-legacy.html": "70eb6b87caeeacc2d0bf35ab54b1562426d49f311890ad8ebd920a3e0c6ac2d0",
     "technology/expected-metrics.html": "70eb6b87caeeacc2d0bf35ab54b1562426d49f311890ad8ebd920a3e0c6ac2d0",
-    "technology/freight-scenarios.html": "9cde890a43641959c6d38af58731f524df1411c071af87cd6f0ea5fa06c55d41",
-    "technology/freight-scenarios.html.gz": "ce372a0d7f75b4dde4fb74e56014ac10800f1d0e9a3515139b028dfa3dcfec43",
+    "technology/freight-scenarios.html": "dc4655691c0ca5e4f96ca61706789bdb6ae2e16c686281cb2c6558b2ceb2928f",
+    "technology/freight-scenarios.html.gz": "b2c0d6711b373eaa772e31fb723395839ee498dba904d094e21e3104534166c3",
     "technology/freight-stage-figures.html": "6a19ba2672d8ae528db1ea52946c3468fbf895a3a7b8189ef6557f42c9f6f338",
     "technology/images/1.2_系统变化与关键挑战.5bbc469ef26f.svg": "5bbc469ef26fc767f1f72f3181a2f14de1046fe3b5bc80e414614bd1b5bce68e",
     "technology/images/1.2_系统变化与关键挑战.5bbc469ef26f.svg.gz": "322617220997aecb11aa26d0d8323fcc4bdd00706afd348502668076cb14eb05",
@@ -1621,8 +1621,8 @@
     "technology/images/transport-research-landscape.83c862cd1641.svg": "83c862cd164155cafb4621a2e3b509f4fe874fc08d8fdaadad80c07524b3f855",
     "technology/images/transport-research-landscape.83c862cd1641.svg.gz": "edf13901b6830ad63d1bb0084f331f6410bc106f1c08a1b2df86103b8ad9dbd2",
     "technology/index.html": "4f6488cc1f9031c03bd56b83bbe3d68f93110d9bad493cdb23ab7cc99c5f76ae",
-    "technology/infrastructure-scenarios.html": "c856fd6522f8ed193410a288a6699473d31c8163be1d930e24d6331cbfd845c4",
-    "technology/infrastructure-scenarios.html.gz": "53b02554e265eaf1a04e566114fc013aa9de48bd2f445bf2fc86e9ce53cc8d41",
+    "technology/infrastructure-scenarios.html": "ea4b3fed532d3da3eb48b5d98215ee23cd9887902de43c22430079390ca47428",
+    "technology/infrastructure-scenarios.html.gz": "81164cf6522e37fbfd6ed5426ae16f3980dbeb23a867f22ded7d27d6016287e9",
     "technology/infrastructure-stage-figures.html": "b44b77af12e326b3d589524163338bacc0c6d6ae299d434af345fad83b58a15d",
     "technology/market-demand-details.html": "763b3f0a3c3bfa1e5eef65d3652b3e7045152c08ac99d3834573fef50d71e829",
     "technology/market-demand-details.html.gz": "55d5dbc8fa84cf8577e5a35dcc8ee8fcc50fa0a9b7f3b83f522883506b4a0e2a",
@@ -1634,8 +1634,8 @@
     "technology/part-two-overview.html.gz": "7798f2b43c9527ce074b808d21b08afcbc98f45b94464b305740471248a84c05",
     "technology/part-two-references.html": "70eb6b87caeeacc2d0bf35ab54b1562426d49f311890ad8ebd920a3e0c6ac2d0",
     "technology/part-two-references.html.gz": "f96103249cacfbe659918ee48ad60c0eea505b6efec08a2cd198ef673ac264cd",
-    "technology/passenger-scenarios.html": "969b232126560150156b1166d6c700355543fa04100da12f0ade5b67aad1f1a0",
-    "technology/passenger-scenarios.html.gz": "a985ca99e31c94d2bdbe7211997f48affd549a23a2e8ab924b079e76e26244d5",
+    "technology/passenger-scenarios.html": "483ce00fee0355d4947f3711f7235cfb8e249a396db78c0f74d9422ad985b0ae",
+    "technology/passenger-scenarios.html.gz": "751e620eaf40ad771d7eaa6d68658ae007ade40f1aaf4d68c07f43272c4bbcc9",
     "technology/passenger-stage-figures.html": "a74442aa301116a2fdec128d03e2fa1ee69b34c2919440e3e6dca685657e835d",
     "technology/rd-task-details.html": "146b4d3e3bd61d4a90cac626862c07d836a6b364d715a726a4a5b8a64aac2221",
     "technology/rd-task-details.html.gz": "cc78d996004cc6c62b2cf4a85865ad5b99c629992b45b3371da39038d9c17784",
@@ -1928,8 +1928,8 @@
     "technology/tech-names.f523950bc5e4.js.gz": "9db8808d7d6a2540aecd9cc9bfa27c7bcc0d571fef99d80964b39d6705a405e2",
     "technology/tech-names.f9246cff9267.css": "f9246cff92677205f53946a3c502eb41b8ca847a1e41d6205fd72130b2bae44e",
     "technology/tech-names.f9246cff9267.css.gz": "9ebba36bfa09803bb647bafecdfc7b2c09c615dfdedeaadba7245d28477e857e",
-    "technology/traffic-scenarios.html": "cbea9d220422d96b164eabf46e3fe17861b9d917cb537c5d1a13e5da47aa7ad2",
-    "technology/traffic-scenarios.html.gz": "3d57a09f72f9833b57b9a27353ff60002e8b8a0f34b9a24e9f34a3b86b0e2649",
+    "technology/traffic-scenarios.html": "42917d10dea09c3df9388255c5321aa094e342567333753f1e6c0f9cd7974546",
+    "technology/traffic-scenarios.html.gz": "74836bb70b1ecee2ab83c43037c1c48984fdde7979029f7c8b3981737f64a0d7",
     "technology/traffic-stage-figures.html": "ef01c4d043828ff1f713d95aa1edc69c063cf2a64fa2811b5a494a7ce3b3f465"
   }
 }
