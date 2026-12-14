@@ -1,5 +1,5 @@
 {
-  "release": "20261214T143318Z-pages-b39839c3",
+  "release": "20261214T143605Z-pages-548b1d57",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1147,8 +1147,8 @@
     "technology/evolution-analysis-details.html": "b881e4e3790b5185142bfcdd2755453b86b25bed1e273b06b162e35936d778e0",
     "technology/evolution-analysis-details.html.gz": "4b6eb01fc23f74186bd41030b0fe2149147328b6d7ed7af2568de271f2238003",
     "technology/evolution-framework.html": "4f6488cc1f9031c03bd56b83bbe3d68f93110d9bad493cdb23ab7cc99c5f76ae",
-    "technology/evolution-future.html": "4188992945859eb11e10fdd136c2fe62da596e9483f7338938a196f4855a9b78",
-    "technology/evolution-future.html.gz": "94c9fd5b9af8fa080defd9fe0f30156c239718c37390ff7b97a3dbb476b9ccb2",
+    "technology/evolution-future.html": "7e81d48411ea3e4a4a1da4d8c7fedd8ea6c5cb20508e86203f142a37ff7fa07a",
+    "technology/evolution-future.html.gz": "62a1e03ae21bc4097ab983cd1eca00b712cdff5e506a4c5d5334b3f89651063f",
     "technology/evolution-history.html": "0014d0f589db4edbb4268b1d4ce29d76a87ba1227e21938a536663b3663f3851",
     "technology/evolution-history.html.gz": "4b054c359bbd113f08909b73497e987ab9ded47af8179ec889a08b8103aa7d41",
     "technology/evolution-references.html": "d46cfe8c95600264811050ae8d7b3ce6e76089c17885e688c47805dbf3d331b1",
@@ -1158,6 +1158,8 @@
     "technology/freight-scenarios.html": "dc4655691c0ca5e4f96ca61706789bdb6ae2e16c686281cb2c6558b2ceb2928f",
     "technology/freight-scenarios.html.gz": "b2c0d6711b373eaa772e31fb723395839ee498dba904d094e21e3104534166c3",
     "technology/freight-stage-figures.html": "6a19ba2672d8ae528db1ea52946c3468fbf895a3a7b8189ef6557f42c9f6f338",
+    "technology/images/1.2_系统变化与关键挑战.0f9954dba224.svg": "0f9954dba22488eb8cf3df09964dbf7735c47f1104770675e6e677afc0ba4bee",
+    "technology/images/1.2_系统变化与关键挑战.0f9954dba224.svg.gz": "a37994dbc7bafab52fc5e4e9c04709842d2fb0534c45751749fb5ca1ff722519",
     "technology/images/1.2_系统变化与关键挑战.5bbc469ef26f.svg": "5bbc469ef26fc767f1f72f3181a2f14de1046fe3b5bc80e414614bd1b5bce68e",
     "technology/images/1.2_系统变化与关键挑战.5bbc469ef26f.svg.gz": "322617220997aecb11aa26d0d8323fcc4bdd00706afd348502668076cb14eb05",
     "technology/images/evidence-bridge.447fec78f86e.jpg": "447fec78f86eb87567baa691b0a4edf7d7e53cf2ffae21d09f75b996d6f7a35b",
