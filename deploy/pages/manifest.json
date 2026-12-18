@@ -1,5 +1,5 @@
 {
-  "release": "20261218T084756Z-f4380d5dd27f",
+  "release": "20261218T085400Z-043e088b0f13",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1154,7 +1154,7 @@
     "driving-automation/index.html": "871d161b790c6e06296fb8e1d615fc6513f09b7a346a7ae185152c9a9e14cd7d",
     "driving-automation/interconnection.html": "1dcb75563fd2685b42cf78781ac7642a65bde4db7d1db1e7c18d004dace44868",
     "driving-automation/intersection.html": "434a0fa4c4e0f9031385852a965a3abec697dc08c40aba78bfd2cb447ef9e796",
-    "driving-automation/lanes.html": "88edd4f6d0b77628f7a6d72cee2285603470f26584b37f1d98c8502d1983cc33",
+    "driving-automation/lanes.html": "ecbbb76c2bf7b850c0ccf3342fb39ca35f0f0ef088b0593c9c9ea784efe7ff97",
     "driving-automation/merge.html": "f328ae78346dfbac47fe7d80e7436b993841164418989be21bcfa910bd1261aa",
     "driving-automation/mixed.html": "11070c3c125d943767eaba2e99a6183d1597e7957be5d542d4494be3d9244c75",
     "driving-automation/travel.html": "537f5fbdb92a8fbc0cdb983bd6bdc1895ed091c105e8777deac9220c234f92a5",
@@ -1987,7 +1987,6 @@
     "driving-automation/assets/coordination/i66.png": "5d70da9f2aa55d815c473e733a40020f172ad5117238a4a5295c83565ec4ad81",
     "driving-automation/assets/coordination/metering.png": "6dc8564a772d73edbd5c959aa6a071ea9b251d2e8add60ca0ab227389104d06f",
     "driving-automation/assets/coordination/driver-loop.png": "46d3a80427985af6bbf6a60c00bb7766027a9b1eaa71f40949d2609456b56b74",
-    "driving-automation/assets/coordination/bundled.png": "6cb2c53d86deab9daa904e9711aeee24e85a369f7b08308459417e519a4a7822",
     "driving-automation/assets/coordination/deep-lcc.png": "4884d4176559fb003ec6e0e0c62afae3ec8cc1ebdc28f440c66eb124611a625c",
     "driving-automation/assets/coordination/circles.png": "a43457642a6e523e917d4d679dc174d33f97385fcf479c7f11c38a6046b0634d",
     "driving-automation/assets/coordination/circles-monday.png": "09d641bb26310098d1c2b3d1fa001fb2f8f193a840d9a151a45f514b809ffd77",
@@ -1996,6 +1995,6 @@
     "driving-automation/assets/coordination/local-i24.png": "7f04a4eb3a4f5851a83ae7f3d2f0c5312671c13108466985c81505d5d97e30e5",
     "driving-automation/assets/coordination/human-response.png": "b2afdeda52491ea664c2394b5269334c7c2ba1c5e765d367519456e785341e03",
     "driving-automation/assets/reader.5a52e34178d9.css": "5a52e34178d9b4f136003cfb8f81fe79868cba02eef1b9ee9616ee924b8d4f0a",
-    "driving-automation/cooperation.html": "c65812b9474813949fb824eaf8a685d05087003830d138d5b559119c41ce7603"
+    "driving-automation/cooperation.html": "87d6e61303c96fcb88c99312d616685ae2f3fb0a0f8aba125ba4899b65e0b1c5"
   }
 }
