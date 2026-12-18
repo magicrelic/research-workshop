@@ -1,5 +1,5 @@
 {
-  "release": "20261218T080255Z-a122f5e8f904",
+  "release": "20261218T081736Z-568e3300914f",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1156,7 +1156,7 @@
     "driving-automation/intersection.html": "434a0fa4c4e0f9031385852a965a3abec697dc08c40aba78bfd2cb447ef9e796",
     "driving-automation/lanes.html": "8bc34896161776bc917751341dac6891720fdad598f3cfc4bac34a94c38adce9",
     "driving-automation/merge.html": "f328ae78346dfbac47fe7d80e7436b993841164418989be21bcfa910bd1261aa",
-    "driving-automation/mixed.html": "3049351a9c6b0a1d9063d261ff5710f2470aaf0ff2fa502ecf925fb75eb0e39f",
+    "driving-automation/mixed.html": "fcaee7bc8caf9bb010a0b70d8cd419ba4572def16e3d54278d56a7703eeba28b",
     "driving-automation/travel.html": "537f5fbdb92a8fbc0cdb983bd6bdc1895ed091c105e8777deac9220c234f92a5",
     "driving-automation/waves.html": "e63c93fe6b90072d28d8827f7ffe2075f64644aa8c829e08411970e875805374",
     "driving-automation/weaving.html": "728f075284c750eeb834068747a8ed4aabaa125378d56ca5e7c653b18adc55e7",
@@ -1996,6 +1996,6 @@
     "driving-automation/assets/coordination/local-i24.png": "7f04a4eb3a4f5851a83ae7f3d2f0c5312671c13108466985c81505d5d97e30e5",
     "driving-automation/assets/coordination/human-response.png": "b2afdeda52491ea664c2394b5269334c7c2ba1c5e765d367519456e785341e03",
     "driving-automation/assets/reader.5a52e34178d9.css": "5a52e34178d9b4f136003cfb8f81fe79868cba02eef1b9ee9616ee924b8d4f0a",
-    "driving-automation/cooperation.html": "97821b1fb5dae9e458a72279e02d067a1b835f6ba6178966715965fce3f7e0a7"
+    "driving-automation/cooperation.html": "c65812b9474813949fb824eaf8a685d05087003830d138d5b559119c41ce7603"
   }
 }
