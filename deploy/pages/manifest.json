@@ -1,5 +1,5 @@
 {
-  "release": "20261218T090231Z-6fe4091c5a50",
+  "release": "20261218T093620Z-72d176bf1870",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1146,7 +1146,7 @@
     "driving-automation/capacity.html": "f0b7ddd165be18be74699e5bbdd74d2ea1989bac7572743721e7691ab5be6bb0",
     "driving-automation/classification.html": "660666e8c7b5596c342d633de75a85a21babe6a1fe8fd33790e2cbf072048e77",
     "driving-automation/connectivity.html": "9b0bd3d00e3dd4b0e2be0673c610e379cdd97f2e83e54e13f5386b54b350c67e",
-    "driving-automation/control.html": "1be7984c29ea4a9f07b794ca361e3c6d83f06e93329fedfc6e4c7a67a1562c3c",
+    "driving-automation/control.html": "5498200143749aa09fb9159df6f6233ebac0e552961b1ae5c5a2408c686c2e80",
     "driving-automation/curbside.html": "0e7dccae2838354d429615f614623f56954035b6d8dc69ad9eac681d61087d13",
     "driving-automation/empirical.html": "89cd6ad31582ba917607edaec5f67714539da8a57e0c7fb9a7febb55be18098a",
     "driving-automation/empty.html": "fcbb0b5be2b7ea60f2b668a8d005353ac6ed50a71f35cddbc790f628f901588d",
@@ -1154,9 +1154,9 @@
     "driving-automation/index.html": "871d161b790c6e06296fb8e1d615fc6513f09b7a346a7ae185152c9a9e14cd7d",
     "driving-automation/interconnection.html": "1dcb75563fd2685b42cf78781ac7642a65bde4db7d1db1e7c18d004dace44868",
     "driving-automation/intersection.html": "434a0fa4c4e0f9031385852a965a3abec697dc08c40aba78bfd2cb447ef9e796",
-    "driving-automation/lanes.html": "31e15d649b49b6a9c8854101c21dedfac01d2b183d666b6260af644af0deb9f6",
+    "driving-automation/lanes.html": "c13d99bf4382a3054a4359b015885a08ceb81448c7487be8170b04cf99555f5f",
     "driving-automation/merge.html": "f328ae78346dfbac47fe7d80e7436b993841164418989be21bcfa910bd1261aa",
-    "driving-automation/mixed.html": "28d4b412509c8fc7d1c5f31f9d3ed086fb05d5370a50da651c7fa50970b94e32",
+    "driving-automation/mixed.html": "0452486aea0cedb6e8e473312728493e4a16ae29587183bfe83745ff06d4c1be",
     "driving-automation/travel.html": "537f5fbdb92a8fbc0cdb983bd6bdc1895ed091c105e8777deac9220c234f92a5",
     "driving-automation/waves.html": "e63c93fe6b90072d28d8827f7ffe2075f64644aa8c829e08411970e875805374",
     "driving-automation/weaving.html": "728f075284c750eeb834068747a8ed4aabaa125378d56ca5e7c653b18adc55e7",
@@ -1970,7 +1970,6 @@
     "driving-automation/assets/coordination/milan.png": "9e484c3d765cd013520b65d6151635d5450c7224062717a315a42feba655ff9b",
     "driving-automation/assets/coordination/gcdc.png": "23f3287960cc46ff8720451fa8177d83b4a414118e5ca6d5f38454132ba6d122",
     "driving-automation/assets/coordination/cut-in.jpg": "a209e1f3fa922935ff3c9c29636c33b59bc2bf5ec4bf17b4bfeec0bf9414693d",
-    "driving-automation/assets/coordination/three-types.png": "ef3db3f33cf878ab54b6f9f6cfd880fa9824d0f6f416186f41aec5df4fe8e993",
     "driving-automation/assets/coordination/speed-planner.png": "6ffb49b3b203ebc9231772828410b3e1f0e35e8fee6939ed4337409f1d676090",
     "driving-automation/assets/coordination/smart-road.png": "66ff7c0d91ba0bfe46c4c516d571e7747fbd5899c6137a895076e862f2863615",
     "driving-automation/assets/coordination/ensemble.png": "ca3281f0843e1838415ba45ee8d80fb6376bcf28c566a33ad0d717f165dc2edf",
@@ -1985,16 +1984,14 @@
     "driving-automation/assets/coordination/carma-follow.png": "e7074082bb7d77403b3af9fe73de74711493514c5950bd5af957b9600b44d60a",
     "driving-automation/assets/coordination/merge-road.png": "6bd7c68f28af1d41f58579c3c6d488fff283ef524ec30a260f2b30545425053d",
     "driving-automation/assets/coordination/i66.png": "5d70da9f2aa55d815c473e733a40020f172ad5117238a4a5295c83565ec4ad81",
-    "driving-automation/assets/coordination/metering.png": "6dc8564a772d73edbd5c959aa6a071ea9b251d2e8add60ca0ab227389104d06f",
     "driving-automation/assets/coordination/driver-loop.png": "46d3a80427985af6bbf6a60c00bb7766027a9b1eaa71f40949d2609456b56b74",
     "driving-automation/assets/coordination/deep-lcc.png": "4884d4176559fb003ec6e0e0c62afae3ec8cc1ebdc28f440c66eb124611a625c",
     "driving-automation/assets/coordination/circles.png": "a43457642a6e523e917d4d679dc174d33f97385fcf479c7f11c38a6046b0634d",
     "driving-automation/assets/coordination/circles-monday.png": "09d641bb26310098d1c2b3d1fa001fb2f8f193a840d9a151a45f514b809ffd77",
     "driving-automation/assets/coordination/weaving-control.png": "cd5b87122ec2c5c1dda34882d0cc25c2c41fd4dd445effaaaf59b4585dbed0ff",
-    "driving-automation/assets/coordination/ecotop.png": "f7371899b5e16207f8b82094cfd7981833f5e53e63b738a13ea1f28cb544c5be",
     "driving-automation/assets/coordination/local-i24.png": "7f04a4eb3a4f5851a83ae7f3d2f0c5312671c13108466985c81505d5d97e30e5",
     "driving-automation/assets/coordination/human-response.png": "b2afdeda52491ea664c2394b5269334c7c2ba1c5e765d367519456e785341e03",
     "driving-automation/assets/reader.5a52e34178d9.css": "5a52e34178d9b4f136003cfb8f81fe79868cba02eef1b9ee9616ee924b8d4f0a",
-    "driving-automation/cooperation.html": "87d6e61303c96fcb88c99312d616685ae2f3fb0a0f8aba125ba4899b65e0b1c5"
+    "driving-automation/cooperation.html": "def17900c955fc0d66a532b4fbd54ba8dc5749a6983cc7886e0d02b5543c621e"
   }
 }
