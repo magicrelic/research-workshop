@@ -1,5 +1,5 @@
 {
-  "release": "20261218T075852Z-9bd78eab67cb",
+  "release": "20261218T080255Z-a122f5e8f904",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1146,7 +1146,7 @@
     "driving-automation/capacity.html": "f0b7ddd165be18be74699e5bbdd74d2ea1989bac7572743721e7691ab5be6bb0",
     "driving-automation/classification.html": "660666e8c7b5596c342d633de75a85a21babe6a1fe8fd33790e2cbf072048e77",
     "driving-automation/connectivity.html": "9b0bd3d00e3dd4b0e2be0673c610e379cdd97f2e83e54e13f5386b54b350c67e",
-    "driving-automation/control.html": "6f08408d8578f044375f9eb688559d1db85ccbb5a6ffaeffa0d0935fa1f4a4cb",
+    "driving-automation/control.html": "95746cd327c98996a1216e98c504629a8caff5a681cd3fa5349ef4fb137a95b5",
     "driving-automation/curbside.html": "0e7dccae2838354d429615f614623f56954035b6d8dc69ad9eac681d61087d13",
     "driving-automation/empirical.html": "89cd6ad31582ba917607edaec5f67714539da8a57e0c7fb9a7febb55be18098a",
     "driving-automation/empty.html": "fcbb0b5be2b7ea60f2b668a8d005353ac6ed50a71f35cddbc790f628f901588d",
@@ -1996,6 +1996,6 @@
     "driving-automation/assets/coordination/local-i24.png": "7f04a4eb3a4f5851a83ae7f3d2f0c5312671c13108466985c81505d5d97e30e5",
     "driving-automation/assets/coordination/human-response.png": "b2afdeda52491ea664c2394b5269334c7c2ba1c5e765d367519456e785341e03",
     "driving-automation/assets/reader.5a52e34178d9.css": "5a52e34178d9b4f136003cfb8f81fe79868cba02eef1b9ee9616ee924b8d4f0a",
-    "driving-automation/cooperation.html": "9a1e414be5b1be8dd7bcd37b0a5cf58351d4a6bb7f76b5ca012bc1ae8ce91b1a"
+    "driving-automation/cooperation.html": "97821b1fb5dae9e458a72279e02d067a1b835f6ba6178966715965fce3f7e0a7"
   }
 }
