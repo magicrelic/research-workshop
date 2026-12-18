@@ -1,5 +1,5 @@
 {
-  "release": "20261218T013432Z-f2355a5ed32d",
+  "release": "20261218T014453Z-de51f5389358",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1147,7 +1147,7 @@
     "driving-automation/capacity.html": "75d627416274b61c10c4efc253a24c0d97fe51eb60aa4bb01aa2776e514b340a",
     "driving-automation/classification.html": "e982615a4c48db7520a913279f1b04cfac47b5c552f9315b1385ba0a5077a76a",
     "driving-automation/connectivity.html": "677b1f70313fff89be0de2ff9a02e5a4ca4ac1b2b2757fb287f2a5cef9e42ed3",
-    "driving-automation/control.html": "ae3244979c70ea79d724a38c7065c42e3f5f4d161f37d4697ce8f1dd441783fe",
+    "driving-automation/control.html": "397c14a1cc1e62356a6872a27b74850415d9873d7bb17e2aa38fc7ba4e6b354e",
     "driving-automation/curbside.html": "f7765720c054d7e5bc7e81a71021efcc202801d83bc8ee17b47b56a15b3a6358",
     "driving-automation/empirical.html": "2b9b693c185053a4afc4cdab5e3b4b8b6adfb2bd5b213cf750786e1c81e2f9f4",
     "driving-automation/empty.html": "11c20960a5727b7ca30221c7e7ac17359eddf87b7d8db1ebc56e798257668b35",
@@ -1155,9 +1155,9 @@
     "driving-automation/index.html": "cda149df6e465f5110417f67e6d97d44693f00b294c1a95d4e798bab34a301f0",
     "driving-automation/interconnection.html": "5608d26f06b87d57ad0ffd897df01de8f2ff6eeb05a9c3fea327fffffa9d9b34",
     "driving-automation/intersection.html": "07e3e98ce8e9b9bd732ca49ecd04d38eee8cc19cdaada85e61eecc1b435cbc12",
-    "driving-automation/lanes.html": "3150999ed97b59a827f74bf3991def12512e660e003481cd23fdb227d74851aa",
+    "driving-automation/lanes.html": "2c45ec51167280024924ef6cb85be09d3c2c2f7e2a039d06b20d4d991fce68c3",
     "driving-automation/merge.html": "7103fe6079d63b917981126736e97b5463873583ae46aa83b952c384f5e1a41b",
-    "driving-automation/mixed.html": "4126868ba0f3373a71214e979e3306f07ea6be524625d77904a9de4e97c79fdd",
+    "driving-automation/mixed.html": "42d1228321b36b1581dbe6726b4e39f2651417be4fe89d6bdba01ae31b4bc2a9",
     "driving-automation/travel.html": "92eb6b47676322b55646e1d9df5d102bc4d33c6c117707df357ef2241eab465a",
     "driving-automation/waves.html": "7dddaaea14324fe663d751521b3f3e1488e649a438bde71e8573d2d0900520eb",
     "driving-automation/weaving.html": "a84f830bc99477d68e231fa07ae9b62e7c9c4e1f263fecf2244c48e62cfb528b",
