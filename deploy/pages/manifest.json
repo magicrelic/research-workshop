@@ -1,5 +1,5 @@
 {
-  "release": "20261218T062710Z-b1de44c009de",
+  "release": "20261218T062859Z-f5270e0e55b8",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1996,6 +1996,6 @@
     "driving-automation/assets/coordination/local-i24.png": "7f04a4eb3a4f5851a83ae7f3d2f0c5312671c13108466985c81505d5d97e30e5",
     "driving-automation/assets/coordination/human-response.png": "b2afdeda52491ea664c2394b5269334c7c2ba1c5e765d367519456e785341e03",
     "driving-automation/assets/reader.5a52e34178d9.css": "5a52e34178d9b4f136003cfb8f81fe79868cba02eef1b9ee9616ee924b8d4f0a",
-    "driving-automation/cooperation.html": "4354bc9998954d9a471f4c21f8ad2ac8d54f19e9f0daa46ebed6145ab71f2e9c"
+    "driving-automation/cooperation.html": "f1093352cb9e46036ced36ba99688d6e111d1d79304eebdf7e3329cf4ca2a5ab"
   }
 }
