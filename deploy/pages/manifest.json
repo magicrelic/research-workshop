@@ -1,5 +1,5 @@
 {
-  "release": "20261218T112614Z-7a2fcc31ce9e",
+  "release": "20261218T114458Z-214a7ba5b9e3",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1145,14 +1145,14 @@
     "driving-automation/behavior.html": "594f245b21d0f00e774fa3075483ef93c838a17444b2b904eed7a61d2b4f5447",
     "driving-automation/capacity.html": "fe0f89225a0189d45e1f60bd19962ccbc0cd7200757a8d64c66cecf9a4a4474c",
     "driving-automation/classification.html": "de31b7715261a37c42fb82c83d0d7c6a3c76800f0193bd885b7aa9b13a54311c",
-    "driving-automation/connectivity.html": "849789bdff31064246cace7830def5a0eada62606302254d47111e72ae59f8da",
+    "driving-automation/connectivity.html": "607a0bbf1c56d5ecf97b2a7a4698d1424b413db967a46cf82658595bd1585431",
     "driving-automation/control.html": "dd342c669b8dc4e57bdec5a9da1d07766ef78df7cc80df6c0b1a3c130fd3e456",
     "driving-automation/curbside.html": "55fcfe5bd51cb0b363dfff21484c159bd126b8bf33a61c732bb0abab0b8d9f83",
     "driving-automation/empirical.html": "5849609a8e26693ec5d58e5e22952a234a38271379f6c757e5782876eb30212d",
     "driving-automation/empty.html": "9c3a6fa16356552cde215974db40d2cd85aa09ac05aca237e3c5a0d873ea8a53",
     "driving-automation/freeway.html": "c009b46962ce3c124b5cee622639b69902b5db437d7a179a95a48296ffb5ddbb",
     "driving-automation/index.html": "24d1574d92851fc295781561dcb4e9687ac5db799d097afb64e16b418d82a9dc",
-    "driving-automation/interconnection.html": "88d253ad0755ef260c045f7b4f640fa699dd73919f70a39a370ed8ee0c3f1b10",
+    "driving-automation/interconnection.html": "0445ac523ae41032d001539eaac8022f833a34a6e276ffc4c0193d0159f04de3",
     "driving-automation/intersection.html": "7597e3551abc0c84199f06e979ca84eb6982b9a9002957b752a7e47a8687667c",
     "driving-automation/lanes.html": "dd5000ec69fe766d05f6c8c5dc4bcf738f5673ff32b4875f89142a53c3c5e0d1",
     "driving-automation/merge.html": "3672027666dff09aa732f4e303982bebb374d1e8de4b8eb77ee16e3067af4041",
