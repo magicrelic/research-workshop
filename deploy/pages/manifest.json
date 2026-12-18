@@ -1,5 +1,5 @@
 {
-  "release": "20261218T064435Z-adef03481112",
+  "release": "20261218T065421Z-8f27b187d169",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1152,7 +1152,7 @@
     "driving-automation/empty.html": "fcbb0b5be2b7ea60f2b668a8d005353ac6ed50a71f35cddbc790f628f901588d",
     "driving-automation/freeway.html": "810482ed7e4399fbf20f7d548d171a270409e23ea986f2e80df9f0e1ca1a3970",
     "driving-automation/index.html": "79cc9575ebf2fb008d85722da9b1453a6482ab1b39dd47152d6eb7bbc9e46374",
-    "driving-automation/interconnection.html": "a689ee1cea8d004260fadea1e3ea85eb88134e8a6f4643ef176b01364a52053d",
+    "driving-automation/interconnection.html": "5b598a48f1dbf85138e154d21b606cf269c8f59968666556fee6975662ade057",
     "driving-automation/intersection.html": "434a0fa4c4e0f9031385852a965a3abec697dc08c40aba78bfd2cb447ef9e796",
     "driving-automation/lanes.html": "f70da1557d50f2bfda53fed7c412db6f18e74c15e89e7e270d1a540c5346038f",
     "driving-automation/merge.html": "f9b15e617948c876b0be63ee76bd3920ef8c6298c3a942729829c790a2eea717",
