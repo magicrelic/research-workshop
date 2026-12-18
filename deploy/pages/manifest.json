@@ -1,5 +1,5 @@
 {
-  "release": "20261218T111517Z-6db88caf6ed1",
+  "release": "20261218T112614Z-7a2fcc31ce9e",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1145,7 +1145,7 @@
     "driving-automation/behavior.html": "594f245b21d0f00e774fa3075483ef93c838a17444b2b904eed7a61d2b4f5447",
     "driving-automation/capacity.html": "fe0f89225a0189d45e1f60bd19962ccbc0cd7200757a8d64c66cecf9a4a4474c",
     "driving-automation/classification.html": "de31b7715261a37c42fb82c83d0d7c6a3c76800f0193bd885b7aa9b13a54311c",
-    "driving-automation/connectivity.html": "a445382b1e4918bac1258922443a4fcfab3ac89ac787d7a9079f91953c881763",
+    "driving-automation/connectivity.html": "849789bdff31064246cace7830def5a0eada62606302254d47111e72ae59f8da",
     "driving-automation/control.html": "dd342c669b8dc4e57bdec5a9da1d07766ef78df7cc80df6c0b1a3c130fd3e456",
     "driving-automation/curbside.html": "55fcfe5bd51cb0b363dfff21484c159bd126b8bf33a61c732bb0abab0b8d9f83",
     "driving-automation/empirical.html": "5849609a8e26693ec5d58e5e22952a234a38271379f6c757e5782876eb30212d",
