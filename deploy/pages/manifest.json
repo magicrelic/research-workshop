@@ -1,5 +1,5 @@
 {
-  "release": "20261218T095120Z-a02f3d218c6c",
+  "release": "20261218T100213Z-95b52e719cc6",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1140,12 +1140,12 @@
     "driving-automation/assets/brand.svg": "8ae9c8537c747c2a43e4617c480250853719121f8a1d0f18f147e3f4092a872d",
     "driving-automation/assets/chapters.a76c4069eb9e.css": "a76c4069eb9e0c4ff23b72bf6ad37f7bce93bba004f4e42836ecea0403b786e4",
     "driving-automation/assets/reader.36a69a1dcf59.js": "36a69a1dcf5924bafb57f9764333858a1cbc0aa3c4835de0ac66a9e064f8eb96",
-    "driving-automation/automation.html": "bc56f69ba2a97e18814056990a7504679f46e65ed52d41fbc38cac5cee26e230",
+    "driving-automation/automation.html": "d1801ec554f660e3830fc624b2b9247f66aea8201c67354cb32743e1a67589c0",
     "driving-automation/balance.html": "23f3e303b93fa1ccf580e2da569c3d17d4ecac3c27db6192e0238c40934cb558",
     "driving-automation/behavior.html": "bafac8d2939f329d6d03fbb5302381cceeffcc73e5a8ca5f31c00fa12daed4e9",
     "driving-automation/capacity.html": "387b53b2a669ef609ea9f62166615865ba5353ee03d765b0e026db8093ccb59f",
     "driving-automation/classification.html": "7585a1ff0153e3bfccd1642cc0e6b934202972d9284be4ac88288311ae671960",
-    "driving-automation/connectivity.html": "50bc6dcd40031d64fc23c2bb18934eebb3e9afdb957efc69f84d21fb994b28ae",
+    "driving-automation/connectivity.html": "f1f7b562bc01ca524ff4faff5ac865d5b752e70e10842b3527ceb2e25b0ac238",
     "driving-automation/control.html": "f6275dd7c613f647acbecb8823219d0447c6d3275279e24d189bd4094d0cefa6",
     "driving-automation/curbside.html": "26949005d4f2d975ee1480d89f28d11ed2d6adb448586eff7b95c71d6b3d745a",
     "driving-automation/empirical.html": "0896f1a7d3c81da670f8dae10c89925000401d787c60455ea8ab2c94871283df",
