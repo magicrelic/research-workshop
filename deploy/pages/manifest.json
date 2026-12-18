@@ -1,5 +1,5 @@
 {
-  "release": "20261218T062215Z-191e16f5e2d4",
+  "release": "20261218T062710Z-b1de44c009de",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1146,21 +1146,21 @@
     "driving-automation/capacity.html": "cb0ed6171231a8111a8fbfc0cf7769837b4ea16dfd6ce317433c49e47bcb6ada",
     "driving-automation/classification.html": "464b99aa64be889e2469070bc62b6afe66ac35c972e9b89673b5bc1334b7f0a5",
     "driving-automation/connectivity.html": "4e3b607153fff05a9ae8098467a408089f7eff72298a31d9a0c07825c1033718",
-    "driving-automation/control.html": "6c60f83b413912f83d2cfe1cfc26d5fa947df818e23a767c65643f291b7d11d3",
-    "driving-automation/curbside.html": "ed1d133126a17865be17e9829fd65cbf3ae4878b96c8a4f2c55e01c4c4603d7d",
+    "driving-automation/control.html": "f57c1a52e082c00f006b1905370e5a944ccf69657bbd5c7bef6940b9eea38049",
+    "driving-automation/curbside.html": "8be62ab64068a55eab5586f3043b6b0e4f778a92b44fc24e8186297aca1cb9d7",
     "driving-automation/empirical.html": "14fefbe3cc312b5a40d5fae3a58eb37b72704f1f8dd7840337d660d1038a913f",
     "driving-automation/empty.html": "bdf50b8bfae387186a31740bb56bac3fbcc89a4bdee7d6f3e68861094fd03613",
-    "driving-automation/freeway.html": "1bc7fe380013fc579b947388c57efd5b460449be503b16455f45ef92cbcf5007",
+    "driving-automation/freeway.html": "8ce0a2063086d48d87530d47349e80e94ff32834c6b50001de631a6ae41d1124",
     "driving-automation/index.html": "e73267442e2e9543e8697f4aba333a23c20396e148394eda71a7abbef7e162d2",
     "driving-automation/interconnection.html": "486c4954d3ffba58946d7d87172315d6be165bbac8fd276447dc7857b06e80f5",
-    "driving-automation/intersection.html": "87cd1bf74797c0e577a469bc6be4c73651c769c835936d4761c69eab2bff9409",
-    "driving-automation/lanes.html": "2a7e1e8ef518ded79ae982883329ab9702bb3e7eb490354b426cfeb76d8c748c",
-    "driving-automation/merge.html": "7a4fa7c754501879f9cedadac8fa57d712bb1433e6a315719c2aa44bb55673b6",
-    "driving-automation/mixed.html": "c763006b1bc5533bb268e540ec04c524f5ccae3a4755b70b988732397bd2c048",
+    "driving-automation/intersection.html": "db08c4d1f1dc4ed7bddf0e36377e2b15a8f86e9cafeb059793cc1a329b5bfd04",
+    "driving-automation/lanes.html": "0580af94bdb4ed0c4b02b9afe008ac5e58569d68f3616dd753a1c64994599081",
+    "driving-automation/merge.html": "b8dd4df84db31a0839ce0c5e4d705ff468f83cccfa149c9cdccb7329cd0971f0",
+    "driving-automation/mixed.html": "b1d5f947b9e07e73bd7cb8c679bfb8632343968a581c51dda23c61a3fa29bf54",
     "driving-automation/travel.html": "004f5a51549c826d13c36a03c97fe21479a0514c6f55d9c50623b60badff6794",
     "driving-automation/waves.html": "4fb81ab0b81b4dc201132db53556aefad482f6954e3b4c81bec76e0a469eba1a",
-    "driving-automation/weaving.html": "1babfff97302eb6cc8db2c9a5636092d28eb04b7521a8e2c11c05a6a9d3e3121",
-    "driving-automation/work-zone.html": "e3e6103561bf2f269ef075d4888f37c5a73d52c9bf7ba768f05e172229e688af",
+    "driving-automation/weaving.html": "7af81b341e160cf0c64fe9675d9637e2d1416942a3693c0222f0f18b6f8f9846",
+    "driving-automation/work-zone.html": "ea96ba3c67cf1da7abc9dc0839b8f766ce18c9401a6d9c3cecf8299962657658",
     "index.html": "a2c1f69042f86f66983836dd29df1812bee5e3f3faf1bfb6041fce6a77613e12",
     "index.html.gz": "f2e325412819432dc53978817a10d684ae70391bd7b385939113ed037c71aa5e",
     "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
@@ -1996,6 +1996,6 @@
     "driving-automation/assets/coordination/local-i24.png": "7f04a4eb3a4f5851a83ae7f3d2f0c5312671c13108466985c81505d5d97e30e5",
     "driving-automation/assets/coordination/human-response.png": "b2afdeda52491ea664c2394b5269334c7c2ba1c5e765d367519456e785341e03",
     "driving-automation/assets/reader.5a52e34178d9.css": "5a52e34178d9b4f136003cfb8f81fe79868cba02eef1b9ee9616ee924b8d4f0a",
-    "driving-automation/cooperation.html": "3fcf16a5547cb10c3503d445b48fe720e66ff96f9a16aa3e0f76b27e0d38e4bc"
+    "driving-automation/cooperation.html": "4354bc9998954d9a471f4c21f8ad2ac8d54f19e9f0daa46ebed6145ab71f2e9c"
   }
 }
