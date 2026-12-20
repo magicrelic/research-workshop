@@ -1,5 +1,5 @@
 {
-  "release": "20261220T103530Z-8d4bef1e2b64",
+  "release": "20261220T104029Z-1233a7a7f912",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -2091,7 +2091,7 @@
     "driving-automation/industry-traffic.html": "2368c25f02d71a2e35e400ee807b3491663631006b3525e9bb54a2f789f14c0c",
     "driving-automation/industry-prices.html": "ec72a2a3e9290a403e30c424da71eca4a6da2a60ba180e01dea83f4fa598d12a",
     "driving-automation/industry-terminals.html": "a89202bdaae2fbd058e064a42295ddd193e38f364a0149bee3d264177a657a2e",
-    "driving-automation/industry-av.html": "8732540d4010b81e01cc474f34fd27618775cbc5feec5aa7e264fc6c5bf50a81",
+    "driving-automation/industry-av.html": "4db0d51bd40c490fb2da12dd9c1e507d9b82c32d67220149caa3d825272ee181",
     "driving-automation/industry-net.html": "b4b72d79b9748ae53fef5baa788bfdc699069f29f947a498727169e4cbd6cb50",
     "driving-automation/industry-search.html": "fa8bb95e3f8092b983aeac4cf92953e39f6cb65fe72e2f7bce8d1697588b618c",
     "driving-automation/opportunities.html": "1cae6b291b2b596ca5f4b711f45bdb854655fa54f5b61027c9ad32941b6a40be",
