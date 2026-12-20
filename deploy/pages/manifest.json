@@ -1,5 +1,5 @@
 {
-  "release": "20261220T065459Z-43911b7ce2bb",
+  "release": "20261220T071514Z-94822fdc78fd",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -2091,17 +2091,17 @@
     "driving-automation/industry-traffic.html": "2368c25f02d71a2e35e400ee807b3491663631006b3525e9bb54a2f789f14c0c",
     "driving-automation/industry-prices.html": "ec72a2a3e9290a403e30c424da71eca4a6da2a60ba180e01dea83f4fa598d12a",
     "driving-automation/industry-terminals.html": "a89202bdaae2fbd058e064a42295ddd193e38f364a0149bee3d264177a657a2e",
-    "driving-automation/industry-av.html": "6f168056629b1198d23e03d4d2611fdee445d7eadc80c07bfb95101bc178e7b4",
-    "driving-automation/industry-net.html": "039471cee19a58021e7893ff186833e8868e4eecfa136a38dd26ebebd05d4d80",
+    "driving-automation/industry-av.html": "b060f012a2b2c77c2fee9c425b02e487940616f639a0c4b4331a4eefe834c6e6",
+    "driving-automation/industry-net.html": "fa360b8cc69eefc4ec0680e7cdd111581853086b6152f494dc8c9f08105c9c1e",
     "driving-automation/industry-search.html": "fa8bb95e3f8092b983aeac4cf92953e39f6cb65fe72e2f7bce8d1697588b618c",
-    "driving-automation/assets/industry-av.ae3236ee67df.css": "ae3236ee67df3caad294c7b8171e0b96d3f7914a59c31293aac84e01a9fe469b",
-    "driving-automation/assets/industry-av.db655fd8f8f2.js": "db655fd8f8f248b4dc84064870a3eabc91ad29a7e5563486c6f700582f7a1897",
-    "driving-automation/assets/industry-net8.de01b47c9fda.js": "de01b47c9fda963c9b1c13e56227bcd3359863c6603e0bc713416fb9890b78ce",
     "driving-automation/opportunities.html": "1cae6b291b2b596ca5f4b711f45bdb854655fa54f5b61027c9ad32941b6a40be",
     "driving-automation/assets/industry-net8.92cfbac29c89.css": "92cfbac29c89d7d33f5deca2a81d0f7e59891306c142d849af33016c72d9e573",
-    "driving-automation/industry-av-cases.html": "4d03479b361d7af483c4aadec8d6d47a6b322e974316cffea519aa4394d7c07f",
-    "driving-automation/industry-net-cases.html": "67b9528cca1278bc72ff7c5f1dffe7b46515bfc3deb32bb28b013c6eb071b770",
-    "driving-automation/assets/industry-trends.1aa7d83f9a6e.css": "1aa7d83f9a6e6faf0531462064aca3def6dbc21531d9912c2d30abd0c7432bdc",
-    "driving-automation/assets/industry-trends.241899cd5f41.js": "241899cd5f414c651699675e2e95ea951145613390fab21c50074ea8eda0d2a5"
+    "driving-automation/industry-av-cases.html": "4b8b01d59d355adf7bf64b30beb4f6a0ab255316a5ac64429c1bdabab7f560d3",
+    "driving-automation/industry-net-cases.html": "e27c86072760fe5818498befdb3fcb7bbb64537d67b6b6d0bf369e782d5733a9",
+    "driving-automation/assets/industry-trends.241899cd5f41.js": "241899cd5f414c651699675e2e95ea951145613390fab21c50074ea8eda0d2a5",
+    "driving-automation/assets/industry-trends.f86703ce39f7.css": "f86703ce39f706fa4c2bacc6a0cbbf6e1175c77d00f82f31c685b683ab751f89",
+    "driving-automation/assets/industry-av.852858687871.css": "85285868787164c60c9dfc76be7ef010e1ce09cc0734d9bd74befc4de80483fa",
+    "driving-automation/assets/industry-av.f2064d0f06a1.js": "f2064d0f06a1757dda7f07066739265606287984208acc28887cd808044a6f53",
+    "driving-automation/assets/industry-net8.14f72538ffaa.js": "14f72538ffaa1e2b270494fe567260012987e79b2a5a818ecc059fcc32c27687"
   }
 }
