@@ -1,5 +1,5 @@
 {
-  "release": "20261220T071514Z-94822fdc78fd",
+  "release": "20261220T073852Z-13f81f1c95ef",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -2091,7 +2091,7 @@
     "driving-automation/industry-traffic.html": "2368c25f02d71a2e35e400ee807b3491663631006b3525e9bb54a2f789f14c0c",
     "driving-automation/industry-prices.html": "ec72a2a3e9290a403e30c424da71eca4a6da2a60ba180e01dea83f4fa598d12a",
     "driving-automation/industry-terminals.html": "a89202bdaae2fbd058e064a42295ddd193e38f364a0149bee3d264177a657a2e",
-    "driving-automation/industry-av.html": "b060f012a2b2c77c2fee9c425b02e487940616f639a0c4b4331a4eefe834c6e6",
+    "driving-automation/industry-av.html": "3c382192d01a6635f8b2609b9badd816a576c761cfd301132e1bd0097f954728",
     "driving-automation/industry-net.html": "fa360b8cc69eefc4ec0680e7cdd111581853086b6152f494dc8c9f08105c9c1e",
     "driving-automation/industry-search.html": "fa8bb95e3f8092b983aeac4cf92953e39f6cb65fe72e2f7bce8d1697588b618c",
     "driving-automation/opportunities.html": "1cae6b291b2b596ca5f4b711f45bdb854655fa54f5b61027c9ad32941b6a40be",
@@ -2102,6 +2102,8 @@
     "driving-automation/assets/industry-trends.f86703ce39f7.css": "f86703ce39f706fa4c2bacc6a0cbbf6e1175c77d00f82f31c685b683ab751f89",
     "driving-automation/assets/industry-av.852858687871.css": "85285868787164c60c9dfc76be7ef010e1ce09cc0734d9bd74befc4de80483fa",
     "driving-automation/assets/industry-av.f2064d0f06a1.js": "f2064d0f06a1757dda7f07066739265606287984208acc28887cd808044a6f53",
-    "driving-automation/assets/industry-net8.14f72538ffaa.js": "14f72538ffaa1e2b270494fe567260012987e79b2a5a818ecc059fcc32c27687"
+    "driving-automation/assets/industry-net8.14f72538ffaa.js": "14f72538ffaa1e2b270494fe567260012987e79b2a5a818ecc059fcc32c27687",
+    "driving-automation/assets/industry-av.architecture.32ed18d7aa51.css": "32ed18d7aa510dcf214fb7b8ea00ef559c58a8bfc50b92de7eecc2821e6a3ce7",
+    "driving-automation/assets/industry-av.architecture.bda33ffbe368.js": "bda33ffbe3689bd91939441daa5cb3769d1138a2fc09156d1d3cd8b13c295e92"
   }
 }
