@@ -1,5 +1,5 @@
 {
-  "release": "20261220T043721Z-b477d9bbec53",
+  "release": "20261220T044029Z-b28ce77553ab",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -2092,9 +2092,11 @@
     "driving-automation/industry-prices.html": "fb0304b7641debd4bb01f10b1ffda4fdb4287cb2c582c0f29dec2ab0bacdc4c3",
     "driving-automation/industry-terminals.html": "30dc11b0123220d5da4464e6e4dfb0dae33e7add023d2e53c73e6c45b6595af0",
     "driving-automation/industry-av.html": "471f0452462e7608f239be09b8c0519042e855dd448e35936927f572f7287d04",
-    "driving-automation/industry-net.html": "0cde992a505fb54d54fc8264e22fb1a69aaba72f0f95866d91a66c54b0f46066",
+    "driving-automation/industry-net.html": "14d729e89d5552ad15d2abaf42bdbf29a768739730bedc9afa5e7f9eff3a64af",
     "driving-automation/industry-search.html": "aa36be72ab362d74bec751771bb79461a8d168f7ab76f86c117531af09dbe465",
     "driving-automation/assets/industry-av.ae3236ee67df.css": "ae3236ee67df3caad294c7b8171e0b96d3f7914a59c31293aac84e01a9fe469b",
-    "driving-automation/assets/industry-av.db655fd8f8f2.js": "db655fd8f8f248b4dc84064870a3eabc91ad29a7e5563486c6f700582f7a1897"
+    "driving-automation/assets/industry-av.db655fd8f8f2.js": "db655fd8f8f248b4dc84064870a3eabc91ad29a7e5563486c6f700582f7a1897",
+    "driving-automation/assets/industry-net8.24dc98079573.css": "24dc98079573afcc8dca22003b9fca692adfc4a5a8c19fa42dc42c114794809d",
+    "driving-automation/assets/industry-net8.de01b47c9fda.js": "de01b47c9fda963c9b1c13e56227bcd3359863c6603e0bc713416fb9890b78ce"
   }
 }
