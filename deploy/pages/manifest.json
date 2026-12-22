@@ -1,5 +1,5 @@
 {
-  "release": "20261222T024108Z-5fd15886fea8",
+  "release": "20261222T025150Z-985d9d9b9fde",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -2115,7 +2115,7 @@
     "driving-automation/assets/bibliography-projects.f7eddb0442d1.js": "f7eddb0442d15e987db6857d2d6aa9dfb1ef257bec6c8680963c2f93280ef39f",
     "driving-automation/assets/bibliography-grants.0d9f10e17f1f.js": "0d9f10e17f1fdb928786e91cf9251352b2c5ead329aa2e5f90467f5ab28269fc",
     "driving-automation/research.html": "96fbb1549fa9e897bf7ebbf011468c9fdbb80bebd6dfaee9529f5e67542364a7",
-    "driving-automation/research-teams.html": "ce8b7def3f416ff73365ff4a17e7666a0d41c4f89f5f74e1b094f68afe1279f2",
+    "driving-automation/research-teams.html": "8fb70be5984fb608a921511692e5c543b465f5dea3a8576248cbaf70560ec897",
     "driving-automation/research-companies.html": "4aec4693c019214de6da2e73e3e203b74161011b5cb7c2a674e3d9118942639f",
     "driving-automation/assets/scene-e3764b84adc8f20b.webp": "e3764b84adc8f20b42bff35a1b487e090ca3562e0dc9acd2652a616947924399",
     "driving-automation/assets/scene-46662da263676cc5.webp": "46662da263676cc549957a7abb0ea5e4d7b25d0672b89caba5a6f7f34fcf2eca",
@@ -2812,6 +2812,8 @@
     "driving-automation/assets/bibliography-css.0830f39f7ac2.css": "0830f39f7ac2154ed824476b230f419530a573a040b2ec3788d3f6b7db80642a",
     "driving-automation/assets/bibliography-papers.66cba14c215d.js": "66cba14c215d1366f60775902365e867f71181f9d83d527381d9f51a61faf82d",
     "driving-automation/assets/bibliography-teams.dc3456e57cb7.css": "dc3456e57cb75b8ae2b2499c7fb792a304b71d16216aeb40808506d83dec18d7",
-    "driving-automation/assets/bibliography-patents.b531c606a4a0.js": "b531c606a4a0fce1d9d623956dfc206e8fe09b6b880020f1d92f5012e209df52"
+    "driving-automation/assets/bibliography-patents.b531c606a4a0.js": "b531c606a4a0fce1d9d623956dfc206e8fe09b6b880020f1d92f5012e209df52",
+    "driving-automation/assets/bibliography-keywords-js.c99bb32b663d.js": "c99bb32b663d4c81c416226c944feb514138d91c971026df0fba98efd2b4f7c4",
+    "driving-automation/assets/bibliography-keywords-css.cffc7f21dcf6.css": "cffc7f21dcf6c916db806607198c276ea7a16763e802809a561f70a3aba88ba9"
   }
 }
