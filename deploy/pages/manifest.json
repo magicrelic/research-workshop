@@ -1,5 +1,5 @@
 {
-  "release": "20261222T022235Z-5f58e5ba7486",
+  "release": "20261222T022445Z-19c1edee6c22",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -2112,16 +2112,11 @@
     "driving-automation/assets/maplibre-5.15.0.css": "1dae8925ee5906e442f0fd7028dded2884381b9acd7a780e5270025e09fc7c5e",
     "driving-automation/assets/maplibre-5.15.0-license.txt": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2",
     "driving-automation/assets/chapters.e6ad0809b364.css": "e6ad0809b3644735ec22d4478fe816ad3fb787a565c2d580128f249b628c6e66",
-    "driving-automation/assets/bibliography-js.9827873eb1cd.js": "9827873eb1cdb1f784a6f81a7def1434ac5e0086144d1553364805e23d715ab3",
-    "driving-automation/assets/bibliography-css.185d0949fdc4.css": "185d0949fdc44a3f279619338dc9ab117070ce35108ab86fef91dd2890cd1174",
-    "driving-automation/assets/bibliography-papers.cb4e6d71ae39.js": "cb4e6d71ae39d1803819c28dac815d241b529c01f055d2e803c6a1c0eb4ebb2c",
-    "driving-automation/assets/bibliography-patents.27b338fbba83.js": "27b338fbba83feed5805adc3a081d32483b38c62b99b8de11f9d74dd543f2397",
     "driving-automation/assets/bibliography-projects.f7eddb0442d1.js": "f7eddb0442d15e987db6857d2d6aa9dfb1ef257bec6c8680963c2f93280ef39f",
     "driving-automation/assets/bibliography-grants.0d9f10e17f1f.js": "0d9f10e17f1fdb928786e91cf9251352b2c5ead329aa2e5f90467f5ab28269fc",
-    "driving-automation/research.html": "795090daaa29cfe8127d0ec0633f3f087968be886de646fc8b032c3e40344f9d",
-    "driving-automation/assets/bibliography-teams.bc3901bae10a.css": "bc3901bae10af55c66c0bb2514ceb24b47e831bc72c574cbf8e779346f86a47e",
-    "driving-automation/research-teams.html": "a9398cde407d1f0340e18b1a9e97e6d870511e80dc96b8cefb4dc7bf995091dd",
-    "driving-automation/research-companies.html": "67f56e266a61463f8fc884d8b11541bb864a13b0d4427f448928821673023bb7",
+    "driving-automation/research.html": "c83bfbad83f3bdf86f786bde0728cee0120fede4405aae73bc6f9bd9393e2282",
+    "driving-automation/research-teams.html": "2bd73d0839a88cc9e2301b7542cdb8877ec19cd7528a5cc6c283947aeaa169ab",
+    "driving-automation/research-companies.html": "5be029687aa806f6f7cf1655a67e52c56538745a6d0b9bf47c1618fa097abea6",
     "driving-automation/assets/scene-e3764b84adc8f20b.webp": "e3764b84adc8f20b42bff35a1b487e090ca3562e0dc9acd2652a616947924399",
     "driving-automation/assets/scene-46662da263676cc5.webp": "46662da263676cc549957a7abb0ea5e4d7b25d0672b89caba5a6f7f34fcf2eca",
     "driving-automation/assets/scene-c8ffb765cc2b93a3.webp": "c8ffb765cc2b93a37194131b94055e68585b81976a57193d723c479d5542f3ab",
@@ -2812,6 +2807,11 @@
     "driving-automation/assets/luohu-35.png": "bb7d2fd8abb1bd2e9214d533ec2e03a73152c167406fd30bd2e9bcac65c8b9d1",
     "driving-automation/assets/luohu-36.png": "b91883f6e871c6bb10eb4f8e1279620c5e9b7b433397caf92e55d37e0edba554",
     "driving-automation/assets/luohu-5.png": "78731773ca6a8ac860af6046bb90c8b6eec79df6b80cc4e1d1e5d8c54aa02b26",
-    "driving-automation/assets/luohu-8.png": "85321b447399ca2bc676ee5dd6d08512e0c01c26edfc5d1c0c20babbe2dcb9ea"
+    "driving-automation/assets/luohu-8.png": "85321b447399ca2bc676ee5dd6d08512e0c01c26edfc5d1c0c20babbe2dcb9ea",
+    "driving-automation/assets/bibliography-js.367ecf2384dc.js": "367ecf2384dc9afd603b6d8d13d3f07c7b33ea181cae6b5b1af5d454d26aa0d5",
+    "driving-automation/assets/bibliography-css.0830f39f7ac2.css": "0830f39f7ac2154ed824476b230f419530a573a040b2ec3788d3f6b7db80642a",
+    "driving-automation/assets/bibliography-teams.e4381ef515b6.css": "e4381ef515b653a3c9fd5c3c5b071b9061e38a47d9f8b36b98cb4bacbe97c9bc",
+    "driving-automation/assets/bibliography-papers.66cba14c215d.js": "66cba14c215d1366f60775902365e867f71181f9d83d527381d9f51a61faf82d",
+    "driving-automation/assets/bibliography-patents.117a49982ea9.js": "117a49982ea94e5b9c9613fe557088cc9239cf06af05f5f478d13efb518dc434"
   }
 }
