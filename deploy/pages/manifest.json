@@ -1,5 +1,5 @@
 {
-  "release": "20261222T074601Z-c27e331748d4",
+  "release": "20261222T081009Z-c121467d0025",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -2815,7 +2815,7 @@
     "driving-automation/assets/bibliography-js.0e635c1e0629.js": "0e635c1e0629e5a367349530414588ad4ebb36b7ceea7547c5a62c4e3cffebbf",
     "driving-automation/assets/bibliography-css.aa28ec49c7c3.css": "aa28ec49c7c3e100004985718cdf8d39408f4e332c5c87d0f5221c003f0daad9",
     "driving-automation/assets/bibliography-papers.9b3276c58526.js": "9b3276c58526892e4b8ee9555332ae67c6464ac10d21cced6b58491e24b74316",
-    "mixed-traffic/index.html": "4d60257376f1e24ea3ca22b0ac0e0048884a258651489f4345b52eb243f51bbf",
+    "mixed-traffic/index.html": "8739d376d9e14414b9fefd58c94423a9e579b439882520a1259b012d10dec742",
     "mixed-traffic/assets/style-f2a76e38101d.css": "f2a76e38101d925123cd4e30c2a37d10bc1cb09eb89c597e6631ce840b6ac469",
     "mixed-traffic/assets/style-f50dfd5fbdd0.css": "f50dfd5fbdd0d2c4ebe6a733f67a395b772b1ced7ccf58f2a09ec7d1c8861a64",
     "mixed-traffic/assets/style-1ae96e3be69b.css": "1ae96e3be69bd0ef306474cd6137d70aac39e7beec4d6269c486d4d56959edff",
