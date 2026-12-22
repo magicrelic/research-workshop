@@ -1,5 +1,5 @@
 {
-  "release": "20261222T030522Z-f4803dd36395",
+  "release": "20261222T064111Z-15d757ccf8f4",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -1149,7 +1149,7 @@
     "driving-automation/empirical.html": "b7d901ffb3bfe1e8a48ebf46e5f47ccce3a312003d6586e3a5d02d4a14c7ec6e",
     "driving-automation/empty.html": "be7e38ad5be406a670c30f185c2cbfe3b90485a0e02584de715cfc1de03cb6fb",
     "driving-automation/freeway.html": "ddbe8daa926d8b8e8a32a2bd6dda253f22e0cfbc5df763a0820975889c427ce3",
-    "driving-automation/index.html": "080be2505c615adc0c47f35e70a37d6c1d640f81e5e743eb7c657c3528280c40",
+    "driving-automation/index.html": "92af703ca8aec41bee1dba771e0428538e0bfaab7afc541fb4f9eee507457cdc",
     "driving-automation/interconnection.html": "2896752f8b44dd128c02c2a790176a78857bb711087262ff7b9bb17d185f67ba",
     "driving-automation/intersection.html": "c27eaf8dd32bcd48119f11bbdc82370001f2c8a5de0f64bc30a1fc84158fa156",
     "driving-automation/lanes.html": "3e6ec9e93bc61e73c8a8d7b0a3fcc44367c9e9b0060b84b27669e8238e0dc56a",
@@ -2814,6 +2814,7 @@
     "driving-automation/assets/bibliography-keywords-css.a4f18b44cbcd.css": "a4f18b44cbcd2202ce673cd02edf7798d4c0c0a5fed430a9e82170493c22268a",
     "driving-automation/assets/bibliography-js.0e635c1e0629.js": "0e635c1e0629e5a367349530414588ad4ebb36b7ceea7547c5a62c4e3cffebbf",
     "driving-automation/assets/bibliography-css.aa28ec49c7c3.css": "aa28ec49c7c3e100004985718cdf8d39408f4e332c5c87d0f5221c003f0daad9",
-    "driving-automation/assets/bibliography-papers.9b3276c58526.js": "9b3276c58526892e4b8ee9555332ae67c6464ac10d21cced6b58491e24b74316"
+    "driving-automation/assets/bibliography-papers.9b3276c58526.js": "9b3276c58526892e4b8ee9555332ae67c6464ac10d21cced6b58491e24b74316",
+    "mixed-traffic/index.html": "072692239448ee2dc57aad0874b1e2bc608a63fd6f80a42a1921849e3281727d"
   }
 }
