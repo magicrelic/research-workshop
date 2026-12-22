@@ -1,5 +1,5 @@
 {
-  "release": "20261222T021444Z-dccfe4f30af3",
+  "release": "20261222T022235Z-5f58e5ba7486",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -2092,7 +2092,7 @@
     "driving-automation/industry-av.html": "c6146a7073e6ed51d9bd56c118f9801bfe1ba2049a1129d90849ec7ca6f24e65",
     "driving-automation/industry-net.html": "20baaff0bc1a03d13f987a6d2fe365a63ece9d4ab43d51838ac8800445af8377",
     "driving-automation/industry-search.html": "e9bf530d76effbbf0539e363798b64a53d986d661cd0176714385ce4f2daa503",
-    "driving-automation/opportunities.html": "2f07618479ee3a53f3d588445f8fb6ed581a1e2e55bec124947ff68898b89644",
+    "driving-automation/opportunities.html": "aeb3324558f140061b652f751a0404b223db3fbe00eccf13d020477cb85a6fec",
     "driving-automation/assets/industry-net8.92cfbac29c89.css": "92cfbac29c89d7d33f5deca2a81d0f7e59891306c142d849af33016c72d9e573",
     "driving-automation/industry-av-cases.html": "730f765c8048b0f2e3231b5acdde7fe8c45194f18d02a17f468837b13c821752",
     "driving-automation/industry-net-cases.html": "78aa0b0c48a8c4c4608d5f6b3ef9f323e84137111ac33538d204eff980e71baa",
@@ -2793,6 +2793,25 @@
     "driving-automation/assets/scene-48ec3bb1fde50605.webp": "48ec3bb1fde50605330aab36b19548f5faf99596e45aceb6c7950db714f05a02",
     "driving-automation/assets/scene-570ce68774ea3d15.webp": "570ce68774ea3d15e9ae09ba5aa3f627bc7320b7a9efc185d943952dbf1d3334",
     "driving-automation/assets/scene-ce9e741b42b54780.webp": "ce9e741b42b54780511c2d17854e4aba21c5823f90c16f81ebe81840dd3e2450",
-    "driving-automation/assets/scene-9a90c901be0656d8.webp": "9a90c901be0656d8402461f7b1e6e51eca7a2c94f02b30cfff929c9ef03c88e8"
+    "driving-automation/assets/scene-9a90c901be0656d8.webp": "9a90c901be0656d8402461f7b1e6e51eca7a2c94f02b30cfff929c9ef03c88e8",
+    "driving-automation/assets/luohu-51.png": "13bd4e83560f8ff2065c0834ece0184ca2a5d2becbb7b80228d240899525b92e",
+    "driving-automation/assets/luohu-52.png": "e4181bf42bb893751a13dcd5f2cdc28a2dd65656f070aab4bf329375490f67a3",
+    "driving-automation/assets/luohu-6.png": "2f6d59029393866ec6468b644680987f84f597860f3218c26baa1ebc1c76c61a",
+    "driving-automation/assets/luohu-16.png": "5beebebfd4544fe773509624f61bbc95f0ba4340ef0b1a384c1843f49629ed87",
+    "driving-automation/assets/luohu-27.png": "af897c419ae8d6c9dcf633c682279ff2f58ff9664ac0ab4d377ec6fc10e42c6a",
+    "driving-automation/assets/luohu-29.png": "2668533ce0c085a2f8a41d592e5c608e5aee848c97987439e27715d6b2760d39",
+    "driving-automation/assets/luohu-41.png": "5ac7aeb96e852f6ac59cdb536ccab41dae234bd77b91313858a0c8b02d52feab",
+    "driving-automation/assets/luohu-42.png": "f4b8fad9bb819233726bc72c460b5ae1644195ddf164bbe9b4f580cdb30f62df",
+    "driving-automation/assets/luohu-53.png": "4fd459bf186c71e48459adca94b076bf5c600f415b4fc36aacabae3591900423",
+    "driving-automation/assets/luohu-55.png": "461fff73de557abf4843f8e66c52d27bfcf3c99b1a83ee5c6382cfe604ade690",
+    "driving-automation/assets/luohu-17.png": "a3fe157f29f93bc1c82116373a1ee07aca56faad4652c372c568e07460b14feb",
+    "driving-automation/assets/luohu-22.png": "bb33b5f3dff72d06e7caee98efd6bfa0df8adeadce8cce974793888b18ffa4a8",
+    "driving-automation/assets/luohu-23.png": "e47b9e59600e29ddcaa88753d484f666b4489c31e5b490d80fe3aaade1950906",
+    "driving-automation/assets/luohu-14.png": "f680fb0f44a42cad40a70ccf29653d4e5ab76de310b11c5b80c1b3968d755e50",
+    "driving-automation/assets/luohu-15.png": "ebcde2a26e53fbffee19cfbf792c580c4b84d31bd251deb40d52658abc071156",
+    "driving-automation/assets/luohu-35.png": "bb7d2fd8abb1bd2e9214d533ec2e03a73152c167406fd30bd2e9bcac65c8b9d1",
+    "driving-automation/assets/luohu-36.png": "b91883f6e871c6bb10eb4f8e1279620c5e9b7b433397caf92e55d37e0edba554",
+    "driving-automation/assets/luohu-5.png": "78731773ca6a8ac860af6046bb90c8b6eec79df6b80cc4e1d1e5d8c54aa02b26",
+    "driving-automation/assets/luohu-8.png": "85321b447399ca2bc676ee5dd6d08512e0c01c26edfc5d1c0c20babbe2dcb9ea"
   }
 }
