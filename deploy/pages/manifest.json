@@ -1,5 +1,5 @@
 {
-  "release": "20261223T033113Z-5003b2f9e5e6",
+  "release": "20261223T033907Z-92c1980f54ea",
   "files": {
     "assets/app.358679cb10dc.js": "358679cb10dcab787c8ca916e7e5bb8e2933d2ad7065ab7b6c9e786f1af8fe00",
     "assets/app.358679cb10dc.js.gz": "a167ae9ceae7b7b7f9d61eda990509be2481ca2a37d8c4ff3e074a2278ade1e9",
@@ -2816,6 +2816,6 @@
     "driving-automation/assets/bibliography-css.aa28ec49c7c3.css": "aa28ec49c7c3e100004985718cdf8d39408f4e332c5c87d0f5221c003f0daad9",
     "driving-automation/assets/bibliography-papers.9b3276c58526.js": "9b3276c58526892e4b8ee9555332ae67c6464ac10d21cced6b58491e24b74316",
     "mixed-traffic/index.html": "90f0a4976b1987296cb1d3c28fd4f1996d0f7f50ae980d29d8d4771ce386fc57",
-    "traffic-efficiency/index.html": "94f679870ed47873d0e1d6b043bfe2ba30e3984791d472c4da76111c01fe9a92"
+    "traffic-efficiency/index.html": "9f307a91fad83c4b07fa2e4453afdca6add2dd33aa5e8573c4a70e24185da0b2"
   }
 }
