@@ -1489,34 +1489,55 @@ main .stitched .loss4>a b i{font-size:13px;font-style:normal;margin-right:8px}
 @media print{.paper .source-list table.wide thead th{position:static}}
 </style>
 <style id="noa-study-style">
-#s9-4 {--ink9:#17344e;--rule9:#c6d5df;--teal9:#116b67;--rust9:#a43f24}
-#s9-4 .qrow{margin:27px 0 12px;display:flex;align-items:baseline;gap:16px;padding-bottom:8px;border-bottom:2px solid var(--ink9);color:var(--ink9);font:700 21px/1.45 var(--sans)}
-#s9-4 .qrow span{white-space:nowrap;letter-spacing:.04em;color:var(--teal9)}
-#s9-4 .qpair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;align-items:stretch}
-#s9-4 .qcase{display:flex;flex-direction:column;min-width:0;break-inside:avoid;line-height:1.58;color:#213950;font:400 16px/1.6 var(--sans);letter-spacing:0}
-#s9-4 .qmeta,#s9-4 .qcredits,#s9-4 .qsource{font:400 14px/1.5 var(--sans);color:#506579}
-#s9-4 .qmeta{display:flex;justify-content:space-between;gap:8px}
-#s9-4 .qmeta strong{color:#294d70}
-#s9-4 .qtitle{font:700 19px/1.45 var(--sans);color:#152f47;margin:3px 0 9px;letter-spacing:0}
-#s9-4 .qcase figure{margin:0;padding:0;border:0;background:none}
-#s9-4 .qcase img{display:block;width:100%;height:auto;aspect-ratio:2.04;object-fit:cover;object-position:center 30%;margin:0}
-#s9-4 .qcase img[alt*="公交"]{object-position:center top}
-#s9-4 .qcredits{display:flex;flex-wrap:wrap;gap:4px 15px;margin:5px 0 0;text-align:left}
-#s9-4 .qcredits a,#s9-4 .qsource a{font:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#a3b8c8;color:#3a6382}
-#s9-4 .qcredits a:hover,#s9-4 .qsource a:hover{color:#0b5489;text-decoration-color:currentColor}
-#s9-4 .qreason{margin:9px 0 11px;flex:1;text-align:left}
-#s9-4 .qreason strong{color:var(--ink9);font-weight:700}
-#s9-4 .qimpact{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;padding:9px 0 0;border-top:1px solid var(--rule9);font-size:16px}
-#s9-4 .qimpact b{color:var(--teal9)}
-#s9-4 .qimpact b:last-of-type{color:var(--rust9)}
-#s9-4 .qstat{padding:11px 16px 13px;background:#f1f6f9;color:var(--ink9);margin:18px 0 0;break-inside:avoid}
-#s9-4 .qstatline{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;font:700 16px/1.55 var(--sans)}
-#s9-4 .qbars{display:flex;gap:2px;margin-top:8px;color:white;font:600 14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
-#s9-4 .qbars div{padding:6px 0;text-align:center;background:#3f5f7b}
-#s9-4 .qbars div:nth-child(-n+3){background:#126963}
-@media(max-width:1080px){#s9-4 .qpair{gap:17px}#s9-4 .qbars span{display:block}}
-@media(max-width:820px){#s9-4 .qpair{grid-template-columns:1fr;gap:22px}#s9-4 .qrow{font-size:18px;gap:11px}#s9-4 .qbars{font-size:12px}#s9-4 .qstat{padding:10px 5px}}
-@media print{#s9-4 .qrow{break-after:avoid}#s9-4 .qbars div{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+#s9-4{--i-navy:#13344f;--i-text:#20394d;--i-pale:#ecf3f7;--i-rule:#c1d3df;--i-a:#165986;--i-b:#995120;--i-c:#06675e}
+#s9-4 .impact{font:400 16px/1.6 var(--sans);color:var(--i-text);letter-spacing:0}
+#s9-4 .impact svg{display:block;width:100%;max-width:none;height:auto;font-family:var(--sans);letter-spacing:0}
+#s9-4 .zoom{margin:12px 0 16px;border-block:1px solid var(--i-rule);padding:0}
+#s9-4 .area{--active:var(--i-a)}
+#s9-4 .site{--active:var(--i-b)}
+#s9-4 .driver{--active:var(--i-c)}
+#s9-4 .scalehead{display:flex;align-items:center;flex-wrap:wrap;gap:9px 20px;margin:28px 0 15px;padding:0 0 10px;border-bottom:2px solid var(--active);break-after:avoid}
+#s9-4 .levels{display:flex;gap:2px}
+#s9-4 .levels span{font:600 15px/1.4 var(--sans);padding:6px 13px;background:#eef2f5;color:#5c7080}
+#s9-4 .levels .lit{color:white;background:var(--active)}
+#s9-4 .scalehead h4,#s9-4 .impact h5{background:none;border:0;padding:0;letter-spacing:0;color:var(--i-navy);margin:0;font:700 20px/1.45 var(--sans)}
+#s9-4 .impact h5{font-size:18px;margin:3px 0 8px}
+#s9-4 .ipair,#s9-4 .itrio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+#s9-4 .itrio{grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}
+#s9-4 .qcase{display:flex;flex-direction:column;min-width:0;break-inside:avoid}
+#s9-4 .meta,#s9-4 .refs,#s9-4 .srcnote{display:flex;align-items:baseline;justify-content:space-between;gap:4px 9px;flex-wrap:wrap;font:400 14px/1.45 var(--sans);color:#51687a}
+#s9-4 .meta b{color:var(--active);font-weight:700}
+#s9-4 .area .meta b{font-size:19px}
+#s9-4 .impact .refs{justify-content:flex-start;margin:8px 0 0;gap:3px 13px}
+#s9-4 .impact a{font:inherit;color:#345f80;text-underline-offset:3px;text-decoration:underline;text-decoration-color:#a3bacb}
+#s9-4 .impact a:hover{color:#074984;text-decoration-color:currentColor}
+#s9-4 .facts{display:flex;gap:0;background:var(--i-pale);margin:9px 0 11px;padding:11px 0}
+#s9-4 .facts div{flex:1;font:400 14px/1.5 var(--sans);padding:0 10px;color:#314f65}
+#s9-4 .facts div+div{border-left:1px solid #c1d4df}
+#s9-4 .facts strong{display:block;color:var(--active);font:750 27px/1.26 var(--sans);margin:0 0 2px}
+#s9-4 .facts small{font:600 16px var(--sans);margin-left:4px}
+#s9-4 .impact .why{margin-top:8px}
+#s9-4 .impact .why b{color:var(--active);font-weight:700}
+#s9-4 .impact .why span{font-weight:700;color:#213f52}
+#s9-4 .event{flex:1}
+#s9-4 .qcase img,#s9-4 .qcase video{display:block;max-width:none;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 8px;padding:0;border:0;background:#132d42}
+#s9-4 .itrio .qcase img{aspect-ratio:1.78}
+#s9-4 .consequence{color:var(--i-b);border-top:1px solid var(--i-rule);margin-top:10px;padding-top:7px;font-size:15px;font-weight:700}
+#s9-4 .band{margin:0 0 10px;display:flex;align-items:baseline;gap:14px;font:700 18px/1.5 var(--sans);color:var(--i-navy)}
+#s9-4 .band b{font-size:17px;padding-left:9px;border-left:4px solid;color:var(--i-c)}
+#s9-4 .band.safety b{color:#ac3826}
+#s9-4 .band.efficiency{margin-top:24px}
+#s9-4 .driver .qcase .refs{justify-content:space-between;gap:3px 10px;margin:0 0 6px}
+#s9-4 .driver .qcase .refs a:first-child{margin-left:auto}
+#s9-4 .driver .qcase .refs span{margin-right:auto}
+#s9-4 .driver .qcase .why{margin-top:1px}
+#s9-4 .stat{background:#f1f6f8;margin-top:18px;padding:12px 14px;break-inside:avoid}
+#s9-4 .srcnote b{font-size:16px;color:var(--i-navy)}
+#s9-4 .distrib{display:flex;gap:2px;margin-top:8px;color:#fff;font:600 14px/1.5 var(--sans)}
+#s9-4 .distrib div{padding:6px 0;text-align:center;background:#3e607a}
+#s9-4 .distrib div:nth-child(-n+3){background:var(--i-c)}
+@media(max-width:1160px){#s9-4 .impact .meta{font-size:13px}#s9-4 .impact .itrio{gap:13px}#s9-4 .impact .facts div{padding:0 9px}#s9-4 .distrib span{display:block}}
+@media(max-width:910px){#s9-4 .ipair,#s9-4 .itrio{grid-template-columns:1fr;gap:22px}#s9-4 .scalehead{align-items:flex-start}#s9-4 .distrib{font-size:12px}#s9-4 .stat{padding:8px}}
 </style>
 </head>
 <body>
@@ -2378,42 +2399,80 @@ main .stitched .loss4>a b i{font-size:13px;font-style:normal;margin-right:8px}
 </div>
 <section class="ch-start" data-index="9　补充调研" id="s9"><div class="rubric"><span>第九章</span><i></i>智能驾驶运行案例</div><h2>补充调研</h2></section>
 <section class="report v3 solo sub noa-study" data-index="9.4　智能驾驶的效率与安全问题" id="s9-4"><h3 class="section-title"><i class="m single"></i><em>9.4</em>智能驾驶的效率与安全问题</h3>
-<p class="claim" data-branch="solo">智驾系统选错车道、认错障碍物，会造成不必要的停车。在车道紧张的路段，一辆车就能堵住对向交通。多车同时等候远程支援时，连救护车也可能被困。</p>
-<h4 class="qrow"><span>系统级</span>多车停驶后，远程支援为什么成了恢复通行的关键？</h4><div class="qpair"><article class="qcase">
-<div class="qmeta"><strong>武汉 · 萝卜快跑</strong><span>2026 年 3 月 31 日</span></div>
-<h5 class="qtitle">车停在高架主路，乘客等了半小时才得到回应</h5>
-<figure><img src="field94/wuhan.webp" width="900" height="441" alt="武汉乘客拍摄的车内屏幕，提示驾驶系统异常，工作人员预计 5 分钟赶来"/><figcaption class="qcredits"><a target="_blank" rel="noopener noreferrer" href="https://www.thepaper.cn/newsDetail_forward_32869591">车内画面 · 读特</a><a target="_blank" rel="noopener noreferrer" href="https://www.peopleapp.com/column/30051781800-500007421664">武汉交警通报</a><a target="_blank" rel="noopener noreferrer" href="https://www.jiemian.com/article/14198368.html">界面新闻采访</a></figcaption></figure>
-<div class="qreason">警方初判多车停驶源于系统故障，未披露具体触发原因。<strong>有车停下后没能及时挪到路边。</strong>一名乘客说，手机仍显示行驶中，多次求助都未接通，直到客服回应后车才驶向辅道。</div>
-<div class="qimpact"><b>效率</b><span>这段路平时约需 20 分钟，当晚这名乘客用了 2 小时。</span><b>安全</b><span>大货车不断从旁驶过，乘客不敢下车。警方通报无人受伤。</span></div></article><article class="qcase">
-<div class="qmeta"><strong>旧金山 · Waymo</strong><span>2025 年 12 月 20 日</span></div>
-<h5 class="qtitle">信号灯大面积熄灭，多辆车停在路口等确认</h5>
-<figure><img src="field94/waymo.webp" width="900" height="441" alt="旧金山停电期间，Waymo 无人车停在路口，横在其他车辆前方"/><figcaption class="qcredits"><a target="_blank" rel="noopener noreferrer" href="https://abc7news.com/post/videos-show-waymo-cars-stuck-san-francisco-intersections-during-massive-power-outage-company-suspends-service/18304634/">现场 · Matt Gordon / ABC7</a><a target="_blank" rel="noopener noreferrer" href="https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M597/K305/597305739.PDF#page=3">Waymo 说明</a><a target="_blank" rel="noopener noreferrer" href="https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M599/K038/599038903.PDF#page=5">旧金山市记录</a></figcaption></figure>
-<div class="qreason">灯灭后，车辆通常能按各方向依次停车让行的规则通过。遇到拿不准的情况，<strong>车辆发出请求后，必须等远程人员确认才能走。</strong>大面积停电导致请求积压。当天约 17 时 55 分，Waymo 暂停了叫车服务。</div>
-<div class="qimpact"><b>效率</b><span>市政府记录了 7 起公交受阻事件，其中一辆延误 41 分钟。</span><b>安全</b><span>一辆出勤的救护车被挡住，晚到 40 分钟。</span></div></article></div>
-<h4 class="qrow"><span>单车级</span>选错车道和认错障碍物，都可能让车辆停在路上</h4><div class="qpair"><article class="qcase">
-<div class="qmeta"><strong>小鹏 MONA M03 · 城区辅助驾驶</strong><span>2026 年 10 月实测</span></div>
-<h5 class="qtitle">该向左汇入主路，车辆却提前靠右</h5>
-<figure><img src="field94/route.webp" width="900" height="441" alt="新出行实测中，小鹏 MONA M03 提前向右变道，停在路边一辆白色临停车后"/><figcaption class="qcredits"><a target="_blank" rel="noopener noreferrer" href="https://www.xchuxing.com/article/177324">新出行 · 第 26 期路测及同点复测</a></figcaption></figure>
-<div class="qreason">这里要先从辅道向左汇入主路，再到下个路口右转。<strong>车辆还没汇入主路，就提前向右变道，</strong>结果停在路边的临停车后，无法继续前进。同点复测时，车辆又提前靠右。</div>
-<div class="qimpact"><b>效率</b><span>视频第 12 秒和第 30 秒，本车仍在同一辆白车后。</span><b>安全</b><span>向左并回有碰撞风险。两次测试中，驾驶人均介入。</span></div></article><article class="qcase">
-<div class="qmeta"><strong>理想 L9 · 高速辅助驾驶</strong><span>2024 年 4 月 17 日</span></div>
-<h5 class="qtitle">把广告牌上的货车当成真车，在高速上刹停</h5>
-<figure><img src="field94/billboard.webp" width="900" height="441" alt="行车记录画面中，货车图案印在道路上方横跨高速公路的广告牌上"/><figcaption class="qcredits"><a target="_blank" rel="noopener noreferrer" href="https://www.ithome.com/0/767/246.htm">行车画面 · IT之家</a><a target="_blank" rel="noopener noreferrer" href="https://www.nbd.com.cn/articles/2024-05-11/3385325.html">理想回应 · 每日经济新闻</a><a target="_blank" rel="noopener noreferrer" href="https://www.jfdaily.com/wx/detail.do?id=747611">上游新闻采访</a></figcaption></figure>
-<div class="qreason">理想确认，系统把广告牌上的货车图案识别成了实车。<strong>系统识别出了货车的外形，却没分清它是否真的占着车道。</strong>结果前方道路畅通，车辆仍然紧急制动。</div>
-<div class="qimpact"><b>效率</b><span>车速从 120 公里/小时降到零，用了约 13 秒。</span><b>安全</b><span>后车追尾。据前车车主介绍，后车驾驶人受了轻伤。</span></div></article></div>
-<div class="qstat"><div class="qstatline">深圳 7 款车的 74 次接管中，走错路、绕行和掉头占 48.6%<span class="qsource"><a target="_blank" rel="noopener noreferrer" href="https://pdf.dfcfw.com/pdf/H3_AP202512171802397022_1.pdf#page=30">东吴证券 · 2025 年 11 月，各车测试一次</a></span></div><div class="qbars" role="group" aria-label="按场景统计的接管次数"><div style="flex:13"><span>走错路</span> 13</div><div style="flex:12"><span>绕行</span> 12</div><div style="flex:11"><span>掉头</span> 11</div><div style="flex:9"><span>避让</span> 9</div><div style="flex:6"><span>换道</span> 6</div><div style="flex:6"><span>信号灯</span> 6</div><div style="flex:17"><span>其他</span> 17</div></div></div>
-<h4 class="qrow"><span>瓶颈点</span>排队路段和高速分流口，一辆车走错会影响哪些车？</h4><div class="qpair"><article class="qcase">
-<div class="qmeta"><strong>西安纺东街 · 九识无人配送车</strong><span>2026 年 8 月 31 日</span></div>
-<h5 class="qtitle">配送车逆行，迎面挡停公交车</h5>
-<figure><img src="field94/bus.webp" width="900" height="441" alt="西安纺东街排队路段，九识无人配送车挡在对向公交车前，多角度现场截图"/><figcaption class="qcredits"><a target="_blank" rel="noopener noreferrer" href="https://www.ithome.com/0/996/938.htm">现场画面 · 新京报 / IT之家</a><a target="_blank" rel="noopener noreferrer" href="https://www.bjnews.com.cn/detail/1788236783129935.html">目击者与九识回应 · 新京报</a></figcaption></figure>
-<div class="qreason">放学高峰，配送车所在方向的车流正在排队。配送车打灯后驶入对向车道。九识客服初判路线设置有误。<strong>排队车辆占着一侧，逆行的配送车又占了另一侧，</strong>迎面开来的公交车无路可走。</div>
-<div class="qimpact"><b>效率</b><span>排队的影响从一个方向扩大到两个方向，公交车被迫停下。</span><b>安全</b><span>配送车与公交车迎面相遇，形成正面碰撞风险。</span></div></article><article class="qcase">
-<div class="qmeta"><strong>美国山景城 · 特斯拉 Model X</strong><span>2018 年 3 月 23 日</span></div>
-<h5 class="qtitle">高速分叉时驶入导流区，车辆反而加速</h5>
-<figure><img src="field94/fork.webp" width="900" height="441" alt="美国国家运输安全委员会事后复拍的高速公路分流口，红箭头标出磨损的标线"/><figcaption class="qcredits"><a target="_blank" rel="noopener noreferrer" href="https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR2001.pdf#page=42">现场复拍及调查 · 美国国家运输安全委员会</a><a target="_blank" rel="noopener noreferrer" href="https://www.cbsnews.com/sanfrancisco/news/highway-101-85-mountain-view-fiery-crash/">封路记录 · CBS</a></figcaption></figure>
-<div class="qreason">调查发现，当时的 Autopilot 误判了车道走向，向左驶入导流区（图中红箭头指向磨损的标线）。<strong>向左转约 2 秒后，跟车巡航检测不到原车道的前车，便开始加速。</strong>驾驶人分心，未及时纠正。</div>
-<div class="qimpact"><b>效率</b><span>事故一度封闭南向 4 条车道，5 个多小时后才全部恢复通行。</span><b>安全</b><span>车辆撞上已损坏的防撞设施，驾驶人死亡。事故共涉及 3 辆车。</span></div></article></div>
-</section>
+<div class="impact"><svg class="zoom" viewBox="0 0 1080 238" role="img" aria-labelledby="im94title im94desc" xmlns="http://www.w3.org/2000/svg">
+<title id="im94title">智驾问题的三个观察层级</title>
+<desc id="im94desc">系统级观察车队和路网多点停驶，放大一处瓶颈点观察通行受阻和连续碰撞，再追溯单车的判断与操纵。多处停驶可能由共同故障触发。</desc>
+<defs>
+<clipPath id="im-map"><rect x="0" y="55" width="316" height="132" rx="3"/></clipPath>
+<clipPath id="im-j"><rect x="382" y="55" width="316" height="132" rx="3"/></clipPath>
+<clipPath id="im-e"><rect x="764" y="55" width="316" height="132" rx="3"/></clipPath>
+<pattern id="im-grid" width="61" height="41" patternUnits="userSpaceOnUse" patternTransform="rotate(-9)"><rect width="61" height="41" fill="#e4edf3"/><path d="M0 0H61M0 0V41" fill="none" stroke="#fff" stroke-width="7"/></pattern>
+<g id="im-p"><circle r="12" fill="#d75d34" opacity=".18"/><circle r="6" stroke="white" stroke-width="2" fill="#c14921"/></g>
+<g id="im-car"><rect width="31" height="15" rx="4" x="-15.5" y="-7.5" fill="currentColor"/><path d="M-11 -6L-8 -4V4L-11 6ZM5 -5L10 -6V6L5 5Z" fill="#e3f0f5"/><path d="M-14 -5V-2M-14 2V5" stroke="#f7c6a4" stroke-width="1.8"/></g>
+<path id="im-r" d="M-10 119H117L186 84H330M-8 158H93L157 124H330M53 32V210M150 28V206M235 35L244 164L282 201M296 39V212M-30 64L82 91L140 65M91 41V211M193 42L194 156L143 206" fill="none"/>
+<path id="im-ramp" d="M365 188C446 188 467 124 549 124H730" fill="none"/>
+</defs>
+<g font-weight="700" font-size="21">
+<text x="0" y="35" fill="#165986">系统级　<tspan font-weight="500" font-size="18">车队与城市路网</tspan></text>
+<text x="382" y="35" fill="#995120">瓶颈点　<tspan font-weight="500" font-size="18">排队与连锁碰撞</tspan></text>
+<text x="764" y="35" fill="#06675e">单车级　<tspan font-weight="500" font-size="18">一辆车的判断与动作</tspan></text>
+</g>
+<g clip-path="url(#im-map)">
+<rect width="316" height="132" y="55" fill="url(#im-grid)"/>
+<path d="M-10 196Q59 104 105 155T224 182T333 39" fill="none" stroke="#b2d8eb" stroke-width="23"/>
+<use href="#im-r" stroke="white" stroke-width="9"/><use href="#im-r" stroke="#94abc0" stroke-width="3"/>
+<use href="#im-p" x="53" y="119"/><use href="#im-p" x="150" y="65"/><use href="#im-p" x="91" y="158"/><use href="#im-p" x="241" y="124"/><use href="#im-p" x="194" y="84"/><use href="#im-p" x="296" y="84"/>
+<circle cx="241" cy="124" r="29" fill="none" stroke="#995120" stroke-width="2.6"/>
+</g>
+<g clip-path="url(#im-j)">
+<rect x="382" y="55" width="316" height="132" fill="#e2eee9"/>
+<use href="#im-ramp" stroke="#fcfcff" stroke-width="40"/><use href="#im-ramp" stroke="#abbeca" stroke-width="35"/>
+<rect x="382" y="72" width="316" height="70" fill="#aabdc9"/>
+<path d="M382 107H699" stroke="#f5fafc" stroke-width="2" stroke-dasharray="13 9"/>
+<g color="#456681"><use href="#im-car" x="409" y="90"/><use href="#im-car" x="489" y="90"/><use href="#im-car" x="635" y="90"/>
+<use href="#im-car" x="401" y="124"/><use href="#im-car" x="440" y="124"/><use href="#im-car" x="479" y="124"/><use href="#im-car" x="518" y="124"/><use href="#im-car" x="557" y="124"/>
+<use href="#im-car" transform="translate(463 154) rotate(-28)"/><use href="#im-car" transform="translate(421 177) rotate(-24)"/></g>
+<use href="#im-car" x="599" y="124" color="#c14921"/>
+<circle cx="599" cy="124" r="27" fill="none" stroke="#08665f" stroke-width="2.6"/>
+<path d="M641 121H673L665 114M673 121L665 128" stroke="#fff" fill="none" stroke-width="2.8"/>
+</g>
+<g clip-path="url(#im-e)">
+<rect x="764" y="55" width="316" height="132" fill="#aabdc9"/>
+<path d="M764 72H1080M764 169H1080" stroke="#fff" stroke-width="3"/>
+<path d="M870 123L991 81V164Z" fill="#e0f3eb" opacity=".96"/>
+<path d="M874 123H974" stroke="#08665f" stroke-width="3" stroke-dasharray="9 5"/>
+<use href="#im-car" transform="translate(832 122) scale(2.95)" color="#c14921"/>
+<use href="#im-car" transform="translate(1040 122) scale(2.95)" color="#415e79"/>
+<path d="M974 104V141M966 104H982M966 141H982" stroke="#a84326" stroke-width="3"/>
+</g>
+<g fill="none" stroke-width="1.8" stroke-dasharray="5 4"><path d="M249 96L382 56M249 152L382 186" stroke="#995120"/><path d="M607 98L764 56M607 150L764 186" stroke="#08665f"/></g>
+<g fill="none" stroke="#385f7b" stroke-width="2.8"><path d="M332 122H365L356 114M365 122L356 130M714 122H747L738 114M747 122L738 130"/></g>
+<g fill="#183952" font-size="17" font-weight="600" text-anchor="middle"><text x="158" y="219">为什么多处道路同时出现停驶？</text><text x="540" y="219">一辆车停下，后方车流会怎样？</text><text x="922" y="219">转向、制动和选道哪里出错？</text></g>
+</svg>
+
+<div class="area" role="group" aria-label="系统级案例"><div class="scalehead"><div class="levels" aria-hidden="true"><span class="lit">系统级</span><span>瓶颈点</span><span>单车级</span></div><h4>多点同时停驶，远程确认和现场清障都可能跟不上</h4></div><div class="ipair"><article class="qcase"><div class="meta"><b>武汉 · 萝卜快跑</b><span>2026 年 3 月 31 日</span></div><div class="facts"><div><strong>上百<small>辆</small></strong>单个辖区掉线规模</div><div><strong>7<small>处</small></strong>媒体列举的停驶点</div><div><strong>全市<small></small></strong>次日客服称暂停服务</div></div>
+<div class="event">据封面新闻采访，一名现场交警称所在辖区有上百辆车掉线。三环线、雄楚高架、墨水湖大桥等地出现车辆停驶，后车被迫绕行。警方初判系统故障，具体诱因未公布。<div class="why"><b>为什么处置跟不上？</b>车辆在行车道内停车，仍需挪车和转移乘客。多地同时求助，部分乘客联系不上客服，交警和运营人员只能分赴各处处理。</div></div><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://www.peopleapp.com/column/30051781800-500007421664">武汉交警</a><a target="_blank" rel="noopener noreferrer" href="https://finance.sina.com.cn/wm/2026-04-01/doc-inhsxzph1505741.shtml">封面新闻现场采访</a><a target="_blank" rel="noopener noreferrer" href="https://finance.sina.com.cn/cj/2026-04-01/doc-inhszayx4911260.shtml">钛媒体地点汇总</a><a target="_blank" rel="noopener noreferrer" href="https://static.nfnews.com/content/202604/01/c12299877.html">南都采访</a></div></article><article class="qcase"><div class="meta"><b>旧金山 · Waymo</b><span>2025 年 12 月 20 日</span></div><div class="facts"><div><strong>829<small>辆</small></strong>在停电影响区运行</div><div><strong>1,593<small>次</small></strong>停驶至少 2 分钟</div><div><strong>6 → 42<small>起</small></strong>全市无人车相关事件</div></div>
+<div class="event">停电当天 12—23 时，Waymo 记录的停驶包含拥堵等原因。当晚叫车服务暂停。市交通局记录的无人车相关事件从前一周六的 6 起增至当天 42 起，其中 7 起阻挡公交。<div class="why"><b>为什么多个路口一起堵？</b>信号灯熄灭后，车辆通常能依次停车让行。遇到通行顺序不清的情况，车辆得等远程人员确认才能走。停电让大量请求积压，车辆持续占用路口。</div></div><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M597/K305/597305739.PDF#page=3">Waymo 监管答复</a><a target="_blank" rel="noopener noreferrer" href="https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M599/K038/599038903.PDF#page=4">市交通局事件统计</a><a target="_blank" rel="noopener noreferrer" href="https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M599/K038/599038903.PDF#page=7">公交受阻记录</a></div></article></div></div>
+<div class="site" role="group" aria-label="瓶颈点案例"><div class="scalehead"><div class="levels" aria-hidden="true"><span>系统级</span><span class="lit">瓶颈点</span><span>单车级</span></div><h4>一辆车占住关键车道，后车排队或接连碰撞</h4></div><div class="itrio"><article class="qcase"><div class="meta"><b>旧金山 · 101 号公路入口</b><span>2024 年 4 月</span></div><h5>头车遇封路，后车跟进堵住入口</h5>
+<img src="impact94/ramp.webp" alt="施工锥桶旁多辆 Waymo 排在匝道口" width="600" height="338">
+<div class="event">原路线施工封闭，另一条路通向高速。当时 Waymo 的无人驾驶模式不支持上高速，头车靠边停下。后续无人车和人驾车跟进，堵住入口。</div><div class="consequence">6 辆无人车受困，30 分钟内清通</div><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://techcrunch.com/2024/04/17/seven-waymo-robotaxis-block-traffic-to-san-francisco-freeway-on-ramp/">现场 · TechCrunch</a><a target="_blank" rel="noopener noreferrer" href="https://sfstandard.com/2024/04/18/waymo-leads-drivers-into-closed-road-causes-chaos-on-freeway/">运营方回应</a></div></article><article class="qcase"><div class="meta"><b>扬州 · 京沪高速主线</b><span>2026 年 3 月报道</span></div><h5>辅助驾驶退出，车停在行车道</h5>
+<img src="impact94/chain.webp" alt="京沪高速事故行车记录，前车停在高速行车道内" width="600" height="338">
+<div class="event">驾驶人醉酒入睡，系统检测到双手离开方向盘后退出。无人接手，车停在第二车道。后车撞上停驶车，几分钟后又被第三辆车追尾。</div><div class="consequence">两次追尾波及 3 辆车，多人受伤</div><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://www.jfdaily.com/wx/detail.do?id=1079457">警方还原 · 新民晚报</a></div></article><article class="qcase"><div class="meta"><b>山景城 · 高速分流口</b><span>2018 年 3 月</span></div><h5>车辆撞上防撞设施，旋入邻道</h5>
+<img src="impact94/cross.webp" alt="美国国家运输安全委员会报告图 3，红箭头标出防撞设施及涉事的三辆车" width="600" height="338">
+<div class="event">特斯拉 Model X 的辅助转向误判车道走向，驶入导流区。巡航失去跟车目标后加速，驾驶人未纠正。撞击后车身旋入右侧车道，又被两车撞上。</div><div class="consequence">一度封闭 4 车道，逾 5 小时全部恢复</div><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR2001.pdf#page=23">美国运输安全调查</a><a target="_blank" rel="noopener noreferrer" href="https://www.cbsnews.com/sanfrancisco/news/highway-101-85-mountain-view-fiery-crash/">封道记录 · CBS</a></div></article></div></div>
+<div class="driver" role="group" aria-label="单车级案例"><div class="scalehead"><div class="levels" aria-hidden="true"><span>系统级</span><span>瓶颈点</span><span class="lit">单车级</span></div><h4>转向、制动时机影响安全，选道和绕行时机影响效率</h4></div>
+<div class="band safety"><b>安全</b>危险已经出现，车辆来不及转向或刹停</div><div class="ipair"><article class="qcase"><div class="meta"><b>广西宜州 · 汕昆高速出口</b><span>2026 年 4 月报道</span></div><h5>匝道向右弯，车沿原方向撞上左侧护栏</h5>
+<video muted playsinline loop controls preload="none" aria-label="匝道向右弯，车沿原方向撞上左侧护栏，行车记录 · 原速" width="720" height="404" src="impact94/bend.mp4" poster="impact94/bend.webp"></video>
+<div class="refs"><span>行车记录 · 原速</span><a target="_blank" rel="noopener noreferrer" href="https://m.thepaper.cn/newsDetail_forward_33037298">澎湃新闻</a></div><div class="why"><span>车头没有跟上匝道的弯度。</span>驾驶人称已开启辅助驾驶。进入右弯时车辆仍沿原方向行驶，与左侧护栏的距离迅速缩短。驾驶人制动并转向时已来不及，车身左侧撞凹，两条轮胎爆裂。</div></article><article class="qcase"><div class="meta"><b>嘉义 · 特斯拉 Model 3</b><span>2020 年 6 月 1 日</span></div><h5>货车已侧翻在车道内，后车到近处才制动</h5>
+<video muted playsinline loop controls preload="none" aria-label="货车已侧翻在车道内，后车到近处才制动，监控原速及事后现场" width="720" height="404" src="impact94/obstacle.mp4" poster="impact94/obstacle.webp"></video>
+<div class="refs"><span>监控原速及事后现场</span><a target="_blank" rel="noopener noreferrer" href="https://www.thepaper.cn/newsDetail_forward_7650943">澎湃新闻</a><a target="_blank" rel="noopener noreferrer" href="https://www.cna.com.tw/news/asoc/202006010318.aspx">警方说明 · 中央社</a></div><div class="why"><span>车辆没有为前方的静止障碍提前减速。</span>据警方转述，驾驶人称已开启辅助驾驶，等着系统自动刹车。直到发现车速没降才踩下制动踏板，剩余距离已不足以刹停，车头撞入货车车厢。</div></article></div>
+<div class="band efficiency"><b>效率</b>两辆车都停着，一辆该绕，一辆该等</div><div class="ipair"><article class="qcase"><div class="meta"><b>小鹏 MONA M03 · 城区辅助驾驶</b><span>2026 年 10 月实测</span></div><h5>提前向右变道，在临停车后等了近半分钟</h5>
+<video muted playsinline loop controls preload="none" aria-label="提前向右变道，在临停车后等了近半分钟，实测回放 · 4 倍速" width="720" height="404" src="impact94/route.mp4" poster="impact94/route.webp"></video>
+<div class="refs"><span>实测回放 · 4 倍速</span><a target="_blank" rel="noopener noreferrer" href="https://www.xchuxing.com/article/177324">新出行 · 同点复测</a></div><div class="why"><span>要先向左汇入主路，再到下个路口右转。</span>车辆却先向右变道。原片第 12 秒到第 38 秒，白车一直没动，左侧车流不断通过。驾驶人接手后才绕开白车。</div></article><article class="qcase"><div class="meta"><b>领克 900 · 城区辅助驾驶</b><span>2025 年 8 月实测</span></div><h5>绕过等灯的车，又要找空隙并回原车道</h5>
+<video muted playsinline loop controls preload="none" aria-label="绕过等灯的车，又要找空隙并回原车道，实测回放 · 4 倍速" width="720" height="404" src="impact94/queue.mp4" poster="impact94/queue.webp"></video>
+<div class="refs"><span>实测回放 · 4 倍速</span><a target="_blank" rel="noopener noreferrer" href="https://www.xchuxing.com/article/156574">新出行 · 城区路测</a></div><div class="why"><span>排队车一放行就会走，绕过去还得再并回来。</span>按测试记录，系统把等灯车辆当成了占道车。绕开后想并回原车道时，后车已经跟上，驾驶人只好接管。</div></article></div>
+<div class="stat"><div class="srcnote"><b>深圳 7 款车的 74 次接管中，走错路、绕行和掉头占 48.6%</b><a target="_blank" rel="noopener noreferrer" href="https://pdf.dfcfw.com/pdf/H3_AP202512171802397022_1.pdf#page=30">东吴证券 · 2025 年 11 月，每款车各测一次</a></div><div class="distrib" aria-label="各类接管次数"><div style="flex:13"><span>走错路</span> 13</div><div style="flex:12"><span>绕行</span> 12</div><div style="flex:11"><span>掉头</span> 11</div><div style="flex:9"><span>避让</span> 9</div><div style="flex:6"><span>换道</span> 6</div><div style="flex:6"><span>信号灯</span> 6</div><div style="flex:17"><span>其他</span> 17</div></div></div>
+</div></div></section>
 </div>
 </main>
 <dialog id="singleView"><form method="dialog"><button aria-label="关闭">关闭　×</button></form><div></div></dialog>
@@ -2763,4 +2822,18 @@ for(const f of document.querySelectorAll(".v8fig")){
  f.querySelector(".enlarge8").onclick=()=>{dialog.querySelector('span').textContent=svg.getAttribute('aria-label');dialog.append(svg.cloneNode(true));dialog.showModal()}
 }
 dialog.querySelector("button").onclick=()=>dialog.close();dialog.addEventListener("close",()=>dialog.querySelector("svg")?.remove());
-})();</script></body></html>
+})();</script><script>
+(()=>{
+ const clips=document.querySelectorAll('#s9-4 video');
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ const vis=new IntersectionObserver(entries=>{
+   for(const e of entries){
+     const v=e.target;
+     if(e.intersectionRatio<0.45) v.pause();
+     else if(!reduce.matches) {v.muted=true;v.play().catch(()=>{});}
+   }
+ },{threshold:0.45});
+ clips.forEach(v=>vis.observe(v));
+})();
+</script>
+</body></html>
