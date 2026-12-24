@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>第九章　深城交的介入机会 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/maplibre-5.15.0.css"><style>.opportunity{--sea:#006e65;--orange:#a04420;--blue:#205d8e;--tint:#e7f4f0;--grey:#506978;--mist:#f3f7fa;--rule:#cfdee6;font-variant-numeric:tabular-nums}
+#contents a[aria-current=page]{box-shadow:inset 3px 0 #25699b;background:#e5eff8;color:#1c5c8b}
+main#main.opportunity>article{max-width:1136px}
+.opportunity .body [id]{scroll-margin-top:128px}
+.o-rail{position:sticky;top:65px;z-index:2;background:white;display:flex;gap:clamp(16px,3vw,46px);border-bottom:1px solid #b6cbd7;margin-bottom:20px}
+.o-rail a{padding:8px 0 10px;line-height:1.5;border-bottom:3px solid transparent;font-weight:600;font-size:.96rem;color:#4c6475;text-decoration:none}
+.o-rail a:hover,.o-rail a[aria-current]{color:var(--sea);border-color:currentColor}
+@media print{.o-rail{display:none}}
+.opportunity h1{letter-spacing:-.025em;font-size:clamp(1.55rem,2vw,1.95rem);margin:0 0 7px}
+.opportunity .body>p{max-width:none;line-height:1.86;margin:14px 0}
+.opportunity p strong{color:var(--sea)}
+.opportunity .body :target{background-color:transparent}
+.opportunity .body h2{counter-increment:chapter;margin-top:46px;border-top:2px solid #adc6d4;padding-top:19px;font-size:1.46rem}
+.opportunity .body{counter-reset:chapter}
+.opportunity .body h2::before{content:"9." counter(chapter);color:var(--sea);padding-right:.55em}
+.opportunity .body h3{margin:24px 0 11px;font-size:1.2rem;line-height:1.6}
+.opportunity .body h2+h3{margin-top:15px}
+.opportunity .body .s-thesis{margin:24px 0 7px;font-size:clamp(1.24rem,1.65vw,1.52rem);line-height:1.6;color:var(--sea);font-weight:750}
+.opportunity .s-intro p+p{margin:5px 0 18px;font-size:1.05rem}
+.opportunity figure{margin:21px 0 12px;line-height:1.7}
+.opportunity figure p{max-width:none;font-size:.95rem;line-height:1.75;margin:5px 0 0;color:#365364}
+.opportunity figure strong{font-size:1.07rem;line-height:1.6;display:block;color:#14394a}
+.opportunity figcaption{font-size:1.05rem;font-weight:700;display:flex;align-items:baseline;gap:12px;justify-content:space-between;margin-bottom:15px}
+.opportunity figcaption span{color:var(--grey);font-size:.87rem;font-weight:500}
+.s-sources{display:flex;flex-wrap:wrap;column-gap:16px;row-gap:6px;align-items:baseline;margin:10px 0 22px;font-size:.85rem;line-height:1.75;color:#566f80}
+.s-sources a{color:#2e6387;text-decoration-color:#97b8cb}
+.s-sources a:hover{color:var(--sea);text-decoration-color:currentColor}
+.s-plan{border-bottom:1px solid var(--rule)}
+.s-plan>div{display:grid;grid-template-columns:7.1rem 28% 1fr;align-items:center;gap:16px;border-top:1px solid var(--rule);padding:13px 14px 13px 0;--tone:var(--grey)}
+.s-plan>div:first-child{--tone:var(--sea);background:#e9f5f1;border-top:2px solid var(--tone)}
+.s-plan>div:nth-child(2){--tone:var(--blue);background:#f3f8fc}
+.s-plan>div:last-child{--tone:var(--orange)}
+.s-plan b{color:var(--tone);text-align:center;border-right:2px solid var(--tone);font-size:1.04rem;letter-spacing:.02em}
+.s-plan span{text-wrap:pretty;font-size:.945rem;color:#345368}
+.s-range{padding:18px 22px 14px;border-block:1px solid var(--rule);background:#f6f9fb}
+.s-scale,.s-mark{display:grid;grid-template-columns:15rem 1fr 9.1rem;align-items:center;gap:18px}
+.s-scale>div{display:flex;justify-content:space-between;position:relative;height:22px}
+.s-scale i{font-style:normal;color:var(--grey);font-size:.78rem;position:absolute;transform:translateX(-50%)}
+.s-scale i:nth-child(2){left:25%}
+.s-scale i:nth-child(3){left:50%}
+.s-scale i:nth-child(4){left:75%}
+.s-scale i:last-child{right:0;transform:none}
+.s-mark{min-height:50px}
+.s-mark span{font-size:.95rem;font-weight:550}
+.s-mark b{color:var(--ink);font-size:1.09rem;text-align:right}
+.s-mark>div{position:relative;background:linear-gradient(90deg,#ccdae3 1px,transparent 1px) left/25% 100%,linear-gradient(#e7edf2,#e7edf2) center/100% 12px no-repeat;box-shadow:inset -1px 0 #ccdae3;height:100%}
+.s-mark>div::before,.s-mark>div::after{content:"";position:absolute;top:50%;transform:translateY(-50%);left:var(--lo);right:calc(100% - var(--hi));min-width:2px;height:12px;background:var(--ink)}
+.s-mark>div::after{height:20px;border-inline:2px solid var(--ink);background:none;min-width:0}
+.opportunity .s-range p{border-top:1px solid var(--rule);margin:12px 0 0;padding-top:11px;font-size:.87rem;color:var(--grey)}
+.s-field{border-bottom:1px solid var(--rule)}
+.s-field>div{display:grid;grid-template-columns:21% 1fr;border-top:1px solid var(--rule)}
+.s-field b{display:flex;align-items:center;padding:14px 16px;color:var(--blue);background:#edf4fa;border-left:4px solid #4982ab}
+.s-field>div:last-child b{background:#e8f4f0;border-color:var(--sea);color:var(--sea)}
+.s-field section{padding:14px 18px}
+.s-foundation,.s-products{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+.s-foundation section,.s-products section{background:var(--mist);padding:14px 18px 17px;border-top:3px solid #497fa6}
+.s-foundation b,.s-products b{display:block;font-size:.9rem;color:var(--blue);margin-bottom:3px}
+.s-join,.s-fork{position:relative;height:34px;width:calc((100% + 18px)*2/3);margin:auto;background:linear-gradient(#77a39e,#77a39e) center/2px 100% no-repeat}
+.s-join::before,.s-fork::before{content:"";position:absolute;inset:0 0 50%;border:2px solid #77a39e;border-top:none}
+.s-position{padding:15px;background:var(--tint);display:flex;justify-content:center;align-items:baseline;gap:16px}
+.opportunity .s-position strong{font-size:.94rem;color:var(--sea)}
+.s-position span{font-weight:700;font-size:1.15rem}
+.s-core{background:#16485c;color:#cee7ed;display:flex;align-items:center;justify-content:center;gap:17px;padding:21px 18px;font-size:.95rem}
+.opportunity .s-core strong{font-size:1.25rem;color:white;padding-right:17px;border-right:1px solid #81a7b4}
+.s-fork{width:calc((100% + 18px)/2);background-position:top;background-size:2px 50%}
+.s-fork::before{inset:50% 0 0;border-top:2px solid #77a39e;border-bottom:none}
+.s-products{grid-template-columns:1fr 1fr}
+.s-products section:first-child{background:#e9f5f1;border-top-color:var(--sea)}
+.s-products section:first-child b{color:var(--sea)}
+.s-loop{background:#eff5f7;font-size:.94rem;text-align:center;padding:12px 14px;margin-top:12px}
+.opportunity .s-gates th:first-child{width:16%;min-width:98px}
+.opportunity .s-gates th:nth-child(2){width:39%}
+.opportunity .s-gates td,.opportunity .s-gates th{vertical-align:middle}
+.opportunity .s-gates thead th{background:#e8f0f5}
+.opportunity .s-gates tbody th{color:var(--sea)}
+@media(max-width:1170px){
+.s-plan>div{grid-template-columns:6.25rem 29% 1fr;gap:12px}
+.s-mark,.s-scale{grid-template-columns:14.4rem 1fr 8.8rem;gap:14px}
+.s-foundation section,.s-products section{padding:12px}
+.s-range{padding-inline:13px}
+.s-field b{padding:12px}
+}
+@media(max-width:790px){
+.o-rail{gap:10px}.o-rail a{font-size:.8rem}
+.s-plan>div{grid-template-columns:6rem 1fr;padding-right:10px;row-gap:3px}
+.s-plan span{grid-column:2}
+.s-scale,.s-mark{grid-template-columns:1fr 8.5rem}
+.s-mark{padding-top:8px;row-gap:0}.s-mark span{grid-column:1/-1}
+.s-scale span{display:none}.s-mark>div{min-height:26px}
+.s-field>div,.s-products,.s-foundation{grid-template-columns:1fr}
+.s-core,.s-position{flex-direction:column;align-items:center;gap:4px;text-align:center}
+.opportunity .s-core strong{padding-right:0;border:0}
+.s-join::before,.s-fork::before{display:none}.s-join,.s-fork{height:18px;background-size:2px 100%}
+.opportunity .s-gates{min-width:0}
+.opportunity .s-gates td,.opportunity .s-gates th{padding:7px;min-width:0!important}
+}
+.opportunity figure.sf-study{line-height:1.5;margin-top:16px}
+.sf-layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(326px,25vw,357px);border:1px solid #bdcfd9}
+.sf-frame{position:relative;background:#142637;min-height:478px;isolation:isolate}
+#sf-map{position:absolute;inset:0;font-family:inherit;line-height:1.4}
+.sf-study button,.sf-study select{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.sf-views{display:flex;gap:6px}
+.sf-views button{padding:8px 17px;background:#eef4f7;font-weight:650;color:#334e65;font-size:.96rem}
+.sf-views button:hover,.sf-panel button:hover,.sf-frame .sf-reset:hover{background:#e4f2f6}
+.sf-views button[aria-pressed=true]{background:#15587d;color:white}
+.sf-frame .sf-reset{position:absolute;right:12px;top:12px;background:#fff;color:#17384e;box-shadow:0 1px 6px #03172844;font-weight:650;font-size:14px;line-height:1.5;padding:7px 12px;border-radius:4px}
+.sf-legend{position:absolute;left:12px;bottom:33px;display:flex;flex-wrap:wrap;max-width:calc(100% - 24px);gap:4px 12px;background:#0c1d2ef0;border:1px solid #cfe3ec55;color:white;border-radius:4px;align-items:center;padding:7px 10px;font-size:13px;pointer-events:none}
+.sf-legend span,.sf-keys button,.sf-row:not(.sf-cols) span{display:flex;align-items:center;gap:6px}
+.sf-legend span:before,.sf-keys button:before,.sf-row:not(.sf-cols) span:before{content:"";flex:none;width:11px;height:11px;background:var(--c)}
+.sf-panel{min-width:0;padding:16px;background:#fff;display:flex;flex-direction:column;font-size:.93rem;line-height:1.55}
+.sf-note,.sf-panel small,.sf-sub,.sf-below,.sf-cols{font-size:.83rem;color:#506979}
+.sf-sub{margin:4px 0 12px}
+.sf-note{margin:9px 0}
+.sf-panel small{display:block;font-size:.86rem;margin-top:3px}
+.sf-panel label{display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.sf-panel select{background:#f1f6f9;border:1px solid var(--rule);padding:4px 7px;border-radius:3px}
+.sf-keys{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:12px 0}
+.sf-keys button{padding:5px 8px;border:1px solid var(--rule);font-size:14px}
+.sf-keys b{margin-left:auto;font-size:17px}
+.sf-panel button[aria-pressed=true]{color:#084f71;background:#e7f4f8;box-shadow:inset 3px 0 0 #147199}
+.sf-row{display:grid;width:100%;grid-template-columns:minmax(0,1fr) 51px 51px;align-items:center;text-align:right;padding:6px 4px;border-bottom:1px solid var(--rule)}
+.sf-row span:first-child{text-align:left;overflow-wrap:anywhere}
+.sf-row.sf-cols{padding:6px 10px 6px 4px;background:var(--mist)}
+.sf-list{max-height:215px;overflow:auto;scrollbar-gutter:stable;scrollbar-width:thin}
+.sf-list button{border-bottom:1px solid var(--rule);font-size:13px;line-height:1.4}
+.sf-list b{font-size:14px}
+.sf-below{margin-top:10px;font-size:.8rem}
+.sf-panel .sf-place{width:100%;display:flex;align-items:center;justify-content:space-between;padding:9px 8px;border-top:1px solid var(--rule);text-align:left;font-size:15px;font-weight:600}
+.sf-frame[data-mode=test]+.sf-panel .sf-place{padding:17px 11px}
+.sf-place b{font-size:24px;color:#007169}
+.sf-place small{font-weight:400}
+.sf-result{margin-top:auto;border-top:14px solid white;padding:12px;background:#ecf5f3;color:#134e4d;font-size:.91rem;line-height:1.7}
+#sf-map .sf-pin{border:2px solid white;border-radius:18px;box-shadow:0 1px 7px #031728aa;color:#103346;font-weight:750;padding:4px 9px;min-width:31px;font-size:16px;line-height:20px;background:#ffd070}
+.sf-frame[data-mode=test] #sf-map .sf-pin{background:#50ead5}
+#sf-map .sf-pin.active{outline:2px solid white;outline-offset:3px;z-index:1}
+#sf-map .maplibregl-ctrl-top-right{top:50px;right:3px}
+#sf-map .maplibregl-ctrl-scale{font-size:11px;line-height:16px;white-space:nowrap}
+#sf-map .maplibregl-popup-content{padding:13px 16px;min-width:188px;font-size:14px;line-height:1.7;color:#153d57;box-shadow:0 4px 20px #02142044;border-radius:5px}
+#sf-map .maplibregl-popup-close-button{font-size:19px;padding:0 6px;color:#315269}
+#sf-map .maplibregl-popup-content b{display:block;color:#096965;padding-right:12px}
+.sf-credit{position:absolute;z-index:1;bottom:0;right:0;padding:1px 5px;font-size:11px;background:#0c1e30cc;color:white}
+.sf-credit a,.sf-credit a:visited{color:#deebf2;text-decoration:none}
+.sf-credit a:hover{text-decoration:underline}
+.sf-layout:fullscreen{width:100vw;height:100vh;background:#fff}.sf-layout:fullscreen .sf-list{max-height:calc(100vh - 315px)}
+.sf-frame.sf-fail .sf-error{color:white}
+#sf-map canvas{max-width:none}
+#sf-map .maplibregl-ctrl button{padding:0}
+.sf-frame.sf-fail{display:flex;align-items:center;justify-content:center;padding:20px;color:white}
+.sf-fail> :not(.sf-error){display:none}
+@media(max-width:1220px){
+ .o-rail{gap:16px}
+ .sf-panel{padding:12px}
+ .sf-legend{font-size:12px;gap:9px}
+}
+@media(max-width:1000px){
+ .sf-layout{grid-template-columns:1fr}
+ .o-rail{flex-wrap:wrap;gap:10px}
+ .sf-frame{min-height:440px}
+}
+</style>
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a class="group" href="industry-av.html">第七章　智能驾驶</a></li><li><a class="group" href="industry-net.html">第八章　车联网</a></li><li><a aria-current="page" class="group" href="opportunities.html">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading opportunity "><article>
+<header><h1>第九章　深城交的介入机会</h1></header><div role="navigation" aria-label="章内目录" class="o-rail"><a href="#demand">产业趋势与技术需求</a><a href="#industry">竞争格局与技术定位</a><a href="#access">核心研发与产品布局</a><a href="#hotspots">事故与接管热点</a></div>
+<div class="body"><div class="s-intro">
+<p class="s-thesis">主攻混行交通评测与调控，与车企联合验证智驾模型</p>
+<p>建议先为交通主管部门和道路运营商开发评测软件，比较不同智驾、网联渗透率下各类交通组织方案的效果。大模型研发聚焦多车行为预测，先在路网推演中检验价值，再决定是否投入车端产品。</p>
+</div>
+<figure aria-label="研发投入建议" class="s-plan" id="priority">
+<div><b>重点投入</b><strong>混行交通推演与协同调控</strong><span>用真实车流校准模型，为道路管理者比较管控方案，验证实施效果。</span></div>
+<div><b>联合研发</b><strong>智驾预测与仿真测试</strong><span>由车企或智驾供应商提供量产系统和测试环境，深城交提供混行模型及独立评测。</span></div>
+<div><b>跟踪储备</b><strong>跨品牌车辆实时协同</strong><span>先做平台互联测试，待多家车企开放车辆执行接口再投入产品研发。</span></div>
+<div><b>暂缓投入</b><strong>自研全栈智驾与车端硬件</strong><span>全栈智驾依赖持续的车队数据，前装硬件还需车企定点、量产适配和长期质量保障。</span></div>
+</figure>
+<h2 id="demand">产业发展与技术需求研判</h2>
+<h3>智驾装车加快，路网管理仍要覆盖人驾与智驾混行</h3>
+<p>2020 至 2025 年，国内乘用车组合驾驶辅助功能搭载率从 <strong>16.2% 升至 64.9%</strong>。路面车流中，大量存量车辆仍由人驾驶，已搭载智驾的车辆也仅在部分行程中启用。</p>
+<figure class="s-range" id="coverage">
+<figcaption>全国汽车总行驶里程中，三类里程的估算占比<span>2026 年情景测算</span></figcaption>
+<div aria-hidden="true" class="s-scale"><span></span><div><i>0</i><i>25%</i><i>50%</i><i>75%</i><i>100%</i></div></div>
+<div class="s-mark" style="--lo:64.1%;--hi:77.5%;--ink:#296c9e"><span>广义联网汽车行驶里程</span><div></div><b>64.1%—77.5%</b></div>
+<div class="s-mark" style="--lo:1.85%;--hi:7.96%;--ink:#04776c"><span>乘用车开启 L2 辅助驾驶的里程</span><div></div><b>1.85%—7.96%</b></div>
+<div class="s-mark" style="--lo:.54%;--hi:.81%;--ink:#a34b1c"><span>配备 C-V2X 终端的乘用车里程</span><div></div><b>0.54%—0.81%</b></div>
+<p>第二章按 6 月末全国车队及 8 月 L2、C-V2X 装车量测算。三类里程有重叠，装备里程不等于协同里程。</p>
+</figure>
+<div class="s-sources"><span>依据</span><a href="https://www.miit.gov.cn/xwfb/xwfbh/bxwfbh/art/2026/art_05c4683ad9ee4c3c880485f7a8873601.html" rel="noopener noreferrer" target="_blank">工信部历年搭载率</a><a href="automation.html#result">第二章 · 智驾启用里程</a><a href="connectivity.html#result">第二章 · 网联里程</a><a href="scenes.html#effects">第六章 · 交通运行影响</a><a href="industry-net.html#net8-1">第八章 · 道路信息进车</a></div>
+<p><strong>智驾普及首先改变交通流的构成。</strong> 不同品牌、不同代际的驾驶策略将与人工驾驶长期共存。不同系统对车距、速度和换道的选择会改变交通流，单车表现的改善未必带来路网通行能力的提升。道路管理者需要持续评估车流构成变化，调整信号、速度和通行组织策略。</p>
+<p><strong>广义联网先支持信息服务，车辆协同还取决于执行权限。</strong> 路网信息可由平台经图商、车企分发。跨品牌车辆共同执行调控策略，还需车企开放接口并确认车辆响应。优先发展现有道路设施能够实施的调控技术，未来接入更多可协同车辆时，仍可沿用同一套评测体系。</p>
+<h2 id="industry">产业竞争格局与深城交的技术定位</h2>
+<h3>车企已把世界模型用于驾驶训练，图商也已进入交通调控</h3>
+<figure class="s-field" id="models">
+<div><b>车端预测与决策</b><section><strong>车企及智驾供应商掌握数据与量产验证</strong><p>华为乾崑披露了云端多智能体博弈与车端风险预测技术。Momenta 披露，截至 2026 年上半年，已积累超过 130 亿公里真实道路数据。</p></section></div>
+<div><b>驾驶世界模型</b><section><strong>仿真已从场景重建延伸到多车交互和全程推演</strong><p>小鹏 X-World 将交互仿真用于训练与复测。蔚来发布了结合奖励模型的世界模型训练体系。Waymo 等团队已研究全行程交通仿真。</p></section></div>
+<div><b>路网感知与调控</b><section><strong>图商与车路云运营商已连接道路和车辆</strong><p>百度地图融合浮动车与交警卡口数据，支持信号诊断和优化评估。北京车网已与多家车企开展云端支持的车路协同测试。</p></section></div>
+</figure>
+<div class="s-sources"><span>依据</span><a href="https://auto.huawei.com/cn/news/2026/2026-04-23-jishu" rel="noopener noreferrer" target="_blank">华为乾崑 ADS 5</a><a href="https://ir.momenta.cn/media/pkhdvelv/hkex-eps_20260930_12352520_0.pdf#page=9" rel="noopener noreferrer" target="_blank">Momenta 中报</a><a href="https://www.xiaopeng.com/tech_research/5622.html" rel="noopener noreferrer" target="_blank">小鹏 X-World</a><a href="https://www.nio.com/news/20261125001" rel="noopener noreferrer" target="_blank">蔚来 NWM</a><a href="https://arxiv.org/abs/2506.21976" rel="noopener noreferrer" target="_blank">Waymo 全行程仿真研究</a><a href="https://www.nda.gov.cn/sjj/ywpd/zcgh/0209/ff808081-9b5e8626-019c-42354d0e-0672.pdf#page=23" rel="noopener noreferrer" target="_blank">国家数据局案例</a><a href="https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202510/t20251022_4245476.html" rel="noopener noreferrer" target="_blank">北京车网联合测试</a></div>
+<p><strong>深城交值得争取的是跨车型、跨路网的独立评测。</strong> 车企能在自有车队上验证驾驶策略，道路管理部门还需比较多种系统共同进入路网后的整体效果。深城交可以把不同参与方的测试结果放在同一套交通条件下比较，再把评测结果转化为可实施的道路管理方案。</p>
+<figure class="s-proof" id="advantage">
+<figcaption>深城交的能力基础与业务延伸</figcaption>
+<div class="s-foundation">
+<section><b>深圳</b><strong>道路测试与运行监管</strong><p>承建智能网联监管平台，具备运行监测、风险研判和事件还原的项目经验。</p></section>
+<section><b>福建</b><strong>路网级方案推演</strong><p>公司披露，已在 6,156 公里高速公路网开展多种交通管控方案的推演评估。</p></section>
+<section><b>新加坡</b><strong>道路管理决策支持</strong><p>中标道路安全管理系统项目，与南洋理工大学合作，工作范围包括管控措施仿真与排序。</p></section>
+</div>
+<div aria-hidden="true" class="s-join"></div>
+<div class="s-position"><strong>建议优先形成的产品</strong><span>面向道路管理者的混行交通评测与调控软件</span></div>
+</figure>
+<div class="s-sources"><span>依据</span><a href="https://www.sutpc.com/cn/news/232.html" rel="noopener noreferrer" target="_blank">深圳监管平台</a><a href="https://jtys.sz.gov.cn/zwgk/zyxx/zbcg/zbgs/content/post_12767481.html" rel="noopener noreferrer" target="_blank">深圳市交通运输局采购</a><a href="https://www.sutpc.com/cn/bussiness/14.html" rel="noopener noreferrer" target="_blank">深城交路网推演项目</a><a href="https://gzw.sz.gov.cn/zwgk/qt/pcgz/content/post_12779204.html" rel="noopener noreferrer" target="_blank">深圳市国资委中标信息</a><a href="https://static.cninfo.com.cn/finalpage/2026-08-07/1225462551.PDF#page=15" rel="noopener noreferrer" target="_blank">深城交中报</a></div>
+<p><strong>深城交可以发挥的优势在于把路网推演和实际管控结果对照起来。</strong> 车企从自有车队观察驾驶表现。深城交若能获得道路业主授权，可把多品牌混行轨迹、交通控制记录和实施效果关联起来，检验同一策略对各类道路使用者的影响。识别智驾启用状态及软件版本仍需车企提供记录。</p>
+<p>现有项目证明了深城交有交通管理客户和工程经验。<strong>目前没有公开的同条件测试证明深城交的驾驶预测模型优于车企。</strong> 首期合作应争取道路业主的数据授权和车企的独立测试环境。</p>
+<h3>进入汽车供应链，优先争取仿真和评测订单</h3>
+<p>岚图单独采购了智驾仿真场景大模型开发服务，由北京极佳视界成交。该项目要求同类业绩，并且不接受联合体投标。深城交宜先向已有量产客户的智驾供应商提供经实测验证的混行模型和测试服务，积累车企认可的交付记录，再争取直接采购订单。近期不建议以成为全栈智驾一级供应商为目标。</p>
+<div class="s-sources"><span>依据</span><a href="https://etp.dfmc.com.cn/jyxx/004002/004002004/20250922/f0cdcde7-3928-4a2a-b8d0-aaf0b79cee53.html" rel="noopener noreferrer" target="_blank">岚图成交公告</a><a href="https://etp.dfmc.com.cn/jyxx/004002/004002001/20250909/713853b5-62c5-43ce-9672-02eb1c20d156.html" rel="noopener noreferrer" target="_blank">岚图采购要求</a><a href="https://ir.momenta.cn/media/024jbr4w/global-offering_cn.pdf#page=196" rel="noopener noreferrer" target="_blank">智驾供应商合作模式</a><a href="industry-av-cases.html#testing">第七章 · 仿真测试</a></div>
+<h2 id="access">核心研发方向与产品布局</h2>
+<h3>大模型研发聚焦交通参与者的行为预测与交互推演</h3>
+<p>建议由大模型团队研发交通世界模型，学习人驾车、不同智驾系统和道路管控之间的相互影响。模型在交通条件或控制策略变化时，生成多种可能的车流演变过程，供智驾团队测试车辆策略、网联团队比较道路调控方案。</p>
+<figure class="s-system" id="products">
+<div class="s-core"><b>大模型团队</b><strong>交通世界模型</strong><span>多车行为学习　·　交通状态预测　·　交互仿真</span></div>
+<div aria-hidden="true" class="s-fork"></div>
+<div class="s-products">
+<section><b>网联团队　/　自主研发</b><strong>混行交通协同调控</strong><p>将车流预测接入现有交通控制系统，比较不同智驾与网联渗透率下的管理方案，向道路运营方提供策略评测与调控软件。</p></section>
+<section><b>智驾团队　/　联合研发</b><strong>智驾预测与测试增强</strong><p>把混行行为模型接入合作方的仿真环境，检验智驾策略对整体交通的影响。经车企验证有效后，再推进车端预测模块集成。</p></section>
+</div>
+<div class="s-loop">道路实测与车企测试结果共同用于校准模型，检验新策略在不同路网中的效果。</div>
+</figure>
+<p><strong>车端优先验证离线训练路线。</strong> 研发阶段利用路侧记录训练模型，上车后只用车辆自身能获得的信息进行预测。这样即使实时车路协同尚未普及，训练成果也有机会服务现有车辆。公开的 V2X-Seq 对照实验中，两种预测模型利用路侧轨迹预训练后都有改善，但收益差异明显。</p>
+<div class="s-sources"><span>依据</span><a href="https://arxiv.org/abs/2305.05938" rel="noopener noreferrer" target="_blank">V2X-Seq 车路协同预测研究 · 表 3</a></div>
+<h3>扩大投入取决于模型的独立贡献</h3>
+<p>建议首期经费优先用于建立跨城市测试集和接入合作方仿真系统。将深城交的模型与车企现有模型、传统交通仿真和轻量预测模型比较，区分数据、模型和实际部署各自带来的收益。</p>
+<table class="s-gates" id="benchmarks">
+<thead><tr><th>验证重点</th><th>比较方法</th><th>对应决策</th></tr></thead>
+<tbody>
+<tr><th>数据价值</th><td>固定模型结构和训练预算，比较加入路侧训练数据前后的预测表现。</td><td>若主要收益来自观测信息，优先发展交通数据服务和仿真评测。</td></tr>
+<tr><th>模型价值</th><td>使用相同训练数据、车端输入和算力预算，在未参与训练的城市和车型上检验预测精度与交互真实性。</td><td>若优势可重复且足以覆盖成本，再扩大训练。轻量模型效果相当时优先采用轻量方案。</td></tr>
+<tr><th>产品价值</th><td>在相同需求与渗透率下对比现行方案，以实际运行复核通行效率、风险与舒适性。</td><td>道路端以实测收益决定推广范围。车端以合作车企独立复测和采购意向决定量产投入。</td></tr>
+</tbody>
+</table>
+<p><strong>建议本期立项混行交通评测与调控，配套开展交通世界模型对照研究。</strong> 车端预测以联合验证为限，跨品牌车辆协同随接口开放逐步推进。</p>
+<h2 id="hotspots">人驾与智驾的事故分布及接管热点</h2>
+<p><strong>深圳优先复测沿河南路环岛和文锦北路掉头段。</strong> 2024 年深圳路测中，有完整分段记录的 6 辆车在环岛均有人工参与，其中 4 辆在掉头段由人接手。深圳公开资料缺少分驾驶模式的事故数和通行量，尚不能划出双方共同或各自独有的事故黑点。</p>
+<figure class="sf-study" id="comparison">
+<div aria-label="地图主题" class="sf-views" role="group">
+<button aria-pressed="true" data-view="test" type="button">深圳 · 智驾接管</button>
+<button aria-pressed="false" data-view="roads" type="button">深圳 · 事故治理</button>
+<button aria-pressed="false" data-view="sf" type="button">旧金山 · 人驾与智驾事故率</button>
+</div>
+<div class="sf-layout">
+<div class="sf-frame">
+<div aria-label="深圳接管路测与事故治理地点、旧金山分区事故率地图" id="sf-map"></div>
+<button class="sf-reset" type="button">回到全图</button>
+<div class="sf-credit"><a href="https://openfreemap.org/" rel="noopener" target="_blank">OpenFreeMap</a> · <a href="https://openmaptiles.org/" rel="noopener" target="_blank">© OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">© OpenStreetMap</a></div>
+<div class="sf-legend"></div>
+</div>
+<div class="sf-panel"></div>
+</div>
+<div class="sf-note"></div>
+<script id="sf-data" type="application/json">{"cells":[{"no":1,"area":"Financial District/South Beach 附近","corners":[[-122.401419,37.806219],[-122.401419,37.796692],[-122.39009,37.800173],[-122.39009,37.809701]],"center":[-122.395755,37.803197],"miles":534577.9379764345,"human":3.5397799175853226,"av":1.8706346239901925,"n":1,"cat":2},{"no":2,"area":"Financial District/South Beach","corners":[[-122.401419,37.796692],[-122.401419,37.787164],[-122.39009,37.790645],[-122.39009,37.800173]],"center":[-122.395755,37.793669],"miles":1735713.1517576056,"human":4.584172280122172,"av":1.7283961909041026,"n":3,"cat":2},{"no":3,"area":"Financial District/South Beach 附近","corners":[[-122.39009,37.800173],[-122.39009,37.790645],[-122.37876,37.794125],[-122.37876,37.803653]],"center":[-122.384425,37.797149],"miles":14570.936967581973,"human":37.94211675025538,"av":0.0,"n":0,"cat":1},{"no":4,"area":"Financial District/South Beach 附近","corners":[[-122.39009,37.790645],[-122.39009,37.781115],[-122.37876,37.784594],[-122.37876,37.794125]],"center":[-122.384425,37.78762],"miles":560574.7431297536,"human":1.7584812450071554,"av":0.0,"n":0,"cat":0},{"no":5,"area":"Financial District/South Beach","corners":[[-122.401419,37.787164],[-122.401419,37.777634],[-122.39009,37.781115],[-122.39009,37.790645]],"center":[-122.395755,37.784139],"miles":1654041.9436662279,"human":9.82044213078691,"av":2.4183183596504776,"n":4,"cat":3},{"no":6,"area":"South of Market","corners":[[-122.412747,37.783682],[-122.412747,37.774152],[-122.401419,37.777634],[-122.401419,37.787164]],"center":[-122.407083,37.780658],"miles":1828396.100893424,"human":21.686187254235623,"av":2.7346372033701067,"n":5,"cat":3},{"no":7,"area":"Financial District/South Beach","corners":[[-122.412747,37.79321],[-122.412747,37.783682],[-122.401419,37.787164],[-122.401419,37.796692]],"center":[-122.407083,37.790187],"miles":2556270.483905171,"human":7.32050442358686,"av":1.9559745463091938,"n":5,"cat":3},{"no":8,"area":"Tenderloin","corners":[[-122.424074,37.789726],[-122.424074,37.780198],[-122.412747,37.783682],[-122.412747,37.79321]],"center":[-122.418411,37.786704],"miles":3302391.8541196794,"human":8.032378997553627,"av":1.2112432977964338,"n":4,"cat":1},{"no":9,"area":"Tenderloin","corners":[[-122.424074,37.780198],[-122.424074,37.770669],[-122.412747,37.774152],[-122.412747,37.783682]],"center":[-122.418411,37.777176],"miles":2821627.4883676087,"human":7.33202654655515,"av":1.4176215735387923,"n":4,"cat":3},{"no":10,"area":"Hayes Valley","corners":[[-122.4354,37.776714],[-122.4354,37.767186],[-122.424074,37.770669],[-122.424074,37.780198]],"center":[-122.429737,37.773692],"miles":1532911.3484835462,"human":7.072580316461436,"av":1.304706891222723,"n":2,"cat":1},{"no":11,"area":"Haight Ashbury","corners":[[-122.446724,37.773229],[-122.446724,37.763701],[-122.4354,37.767186],[-122.4354,37.776714]],"center":[-122.441062,37.770208],"miles":1561684.2308099384,"human":10.184561542336178,"av":2.5613372544112036,"n":4,"cat":3},{"no":12,"area":"Lone Mountain/USF","corners":[[-122.446724,37.782756],[-122.446724,37.773229],[-122.4354,37.776714],[-122.4354,37.786242]],"center":[-122.441062,37.779736],"miles":1238833.2572699264,"human":4.098288137264134,"av":0.0,"n":0,"cat":0},{"no":13,"area":"Western Addition","corners":[[-122.4354,37.786242],[-122.4354,37.776714],[-122.424074,37.780198],[-122.424074,37.789726]],"center":[-122.429737,37.78322],"miles":1888275.5342360595,"human":7.7945224536188755,"av":2.118334918541579,"n":4,"cat":3},{"no":14,"area":"Pacific Heights","corners":[[-122.4354,37.795768],[-122.4354,37.786242],[-122.424074,37.789726],[-122.424074,37.799253]],"center":[-122.429737,37.792747],"miles":2138646.1049111607,"human":6.144811598047396,"av":0.935171085766469,"n":2,"cat":1},{"no":15,"area":"Pacific Heights","corners":[[-122.446724,37.792282],[-122.446724,37.782756],[-122.4354,37.786242],[-122.4354,37.795768]],"center":[-122.441062,37.789262],"miles":1745584.6138993008,"human":3.36182977950269,"av":0.5728739770260647,"n":1,"cat":0},{"no":16,"area":"Marina","corners":[[-122.446724,37.801807],[-122.446724,37.792282],[-122.4354,37.795768],[-122.4354,37.805293]],"center":[-122.441062,37.798788],"miles":889220.8242996886,"human":5.295822329484205,"av":0.0,"n":0,"cat":0},{"no":17,"area":"Marina","corners":[[-122.4354,37.805293],[-122.4354,37.795768],[-122.424074,37.799253],[-122.424074,37.808778]],"center":[-122.429737,37.802273],"miles":1234593.5673269108,"human":2.912902234913132,"av":0.0,"n":0,"cat":0},{"no":18,"area":"Russian Hill","corners":[[-122.424074,37.808778],[-122.424074,37.799253],[-122.412747,37.802736],[-122.412747,37.812262]],"center":[-122.418411,37.805758],"miles":1493748.6959008076,"human":4.493453230574788,"av":2.0083699542183333,"n":3,"cat":2},{"no":19,"area":"Russian Hill","corners":[[-122.424074,37.799253],[-122.424074,37.789726],[-122.412747,37.79321],[-122.412747,37.802736]],"center":[-122.418411,37.796232],"miles":2340816.5464596646,"human":3.1983313204583075,"av":2.136006774030276,"n":5,"cat":2},{"no":20,"area":"North Beach","corners":[[-122.412747,37.802736],[-122.412747,37.79321],[-122.401419,37.796692],[-122.401419,37.806219]],"center":[-122.407083,37.799715],"miles":1740212.2473951562,"human":7.792531778526435,"av":4.022497836386325,"n":7,"cat":3},{"no":21,"area":"North Beach 附近","corners":[[-122.412747,37.812262],[-122.412747,37.802736],[-122.401419,37.806219],[-122.401419,37.815745]],"center":[-122.407083,37.809241],"miles":700484.3103183986,"human":4.777569303894216,"av":0.0,"n":0,"cat":0},{"no":22,"area":"Marina 附近","corners":[[-122.4354,37.814817],[-122.4354,37.805293],[-122.424074,37.808778],[-122.424074,37.818302]],"center":[-122.429737,37.811798],"miles":12372.3694550599,"human":0.0,"av":0.0,"n":0,"cat":0},{"no":23,"area":"Marina 附近","corners":[[-122.446724,37.81133],[-122.446724,37.801807],[-122.4354,37.805293],[-122.4354,37.814817]],"center":[-122.441062,37.808312],"miles":171282.44176047982,"human":1.6792559530374636,"av":0.0,"n":0,"cat":0},{"no":24,"area":"Lincoln Park 附近","corners":[[-122.514644,37.790391],[-122.514644,37.780869],[-122.503327,37.784361],[-122.503327,37.793883]],"center":[-122.508986,37.787376],"miles":80.47556128656534,"human":0.0,"av":0.0,"n":0,"cat":0},{"no":25,"area":"Lincoln Park 附近","corners":[[-122.503327,37.793883],[-122.503327,37.784361],[-122.492009,37.787852],[-122.492009,37.797375]],"center":[-122.497668,37.790868],"miles":6601.078317434718,"human":0.0,"av":0.0,"n":0,"cat":0},{"no":26,"area":"Presidio 附近","corners":[[-122.469369,37.813876],[-122.469369,37.804355],[-122.458047,37.807843],[-122.458047,37.817365]],"center":[-122.463708,37.81086],"miles":4061.973793809097,"human":0.0,"av":0.0,"n":0,"cat":0},{"no":27,"area":"Presidio","corners":[[-122.458047,37.807843],[-122.458047,37.79832],[-122.446724,37.801807],[-122.446724,37.81133]],"center":[-122.452386,37.804825],"miles":268627.06840102345,"human":0.2357502697472003,"av":3.722633039002372,"n":1,"cat":2},{"no":28,"area":"Presidio","corners":[[-122.469369,37.804355],[-122.469369,37.794832],[-122.458047,37.79832],[-122.458047,37.807843]],"center":[-122.463708,37.801338],"miles":373000.8952563519,"human":0.08128594237833814,"av":0.0,"n":0,"cat":0},{"no":29,"area":"Presidio","corners":[[-122.480689,37.800865],[-122.480689,37.791343],[-122.469369,37.794832],[-122.469369,37.804355]],"center":[-122.475029,37.797849],"miles":171592.2139143322,"human":0.0,"av":0.0,"n":0,"cat":0},{"no":30,"area":"Presidio","corners":[[-122.480689,37.810386],[-122.480689,37.800865],[-122.469369,37.804355],[-122.469369,37.813876]],"center":[-122.475029,37.807371],"miles":139414.89372839834,"human":0.0,"av":0.0,"n":0,"cat":0},{"no":31,"area":"Presidio 附近","corners":[[-122.492009,37.797375],[-122.492009,37.787852],[-122.480689,37.791343],[-122.480689,37.800865]],"center":[-122.486349,37.794359],"miles":25277.964615987483,"human":0.0,"av":0.0,"n":0,"cat":0},{"no":32,"area":"Outer Richmond","corners":[[-122.492009,37.787852],[-122.492009,37.778329],[-122.480689,37.781819],[-122.480689,37.791343]],"center":[-122.486349,37.784836],"miles":320253.88908594346,"human":9.177323022931294,"av":3.122522579988528,"n":1,"cat":3},{"no":33,"area":"Outer Richmond","corners":[[-122.492009,37.778329],[-122.492009,37.768804],[-122.480689,37.772294],[-122.480689,37.781819]],"center":[-122.486349,37.775312],"miles":412336.06660533603,"human":4.208677434073482,"av":0.0,"n":0,"cat":0},{"no":34,"area":"Outer Richmond","corners":[[-122.480689,37.781819],[-122.480689,37.772294],[-122.469369,37.775782],[-122.469369,37.785308]],"center":[-122.475029,37.778801],"miles":480971.1559966105,"human":2.894020302423054,"av":0.0,"n":0,"cat":0},{"no":35,"area":"Presidio","corners":[[-122.480689,37.791343],[-122.480689,37.781819],[-122.469369,37.785308],[-122.469369,37.794832]],"center":[-122.475029,37.788325],"miles":132681.53418881452,"human":3.0821319864410444,"av":0.0,"n":0,"cat":0},{"no":36,"area":"Presidio","corners":[[-122.469369,37.794832],[-122.469369,37.785308],[-122.458047,37.788795],[-122.458047,37.79832]],"center":[-122.463708,37.791814],"miles":147853.83387056048,"human":4.371618695957198,"av":0.0,"n":0,"cat":0},{"no":37,"area":"Presidio","corners":[[-122.458047,37.79832],[-122.458047,37.788795],[-122.446724,37.792282],[-122.446724,37.801807]],"center":[-122.452386,37.795301],"miles":410953.6600836309,"human":0.7486242725685064,"av":0.0,"n":0,"cat":0},{"no":38,"area":"Presidio Heights","corners":[[-122.458047,37.788795],[-122.458047,37.77927],[-122.446724,37.782756],[-122.446724,37.792282]],"center":[-122.452386,37.785776],"miles":1070026.621413249,"human":5.902722864220231,"av":0.0,"n":0,"cat":1},{"no":39,"area":"Inner Richmond","corners":[[-122.469369,37.785308],[-122.469369,37.775782],[-122.458047,37.77927],[-122.458047,37.788795]],"center":[-122.463708,37.782289],"miles":725520.2446667375,"human":7.372132147313618,"av":1.3783212906200057,"n":1,"cat":3},{"no":40,"area":"Golden Gate Park","corners":[[-122.469369,37.775782],[-122.469369,37.766256],[-122.458047,37.769743],[-122.458047,37.77927]],"center":[-122.463708,37.772763],"miles":494133.8107170454,"human":6.721172435579283,"av":0.0,"n":0,"cat":1},{"no":41,"area":"Lone Mountain/USF","corners":[[-122.458047,37.77927],[-122.458047,37.769743],[-122.446724,37.773229],[-122.446724,37.782756]],"center":[-122.452386,37.77625],"miles":1395882.9164095672,"human":5.348859604220004,"av":0.7163924626086542,"n":1,"cat":0},{"no":42,"area":"Haight Ashbury","corners":[[-122.458047,37.769743],[-122.458047,37.760215],[-122.446724,37.763701],[-122.446724,37.773229]],"center":[-122.452386,37.766722],"miles":990242.0740161232,"human":3.6552544906086233,"av":0.0,"n":0,"cat":0},{"no":43,"area":"Inner Sunset","corners":[[-122.469369,37.766256],[-122.469369,37.756728],[-122.458047,37.760215],[-122.458047,37.769743]],"center":[-122.463708,37.763236],"miles":988665.109732431,"human":4.191005019268303,"av":1.011464843004965,"n":1,"cat":0},{"no":44,"area":"Inner Sunset","corners":[[-122.480689,37.762767],[-122.480689,37.75324],[-122.469369,37.756728],[-122.469369,37.766256]],"center":[-122.475029,37.759748],"miles":490228.34524807497,"human":2.0886903564765555,"av":0.0,"n":0,"cat":0},{"no":45,"area":"Golden Gate Park","corners":[[-122.480689,37.772294],[-122.480689,37.762767],[-122.469369,37.766256],[-122.469369,37.775782]],"center":[-122.475029,37.769275],"miles":1031290.3764968201,"human":3.287065768772729,"av":0.0,"n":0,"cat":0},{"no":46,"area":"Golden Gate Park","corners":[[-122.492009,37.768804],[-122.492009,37.759278],[-122.480689,37.762767],[-122.480689,37.772294]],"center":[-122.486349,37.765786],"miles":331186.8811258981,"human":3.0627781091539172,"av":0.0,"n":0,"cat":0},{"no":47,"area":"Sunset/Parkside","corners":[[-122.492009,37.759278],[-122.492009,37.749751],[-122.480689,37.75324],[-122.480689,37.762767]],"center":[-122.486349,37.756259],"miles":208325.03102152134,"human":9.692199681060108,"av":0.0,"n":0,"cat":1},{"no":48,"area":"Sunset/Parkside","corners":[[-122.503327,37.755788],[-122.503327,37.746261],[-122.492009,37.749751],[-122.492009,37.759278]],"center":[-122.497668,37.75277],"miles":186154.75918161252,"human":3.2200250765116096,"av":0.0,"n":0,"cat":0},{"no":49,"area":"Sunset/Parkside","corners":[[-122.514644,37.752297],[-122.514644,37.74277],[-122.503327,37.746261],[-122.503327,37.755788]],"center":[-122.508986,37.749279],"miles":68777.97264483535,"human":3.120569317512068,"av":0.0,"n":0,"cat":0},{"no":50,"area":"Sunset/Parkside","corners":[[-122.514644,37.761822],[-122.514644,37.752297],[-122.503327,37.755788],[-122.503327,37.765314]],"center":[-122.508986,37.758805],"miles":118994.43354279801,"human":2.1088707717515587,"av":8.403754446550106,"n":1,"cat":2},{"no":51,"area":"Sunset/Parkside","corners":[[-122.503327,37.765314],[-122.503327,37.755788],[-122.492009,37.759278],[-122.492009,37.768804]],"center":[-122.497668,37.762296],"miles":313136.0372455077,"human":3.4232765853569616,"av":0.0,"n":0,"cat":0},{"no":52,"area":"Golden Gate Park","corners":[[-122.503327,37.774838],[-122.503327,37.765314],[-122.492009,37.768804],[-122.492009,37.778329]],"center":[-122.497668,37.771821],"miles":251665.1726818803,"human":1.1377562390243046,"av":0.0,"n":0,"cat":0},{"no":53,"area":"Outer Richmond","corners":[[-122.503327,37.784361],[-122.503327,37.774838],[-122.492009,37.778329],[-122.492009,37.787852]],"center":[-122.497668,37.781345],"miles":164525.5243434803,"human":1.3197282437497095,"av":0.0,"n":0,"cat":0},{"no":54,"area":"Outer Richmond","corners":[[-122.514644,37.780869],[-122.514644,37.771346],[-122.503327,37.774838],[-122.503327,37.784361]],"center":[-122.508986,37.777854],"miles":88375.856713073,"human":1.7238927506361672,"av":0.0,"n":0,"cat":0},{"no":55,"area":"Golden Gate Park","corners":[[-122.514644,37.771346],[-122.514644,37.761822],[-122.503327,37.765314],[-122.503327,37.774838]],"center":[-122.508986,37.76833],"miles":94883.04041507056,"human":3.0656828485062007,"av":10.539291275084045,"n":1,"cat":2},{"no":56,"area":"Outer Mission","corners":[[-122.458047,37.712555],[-122.458047,37.70302],[-122.446724,37.706504],[-122.446724,37.71604]],"center":[-122.452386,37.70953],"miles":293635.0031041478,"human":10.32383361041938,"av":0.0,"n":0,"cat":1},{"no":57,"area":"Oceanview/Merced/Ingleside","corners":[[-122.458047,37.72209],[-122.458047,37.712555],[-122.446724,37.71604],[-122.446724,37.725574]],"center":[-122.452386,37.719065],"miles":124666.79851268629,"human":3.9842672403765826,"av":8.021381891011169,"n":1,"cat":2},{"no":58,"area":"Oceanview/Merced/Ingleside","corners":[[-122.469369,37.718604],[-122.469369,37.70907],[-122.458047,37.712555],[-122.458047,37.72209]],"center":[-122.463708,37.71558],"miles":156320.28202434495,"human":6.300807403550042,"av":0.0,"n":0,"cat":1},{"no":59,"area":"Outer Mission 附近","corners":[[-122.469369,37.70907],[-122.469369,37.699535],[-122.458047,37.70302],[-122.458047,37.712555]],"center":[-122.463708,37.706045],"miles":87279.10050309477,"human":4.164729978756149,"av":11.457496631333198,"n":1,"cat":2},{"no":60,"area":"Lakeshore 附近","corners":[[-122.480689,37.705583],[-122.480689,37.696048],[-122.469369,37.699535],[-122.469369,37.70907]],"center":[-122.475029,37.702559],"miles":417.0832435058415,"human":1.9455554570584976,"av":0.0,"n":0,"cat":0},{"no":61,"area":"Lakeshore","corners":[[-122.480689,37.715117],[-122.480689,37.705583],[-122.469369,37.70907],[-122.469369,37.718604]],"center":[-122.475029,37.712094],"miles":158595.65455234566,"human":0.883489043022808,"av":0.0,"n":0,"cat":0},{"no":62,"area":"Lakeshore","corners":[[-122.492009,37.711629],[-122.492009,37.702096],[-122.480689,37.705583],[-122.480689,37.715117]],"center":[-122.486349,37.708607],"miles":59073.84143619493,"human":2.543580327896816,"av":0.0,"n":0,"cat":0},{"no":63,"area":"Lakeshore","corners":[[-122.503327,37.717673],[-122.503327,37.708141],[-122.492009,37.711629],[-122.492009,37.721162]],"center":[-122.497668,37.714651],"miles":18054.79233441738,"human":0.0,"av":0.0,"n":0,"cat":0},{"no":64,"area":"Lakeshore","corners":[[-122.503327,37.727203],[-122.503327,37.717673],[-122.492009,37.721162],[-122.492009,37.730693]],"center":[-122.497668,37.724183],"miles":35658.889325938544,"human":1.3110426505439399,"av":0.0,"n":0,"cat":0},{"no":65,"area":"Sunset/Parkside 附近","corners":[[-122.514644,37.74277],[-122.514644,37.733242],[-122.503327,37.736733],[-122.503327,37.746261]],"center":[-122.508986,37.739752],"miles":53591.174449111655,"human":7.2078592876053875,"av":0.0,"n":0,"cat":1},{"no":66,"area":"Lakeshore 附近","corners":[[-122.514644,37.733242],[-122.514644,37.723713],[-122.503327,37.727203],[-122.503327,37.736733]],"center":[-122.508986,37.730223],"miles":6409.135053647896,"human":4.910014751835023,"av":0.0,"n":0,"cat":0},{"no":67,"area":"Lakeshore","corners":[[-122.503327,37.736733],[-122.503327,37.727203],[-122.492009,37.730693],[-122.492009,37.740222]],"center":[-122.497668,37.733713],"miles":200551.10809386175,"human":2.325971360513983,"av":0.0,"n":0,"cat":0},{"no":68,"area":"Sunset/Parkside","corners":[[-122.503327,37.746261],[-122.503327,37.736733],[-122.492009,37.740222],[-122.492009,37.749751]],"center":[-122.497668,37.743242],"miles":170670.8946500332,"human":7.344676639785346,"av":0.0,"n":0,"cat":1},{"no":69,"area":"Sunset/Parkside","corners":[[-122.492009,37.749751],[-122.492009,37.740222],[-122.480689,37.743711],[-122.480689,37.75324]],"center":[-122.486349,37.746731],"miles":163224.5115313374,"human":12.886690721611446,"av":0.0,"n":0,"cat":1},{"no":70,"area":"Inner Sunset","corners":[[-122.480689,37.75324],[-122.480689,37.743711],[-122.469369,37.747199],[-122.469369,37.756728]],"center":[-122.475029,37.75022],"miles":329296.0844284507,"human":2.0353826292230606,"av":0.0,"n":0,"cat":0},{"no":71,"area":"West of Twin Peaks","corners":[[-122.480689,37.743711],[-122.480689,37.734181],[-122.469369,37.737668],[-122.469369,37.747199]],"center":[-122.475029,37.74069],"miles":354676.52511184773,"human":3.0652016263860205,"av":2.8194705011408594,"n":1,"cat":2},{"no":72,"area":"Sunset/Parkside","corners":[[-122.492009,37.740222],[-122.492009,37.730693],[-122.480689,37.734181],[-122.480689,37.743711]],"center":[-122.486349,37.737202],"miles":223971.40263724362,"human":0.808212789905925,"av":0.0,"n":0,"cat":0},{"no":73,"area":"Lakeshore","corners":[[-122.492009,37.730693],[-122.492009,37.721162],[-122.480689,37.72465],[-122.480689,37.734181]],"center":[-122.486349,37.727672],"miles":128295.2407864322,"human":4.700604677872146,"av":0.0,"n":0,"cat":0},{"no":74,"area":"Lakeshore","corners":[[-122.492009,37.721162],[-122.492009,37.711629],[-122.480689,37.715117],[-122.480689,37.72465]],"center":[-122.486349,37.71814],"miles":124792.56209846608,"human":10.006084359468941,"av":0.0,"n":0,"cat":1},{"no":75,"area":"Lakeshore","corners":[[-122.480689,37.72465],[-122.480689,37.715117],[-122.469369,37.718604],[-122.469369,37.728137]],"center":[-122.475029,37.721627],"miles":245259.701344403,"human":1.5474787346821954,"av":0.0,"n":0,"cat":0},{"no":76,"area":"Sunset/Parkside","corners":[[-122.480689,37.734181],[-122.480689,37.72465],[-122.469369,37.728137],[-122.469369,37.737668]],"center":[-122.475029,37.731159],"miles":477372.825646091,"human":1.2059667480894554,"av":0.0,"n":0,"cat":0},{"no":77,"area":"West of Twin Peaks","corners":[[-122.469369,37.737668],[-122.469369,37.728137],[-122.458047,37.731623],[-122.458047,37.741155]],"center":[-122.463708,37.734646],"miles":250683.2334084728,"human":1.5270758319235378,"av":0.0,"n":0,"cat":0},{"no":78,"area":"West of Twin Peaks","corners":[[-122.469369,37.728137],[-122.469369,37.718604],[-122.458047,37.72209],[-122.458047,37.731623]],"center":[-122.463708,37.725114],"miles":145593.19311763314,"human":1.4056552242647806,"av":0.0,"n":0,"cat":0},{"no":79,"area":"West of Twin Peaks","corners":[[-122.458047,37.731623],[-122.458047,37.72209],[-122.446724,37.725574],[-122.446724,37.735108]],"center":[-122.452386,37.728599],"miles":195605.97838358098,"human":2.421071419349072,"av":0.0,"n":0,"cat":0},{"no":80,"area":"West of Twin Peaks","corners":[[-122.458047,37.741155],[-122.458047,37.731623],[-122.446724,37.735108],[-122.446724,37.74464]],"center":[-122.452386,37.738132],"miles":146441.98709127144,"human":1.0745487377795782,"av":0.0,"n":0,"cat":0},{"no":81,"area":"Twin Peaks","corners":[[-122.458047,37.750685],[-122.458047,37.741155],[-122.446724,37.74464],[-122.446724,37.754171]],"center":[-122.452386,37.747663],"miles":530107.9205432927,"human":2.4740997398578206,"av":0.0,"n":0,"cat":0},{"no":82,"area":"West of Twin Peaks","corners":[[-122.469369,37.747199],[-122.469369,37.737668],[-122.458047,37.741155],[-122.458047,37.750685]],"center":[-122.463708,37.744177],"miles":409838.7095910333,"human":3.968589269383161,"av":0.0,"n":0,"cat":0},{"no":83,"area":"Inner Sunset","corners":[[-122.469369,37.756728],[-122.469369,37.747199],[-122.458047,37.750685],[-122.458047,37.760215]],"center":[-122.463708,37.753707],"miles":296271.7483070103,"human":0.8788073743947555,"av":0.0,"n":0,"cat":0},{"no":84,"area":"Twin Peaks","corners":[[-122.458047,37.760215],[-122.458047,37.750685],[-122.446724,37.754171],[-122.446724,37.763701]],"center":[-122.452386,37.757193],"miles":234693.8315373492,"human":2.1851521330536188,"av":0.0,"n":0,"cat":0},{"no":85,"area":"Castro/Upper Market","corners":[[-122.446724,37.763701],[-122.446724,37.754171],[-122.4354,37.757656],[-122.4354,37.767186]],"center":[-122.441062,37.760679],"miles":1103614.2373985248,"human":2.7842771289389394,"av":0.0,"n":0,"cat":0},{"no":86,"area":"Noe Valley","corners":[[-122.446724,37.754171],[-122.446724,37.74464],[-122.4354,37.748124],[-122.4354,37.757656]],"center":[-122.441062,37.751148],"miles":779109.0186864316,"human":3.6057406871444235,"av":1.2835174231277517,"n":1,"cat":0},{"no":87,"area":"Noe Valley","corners":[[-122.4354,37.757656],[-122.4354,37.748124],[-122.424074,37.751608],[-122.424074,37.761139]],"center":[-122.429737,37.754632],"miles":549630.4927521189,"human":7.552643837299465,"av":3.63880830189309,"n":2,"cat":3},{"no":88,"area":"Castro/Upper Market","corners":[[-122.4354,37.767186],[-122.4354,37.757656],[-122.424074,37.761139],[-122.424074,37.770669]],"center":[-122.429737,37.764163],"miles":1980034.91652318,"human":6.161225505381486,"av":1.0100831976801083,"n":2,"cat":1},{"no":89,"area":"Mission","corners":[[-122.424074,37.770669],[-122.424074,37.761139],[-122.412747,37.764622],[-122.412747,37.774152]],"center":[-122.418411,37.767646],"miles":2921682.892063639,"human":13.987588999590672,"av":3.0804164354890453,"n":9,"cat":3},{"no":90,"area":"South of Market","corners":[[-122.412747,37.774152],[-122.412747,37.764622],[-122.401419,37.768103],[-122.401419,37.777634]],"center":[-122.407083,37.771128],"miles":2164000.5725642075,"human":20.129285941072308,"av":1.8484283464214828,"n":4,"cat":3},{"no":91,"area":"Mission","corners":[[-122.412747,37.764622],[-122.412747,37.75509],[-122.401419,37.758571],[-122.401419,37.768103]],"center":[-122.407083,37.761597],"miles":1357149.4916764342,"human":7.605258083314663,"av":2.210515509455201,"n":3,"cat":3},{"no":92,"area":"Mission","corners":[[-122.424074,37.761139],[-122.424074,37.751608],[-122.412747,37.75509],[-122.412747,37.764622]],"center":[-122.418411,37.758115],"miles":1314243.3163735212,"human":16.490127368230446,"av":2.2826823333430366,"n":3,"cat":3},{"no":93,"area":"Mission","corners":[[-122.424074,37.751608],[-122.424074,37.742075],[-122.412747,37.745557],[-122.412747,37.75509]],"center":[-122.418411,37.748582],"miles":1116287.1643004848,"human":14.975110549633232,"av":1.7916536747542815,"n":2,"cat":3},{"no":94,"area":"Mission","corners":[[-122.412747,37.75509],[-122.412747,37.745557],[-122.401419,37.749037],[-122.401419,37.758571]],"center":[-122.407083,37.752064],"miles":1267653.2709876534,"human":16.450970705542208,"av":1.577718486413687,"n":2,"cat":3},{"no":95,"area":"Bernal Heights","corners":[[-122.412747,37.745557],[-122.412747,37.736022],[-122.401419,37.739503],[-122.401419,37.749037]],"center":[-122.407083,37.74253],"miles":928828.0344207413,"human":15.252432021013403,"av":2.1532511141820665,"n":2,"cat":3},{"no":96,"area":"Bernal Heights","corners":[[-122.424074,37.742075],[-122.424074,37.732541],[-122.412747,37.736022],[-122.412747,37.745557]],"center":[-122.418411,37.739049],"miles":271408.9904294675,"human":9.323180934300117,"av":0.0,"n":0,"cat":1},{"no":97,"area":"Glen Park","corners":[[-122.4354,37.738592],[-122.4354,37.729058],[-122.424074,37.732541],[-122.424074,37.742075]],"center":[-122.429737,37.735567],"miles":858221.9402130762,"human":6.577261267594289,"av":0.0,"n":0,"cat":1},{"no":98,"area":"Noe Valley","corners":[[-122.4354,37.748124],[-122.4354,37.738592],[-122.424074,37.742075],[-122.424074,37.751608]],"center":[-122.429737,37.7451],"miles":457844.8140714921,"human":4.372888087192072,"av":2.184146176315215,"n":1,"cat":2},{"no":99,"area":"Glen Park","corners":[[-122.446724,37.74464],[-122.446724,37.735108],[-122.4354,37.738592],[-122.4354,37.748124]],"center":[-122.441062,37.741616],"miles":303761.6810899631,"human":1.8632506574061602,"av":3.292054469845512,"n":1,"cat":2},{"no":100,"area":"West of Twin Peaks","corners":[[-122.446724,37.735108],[-122.446724,37.725574],[-122.4354,37.729058],[-122.4354,37.738592]],"center":[-122.441062,37.732083],"miles":435189.3659059211,"human":6.077111185347778,"av":0.0,"n":0,"cat":1},{"no":101,"area":"Outer Mission","corners":[[-122.446724,37.725574],[-122.446724,37.71604],[-122.4354,37.719523],[-122.4354,37.729058]],"center":[-122.441062,37.722549],"miles":481349.2644324686,"human":7.6883182292885826,"av":0.0,"n":0,"cat":1},{"no":102,"area":"Excelsior","corners":[[-122.4354,37.729058],[-122.4354,37.719523],[-122.424074,37.723005],[-122.424074,37.732541]],"center":[-122.429737,37.726032],"miles":338476.9155595147,"human":18.685331414532584,"av":0.0,"n":0,"cat":1},{"no":103,"area":"Excelsior","corners":[[-122.4354,37.719523],[-122.4354,37.709987],[-122.424074,37.713469],[-122.424074,37.723005]],"center":[-122.429737,37.716496],"miles":123602.95186061814,"human":14.016860508548902,"av":8.090421668308197,"n":1,"cat":3},{"no":104,"area":"Excelsior","corners":[[-122.446724,37.71604],[-122.446724,37.706504],[-122.4354,37.709987],[-122.4354,37.719523]],"center":[-122.441062,37.713014],"miles":228324.83539102663,"human":15.879637035995932,"av":4.37972504518578,"n":1,"cat":3},{"no":105,"area":"Excelsior 附近","corners":[[-122.446724,37.706504],[-122.446724,37.696967],[-122.4354,37.700449],[-122.4354,37.709987]],"center":[-122.441062,37.703477],"miles":3741.0541715016793,"human":0.0,"av":0.0,"n":0,"cat":0},{"no":106,"area":"Excelsior 附近","corners":[[-122.4354,37.709987],[-122.4354,37.700449],[-122.424074,37.703931],[-122.424074,37.713469]],"center":[-122.429737,37.706959],"miles":46030.25655779451,"human":4.763744623856701,"av":0.0,"n":0,"cat":0},{"no":107,"area":"Visitacion Valley","corners":[[-122.424074,37.713469],[-122.424074,37.703931],[-122.412747,37.707412],[-122.412747,37.71695]],"center":[-122.418411,37.710441],"miles":62077.936798929324,"human":11.85673953658772,"av":0.0,"n":0,"cat":1},{"no":108,"area":"Visitacion Valley 附近","corners":[[-122.412747,37.707412],[-122.412747,37.697872],[-122.401419,37.701352],[-122.401419,37.710891]],"center":[-122.407083,37.704382],"miles":11302.490415429827,"human":17.4195439768309,"av":0.0,"n":0,"cat":1},{"no":109,"area":"Visitacion Valley","corners":[[-122.412747,37.71695],[-122.412747,37.707412],[-122.401419,37.710891],[-122.401419,37.72043]],"center":[-122.407083,37.713921],"miles":77735.86989491736,"human":9.668067495635407,"av":0.0,"n":0,"cat":1},{"no":110,"area":"Portola","corners":[[-122.412747,37.726487],[-122.412747,37.71695],[-122.401419,37.72043],[-122.401419,37.729967]],"center":[-122.407083,37.723459],"miles":173450.60454170997,"human":12.13798391403158,"av":0.0,"n":0,"cat":1},{"no":111,"area":"McLaren Park","corners":[[-122.424074,37.723005],[-122.424074,37.713469],[-122.412747,37.71695],[-122.412747,37.726487]],"center":[-122.418411,37.719978],"miles":35727.04760983658,"human":3.7398448666840296,"av":0.0,"n":0,"cat":0},{"no":112,"area":"Portola","corners":[[-122.424074,37.732541],[-122.424074,37.723005],[-122.412747,37.726487],[-122.412747,37.736022]],"center":[-122.418411,37.729514],"miles":416415.4996325298,"human":9.275861317602201,"av":0.0,"n":0,"cat":1},{"no":113,"area":"Portola","corners":[[-122.412747,37.736022],[-122.412747,37.726487],[-122.401419,37.729967],[-122.401419,37.739503]],"center":[-122.407083,37.732995],"miles":465287.9490934046,"human":12.978023683121116,"av":2.149206748097519,"n":1,"cat":3},{"no":114,"area":"Bayview Hunters Point","corners":[[-122.401419,37.739503],[-122.401419,37.729967],[-122.39009,37.733446],[-122.39009,37.742982]],"center":[-122.395755,37.736475],"miles":268517.63491228834,"human":18.339798262326692,"av":0.0,"n":0,"cat":1},{"no":115,"area":"Bayview Hunters Point","corners":[[-122.39009,37.742982],[-122.39009,37.733446],[-122.37876,37.736924],[-122.37876,37.746461]],"center":[-122.384425,37.739954],"miles":47992.632608443106,"human":16.466168484028984,"av":0.0,"n":0,"cat":1},{"no":116,"area":"Bayview Hunters Point","corners":[[-122.39009,37.733446],[-122.39009,37.723909],[-122.37876,37.727387],[-122.37876,37.736924]],"center":[-122.384425,37.730417],"miles":68996.41357256575,"human":31.73007702523592,"av":0.0,"n":0,"cat":1},{"no":117,"area":"Bayview Hunters Point","corners":[[-122.401419,37.729967],[-122.401419,37.72043],[-122.39009,37.723909],[-122.39009,37.733446]],"center":[-122.395755,37.726938],"miles":130150.13613140675,"human":7.997886379903216,"av":0.0,"n":0,"cat":1},{"no":118,"area":"Bayview Hunters Point","corners":[[-122.401419,37.72043],[-122.401419,37.710891],[-122.39009,37.71437],[-122.39009,37.723909]],"center":[-122.395755,37.7174],"miles":116781.56693823649,"human":7.299516952580754,"av":0.0,"n":0,"cat":1},{"no":119,"area":"Bayview Hunters Point 附近","corners":[[-122.401419,37.710891],[-122.401419,37.701352],[-122.39009,37.70483],[-122.39009,37.71437]],"center":[-122.395755,37.707861],"miles":11181.407273378138,"human":0.8972540706238896,"av":0.0,"n":0,"cat":0},{"no":120,"area":"Bayview Hunters Point","corners":[[-122.39009,37.71437],[-122.39009,37.70483],[-122.37876,37.708307],[-122.37876,37.717847]],"center":[-122.384425,37.711339],"miles":3210.113316147273,"human":2.456036907912831,"av":0.0,"n":0,"cat":0},{"no":121,"area":"Bayview Hunters Point","corners":[[-122.39009,37.723909],[-122.39009,37.71437],[-122.37876,37.717847],[-122.37876,37.727387]],"center":[-122.384425,37.720878],"miles":12737.662854197692,"human":9.478739898480388,"av":0.0,"n":0,"cat":1},{"no":122,"area":"Bayview Hunters Point","corners":[[-122.37876,37.727387],[-122.37876,37.717847],[-122.367428,37.721324],[-122.367428,37.730863]],"center":[-122.373094,37.724356],"miles":7495.416120985855,"human":12.428032787879962,"av":0.0,"n":0,"cat":1},{"no":123,"area":"Bayview Hunters Point 附近","corners":[[-122.37876,37.736924],[-122.37876,37.727387],[-122.367428,37.730863],[-122.367428,37.740401]],"center":[-122.373094,37.733894],"miles":17085.766972279864,"human":11.951882243664064,"av":0.0,"n":0,"cat":1},{"no":124,"area":"Bayview Hunters Point","corners":[[-122.37876,37.746461],[-122.37876,37.736924],[-122.367428,37.740401],[-122.367428,37.749938]],"center":[-122.373094,37.743431],"miles":999.908074904398,"human":15.593390596602463,"av":0.0,"n":0,"cat":1},{"no":125,"area":"Bayview Hunters Point","corners":[[-122.39009,37.752517],[-122.39009,37.742982],[-122.37876,37.746461],[-122.37876,37.755996]],"center":[-122.384425,37.749489],"miles":49698.89088147136,"human":7.041788887008753,"av":0.0,"n":0,"cat":1},{"no":126,"area":"Bayview Hunters Point","corners":[[-122.401419,37.749037],[-122.401419,37.739503],[-122.39009,37.742982],[-122.39009,37.752517]],"center":[-122.395755,37.74601],"miles":1168462.0967535845,"human":9.61822826374454,"av":2.567477377601805,"n":3,"cat":3},{"no":127,"area":"Potrero Hill","corners":[[-122.401419,37.758571],[-122.401419,37.749037],[-122.39009,37.752517],[-122.39009,37.762051]],"center":[-122.395755,37.755544],"miles":669954.2871105949,"human":18.95277869062263,"av":0.0,"n":0,"cat":1},{"no":128,"area":"Potrero Hill","corners":[[-122.39009,37.762051],[-122.39009,37.752517],[-122.37876,37.755996],[-122.37876,37.76553]],"center":[-122.384425,37.759024],"miles":202011.5080373983,"human":3.8845970793478544,"av":4.95021303348159,"n":1,"cat":2},{"no":129,"area":"Mission Bay 附近","corners":[[-122.39009,37.771583],[-122.39009,37.762051],[-122.37876,37.76553],[-122.37876,37.775063]],"center":[-122.384425,37.768557],"miles":317246.7373849853,"human":3.7390507560121904,"av":0.0,"n":0,"cat":0},{"no":130,"area":"Potrero Hill","corners":[[-122.401419,37.768103],[-122.401419,37.758571],[-122.39009,37.762051],[-122.39009,37.771583]],"center":[-122.395755,37.765077],"miles":1088166.6131413775,"human":20.893013209907277,"av":0.9189769176184763,"n":1,"cat":1},{"no":131,"area":"Mission Bay","corners":[[-122.401419,37.777634],[-122.401419,37.768103],[-122.39009,37.771583],[-122.39009,37.781115]],"center":[-122.395755,37.774609],"miles":1876860.3559007528,"human":13.325169265544462,"av":0.0,"n":0,"cat":1},{"no":132,"area":"Mission Bay 附近","corners":[[-122.39009,37.781115],[-122.39009,37.771583],[-122.37876,37.775063],[-122.37876,37.784594]],"center":[-122.384425,37.778089],"miles":119965.50385226317,"human":3.2703101215485564,"av":0.0,"n":0,"cat":0}],"roads":[[[114.135036,22.548175],[114.134562,22.547514],[114.133819,22.54682],[114.133021,22.546279],[114.13136,22.545376]],[[114.136361,22.550192],[114.135669,22.549088]],[[114.13569,22.548407],[114.136202,22.549296]],[[114.136202,22.549296],[114.136282,22.54942]],[[114.135401,22.548717],[114.135036,22.548175]],[[114.135505,22.548843],[114.135401,22.548717]],[[114.13179,22.561994],[114.13172,22.561909]],[[114.125682,22.552767],[114.125829,22.552831]],[[114.13218,22.562216],[114.136056,22.566734]],[[114.13749,22.571538],[114.137494,22.571098],[114.137751,22.570282],[114.137875,22.56931]],[[114.136395,22.567315],[114.136244,22.567134]],[[114.136318,22.567037],[114.136481,22.567224]],[[114.125793,22.552899],[114.125682,22.552767]],[[114.12608,22.55307],[114.128337,22.556508]],[[114.137771,22.571504],[114.138071,22.572091],[114.138694,22.574159],[114.139132,22.575261]],[[114.134544,22.565171],[114.13179,22.561994]],[[114.131863,22.561852],[114.131918,22.561923]],[[114.13172,22.561909],[114.128248,22.556578]],[[114.128337,22.556508],[114.12848,22.556727]],[[114.12805,22.556275],[114.125793,22.552899]],[[114.12848,22.556727],[114.131863,22.561852]],[[114.137735,22.56889],[114.136395,22.567315]],[[114.137875,22.56931],[114.137735,22.56889]],[[114.136701,22.567459],[114.137741,22.568679],[114.138011,22.569238]],[[114.138468,22.574355],[114.13749,22.571538]],[[114.138011,22.569238],[114.137906,22.570103]],[[114.136244,22.567134],[114.134544,22.565171]],[[114.125829,22.552831],[114.12608,22.55307]],[[114.131918,22.561923],[114.13218,22.562216]],[[114.137906,22.570103],[114.137793,22.570546]],[[114.137793,22.570546],[114.137646,22.571045],[114.137771,22.571504]],[[114.136056,22.566734],[114.136318,22.567037]],[[114.136481,22.567224],[114.136701,22.567459]],[[114.128248,22.556578],[114.12805,22.556275]]]}</script>
+</figure>
+<h3>深圳哪些地点值得复测</h3>
+<p><strong>环岛要区分功能退出和临场避让。</strong> 在沿河南路，小鹏 G9 进环岛前提示将驶离可用区域，极越 01 已选对出口，在与左侧来车交互时由人接手。两次人工参与对应不同问题，前者要查功能覆盖，后者要看车间空隙和让行时机。</p>
+<p><strong>掉头要把选道和转弯分开。</strong> 在文锦北路，智界 S7、问界 M7 都在进入专用道时需要人干预，随后能自主掉头。福田另外两轮路测中，14 个车次有 13 个在掉头时发生过接管，报告未逐次公布位置。</p>
+<div class="s-sources"><span>依据</span><a href="https://www.d1ev.com/carnews/yongche/237707" rel="noopener noreferrer" target="_blank">第一电动深圳站逐车记录</a><a href="https://pdf.dfcfw.com/pdf/H3_AP202502231643408634_1.pdf#page=19" rel="noopener noreferrer" target="_blank">东吴证券 2025 年 2 月深圳路测</a><a href="https://pdf.dfcfw.com/pdf/H3_AP202512171802397022_1.pdf#page=25" rel="noopener noreferrer" target="_blank">11 月深圳路测</a></div>
+<h3>怎样识别共同黑点和各自的难点</h3>
+<p><strong>先在同一路口、同一方向、同一时段比较。</strong> 人驾和智驾各算每万次通过发生的事故数，分别与同类路口、同种驾驶模式的平均水平比较。另算每万次智驾通过中的避险接管次数，单列功能退出和驾驶员主动接手。</p>
+<p>深圳宝龙街道公开了 7 处治理路口，未区分驾驶模式。宝安区的试点管理办法要求在异常情况下向监管平台提交车辆位置、控制模式和脱离报告。还需配对交警事故记录、同车型通过量和接管日志，才能判断深圳哪些地点属于三类黑点。</p>
+<div class="s-sources"><span>依据</span><a href="https://www.lg.gov.cn/bmzz/bljdb/csjs/dljs/content/post_12754941.html" rel="noopener noreferrer" target="_blank">龙岗区宝龙街道交通治理</a><a href="https://www.sz.gov.cn/szzt2010/yhyshj/yszc/content/post_11592993.html" rel="noopener noreferrer" target="_blank">宝安区试点管理办法第二十条</a></div>
+<p><strong>旧金山有分区里程，可以先做同单位比较。</strong> Waymo 行驶满 100 万英里的 30 格中，14 格双方事故率均高于各自全市均值，7 格仅人驾偏高，3 格仅无人驾驶偏高，6 格双方均未超出。这里的智驾指 Waymo 无人驾驶出租车。</p>
+<p>人驾采用 2022 年分区事故与里程估算的基准。Waymo 截至 2026 年 9 月的 105 起涉警记录中，104 起可定位，其中 37 起只标明路口附近。两边均按每百万英里卷入涉警事故的车辆次数统计，不分责任。单格样本少，分区用于初筛复测地点。</p>
+<div class="s-sources"><span>依据</span><a href="https://waymo.com/safety/impact/" rel="noopener noreferrer" target="_blank">Waymo 安全数据中心</a><a href="https://storage.googleapis.com/waymo-uploads/files/documents/safety/safety-impact-data/Waymo_Safety_Impact_Data_Hub_Release_Notes_20261216.pdf" rel="noopener noreferrer" target="_blank">数据口径与版本</a><a href="https://data.sfgov.org/Geographic-Locations-and-Boundaries/Intersections-by-Each-Cross-Street-Permutation/jfxm-zeee" rel="noopener noreferrer" target="_blank">旧金山交叉口名录</a><a href="https://data.sfgov.org/d/pu5n-qu5c" rel="noopener noreferrer" target="_blank">街道门牌范围</a><a href="https://data.sfgov.org/Geographic-Locations-and-Boundaries/Analysis-Neighborhoods/j2bu-swwd" rel="noopener noreferrer" target="_blank">街区边界</a></div><script src="assets/maplibre-5.15.0.js"></script><script>(() => {
+  const select = id => document.getElementById(id)
+  const rail = document.querySelector('.o-rail')
+  const headings = [...rail.querySelectorAll('a')].map(link => [link, select(link.hash.slice(1))])
+  let active
+  function highlight() {
+    const top = rail.getBoundingClientRect().bottom + 42
+    const [selected] = headings.reduce((prev, item) => item[1].getBoundingClientRect().top <= top ? item : prev, headings[0])
+    if (active === selected) return
+    active?.removeAttribute('aria-current')
+    active = selected
+    active.setAttribute('aria-current', 'location')
+  }
+  addEventListener('scroll', highlight, {passive: true})
+  addEventListener('resize', highlight)
+  highlight()
+})()
+;(() => {
+  const root=document.getElementById('comparison')
+  const frame=root.querySelector('.sf-frame'), panel=root.querySelector('.sf-panel')
+  const legend=root.querySelector('.sf-legend'), note=root.querySelector('.sf-note')
+  const {cells,roads}=JSON.parse(document.getElementById('sf-data').textContent)
+  const tests=[
+    {name:'沿河南路 · 辅路进主路',xy:[114.13446,22.54741],rate:'6/6',task:'环岛选出口、与邻车交互',example:'小鹏 G9 在进环岛前退出领航，极越 01 在环岛内遇左侧来车时由人接手。'},
+    {name:'文锦北路转龙岗大道',xy:[114.111047,22.587737],rate:'4/6',task:'无信号灯掉头',example:'智界 S7、问界 M7 进专用道时由人干预，随后自主掉头。极越 01、腾势 N7 退出领航。'},
+    {name:'爱国路 · 辅路进主路',xy:[114.13109,22.56072],rate:'3/6',task:'从右侧车道掉头',example:'小鹏 G9、极越 01、腾势 N7 提示接管或退出。极狐、智界、问界完成掉头。'}
+  ]
+  const sites=[
+    ['南同大道 / 大坑路',114.301243,22.697643],
+    ['碧新路 / 南同大道',114.274558,22.699085],
+    ['碧新路 / 龙南路',114.268589,22.70687],
+    ['宝龙五路 / 清风大道 / 无名路',114.296886,22.688579],
+    ['大坑路 / 乐园路',114.304226,22.711301],
+    ['同力路 / 阳新路',114.3079,22.716158],
+    ['宝龙五路 / 南同大道',114.29674,22.697555]
+  ].map(([name,x,y],i)=>({name,xy:[x,y],example:i?'宝龙街道同步推进整治的路口。':'增设右转隔离设施，调整斑马线，缩小右转区域。'}))
+  const bounds={test:[[114.106,22.542],[114.142,22.591]],roads:[[114.266,22.686],[114.311,22.719]],sf:[[-122.515,37.696],[-122.367,37.819]]}
+  const fit={padding:{top:44,right:30,bottom:74,left:30},duration:0}
+  const labels=['均未超出','仅人驾偏高','仅智驾偏高','双方偏高','里程不足']
+  const colors=['#8ca1b4','#ffb32f','#26dae2','#fc5286','#536776']
+  let map,view='test',cutoff=1e6,filter=-1
+  function fail(){
+    frame.classList.add('sf-fail')
+    frame.innerHTML='<div class="sf-error">地图需要 WebGL 和网络连接。</div>'
+  }
+  try{
+    map=new maplibregl.Map({
+      container:'sf-map',style:'https://tiles.openfreemap.org/styles/dark',
+      bounds:bounds.test,fitBoundsOptions:fit,minZoom:9,maxZoom:17,cooperativeGestures:true,
+      locale:{'CooperativeGesturesHandler.WindowsHelpText':'按住 Ctrl 并滚动滚轮缩放地图',
+        'CooperativeGesturesHandler.MacHelpText':'按住 ⌘ 并滚动滚轮缩放地图',
+        'NavigationControl.ZoomIn':'放大','NavigationControl.ZoomOut':'缩小',
+        'FullscreenControl.Enter':'全屏','FullscreenControl.Exit':'退出全屏'},
+      attributionControl:false,dragRotate:false,touchPitch:false
+    })
+  }catch{return fail()}
+  map.addControl(new maplibregl.NavigationControl({showCompass:false}))
+  map.addControl(new maplibregl.FullscreenControl({container:root.querySelector('.sf-layout')}))
+  map.addControl(new maplibregl.ScaleControl({maxWidth:78}),'bottom-left')
+  const popup=new maplibregl.Popup({maxWidth:'260px',offset:17,closeOnClick:false,focusAfterOpen:false})
+  const pins=[]
+  function reset(){
+    popup.remove()
+    map.fitBounds(bounds[view],fit)
+  }
+  frame.querySelector('.sf-reset').onclick=reset
+  function showPlaces(){
+    const test=view==='test', points=test?tests:sites
+    const unit=test?'人工参与车次 / 同组测试车次':'治理路口 · 2026 年 4 月'
+    panel.innerHTML='<strong>'+(test?'罗湖 · 6 辆车走同一条路线':'龙岗 · 宝龙街道')+'</strong><div class="sf-sub">'+unit+'</div>'
+    legend.textContent=test?'人工参与车次 / 测试车次 · 按路段标示':'数字对应治理路口编号'
+    note.textContent=test?'2024 年 7 月 · 小鹏 G9、极狐阿尔法 S、极越 01、智界 S7、问界 M7、腾势 N7。每车每段最多计一次，含功能退出后的人工驾驶。':'街道公布了整治位置，未披露分驾驶模式的事故数与通过量。'
+    const detail=document.createElement('div')
+    detail.className='sf-result'
+    function select(i,move){
+      const p=points[i]
+      panel.querySelectorAll('.sf-place').forEach((b,k)=>b.setAttribute('aria-pressed',k===i))
+      pins.forEach((m,k)=>m.getElement().classList.toggle('active',k===i))
+      detail.textContent=p.example
+      if(move) map.easeTo({center:p.xy,zoom:test?14.3:15.6,duration:460})
+    }
+    points.forEach((p,i)=>{
+      const btn=document.createElement('button'),pin=document.createElement('button')
+      btn.type=pin.type='button'
+      btn.className='sf-place'
+      btn.innerHTML='<span>'+(test?'':(i+1)+'　')+p.name+(test?'<small>'+p.task+'</small>':'')+'</span>'+(test?'<b>'+p.rate+'</b>':'')
+      btn.onclick=()=>select(i,true)
+      panel.append(btn)
+      pin.className='sf-pin'
+      pin.textContent=test?['沿河南路','文锦北路','爱国路'][i]+'  '+p.rate:i+1
+      pin.setAttribute('aria-label',p.name)
+      pin.onclick=()=>select(i,false)
+      pins.push(new maplibregl.Marker({element:pin}).setLngLat(p.xy).addTo(map))
+    })
+    panel.append(detail)
+    select(0,false)
+  }
+  const category=c=>c.miles>=cutoff?c.cat:4
+  function focusCell(c,xy){
+    const title='#'+c.no+' '+c.area
+    const data=category(c)===4?'里程不足，暂不分类':'人驾 '+c.human.toFixed(2)+'　智驾 '+c.av.toFixed(2)+'<br>每百万英里涉警事故数'
+    popup.setLngLat(xy).setHTML('<b>'+title+'</b>'+data+'<br>智驾行驶 '+Math.round(c.miles).toLocaleString("zh-CN")+' 英里').addTo(map)
+    map.setFilter('selection',['==',['get','no'],c.no])
+  }
+  popup.on('close',()=>map.setFilter('selection',['==',['get','no'],-1]))
+  function showRates(){
+    const counts=labels.map((_,k)=>cells.filter(c=>category(c)===k).length)
+    const color=['match',['get','cat'],1,colors[1],2,colors[2],3,colors[3],colors[0]]
+    const low=['<',['get','miles'],cutoff]
+    map.setPaintProperty('borders','line-opacity',['case',low,.18,.78])
+    const cat=['case',low,4,['get','cat']]
+    map.setPaintProperty('zones','fill-color',['case',low,colors[4],color])
+    map.setPaintProperty('zones','fill-opacity',filter<0?['case',low,.18,.78]:['case',['==',cat,filter],.86,.09])
+    legend.innerHTML=[3,1,2,0,4].map(k=>'<span style="--c:'+colors[k]+'">'+labels[k]+'</span>').join('')
+    note.textContent='人驾取 2022 年基准，智驾取截至 2026 年 9 月的 Waymo 无人驾驶记录。按各自全市均值初筛，街区名按网格中心标注。'
+    panel.innerHTML='<strong>每百万英里涉警事故数</strong><div class="sf-sub">全市均值　人驾 5.86　智驾 1.35</div>'+
+      '<label>每格智驾里程至少 <select aria-label="智驾里程门槛"><option value="1000000">100 万英里</option><option value="500000">50 万英里</option></select></label>'+
+      '<div class="sf-keys">'+[3,1,2,0].map(k=>'<button type="button" data-cat="'+k+'" aria-pressed="'+(filter===k)+'" style="--c:'+colors[k]+'">'+labels[k]+' <b>'+counts[k]+'</b></button>').join('')+'</div>'+
+      '<div class="sf-row sf-cols"><span>网格 · '+(filter===-1?'全部':labels[filter])+'</span><span>人驾</span><span>智驾</span></div><div class="sf-list"></div>'+
+      '<div class="sf-below">共 132 格，'+counts[4]+' 格里程不足。点选类别筛查位置。</div>'
+    const menu=panel.querySelector('select')
+    menu.value=cutoff
+    menu.onchange=()=>{cutoff=+menu.value;reset();showRates()}
+    for(const b of panel.querySelectorAll('[data-cat]')) b.onclick=()=>{
+      filter=filter===+b.dataset.cat?-1:+b.dataset.cat
+      reset();showRates()
+    }
+    const list=panel.querySelector('.sf-list')
+    const rows=cells.filter(c=>category(c)!==4&&(filter<0||c.cat===filter)).sort((a,b)=>b.cat-a.cat||b.av-a.av)
+    for(const c of rows){
+      const row=document.createElement('button')
+      row.className='sf-row'
+      row.style.setProperty('--c',colors[c.cat])
+      row.innerHTML='<span>#'+c.no+' '+c.area+'</span><b>'+c.human.toFixed(2)+'</b><b>'+c.av.toFixed(2)+'</b>'
+      row.onclick=()=>{map.jumpTo({center:c.center,zoom:13.6});focusCell(c,c.center)}
+      list.append(row)
+    }
+  }
+  function switchView(v){
+    view=v;filter=-1
+    frame.dataset.mode=v
+    root.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===view))
+    pins.splice(0).forEach(m=>m.remove())
+    for(const id of ['zones','borders','selection','streets'])map.setLayoutProperty(id,'visibility',(id==='streets'?v==='test':v==='sf')?'visible':'none')
+    reset()
+    if(view==='sf')showRates()
+    else showPlaces()
+  }
+  map.on('error',e=>{if(!map.getStyle()&&e.error)fail()})
+  map.once('style.load',()=>{
+    map.setPaintProperty('background','background-color','#1d3042')
+    map.setPaintProperty('water','fill-color','#0b1d2c')
+    for(const layer of map.getStyle().layers){
+      if(layer.id.startsWith('highway_')&&!layer.id.endsWith('casing')&&layer.type==='line')map.setPaintProperty(layer.id,'line-color','#788fa4')
+      if(layer.type==='symbol'&&layer.layout?.['text-field']){
+        map.setPaintProperty(layer.id,'text-color','#ecf1f7')
+        if(layer['source-layer']==='place' || layer['source-layer']==='transportation_name')
+          map.setLayoutProperty(layer.id,'text-field',['coalesce',['get','name:zh'],['get','name'],['get','name:latin'],''])
+      }
+    }
+    map.addSource('sf-rates',{type:'geojson',data:{type:'FeatureCollection',features:cells.map(({no,cat,miles,corners})=>({
+      type:'Feature',properties:{no,cat,miles},geometry:{type:'Polygon',coordinates:[[...corners,corners[0]]]}
+    }))}})
+    map.addSource('luohu',{type:'geojson',data:{type:'MultiLineString',coordinates:roads}})
+    map.addLayer({id:'zones',type:'fill',source:'sf-rates'},'water_name')
+    map.addLayer({id:'borders',type:'line',source:'sf-rates',paint:{'line-color':'#d5e9f6','line-opacity':.43,'line-width':.8}},'water_name')
+    map.addLayer({id:'selection',type:'line',source:'sf-rates',filter:['==',['get','no'],-1],paint:{'line-color':'white','line-width':3}})
+    map.addLayer({id:'streets',type:'line',source:'luohu',paint:{'line-width':4,'line-color':'#44e7da'}})
+    root.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>switchView(b.dataset.view))
+    switchView('test')
+    map.on('idle',()=>{frame.dataset.ready='true'})
+    map.on('mouseenter','zones',()=>map.getCanvas().style.cursor='pointer')
+    map.on('mouseleave','zones',()=>map.getCanvas().style.cursor='')
+    map.on('click',e=>{
+      if(view!=='sf')return
+      const hit=map.queryRenderedFeatures(e.point,{layers:['zones']})[0]
+      popup.remove()
+      if(hit)focusCell(cells[hit.properties.no-1],e.lngLat)
+    })
+  })
+})()
+</script></div></article></main></div>
+</body>
+</html>

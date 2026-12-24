@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>跨品牌互联 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><link rel="stylesheet" href="assets/industry-style.77f4820b737a.css">
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group" aria-current="page">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading industry "><article>
+<header class="intro"><p class="location"><a href="industry-search.html">市场与技术调研</a>　/　<a href="industry-net.html">网联产业</a></p><h1>跨品牌互联</h1><nav aria-label="产业专题" class="subnav"><a href="industry-net.html">总览</a><a href="industry-net-1.html">市场结构</a><a href="industry-net-2.html">终端和通信</a><a href="industry-net-3.html">车企云、座舱与地图</a><a href="industry-net-4.html">交通信息上车</a><a href="industry-net-5.html" aria-current="page">跨品牌互联</a><a href="industry-net-6.html">谁为服务付费</a></nav></header>
+<div class="body"><div class="see"><b>专题对照</b><div><a href="industry-av-4.html#fleet">营运车和港口采购</a>　<a href="industry-av-6.html#c7-2">协同控制的对照试验</a>　<a href="cooperation.html">第五章　组织侧</a></div></div><div class="material"><b>专题明细</b><a href="industry-net-5-data-1.html">跨品牌协同项目 · 21</a><a href="industry-net-5-data-2.html">互通活动 · 71</a><a href="industry-net-5-data-3.html">互测统计 · 30</a><a href="industry-search.html">跨专题检索</a></div><div class="paths-nav"><a href="#topic-1">把一次汇入拆成四个可观察动作</a><a href="#topic-2">港区和机场，先查谁分配通行权</a><a href="#topic-3">还缺的现场记录</a><a href="#topic-4">互通通过率的分母是什么</a></div><h2 id="topic-1">把一次汇入拆成四个可观察动作</h2>
+<p>CAR 2 CAR 通信联盟白皮书记录了 AutoNet2030 的协作换道流程。拟换道车辆先寻找能够提供间隙的对象，发出请求并等待回应。收到同意后，仍要等对方确认间隙已经形成。本车跟随间隙调整位置，双方通过感知与通信继续核对，条件不再满足时可以中止。白皮书还单列了两辆自动车与一辆人驾车以 70 公里每小时配合汇入的演示。前一个材料描述程序，后一个展示现场动作。<a class="source" href="https://www.car-2-car.org/fileadmin/documents/General_Documents/C2CCC_WP_2300_ConnectedAndCooperativeAutomatedDriving_V1.0.pdf#page=21" rel="noopener noreferrer" target="_blank" title="White Paper on Connected and Cooperative Automated Driving · 第 21 页">[1]</a> <a class="source" href="https://www.car-2-car.org/fileadmin/documents/General_Documents/C2CCC_WP_2300_ConnectedAndCooperativeAutomatedDriving_V1.0.pdf#page=22" rel="noopener noreferrer" target="_blank" title="White Paper on Connected and Cooperative Automated Driving · 第 22 页">[2]</a> <a class="source" href="https://www.car-2-car.org/fileadmin/documents/General_Documents/C2CCC_WP_2300_ConnectedAndCooperativeAutomatedDriving_V1.0.pdf#page=32" rel="noopener noreferrer" target="_blank" title="White Paper on Connected and Cooperative Automated Driving · 第 32 页">[3]</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>已有项目</th>
+<th>如何找到参与方</th>
+<th>发送什么</th>
+<th>最终谁执行</th>
+<th>已知退出或中断条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>沃尔沃乘用车与卡车</td>
+<td>开通相关服务且接近事件的车辆</td>
+<td>双闪、路滑等位置相关风险</td>
+<td>驾驶人看到提示</td>
+<td>可停用，未见双方协商过程。<a class="source" href="https://www.volvocars.com/intl/media/press-releases/AC106322F991D789/" rel="noopener noreferrer" target="_blank" title="Volvo Cars and Volvo Trucks share live vehicle data to improve traffic safety | Volvo Cars Media Intl">[4]</a> <a class="source" href="https://www.volvocars.com/uk/support/topic/f2d15ef7057c40c8a570b75a2a091698/ec97f17746774695c0a8018972d86ed6/e281c58246776ec0c0a801893bc745e2/7c6e6ec6ab0de3aac0a801516430580e/" rel="noopener noreferrer" target="_blank" title="Connected Safety | Driving assistance | Volvo Support UK">[5]</a></td>
+</tr>
+<tr>
+<td>大众 Car2X</td>
+<td>主用户激活后，附近兼容车辆</td>
+<td>急刹、队尾等本地风险消息</td>
+<td>驾驶人接收警告</td>
+<td>厂商给出直连范围，未公布协商动作。<a class="source" href="https://www.volkswagen-newsroom.com/en/press-releases/a-milestone-for-greater-road-safety-more-than-two-million-vehicles-produced-with-car2x-19909" rel="noopener noreferrer" target="_blank" title="A milestone for greater road safety: more than two million vehicles produced with Car2X | Volkswagen Newsroom">[6]</a></td>
+</tr>
+<tr>
+<td>日本丰田普锐斯 HEV</td>
+<td>既有巡航识别兼容前车</td>
+<td>前车加减速信息</td>
+<td>后车巡航调整跟驰，驾驶员原设定保持</td>
+<td>无法识别前车时回到雷达巡航。非兼容车辆插入、定位变差、失联等也会影响功能。<a class="source" href="https://manual.toyota.jp/prius/3066/hev/ja_JP/contents/vhch04se050411.php" rel="noopener noreferrer" target="_blank" title="レーダークルーズコントロール | PRIUS HEV 2026.07～ 取扱説明書 | TOYOTA">[7]</a> <a class="source" href="https://manual.toyota.jp/prius/2303/phev/ja_JP/contents/vhch05se050411.php" rel="noopener noreferrer" target="_blank" title="レーダークルーズコントロール | PRIUS | TOYOTA">[8]</a></td>
+</tr>
+<tr>
+<td>北京亦庄特殊车辆让行</td>
+<td>结合来车位置、车道与方向</td>
+<td>特殊车辆及让行需求</td>
+<td>长安在联合验证中披露开启巡航辅助可自动变道</td>
+<td>材料未列目标车道后车接受、拒绝或撤销的记录。<a class="source" href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=34" rel="noopener noreferrer" target="_blank" title="中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 34 页">[9]</a></td>
+</tr>
+<tr>
+<td>ENSEMBLE 多品牌卡车</td>
+<td>驾驶员核验车队和前车</td>
+<td>编队相关状态、退出意图等</td>
+<td>已实施的编队支持功能辅助纵向控制，仍有驾驶员</td>
+<td>按在队位置拆分，退出后结束专用通信。更高自动化方案另列。<a class="source" href="https://cordis.europa.eu/project/id/769115/reporting/de" rel="noopener noreferrer" target="_blank" title="欧盟 ENSEMBLE 项目实施和结项记录">[10]</a> <a class="source" href="https://repository.tno.nl/SingleDoc?docId=55636" rel="noopener noreferrer" target="_blank" title="ENSEMBLE编队功能规格及七品牌试验反馈">[11]</a> <a class="source" href="https://publications.tno.nl/publication/34640520/7W6Wtu/mascalchi-2022-final.pdf#page=34" rel="noopener noreferrer" target="_blank" title="ENSEMBLE D2.5 – Final Version Functional specification for white-label truck [Public] · 第 34 页">[12]</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>ENSEMBLE 的七辆示范卡车来自不同制造商。已实施的是编队支持功能 PSF。另一方案 PAF 中关于人工同意或拒绝的描述见设计文件第 101 页，不把该段并入七车已经验证的动作。<a class="source" href="https://publications.tno.nl/publication/34640520/7W6Wtu/mascalchi-2022-final.pdf#page=101" rel="noopener noreferrer" target="_blank" title="ENSEMBLE D2.5 – Final Version Functional specification for white-label truck [Public] · 第 101 页">[13]</a></p>
+<p>国内 2021 年沪苏锡跨模组、终端、整车和安全平台演示包含一致性及互信验证。2022 年柳州的五菱星辰混动测试车同时展示常规车载终端和便携终端。两类活动能核到参加者和展示方式。<a href="industry-net-5-data-2.html">历史互通活动</a>中的“同场”记录保留原始证据键，未把同场厂商两两配对。<a class="source" href="https://www.ztedevices.com/cn/news/2021-c-v2x/" rel="noopener noreferrer" target="_blank" title="2021 年沪苏锡 C-V2X 先导应用实践">[14]</a> <a class="source" href="https://www.quectel.com.cn/news-and-pr/cellular-vehicle-to-everything-demonstration" rel="noopener noreferrer" target="_blank" title="C-V2X“四跨”先导应用实践（2021）">[15]</a> <a class="source" href="https://www.ztedevices.com/cn/news/2022-c-v2x-liuzhou/" rel="noopener noreferrer" target="_blank" title="2022 年柳州 C-V2X 先导应用实践">[16]</a></p>
+<h2 id="topic-2">港区和机场，先查谁分配通行权</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>地点</th>
+<th>组织与控制</th>
+<th>证据阶段</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>宁波舟山港大浦口</td>
+<td>智港通云端派发、全局路径和车流调度，现场有人与无人集卡等不同车辆</td>
+<td>试运行报道。未给车车直接协商过程。<a class="source" href="https://finance.sina.com.cn/roll/2025-11-10/doc-infwxhkr1388349.shtml" rel="noopener noreferrer" target="_blank" title="智港通混行调度方案发布报道｜多品牌调度、集卡死锁处理">[17]</a></td>
+</tr>
+<tr>
+<td>东京羽田机场限制区</td>
+<td>东京航空局委托，NEC 建设路口信号与盲区监控。全日空、日航等运营主体共用设施</td>
+<td>路口放行方式已启用，管理者可看盲区图像。<a class="source" href="https://jpn.nec.com/press/202408/20240823_01.html" rel="noopener noreferrer" target="_blank" title="NEC｜东京航空局委托建设羽田车辆控制设施，公共系统功能定义">[18]</a> <a class="source" href="https://jpn.nec.com/press/202512/20251215_02.html" rel="noopener noreferrer" target="_blank" title="NEC｜羽田机场车辆控制设施投入使用，2025 年 12 月">[19]</a></td>
+</tr>
+<tr>
+<td>香港国际机场东莞空港中心</td>
+<td>虎门港项目采购智能导引车、水平运输系统和车队管理，西井科技中标</td>
+<td>合同范围含受控混行，分期交付。中标公示未给整体终验成绩。<a class="source" href="https://www.gdebidding.com/zbjggs/180748.jhtml" rel="noopener noreferrer" target="_blank" title="东莞市虎门港驳船码头｜香港国际机场东莞空港中心IGV、水平运输与车队管理｜2025-09-12 中标">[20]</a> <a class="source" href="https://www.gdebidding.com/zbxxgg/176685.jhtml" rel="noopener noreferrer" target="_blank" title="东莞市虎门港驳船码头｜香港国际机场东莞空港中心IGV、水平运输与车队管理｜2025-09-12 中标">[21]</a></td>
+</tr>
+<tr>
+<td>深圳机场 P2</td>
+<td>运营平台结合路侧设备向车辆提供路径、施工和信号信息，车主用车辆应用发起泊车、召车</td>
+<td>现场演示。未见替换调度规则后的对照数据。<a class="source" href="https://www.sutpc.com/cn/news/93.html" rel="noopener noreferrer" target="_blank" title="深城交｜深圳机场 P2 自主泊车测试，场端平台和车端分工">[22]</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>港口调度的采购可以精确到哪一步</h3>
+<p>浙江智港通既向码头项目交付系统，也有以自身为项目单位的外采。平台公告单列的招标单位有时是另一家公司。下表按公告区分招标方和应用项目，合同签约、最终付款主体仍需另核。</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>年月</th>
+<th>公告中的采购或招标单位</th>
+<th>交付方和工作</th>
+<th style="text-align: right;">公告金额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2023 年 10 月</td>
+<td>宁波港物资，乍浦港口经营项目</td>
+<td>浙江智港通，调度算法优化与集卡位置管理平台。<a class="source" href="https://hgdzzb.nbport.com.cn/sdny_bulletin/2023-09-15/38595.html" rel="noopener noreferrer" target="_blank" title="宁波港物资（乍浦港口经营项目）｜智能调度算法优化及集卡位置管理平台｜2023-10-20 中标">[23]</a> <a class="source" href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2023-10-20/42222.html" rel="noopener noreferrer" target="_blank" title="宁波港物资（乍浦港口经营项目）｜智能调度算法优化及集卡位置管理平台｜2023-10-20 中标">[24]</a></td>
+<td style="text-align: right;">260 万元</td>
+</tr>
+<tr>
+<td>2024 年 7 月</td>
+<td>宁波港建设开发，苏州现代货箱码头项目</td>
+<td>浙江智港通，智能设备调度系统研发。<a class="source" href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2024-07-31/78499.html" rel="noopener noreferrer" target="_blank" title="宁波港建设开发（苏州现代货箱码头项目）｜智能设备调度系统研发｜2024-07-31 中标">[25]</a></td>
+<td style="text-align: right;">297.8 万元</td>
+</tr>
+<tr>
+<td>2026 年 5 月</td>
+<td>浙江海港阳光采购，智港通项目</td>
+<td>杭州飞步科技，水平运输调度算法模块研发。<a class="source" href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-05-22/159087.html" rel="noopener noreferrer" target="_blank" title="浙江海港阳光采购（智港通项目）｜港口水平运输调度算法模块研发｜2026-05-22 中标">[26]</a></td>
+<td style="text-align: right;">809.85 万元</td>
+</tr>
+<tr>
+<td>2026 年 9 月</td>
+<td>浙江智港通</td>
+<td>嘉兴宇维共心信息技术，生产车辆路径与导航系统开发。<a class="source" href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-09-19/175676.html" rel="noopener noreferrer" target="_blank" title="浙江智港通｜港口生产车辆最优路径及导航系统开发｜2026-09-19 中标">[27]</a></td>
+<td style="text-align: right;">47.05 万元</td>
+</tr>
+<tr>
+<td>2026 年 11 月</td>
+<td>浙江智港通</td>
+<td>中国电信宁波分公司，无人集卡统一运维平台接口。<a class="source" href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-11-30/185246.html" rel="noopener noreferrer" target="_blank" title="浙江智港通｜无人集卡统一运维平台接口开发｜2026-11-30 中标">[28]</a></td>
+<td style="text-align: right;">39.8 万元</td>
+</tr>
+</tbody>
+</table></div>
+<p>飞步对应的采购文件分三个阶段。每阶段需求分析评审通过且接到业主通知后，六个月内应具备上线试运行条件，每阶段试运行六个月，三个阶段均完成后整体再试运行六个月才终验。文件不接受联合体或转包。启动时间依业主通知，不能直接把六个月逐次相加当作实际工期。<a class="source" href="https://hgdzzb.nbport.com.cn/sdny_bulletin/2026-04-30/156160.html" rel="noopener noreferrer" target="_blank" title="浙江海港阳光采购（智港通项目）｜港口水平运输调度算法模块研发｜2026-05-22 中标">[29]</a></p>
+<h2 id="topic-3">还缺的现场记录</h2>
+<p>若要把这些案例用于跨品牌汇入实证，可按同一冲突事件保留四个分母。第一是存在时间和空间冲突的车辆对，第二是双方实际接入并能识别对方的车辆对，第三是双方确认且间隙形成的车辆对，第四是在有效时间内按约完成的车辆对。另记拒绝、过期、失联及主动取消，按车厂和版本保留执行人或控制器身份。当前项目公开材料尚未给出完整四项。</p>
+<h2 id="topic-4">互通通过率的分母是什么</h2>
+<p>四届 ETSI 互通报告的分母均为当届<strong>实际执行的测试次数</strong>。同一设备组合可参与多个用例，未执行的项目不计入通过率。报告没有把这个比例换算成路上可以互通的品牌或车辆比例。<a href="industry-net-5-data-3.html">互测统计</a>保留全场汇总和对应分组。</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>活动年份</th>
+<th style="text-align: right;">全场通过次数 / 执行次数</th>
+<th style="text-align: right;">报告表列通过率</th>
+<th>复核时要保留的差别</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2019</td>
+<td style="text-align: right;">318 / 334</td>
+<td style="text-align: right;">95.2%</td>
+<td>现场路侧设备组为 8 / 16，车载设备组为 6 / 6。<a class="source" href="https://www.etsi.org/newsroom/news/1686-2019-12-first-etsi-c-v2x-interoperability-event-success-rate-of-95-achieved/" rel="noopener noreferrer" target="_blank" title="First ETSI C-V2X interoperability event: success rate of 95% achieved - ETSI">[30]</a> <a class="source" href="https://www.etsi.org/newsroom/news/1686-2019-12-first-etsi-c-v2x-interoperability-event-success-rate-of-95-achieved/" rel="noopener noreferrer" target="_blank" title="First ETSI C-V2X interoperability event: success rate of 95% achieved - ETSI">[30]</a></td>
+</tr>
+<tr>
+<td>2020</td>
+<td style="text-align: right;">270 / 288</td>
+<td style="text-align: right;">93.8%</td>
+<td>远程活动，按六组配置列数，其中两组没有执行。<a class="source" href="https://www.etsi.org/images/files/Events/2020/CV2X-Plugtests/2nd_ETSI_C-V2X_Plugtests_Report_v100.pdf#page=21" rel="noopener noreferrer" target="_blank" title="2nd ETSI C-V2X Plugtests Report · 第 21 页">[31]</a> <a class="source" href="https://www.etsi.org/images/files/Events/2020/CV2X-Plugtests/2nd_ETSI_C-V2X_Plugtests_Report_v100.pdf#page=22" rel="noopener noreferrer" target="_blank" title="2nd ETSI C-V2X Plugtests Report · 第 22 页">[32]</a></td>
+</tr>
+<tr>
+<td>2022</td>
+<td style="text-align: right;">210 / 226</td>
+<td style="text-align: right;">92.9%</td>
+<td>表 10 与按次数复算相符，同页正文写 95%。室外路侧设备组 31 / 41，实验室组 103 / 109。<a class="source" href="https://www.etsi.org/newsroom/news/2058-2022-04-etsi-c-v2x-plugtests-event-achieves-a-93-interoperability-success-rate/" rel="noopener noreferrer" target="_blank" title="ETSI C-V2X Plugtests event achieves a 93% interoperability success rate - ETSI">[33]</a> <a class="source" href="https://www.etsi.org/newsroom/news/2058-2022-04-etsi-c-v2x-plugtests-event-achieves-a-93-interoperability-success-rate/" rel="noopener noreferrer" target="_blank" title="ETSI C-V2X Plugtests event achieves a 93% interoperability success rate - ETSI">[33]</a></td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">164 / 175</td>
+<td style="text-align: right;">93.7%</td>
+<td>表 12 的七个分组中，六行执行数与该行通过、未通过之和不同。<a class="source" href="https://portal.etsi.org/Portals/0/TBpages/CTI/Docs/4th-ETSI-CV2X-Plugtests-Report-v100.pdf#page=23" rel="noopener noreferrer" target="_blank" title="4th ETSI C-V2X Plugtests Report · 第 23 页">[34]</a> <a class="source" href="https://portal.etsi.org/Portals/0/TBpages/CTI/Docs/4th-ETSI-CV2X-Plugtests-Report-v100.pdf#page=24" rel="noopener noreferrer" target="_blank" title="4th ETSI C-V2X Plugtests Report · 第 24 页">[35]</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>2024 年报告的弱势交通参与者组（VRU）列 4 次通过、0 次未通过，执行数却列 42 次。逐用例表中该组只有一项执行，共 4 次。按七组的通过列和未通过列分别求和，得到 164 和 11，与全场汇总一致。若直接加总分组的执行列，会得到 317。活动统计采用全场表，分组差异原样保留。<a class="source" href="https://portal.etsi.org/Portals/0/TBpages/CTI/Docs/4th-ETSI-CV2X-Plugtests-Report-v100.pdf#page=24" rel="noopener noreferrer" target="_blank" title="4th ETSI C-V2X Plugtests Report · 第 24 页">[35]</a> <a class="source" href="https://portal.etsi.org/Portals/0/TBpages/CTI/Docs/4th-ETSI-CV2X-Plugtests-Report-v100.pdf#page=25" rel="noopener noreferrer" target="_blank" title="4th ETSI C-V2X Plugtests Report · 第 25 页">[36]</a></p>
+<p><a href="industry-net-5-data-2.html">活动名单</a>按活动中的角色列出整车方与机构、设备平台方。一次活动可以有多条记录。名单能说明谁参加过，判断具体两家是否打通还需要配对记录、软件版本、测试用例和逐对结果。</p><section class="sources"><h2 id="sources">资料来源</h2><ol><li><a href="https://www.car-2-car.org/fileadmin/documents/General_Documents/C2CCC_WP_2300_ConnectedAndCooperativeAutomatedDriving_V1.0.pdf#page=21" rel="noopener noreferrer" target="_blank">White Paper on Connected and Cooperative Automated Driving · 第 21 页</a></li><li><a href="https://www.car-2-car.org/fileadmin/documents/General_Documents/C2CCC_WP_2300_ConnectedAndCooperativeAutomatedDriving_V1.0.pdf#page=22" rel="noopener noreferrer" target="_blank">White Paper on Connected and Cooperative Automated Driving · 第 22 页</a></li><li><a href="https://www.car-2-car.org/fileadmin/documents/General_Documents/C2CCC_WP_2300_ConnectedAndCooperativeAutomatedDriving_V1.0.pdf#page=32" rel="noopener noreferrer" target="_blank">White Paper on Connected and Cooperative Automated Driving · 第 32 页</a></li><li><a href="https://www.volvocars.com/intl/media/press-releases/AC106322F991D789/" rel="noopener noreferrer" target="_blank">Volvo Cars and Volvo Trucks share live vehicle data to improve traffic safety | Volvo Cars Media Intl</a></li><li><a href="https://www.volvocars.com/uk/support/topic/f2d15ef7057c40c8a570b75a2a091698/ec97f17746774695c0a8018972d86ed6/e281c58246776ec0c0a801893bc745e2/7c6e6ec6ab0de3aac0a801516430580e/" rel="noopener noreferrer" target="_blank">Connected Safety | Driving assistance | Volvo Support UK</a></li><li><a href="https://www.volkswagen-newsroom.com/en/press-releases/a-milestone-for-greater-road-safety-more-than-two-million-vehicles-produced-with-car2x-19909" rel="noopener noreferrer" target="_blank">A milestone for greater road safety: more than two million vehicles produced with Car2X | Volkswagen Newsroom</a></li><li><a href="https://manual.toyota.jp/prius/3066/hev/ja_JP/contents/vhch04se050411.php" rel="noopener noreferrer" target="_blank">レーダークルーズコントロール | PRIUS HEV 2026.07～ 取扱説明書 | TOYOTA</a></li><li><a href="https://manual.toyota.jp/prius/2303/phev/ja_JP/contents/vhch05se050411.php" rel="noopener noreferrer" target="_blank">レーダークルーズコントロール | PRIUS | TOYOTA</a></li><li><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=34" rel="noopener noreferrer" target="_blank">中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 34 页</a></li><li><a href="https://cordis.europa.eu/project/id/769115/reporting/de" rel="noopener noreferrer" target="_blank">欧盟 ENSEMBLE 项目实施和结项记录</a></li><li><a href="https://repository.tno.nl/SingleDoc?docId=55636" rel="noopener noreferrer" target="_blank">ENSEMBLE编队功能规格及七品牌试验反馈</a></li><li><a href="https://publications.tno.nl/publication/34640520/7W6Wtu/mascalchi-2022-final.pdf#page=34" rel="noopener noreferrer" target="_blank">ENSEMBLE D2.5 – Final Version Functional specification for white-label truck [Public] · 第 34 页</a></li><li><a href="https://publications.tno.nl/publication/34640520/7W6Wtu/mascalchi-2022-final.pdf#page=101" rel="noopener noreferrer" target="_blank">ENSEMBLE D2.5 – Final Version Functional specification for white-label truck [Public] · 第 101 页</a></li><li><a href="https://www.ztedevices.com/cn/news/2021-c-v2x/" rel="noopener noreferrer" target="_blank">2021 年沪苏锡 C-V2X 先导应用实践</a></li><li><a href="https://www.quectel.com.cn/news-and-pr/cellular-vehicle-to-everything-demonstration" rel="noopener noreferrer" target="_blank">C-V2X“四跨”先导应用实践（2021）</a></li><li><a href="https://www.ztedevices.com/cn/news/2022-c-v2x-liuzhou/" rel="noopener noreferrer" target="_blank">2022 年柳州 C-V2X 先导应用实践</a></li><li><a href="https://finance.sina.com.cn/roll/2025-11-10/doc-infwxhkr1388349.shtml" rel="noopener noreferrer" target="_blank">智港通混行调度方案发布报道｜多品牌调度、集卡死锁处理</a></li><li><a href="https://jpn.nec.com/press/202408/20240823_01.html" rel="noopener noreferrer" target="_blank">NEC｜东京航空局委托建设羽田车辆控制设施，公共系统功能定义</a></li><li><a href="https://jpn.nec.com/press/202512/20251215_02.html" rel="noopener noreferrer" target="_blank">NEC｜羽田机场车辆控制设施投入使用，2025 年 12 月</a></li><li><a href="https://www.gdebidding.com/zbjggs/180748.jhtml" rel="noopener noreferrer" target="_blank">东莞市虎门港驳船码头｜香港国际机场东莞空港中心IGV、水平运输与车队管理｜2025-09-12 中标</a></li><li><a href="https://www.gdebidding.com/zbxxgg/176685.jhtml" rel="noopener noreferrer" target="_blank">东莞市虎门港驳船码头｜香港国际机场东莞空港中心IGV、水平运输与车队管理｜2025-09-12 中标</a></li><li><a href="https://www.sutpc.com/cn/news/93.html" rel="noopener noreferrer" target="_blank">深城交｜深圳机场 P2 自主泊车测试，场端平台和车端分工</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_bulletin/2023-09-15/38595.html" rel="noopener noreferrer" target="_blank">宁波港物资（乍浦港口经营项目）｜智能调度算法优化及集卡位置管理平台｜2023-10-20 中标</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2023-10-20/42222.html" rel="noopener noreferrer" target="_blank">宁波港物资（乍浦港口经营项目）｜智能调度算法优化及集卡位置管理平台｜2023-10-20 中标</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2024-07-31/78499.html" rel="noopener noreferrer" target="_blank">宁波港建设开发（苏州现代货箱码头项目）｜智能设备调度系统研发｜2024-07-31 中标</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-05-22/159087.html" rel="noopener noreferrer" target="_blank">浙江海港阳光采购（智港通项目）｜港口水平运输调度算法模块研发｜2026-05-22 中标</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-09-19/175676.html" rel="noopener noreferrer" target="_blank">浙江智港通｜港口生产车辆最优路径及导航系统开发｜2026-09-19 中标</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-11-30/185246.html" rel="noopener noreferrer" target="_blank">浙江智港通｜无人集卡统一运维平台接口开发｜2026-11-30 中标</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_bulletin/2026-04-30/156160.html" rel="noopener noreferrer" target="_blank">浙江海港阳光采购（智港通项目）｜港口水平运输调度算法模块研发｜2026-05-22 中标</a></li><li><a href="https://www.etsi.org/newsroom/news/1686-2019-12-first-etsi-c-v2x-interoperability-event-success-rate-of-95-achieved/" rel="noopener noreferrer" target="_blank">First ETSI C-V2X interoperability event: success rate of 95% achieved - ETSI</a></li><li><a href="https://www.etsi.org/images/files/Events/2020/CV2X-Plugtests/2nd_ETSI_C-V2X_Plugtests_Report_v100.pdf#page=21" rel="noopener noreferrer" target="_blank">2nd ETSI C-V2X Plugtests Report · 第 21 页</a></li><li><a href="https://www.etsi.org/images/files/Events/2020/CV2X-Plugtests/2nd_ETSI_C-V2X_Plugtests_Report_v100.pdf#page=22" rel="noopener noreferrer" target="_blank">2nd ETSI C-V2X Plugtests Report · 第 22 页</a></li><li><a href="https://www.etsi.org/newsroom/news/2058-2022-04-etsi-c-v2x-plugtests-event-achieves-a-93-interoperability-success-rate/" rel="noopener noreferrer" target="_blank">ETSI C-V2X Plugtests event achieves a 93% interoperability success rate - ETSI</a></li><li><a href="https://portal.etsi.org/Portals/0/TBpages/CTI/Docs/4th-ETSI-CV2X-Plugtests-Report-v100.pdf#page=23" rel="noopener noreferrer" target="_blank">4th ETSI C-V2X Plugtests Report · 第 23 页</a></li><li><a href="https://portal.etsi.org/Portals/0/TBpages/CTI/Docs/4th-ETSI-CV2X-Plugtests-Report-v100.pdf#page=24" rel="noopener noreferrer" target="_blank">4th ETSI C-V2X Plugtests Report · 第 24 页</a></li><li><a href="https://portal.etsi.org/Portals/0/TBpages/CTI/Docs/4th-ETSI-CV2X-Plugtests-Report-v100.pdf#page=25" rel="noopener noreferrer" target="_blank">4th ETSI C-V2X Plugtests Report · 第 25 页</a></li></ol></section><div class="foot"><a href="industry-search.html">全部数据与案例</a> · <a href="industry-av.html">智驾产业总览</a> · <a href="industry-net-6.html">下一专题　谁为服务付费</a></div></div></article></main></div>
+</body>
+</html>

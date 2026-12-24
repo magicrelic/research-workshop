@@ -36,6 +36,10 @@ jobs:
               raise SystemExit('Published snapshot does not match the primary site manifest')
           print(f'Verified {len(actual)} synchronized files')
           PY
+      - name: Sync traffic efficiency report
+        run: |
+          rsync -a --delete deploy/traffic-efficiency/ public/traffic-efficiency/
+          diff -qr deploy/traffic-efficiency public/traffic-efficiency
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

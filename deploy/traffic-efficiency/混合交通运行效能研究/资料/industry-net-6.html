@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>谁为服务付费 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><link rel="stylesheet" href="assets/industry-style.77f4820b737a.css">
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group" aria-current="page">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading industry "><article>
+<header class="intro"><p class="location"><a href="industry-search.html">市场与技术调研</a>　/　<a href="industry-net.html">网联产业</a></p><h1>谁为服务付费</h1><nav aria-label="产业专题" class="subnav"><a href="industry-net.html">总览</a><a href="industry-net-1.html">市场结构</a><a href="industry-net-2.html">终端和通信</a><a href="industry-net-3.html">车企云、座舱与地图</a><a href="industry-net-4.html">交通信息上车</a><a href="industry-net-5.html">跨品牌互联</a><a href="industry-net-6.html" aria-current="page">谁为服务付费</a></nav></header>
+<div class="body"><div class="see"><b>专题对照</b><div><a href="industry-traffic.html">69 条数据采购、交换与接入案例</a>　<a href="industry-prices.html">合同与销售金额</a>　<a href="industry-av-6.html">深城交的项目与准入条件</a></div></div><div class="material"><b>专题明细</b><a href="industry-net-6-data-1.html">采购项目与进度 · 75</a><a href="industry-net-6-data-2.html">计价与验收 · 42</a><a href="industry-net-6-data-3.html">投标与交付条件 · 8</a><a href="industry-search.html">跨专题检索</a></div><div class="paths-nav"><a href="#topic-1">同一家企业向外采购的三种数据</a><a href="#topic-2">两个交易方向要分别看</a><a href="#topic-3">斑马采购分项的差额</a><a href="#topic-4">大模型和仿真项目，采购方分别要求什么</a><a href="#topic-5">四类研发方向还需验证什么</a><a href="#topic-6">哪些条件会影响供应商入围和回款</a></div><h2 id="topic-1">同一家企业向外采购的三种数据</h2>
+<p>南斗六星（武汉）的三份公开技术文件分别采用接口配额、线路任务单、验收有效帧计量。三项公告都能看到拟采购对象，下面的规格来自附件。</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>采购内容</th>
+<th>交付和计价单位</th>
+<th>验收或服务要求</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高德地图平台服务，拟向高德软件续购</td>
+<td>试验车辆、锁车等平台业务。基础版 LBS、定位、搜索月配额分别 900 万、9,000 万、50 万次，每秒并发分别为 100、300、100。附件写两年、逐年付款</td>
+<td>系统全年可用率至少 99.9%，API 权益另列 99.95%，99.5% 的响应低于 300 毫秒。配额与实际调用量分列。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014016/20261128/69bf850e-da0e-4dbc-ab6a-ab04a28ef04f.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-11-28 直接采购项目批前公示:高德地图续费">[1]</a> <a class="source" href="https://etp.dfmc.com.cn/dongfeng/69bf850e-da0e-4dbc-ab6a-ab04a28ef04f/59605e12-ef93-49c5-ba4c-ec4bb7babcc3/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BEKEY%E9%87%87%E8%B4%AD%E6%8A%80%E6%9C%AF%E6%96%87%E4%BB%B6.pdf#page=2" rel="noopener noreferrer" target="_blank" title="高德地图KEY采购技术文件 · 第 2 页">[2]</a> <a class="source" href="https://etp.dfmc.com.cn/dongfeng/69bf850e-da0e-4dbc-ab6a-ab04a28ef04f/59605e12-ef93-49c5-ba4c-ec4bb7babcc3/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BEKEY%E9%87%87%E8%B4%AD%E6%8A%80%E6%9C%AF%E6%96%87%E4%BB%B6.pdf#page=3" rel="noopener noreferrer" target="_blank" title="高德地图KEY采购技术文件 · 第 3 页">[3]</a></td>
+</tr>
+<tr>
+<td>高精地图与场景，拟向国汽智图采购</td>
+<td>分批指定路线，交付点云、SHP 矢量、XODR 仿真道路和三维模型。150 公里是进度基准</td>
+<td>每批按里程抽检至少 10%，发现不合格扩大至 30%，再不合格可整批返工。列有车道线 10 厘米、矢量与三维模型要素 20 厘米等误差要求。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014016/20260810/71929b61-af2d-4f9c-89d6-aa62e782ff1c.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-08-10 直接采购项目批前公示:高精准地图服务">[4]</a> <a class="source" href="https://etp.dfmc.com.cn/dongfeng/71929b61-af2d-4f9c-89d6-aa62e782ff1c/35a12a3a-e6dd-4c8b-bca6-ec2310364db6/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E6%9C%8D%E5%8A%A1%E6%8A%80%E6%9C%AF%E4%BB%BB%E5%8A%A1%E4%B9%A6-260728.pdf#page=7" rel="noopener noreferrer" target="_blank" title="高精度地图服务技术任务书 · 第 7 页">[5]</a> <a class="source" href="https://etp.dfmc.com.cn/dongfeng/71929b61-af2d-4f9c-89d6-aa62e782ff1c/35a12a3a-e6dd-4c8b-bca6-ec2310364db6/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E6%9C%8D%E5%8A%A1%E6%8A%80%E6%9C%AF%E4%BB%BB%E5%8A%A1%E4%B9%A6-260728.pdf#page=10" rel="noopener noreferrer" target="_blank" title="高精度地图服务技术任务书 · 第 10 页">[6]</a></td>
+</tr>
+<tr>
+<td>驾驶员视线数据，拟向国汽智图采购</td>
+<td>首批 3 万至 5 万帧为批量前置审核。合同总额按 30 万帧折算单价，按验收通过的有效帧结算</td>
+<td>默认抽样 10%，验收条款 7.2 写元素准确率大于 98%，前文指标表写大于等于 98%。另交质检报告、采集系统和授权文件。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014016/20260814/3f9403ab-d90d-49f9-8fcd-e7482c3cfdd3.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-08-14 直接采购项目批前公示:面向具身智能的驾驶员视线数据服务">[7]</a> <a class="source" href="https://etp.dfmc.com.cn/tbgs/014016/20260814/3f9403ab-d90d-49f9-8fcd-e7482c3cfdd3.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-08-14 直接采购项目批前公示:面向具身智能的驾驶员视线数据服务">[7]</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>第三份任务书另列三期付款 50%、40%、10%。任务书出现 7 月合同表述，8 月公示仍为批前阶段。没有签章文本和结算记录，实际付款情况未披露。</p>
+<h2 id="topic-2">两个交易方向要分别看</h2>
+<p><strong>如祺与腾讯。</strong> 如祺出行 2025 年报披露同年两份框架的实际费用与上限。腾讯为关联方。<a class="source" href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042702317_c.pdf#page=50" rel="noopener noreferrer" target="_blank" title="如祺出行 2025年年度报告 · 第 50 页">[8]</a> <a class="source" href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042702317_c.pdf#page=51" rel="noopener noreferrer" target="_blank" title="如祺出行 2025年年度报告 · 第 51 页">[9]</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>付费方向</th>
+<th>工作</th>
+<th style="text-align: right;">2025 年实际</th>
+<th style="text-align: right;">年度上限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>如祺向腾讯集团代表支付</td>
+<td>云、数字地图、网络、人工智能等</td>
+<td style="text-align: right;">3,053.2 万元</td>
+<td style="text-align: right;">7,100 万元</td>
+</tr>
+<tr>
+<td>腾讯集团代表向如祺支付</td>
+<td>数据采集、处理、标注等</td>
+<td style="text-align: right;">62.3 万元</td>
+<td style="text-align: right;">2,950 万元</td>
+</tr>
+</tbody>
+</table></div>
+<p>如祺同时披露自有地图更新技术及与四维图新的合作。公司还与广汽合作部署超过 300 辆智能驾驶数据采集车，累计取得超过 1,000 万个高价值场景片段。没有证据把这些片段全部对应到腾讯采购，更不能拿腾讯付款额反算标注单价。<a class="source" href="https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0628/2024062800066_c.pdf#page=329" rel="noopener noreferrer" target="_blank" title="如祺出行 招股章程（2024） · 第 329 页">[10]</a> <a class="source" href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042702317_c.pdf#page=12" rel="noopener noreferrer" target="_blank" title="如祺出行 2025年年度报告 · 第 12 页">[11]</a></p>
+<p><strong>四维图新与四维智联。</strong> 四维智联 2018 年退出合并报表后，2019 年四维图新向其销售商品和提供劳务 17,787 万元，主要涉及地图数据和动态交通信息。反向采购商品和接受劳务 13,716.82 万元，主要涉及车联网产品。数据服务由 2019 年协商固定费用并调整，转为 2020 年按销量和产品属性等确定许可费。<a class="source" href="https://static.cninfo.com.cn/finalpage/2020-11-24/1208782019.PDF#page=37" rel="noopener noreferrer" target="_blank" title="四维图新 非公开发行A股股票告知函有关问题的回复 · 第 37 页">[12]</a> <a class="source" href="https://static.cninfo.com.cn/finalpage/2020-11-24/1208782019.PDF#page=38" rel="noopener noreferrer" target="_blank" title="四维图新 非公开发行A股股票告知函有关问题的回复 · 第 38 页">[13]</a> <a class="source" href="https://static.cninfo.com.cn/finalpage/2020-11-24/1208782019.PDF#page=41" rel="noopener noreferrer" target="_blank" title="四维图新 非公开发行A股股票告知函有关问题的回复 · 第 41 页">[14]</a></p>
+<p><strong>博泰与客户 I。</strong> 客户 I 提供零件、模块和软件，博泰组装域控、屏幕后交回。客户 I 还有软件用于另一主机厂。2024 年博泰向客户 I 销售 1.488 亿元，从其采购 130 万元。两方向金额覆盖的交付并非同一清单。客户 E 的反向采购在 2024 年归零，博泰仍有对其销售。<a class="source" href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092200012_c.pdf#page=297" rel="noopener noreferrer" target="_blank" title="博泰车联网 招股章程（2025-09-22） · 第 297 页">[15]</a> <a class="source" href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092200012_c.pdf#page=298" rel="noopener noreferrer" target="_blank" title="博泰车联网 招股章程（2025-09-22） · 第 298 页">[16]</a></p>
+<h2 id="topic-3">斑马采购分项的差额</h2>
+<p>申请版本第 180 页列阿里巴巴采购分项，第 185 页列总额。下表以百万元人民币为单位，最后一列为分项和减披露总额。<a class="source" href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=180" rel="noopener noreferrer" target="_blank" title="斑马智能 港交所上市申请版本（2026-03-18） · 第 180 页">[17]</a> <a class="source" href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=181" rel="noopener noreferrer" target="_blank" title="斑马智能 港交所上市申请版本（2026-03-18） · 第 181 页">[18]</a> <a class="source" href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=185" rel="noopener noreferrer" target="_blank" title="斑马智能 港交所上市申请版本（2026-03-18） · 第 185 页">[19]</a> <a class="source" href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=225" rel="noopener noreferrer" target="_blank" title="斑马智能 港交所上市申请版本（2026-03-18） · 第 225 页">[20]</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>年度</th>
+<th style="text-align: right;">云及相关服务</th>
+<th style="text-align: right;">高德地图与天猫精灵授权合计</th>
+<th style="text-align: right;">共享服务</th>
+<th style="text-align: right;">分项和</th>
+<th style="text-align: right;">披露总额</th>
+<th style="text-align: right;">差额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2023</td>
+<td style="text-align: right;">59.4</td>
+<td style="text-align: right;">159.7</td>
+<td style="text-align: right;">56.1</td>
+<td style="text-align: right;">275.2</td>
+<td style="text-align: right;">280.8</td>
+<td style="text-align: right;">−5.6</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">58.1</td>
+<td style="text-align: right;">146.3</td>
+<td style="text-align: right;">44.7</td>
+<td style="text-align: right;">249.1</td>
+<td style="text-align: right;">256.9</td>
+<td style="text-align: right;">−7.8</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">63.4</td>
+<td style="text-align: right;">120.0</td>
+<td style="text-align: right;">41.1</td>
+<td style="text-align: right;">224.5</td>
+<td style="text-align: right;">213.1</td>
+<td style="text-align: right;">+11.4</td>
+</tr>
+</tbody>
+</table></div>
+<p>申请文件没有在这几处给出差异调节表。即使差额得到解释，高德和天猫精灵仍是合并列示，不能把 2025 年 1.2 亿元全部当作高德地图授权费。</p>
+<h2 id="topic-4">大模型和仿真项目，采购方分别要求什么</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>买方或使用场景</th>
+<th>已公开的工作</th>
+<th>金额、阶段与后续核查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>东风商用车</td>
+<td>车载 AI 助手 1.0 的车联网适配</td>
+<td>上海翌擎成交 26.5 万元。工作范围只有适配，不能作为训练大模型的报价。<a class="source" href="https://etp.dfmc.com.cn/jyxx/004002/004002004/20261210/a953a807-fd45-46c0-bfdc-50a508298109.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-12-10 车载AI助手1.0车联网适配成交结果公告">[21]</a></td>
+</tr>
+<tr>
+<td>东风研发总院，车载应用</td>
+<td>S59b、S73b、P59a 等项目车道级及周边环境融合显示数据，部分项目含地点搜索、个性化导航等出行智能体</td>
+<td>拟向百度网讯采购。未披露驾驶控制指令接口。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014019/20261028/a722d1a9-c67a-4fed-9dbc-6a84b8701736.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-10-28 直接采购项目批前公示-智驾APK百度车道级及SR开发项目">[22]</a></td>
+</tr>
+<tr>
+<td>东风研发总院，智慧出租和港口</td>
+<td>系统设计、端云融合远程接管、交叉口场景重建和数据生成</td>
+<td>拟向清华大学采购。公示将远程接管与路口重建分别交付，详细性能指标在开发协议内。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014019/20260911/e0119a95-343d-495d-a5e2-3d2b7e86323b.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-09-11 直接采购项目批前公示-车路云一体化系统设计和端云大模型构建开发项目">[23]</a></td>
+</tr>
+<tr>
+<td>东风研发总院，S31a 长尾场景</td>
+<td>指定区域采集、车辆改制配合、合规处理及上云</td>
+<td>公示上限 240 万片段，同名成交公告 1,249.104 万元。开口合同按实际交付，缺最终验收片段数。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014019/20261019/121db7b8-4d11-41bf-8a4e-426e31006c5f.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-10-19 直接采购项目批前公示-车路云一体化智慧出行数据采集项目">[24]</a> <a class="source" href="https://etp.dfmc.com.cn/jyxx/004002/004002004/20261214/5225347c-ee71-4128-9d2c-10a0c3c498da.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-12-14 车路云一体化智慧出行数据采集项目成交结果公告">[25]</a></td>
+</tr>
+<tr>
+<td>东风研发总院，工厂与物流中心</td>
+<td>装卸位置、路侧状态、拥堵、灯态和事件信息上云，含融合测试与匹配开发</td>
+<td>东信车路云（十堰）成交 7,964,667.72 元。未拆分路侧信息订阅单价。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014019/20260611/f8f0a0ad-d197-4310-802e-338b2e7d7d1d.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-06-11 直接采购项目批前公示-车路云一体化关键技术及场景应用项目路侧及平台数据服务">[26]</a> <a class="source" href="https://etp.dfmc.com.cn/jyxx/004002/004002004/20261021/2f1f1e7a-9432-438b-b61b-bffd29a6e8d7.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-10-21 车路云一体化关键技术及场景应用项目路侧及平台数据服务成交结果公告">[27]</a></td>
+</tr>
+<tr>
+<td>浙江德清</td>
+<td>将信号灯、施工、事故等公共数据与路侧感知融合，形成仿真场景、路口车流量等产品，衔接场地和开放道路测试</td>
+<td>国家数据局案例称服务 20 余家机构并有场内交易。未列每个客户购买的产品、价格和后续训练权。<a class="source" href="https://www.nda.gov.cn/sjj/zhuanti/ztsjysx/sjysal/0923/20240923141059729270178_pc.html" rel="noopener noreferrer" target="_blank" title="国家数据局 德清智能驾驶仿真场景库与数据交易案例（2024）">[28]</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="topic-5">四类研发方向还需验证什么</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>研究对象</th>
+<th>可以核实的相邻采购或交付</th>
+<th>仍需分清的增量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>预见性驾驶</td>
+<td>东风商用车为巡航开发拟买四维图新地图与技术支持，不含税估算 150 万元，另计许可费。奔驰卡车公开了结合地图、定位和前车的巡航功能。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014004/20251212/61e3d0ad-4203-4bd2-a0bf-a526bb87216f.html" rel="noopener noreferrer" target="_blank" title="东风采购 2025-12-12 直接采购项目批前公示— (ADAS V2地图技术外援）">[29]</a> <a class="source" href="https://www.daimlertruck.com/en/newsroom/pressrelease/predictive-powertrain-control-ppc-10-questions-and-answers-about-the-predictive-cruise-control-from-mercedes-benz-trucks-46682406" rel="noopener noreferrer" target="_blank" title="Predictive Powertrain Control (PPC) - 10 questions and answers about the predictive cruise control from Mercedes…">[30]</a></td>
+<td>现有地图、灯时之外，分车道排队和下游空间的预测在多远之前仍有用。是购买更新数据、规划软件还是另装设备</td>
+</tr>
+<tr>
+<td>部分车辆参与的交通流调控</td>
+<td>已有路侧事件服务、司机提醒及试验车自动调速。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014019/20260611/f8f0a0ad-d197-4310-802e-338b2e7d7d1d.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-06-11 直接采购项目批前公示-车路云一体化关键技术及场景应用项目路侧及平台数据服务">[26]</a> <a class="source" href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=32" rel="noopener noreferrer" target="_blank" title="中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 32 页">[31]</a></td>
+<td>需要同一瓶颈的选车、下发、拒绝与执行记录，区分参与车辆自身与全部车辆的通过量、延误和急制动</td>
+</tr>
+<tr>
+<td>跨品牌协同</td>
+<td>港口分别采购调度模块、路径导航和运维接口，机场已有路口放行系统。<a class="source" href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-05-22/159087.html" rel="noopener noreferrer" target="_blank" title="浙江海港阳光采购（智港通项目）｜港口水平运输调度算法模块研发｜2026-05-22 中标">[32]</a> <a class="source" href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-09-19/175676.html" rel="noopener noreferrer" target="_blank" title="浙江智港通｜港口生产车辆最优路径及导航系统开发｜2026-09-19 中标">[33]</a> <a class="source" href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-11-30/185246.html" rel="noopener noreferrer" target="_blank" title="浙江智港通｜无人集卡统一运维平台接口开发｜2026-11-30 中标">[34]</a> <a class="source" href="https://jpn.nec.com/press/202512/20251215_02.html" rel="noopener noreferrer" target="_blank" title="NEC｜羽田机场车辆控制设施投入使用，2025 年 12 月">[35]</a></td>
+<td>现有平台规则能处理多少冲突，剩余冲突是否需要车端协商。谁可修改终端和承担版本维护</td>
+</tr>
+<tr>
+<td>交通世界模型</td>
+<td>公开工作有静态场景重建、真实片段采集、合成数据和仿真场景库。<a class="source" href="https://etp.dfmc.com.cn/dongfeng/71929b61-af2d-4f9c-89d6-aa62e782ff1c/35a12a3a-e6dd-4c8b-bca6-ec2310364db6/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E6%9C%8D%E5%8A%A1%E6%8A%80%E6%9C%AF%E4%BB%BB%E5%8A%A1%E4%B9%A6-260728.pdf#page=10" rel="noopener noreferrer" target="_blank" title="高精度地图服务技术任务书 · 第 10 页">[6]</a> <a class="source" href="https://etp.dfmc.com.cn/tbgs/014019/20260911/e0119a95-343d-495d-a5e2-3d2b7e86323b.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-09-11 直接采购项目批前公示-车路云一体化系统设计和端云大模型构建开发项目">[23]</a> <a class="source" href="https://www.nda.gov.cn/sjj/zhuanti/ztsjysx/sjysal/0923/20240923141059729270178_pc.html" rel="noopener noreferrer" target="_blank" title="国家数据局 德清智能驾驶仿真场景库与数据交易案例（2024）">[28]</a></td>
+<td>若改变自车让行或调速策略，周边车辆如何反应。需要用真实对照场景校核响应、策略排序及失效情形，并查二次使用授权</td>
+</tr>
+</tbody>
+</table></div>
+<p>深城交 2025 年报与 2026 年中报可核到路侧产品、云控平台和测试区建设、样车及运营测试、机场方案与平台升级项目。对应材料分别记录设备、工程、测试与意向订单。当前未从这些披露中核到指定乘用车前装定点、跨品牌车端签发权限或第三方训练授权。<a class="source" href="https://static.cninfo.com.cn/finalpage/2026-04-24/1225172005.PDF#page=13" rel="noopener noreferrer" target="_blank" title="深城交科技集团股份有限公司 2025 年年度报告全文 · 第 13 页">[36]</a> <a class="source" href="https://static.cninfo.com.cn/finalpage/2026-04-24/1225172005.PDF#page=16" rel="noopener noreferrer" target="_blank" title="深城交科技集团股份有限公司 2025 年年度报告全文 · 第 16 页">[37]</a> <a class="source" href="https://static.cninfo.com.cn/finalpage/2026-08-07/1225462551.PDF#page=22" rel="noopener noreferrer" target="_blank" title="深城交科技集团股份有限公司 2026 年半年度报告全文 · 第 22 页">[38]</a> <a class="source" href="https://static.cninfo.com.cn/finalpage/2026-08-07/1225462551.PDF#page=23" rel="noopener noreferrer" target="_blank" title="深城交科技集团股份有限公司 2026 年半年度报告全文 · 第 23 页">[39]</a></p>
+<h2 id="topic-6">哪些条件会影响供应商入围和回款</h2>
+<p><a href="industry-net-6-data-3.html">八项采购的投标与交付条件</a>逐项记录招标单位、业绩证明、团队、联合体、试运行与结算。以下金额均来自对应项目的公告，<strong>业绩门槛是对过往项目的要求</strong>。</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>采购任务</th>
+<th>供应商需要出示什么</th>
+<th>中标后要完成什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>东风标致雪铁龙汽车销售，CVMP 车联网平台自建</td>
+<td>常规条件要求自 2023 年起一份同类开发合同，含税至少 200 万元。项目经理、架构师等八类岗位要求正式员工及 2026 年上半年社保证明。公告对首台套业绩认定另有安排</td>
+<td>详细设计和综合测试后付 30%，现场终验并交付生产后付 65%，另留 5% 质保金，可按条件提交保函。第二笔要求开具 70% 的发票，当期付款比例仍为 65%。<a class="source" href="https://etp.dfmc.com.cn/jyxx/004001/004001001/20260727/d635da40-25f4-4f19-8056-82ffc2f5a6cf.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-07-27 cvmp车联网平台自建项目">[40]</a></td>
+</tr>
+<tr>
+<td>神龙汽车科技（武汉），2027 年运营运维</td>
+<td>常规条件要求自 2023 年起一份同类运营运维合同，含税至少 202 万元，另附相应增值税发票，金额至少为业绩门槛的 30%。首台套和保密材料另列要求。还列出信息安全服务、信息安全管理与隐私管理三项证书</td>
+<td>新旧供应商并行 15 天，交接账号、告警、接口与证书、历史工单、知识库和未解决风险。采购方签字后进入正式服务。按季核账，发票挂账月后第三个月现汇支付。<a class="source" href="https://etp.dfmc.com.cn/jyxx/004002/004002001/20261218/5c5803fe-d866-482a-b7af-260fb8958d21.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-12-18 2027年车联网运营与运维服务采购项目">[41]</a></td>
+</tr>
+<tr>
+<td>岚图汽车，海外 eSIM 卡</td>
+<td>自 2022 年起一份含税至少 80 万元的同类海外合同，允许引用指定范围内的集团业绩。公告要求基础电信业务经营许可，使用母公司或集团证书另需证明或授权</td>
+<td>覆盖生产测试到销售运营，交付连接管理、卡配置和平台对接等。按季对账，开票审核无误后 60 日内支付。<a class="source" href="https://etp.dfmc.com.cn/jyxx/004002/004002001/20260314/129a5331-694c-4af2-9b2b-29755cc6d9ee.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-03-14 e-SIM卡">[42]</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>港口三类采购同样存在差别。乍浦调度与位置管理要求 2020 年起单份同类平台开发合同至少 100 万元，禁止联合投标、转包和分包。智港通采购调度算法模块，分三个阶段各试运行 6 个月，整体上线后再试运行 6 个月。大榭码头买的是水平运输服务，公告另列道路运输经营许可，三年服务逐年签约，续签与履约挂钩。<a class="source" href="https://hgdzzb.nbport.com.cn/sdny_bulletin/2023-09-15/38595.html" rel="noopener noreferrer" target="_blank" title="宁波港物资（乍浦港口经营项目）｜智能调度算法优化及集卡位置管理平台｜2023-10-20 中标">[43]</a> <a class="source" href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2023-10-20/42222.html" rel="noopener noreferrer" target="_blank" title="宁波港物资（乍浦港口经营项目）｜智能调度算法优化及集卡位置管理平台｜2023-10-20 中标">[44]</a> <a class="source" href="https://hgdzzb.nbport.com.cn/sdny_bulletin/2026-04-30/156160.html" rel="noopener noreferrer" target="_blank" title="浙江海港阳光采购（智港通项目）｜港口水平运输调度算法模块研发｜2026-05-22 中标">[45]</a> <a class="source" href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-05-22/159087.html" rel="noopener noreferrer" target="_blank" title="浙江海港阳光采购（智港通项目）｜港口水平运输调度算法模块研发｜2026-05-22 中标">[32]</a> <a class="source" href="https://hgdzzb.nbport.com.cn/sdny_bulletin/2025-06-10/116151.html" rel="noopener noreferrer" target="_blank" title="宁波大榭集装箱码头｜自动驾驶水平运输服务｜招标">[46]</a></p><section class="sources"><h2 id="sources">资料来源</h2><ol><li><a href="https://etp.dfmc.com.cn/tbgs/014016/20261128/69bf850e-da0e-4dbc-ab6a-ab04a28ef04f.html" rel="noopener noreferrer" target="_blank">东风采购 2026-11-28 直接采购项目批前公示:高德地图续费</a></li><li><a href="https://etp.dfmc.com.cn/dongfeng/69bf850e-da0e-4dbc-ab6a-ab04a28ef04f/59605e12-ef93-49c5-ba4c-ec4bb7babcc3/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BEKEY%E9%87%87%E8%B4%AD%E6%8A%80%E6%9C%AF%E6%96%87%E4%BB%B6.pdf#page=2" rel="noopener noreferrer" target="_blank">高德地图KEY采购技术文件 · 第 2 页</a></li><li><a href="https://etp.dfmc.com.cn/dongfeng/69bf850e-da0e-4dbc-ab6a-ab04a28ef04f/59605e12-ef93-49c5-ba4c-ec4bb7babcc3/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BEKEY%E9%87%87%E8%B4%AD%E6%8A%80%E6%9C%AF%E6%96%87%E4%BB%B6.pdf#page=3" rel="noopener noreferrer" target="_blank">高德地图KEY采购技术文件 · 第 3 页</a></li><li><a href="https://etp.dfmc.com.cn/tbgs/014016/20260810/71929b61-af2d-4f9c-89d6-aa62e782ff1c.html" rel="noopener noreferrer" target="_blank">东风采购 2026-08-10 直接采购项目批前公示:高精准地图服务</a></li><li><a href="https://etp.dfmc.com.cn/dongfeng/71929b61-af2d-4f9c-89d6-aa62e782ff1c/35a12a3a-e6dd-4c8b-bca6-ec2310364db6/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E6%9C%8D%E5%8A%A1%E6%8A%80%E6%9C%AF%E4%BB%BB%E5%8A%A1%E4%B9%A6-260728.pdf#page=7" rel="noopener noreferrer" target="_blank">高精度地图服务技术任务书 · 第 7 页</a></li><li><a href="https://etp.dfmc.com.cn/dongfeng/71929b61-af2d-4f9c-89d6-aa62e782ff1c/35a12a3a-e6dd-4c8b-bca6-ec2310364db6/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E6%9C%8D%E5%8A%A1%E6%8A%80%E6%9C%AF%E4%BB%BB%E5%8A%A1%E4%B9%A6-260728.pdf#page=10" rel="noopener noreferrer" target="_blank">高精度地图服务技术任务书 · 第 10 页</a></li><li><a href="https://etp.dfmc.com.cn/tbgs/014016/20260814/3f9403ab-d90d-49f9-8fcd-e7482c3cfdd3.html" rel="noopener noreferrer" target="_blank">东风采购 2026-08-14 直接采购项目批前公示:面向具身智能的驾驶员视线数据服务</a></li><li><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042702317_c.pdf#page=50" rel="noopener noreferrer" target="_blank">如祺出行 2025年年度报告 · 第 50 页</a></li><li><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042702317_c.pdf#page=51" rel="noopener noreferrer" target="_blank">如祺出行 2025年年度报告 · 第 51 页</a></li><li><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0628/2024062800066_c.pdf#page=329" rel="noopener noreferrer" target="_blank">如祺出行 招股章程（2024） · 第 329 页</a></li><li><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042702317_c.pdf#page=12" rel="noopener noreferrer" target="_blank">如祺出行 2025年年度报告 · 第 12 页</a></li><li><a href="https://static.cninfo.com.cn/finalpage/2020-11-24/1208782019.PDF#page=37" rel="noopener noreferrer" target="_blank">四维图新 非公开发行A股股票告知函有关问题的回复 · 第 37 页</a></li><li><a href="https://static.cninfo.com.cn/finalpage/2020-11-24/1208782019.PDF#page=38" rel="noopener noreferrer" target="_blank">四维图新 非公开发行A股股票告知函有关问题的回复 · 第 38 页</a></li><li><a href="https://static.cninfo.com.cn/finalpage/2020-11-24/1208782019.PDF#page=41" rel="noopener noreferrer" target="_blank">四维图新 非公开发行A股股票告知函有关问题的回复 · 第 41 页</a></li><li><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092200012_c.pdf#page=297" rel="noopener noreferrer" target="_blank">博泰车联网 招股章程（2025-09-22） · 第 297 页</a></li><li><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092200012_c.pdf#page=298" rel="noopener noreferrer" target="_blank">博泰车联网 招股章程（2025-09-22） · 第 298 页</a></li><li><a href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=180" rel="noopener noreferrer" target="_blank">斑马智能 港交所上市申请版本（2026-03-18） · 第 180 页</a></li><li><a href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=181" rel="noopener noreferrer" target="_blank">斑马智能 港交所上市申请版本（2026-03-18） · 第 181 页</a></li><li><a href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=185" rel="noopener noreferrer" target="_blank">斑马智能 港交所上市申请版本（2026-03-18） · 第 185 页</a></li><li><a href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=225" rel="noopener noreferrer" target="_blank">斑马智能 港交所上市申请版本（2026-03-18） · 第 225 页</a></li><li><a href="https://etp.dfmc.com.cn/jyxx/004002/004002004/20261210/a953a807-fd45-46c0-bfdc-50a508298109.html" rel="noopener noreferrer" target="_blank">东风采购 2026-12-10 车载AI助手1.0车联网适配成交结果公告</a></li><li><a href="https://etp.dfmc.com.cn/tbgs/014019/20261028/a722d1a9-c67a-4fed-9dbc-6a84b8701736.html" rel="noopener noreferrer" target="_blank">东风采购 2026-10-28 直接采购项目批前公示-智驾APK百度车道级及SR开发项目</a></li><li><a href="https://etp.dfmc.com.cn/tbgs/014019/20260911/e0119a95-343d-495d-a5e2-3d2b7e86323b.html" rel="noopener noreferrer" target="_blank">东风采购 2026-09-11 直接采购项目批前公示-车路云一体化系统设计和端云大模型构建开发项目</a></li><li><a href="https://etp.dfmc.com.cn/tbgs/014019/20261019/121db7b8-4d11-41bf-8a4e-426e31006c5f.html" rel="noopener noreferrer" target="_blank">东风采购 2026-10-19 直接采购项目批前公示-车路云一体化智慧出行数据采集项目</a></li><li><a href="https://etp.dfmc.com.cn/jyxx/004002/004002004/20261214/5225347c-ee71-4128-9d2c-10a0c3c498da.html" rel="noopener noreferrer" target="_blank">东风采购 2026-12-14 车路云一体化智慧出行数据采集项目成交结果公告</a></li><li><a href="https://etp.dfmc.com.cn/tbgs/014019/20260611/f8f0a0ad-d197-4310-802e-338b2e7d7d1d.html" rel="noopener noreferrer" target="_blank">东风采购 2026-06-11 直接采购项目批前公示-车路云一体化关键技术及场景应用项目路侧及平台数据服务</a></li><li><a href="https://etp.dfmc.com.cn/jyxx/004002/004002004/20261021/2f1f1e7a-9432-438b-b61b-bffd29a6e8d7.html" rel="noopener noreferrer" target="_blank">东风采购 2026-10-21 车路云一体化关键技术及场景应用项目路侧及平台数据服务成交结果公告</a></li><li><a href="https://www.nda.gov.cn/sjj/zhuanti/ztsjysx/sjysal/0923/20240923141059729270178_pc.html" rel="noopener noreferrer" target="_blank">国家数据局 德清智能驾驶仿真场景库与数据交易案例（2024）</a></li><li><a href="https://etp.dfmc.com.cn/tbgs/014004/20251212/61e3d0ad-4203-4bd2-a0bf-a526bb87216f.html" rel="noopener noreferrer" target="_blank">东风采购 2025-12-12 直接采购项目批前公示— (ADAS V2地图技术外援）</a></li><li><a href="https://www.daimlertruck.com/en/newsroom/pressrelease/predictive-powertrain-control-ppc-10-questions-and-answers-about-the-predictive-cruise-control-from-mercedes-benz-trucks-46682406" rel="noopener noreferrer" target="_blank">Predictive Powertrain Control (PPC) - 10 questions and answers about the predictive cruise control from Mercedes…</a></li><li><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=32" rel="noopener noreferrer" target="_blank">中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 32 页</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-05-22/159087.html" rel="noopener noreferrer" target="_blank">浙江海港阳光采购（智港通项目）｜港口水平运输调度算法模块研发｜2026-05-22 中标</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-09-19/175676.html" rel="noopener noreferrer" target="_blank">浙江智港通｜港口生产车辆最优路径及导航系统开发｜2026-09-19 中标</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-11-30/185246.html" rel="noopener noreferrer" target="_blank">浙江智港通｜无人集卡统一运维平台接口开发｜2026-11-30 中标</a></li><li><a href="https://jpn.nec.com/press/202512/20251215_02.html" rel="noopener noreferrer" target="_blank">NEC｜羽田机场车辆控制设施投入使用，2025 年 12 月</a></li><li><a href="https://static.cninfo.com.cn/finalpage/2026-04-24/1225172005.PDF#page=13" rel="noopener noreferrer" target="_blank">深城交科技集团股份有限公司 2025 年年度报告全文 · 第 13 页</a></li><li><a href="https://static.cninfo.com.cn/finalpage/2026-04-24/1225172005.PDF#page=16" rel="noopener noreferrer" target="_blank">深城交科技集团股份有限公司 2025 年年度报告全文 · 第 16 页</a></li><li><a href="https://static.cninfo.com.cn/finalpage/2026-08-07/1225462551.PDF#page=22" rel="noopener noreferrer" target="_blank">深城交科技集团股份有限公司 2026 年半年度报告全文 · 第 22 页</a></li><li><a href="https://static.cninfo.com.cn/finalpage/2026-08-07/1225462551.PDF#page=23" rel="noopener noreferrer" target="_blank">深城交科技集团股份有限公司 2026 年半年度报告全文 · 第 23 页</a></li><li><a href="https://etp.dfmc.com.cn/jyxx/004001/004001001/20260727/d635da40-25f4-4f19-8056-82ffc2f5a6cf.html" rel="noopener noreferrer" target="_blank">东风采购 2026-07-27 cvmp车联网平台自建项目</a></li><li><a href="https://etp.dfmc.com.cn/jyxx/004002/004002001/20261218/5c5803fe-d866-482a-b7af-260fb8958d21.html" rel="noopener noreferrer" target="_blank">东风采购 2026-12-18 2027年车联网运营与运维服务采购项目</a></li><li><a href="https://etp.dfmc.com.cn/jyxx/004002/004002001/20260314/129a5331-694c-4af2-9b2b-29755cc6d9ee.html" rel="noopener noreferrer" target="_blank">东风采购 2026-03-14 e-SIM卡</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_bulletin/2023-09-15/38595.html" rel="noopener noreferrer" target="_blank">宁波港物资（乍浦港口经营项目）｜智能调度算法优化及集卡位置管理平台｜2023-10-20 中标</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2023-10-20/42222.html" rel="noopener noreferrer" target="_blank">宁波港物资（乍浦港口经营项目）｜智能调度算法优化及集卡位置管理平台｜2023-10-20 中标</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_bulletin/2026-04-30/156160.html" rel="noopener noreferrer" target="_blank">浙江海港阳光采购（智港通项目）｜港口水平运输调度算法模块研发｜2026-05-22 中标</a></li><li><a href="https://hgdzzb.nbport.com.cn/sdny_bulletin/2025-06-10/116151.html" rel="noopener noreferrer" target="_blank">宁波大榭集装箱码头｜自动驾驶水平运输服务｜招标</a></li></ol></section><div class="foot"><a href="industry-search.html">全部数据与案例</a> · <a href="industry-av.html">智驾产业总览</a></div></div></article></main></div>
+</body>
+</html>

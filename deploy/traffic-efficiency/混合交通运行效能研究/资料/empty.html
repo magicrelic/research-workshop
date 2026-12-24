@@ -1,0 +1,1219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>3.2 空驶需求 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><style>.body .cite{font-size:1rem;white-space:nowrap;margin-left:.16em}
+.group[aria-current]{background:#e5eef6;color:var(--blue);box-shadow:inset 3px 0 var(--blue)}
+.body .numeric :is(th,td){min-width:0;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.body .numeric th:first-child{text-align:left;min-width:6em}
+.body .data-section{margin:20px 0 28px}
+.body .data-section>h4,.body .data-section>h5{margin:0 0 12px;color:var(--blue);font-size:1.05rem;line-height:1.6;font-weight:650}
+.body .numeric td:last-child{font-weight:650;color:var(--teal)}
+.body .distance :is(th,td){font-size:clamp(13px,1.06vw,16px);padding-inline:clamp(5px,.65vw,12px)}
+.body .distance thead th:last-child{white-space:normal;width:9em}
+.delay{max-width:1000px;margin:24px auto;text-align:center;font-variant-numeric:tabular-nums}
+.delay figcaption{font-weight:650;font-size:1.1em}
+.delay svg{width:100%;text-anchor:middle;fill:#415d73;font:16px var(--sans)}
+.delay fieldset,.delay .key{display:inline-flex;gap:12px;align-items:center;margin:16px 12px;border:none;padding:0}
+.delay input{accent-color:var(--blue);margin:0 -7px 0 0}
+.delay label{cursor:pointer}
+.delay legend{float:left;margin-right:12px;color:var(--muted)}
+.delay .key span:before{content:"";display:inline-block;width:.82em;height:.82em;margin-right:.4em;background:#225c86}
+.delay .key span+span:before{background:#087565}
+.delay:has(#peak:checked) .when-3,.delay:has(#off:checked) .when-1{display:none}
+.following:has(#wide:checked) .w30,.following:has(#narrow:checked) .w60{display:none}
+
+.delay svg text{stroke:white;stroke-width:3.5px;paint-order:stroke fill}
+
+.routing .allocations{display:flex;flex-wrap:wrap;gap:8px 22px;margin:20px 0;border-bottom:1px solid var(--line)}
+.routing button{background:transparent;padding:6px 2px;border:none;color:var(--blue);border-bottom:3px solid transparent}
+.routing button[aria-pressed=true]{border-bottom-color:var(--teal);color:var(--teal);font-weight:700}
+.routing input{width:min(44%,420px);accent-color:var(--teal);vertical-align:middle;margin:0 12px}
+.routing output{font-variant-numeric:tabular-nums;color:var(--teal);font-weight:650}
+.body .routing th{white-space:normal}
+</style>
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group selected" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html" aria-current="page">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading evolution-history "><article>
+<header class="intro"><p class="location">第三章　需求侧</p><h1>3.2 空驶需求</h1></header>
+<div class="body"><style>
+main:has(#empty-evidence) .intro{padding-bottom:12px;margin-bottom:8px}
+#empty-evidence{margin:0}
+#empty-evidence svg{display:block;width:100%;height:auto}
+#empty-evidence a:hover text{fill:#18364a}
+#empty-evidence a:focus-visible{outline:2px solid #326a9d}
+</style>
+<figure id="empty-evidence"><svg xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="空驶需求案例图" width="1200pt" height="1230pt" viewBox="0 0 1200 1230" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1230 
+L 1200 1230 
+L 1200 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16 76 
+L 1184 76 
+L 1184 253 
+L 16 253 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #f5f8fa"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 339.996094 152 
+Q 401.996337 152 460.642479 152 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 455.042479 149.2 
+L 460.642479 152 
+L 455.042479 154.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #8a9faa; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 489.996094 152 
+Q 551.996337 152 610.642479 152 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 605.042479 149.2 
+L 610.642479 152 
+L 605.042479 154.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 639.996094 152 
+Q 701.996337 152 760.642479 152 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 755.042479 149.2 
+L 760.642479 152 
+L 755.042479 154.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 328 147 
+C 329.326015 147 330.597899 147.526832 331.535534 148.464466 
+C 332.473168 149.402101 333 150.673984 333 152 
+C 333 153.326016 332.473168 154.597899 331.535534 155.535534 
+C 330.597899 156.473168 329.326015 157 328 157 
+C 326.673985 157 325.402101 156.473168 324.464466 155.535534 
+C 323.526832 154.597899 323 153.326016 323 152 
+C 323 150.673984 323.526832 149.402101 324.464466 148.464466 
+C 325.402101 147.526832 326.673985 147 328 147 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 478 147 
+C 479.326015 147 480.597899 147.526832 481.535534 148.464466 
+C 482.473168 149.402101 483 150.673984 483 152 
+C 483 153.326016 482.473168 154.597899 481.535534 155.535534 
+C 480.597899 156.473168 479.326015 157 478 157 
+C 476.673985 157 475.402101 156.473168 474.464466 155.535534 
+C 473.526832 154.597899 473 153.326016 473 152 
+C 473 150.673984 473.526832 149.402101 474.464466 148.464466 
+C 475.402101 147.526832 476.673985 147 478 147 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 628 147 
+C 629.326016 147 630.597899 147.526832 631.535534 148.464466 
+C 632.473168 149.402101 633 150.673984 633 152 
+C 633 153.326016 632.473168 154.597899 631.535534 155.535534 
+C 630.597899 156.473168 629.326016 157 628 157 
+C 626.673984 157 625.402101 156.473168 624.464466 155.535534 
+C 623.526832 154.597899 623 153.326016 623 152 
+C 623 150.673984 623.526832 149.402101 624.464466 148.464466 
+C 625.402101 147.526832 626.673984 147 628 147 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 778 147 
+C 779.326016 147 780.597899 147.526832 781.535534 148.464466 
+C 782.473168 149.402101 783 150.673984 783 152 
+C 783 153.326016 782.473168 154.597899 781.535534 155.535534 
+C 780.597899 156.473168 779.326016 157 778 157 
+C 776.673984 157 775.402101 156.473168 774.464466 155.535534 
+C 773.526832 154.597899 773 153.326016 773 152 
+C 773 150.673984 773.526832 149.402101 774.464466 148.464466 
+C 775.402101 147.526832 776.673984 147 778 147 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 856 160 
+L 1170 160 
+L 1170 168 
+L 856 168 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #e2e9ed"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 856 160 
+L 885.536933 160 
+L 885.536933 168 
+L 856 168 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 856 227 
+L 1170 227 
+L 1170 235 
+L 856 235 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #e2e9ed"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 856 227 
+L 911.93125 227 
+L 911.93125 235 
+L 856 235 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 339.996094 329 
+Q 401.996337 329 460.642479 329 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 455.042479 326.2 
+L 460.642479 329 
+L 455.042479 331.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #8a9faa; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 489.996094 329 
+Q 551.996337 329 610.642479 329 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 605.042479 326.2 
+L 610.642479 329 
+L 605.042479 331.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 639.996094 329 
+Q 701.996337 329 760.642479 329 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 755.042479 326.2 
+L 760.642479 329 
+L 755.042479 331.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #8a9faa; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 328 324 
+C 329.326015 324 330.597899 324.526832 331.535534 325.464466 
+C 332.473168 326.402101 333 327.673985 333 329 
+C 333 330.326015 332.473168 331.597899 331.535534 332.535534 
+C 330.597899 333.473168 329.326015 334 328 334 
+C 326.673985 334 325.402101 333.473168 324.464466 332.535534 
+C 323.526832 331.597899 323 330.326015 323 329 
+C 323 327.673985 323.526832 326.402101 324.464466 325.464466 
+C 325.402101 324.526832 326.673985 324 328 324 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 478 324 
+C 479.326015 324 480.597899 324.526832 481.535534 325.464466 
+C 482.473168 326.402101 483 327.673985 483 329 
+C 483 330.326015 482.473168 331.597899 481.535534 332.535534 
+C 480.597899 333.473168 479.326015 334 478 334 
+C 476.673985 334 475.402101 333.473168 474.464466 332.535534 
+C 473.526832 331.597899 473 330.326015 473 329 
+C 473 327.673985 473.526832 326.402101 474.464466 325.464466 
+C 475.402101 324.526832 476.673985 324 478 324 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 628 324 
+C 629.326016 324 630.597899 324.526832 631.535534 325.464466 
+C 632.473168 326.402101 633 327.673985 633 329 
+C 633 330.326015 632.473168 331.597899 631.535534 332.535534 
+C 630.597899 333.473168 629.326016 334 628 334 
+C 626.673984 334 625.402101 333.473168 624.464466 332.535534 
+C 623.526832 331.597899 623 330.326015 623 329 
+C 623 327.673985 623.526832 326.402101 624.464466 325.464466 
+C 625.402101 324.526832 626.673984 324 628 324 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 778 324 
+C 779.326016 324 780.597899 324.526832 781.535534 325.464466 
+C 782.473168 326.402101 783 327.673985 783 329 
+C 783 330.326015 782.473168 331.597899 781.535534 332.535534 
+C 780.597899 333.473168 779.326016 334 778 334 
+C 776.673984 334 775.402101 333.473168 774.464466 332.535534 
+C 773.526832 331.597899 773 330.326015 773 329 
+C 773 327.673985 773.526832 326.402101 774.464466 325.464466 
+C 775.402101 324.526832 776.673984 324 778 324 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 856 337 
+L 1170 337 
+L 1170 345 
+L 856 345 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #e2e9ed"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 856 404 
+L 1170 404 
+L 1170 412 
+L 856 412 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #e2e9ed"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 856 404 
+L 953.34 404 
+L 953.34 412 
+L 856 412 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 16 430 
+L 1184 430 
+L 1184 607 
+L 16 607 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #f5f8fa"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 339.996094 506 
+Q 401.996337 506 460.642479 506 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 455.042479 503.2 
+L 460.642479 506 
+L 455.042479 508.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #8a9faa; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 489.996094 506 
+Q 551.996337 506 610.642479 506 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 605.042479 503.2 
+L 610.642479 506 
+L 605.042479 508.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 639.996094 506 
+Q 701.996337 506 760.642479 506 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 755.042479 503.2 
+L 760.642479 506 
+L 755.042479 508.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 328 501 
+C 329.326015 501 330.597899 501.526832 331.535534 502.464466 
+C 332.473168 503.402101 333 504.673985 333 506 
+C 333 507.326015 332.473168 508.597899 331.535534 509.535534 
+C 330.597899 510.473168 329.326015 511 328 511 
+C 326.673985 511 325.402101 510.473168 324.464466 509.535534 
+C 323.526832 508.597899 323 507.326015 323 506 
+C 323 504.673985 323.526832 503.402101 324.464466 502.464466 
+C 325.402101 501.526832 326.673985 501 328 501 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 478 501 
+C 479.326015 501 480.597899 501.526832 481.535534 502.464466 
+C 482.473168 503.402101 483 504.673985 483 506 
+C 483 507.326015 482.473168 508.597899 481.535534 509.535534 
+C 480.597899 510.473168 479.326015 511 478 511 
+C 476.673985 511 475.402101 510.473168 474.464466 509.535534 
+C 473.526832 508.597899 473 507.326015 473 506 
+C 473 504.673985 473.526832 503.402101 474.464466 502.464466 
+C 475.402101 501.526832 476.673985 501 478 501 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 628 501 
+C 629.326016 501 630.597899 501.526832 631.535534 502.464466 
+C 632.473168 503.402101 633 504.673985 633 506 
+C 633 507.326015 632.473168 508.597899 631.535534 509.535534 
+C 630.597899 510.473168 629.326016 511 628 511 
+C 626.673984 511 625.402101 510.473168 624.464466 509.535534 
+C 623.526832 508.597899 623 507.326015 623 506 
+C 623 504.673985 623.526832 503.402101 624.464466 502.464466 
+C 625.402101 501.526832 626.673984 501 628 501 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 778 501 
+C 779.326016 501 780.597899 501.526832 781.535534 502.464466 
+C 782.473168 503.402101 783 504.673985 783 506 
+C 783 507.326015 782.473168 508.597899 781.535534 509.535534 
+C 780.597899 510.473168 779.326016 511 778 511 
+C 776.673984 511 775.402101 510.473168 774.464466 509.535534 
+C 773.526832 508.597899 773 507.326015 773 506 
+C 773 504.673985 773.526832 503.402101 774.464466 502.464466 
+C 775.402101 501.526832 776.673984 501 778 501 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 856 530 
+L 1170 530 
+L 1170 538 
+L 856 538 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #e2e9ed"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 856 530 
+L 899.557466 530 
+L 899.557466 538 
+L 856 538 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 339.996094 702 
+Q 401.996337 702 460.642479 702 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 455.042479 699.2 
+L 460.642479 702 
+L 455.042479 704.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 489.996094 702 
+Q 551.996337 702 610.642479 702 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 605.042479 699.2 
+L 610.642479 702 
+L 605.042479 704.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #8a9faa; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 639.996094 702 
+Q 701.996337 702 760.642479 702 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 755.042479 699.2 
+L 760.642479 702 
+L 755.042479 704.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 328 697 
+C 329.326015 697 330.597899 697.526832 331.535534 698.464466 
+C 332.473168 699.402101 333 700.673984 333 702 
+C 333 703.326016 332.473168 704.597899 331.535534 705.535534 
+C 330.597899 706.473168 329.326015 707 328 707 
+C 326.673985 707 325.402101 706.473168 324.464466 705.535534 
+C 323.526832 704.597899 323 703.326016 323 702 
+C 323 700.673984 323.526832 699.402101 324.464466 698.464466 
+C 325.402101 697.526832 326.673985 697 328 697 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 478 697 
+C 479.326015 697 480.597899 697.526832 481.535534 698.464466 
+C 482.473168 699.402101 483 700.673984 483 702 
+C 483 703.326016 482.473168 704.597899 481.535534 705.535534 
+C 480.597899 706.473168 479.326015 707 478 707 
+C 476.673985 707 475.402101 706.473168 474.464466 705.535534 
+C 473.526832 704.597899 473 703.326016 473 702 
+C 473 700.673984 473.526832 699.402101 474.464466 698.464466 
+C 475.402101 697.526832 476.673985 697 478 697 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 628 697 
+C 629.326016 697 630.597899 697.526832 631.535534 698.464466 
+C 632.473168 699.402101 633 700.673984 633 702 
+C 633 703.326016 632.473168 704.597899 631.535534 705.535534 
+C 630.597899 706.473168 629.326016 707 628 707 
+C 626.673984 707 625.402101 706.473168 624.464466 705.535534 
+C 623.526832 704.597899 623 703.326016 623 702 
+C 623 700.673984 623.526832 699.402101 624.464466 698.464466 
+C 625.402101 697.526832 626.673984 697 628 697 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 778 697 
+C 779.326016 697 780.597899 697.526832 781.535534 698.464466 
+C 782.473168 699.402101 783 700.673984 783 702 
+C 783 703.326016 782.473168 704.597899 781.535534 705.535534 
+C 780.597899 706.473168 779.326016 707 778 707 
+C 776.673984 707 775.402101 706.473168 774.464466 705.535534 
+C 773.526832 704.597899 773 703.326016 773 702 
+C 773 700.673984 773.526832 699.402101 774.464466 698.464466 
+C 775.402101 697.526832 776.673984 697 778 697 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 856 691 
+L 1170 691 
+L 1170 699 
+L 856 699 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #8a9faa"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 856 758 
+L 1091.5 758 
+L 1091.5 766 
+L 856 766 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 16 822 
+L 1184 822 
+L 1184 999 
+L 16 999 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #f5f8fa"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 339.996094 898 
+Q 401.996337 898 460.642479 898 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 455.042479 895.2 
+L 460.642479 898 
+L 455.042479 900.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 489.996094 898 
+Q 551.996337 898 610.642479 898 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 605.042479 895.2 
+L 610.642479 898 
+L 605.042479 900.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 639.996094 898 
+Q 701.996337 898 760.642479 898 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 755.042479 895.2 
+L 760.642479 898 
+L 755.042479 900.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #8a9faa; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 328 893 
+C 329.326015 893 330.597899 893.526832 331.535534 894.464466 
+C 332.473168 895.402101 333 896.673984 333 898 
+C 333 899.326016 332.473168 900.597899 331.535534 901.535534 
+C 330.597899 902.473168 329.326015 903 328 903 
+C 326.673985 903 325.402101 902.473168 324.464466 901.535534 
+C 323.526832 900.597899 323 899.326016 323 898 
+C 323 896.673984 323.526832 895.402101 324.464466 894.464466 
+C 325.402101 893.526832 326.673985 893 328 893 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 478 893 
+C 479.326015 893 480.597899 893.526832 481.535534 894.464466 
+C 482.473168 895.402101 483 896.673984 483 898 
+C 483 899.326016 482.473168 900.597899 481.535534 901.535534 
+C 480.597899 902.473168 479.326015 903 478 903 
+C 476.673985 903 475.402101 902.473168 474.464466 901.535534 
+C 473.526832 900.597899 473 899.326016 473 898 
+C 473 896.673984 473.526832 895.402101 474.464466 894.464466 
+C 475.402101 893.526832 476.673985 893 478 893 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 628 893 
+C 629.326016 893 630.597899 893.526832 631.535534 894.464466 
+C 632.473168 895.402101 633 896.673984 633 898 
+C 633 899.326016 632.473168 900.597899 631.535534 901.535534 
+C 630.597899 902.473168 629.326016 903 628 903 
+C 626.673984 903 625.402101 902.473168 624.464466 901.535534 
+C 623.526832 900.597899 623 899.326016 623 898 
+C 623 896.673984 623.526832 895.402101 624.464466 894.464466 
+C 625.402101 893.526832 626.673984 893 628 893 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 778 893 
+C 779.326016 893 780.597899 893.526832 781.535534 894.464466 
+C 782.473168 895.402101 783 896.673984 783 898 
+C 783 899.326016 782.473168 900.597899 781.535534 901.535534 
+C 780.597899 902.473168 779.326016 903 778 903 
+C 776.673984 903 775.402101 902.473168 774.464466 901.535534 
+C 773.526832 900.597899 773 899.326016 773 898 
+C 773 896.673984 773.526832 895.402101 774.464466 894.464466 
+C 775.402101 893.526832 776.673984 893 778 893 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 856 922 
+L 1170 922 
+L 1170 930 
+L 856 930 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #e2e9ed"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 856 922 
+L 1001.696 922 
+L 1001.696 930 
+L 856 930 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 339.996094 1094 
+Q 401.996337 1094 460.642479 1094 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 455.042479 1091.2 
+L 460.642479 1094 
+L 455.042479 1096.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_54">
+    <path d="M 489.996094 1094 
+Q 551.996337 1094 610.642479 1094 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 605.042479 1091.2 
+L 610.642479 1094 
+L 605.042479 1096.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #326a9d; stroke: #326a9d; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_55">
+    <path d="M 639.996094 1094 
+Q 701.996337 1094 760.642479 1094 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 755.042479 1091.2 
+L 760.642479 1094 
+L 755.042479 1096.8 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #8a9faa; stroke: #8a9faa; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 328 1089 
+C 329.326015 1089 330.597899 1089.526832 331.535534 1090.464466 
+C 332.473168 1091.402101 333 1092.673984 333 1094 
+C 333 1095.326016 332.473168 1096.597899 331.535534 1097.535534 
+C 330.597899 1098.473168 329.326015 1099 328 1099 
+C 326.673985 1099 325.402101 1098.473168 324.464466 1097.535534 
+C 323.526832 1096.597899 323 1095.326016 323 1094 
+C 323 1092.673984 323.526832 1091.402101 324.464466 1090.464466 
+C 325.402101 1089.526832 326.673985 1089 328 1089 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 478 1089 
+C 479.326015 1089 480.597899 1089.526832 481.535534 1090.464466 
+C 482.473168 1091.402101 483 1092.673984 483 1094 
+C 483 1095.326016 482.473168 1096.597899 481.535534 1097.535534 
+C 480.597899 1098.473168 479.326015 1099 478 1099 
+C 476.673985 1099 475.402101 1098.473168 474.464466 1097.535534 
+C 473.526832 1096.597899 473 1095.326016 473 1094 
+C 473 1092.673984 473.526832 1091.402101 474.464466 1090.464466 
+C 475.402101 1089.526832 476.673985 1089 478 1089 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 628 1089 
+C 629.326016 1089 630.597899 1089.526832 631.535534 1090.464466 
+C 632.473168 1091.402101 633 1092.673984 633 1094 
+C 633 1095.326016 632.473168 1096.597899 631.535534 1097.535534 
+C 630.597899 1098.473168 629.326016 1099 628 1099 
+C 626.673984 1099 625.402101 1098.473168 624.464466 1097.535534 
+C 623.526832 1096.597899 623 1095.326016 623 1094 
+C 623 1092.673984 623.526832 1091.402101 624.464466 1090.464466 
+C 625.402101 1089.526832 626.673984 1089 628 1089 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 778 1089 
+C 779.326016 1089 780.597899 1089.526832 781.535534 1090.464466 
+C 782.473168 1091.402101 783 1092.673984 783 1094 
+C 783 1095.326016 782.473168 1096.597899 781.535534 1097.535534 
+C 780.597899 1098.473168 779.326016 1099 778 1099 
+C 776.673984 1099 775.402101 1098.473168 774.464466 1097.535534 
+C 773.526832 1096.597899 773 1095.326016 773 1094 
+C 773 1092.673984 773.526832 1091.402101 774.464466 1090.464466 
+C 775.402101 1089.526832 776.673984 1089 778 1089 
+z
+" clip-path="url(#p70ec9db258)" style="fill: #ffffff; stroke: #526a79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 500 35 
+L 534 35 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #8a9faa; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 640 35 
+L 674 35 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 24 65 
+L 1176 65 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 282 96 
+L 282 233 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 830 96 
+L 830 233 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 24 253 
+L 1176 253 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 282 273 
+L 282 410 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 830 273 
+L 830 410 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 892.859665 340.5 
+L 902.310315 340.5 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 892.859665 334 
+L 892.859665 347 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 902.310315 334 
+L 902.310315 347 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 24 430 
+L 1176 430 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 282 450 
+L 282 587 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 830 450 
+L 830 587 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 24 607 
+L 1176 607 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 282 627 
+L 282 802 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 830 627 
+L 830 802 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 1091.5 762 
+L 1100.92 762 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 1091.5 755.5 
+L 1091.5 768.5 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 1100.92 755.5 
+L 1100.92 768.5 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 24 822 
+L 1176 822 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 282 842 
+L 282 979 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 830 842 
+L 830 979 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 24 999 
+L 1176 999 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 282 1019 
+L 282 1194 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 830 1019 
+L 830 1194 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 856 1086.5 
+L 1170 1086.5 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 878.294 1086.5 
+L 899.96 1086.5 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 878.294 1080 
+L 878.294 1093 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 899.96 1080 
+L 899.96 1093 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 856 1153.5 
+L 1170 1153.5 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 857.884 1153.5 
+L 871.7 1153.5 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 857.884 1147 
+L 857.884 1160 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 871.7 1147 
+L 871.7 1160 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #326a9d; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 24 1214 
+L 1176 1214 
+" clip-path="url(#p70ec9db258)" style="fill: none; stroke: #dce5e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="28" y="43.36" transform="rotate(-0 28 43.36)">案例与来源</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="306" y="43.36" transform="rotate(-0 306 43.36)">车辆行程示意</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="856" y="43.36" transform="rotate(-0 856 43.36)">研究数据</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #8a9faa" x="545" y="41.84" transform="rotate(-0 545 41.84)">载人</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #326a9d" x="685" y="41.84" transform="rotate(-0 685 41.84)">空驶</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="28" y="115.36" transform="rotate(-0 28 115.36)">家庭配司机实验</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="28" y="147.84" transform="rotate(-0 28 147.84)">真人司机模拟无人驾驶</text>
+   </g>
+   <g id="text_8">
+    <a target="_blank" rel="noopener" xlink:href="https://escholarship.org/content/qt1dh6z6kc/qt1dh6z6kc_noSplash_c349233e13a020d983b2bbc6f37fa2c2.pdf?t=s93l6x#page=68" target="_blank">
+     <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #326a9d" x="28" y="185.84" transform="rotate(-0 28 185.84)">湾区13户 · 总里程+83% ↗</text>
+    </a>
+   </g>
+   <g id="text_9">
+    <a target="_blank" rel="noopener" xlink:href="https://rosap.ntl.bts.gov/view/dot/65477/dot_65477_DS1.pdf#page=22" target="_blank">
+     <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #326a9d" x="28" y="214.84" transform="rotate(-0 28 214.84)">萨克拉门托43户 · +60% ↗</text>
+    </a>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #8a9faa" x="403" y="133.84" transform="rotate(-0 403 133.84)">送家人</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #326a9d" x="553" y="133.84" transform="rotate(-0 553 133.84)">空车返回</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #326a9d" x="703" y="133.84" transform="rotate(-0 703 133.84)">无人乘坐</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="328" y="187.84" transform="rotate(-0 328 187.84)">家</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="478" y="187.84" transform="rotate(-0 478 187.84)">家人目的地</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="628" y="187.84" transform="rotate(-0 628 187.84)">家</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="778" y="187.84" transform="rotate(-0 778 187.84)">取送物品</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="306" y="228.84" transform="rotate(-0 306 228.84)">接送、代办；车内只有司机时计为空驶</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="856" y="113.84" transform="rotate(-0 856 113.84)">空驶占实验期间车辆总里程</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="856" y="147.84" transform="rotate(-0 856 147.84)">13户</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #326a9d" x="1170" y="150.5" transform="rotate(-0 1170 150.5)">约9%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="856" y="214.84" transform="rotate(-0 856 214.84)">43户</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #326a9d" x="1170" y="217.5" transform="rotate(-0 1170 217.5)">约18%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="28" y="292.36" transform="rotate(-0 28 292.36)">家人轮流用一辆车</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="28" y="324.84" transform="rotate(-0 28 324.84)">家庭出行与车辆调度仿真</text>
+   </g>
+   <g id="text_25">
+    <a target="_blank" rel="noopener" xlink:href="https://vtechworks.lib.vt.edu/handle/10919/82529" target="_blank">
+     <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #326a9d" x="28" y="361.67" transform="rotate(-0 28 361.67)">亚特兰大 · Zhang 2018 ↗</text>
+    </a>
+   </g>
+   <g id="text_26">
+    <a target="_blank" rel="noopener" xlink:href="https://www.matsim.org/conferences/mum2022/abstracts/Moliner_EtAl_MUM_2022_Abstract.pdf#page=2" target="_blank">
+     <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #326a9d" x="28" y="391.84" transform="rotate(-0 28 391.84)">蒙特利尔 · Moliner 2022 ↗</text>
+    </a>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #8a9faa" x="403" y="310.84" transform="rotate(-0 403 310.84)">送家人甲</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #326a9d" x="553" y="310.84" transform="rotate(-0 553 310.84)">去接家人</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #8a9faa" x="703" y="310.84" transform="rotate(-0 703 310.84)">送家人乙</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="328" y="364.84" transform="rotate(-0 328 364.84)">家</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="478" y="364.84" transform="rotate(-0 478 364.84)">甲的单位</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="628" y="364.84" transform="rotate(-0 628 364.84)">接家人乙</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="778" y="364.84" transform="rotate(-0 778 364.84)">乙的目的地</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="306" y="405.84" transform="rotate(-0 306 405.84)">把车送给下一位家人使用的路段计为空驶</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="856" y="290.84" transform="rotate(-0 856 290.84)">空驶占各模型全部车辆总里程</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="856" y="324.84" transform="rotate(-0 856 324.84)">亚特兰大</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #326a9d" x="1170" y="327.5" transform="rotate(-0 1170 327.5)">约12%—15%</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="856" y="391.84" transform="rotate(-0 856 391.84)">蒙特利尔</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #326a9d" x="1170" y="394.5" transform="rotate(-0 1170 394.5)">31%</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="28" y="469.36" transform="rotate(-0 28 469.36)">送人后去别处停车</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="28" y="501.84" transform="rotate(-0 28 501.84)">停车选择与路网仿真</text>
+   </g>
+   <g id="text_42">
+    <a target="_blank" rel="noopener" xlink:href="https://caee.webhost.utexas.edu/prof/bhat/ABSTRACTS/Empty_Trips.pdf#page=11" target="_blank">
+     <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #326a9d" x="28" y="539.84" transform="rotate(-0 28 539.84)">达拉斯 · Mondal等 ↗</text>
+    </a>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #8a9faa" x="403" y="487.84" transform="rotate(-0 403 487.84)">送车主</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #326a9d" x="553" y="487.84" transform="rotate(-0 553 487.84)">去停车</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #326a9d" x="703" y="487.84" transform="rotate(-0 703 487.84)">返回接人</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="328" y="541.84" transform="rotate(-0 328 541.84)">家</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="478" y="541.84" transform="rotate(-0 478 541.84)">公司</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="628" y="541.84" transform="rotate(-0 628 541.84)">停车处／家</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="778" y="541.84" transform="rotate(-0 778 541.84)">公司</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="306" y="582.84" transform="rotate(-0 306 582.84)">开去停车和从停车处返回，两程均计空驶</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="856" y="467.84" transform="rotate(-0 856 467.84)">停车往返空驶占无人车总里程</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="856" y="517.84" transform="rotate(-0 856 517.84)">达拉斯</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #326a9d" x="1170" y="520.5" transform="rotate(-0 1170 520.5)">约14%</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="856" y="576.21" transform="rotate(-0 856 576.21)">空驶1,872万／总计13,495万英里</text>
+   </g>
+   <g id="text_55">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="28" y="646.36" transform="rotate(-0 28 646.36)">车主上班，车辆接单</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="28" y="678.84" transform="rotate(-0 28 678.84)">私人车对外服务与合乘模型</text>
+   </g>
+   <g id="text_57">
+    <a target="_blank" rel="noopener" xlink:href="https://link.springer.com/article/10.1186/s12544-019-0370-8" target="_blank">
+     <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #326a9d" x="28" y="716.84" transform="rotate(-0 28 716.84)">纽约、巴黎 · Mourad 2019 ↗</text>
+    </a>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #326a9d" x="403" y="683.84" transform="rotate(-0 403 683.84)">去接乘客</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #8a9faa" x="553" y="683.84" transform="rotate(-0 553 683.84)">多人拼车</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #326a9d" x="703" y="683.84" transform="rotate(-0 703 683.84)">返接车主</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="328" y="737.84" transform="rotate(-0 328 737.84)">公司</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="478" y="737.84" transform="rotate(-0 478 737.84)">接客点</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="628" y="737.84" transform="rotate(-0 628 737.84)">下客点</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="778" y="737.84" transform="rotate(-0 778 737.84)">公司</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="306" y="778.84" transform="rotate(-0 306 778.84)">接客、订单间调位、返接车主计为空驶</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="856" y="644.84" transform="rotate(-0 856 644.84)">原本各自乘车，合计100公里</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="856" y="678.84" transform="rotate(-0 856 678.84)">各自乘车</text>
+   </g>
+   <g id="text_68">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #326a9d" x="1170" y="681.5" transform="rotate(-0 1170 681.5)">100公里</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="856" y="745.84" transform="rotate(-0 856 745.84)">多人拼车</text>
+   </g>
+   <g id="text_70">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #326a9d" x="1170" y="748.5" transform="rotate(-0 1170 748.5)">约75—78公里</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="856" y="805.84" transform="rotate(-0 856 805.84)">比较载客＋空驶的总里程</text>
+   </g>
+   <g id="text_72">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="28" y="861.36" transform="rotate(-0 28 861.36)">商业无人出租车</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="28" y="892.813437" transform="rotate(-0 28 892.813437)">Waymo · 加州实际运营</text>
+   </g>
+   <g id="text_74">
+    <a target="_blank" rel="noopener" xlink:href="https://findingspress.org/article/161870-millions-of-trips-waymo-empty-miles-california-s-first-thousand-days-of-commercial-robotaxi-service" target="_blank">
+     <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #326a9d" x="28" y="931.84" transform="rotate(-0 28 931.84)">CPUC数据 · 2023—2025 ↗</text>
+    </a>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #326a9d" x="403" y="879.84" transform="rotate(-0 403 879.84)">调位</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #326a9d" x="553" y="879.84" transform="rotate(-0 553 879.84)">接客</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #8a9faa" x="703" y="879.84" transform="rotate(-0 703 879.84)">载客服务</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="328" y="933.84" transform="rotate(-0 328 933.84)">下客点</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="478" y="933.84" transform="rotate(-0 478 933.84)">调位候客</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="628" y="933.84" transform="rotate(-0 628 933.84)">接客点</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="778" y="933.84" transform="rotate(-0 778 933.84)">下客点</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="306" y="974.84" transform="rotate(-0 306 974.84)">接单前空车行驶、接到订单后去接客</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="856" y="859.84" transform="rotate(-0 856 859.84)">空驶占运营车辆总里程</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="856" y="908.813437" transform="rotate(-0 856 908.813437)">Waymo</text>
+   </g>
+   <g id="text_85">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #326a9d" x="1170" y="912.5" transform="rotate(-0 1170 912.5)">46.4%</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="856" y="968.84" transform="rotate(-0 856 968.84)">2023年8月—2025年12月</text>
+   </g>
+   <g id="text_87">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="28" y="1038.36" transform="rotate(-0 28 1038.36)">无人电动车去充电</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="28" y="1070.84" transform="rotate(-0 28 1070.84)">不同续航与充电设施仿真</text>
+   </g>
+   <g id="text_89">
+    <a target="_blank" rel="noopener" xlink:href="https://pages.cs.wisc.edu/~jphanna/papers/chen2016operations.pdf#page=6" target="_blank">
+     <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #326a9d" x="28" y="1108.84" transform="rotate(-0 28 1108.84)">奥斯汀型路网 · Chen 2016 ↗</text>
+    </a>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #326a9d" x="403" y="1075.84" transform="rotate(-0 403 1075.84)">去充电</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #326a9d" x="553" y="1075.84" transform="rotate(-0 553 1075.84)">去接客</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #8a9faa" x="703" y="1075.84" transform="rotate(-0 703 1075.84)">载客服务</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="328" y="1129.84" transform="rotate(-0 328 1129.84)">下客点</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="478" y="1129.84" transform="rotate(-0 478 1129.84)">充电站</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="628" y="1129.84" transform="rotate(-0 628 1129.84)">接客点</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #18364a" x="778" y="1129.84" transform="rotate(-0 778 1129.84)">下客点</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="306" y="1170.84" transform="rotate(-0 306 1170.84)">全部空驶＝去充电＋接客＋调位</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526a79" x="856" y="1036.84" transform="rotate(-0 856 1036.84)">空驶占车队总里程</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="856" y="1070.84" transform="rotate(-0 856 1070.84)">全部空驶</text>
+   </g>
+   <g id="text_100">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #326a9d" x="1170" y="1073.5" transform="rotate(-0 1170 1073.5)">7.1%—14.0%</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #18364a" x="856" y="1137.84" transform="rotate(-0 856 1137.84)">其中去充电</text>
+   </g>
+   <g id="text_102">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #326a9d" x="1170" y="1140.5" transform="rotate(-0 1170 1140.5)">0.6%—5.0%</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526a79" x="856" y="1197.08" transform="rotate(-0 856 1197.08)">0%</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526a79" x="1013" y="1197.08" transform="rotate(-0 1013 1197.08)">50%</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526a79" x="1170" y="1197.08" transform="rotate(-0 1170 1197.08)">100%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p70ec9db258">
+   <rect x="0" y="0" width="1200" height="1230"/>
+  </clipPath>
+ </defs>
+</svg>
+</figure>
+</div></article></main></div>
+</body>
+</html>

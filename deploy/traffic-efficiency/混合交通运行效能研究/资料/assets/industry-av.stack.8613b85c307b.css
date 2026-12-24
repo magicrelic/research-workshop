@@ -1,0 +1,106 @@
+/* The release grid, training flow and model relationships share one fixed canvas. */
+.brief #systems{container-type:inline-size;--unit:clamp(14px,1.46cqw,16.5px)}
+#systems .cite{white-space:nowrap;line-height:1;vertical-align:.1em}
+#systems .cite a{font-size:12px}
+.av-map .da-stack,.av-map .da-list{gap:4px;padding-block:9px}
+.av-map .da-band{gap:5px}
+/* The badge describes the network boundary. The label always names a driving system. */
+.da-key{display:flex;justify-content:space-between;align-items:center;font-size:clamp(12px,1.2cqw,14px);line-height:1.5;padding-bottom:5px;border-bottom:1px solid var(--line)}
+.da-key span,.da-firm [data-arch]{display:flex;align-items:center;gap:.32em}
+.da-firm [data-arch]{padding-inline:.4em;line-height:1.25;font-weight:500}
+[data-arch]{--ink:#0a665e;--tint:#e0f4ed}
+[data-arch="mod"]{--ink:#905012;--tint:#faebd4}
+[data-arch="unknown"]{--ink:#566b7c;--tint:#eaf0f5}
+[data-arch]::before{
+  content:attr(data-mark);display:grid;place-items:center;border-radius:3px;
+  flex:none;width:1.32em;height:1.32em;font-size:.9em;font-weight:700;line-height:1;
+  background:var(--tint);color:var(--ink)
+}
+.da-firm [data-arch].hit{font-weight:650}
+.av-map .da-firm{grid-template-columns:17fr 26fr 27fr 30fr}
+.av-map .da-earlier{border-top:1px solid var(--line);padding-top:5px;grid-template-columns:17fr 41fr 42fr}
+.da-earlier button{justify-content:center}
+.av-map .da-years~.da-years{border-top:1px dashed var(--line);padding-top:4px}
+.av-map.by-system .da-common.hit{background:var(--bg);box-shadow:inset 0 0 0 1px var(--tone);color:var(--tone)}
+.av-scope{flex:3;display:flex;gap:4px;min-width:0}
+.av-scope button:first-child{border-radius:4px 0 0 4px;background:#e8dffa}
+.av-scope button+button{margin-left:-5px;border-radius:0;border-left-style:dashed}
+.av-scope button:last-child{border-radius:0 4px 4px 0}
+.av-scope button.hit{z-index:1;background:var(--tone)}
+.av-map .da-loop{margin:0;padding:5px 0}
+.av-map .da-note{min-height:calc(3.1em + 15px)}
+#systems .av-map h2{font-size:clamp(16px,1.73cqw,20px);margin:0 auto 0 0;color:#183f5a;line-height:1.4}
+.av-design{--tone:#624099;--edge:#c4b4ed;--bg:#f6f3ff}
+.av-map .av-design button strong{color:inherit;font-size:inherit;font-weight:650}
+.av-map .av-design button span{display:block;font-size:.94em;font-weight:450}
+.av-design [data-module=vlm]{flex-grow:1.47}
+.av-design [data-module=vla]{flex-grow:1.78}
+.av-map .av-design [data-module=wam] span{display:inline;margin-left:1.1em}
+.av-car{display:flex;align-items:center;gap:1em;line-height:1.5;color:#13659c;font-size:.94em;font-weight:650}
+.av-car span{display:none;font-size:.92em;font-weight:500;color:#435e70}
+.by-system .av-car span{display:inline}
+.av-car:before,.av-car:after{content:'';flex:1;border-top:1px dashed #abc7df}
+@container(max-width:985px){
+  .av-map .av-design button strong{font-size:12px;letter-spacing:-.025em}
+  .av-map .da-firm [data-arch]{padding-inline:2px;gap:3px;font-size:12px;letter-spacing:-.018em}
+  .av-map .da-firm b{font-size:12px}
+  .av-map .da-note{font-size:12.5px}
+  .av-map .da-key{font-size:12px}
+  .av-map .da-firm:not(.da-earlier){grid-template-columns:17fr 26fr 26fr 31fr}
+}
+@media(max-height:865px) and (min-width:1024px){
+  .av-map .da-stack,.av-map .da-list{padding-block:5px;gap:3px}
+  .av-map .da-note{padding-block:4px}
+  .av-map .da-loop{padding:3px 0}
+}
+@media(max-height:785px) and (min-width:1024px){
+  .av-map .da-row button,.av-map .da-firm,.av-map .da-note{font-size:13px}
+  .av-map .da-firm button{min-height:22px;padding-block:1px}
+  .av-map .da-row button{min-height:24px}
+  .av-map .da-stack,.av-map .da-list,.av-map .da-band{gap:3px}
+  .av-map .da-years{padding-block:0}
+  .av-map .da-loop{padding-block:1px}
+  .av-map .da-earlier,.av-map .da-years~.da-years{padding-top:2px}
+  .av-map .da-key{padding-bottom:2px}
+  .av-map .da-note{line-height:1.45;padding-block:4px;min-height:calc(2.9em + 10px)}
+}
+#systems table{
+  width:100%;min-width:0;margin:0;table-layout:fixed;border-collapse:collapse;
+  font-size:var(--unit);line-height:1.5;color:#193b51
+}
+#systems table caption{
+  text-align:left;font-size:1.17em;line-height:1.45;color:#13384f;
+  padding:14px 0 10px;font-weight:690;border-top:2px solid #325a71
+}
+#systems table :is(th,td):nth-child(n){
+  border:0;border-bottom:1px solid #d8e4ec;background:none;
+  text-align:left;vertical-align:middle;padding:8px 13px;min-width:0
+}
+#systems table tr th:nth-child(n){font-weight:650;color:#224962;background:#f2f6f9}
+#systems table thead th:nth-child(n){background:#eaf1f6}
+#systems table.av-history{margin-top:28px;line-height:1.5;font-size:clamp(14px,1.38cqw,16px)}
+.av-history col:first-child{width:10%}
+.av-history col:nth-child(2){width:26%}
+.av-history col:nth-child(3){width:28%}
+#systems .av-history tr :is(td,th){padding:7px 11px}
+#systems .av-history td+td{border-left:1px solid #d8e4ec}
+#systems .av-history tbody th{color:#173b54}
+#systems .av-history thead{position:sticky;top:110px;z-index:1;background:#eaf1f6;box-shadow:0 1px 0 #c2d8e6}
+.av-history [data-case] b,.av-early [data-case] b{color:#125782;font-weight:650;margin-right:.2em}
+.av-history [data-case]+[data-case]{margin-top:2px}
+.av-early{display:grid;grid-template-columns:17% 1fr 1fr 1fr;background:#f5f9fb;font-size:clamp(13px,1.28cqw,15px);color:#405e71;line-height:1.55}
+.av-early>div,.av-early>b{padding:9px 12px}
+.av-early>b{color:#183b50}
+.av-system{font-weight:660;color:#163f57;margin-bottom:.3em}
+.av-system .cite{font-weight:400}
+@container(max-width:975px){
+  #systems table :is(th,td):nth-child(n),#systems .av-history tr :is(td,th){padding-inline:7px}
+}
+@container(max-width:860px){
+  .av-history col:first-child{width:11%}
+}
+@container(max-width:770px){
+  .av-early{grid-template-columns:1fr;gap:6px}
+  #systems table :is(th,td):nth-child(n){overflow-wrap:anywhere;padding:5px 3px}
+  #systems .cite{white-space:normal}
+}

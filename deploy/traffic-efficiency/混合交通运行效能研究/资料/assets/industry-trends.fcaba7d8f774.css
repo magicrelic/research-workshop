@@ -1,0 +1,66 @@
+main#main.study:not(.presenting)>article{max-width:1136px}
+.study{--text:#14364c;--green:#006a5d;--blue:#155f93;--rule:#d3e1e8;--light:#eff5f8;--muted:#496577;font-variant-numeric:tabular-nums}
+.study h1{font-size:clamp(1.55rem,2vw,1.95rem);margin:0 0 7px}
+#contents a[aria-current=page].group{color:#165f96;background:#e4eff9;box-shadow:inset 3px 0}
+.study .body>nav{display:flex;position:sticky;top:65px;z-index:2;background:white;gap:30px;border-bottom:1px solid #b6cbd7}
+.study nav a{font-size:1rem;font-weight:650;padding:7px 7px 10px;color:var(--muted);border-bottom:3px solid transparent;text-decoration:none}
+.study nav a:hover,.study nav a[aria-current]{color:var(--green);border-color:currentColor}
+.study .body [id]{scroll-margin-top:125px}
+.study .body :target{background:transparent}
+.study .trend{padding-top:22px}
+.study .trend+.trend{margin-top:50px;border-top:3px solid #214763;padding-top:26px}
+.study .body h2{margin:0;font-size:clamp(1.37rem,2vw,1.9rem);color:var(--text);font-weight:735;line-height:1.55}
+.study .body p{max-width:62em;line-height:1.8;margin:8px 0 18px;font-size:1.055rem}
+.study figure{margin:0}
+.road{display:grid;grid-template-columns:49% 1fr;align-items:center;gap:clamp(22px,2.25vw,38px)}
+.road svg{display:block;width:100%;height:auto}
+.road dl{margin:0}
+.road dl div{border-top:1px solid var(--rule);padding:12px 0}
+.road dl div:last-child{border-bottom:1px solid var(--rule)}
+.road dt{color:var(--green);line-height:1.55;font-weight:700;font-size:1.04rem}
+.road dd{margin:3px 0 0;line-height:1.7;font-size:.965rem}
+.study .origin{color:var(--muted);font-size:.88rem;line-height:1.7;margin:10px 0 21px}
+.study .cite{white-space:nowrap}
+.study .cite a{font-size:.81rem;color:var(--blue);text-decoration:underline;text-underline-offset:2px;text-decoration-color:#a3c2d7}
+.study .cite a:hover{color:var(--green);text-decoration-color:currentColor}
+.study .trend table{table-layout:fixed;font-size:.965rem;min-width:0;line-height:1.72}
+.trend col:first-child{width:15%}
+.trend col:nth-child(2){width:34%}
+.study .trend table :is(th,td):nth-child(n){min-width:0;border:none;border-bottom:1px solid var(--rule);padding:12px 15px}
+.study .trend :is(td,th,dd,p){text-wrap:pretty}
+.study .trend thead th{background:var(--light);color:#305369}
+.study .trend tbody th{color:#184763;background:transparent;font-size:1rem;overflow-wrap:normal}
+.study .trend tbody tr:nth-child(even){background:transparent}
+.study .trend tbody tr:hover{background:#f7fbfc}
+.study .trend strong{color:var(--green);font-weight:670}
+.revenue{border-block:1px solid var(--rule);padding:17px 1.5% 15px;line-height:1.6}
+.study .revenue figcaption{font-size:1rem;color:var(--text);font-weight:650;display:inline-block;margin-bottom:9px}
+.legend{display:inline-flex;align-items:center;gap:7px;margin-left:3%;font-size:.9rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:7px;margin-left:1em}
+.legend:before,.legend span:before{content:"";background:var(--green);width:15px;height:11px}
+.legend span:before{background:#b6cddc}
+.year{display:grid;grid-template-columns:4.4em 1fr;gap:14px;align-items:center;margin:12px 0}
+.year span{color:#234461;font-weight:580}
+.study .year strong{flex:none;white-space:nowrap;font-size:1.08rem;margin-left:10px;color:var(--text)}
+.year>div{display:flex;align-items:center;margin-right:4em}
+.year i{flex-shrink:0;background:var(--green);display:block;height:23px;font-style:normal}
+.year i:has(b){background:#b6cddc;height:34px}
+.year i b{display:block;height:100%;background:var(--green);color:#fff;text-align:center;line-height:34px}
+.study-note{display:flex;justify-content:space-between;margin-top:28px}
+.study-note a{font-size:.94rem;color:var(--blue);text-underline-offset:3px}
+@media(max-width:1150px){
+ .road{grid-template-columns:47% 1fr;gap:18px}
+ .road dl div{padding:9px 0}.road dd{font-size:.9rem}
+ .study .trend table :is(th,td):nth-child(n){padding:10px}
+}
+@media(max-width:850px){
+ .road{grid-template-columns:1fr}
+ .study .trend table,.study .trend tbody,.study .trend tr,.study .trend th,.study .trend td{display:block;width:auto}
+ .study .trend thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}
+ .study .trend table tbody :is(th,td):nth-child(n){border:0;padding:4px 0}
+ .study .trend tbody tr{padding:8px 0;border-top:1px solid var(--rule)}
+ .study .trend tbody th{font-size:1.08rem}
+ .legend{margin:0}.year{gap:6px;grid-template-columns:3.9em 1fr;font-size:.89rem}
+ .year i b{font-size:.78rem}
+}
+@media print{.study nav{display:none}.study tr,.study figure{break-inside:avoid}}

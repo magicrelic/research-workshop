@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>自研、合作与外采 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><link rel="stylesheet" href="assets/industry-style.77f4820b737a.css">
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group" aria-current="page">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading industry "><article>
+<header class="intro"><p class="location"><a href="industry-search.html">市场与技术调研</a>　/　<a href="industry-net.html">网联产业</a></p><h1>自研、合作与外采</h1><nav aria-label="产业专题" class="subnav"><a href="industry-net.html">总览</a><a href="industry-net-1.html">市场结构</a><a href="industry-net-2.html">终端和通信</a><a href="industry-net-3.html" aria-current="page">车企云、座舱与地图</a><a href="industry-net-4.html">交通信息上车</a><a href="industry-net-5.html">跨品牌互联</a><a href="industry-net-6.html">谁为服务付费</a></nav></header>
+<div class="body"><div class="see"><b>专题对照</b><div><a href="industry-makers.html">16 家车企分工</a>　<a href="industry-net-3.html">车机与地图入口</a>　<a href="industry-terminals.html">批量配套与收入</a></div></div><div class="material"><b>专题明细</b><a href="industry-net-3-data-1.html">车机接入 · 11</a><a href="industry-net-3-data-2.html">车型服务 · 52</a><a href="industry-net-3-data-3.html">开发与采购 · 22</a><a href="industry-net-3-data-4.html">分部收入 · 51</a><a href="industry-net-3-data-5.html">双向购销 · 65</a><a href="industry-net-3-data-6.html">上下游明细 · 30</a><a href="industry-search.html">跨专题检索</a></div><div class="paths-nav"><a href="#topic-1">四家车企的自研范围</a><a href="#topic-2">吉利相关业务中，浙江寰福分别向谁买、向谁卖</a><a href="#topic-3">跨品牌合作的证据到哪一步</a></div><h2 id="topic-1">四家车企的自研范围</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>车企</th>
+<th>自己掌握的部分</th>
+<th>同一业务中能查到的外部角色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>理想</td>
+<td>Li Halo OS 从 2021 年开始自研，2024 年首次量产部署，2025 年 3 月开源。理想同学由自研 MindGPT 支持，能调用工具。<a class="source" href="https://www.sec.gov/Archives/edgar/data/1791706/000110465926041705/li-20251231x20f.htm" rel="noopener noreferrer" target="_blank" title="理想汽车 2025财年年度报告">[1]</a></td>
+<td>车企列举调用美团完成到店取餐，也举出调用车外摄像头扫码缴停车费。对外部服务的调用和对本车硬件的调用分别披露，第三方可用权限仍需逐项查。</td>
+</tr>
+<tr>
+<td>蔚来</td>
+<td>自研 SkyOS 连接座舱、驾驶辅助和车控，支持应用持续更新。<a class="source" href="https://www.sec.gov/Archives/edgar/data/1736541/000110465926041765/nio-20251231x20f.htm" rel="noopener noreferrer" target="_blank" title="蔚来 2025财年年度报告">[2]</a></td>
+<td>ET9 发布时与高德展示基于 SDK 810 的导航能力，包括无灯路口、弯道盲区会车提示。缺各配置的许可和发布记录。<a class="source" href="https://www.crsa.net/news/article/10284" rel="noopener noreferrer" target="_blank" title="高德地图联合蔚来发布全域车道级导航 - 中国道路交通安全网">[3]</a></td>
+</tr>
+<tr>
+<td>小鹏</td>
+<td>XOS 天玑于 2024 年 1 月首搭 X9，同年 5 月发布座舱大模型，7 月向符合条件的车型推送更新，次年扩展多语种语音控制。<a class="source" href="https://www.sec.gov/Archives/edgar/data/1810997/000119312526157849/d36361d20f.htm" rel="noopener noreferrer" target="_blank" title="小鹏汽车 2025财年年度报告">[4]</a></td>
+<td>P7i 2023 年的高德红绿灯服务可在另一条软件分支查到。大众 ID.UNYX 07 的电子电气架构则由小鹏与大众中国科技、CARIAD 中国合作开发。三项披露分属不同项目。<a class="source" href="https://bbs.xiaopeng.com/article/1843187" rel="noopener noreferrer" target="_blank" title="P7i 4.3.0 更新说明 | 小鹏汽车 在线社区">[5]</a> <a class="source" href="https://www.volkswagen-group.com/en/press-releases/volkswagen-group-china-starts-production-of-its-first-locally-developed-zonal-electronic-architecture-20144" rel="noopener noreferrer" target="_blank" title="First locally developed zonal electronic architecture">[6]</a> <a class="source" href="https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-and-volkswagen-group-announce-entry-framework-agreement-ee" rel="noopener noreferrer" target="_blank" title="XPENG and the Volkswagen Group Announce Entry into the Framework Agreement on E/E Architecture Technical Collabo…">[7]</a></td>
+</tr>
+<tr>
+<td>特斯拉</td>
+<td>在控制和信息娱乐软件一节，公司称绝大部分相关软件由内部开发，覆盖大部分用户界面，并持续远程更新。<a class="source" href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm" rel="noopener noreferrer" target="_blank" title="特斯拉 2025财年年度报告">[8]</a></td>
+<td>中国服务页另列车内移动网络、手机热点、标准包与付费包。未给底图和路况采购单价。<a class="source" href="https://www.tesla.cn/support/connectivity" rel="noopener noreferrer" target="_blank" title="车载娱乐服务包 | 特斯拉中国">[9]</a> <a class="source" href="https://www.tesla.cn/support/1-year-premium-connectivity" rel="noopener noreferrer" target="_blank" title="高级车载娱乐服务年包 | 特斯拉中国">[10]</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>在宝马 iX3 长轴距版上，导航由宝马与高德共同开发，语言助手另涉及阿里巴巴和 DeepSeek。供应商披露也有类似分层。亿咖通 Cloudpeak 在 Android Automotive OS 上开发可复用组件，适配高通、芯擎、联发科等硬件平台，集成 Flyme Auto。公司还披露在开源模型上开展汽车任务微调，另开发智能体编排与工具调用能力。<a class="source" href="https://newsroom.bmwgroup.com/global/bmw-ix3-long-wheelbase-advances-toward-world-premiere" rel="noopener noreferrer" target="_blank" title="BMW iX3 Long Wheelbase Advances Toward World Premiere">[11]</a> <a class="source" href="https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/exc-20251231.htm" rel="noopener noreferrer" target="_blank" title="亿咖通 2025财年年度报告">[12]</a></p>
+<h2 id="topic-2">吉利相关业务中，浙江寰福分别向谁买、向谁卖</h2>
+<p>亿咖通在美国披露的 2025 财年年报说明，此前其内部团队提供车联网服务平台运维。2021 年 12 月公司完成在中国内地涉及部分个人数据访问权限的转移。2022 年 1 月起，亿咖通通过框架和后续合同向关联方浙江寰福购买信息托管、系统支持及故障排查等服务，继续履行既有客户合同。亿咖通另向寰福许可相关知识产权、提供技术咨询。<a class="source" href="https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/exc-20251231.htm" rel="noopener noreferrer" target="_blank" title="亿咖通 2025财年年度报告">[12]</a></p>
+<p>万马科技披露的是另一组交易。上海优咔为寰福及其客户提供车联网管理软件、定制开发和运维。2025 年底公告说明，吉利相关品牌业务后续改由浙江远景汽配签约。这里能对上合作主体和工作范围。要把两组交易对应到一批车辆，还差车辆范围、订单编号、服务期和结算明细。<a class="source" href="https://static.cninfo.com.cn/finalpage/2022-09-27/1214681128.PDF#page=3" rel="noopener noreferrer" target="_blank" title="万马科技 2022-042 寰福与上海优咔车联网产品合作框架协议公告 · 第 3 页">[13]</a> <a class="source" href="https://static.cninfo.com.cn/finalpage/2023-12-02/1218494406.PDF#page=3" rel="noopener noreferrer" target="_blank" title="万马科技 2023-041 车联网产品合作框架协议之补充协议公告 · 第 3 页">[14]</a> <a class="source" href="https://static.cninfo.com.cn/finalpage/2025-12-31/1224907657.PDF#page=2" rel="noopener noreferrer" target="_blank" title="万马科技 2025-044 框架协议进展公告（含吉利业务主体变更） · 第 2 页">[15]</a></p>
+<h3>付款方向和年份</h3>
+<p>下表按亿咖通财报原单位列示，金额为千美元。横线沿用原表。<a class="source" href="https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/exc-20251231.htm" rel="noopener noreferrer" target="_blank" title="亿咖通 2025财年年度报告">[12]</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>购买方 → 交付方</th>
+<th>内容</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">2024</th>
+<th style="text-align: right;">2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>亿咖通 → 寰福</td>
+<td>采购原材料、技术开发及平台运维等合计</td>
+<td style="text-align: right;">14,398</td>
+<td style="text-align: right;">3,485</td>
+<td style="text-align: right;">697</td>
+</tr>
+<tr>
+<td>寰福 → 亿咖通</td>
+<td>车载计算平台</td>
+<td style="text-align: right;">148</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>寰福 → 亿咖通</td>
+<td>软件许可</td>
+<td style="text-align: right;">11,292</td>
+<td style="text-align: right;">5,550</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>寰福 → 亿咖通</td>
+<td>平台设计开发服务</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">13,458</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>寰福 → 亿咖通</td>
+<td>其他服务</td>
+<td style="text-align: right;">620</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table></div>
+<p>2025 年亿咖通向寰福采购的 697 千美元，其中 629 千美元计入营业成本，68 千美元计入经营费用。这是会计科目拆分，仍然没有给出单独的平台运维采购金额。</p>
+<h3>谁继续向客户履约</h3>
+<p>亿咖通将流量包和平台维护列入连接服务。公司选择流量供应商、管理流量池、决定向客户收取的价格，并对服务问题承担主要责任。流量包激活后生效，一类合同覆盖首任登记车主持有期，另一类取约定期限和首任持有期中的较短者。收入按估计服务期分摊。<a class="source" href="https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/exc-20251231.htm" rel="noopener noreferrer" target="_blank" title="亿咖通 2025财年年度报告">[12]</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>亿咖通财年</th>
+<th style="text-align: right;">连接服务收入，千美元</th>
+<th style="text-align: right;">其中来自关联方，千美元</th>
+<th style="text-align: right;">全公司收入，千美元</th>
+<th style="text-align: right;">连接服务占公司收入</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2023</td>
+<td style="text-align: right;">31,142</td>
+<td style="text-align: right;">28,139</td>
+<td style="text-align: right;">662,226</td>
+<td style="text-align: right;">4.70%</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">34,112</td>
+<td style="text-align: right;">34,102</td>
+<td style="text-align: right;">771,530</td>
+<td style="text-align: right;">4.42%</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">36,834</td>
+<td style="text-align: right;">36,356</td>
+<td style="text-align: right;">847,858</td>
+<td style="text-align: right;">4.34%</td>
+</tr>
+</tbody>
+</table></div>
+<p>表中关联方一列覆盖多个关联方，不能全部归到寰福。公司连接收入还包括向客户提供的流量，不能直接与向寰福支付的采购额相减计算项目利润。<a class="source" href="https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/exc-20251231.htm" rel="noopener noreferrer" target="_blank" title="亿咖通 2025财年年度报告">[12]</a></p>
+<h2 id="topic-3">跨品牌合作的证据到哪一步</h2>
+<ul>
+<li><strong>车企与车企。</strong> 大众与小鹏的联合项目能确认电子电气架构开发。云平台运营权、软件发布权和单项功能授权仍要分别核对。<a class="source" href="https://www.volkswagen-group.com/en/press-releases/volkswagen-group-china-starts-production-of-its-first-locally-developed-zonal-electronic-architecture-20144" rel="noopener noreferrer" target="_blank" title="First locally developed zonal electronic architecture">[6]</a> <a class="source" href="https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-and-volkswagen-group-announce-entry-framework-agreement-ee" rel="noopener noreferrer" target="_blank" title="XPENG and the Volkswagen Group Announce Entry into the Framework Agreement on E/E Architecture Technical Collabo…">[7]</a></li>
+<li><strong>整车与供应商。</strong> 红旗 E-HS9 有东软的联合开发资料和移远的模组方案。要判断两家供应商是否进入同一年款的全部配置，还需要零件编号和装车记录。<a class="source" href="https://www.neusoft.com/cn/%E7%BA%A2%E6%97%97e-hs9%E4%B8%8A%E5%B8%82%EF%BC%8C%E4%B8%9C%E8%BD%AFc-v2x%E6%99%BA%E8%83%BD%E5%A4%A9%E7%BA%BF%E5%8A%A9%E5%8A%9B%E5%AE%9E%E7%8E%B0%E5%A4%9A%E5%9C%BA%E6%99%AF%E9%A9%BE%E9%A9%B6%E8%BE%85/" rel="noopener noreferrer" target="_blank" title="红旗E-HS9上市，东软C-V2X智能天线助力实现多场景驾驶辅助预警 – 东软集团">[16]</a> <a class="source" href="https://www.quectel.com.cn/news-and-pr/hongqi-e-hs9-quectel-c-v2x-ag15" rel="noopener noreferrer" target="_blank" title="红旗E-HS9搭载AG15模组，实现LTE-V2X商用（2020）">[17]</a></li>
+<li><strong>供应商与供应商。</strong> 斑马披露向整车厂指定的一级供应商交付软件及语音服务，另有采购语音模块并按装车支付版税的合同。两条记录分别对应供货与采购，匿名客户和供应商无法逐车配对。<a class="source" href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=178" rel="noopener noreferrer" target="_blank" title="斑马智能 港交所上市申请版本（2026-03-18） · 第 178 页">[18]</a> <a class="source" href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=182" rel="noopener noreferrer" target="_blank" title="斑马智能 港交所上市申请版本（2026-03-18） · 第 182 页">[19]</a></li>
+<li><strong>车辆与车辆。</strong> <a href="industry-net-5.html">跨品牌协同与场站</a>记录车辆之间的请求、回应、动作和退出。联合开发、同车配套和两车互相协商，分别需要合同、装车记录和实车日志来核实。</li>
+</ul><section class="sources"><h2 id="sources">资料来源</h2><ol><li><a href="https://www.sec.gov/Archives/edgar/data/1791706/000110465926041705/li-20251231x20f.htm" rel="noopener noreferrer" target="_blank">理想汽车 2025财年年度报告</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1736541/000110465926041765/nio-20251231x20f.htm" rel="noopener noreferrer" target="_blank">蔚来 2025财年年度报告</a></li><li><a href="https://www.crsa.net/news/article/10284" rel="noopener noreferrer" target="_blank">高德地图联合蔚来发布全域车道级导航 - 中国道路交通安全网</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1810997/000119312526157849/d36361d20f.htm" rel="noopener noreferrer" target="_blank">小鹏汽车 2025财年年度报告</a></li><li><a href="https://bbs.xiaopeng.com/article/1843187" rel="noopener noreferrer" target="_blank">P7i 4.3.0 更新说明 | 小鹏汽车 在线社区</a></li><li><a href="https://www.volkswagen-group.com/en/press-releases/volkswagen-group-china-starts-production-of-its-first-locally-developed-zonal-electronic-architecture-20144" rel="noopener noreferrer" target="_blank">First locally developed zonal electronic architecture</a></li><li><a href="https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-and-volkswagen-group-announce-entry-framework-agreement-ee" rel="noopener noreferrer" target="_blank">XPENG and the Volkswagen Group Announce Entry into the Framework Agreement on E/E Architecture Technical Collabo…</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm" rel="noopener noreferrer" target="_blank">特斯拉 2025财年年度报告</a></li><li><a href="https://www.tesla.cn/support/connectivity" rel="noopener noreferrer" target="_blank">车载娱乐服务包 | 特斯拉中国</a></li><li><a href="https://www.tesla.cn/support/1-year-premium-connectivity" rel="noopener noreferrer" target="_blank">高级车载娱乐服务年包 | 特斯拉中国</a></li><li><a href="https://newsroom.bmwgroup.com/global/bmw-ix3-long-wheelbase-advances-toward-world-premiere" rel="noopener noreferrer" target="_blank">BMW iX3 Long Wheelbase Advances Toward World Premiere</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/exc-20251231.htm" rel="noopener noreferrer" target="_blank">亿咖通 2025财年年度报告</a></li><li><a href="https://static.cninfo.com.cn/finalpage/2022-09-27/1214681128.PDF#page=3" rel="noopener noreferrer" target="_blank">万马科技 2022-042 寰福与上海优咔车联网产品合作框架协议公告 · 第 3 页</a></li><li><a href="https://static.cninfo.com.cn/finalpage/2023-12-02/1218494406.PDF#page=3" rel="noopener noreferrer" target="_blank">万马科技 2023-041 车联网产品合作框架协议之补充协议公告 · 第 3 页</a></li><li><a href="https://static.cninfo.com.cn/finalpage/2025-12-31/1224907657.PDF#page=2" rel="noopener noreferrer" target="_blank">万马科技 2025-044 框架协议进展公告（含吉利业务主体变更） · 第 2 页</a></li><li><a href="https://www.neusoft.com/cn/%E7%BA%A2%E6%97%97e-hs9%E4%B8%8A%E5%B8%82%EF%BC%8C%E4%B8%9C%E8%BD%AFc-v2x%E6%99%BA%E8%83%BD%E5%A4%A9%E7%BA%BF%E5%8A%A9%E5%8A%9B%E5%AE%9E%E7%8E%B0%E5%A4%9A%E5%9C%BA%E6%99%AF%E9%A9%BE%E9%A9%B6%E8%BE%85/" rel="noopener noreferrer" target="_blank">红旗E-HS9上市，东软C-V2X智能天线助力实现多场景驾驶辅助预警 – 东软集团</a></li><li><a href="https://www.quectel.com.cn/news-and-pr/hongqi-e-hs9-quectel-c-v2x-ag15" rel="noopener noreferrer" target="_blank">红旗E-HS9搭载AG15模组，实现LTE-V2X商用（2020）</a></li><li><a href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=178" rel="noopener noreferrer" target="_blank">斑马智能 港交所上市申请版本（2026-03-18） · 第 178 页</a></li><li><a href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=182" rel="noopener noreferrer" target="_blank">斑马智能 港交所上市申请版本（2026-03-18） · 第 182 页</a></li></ol></section><div class="foot"><a href="industry-search.html">全部数据与案例</a> · <a href="industry-av.html">智驾产业总览</a> · <a href="industry-net-4.html">下一专题　交通信息上车</a></div></div></article></main></div>
+</body>
+</html>

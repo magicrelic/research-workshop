@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>2.4 网联技术、标准与应用 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><style>.body .cite{font-size:1rem;white-space:nowrap;margin-left:.16em}
+.group[aria-current]{background:#e5eef6;color:var(--blue);box-shadow:inset 3px 0 var(--blue)}
+.body .numeric :is(th,td){min-width:0;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.body .numeric th:first-child{text-align:left;min-width:6em}
+.body .data-section{margin:20px 0 28px}
+.body .data-section>h4,.body .data-section>h5{margin:0 0 12px;color:var(--blue);font-size:1.05rem;line-height:1.6;font-weight:650}
+.body .numeric td:last-child{font-weight:650;color:var(--teal)}
+.body .distance :is(th,td){font-size:clamp(13px,1.06vw,16px);padding-inline:clamp(5px,.65vw,12px)}
+.body .distance thead th:last-child{white-space:normal;width:9em}
+.delay{max-width:1000px;margin:24px auto;text-align:center;font-variant-numeric:tabular-nums}
+.delay figcaption{font-weight:650;font-size:1.1em}
+.delay svg{width:100%;text-anchor:middle;fill:#415d73;font:16px var(--sans)}
+.delay fieldset,.delay .key{display:inline-flex;gap:12px;align-items:center;margin:16px 12px;border:none;padding:0}
+.delay input{accent-color:var(--blue);margin:0 -7px 0 0}
+.delay label{cursor:pointer}
+.delay legend{float:left;margin-right:12px;color:var(--muted)}
+.delay .key span:before{content:"";display:inline-block;width:.82em;height:.82em;margin-right:.4em;background:#225c86}
+.delay .key span+span:before{background:#087565}
+.delay:has(#peak:checked) .when-3,.delay:has(#off:checked) .when-1{display:none}
+.following:has(#wide:checked) .w30,.following:has(#narrow:checked) .w60{display:none}
+
+.delay svg text{stroke:white;stroke-width:3.5px;paint-order:stroke fill}
+
+.routing .allocations{display:flex;flex-wrap:wrap;gap:8px 22px;margin:20px 0;border-bottom:1px solid var(--line)}
+.routing button{background:transparent;padding:6px 2px;border:none;color:var(--blue);border-bottom:3px solid transparent}
+.routing button[aria-pressed=true]{border-bottom-color:var(--teal);color:var(--teal);font-weight:700}
+.routing input{width:min(44%,420px);accent-color:var(--teal);vertical-align:middle;margin:0 12px}
+.routing output{font-variant-numeric:tabular-nums;color:var(--teal);font-weight:650}
+.body .routing th{white-space:normal}
+</style><style>.body .behavior-section{
+  --human:#bc353b;--auto:#007563;--total:#245c91;
+  --axis:#4d6474;--grid:#dce6eb;--guide:#b8cbd4;
+  margin:24px 0 44px;font-variant-numeric:tabular-nums
+}
+.body .behavior-section:target,.body .behavior-section figure:target{background:transparent}
+.body .behavior-section h2{font-size:clamp(22px,1.75vw,27px);margin:0 0 20px;line-height:1.45}
+.body .behavior-section figure{margin:0;min-width:0;padding:0;break-inside:avoid}
+.body .behavior-section figure:target figcaption{color:var(--auto)}
+.behavior-section figcaption{font-size:clamp(19px,1.6vw,22px);font-weight:700;line-height:1.5}
+.body .behavior-section figure+figure{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.body .behavior-section :is(.readout,.interpretation){margin:9px 0 0;max-width:none;color:var(--muted);font-size:16px;line-height:1.75}
+.body .behavior-section .interpretation{color:var(--ink)}
+.behavior-section .plot-key{display:flex;align-items:center;flex-wrap:wrap;gap:4px 22px;margin:10px 0 6px;font-size:15px;color:var(--axis)}
+.behavior-section .plot-key:not(.pair-key) span:first-child{margin-right:auto}
+.behavior-section .plot-key span{white-space:nowrap}
+.behavior-section .series-key{justify-content:flex-end;gap:5px 25px;margin-bottom:0}
+.behavior-section .plot-wrap{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.behavior-section svg{display:block;width:100%;min-width:890px;height:auto;fill:var(--ink);font:16px var(--sans);font-variant-numeric:tabular-nums}
+.behavior-section :is(.grid,.zero,.split,.stem,.guide,.trace){fill:none;stroke:var(--grid);stroke-width:1;vector-effect:non-scaling-stroke}
+.behavior-section .zero{stroke:#536e83;stroke-width:1.8}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .zero{stroke:var(--human)}
+.behavior-section :is(.axis,.baseline,.sample-name){font-weight:650;font-size:17px}
+.behavior-section :is(.tick,.original,.unit,.category){fill:var(--axis)}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .baseline{fill:var(--human)}
+.behavior-section .unit{font-size:15px}
+.behavior-section .category{font-weight:500}
+.behavior-section .split{stroke-dasharray:4 5;stroke:var(--guide)}
+.behavior-section .sample{cursor:pointer;color:var(--axis)}
+.body .behavior-section .auto{color:var(--auto)}
+.body .behavior-section .human{color:var(--human)}
+.body .behavior-section .total{color:var(--total)}
+.behavior-section text:is(.auto,.human,.total),.behavior-section .pair-name{fill:currentColor;font-weight:600}
+.behavior-section .pair-name{font-size:18px}
+.behavior-section .pair-key{justify-content:flex-end;font-size:16px;font-weight:600}
+.body .behavior-section .network-note{border-left:3px solid var(--total);padding:5px 12px;background:#f1f6fa}
+.body .behavior-section .network-note strong{color:var(--total)}
+.behavior-section .target{fill:transparent}
+.behavior-section .sample:is(:hover,:focus-visible) .target{fill:var(--blue);fill-opacity:.055}
+.behavior-section .sample .stem{stroke:currentColor;stroke-width:2;stroke-opacity:.5}
+.behavior-section .symbol{fill:currentColor;stroke:#fff;stroke-width:1.4}
+.behavior-section .symbol.open{fill:white;stroke:currentColor;stroke-width:2.6}
+.behavior-section .value{font-weight:700;font-size:17px;fill:currentColor;stroke:#fff;stroke-width:4px;paint-order:stroke fill;stroke-linejoin:round}
+.behavior-section .citation,.behavior-section .series-link b{fill:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.behavior-section .sample:hover .sample-name{fill:var(--auto)}
+.behavior-section .series-link{display:inline-flex;align-items:center;gap:6px;font-weight:600;text-decoration:none;white-space:nowrap}
+.behavior-section .series-link:hover{text-decoration:underline}
+.behavior-section .series-link i{height:0;width:36px;border-top:3px solid;position:relative}
+.behavior-section .series-link i:before{content:"";position:absolute;top:-7px;left:12px;width:11px;height:11px;background:currentColor;border-radius:50%}
+.behavior-section .human i:before{border-radius:0}
+.behavior-section .discrete i{border-color:transparent;width:16px}
+.behavior-section .discrete i:before{left:2px}
+.behavior-section .trace{stroke:currentColor;stroke-width:2.8;stroke-linejoin:round}
+.behavior-section .curve{pointer-events:none}
+.behavior-section .probe{cursor:crosshair}
+.behavior-section .guide{visibility:hidden;stroke:#37748c;stroke-opacity:.55;stroke-dasharray:4 4}
+.behavior-section .active .guide{visibility:visible}
+.behavior-section .rate-values{display:flex;justify-content:center;align-items:baseline;gap:8px 30px;flex-wrap:wrap;padding:10px 15px;background:#edf5f8;font-size:16px}
+.behavior-section .rate-values b{font-size:18px;margin-left:4px}
+.body .evidence-refs{list-style:none;margin:0;padding:0}
+.body .evidence-refs li{display:grid;grid-template-columns:42px 1fr auto;gap:10px;align-items:baseline;max-width:none;margin:0;padding:16px 10px;border-top:1px solid var(--line);font-size:16px;line-height:1.7}
+.body .evidence-refs li:target{background:#eaf5f2;box-shadow:inset 3px 0 var(--auto)}
+.body .evidence-refs p{max-width:none;color:var(--muted);margin:3px 0 0}
+.behavior-section .ref-no{color:var(--blue);font-weight:700}
+.behavior-section .ref-back{display:grid;gap:5px;min-width:6em;text-align:right;white-space:nowrap}
+@media(max-width:760px){
+  .body .evidence-refs li{grid-template-columns:32px 1fr;padding:14px 4px}
+  .behavior-section .ref-back{grid-column:2;display:flex;gap:16px}
+  .behavior-section .plot-key{gap:5px 15px}
+}
+.body .link-study{--slate:#5d7489;--sea:#007563;--navy:#245c91;margin-bottom:36px}
+.body .link-study h2{margin-bottom:15px}
+.body .link-study p{max-width:none;margin:14px 0;line-height:1.85}
+.body .link-study .finding{background:#eff5f9;padding:12px 16px;color:#1c4965}
+.body .link-study .cite{color:var(--navy);font-weight:600;font-size:.94em;white-space:nowrap}
+.link-study .slate{color:var(--slate)}
+.link-study .navy{color:var(--navy)}
+.link-study .assist{color:var(--sea)}
+.link-study .driver{color:var(--human)}
+.link-study .table-scroll{margin:14px 0 18px}
+.link-study .matrix{table-layout:fixed;min-width:680px;font-size:16px}
+.link-study .matrix td b{display:block;color:var(--navy);margin-bottom:3px}
+.link-study .matrix th:first-child{width:17%}
+.link-study .matrix td{padding:18px 20px}
+.link-study .matrix tbody th{vertical-align:middle;text-align:center;font-size:20px}
+.link-study .matrix td b{font-size:18px}
+.link-study .matrix tbody tr:first-child b{color:var(--human)}
+.link-study .matrix tbody tr:last-child b{color:var(--sea)}
+.link-study .scenario-table,.link-study .stock-table,.link-study .usage-table{font-size:16px}
+.link-study .scenario-table{min-width:760px}
+.link-study .scenario-table td,.link-study .scenario-table thead th:not(:first-child){text-align:center}
+.link-study .scenario-table strong,.link-study .stock-table strong,.link-study .usage-table strong{color:var(--navy);white-space:nowrap;font-size:20px}
+.link-study .scenario-table tbody tr:nth-child(2){background:#f0f6fb}
+.link-study .stock-table th:first-child{width:24%}
+.link-study .stock-table td:nth-child(2),.link-study .stock-table td:nth-child(3){white-space:nowrap}
+.link-study .usage-table th:first-child{width:36%}
+.link-study .usage-table td:nth-child(2){text-align:center;min-width:145px}
+.link-study .calculation{padding:16px 20px;border-left:3px solid var(--navy);background:#f2f6fa}
+.body .link-study .calculation p{margin:6px 0}
+.body .link-study .evidence-refs p{margin:2px 0 0;line-height:1.65}
+.link-study .bars{--wide:clamp(181px,17vw,234px);--indicator:clamp(165px,15vw,206px);--last:105px;min-width:710px;font-size:16px}
+.link-study .baxis,.link-study .bgroup,.link-study .bitem{display:grid;align-items:center}
+.link-study .baxis{grid-template-columns:var(--wide) var(--indicator) 1fr var(--last);color:var(--muted);font-size:14px;padding:5px 0 9px}
+.link-study .baxis div{display:flex;justify-content:space-between}
+.link-study .baxis div span{width:0;display:flex;justify-content:center;white-space:nowrap}
+.link-study .baxis span:last-child{text-align:right}
+.link-study .bgroup{grid-template-columns:var(--wide) 1fr;border-top:1px solid var(--line);padding:10px 0}
+.link-study .bgroup:last-child{border-bottom:1px solid var(--line)}
+.link-study .bgroup>div:first-child{font-weight:600;padding-right:12px;line-height:1.6}
+.link-study .bgroup small{display:block;font-size:14px;color:var(--muted);font-weight:400}
+.link-study .bitem{grid-template-columns:var(--indicator) 1fr var(--last);min-height:38px}
+.link-study .bitem span{color:var(--ink)}
+.link-study .bitem b{text-align:right;font-size:17px}
+.link-study .btrack{height:17px;background:repeating-linear-gradient(to right,#d5e1e9 0 1px,transparent 1px 25%),#eef3f7;border-right:1px solid #d5e1e9}
+.link-study .bound i{position:relative}
+.link-study .bound i:after{content:"";position:absolute;left:100%;border:solid transparent;border-width:8.5px 0 8.5px 10px;border-left-color:currentColor}
+.link-study .btrack i{display:block;background:currentColor;height:100%}
+.link-study .network-table{table-layout:fixed;min-width:820px;font-size:16px;line-height:1.75}
+.link-study .network-table :is(td,th){padding:17px 16px;vertical-align:top}
+.link-study .network-table td b{font-weight:650;color:var(--navy)}
+.link-study .technology-table{min-width:1050px}
+.link-study .technology-table th:first-child{width:18%}
+.link-study .technology-table thead th:nth-child(2){width:28%}
+.link-study .technology-table thead th:nth-child(3){width:31%}
+.link-study .technology-table tbody td:nth-child(2){vertical-align:middle}
+.message-paths{display:grid;gap:15px}
+.message-direct{display:grid;grid-template-columns:76px minmax(82px,1fr) 76px;align-items:center;gap:10px}
+.message-node{display:grid;place-content:center;min-height:43px;padding:7px 4px;border:1px solid #bdd0dd;border-radius:4px;background:white;color:#234b65;text-align:center;font-size:15px;line-height:1.5;white-space:nowrap}
+.message-link{display:grid;gap:5px;align-self:center;color:#245c91;text-align:center;font-size:14px;line-height:1.3;white-space:nowrap}
+.message-link i{position:relative;display:block;margin:0 4px 8px 0;border-top:2px solid #497595}
+.message-link i:after{content:"";position:absolute;right:-5px;top:-5px;border-left:7px solid #497595;border-top:4px solid transparent;border-bottom:4px solid transparent}
+.message-cloud{display:grid;grid-template-columns:minmax(60px,1fr) 18px minmax(89px,1.4fr) 18px minmax(68px,1fr);align-items:center;gap:4px}
+.message-cloud .message-node{min-height:62px}
+.message-relay{background:#e8f1f8;color:#245c91}
+.message-cloud>i{font-style:normal;font-size:22px;color:#497595;text-align:center}
+.link-study .application-table th:first-child{width:14%}
+.link-study .application-table thead th:nth-child(2){width:25%}
+.link-study .application-table thead th:nth-child(3){width:34%}
+.link-study .deployment-table th:first-child{width:18%}
+.link-study .deployment-table thead th:nth-child(2){width:27%}
+.link-study .deployment-table thead th:nth-child(3){width:28%}
+.link-study .net-stage{display:table;margin:0 0 7px;padding:1px 8px;border-radius:4px;background:#dcefe9;color:#176552;font-size:14px;font-weight:650;white-space:nowrap}
+.link-study .net-stage.trial{background:#e5eef9;color:#295987}
+.body .link-study .network-routes{padding:18px 22px;background:#f3f7fa;border:1px solid var(--line)}
+.network-routes figcaption{margin:0 0 15px}
+.network-route{display:grid;grid-template-columns:110px 1fr 36px 1.6fr 36px 1fr;align-items:center;gap:6px;margin:12px 0;font-size:16px}
+.network-route>span{padding:12px 8px;text-align:center;background:white;border:1px solid #bdd0dd;border-radius:4px}
+.network-route .route-medium{background:#e8f1f8;color:#245c91}
+.network-route i,.coordination-flows i{font-style:normal;font-size:23px;color:#497595;text-align:center}
+.coordination-flows{padding:10px 20px;background:#f3f7fa;border-left:3px solid var(--navy);font-size:16px}
+.coordination-flows>div{display:flex;align-items:center;gap:16px;margin:12px 0}
+.coordination-flows b{color:var(--navy);margin-right:10px;white-space:nowrap}
+
+.link-study .technology-table td p{margin:0 0 10px;font-size:16px;line-height:1.75}
+.link-study .technology-table td p:last-child{margin-bottom:0}
+.link-study .supplier-table th:first-child{width:18%}
+.link-study .supplier-table thead th:nth-child(2){width:42%}
+
+main .body{--result-green:#006d5c;--step-blue:#1c5986;--detail:#425f71;font-variant-numeric:tabular-nums}
+.body .method-map{margin:20px 0 34px}
+.method-map figcaption{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 13px;font-size:21px;color:var(--ink)}
+.method-map figcaption span{font-size:15px;color:var(--muted);font-weight:400}
+.method-map .method-defs{position:absolute;width:0;height:0}
+.method-sequence{display:grid;grid-template-columns:repeat(3,1fr);background:#f5f9fc;border-block:1px solid #ccdde8}
+.method-map a{text-decoration:none;color:var(--ink)}
+.method-map .method-node{position:relative;display:flex;flex-direction:column;align-items:center;padding:15px 16px 19px;gap:14px}
+.method-node+.method-node{border-left:1px solid #c7d8e4}
+.method-node+.method-node:before{content:"";position:absolute;height:14px;width:14px;background:#f5f9fc;border-right:2px solid var(--step-blue);border-top:2px solid var(--step-blue);top:50%;left:0;transform:translate(-50%,-50%) rotate(45deg)}
+.method-map .method-node svg{height:auto;width:82%;max-width:240px;display:block}
+.method-name{font-size:clamp(16px,1.3vw,20px);line-height:1.6;font-weight:680}
+.method-name span{font-size:16px;color:var(--step-blue);font-weight:550;margin-right:9px}
+.method-map .method-node:hover .method-name,.method-map .method-total:hover .end-jump{text-decoration:underline;text-underline-offset:4px}
+.fraction{display:grid;min-width:72%;text-align:center;font-size:16px;line-height:1.6;margin-top:auto}
+.fraction span:first-child{font-weight:600;color:var(--step-blue);padding:0 4px 5px;border-bottom:1px solid #839cad}
+.method-node:last-child .fraction span:first-child{color:var(--result-green)}
+.fraction span:last-child{color:var(--detail);padding-top:4px}
+.method-map .method-total{display:flex;align-items:baseline;justify-content:center;gap:14px;flex-wrap:wrap;padding:14px 20px;font-size:17px;background:#e8f4f1;line-height:1.6;color:#154c47}
+.method-total i{font-style:normal;font-weight:600}
+.method-total b{color:var(--result-green)}
+.method-total .end-jump{margin-left:auto;font-size:15px;white-space:nowrap;color:var(--result-green)}
+.body .link-study .step-answer{display:flex;align-items:baseline;gap:20px;background:#edf5fb;border-left:4px solid #2a6597;padding:15px 20px;margin:22px 0 10px}
+.body .link-study .step-answer>span{white-space:nowrap;color:var(--step-blue);font-weight:650;font-size:15px}
+.body .link-study .step-answer p{margin:0;font-size:18px;line-height:1.75;font-weight:550}
+.body .link-study .step-answer strong{font-size:1.24em;line-height:1.3;color:var(--step-blue);white-space:nowrap}
+.body .link-study .step-answer.overall{background:#e5f4ef;border-color:var(--result-green);padding-block:19px}
+.body .link-study .overall p{font-weight:650;font-size:20px;color:#133f3a}
+.body .link-study .overall>span,.body .link-study .overall strong{color:var(--result-green)}
+.body .link-study .calculation{background:#f7f9fb;border:1px solid var(--line);padding:12px 18px;color:#334e63}
+.body .link-study .calculation p{font-size:16px}
+.body .link-study .worked-city{margin:24px 0 32px;border-left:2px solid #c4d6e3;padding:0 0 0 20px}
+.body .link-study .worked-city .step-answer{background:none;border:0;padding:0;gap:15px}
+.body .link-study .worked-city .step-answer p{font-size:17px}
+.body .link-study .worked-city .step-answer strong{font-size:19px}
+.body .link-study .worked-city h3{font-size:19px}
+.body .link-study .scenario-table strong,.body .link-study .stock-table strong,.body .link-study .usage-table strong{font-size:1.03em}
+.body .link-study .scenario-table tbody tr:nth-child(2){background:transparent}
+.body .link-study .scenario-table tbody tr:hover{background:#f3f7fa}
+.body .link-study .cv-outcomes tbody tr:first-child > *{border-bottom:2px solid #acbfce}
+.body .link-study .cv-outcomes tbody tr.chosen > *{background:#e5f4ef;color:var(--result-green);font-weight:650}
+.body .link-study#result h2{color:#105c50}
+.body .link-study#result{border-top:2px solid #a1cbc2;padding-top:26px}
+.body .link-study figure.trip-proof{padding:18px 24px;border:1px solid var(--line)}
+.trip-line{display:grid;grid-template-columns:55px 1fr 15em;align-items:center;gap:22px;margin:16px 0}
+.trip-line>span:first-of-type{height:20px;background:#cbdae6}
+.trip-line i{display:block;background:var(--result-green);height:100%}
+.trip-key{display:flex;align-items:center;gap:25px;font-size:15px;color:var(--detail)}
+.trip-key span:before{content:"";display:inline-block;width:16px;height:12px;background:#cbdae6;margin-right:8px}
+.trip-key span:first-child:before{background:var(--result-green)}
+.pick-usage{display:flex;align-items:center;flex-wrap:wrap;margin:24px 0 12px;gap:6px}
+.pick-usage span{margin-right:12px;font-weight:600}
+.pick-usage button{border-radius:3px;padding:4px 18px;background:white;color:#215575;border:1px solid #b1cbda}
+.pick-usage button[aria-pressed=true]{background:#116b5b;border-color:#116b5b;color:white;font-weight:600}
+.body .method-node:target,.body .worked-city:target{background:transparent}
+@media(max-width:1060px){.method-map .method-total{gap:9px;font-size:16px}.method-map .method-node{padding-inline:10px}.fraction{font-size:15px}}
+@media(max-width:920px){.method-sequence{grid-template-columns:1fr}.method-node+.method-node{border-left:0;border-top:1px solid #c7d8e4}.method-node+.method-node:before{left:50%;top:0;transform:translate(-50%,-50%) rotate(135deg)}.body .link-study .step-answer{display:block}.trip-line{grid-template-columns:3em 1fr;gap:5px}.trip-line span:last-child{grid-column:2}}
+
+
+.body .link-study .calculation+figure{margin-top:22px}
+.body .link-study .worked-city .calculation strong{color:inherit;font-weight:580}
+.body .link-study .trip-proof .trip-key{margin-top:12px}
+.body .link-study .trip-proof p{margin-bottom:0}
+.body .link-study .trip-proof figcaption{font-size:19px}
+
+.body .link-study .city-fleet tbody tr:last-child > *{background:#e9f4f0;color:#075d51;font-weight:650;border-top:2px solid #9fcbbd}
+.body .link-study .city-fleet tbody tr:last-child strong{color:#075d51}
+
+.link-study .service-table th:first-child{width:16%}
+.link-study .service-table thead th:nth-child(2){width:30%}
+.link-study .service-table thead th:nth-child(3){width:21%}
+.body .link-study .net-summary tbody tr:first-child > *{background:#eaf5f1;color:#075d51}
+.body .link-study .net-summary tbody tr:first-child strong{color:#075d51}
+.body .link-study .net-summary [data-answer]{font-size:1.1em}
+.body .link-study .net-outcome{margin:24px 0 12px;padding-top:2px;border-top:1px solid #c9dce5;scroll-margin-top:24px}
+.body .net-outcome .pick-usage{margin-top:12px}
+.body .link-study .net-outcome .cv-outcomes th:first-child{width:34%}
+.body .link-study .net-outcome .cv-outcomes td{width:22%}
+.body .link-study .net-outcome [data-mid]{color:var(--result-green)}
+.body .link-study .nav-estimate tbody tr:nth-child(2)>*{background:#edf5fb}
+</style>
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group selected" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html" aria-current="page">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading evolution-history "><article>
+<header class="intro"><p class="location">第二章　智驾与网联</p><h1>2.4 网联技术、标准与应用</h1></header>
+<div class="body"><section id="services" class="behavior-section link-study"><h2>2.4.1 广义车联网的服务与交通影响</h2>
+        <p>同一辆车可以一路上传车况，只在最后几公里打开导航，到路口才收到绿灯车速建议。三个功能覆盖的里程不同，对车流的作用也不同。</p>
+        <p>广义车联网包括原厂和后装设备提供的服务。基础车联网能让车主查车况、远程控车或在线导航。车辆还可以接收道路预警，部分系统能利用周边车辆的信息控制车速与间距。<a class="cite" href="#ref-1" aria-label="参考来源 1">[1]</a><a class="cite" href="#ref-2" aria-label="参考来源 2">[2]</a><a class="cite" href="#ref-3" aria-label="参考来源 3">[3]</a></p>
+        <div class="table-scroll"><table class="network-table service-table"><thead><tr><th scope="col">车载服务</th><th scope="col">车辆或司机做什么</th><th scope="col">实际案例</th><th scope="col">衡量交通影响时看什么</th></tr></thead><tbody><tr><th scope="row">车况回传与远程操作</th><td>车辆上传状态和故障，车主可在手机上查车况、远程锁车。</td><td>上汽大众帕萨特 <a class="cite" href="#ref-2" aria-label="参考来源 2">[2]</a></td><td>行驶中的车况上报计入在线里程。停车锁车不产生行驶里程。</td></tr><tr><th scope="row">车队运行监控</th><td>营运车在行驶中回传位置，平台记录实际行驶轨迹。</td><td>湖南“两客一危”车辆 <a class="cite" href="#ref-4" aria-label="参考来源 4">[4]</a></td><td>可追踪车辆在哪里行驶。要判断调度效果，还要对照调度指令、空驶距离和到达时间。</td></tr><tr><th scope="row">实时导航与避堵</th><td>地图提示拥堵并推荐其他路线，司机决定是否改道。</td><td>荣威 950、帕萨特、福特 SYNC+ <a class="cite" href="#ref-5" aria-label="参考来源 5">[5]</a><a class="cite" href="#ref-2" aria-label="参考来源 2">[2]</a><a class="cite" href="#ref-6" aria-label="参考来源 6">[6]</a></td><td>统计接受引导的行程、实际改道比例、相邻道路流量和全程用时。</td></tr><tr><th scope="row">施工预警</th><td>司机在看见施工区前收到通知，提前减速或换道。</td><td>高德道路安全锥桶 <a class="cite" href="#ref-7" aria-label="参考来源 7">[7]</a></td><td>比较提前换道的距离、急刹次数和施工区排队长度。</td></tr><tr><th scope="row">绿波车速引导</th><td>车机显示前方灯态并建议行驶速度，司机可提前调整车速。</td><td>福特蒙迪欧等 <a class="cite" href="#ref-8" aria-label="参考来源 8">[8]</a><a class="cite" href="#ref-9" aria-label="参考来源 9">[9]</a></td><td>统计接收建议的路段、停车次数和通过连续路口的时间。</td></tr><tr><th scope="row">前车急刹预警</th><td>前车急刹，兼容的后车向司机发出预警，驾驶人决定何时制动。</td><td>别克 GL8 艾维亚 <a class="cite" href="#ref-10" aria-label="参考来源 10">[10]</a><a class="cite" href="#ref-11" aria-label="参考来源 11">[11]</a></td><td>观察后车反应时间、制动强度和车队速度波动。</td></tr><tr><th scope="row">协同跟驰与汇入</th><td>辅助驾驶系统利用周围车辆或道路设施发来的信息，调整速度、跟车间隔或汇入时机。</td><td>博世无锡实车验证 <a class="cite" href="#ref-3" aria-label="参考来源 3">[3]</a></td><td>按实际参与控制的路段比较车头时距、汇入延误和放行量。</td></tr></tbody></table></div>
+        <p>司机只用手机导航也可能改道。分析路线选择时，车机和手机引导的里程都要计算，同一车辆同一段路只计一次。<a href="connectivity.html#navigation">查看导航里程估算</a></p>
+        <div class="step-answer"><span>交通影响</span><p>估算联网覆盖时，同一公里只计一次。分析交通效率时，分别看司机有没有改道、调速，车辆有没有参与协同控制。</p></div></section><section id="paths" class="behavior-section link-study"><h2>2.4.2 交通信息的传输方式</h2>
+        <p>同一条红绿灯倒计时，可以先送到城市平台，再由移动网络发给车辆，也可以由路口设备直接发给附近车机。前者要打通信号平台和车企服务，后者要在路口和车上配备兼容设备。<a class="cite" href="#ref-8" aria-label="参考来源 8">[8]</a><a class="cite" href="#ref-10" aria-label="参考来源 10">[10]</a></p>
+        <p><strong>国内重点是“蜂窝联网＋LTE-V2X 直连”两条路径配合使用。</strong>五部门“车路云一体化”试点通知同时要求建设 5G 网络与 LTE-V2X 路侧设施。NR-V2X 是直连增强技术；ITS-G5 和日本 760 MHz 系统是海外已有装车应用的对照路线，五项并非国内同等普及的五种方案。<a class="cite" href="#ref-12" aria-label="参考来源 12">[12]</a></p>
+        <figure class="network-routes"><figcaption>三种消息传递路径</figcaption><div class="network-route"><b>经平台转发</b><span>车辆／路侧</span><i aria-hidden="true">→</i><span class="route-medium">移动网络＋服务平台</span><i aria-hidden="true">→</i><span>接收车辆</span></div><div class="network-route"><b>车车直连</b><span>发送车辆</span><i aria-hidden="true">→</i><span class="route-medium">附近直接通信</span><i aria-hidden="true">→</i><span>接收车辆</span></div><div class="network-route"><b>车路直连</b><span>路侧设备</span><i aria-hidden="true">→</i><span class="route-medium">附近直接通信</span><i aria-hidden="true">→</i><span>接收车辆</span></div></figure>
+        <p>通信方式决定信息怎样送到，应用协议和车辆系统决定收到后怎样使用。<b>下表列的是适用任务，不是功能上限：</b>信号灯可以走云平台，也可以走直连；LTE-V2X 可以传协作消息，NR-V2X 也可以传普通预警。<a class="cite" href="#ref-8" aria-label="参考来源 8">[8]</a><a class="cite" href="#ref-10" aria-label="参考来源 10">[10]</a><a class="cite" href="#ref-13" aria-label="参考来源 13">[13]</a><a class="cite" href="#ref-14" aria-label="参考来源 14">[14]</a></p>
+        <div class="table-scroll"><table class="network-table technology-table"><thead><tr><th scope="col">技术与代表规范</th><th scope="col">消息怎么传</th><th scope="col">适用任务、优势与限制</th><th scope="col">代表车企／车型</th></tr></thead><tbody><tr><th scope="row"><span class="net-stage">国内主要路径</span><b>4G／5G 蜂窝网络</b><br>3GPP Uu 接口 <a class="cite" href="#ref-15" aria-label="参考来源 15">[15]</a></th><td><div class="message-cloud" role="img" aria-label="车辆或路侧的信息经基站和服务平台转发至接收车辆。">
+         <span class="message-node">车辆<br>／路侧</span><i aria-hidden="true">→</i>
+         <span class="message-node message-relay">基站<br>＋服务平台</span><i aria-hidden="true">→</i>
+         <span class="message-node">接收车辆</span></div></td><td><p><b>适用：</b>远处路况、信号灯、应急车辆提醒，以及平台汇集感知、调度车辆。<a class="cite" href="#ref-8" aria-label="参考来源 8">[8]</a><a class="cite" href="#ref-16" aria-label="参考来源 16">[16]</a><a class="cite" href="#ref-17" aria-label="参考来源 17">[17]</a></p><p><b>优势：</b>复用移动网络，信息可跨路口、跨区域传递，不要求前后车直接收发。</p><p><b>限制：</b>依赖网络覆盖与服务平台，经过多段链路；时延取决于网络和系统部署。边缘计算可缩短处理路径。<a class="cite" href="#ref-15" aria-label="参考来源 15">[15]</a><a class="cite" href="#ref-18" aria-label="参考来源 18">[18]</a></p></td><td><span class="net-stage">中国 · 量产服务</span><b>福特 EVOS、Mustang Mach-E、蒙迪欧</b>等：4G 车路协同，2022 年公告。<a class="cite" href="#ref-9" aria-label="参考来源 9">[9]</a><br><b>飞凡 F7／R7</b>：2024 年同时接入云平台和路侧直连。<a class="cite" href="#ref-3" aria-label="参考来源 3">[3]</a></td></tr><tr><th scope="row"><span class="net-stage">国内主要直连路径</span><b>LTE-V2X 直连</b><br>3GPP PC5 接口 <a class="cite" href="#ref-14" aria-label="参考来源 14">[14]</a></th><td><div class="message-paths" role="img" aria-label="LTE 直连：车辆向附近车辆直接传送消息；路侧设备向车辆直接传送消息。"><div class="message-direct"><span class="message-node">车辆</span><span class="message-link"><span>LTE 直连</span><i aria-hidden="true"></i></span><span class="message-node">附近车辆</span></div><div class="message-direct"><span class="message-node">路侧设备</span><span class="message-link"><span>LTE 直连</span><i aria-hidden="true"></i></span><span class="message-node">车辆</span></div></div></td><td><p><b>适用：</b>附近车辆状态、碰撞预警、信号灯和目标信息共享；也可承载跟驰、换道等协作消息。<a class="cite" href="#ref-19" aria-label="参考来源 19">[19]</a><a class="cite" href="#ref-13" aria-label="参考来源 13">[13]</a></p><p><b>优势：</b>附近直接交换；Mode 4 可自主选取无线资源，无需基站参与调度，适合周期性发送车辆状态。<a class="cite" href="#ref-14" aria-label="参考来源 14">[14]</a></p><p><b>限制：</b>附近车／路侧须有兼容设备；共享信道负载增大时会出现资源冲突，发送频率和数据量需受控。<a class="cite" href="#ref-20" aria-label="参考来源 20">[20]</a></p></td><td><span class="net-stage">中国 · 量产车型</span><b>红旗 E-HS9、别克 GL8 艾维亚</b>：AG15 直连模组，2020 年披露。<a class="cite" href="#ref-21" aria-label="参考来源 21">[21]</a><a class="cite" href="#ref-11" aria-label="参考来源 11">[11]</a><br><b>魏牌摩卡</b>：AG550Q 同时提供 5G 联网和 LTE-V2X 直连，2021 年披露。<a class="cite" href="#ref-22" aria-label="参考来源 22">[22]</a></td></tr><tr><th scope="row"><span class="net-stage trial">直连增强技术</span><b>NR-V2X 直连</b><br>3GPP PC5 接口<br>Release 16 起 <a class="cite" href="#ref-14" aria-label="参考来源 14">[14]</a></th><td><div class="message-paths" role="img" aria-label="NR 直连：车辆向附近车辆直接传送消息；路侧设备向车辆直接传送消息。"><div class="message-direct"><span class="message-node">车辆</span><span class="message-link"><span>NR 直连</span><i aria-hidden="true"></i></span><span class="message-node">附近车辆</span></div><div class="message-direct"><span class="message-node">路侧设备</span><span class="message-link"><span>NR 直连</span><i aria-hidden="true"></i></span><span class="message-node">车辆</span></div></div></td><td><p><b>适用：</b>更丰富的感知数据、指定车辆或车组之间的协调；也能发送普通安全消息。</p><p><b>优势：</b>除广播外支持单播、组播及接收反馈；可针对接收对象组织传输，增加数据速率和可靠性设计空间。<a class="cite" href="#ref-14" aria-label="参考来源 14">[14]</a></p><p><b>限制：</b>收发两端须支持 NR 直连。车上装有 5G 联网模组，不等于具备 NR-PC5；LTE 与 NR 是不同的直连接口。<a class="cite" href="#ref-15" aria-label="参考来源 15">[15]</a></p></td><td><span class="net-stage trial">法国 · 道路演示</span><b>Valeo＋Marben</b>：2025 年巴黎两车共享感知，提示遮挡行人；整车品牌未披露。<a class="cite" href="#ref-17" aria-label="参考来源 17">[17]</a></td></tr><tr><th scope="row"><span class="net-stage">海外量产路径</span><b>IEEE 802.11p／ITS-G5</b><br>ETSI EN 302 663<br>V1.3.1 <a class="cite" href="#ref-23" aria-label="参考来源 23">[23]</a></th><td><div class="message-paths" role="img" aria-label="ITS-G5 直连：车辆向附近车辆直接传送消息；路侧设备向车辆直接传送消息。"><div class="message-direct"><span class="message-node">车辆</span><span class="message-link"><span>ITS-G5 直连</span><i aria-hidden="true"></i></span><span class="message-node">附近车辆</span></div><div class="message-direct"><span class="message-node">路侧设备</span><span class="message-link"><span>ITS-G5 直连</span><i aria-hidden="true"></i></span><span class="message-node">车辆</span></div></div></td><td><p><b>适用：</b>附近危险提醒、辅助调速，也可承载编队协议。<a class="cite" href="#ref-24" aria-label="参考来源 24">[24]</a><a class="cite" href="#ref-25" aria-label="参考来源 25">[25]</a></p><p><b>优势：</b>车辆临时组网，侦听信道后直接发送，无需运营商网络；欧洲已有量产车与路侧生态。<a class="cite" href="#ref-23" aria-label="参考来源 23">[23]</a><a class="cite" href="#ref-24" aria-label="参考来源 24">[24]</a></p><p><b>限制：</b>高负载下争用信道会增加等待和丢包风险；与 PC5 设备不能直接互通。<a class="cite" href="#ref-20" aria-label="参考来源 20">[20]</a></p></td><td><span class="net-stage">欧洲 · 量产车型</span><b>大众 ID.7</b>标配 Car2X；<b>Golf、ID.3、ID.4</b>等提供选装，2025 年公告。<a class="cite" href="#ref-24" aria-label="参考来源 24">[24]</a></td></tr><tr><th scope="row"><span class="net-stage">日本地区路径</span><b>ITS Connect</b><br>ARIB STD-T109<br>700 MHz 频段规范 <a class="cite" href="#ref-26" aria-label="参考来源 26">[26]</a></th><td><div class="message-paths" role="img" aria-label="760 MHz 直连：车辆向附近车辆直接传送消息；路侧设备向车辆直接传送消息。"><div class="message-direct"><span class="message-node">车辆</span><span class="message-link"><span>760 MHz 直连</span><i aria-hidden="true"></i></span><span class="message-node">附近车辆</span></div><div class="message-direct"><span class="message-node">路侧设备</span><span class="message-link"><span>760 MHz 直连</span><i aria-hidden="true"></i></span><span class="message-node">车辆</span></div></div></td><td><p><b>适用：</b>路口风险提示、信号灯信息、通信辅助雷达巡航。<a class="cite" href="#ref-27" aria-label="参考来源 27">[27]</a></p><p><b>优势：</b>车辆与路侧直接交换；巡航可提前获取前车加减速信息，已有配套车型和路口设备。<a class="cite" href="#ref-28" aria-label="参考来源 28">[28]</a></p><p><b>限制：</b>依赖日本相应频段和兼容设备。巡航需前后车均支持该功能，不能只看品牌。<a class="cite" href="#ref-26" aria-label="参考来源 26">[26]</a><a class="cite" href="#ref-27" aria-label="参考来源 27">[27]</a></p></td><td><span class="net-stage">日本 · 量产选装</span><b>丰田 Crown、Prius，雷克萨斯 RX</b>：2016 年官方列明 ITS Connect 原厂选装。<a class="cite" href="#ref-28" aria-label="参考来源 28">[28]</a></td></tr></tbody></table></div>
+        <p><b>“5G＋C-V2X”不能直接写成“NR-V2X”。</b>例如摩卡的 AG550Q 同时支持 5G 蜂窝联网和 PC5 Mode 4 直连，后者属于 LTE-V2X。联网代际与直连代际需要分别识别。<a class="cite" href="#ref-22" aria-label="参考来源 22">[22]</a><a class="cite" href="#ref-14" aria-label="参考来源 14">[14]</a></p>
+        <p><b>其他演进与补充：</b>IEEE 802.11bd 是 802.11 车联网直连的后续演进；5G 边缘计算把处理放到更近的网络节点；卫星直连可补充地面网络覆盖。<a class="cite" href="#ref-29" aria-label="参考来源 29">[29]</a><a class="cite" href="#ref-18" aria-label="参考来源 18">[18]</a><a class="cite" href="#ref-17" aria-label="参考来源 17">[17]</a></p>
+        <div class="step-answer"><span>通信路径</span><p>同一项信号灯提示，既可以由平台通过移动网络下发，也可以由路侧设备直接发给车辆。</p></div></section><section id="functions" class="behavior-section link-study"><h2>2.4.3 车路协同功能与交互标准</h2>
+        <p><b>国内标准分别解决终端、消息和协作流程三个问题。</b>GB/T 45315—2025 规定 LTE-V2X 车载信息交互系统的技术要求与试验方法；T/CSAE 53、157 等定义车辆和路侧交换的应用信息；T/CSAE 315.1 进一步规定如何共享意图、请求协作和回复。<a class="cite" href="#ref-30" aria-label="参考来源 30">[30]</a><a class="cite" href="#ref-19" aria-label="参考来源 19">[19]</a><a class="cite" href="#ref-13" aria-label="参考来源 13">[13]</a><a class="cite" href="#ref-31" aria-label="参考来源 31">[31]</a></p>
+        <div class="table-scroll"><table class="network-table application-table"><thead><tr><th scope="col">应用功能</th><th scope="col">交换什么信息</th><th scope="col">国内应用规范</th><th scope="col">能实现什么</th></tr></thead><tbody><tr><th scope="row">安全预警</th><td>本车位置、速度、航向、制动状态，以及道路事件。</td><td>T/CSAE 53—2020、YD/T 3709—2020：车辆基本安全消息（BSM）、道路事件消息（RSI）等。<a class="cite" href="#ref-19" aria-label="参考来源 19">[19]</a><a class="cite" href="#ref-32" aria-label="参考来源 32">[32]</a></td><td><b>碰撞、变道冲突、道路风险提醒。</b>红旗 E-HS9、别克 GL8 已有量产应用。<a class="cite" href="#ref-21" aria-label="参考来源 21">[21]</a><a class="cite" href="#ref-10" aria-label="参考来源 10">[10]</a></td></tr><tr><th scope="row">信号灯与绿波引导</th><td>灯色、相位与时间（SPAT）；路口车道及连接关系（MAP）。</td><td>第一阶段消息体系；车端根据同一套路口、车道标识，把信号灯与本车行驶方向对应起来。<a class="cite" href="#ref-32" aria-label="参考来源 32">[32]</a></td><td><b>灯态、倒计时、建议车速。</b>既可经云平台传送（福特），也可经直连传送（别克）。调速由驾驶人还是系统执行，取决于车型功能。<a class="cite" href="#ref-8" aria-label="参考来源 8">[8]</a><a class="cite" href="#ref-10" aria-label="参考来源 10">[10]</a></td></tr><tr><th scope="row">感知共享</th><td>车辆或路侧识别到的车辆、行人、障碍物及其运动状态。</td><td>T/CSAE 157—2020：感知共享消息（SSM）及相关请求消息。共享目标列表不等于传输原始视频。<a class="cite" href="#ref-13" aria-label="参考来源 13">[13]</a></td><td><b>发现本车视线外的目标。</b>可用于风险提示，也可与车载感知融合后参与辅助驾驶。国内博世无锡项目开展了后者的技术验证。<a class="cite" href="#ref-3" aria-label="参考来源 3">[3]</a></td></tr><tr><th scope="row">协同跟驰与编队</th><td>前车加减速、车辆状态、入队／离队请求和队内关系。</td><td>T/CSAE 157—2020：编队管理消息（CLPMM）等；应用还需规定跟驰控制、掉线处理和驾驶人职责。<a class="cite" href="#ref-13" aria-label="参考来源 13">[13]</a></td><td><b>车辆根据前车信息调整纵向速度。</b>国内已有协同自适应巡航验证；日本丰田有量产通信巡航；欧洲 ENSEMBLE 做过多品牌编队试验。<a class="cite" href="#ref-3" aria-label="参考来源 3">[3]</a><a class="cite" href="#ref-27" aria-label="参考来源 27">[27]</a><a class="cite" href="#ref-33" aria-label="参考来源 33">[33]</a></td></tr><tr><th scope="row">协同换道与汇入</th><td>拟行驶轨迹、协作请求、其他车辆的回复，以及路侧协调信息。</td><td>T/CSAE 157—2020：车辆意图与请求（VIR）、路侧协调（RSC）；T/CSAE 315.1—2023：意图共享与协作流程。<a class="cite" href="#ref-13" aria-label="参考来源 13">[13]</a><a class="cite" href="#ref-31" aria-label="参考来源 31">[31]</a></td><td><b>周边车为换道／汇入配合调整速度和间距。</b>国内既有“四跨”示范，也有与辅助驾驶控制结合的实车验证。<a class="cite" href="#ref-34" aria-label="参考来源 34">[34]</a><a class="cite" href="#ref-3" aria-label="参考来源 3">[3]</a></td></tr></tbody></table></div>
+        <div class="coordination-flows"><div><b>意图共享</b><span>发送换道意图</span><i>→</i><span>周边车辆获知，无需回复</span></div>
+        <div><b>意图协作</b><span>提出协作请求</span><i>→</i><span>相关车辆回复</span><i>→</i><span>按协作结果行动</span></div></div>
+        <p>T/CSAE 315.1—2023 将这两种交互分别定义，用于协作变道、汇入、路口通行等场景。跨品牌使用还需无线接口兼容、消息与流程一致、凭证互信；国内“四跨”将芯片模组、终端、整车和安全平台放在一起验证。<a class="cite" href="#ref-31" aria-label="参考来源 31">[31]</a><a class="cite" href="#ref-35" aria-label="参考来源 35">[35]</a></p>
+        <div class="step-answer"><span>交互方式</span><p>以换道为例，周边车收到意图就能提前预判。要协商谁先换道，还需要对方回复并按约定行动。</p></div></section><section id="applications" class="behavior-section link-study"><h2>2.4.4 供应商、量产车型与应用项目</h2>
+        <h3>国内芯片、模组与车载系统</h3><div class="table-scroll"><table class="network-table supplier-table"><thead><tr><th scope="col">国内技术提供方</th><th scope="col">产品与技术环节</th><th scope="col">装车／应用依据</th></tr></thead><tbody><tr><th scope="row"><b>慧翰股份</b></th><td>T-Box 车载通信终端，支持车况诊断、远程控制和在线升级。</td><td>上市问询回复披露了产品用途和行业装配量，见 <a href="connectivity.html#installed">2.3.1</a>。<a class="cite" href="#ref-36" aria-label="参考来源 36">[36]</a></td></tr><tr><th scope="row"><b>中信科智联</b></th><td>DMD3A 自研车规级芯片：LTE-V2X PC5 Mode 4，面向车载与路侧终端。</td><td>2023 年国资委披露芯片及开发套件；属于底层通信芯片产品。<a class="cite" href="#ref-37" aria-label="参考来源 37">[37]</a></td></tr><tr><th scope="row"><b>移远通信</b></th><td>AG15 提供 LTE-V2X；AG550Q 集成 5G 蜂窝与 LTE-V2X。AG15 采用高通 9150 芯片。</td><td>红旗 E-HS9、别克 GL8、摩卡、高合 HiPhi X。<a class="cite" href="#ref-21" aria-label="参考来源 21">[21]</a><a class="cite" href="#ref-11" aria-label="参考来源 11">[11]</a><a class="cite" href="#ref-22" aria-label="参考来源 22">[22]</a><a class="cite" href="#ref-38" aria-label="参考来源 38">[38]</a></td></tr><tr><th scope="row"><b>华为＋上汽联创</b></th><td>华为巴龙 5000／车载模组、联创 i-BOX，为车辆提供 5G 与 C-V2X 通信。</td><td>2021 年 MARVEL R 配置公告列明相关产品。<a class="cite" href="#ref-39" aria-label="参考来源 39">[39]</a><a class="cite" href="#ref-40" aria-label="参考来源 40">[40]</a></td></tr><tr><th scope="row"><b>东软</b></th><td>V2X 协议栈、车载终端与 T-Box 集成，把通信能力接入整车应用。</td><td>2021 年披露红旗 E-HS9 量产项目。<a class="cite" href="#ref-41" aria-label="参考来源 41">[41]</a></td></tr></tbody></table></div>
+        <h3>国内车型与项目</h3>
+        <div class="table-scroll"><table class="network-table deployment-table"><thead><tr><th scope="col">国内车型／项目</th><th scope="col">技术与已实现功能</th><th scope="col">品牌与道路范围</th><th scope="col">证据状态</th></tr></thead><tbody><tr><th scope="row"><b>上汽大众帕萨特</b> <a class="cite" href="#ref-2" aria-label="参考来源 2">[2]</a></th><td>车机接入上汽大众云服务平台，利用高德地图的实时路况与限行信息推荐路线，支持远程查看车况。</td><td>使用在线地图规划路线，附近车辆无需使用同一品牌。</td><td><span class="net-stage">量产应用</span>2020 款帕萨特。</td></tr><tr><th scope="row"><b>广州运营车辆后装／如祺出行</b> <a class="cite" href="#ref-42" aria-label="参考来源 42">[42]</a></th><td>PC5 路侧通信 → 后装 OBU → 司机端 App；16 类、55 种细分预警，含灯态、行人、施工与碰撞风险提示。由司机操作车辆。</td><td>广州已部署 10,400 辆运营车辆，如祺占九成以上；公告未逐款列明车型，覆盖取决于路侧设备和服务区域。</td><td><span class="net-stage">后装部署</span>2024 年 1 月项目披露。</td></tr><tr><th scope="row"><b>红旗 E-HS9</b> <a class="cite" href="#ref-21" aria-label="参考来源 21">[21]</a></th><td>LTE-V2X 直连；碰撞、变道与路口等风险提醒。</td><td>量产车型公告明确 E-HS9；直连对象须有兼容功能。</td><td><span class="net-stage">量产装车</span>2020 年披露；AG15 模组。</td></tr><tr><th scope="row"><b>别克 GL8 艾维亚</b> <a class="cite" href="#ref-10" aria-label="参考来源 10">[10]</a><a class="cite" href="#ref-11" aria-label="参考来源 11">[11]</a></th><td>LTE-V2X；4 项车车、4 项车路功能，包括紧急制动预警、灯态与绿波引导。</td><td>2021 款选装配置；车路服务依赖已配套的路侧设施。</td><td><span class="net-stage">量产选装</span>2020 年上市公告，选装价 1 万元。</td></tr><tr><th scope="row"><b>魏牌摩卡</b> <a class="cite" href="#ref-22" aria-label="参考来源 22">[22]</a></th><td>5G 蜂窝＋LTE-V2X；披露前向碰撞、交叉路口、变道等 16 类 V2X 功能。</td><td>与兼容车辆、交通信号灯等路侧设施交换位置、速度等信息。</td><td><span class="net-stage">量产装车</span>2021 年披露；AG550Q 模组。</td></tr><tr><th scope="row"><b>高合 HiPhi X</b> <a class="cite" href="#ref-38" aria-label="参考来源 38">[38]</a><a class="cite" href="#ref-43" aria-label="参考来源 43">[43]</a></th><td>AG550Q 5G＋C-V2X；量产车参加“四跨”第一阶段预警应用验证。</td><td>参加跨芯片、终端、整车及安全平台的联合测试。</td><td><span class="net-stage">量产车型参测</span>2021 年装车与“四跨”活动公告。</td></tr><tr><th scope="row"><b>上汽 MARVEL R</b> <a class="cite" href="#ref-40" aria-label="参考来源 40">[40]</a><a class="cite" href="#ref-44" aria-label="参考来源 44">[44]</a></th><td>5G＋C-V2X；官方披露智能车速控制、路口通过辅助等功能。</td><td>联创 i-BOX、华为巴龙 5000；应用需要车路通信条件。</td><td><span class="net-stage">量产功能披露</span>2021 年车企公告。</td></tr><tr><th scope="row"><b>飞凡 F7／R7</b> <a class="cite" href="#ref-3" aria-label="参考来源 3">[3]</a></th><td>PC5 直连＋Uu 蜂窝；灯态、绿波车速、限速与道路风险提示。</td><td>2024 年车型接入上海临港路侧与云平台服务。</td><td><span class="net-stage">量产应用</span>行业白皮书记录。</td></tr><tr><th scope="row"><b>蔚来 ET7／NT2 平台</b> <a class="cite" href="#ref-3" aria-label="参考来源 3">[3]</a></th><td>5G＋C-V2X；融合路侧、云端等灯态信息。工厂内另有云端路径引导、车端自动行驶。</td><td>道路灯态服务与工厂自动下线属于不同场景。</td><td><span class="net-stage">量产应用</span>2024 年白皮书记录。</td></tr><tr><th scope="row"><b>福特中国</b> <a class="cite" href="#ref-8" aria-label="参考来源 8">[8]</a><a class="cite" href="#ref-9" aria-label="参考来源 9">[9]</a></th><td>4G＋城市平台；信号灯倒计时、绿波车速等服务。</td><td>2022 年列明六款车型、六城；服务无需前后车品牌配对。</td><td><span class="net-stage">已开通服务</span>EVOS、Mach-E、蒙迪欧等。</td></tr><tr><th scope="row"><b>博世无锡项目</b> <a class="cite" href="#ref-3" aria-label="参考来源 3">[3]</a></th><td>C-V2X＋路侧感知＋车载辅助驾驶；验证协同跟驰、匝道汇入及感知共享。</td><td>与上汽、大众、宝马开展技术方案验证；不等于三家量产车已全面互通。</td><td><span class="net-stage trial">实车验证</span>2021 年起部署；2024 年白皮书记录。</td></tr><tr><th scope="row"><b>北京亦庄“四跨多网”</b> <a class="cite" href="#ref-45" aria-label="参考来源 45">[45]</a></th><td>云平台与直连两类方案；展示绿波引导、遮挡行人风险、特殊车辆提醒及云端规划自动泊车。</td><td>一汽、东风、长安、广汽、比亚迪、小米、蔚来、赛力斯等提供试乘车，开展跨终端测试。</td><td><span class="net-stage trial">联合实车测试</span>2026 年 10 月；公告未逐款列明车型与功能配对。</td></tr></tbody></table></div>
+        <h3>海外对照案例</h3><div class="table-scroll"><table class="network-table deployment-table"><thead><tr><th scope="col">海外对照案例</th><th scope="col">功能与路线</th><th scope="col">是否跨品牌</th><th scope="col">证据状态</th></tr></thead><tbody><tr><th scope="row"><b>大众 Car2X</b> <a class="cite" href="#ref-24" aria-label="参考来源 24">[24]</a></th><td>ITS-G5 直连；危险提示，具备相应 Travel Assist 功能的车型可利用信息辅助调速。</td><td>开放标准；大众声明支持跨制造商通信。</td><td><span class="net-stage">量产</span>2025 年 10 月欧洲累计生产超过 200 万辆。</td></tr><tr><th scope="row"><b>丰田／雷克萨斯</b> <a class="cite" href="#ref-27" aria-label="参考来源 27">[27]</a><a class="cite" href="#ref-28" aria-label="参考来源 28">[28]</a></th><td>760 MHz ITS Connect；路口辅助、通信辅助雷达巡航。</td><td>同集团双品牌；前后车须支持同一巡航功能。</td><td><span class="net-stage">量产选装</span>2016 年列明 Crown、Prius、RX。</td></tr><tr><th scope="row"><b>巴黎 5GAA</b> <a class="cite" href="#ref-17" aria-label="参考来源 17">[17]</a></th><td>NR-V2X 直连共享感知，提示遮挡行人。</td><td>Valeo、Marben 提供系统；未列明整车品牌配对。</td><td><span class="net-stage trial">道路演示</span>2025 年 5 月。</td></tr><tr><th scope="row"><b>ENSEMBLE</b> <a class="cite" href="#ref-46" aria-label="参考来源 46">[46]</a><a class="cite" href="#ref-25" aria-label="参考来源 25">[25]</a><a class="cite" href="#ref-33" aria-label="参考来源 33">[33]</a></th><td>ITS-G5＋项目编队协议；纵向跟驰辅助，驾驶人继续负责驾驶。</td><td>七家卡车制造商联合试验，验证跨品牌编队。</td><td><span class="net-stage trial">公共道路试验</span>2021 年 9 月，巴塞罗那。</td></tr></tbody></table></div>
+        <div class="step-answer"><span>应用现状</span><p>国内量产车型已有信号灯提示和风险预警。表中的跨品牌协同跟驰仍以实车验证为主。</p></div></section><section id="sources" class="behavior-section link-study"><h2>参考文献与数据来源</h2><ol class="evidence-refs"><li id="ref-1" tabindex="-1"><span class="ref-no">[1]</span>
+          <div><strong>中国信息通信研究院</strong>　<a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202304/P020230421601499344793.pdf" target="_blank" rel="noopener">智能网联汽车应用服务市场研究报告（2023年）</a>
+          <p>移动通信联网章节列出 2022 年全国联网汽车占比。正文第 36 页图 14 列出 2022 年规模，2023 至 2025 年为预测。同期前装联网乘用车存量约 7,300 万辆。</p></div><span class="ref-back"><a href="#services">↩ 2.4.1</a></span></li><li id="ref-2" tabindex="-1"><span class="ref-no">[2]</span>
+          <div><strong>上汽集团</strong>　<a href="https://www.saicmotor.com/m/xwzx/xwk/2020/53225.shtml" target="_blank" rel="noopener">上汽大众推出智慧车联系统</a>
+          <p>2020 款帕萨特，含实时路况、地图更新、限行信息、出行建议、远程控车和故障提醒。</p></div><span class="ref-back"><a href="#services">↩ 2.4.1</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-3" tabindex="-1"><span class="ref-no">[3]</span>
+          <div><strong>中国汽车工程学会 / 中国智能网联汽车产业创新联盟</strong>　<a href="https://mgr-api.china-icv.cn/profile/upload/2025/03/06/00338a31-f2b3-4bfb-b4f3-d723897e6655.pdf" target="_blank" rel="noopener">车路云一体化实践应用白皮书（2024）</a>
+          <p>第67—69页：蔚来与飞凡量产应用；第82—83页：博世无锡车路协同控制验证。</p></div><span class="ref-back"><a href="#services">↩ 2.4.1</a><a href="#paths">↩ 2.4.2</a><a href="#functions">↩ 2.4.3</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-4" tabindex="-1"><span class="ref-no">[4]</span>
+          <div><strong>湖南省道路运输管理局</strong>　<a href="https://jtt.hunan.gov.cn/jtt/hnygj/ygyw/202208/t20220808_27576779.html" target="_blank" rel="noopener">湖南 2022 年 6 月“两客一危”车辆联网联控考核结果</a>
+          <p>该月纳入考核的车辆上线率 99.85%，轨迹完整率 99.79%。</p></div><span class="ref-back"><a href="#services">↩ 2.4.1</a></span></li><li id="ref-5" tabindex="-1"><span class="ref-no">[5]</span>
+          <div><strong>上汽集团</strong>　<a href="https://www.saicmotor.com/m/xwzx/xwk/2017/48897.shtml" target="_blank" rel="noopener">荣威 950 智慧导航功能</a>
+          <p>车机利用实时路况提示拥堵，显示附近加油站和停车场。</p></div><span class="ref-back"><a href="#services">↩ 2.4.1</a></span></li><li id="ref-6" tabindex="-1"><span class="ref-no">[6]</span>
+          <div><strong>福特中国</strong>　<a href="https://www.ford.com.cn/newsroom/2020/20200904/" target="_blank" rel="noopener">SYNC+ 车联网报告</a>
+          <p>2020 年 9 月发布，覆盖探险者、锐际、锐界、金牛座和福克斯 Active 等五款车型的 4 万多辆车。智慧导航时长占平均每日行驶时长的 50% 以上。</p></div><span class="ref-back"><a href="#services">↩ 2.4.1</a></span></li><li id="ref-7" tabindex="-1"><span class="ref-no">[7]</span>
+          <div><strong>高德软件</strong>　<a href="https://static0.qxwz.com/cms/common/161638262391997068.pdf#page=8" target="_blank" rel="noopener">全自动道路安全锥桶</a>
+          <p>第 8 页以 G2 京沪高速历史数据说明导航用户占断面流量的比例，未列出样本日期、具体断面及手机和车机的拆分。</p></div><span class="ref-back"><a href="#services">↩ 2.4.1</a></span></li><li id="ref-8" tabindex="-1"><span class="ref-no">[8]</span>
+          <div><strong>福特中国</strong>　<a href="https://www.ford.com.cn/engineering/v2i/" target="_blank" rel="noopener">福特车路协同系统</a>
+          <p>商用 4G 网络与城市交通云控平台提供信号灯及绿波车速服务。</p></div><span class="ref-back"><a href="#services">↩ 2.4.1</a><a href="#paths">↩ 2.4.2</a><a href="#functions">↩ 2.4.3</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-9" tabindex="-1"><span class="ref-no">[9]</span>
+          <div><strong>福特中国</strong>　<a href="https://www.ford.com.cn/newsroom/2022/20221226" target="_blank" rel="noopener">六城覆盖、六款车型标配：福特车路协同落地武汉和南京（2022）</a>
+          <p>2022年12月26日公告列明蒙迪欧、F-150猛禽、EVOS、Mustang Mach-E、锐界PLUS和探险者六款量产车型。</p></div><span class="ref-back"><a href="#services">↩ 2.4.1</a><a href="#paths">↩ 2.4.2</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-10" tabindex="-1"><span class="ref-no">[10]</span>
+          <div><strong>上汽集团</strong>　<a href="https://www.saicmotor.com/m/xwzx/xwk/2020/54484.shtml" target="_blank" rel="noopener">2021 款别克 GL8 艾维亚 V2X 选装配置</a>
+          <p>上市公告列出 4 项车车功能、4 项车路功能，以及前车失控预警的触发方式。</p></div><span class="ref-back"><a href="#services">↩ 2.4.1</a><a href="#paths">↩ 2.4.2</a><a href="#functions">↩ 2.4.3</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-11" tabindex="-1"><span class="ref-no">[11]</span>
+          <div><strong>移远通信</strong>　<a href="https://www.quectel.com.cn/news-and-pr/c-v2x-ag15-buick-gl8-avenir-mpv-production" target="_blank" rel="noopener">移远AG15模组支持2021款别克GL8艾维亚C-V2X车型商用（2020）</a>
+          <p>模组供应商披露GL8艾维亚采用AG15进行车车、车路和车人直连；选装状态见上汽上市公告。</p></div><span class="ref-back"><a href="#services">↩ 2.4.1</a><a href="#paths">↩ 2.4.2</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-12" tabindex="-1"><span class="ref-no">[12]</span>
+          <div><strong>工业和信息化部等五部门</strong>　<a href="https://wap.miit.gov.cn/jgsj/zbys/wjfb/art/2024/art_140d86b63e494628ae039dd23a3cc539.html" target="_blank" rel="noopener">关于开展智能网联汽车“车路云一体化”应用试点工作的通知（2024）</a>
+          <p>试点基础设施建设同时要求5G网络覆盖与LTE-V2X直连路侧设施。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a></span></li><li id="ref-13" tabindex="-1"><span class="ref-no">[13]</span>
+          <div><strong>中国汽车工程学会</strong>　<a href="https://static1.tianyancha.com/czd_file/standard/fb2983ee72c8fe457480a95e1c6845e7.pdf" target="_blank" rel="noopener">T/CSAE 157—2020：车用通信系统应用层及应用数据交互标准（第二阶段）</a>
+          <p>第6章定义感知共享、协作变道、车辆汇入、编队管理等应用；第7章列出相关消息。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a><a href="#functions">↩ 2.4.3</a></span></li><li id="ref-14" tabindex="-1"><span class="ref-no">[14]</span>
+          <div><strong>3GPP / ETSI</strong>　<a href="https://www.etsi.org/deliver/etsi_TR/137900_137999/137985/17.02.00_60/tr_137985v170200p.pdf" target="_blank" rel="noopener">TR 37.985 V17.2.0：LTE与NR车联网无线技术总览（2024）</a>
+          <p>第5章介绍LTE资源分配与Mode 4；第6章介绍NR单播、组播及反馈机制。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a></span></li><li id="ref-15" tabindex="-1"><span class="ref-no">[15]</span>
+          <div><strong>3GPP / ETSI</strong>　<a href="https://www.etsi.org/deliver/etsi_ts/123200_123299/123287/18.03.00_60/ts_123287v180300p.pdf" target="_blank" rel="noopener">TS 23.287 V18.3.0：5G系统支持V2X的架构（2024）</a>
+          <p>第5.2.1.1节区分LTE与NR两类PC5接口；所引版本为Release 18。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a></span></li><li id="ref-16" tabindex="-1"><span class="ref-no">[16]</span>
+          <div><strong>Stellantis</strong>　<a href="https://www.stellantis.com/en/news/press-releases/2023/may/safely-aware-industry-leading-v2x-activation-equips-1-8-million-stellantis-vehicles-with-emergency-vehicle-alert-system" target="_blank" rel="noopener">北美紧急车辆预警服务激活情况</a>
+          <p>2023 年 5 月披露的美国及加拿大 Uconnect 车辆，服务通过 HAAS Alert 的 Safety Cloud 接入。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a></span></li><li id="ref-17" tabindex="-1"><span class="ref-no">[17]</span>
+          <div><strong>5G 汽车协会</strong>　<a href="https://5gaa.org/driving-the-future-5gaa-brings-first-ever-satellite-and-5g-v2x-direct-vehicle-connectivity-to-life-in-paris/" target="_blank" rel="noopener">2025 年巴黎 5G 直连与车联网服务演示</a>
+          <p>直连共享传感器信息与经移动网络的平台互通分别演示。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-18" tabindex="-1"><span class="ref-no">[18]</span>
+          <div><strong>5G汽车协会</strong>　<a href="https://5gaa.org/5g-technology/" target="_blank" rel="noopener">5G网络、边缘计算与车联网应用</a>
+          <p>介绍网络切片、服务质量和边缘计算对车联网应用的支持。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a></span></li><li id="ref-19" tabindex="-1"><span class="ref-no">[19]</span>
+          <div><strong>中国信通院 / 德国汽车工业协会</strong>　<a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202209/P020220920578599931240.pdf" target="_blank" rel="noopener">中德车联网（智能网联汽车）C-V2X量产应用研究报告（2022）</a>
+          <p>归纳中国第一、第二阶段应用场景及欧洲消息体系；第二阶段应用见表12。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a><a href="#functions">↩ 2.4.3</a></span></li><li id="ref-20" tabindex="-1"><span class="ref-no">[20]</span>
+          <div><strong>ETSI</strong>　<a href="https://www.etsi.org/deliver/etsi_tr/103700_103799/103766/01.01.01_60/tr_103766v010101p.pdf" target="_blank" rel="noopener">TR 103 766 V1.1.1：ITS-G5与LTE-V2X共信道研究（2021）</a>
+          <p>分析两种无线接入方式，以及不同信道负载下的传输和共存表现。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a></span></li><li id="ref-21" tabindex="-1"><span class="ref-no">[21]</span>
+          <div><strong>移远通信</strong>　<a href="https://www.quectel.com.cn/news-and-pr/hongqi-e-hs9-quectel-c-v2x-ag15" target="_blank" rel="noopener">红旗E-HS9搭载AG15模组，实现LTE-V2X商用（2020）</a>
+          <p>明确采用高通9150芯片的AG15模组，属于LTE-V2X直连；商用车型于2020年12月披露。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a><a href="#functions">↩ 2.4.3</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-22" tabindex="-1"><span class="ref-no">[22]</span>
+          <div><strong>移远通信</strong>　<a href="https://www.quectel.com.cn/news-and-pr/quectel-gwm-5g-2025-strategic-goal" target="_blank" rel="noopener">5G及C-V2X模组在长城汽车的应用（2021）</a>
+          <p>摩卡采用AG550Q，5G蜂窝通信与PC5 Mode 4直连并存，披露16类V2X功能。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-23" tabindex="-1"><span class="ref-no">[23]</span>
+          <div><strong>ETSI</strong>　<a href="https://www.etsi.org/deliver/etsi_en/302600_302699/302663/01.03.01_60/en_302663v010301p.pdf" target="_blank" rel="noopener">EN 302 663 V1.3.1：ITS-G5接入层规范（2020）</a>
+          <p>规定5GHz频段ITS-G5的接入层，属于消息传输技术规范。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a></span></li><li id="ref-24" tabindex="-1"><span class="ref-no">[24]</span>
+          <div><strong>大众汽车</strong>　<a href="https://www.volkswagen-newsroom.com/en/press-releases/a-milestone-for-greater-road-safety-more-than-two-million-vehicles-produced-with-car2x-19909" target="_blank" rel="noopener">搭载 Car2X 的车型累计生产超过 200 万辆</a>
+          <p>欧洲车型采用 Wi-Fi p 直接通信，由主用户在车机激活。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-25" tabindex="-1"><span class="ref-no">[25]</span>
+          <div><strong>ENSEMBLE项目 / TNO</strong>　<a href="https://repository.tno.nl/SingleDoc?docId=61278" target="_blank" rel="noopener">D2.8：多品牌卡车编队协议与通信策略（2022）</a>
+          <p>第2章说明ITS-G5承载与既有消息，第4章定义项目编队协议；属于项目规范。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-26" tabindex="-1"><span class="ref-no">[26]</span>
+          <div><strong>日本电波产业会 ARIB</strong>　<a href="https://www.arib.or.jp/english/std_tr/telecommunications/std-t109.html" target="_blank" rel="noopener">ARIB STD-T109 V1.3：700MHz频段智能交通系统</a>
+          <p>官方目录列明规范名称、版本及修订日期；ITS Connect车型案例使用760MHz通信。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a></span></li><li id="ref-27" tabindex="-1"><span class="ref-no">[27]</span>
+          <div><strong>丰田汽车</strong>　<a href="https://global.toyota/jp/detail/mail/9652000" target="_blank" rel="noopener">ITS Connect 驾驶辅助系统</a>
+          <p>760 MHz 车车通信及雷达巡航应用对前车功能的要求。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a><a href="#functions">↩ 2.4.3</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-28" tabindex="-1"><span class="ref-no">[28]</span>
+          <div><strong>丰田汽车</strong>　<a href="https://www.toyota.co.jp/pages/contents/jpn/tech/its/world_congress/2016melbourne/pdf/Commercialised_ITS_Connect.pdf" target="_blank" rel="noopener">Commercialised ITS Connect（2016 ITS世界大会）</a>
+          <p>列明丰田Crown、Prius与雷克萨斯RX的ITS Connect原厂选装，以及车车、车路应用。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-29" tabindex="-1"><span class="ref-no">[29]</span>
+          <div><strong>IEEE 802.11工作组</strong>　<a href="https://www.ieee802.org/11/Reports/tgbd_update.htm" target="_blank" rel="noopener">IEEE 802.11bd任务组状态与技术演进</a>
+          <p>802.11bd于2022年获批、2023年发布，为802.11车联网直连技术的后续演进。</p></div><span class="ref-back"><a href="#paths">↩ 2.4.2</a></span></li><li id="ref-30" tabindex="-1"><span class="ref-no">[30]</span>
+          <div><strong>国家市场监督管理总局 / 国家标准化管理委员会</strong>　<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DA93D8B41BB17EC99CA5BEE63EBAC504" target="_blank" rel="noopener">GB/T 45315—2025：基于LTE-V2X直连通信的车载信息交互系统技术要求及试验方法</a>
+          <p>现行国家标准，2025年2月28日发布并实施。</p></div><span class="ref-back"><a href="#functions">↩ 2.4.3</a></span></li><li id="ref-31" tabindex="-1"><span class="ref-no">[31]</span>
+          <div><strong>中信科智联 · 标准牵头起草单位</strong>　<a href="https://www.cictci.com/index/companyNews/261.html" target="_blank" rel="noopener">T/CSAE 315.1—2023：意图共享与协作交互流程</a>
+          <p>解释意图共享、意图协作的区别，以及ISM、SAM、VIR、RSC消息的扩展。</p></div><span class="ref-back"><a href="#functions">↩ 2.4.3</a></span></li><li id="ref-32" tabindex="-1"><span class="ref-no">[32]</span>
+          <div><strong>中国智能交通产业联盟</strong>　<a href="https://www.c-its.org.cn/Uploads/ueditor/file/20221212/6396938bc16ba.pdf" target="_blank" rel="noopener">面向车路协同的绿波车速引导技术规范以及接口要求（2022年征求意见稿）</a>
+          <p>第7.2节引用YD/T 3709—2020，列出BSM、RSM、RSI、MAP、SPAT消息；本文件为公开征求意见稿。</p></div><span class="ref-back"><a href="#functions">↩ 2.4.3</a></span></li><li id="ref-33" tabindex="-1"><span class="ref-no">[33]</span>
+          <div><strong>TNO</strong>　<a href="https://repository.tno.nl/SingleDoc?docId=55636" target="_blank" rel="noopener">ENSEMBLE编队功能规格及七品牌试验反馈</a>
+          <p>已试验的是编队辅助功能；无人化编队功能在该项目文件中为理论设计。</p></div><span class="ref-back"><a href="#functions">↩ 2.4.3</a><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-34" tabindex="-1"><span class="ref-no">[34]</span>
+          <div><strong>中兴通讯</strong>　<a href="https://www.ztedevices.com/cn/news/2022-c-v2x-liuzhou/" target="_blank" rel="noopener">2022 年柳州 C-V2X 先导应用实践</a>
+          <p>开放道路示范，部分重点路段验证协作式变道、匝道汇入和感知共享。</p></div><span class="ref-back"><a href="#functions">↩ 2.4.3</a></span></li><li id="ref-35" tabindex="-1"><span class="ref-no">[35]</span>
+          <div><strong>中兴通讯</strong>　<a href="https://www.ztedevices.com/cn/news/2021-c-v2x/" target="_blank" rel="noopener">2021 年沪苏锡 C-V2X 先导应用实践</a>
+          <p>协议一致性、证书互信、平台交互、时间同步与车辆协作场景。</p></div><span class="ref-back"><a href="#functions">↩ 2.4.3</a></span></li><li id="ref-36" tabindex="-1"><span class="ref-no">[36]</span>
+          <div><strong>慧翰微电子 · 深交所</strong>　<a href="https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202405/RAS_202405_2718503336957184724AC89F26DFDC923F9565.pdf#page=23" target="_blank" rel="noopener">上市审核问询函回复中的车联网终端装配量</a>
+          <p>第 1-22 页引用佐思汽研 2023 年乘用车 T-Box 装配量 1,642.7 万辆，按乘用车销量测得 63.03%。</p></div><span class="ref-back"><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-37" tabindex="-1"><span class="ref-no">[37]</span>
+          <div><strong>国务院国资委 / 中国信科</strong>　<a href="https://wap.sasac.gov.cn/n4470048/n22624391/n26705666/n26705673/n26705715/c26791869/content.html" target="_blank" rel="noopener">中信科智联C-V2X车规级芯片DMD3A（2023）</a>
+          <p>自研LTE-V2X芯片，支持3GPP Release 14 PC5 Mode 4，面向车端与路侧设备。</p></div><span class="ref-back"><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-38" tabindex="-1"><span class="ref-no">[38]</span>
+          <div><strong>移远通信</strong>　<a href="https://www.quectel.com.cn/news-and-pr/shanghai-auto-exhibition-quectel-5g-c-v2x" target="_blank" rel="noopener">上海车展5G与C-V2X量产车型展示（2021）</a>
+          <p>高合HiPhi X搭载AG550Q模组；区分生产车型配置与演示车辆。</p></div><span class="ref-back"><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-39" tabindex="-1"><span class="ref-no">[39]</span>
+          <div><strong>华为</strong>　<a href="https://www.huawei.com/cn/news/2019/4/Huawei-5G-Telematics-Module-2019" target="_blank" rel="noopener">华为发布5G车载模组MH5000（2019）</a>
+          <p>巴龙5000芯片与5G车载模组方案，集成C-V2X能力。</p></div><span class="ref-back"><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-40" tabindex="-1"><span class="ref-no">[40]</span>
+          <div><strong>上汽R汽车</strong>　<a href="https://r.saicmotor.com/news/60/" target="_blank" rel="noopener">MARVEL R取得5G终端认证（2021）</a>
+          <p>联创汽车电子i-BOX、华为巴龙5000及5G V2X应用披露。</p></div><span class="ref-back"><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-41" tabindex="-1"><span class="ref-no">[41]</span>
+          <div><strong>东软集团</strong>　<a href="https://www.neusoft.com/cn/东软获工信部人工智能产业创新重点任务优胜单/" target="_blank" rel="noopener">东软C-V2X车载通信系统及量产应用（2021）</a>
+          <p>V2X协议栈、T-Box及车载终端；披露红旗E-HS9量产应用。</p></div><span class="ref-back"><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-42" tabindex="-1"><span class="ref-no">[42]</span>
+          <div><strong>如祺出行</strong>　<a href="https://www.ruqimobility.com/news-center/details/102" target="_blank" rel="noopener">广州成为全国首个车联网常态化运营车辆规模破万城市，如祺出行贡献超九成</a>
+          <p>2024年1月24日。广州10,400辆运营车辆部署C-V2X OBU；如祺占九成以上。PC5连接路侧并向司机端提供16类、55种细分提示。</p></div><span class="ref-back"><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-43" tabindex="-1"><span class="ref-no">[43]</span>
+          <div><strong>移远通信</strong>　<a href="https://www.quectel.com.cn/news-and-pr/cellular-vehicle-to-everything-demonstration" target="_blank" rel="noopener">C-V2X“四跨”先导应用实践（2021）</a>
+          <p>量产高合HiPhi X、别克GL8等参加第一阶段应用场景验证。</p></div><span class="ref-back"><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-44" tabindex="-1"><span class="ref-no">[44]</span>
+          <div><strong>上汽集团</strong>　<a href="https://www.saicmotor.com/m/xwzx/xwk/2021/55407.shtml" target="_blank" rel="noopener">MARVEL R量产应用与智能网联能力（2021）</a>
+          <p>上汽披露MARVEL R的弯道减速、车速与起步引导、路口冲突避免功能。</p></div><span class="ref-back"><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-45" tabindex="-1"><span class="ref-no">[45]</span>
+          <div><strong>世界智能网联汽车大会</strong>　<a href="https://www.wicvc.com/art/2026/10/26/art_2135_11271.html" target="_blank" rel="noopener">2026 年北京亦庄“四跨多网”量产应用试乘</a>
+          <p>跨终端测试涉及绿波车速引导、弱势交通参与者预警和特殊车辆提示。</p></div><span class="ref-back"><a href="#applications">↩ 2.4.4</a></span></li><li id="ref-46" tabindex="-1"><span class="ref-no">[46]</span>
+          <div><strong>欧洲 CCAM 合作伙伴计划</strong>　<a href="https://www.ccam.eu/events/ensemble-online-presentation-and-qa-session/" target="_blank" rel="noopener">ENSEMBLE 多品牌卡车编队公开演示</a>
+          <p>2021 年 9 月，西班牙巴塞罗那周边公共道路。</p></div><span class="ref-back"><a href="#applications">↩ 2.4.4</a></span></li></ol></section></div></article></main></div>
+</body>
+</html>

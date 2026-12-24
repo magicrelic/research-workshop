@@ -1,0 +1,38 @@
+@media screen and (min-width:761px) {
+  .shell > main#main:not(.presenting) {
+    padding-inline:clamp(20px,2vw,40px);
+    padding-top:26px;
+  }
+  main#main:not(.presenting) > article {
+    width:100%;
+    max-width:1448px;
+    margin-inline:auto;
+  }
+  main#main .intro .location {margin-bottom:10px;line-height:1.65}
+  main#main .intro h1,
+  main#main article .body > :is(h2,h3,h4),
+  .pass-network .pn-top h3 {text-align:left}
+  main#main.business-scene #stage-figures .scenario-canvas {--figure-width:100%}
+}
+
+#contents .children a{padding-inline:8px}
+@media screen and (min-width:761px){
+  .shell{grid-template-columns:clamp(260px,23.25vw,274px) minmax(0,1fr)}
+  .shell #contents{padding:clamp(8px,1.4vh,23px) 6px}
+  #contents nav{container-type:inline-size}
+  #contents .groups>li+li{margin-top:clamp(3px,.65vh,10px)}
+  #contents .group{
+    font-size:clamp(14px,5.9cqi,15px);line-height:1.4;
+    padding:clamp(3px,calc(1.75vh - 10px),9px) 6px;
+  }
+  #contents .children{margin:1px 0 0 8px}
+  #contents .children a{
+    font-size:clamp(13px,5.65cqi,14px);line-height:1.4;
+    padding:clamp(1.75px,calc(1.75vh - 11.6px),8px) 6px;
+    padding-left:10px;
+  }
+}
+@media screen and (min-width:761px) and (max-height:750px){
+  #contents .children a{line-height:1.28}
+  #contents .groups>li+li{margin-top:3px}
+}

@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>4.2 通行效率 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><style>.body .cite{font-size:1rem;white-space:nowrap;margin-left:.16em}
+.group[aria-current]{background:#e5eef6;color:var(--blue);box-shadow:inset 3px 0 var(--blue)}
+.body .numeric :is(th,td){min-width:0;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.body .numeric th:first-child{text-align:left;min-width:6em}
+.body .data-section{margin:20px 0 28px}
+.body .data-section>h4,.body .data-section>h5{margin:0 0 12px;color:var(--blue);font-size:1.05rem;line-height:1.6;font-weight:650}
+.body .numeric td:last-child{font-weight:650;color:var(--teal)}
+.body .distance :is(th,td){font-size:clamp(13px,1.06vw,16px);padding-inline:clamp(5px,.65vw,12px)}
+.body .distance thead th:last-child{white-space:normal;width:9em}
+.delay{max-width:1000px;margin:24px auto;text-align:center;font-variant-numeric:tabular-nums}
+.delay figcaption{font-weight:650;font-size:1.1em}
+.delay svg{width:100%;text-anchor:middle;fill:#415d73;font:16px var(--sans)}
+.delay fieldset,.delay .key{display:inline-flex;gap:12px;align-items:center;margin:16px 12px;border:none;padding:0}
+.delay input{accent-color:var(--blue);margin:0 -7px 0 0}
+.delay label{cursor:pointer}
+.delay legend{float:left;margin-right:12px;color:var(--muted)}
+.delay .key span:before{content:"";display:inline-block;width:.82em;height:.82em;margin-right:.4em;background:#225c86}
+.delay .key span+span:before{background:#087565}
+.delay:has(#peak:checked) .when-3,.delay:has(#off:checked) .when-1{display:none}
+.following:has(#wide:checked) .w30,.following:has(#narrow:checked) .w60{display:none}
+
+.delay svg text{stroke:white;stroke-width:3.5px;paint-order:stroke fill}
+
+.routing .allocations{display:flex;flex-wrap:wrap;gap:8px 22px;margin:20px 0;border-bottom:1px solid var(--line)}
+.routing button{background:transparent;padding:6px 2px;border:none;color:var(--blue);border-bottom:3px solid transparent}
+.routing button[aria-pressed=true]{border-bottom-color:var(--teal);color:var(--teal);font-weight:700}
+.routing input{width:min(44%,420px);accent-color:var(--teal);vertical-align:middle;margin:0 12px}
+.routing output{font-variant-numeric:tabular-nums;color:var(--teal);font-weight:650}
+.body .routing th{white-space:normal}
+</style><style>.body .behavior-section{
+  --human:#bc353b;--auto:#007563;--total:#245c91;
+  --axis:#4d6474;--grid:#dce6eb;--guide:#b8cbd4;
+  margin:24px 0 44px;font-variant-numeric:tabular-nums
+}
+.body .behavior-section:target,.body .behavior-section figure:target{background:transparent}
+.body .behavior-section h2{font-size:clamp(22px,1.75vw,27px);margin:0 0 20px;line-height:1.45}
+.body .behavior-section figure{margin:0;min-width:0;padding:0;break-inside:avoid}
+.body .behavior-section figure:target figcaption{color:var(--auto)}
+.behavior-section figcaption{font-size:clamp(19px,1.6vw,22px);font-weight:700;line-height:1.5}
+.body .behavior-section figure+figure{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.body .behavior-section :is(.readout,.interpretation){margin:9px 0 0;max-width:none;color:var(--muted);font-size:16px;line-height:1.75}
+.body .behavior-section .interpretation{color:var(--ink)}
+.behavior-section .plot-key{display:flex;align-items:center;flex-wrap:wrap;gap:4px 22px;margin:10px 0 6px;font-size:15px;color:var(--axis)}
+.behavior-section .plot-key:not(.pair-key) span:first-child{margin-right:auto}
+.behavior-section .plot-key span{white-space:nowrap}
+.behavior-section .series-key{justify-content:flex-end;gap:5px 25px;margin-bottom:0}
+.behavior-section .plot-wrap{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.behavior-section svg{display:block;width:100%;min-width:890px;height:auto;fill:var(--ink);font:16px var(--sans);font-variant-numeric:tabular-nums}
+.behavior-section :is(.grid,.zero,.split,.stem,.guide,.trace){fill:none;stroke:var(--grid);stroke-width:1;vector-effect:non-scaling-stroke}
+.behavior-section .zero{stroke:#536e83;stroke-width:1.8}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .zero{stroke:var(--human)}
+.behavior-section :is(.axis,.baseline,.sample-name){font-weight:650;font-size:17px}
+.behavior-section :is(.tick,.original,.unit,.category){fill:var(--axis)}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .baseline{fill:var(--human)}
+.behavior-section .unit{font-size:15px}
+.behavior-section .category{font-weight:500}
+.behavior-section .split{stroke-dasharray:4 5;stroke:var(--guide)}
+.behavior-section .sample{cursor:pointer;color:var(--axis)}
+.body .behavior-section .auto{color:var(--auto)}
+.body .behavior-section .human{color:var(--human)}
+.body .behavior-section .total{color:var(--total)}
+.behavior-section text:is(.auto,.human,.total),.behavior-section .pair-name{fill:currentColor;font-weight:600}
+.behavior-section .pair-name{font-size:18px}
+.behavior-section .pair-key{justify-content:flex-end;font-size:16px;font-weight:600}
+.body .behavior-section .network-note{border-left:3px solid var(--total);padding:5px 12px;background:#f1f6fa}
+.body .behavior-section .network-note strong{color:var(--total)}
+.behavior-section .target{fill:transparent}
+.behavior-section .sample:is(:hover,:focus-visible) .target{fill:var(--blue);fill-opacity:.055}
+.behavior-section .sample .stem{stroke:currentColor;stroke-width:2;stroke-opacity:.5}
+.behavior-section .symbol{fill:currentColor;stroke:#fff;stroke-width:1.4}
+.behavior-section .symbol.open{fill:white;stroke:currentColor;stroke-width:2.6}
+.behavior-section .value{font-weight:700;font-size:17px;fill:currentColor;stroke:#fff;stroke-width:4px;paint-order:stroke fill;stroke-linejoin:round}
+.behavior-section .citation,.behavior-section .series-link b{fill:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.behavior-section .sample:hover .sample-name{fill:var(--auto)}
+.behavior-section .series-link{display:inline-flex;align-items:center;gap:6px;font-weight:600;text-decoration:none;white-space:nowrap}
+.behavior-section .series-link:hover{text-decoration:underline}
+.behavior-section .series-link i{height:0;width:36px;border-top:3px solid;position:relative}
+.behavior-section .series-link i:before{content:"";position:absolute;top:-7px;left:12px;width:11px;height:11px;background:currentColor;border-radius:50%}
+.behavior-section .human i:before{border-radius:0}
+.behavior-section .discrete i{border-color:transparent;width:16px}
+.behavior-section .discrete i:before{left:2px}
+.behavior-section .trace{stroke:currentColor;stroke-width:2.8;stroke-linejoin:round}
+.behavior-section .curve{pointer-events:none}
+.behavior-section .probe{cursor:crosshair}
+.behavior-section .guide{visibility:hidden;stroke:#37748c;stroke-opacity:.55;stroke-dasharray:4 4}
+.behavior-section .active .guide{visibility:visible}
+.behavior-section .rate-values{display:flex;justify-content:center;align-items:baseline;gap:8px 30px;flex-wrap:wrap;padding:10px 15px;background:#edf5f8;font-size:16px}
+.behavior-section .rate-values b{font-size:18px;margin-left:4px}
+.body .evidence-refs{list-style:none;margin:0;padding:0}
+.body .evidence-refs li{display:grid;grid-template-columns:42px 1fr auto;gap:10px;align-items:baseline;max-width:none;margin:0;padding:16px 10px;border-top:1px solid var(--line);font-size:16px;line-height:1.7}
+.body .evidence-refs li:target{background:#eaf5f2;box-shadow:inset 3px 0 var(--auto)}
+.body .evidence-refs p{max-width:none;color:var(--muted);margin:3px 0 0}
+.behavior-section .ref-no{color:var(--blue);font-weight:700}
+.behavior-section .ref-back{display:grid;gap:5px;min-width:6em;text-align:right;white-space:nowrap}
+@media(max-width:760px){
+  .body .evidence-refs li{grid-template-columns:32px 1fr;padding:14px 4px}
+  .behavior-section .ref-back{grid-column:2;display:flex;gap:16px}
+  .behavior-section .plot-key{gap:5px 15px}
+}
+.body #with-penetration{border-top:2px solid var(--line);padding-top:28px}
+.body #demand-chart{margin:14px 0 16px}
+.flow-0{--flow:#566c7e}
+.flow-1{--flow:#107f91}
+.flow-2{--flow:#255fb3}
+.flow-3{--flow:#ad5504}
+.flow-4{--flow:#7443a0}
+#demand-chart svg{min-width:760px}
+#demand-chart .flow{color:var(--flow)}
+#demand-chart .leader{stroke:currentColor;fill:none;stroke-width:1.5}
+#demand-chart .target{cursor:crosshair}
+#demand-chart .target:focus-visible{outline:2px solid var(--blue);outline-offset:-1px}
+#demand-chart .series-link:hover .value{fill:var(--blue);text-decoration:underline}
+#demand-chart .table-scroll{margin:5px 0 12px}
+#demand-chart caption{text-align:left;font-weight:650;font-size:16px;padding:0 0 9px}
+#demand-chart table{font-variant-numeric:tabular-nums}
+#demand-chart :is(th,td){white-space:nowrap;min-width:0;text-align:center;vertical-align:middle;border:1px solid #d6e3ec;padding:7px clamp(5px,.8vw,12px)}
+#demand-chart thead th{background:#eaf2f7;color:#23475c}
+#demand-chart thead th.rate-group{background:#daeaf0;color:#12455b}
+#demand-chart table [data-col]{width:13%}
+#demand-chart tbody th{background:#f4f8fa;color:var(--flow)}
+#demand-chart tbody th::before{content:"";display:inline-block;vertical-align:middle;width:21px;margin-right:9px;border-top:3px solid}
+#demand-chart td small{display:block;font-size:.88em;font-weight:500}
+#demand-chart tfoot td{white-space:normal;text-align:left;font-size:.92rem;color:#3f5866;background:#f7fafc}
+#demand-chart td:is(.better,.worse,.flat){font-weight:650}
+#demand-chart td.better,.body .strategy-comparison td.better{background:#e3f5ec;color:#006249}
+#demand-chart td.worse,.body .strategy-comparison td.worse{background:#fff0e2;color:#91400e}
+#demand-chart td.flat,.body .strategy-comparison td.flat{background:#f1f4f6;color:#596f7b}
+#demand-chart .selected.guide{visibility:visible}
+#demand-chart .selected.symbol{stroke:white;stroke-width:1.6;r:6.5px}
+#demand-chart table .selected{box-shadow:inset 2px 0 #5285a4,inset -2px 0 #5285a4}
+#demand-chart thead th.selected{background:#255b7b;color:#fff}
+#demand-chart .series-link{color:var(--flow);cursor:pointer}
+#demand-chart .series-link:is(:hover,:focus-visible) .legend-target{fill:var(--flow);fill-opacity:.08}
+.strategy-comparison caption{text-align:left;font-size:18px;font-weight:650;padding:0 0 12px}
+.body .strategy-comparison :is(td,th){vertical-align:middle;border-width:1px 0}
+.body .strategy-comparison :is(th,td):last-child{white-space:nowrap;text-align:center;font-weight:650}
+.body .strategy-comparison tbody+tbody{border-top:2px solid #c8d8e2}
+.body .strategy-comparison tbody th{background:transparent;white-space:nowrap}
+.body .strategy-comparison tbody span{white-space:nowrap}
+.body #with-penetration .table-scroll+.readout{margin:-6px 0 26px}
+.org-status{display:inline-block;margin-right:12px;padding:3px 9px;border-radius:3px;font-size:14px;line-height:1.55;font-weight:650;vertical-align:2px;white-space:nowrap}
+.org-status.field{color:#086451;background:#dcf3eb}
+.org-status.sim{color:#854409;background:#fff0d6}
+.org-status.use{color:#265a87;background:#e4effc}
+.evidence-badge rect{fill:#dcf3eb}
+.evidence-badge text{fill:#086451;font-size:16px;font-weight:650}
+</style>
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group selected" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html" aria-current="page">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading evolution-history "><article>
+<header class="intro"><p class="location">第四章　运行侧</p><h1>4.2 通行效率</h1></header>
+<div class="body"><section class="behavior-section" id="without-penetration">
+<h2>4.2.1 实车试验与车道通行能力推算</h2>
+
+    <figure id="junctions">
+      <figcaption id="junction-speed"><span class="org-status field">道路实测</span>路口通行效率增幅（L3 原型车与人驾的实车对比）</figcaption>
+      <p class="interpretation">L3Pilot 在布鲁塞尔、亚琛和汉堡开展道路试验。六类场景中，智驾车有五类通过更慢。仅在直行遇到行人或车辆横穿时，智驾车平均用时缩短 15%，折算效率提高 17.6%。</p>
+      <div class="plot-key"><span><b class="human">红线为人驾基准</b>，线上方表示智驾单车通过路口更快。</span><span>● 差异显著</span></div><div class="plot-wrap"><svg viewBox="0 0 1120 418" role="group" aria-label="单车通行效率增幅（%），零线上方表示智驾单车通过路口更快" xmlns="http://www.w3.org/2000/svg"><text x="0.00" y="25.00" class="axis" text-anchor="start">单车通行效率增幅（%）</text><path class="grid" d="M132.00 264.00L1106.00 264.00"/><text x="118.00" y="270.00" class="tick" text-anchor="end">−30</text><path class="grid" d="M132.00 222.60L1106.00 222.60"/><text x="118.00" y="228.60" class="tick" text-anchor="end">−20</text><path class="grid" d="M132.00 181.20L1106.00 181.20"/><text x="118.00" y="187.20" class="tick" text-anchor="end">−10</text><path class="zero" d="M132.00 139.80L1106.00 139.80"/><text x="118.00" y="145.80" class="baseline" text-anchor="end">0</text><path class="grid" d="M132.00 98.40L1106.00 98.40"/><text x="118.00" y="104.40" class="tick" text-anchor="end">10</text><path class="grid" d="M132.00 57.00L1106.00 57.00"/><text x="118.00" y="63.00" class="tick" text-anchor="end">20</text><text x="118.00" y="329.00" class="axis" text-anchor="end">样本</text><path class="grid" d="M132.00 375.00L1106.00 375.00"/><text x="123.00" y="403.00" class="unit" text-anchor="end">均速增幅</text><path class="grid" d="M136.00 342.00L615.00 342.00"/><text x="375.50" y="365.00" class="category" text-anchor="middle">路口直行</text><a class="sample auto" href="#ref-1" aria-label="路口直行，人车横穿，单车通行效率增幅 +17.6%，均速增幅 +11%。查看文献 [1]"><title>路口直行，人车横穿，单车通行效率增幅 +17.6%，均速增幅 +11%。查看文献 [1]</title><rect class="target" x="134.00" width="158.33" y="34" height="302"/><path class="stem" d="M213.17 139.80L213.17 66.74"/><circle class="symbol solid" cx="213.17" cy="66.74" r="6"/><text x="213.17" y="51.74" class="value" text-anchor="middle">+17.6%</text><text x="213.17" y="305.00" class="sample-name" text-anchor="middle">人车横穿</text><text x="213.17" y="329.00" class="citation" text-anchor="middle">[1]</text><text x="213.17" y="403.00" class="original auto" text-anchor="middle">+11%</text></a><a class="sample auto" href="#ref-1" aria-label="路口直行，跟随通行，单车通行效率增幅 −15.3%，均速增幅 −6%。查看文献 [1]"><title>路口直行，跟随通行，单车通行效率增幅 −15.3%，均速增幅 −6%。查看文献 [1]</title><rect class="target" x="296.33" width="158.33" y="34" height="302"/><path class="stem" d="M375.50 139.80L375.50 202.95"/><circle class="symbol solid" cx="375.50" cy="202.95" r="6"/><text x="375.50" y="228.95" class="value" text-anchor="middle">−15.3%</text><text x="375.50" y="305.00" class="sample-name" text-anchor="middle">跟随通行</text><text x="375.50" y="329.00" class="citation" text-anchor="middle">[1]</text><text x="375.50" y="403.00" class="original auto" text-anchor="middle">−6%</text></a><a class="sample auto" href="#ref-1" aria-label="路口直行，无冲突，单车通行效率增幅 −10.7%，均速增幅 −15%。查看文献 [1]"><title>路口直行，无冲突，单车通行效率增幅 −10.7%，均速增幅 −15%。查看文献 [1]</title><rect class="target" x="458.67" width="158.33" y="34" height="302"/><path class="stem" d="M537.83 139.80L537.83 184.16"/><circle class="symbol solid" cx="537.83" cy="184.16" r="6"/><text x="537.83" y="210.16" class="value" text-anchor="middle">−10.7%</text><text x="537.83" y="305.00" class="sample-name" text-anchor="middle">无冲突</text><text x="537.83" y="329.00" class="citation" text-anchor="middle">[1]</text><text x="537.83" y="403.00" class="original auto" text-anchor="middle">−15%</text></a><path class="grid" d="M623.00 342.00L1102.00 342.00"/><text x="862.50" y="365.00" class="category" text-anchor="middle">路口转弯</text><path class="split" d="M619.00 46.00L619.00 335.00"/><a class="sample auto" href="#ref-1" aria-label="路口转弯，人车横穿，单车通行效率增幅 −10.7%，均速增幅 −3%。查看文献 [1]"><title>路口转弯，人车横穿，单车通行效率增幅 −10.7%，均速增幅 −3%。查看文献 [1]</title><rect class="target" x="621.00" width="158.33" y="34" height="302"/><path class="stem" d="M700.17 139.80L700.17 184.16"/><circle class="symbol solid" cx="700.17" cy="184.16" r="6"/><text x="700.17" y="210.16" class="value" text-anchor="middle">−10.7%</text><text x="700.17" y="305.00" class="sample-name" text-anchor="middle">人车横穿</text><text x="700.17" y="329.00" class="citation" text-anchor="middle">[1]</text><text x="700.17" y="403.00" class="original auto" text-anchor="middle">−3%</text></a><a class="sample auto" href="#ref-1" aria-label="路口转弯，跟随通行，单车通行效率增幅 −16.0%，均速增幅 −10%。查看文献 [1]"><title>路口转弯，跟随通行，单车通行效率增幅 −16.0%，均速增幅 −10%。查看文献 [1]</title><rect class="target" x="783.33" width="158.33" y="34" height="302"/><path class="stem" d="M862.50 139.80L862.50 205.90"/><circle class="symbol solid" cx="862.50" cy="205.90" r="6"/><text x="862.50" y="231.90" class="value" text-anchor="middle">−16.0%</text><text x="862.50" y="305.00" class="sample-name" text-anchor="middle">跟随通行</text><text x="862.50" y="329.00" class="citation" text-anchor="middle">[1]</text><text x="862.50" y="403.00" class="original auto" text-anchor="middle">−10%</text></a><a class="sample auto" href="#ref-1" aria-label="路口转弯，无冲突，单车通行效率增幅 −20.6%，均速增幅 −16%。查看文献 [1]"><title>路口转弯，无冲突，单车通行效率增幅 −20.6%，均速增幅 −16%。查看文献 [1]</title><rect class="target" x="945.67" width="158.33" y="34" height="302"/><path class="stem" d="M1024.83 139.80L1024.83 225.23"/><circle class="symbol solid" cx="1024.83" cy="225.23" r="6"/><text x="1024.83" y="251.23" class="value" text-anchor="middle">−20.6%</text><text x="1024.83" y="305.00" class="sample-name" text-anchor="middle">无冲突</text><text x="1024.83" y="329.00" class="citation" text-anchor="middle">[1]</text><text x="1024.83" y="403.00" class="original auto" text-anchor="middle">−16%</text></a></svg></div>
+      <p class="readout">单车通行效率增幅按（人驾平均用时 ÷ 智驾平均用时 − 1）× 100% 计算。只计路口内的用时，不含进入路口前的排队。下排均速取自同一批试验。跟随通行指跟在前方车辆或行人之后通过路口。</p>
+      <p class="interpretation">在没有冲突的路口，原型车更严格地遵守限速，直行和转弯均速分别低 15% 和 16%。有其他道路使用者时，双方的速度还受现场交互影响。<a href="#ref-1">[1]</a></p>
+    </figure>
+    <figure id="capacity-points">
+      <figcaption><span class="org-status use">实测推算</span>单车道通行能力增幅（根据实测跟车轨迹推算的每小时最大通过量）</figcaption>
+      <p class="interpretation">多辆车可以同时通过路口。车流连续放行时，前后两车通过同一位置的时间间隔越短，每小时能通过的车就越多。自适应巡航（ACC）采用短间距挡时，估算容量高于人驾，长间距挡时则低于人驾。</p>
+      <div class="plot-key"><span><b class="human">红线为人驾基准</b>，线上方表示智驾的估算通行能力更高。</span><span>◆ 未检验或未报告显著性</span></div><div class="plot-wrap"><svg viewBox="0 0 1120 448" role="group" aria-label="通行能力增幅（%），零线上方表示智驾的估算通行能力更高" xmlns="http://www.w3.org/2000/svg"><text x="0.00" y="25.00" class="axis" text-anchor="start">通行能力增幅（%）</text><path class="grid" d="M132.00 264.00L1106.00 264.00"/><text x="118.00" y="270.00" class="tick" text-anchor="end">−40</text><path class="grid" d="M132.00 229.50L1106.00 229.50"/><text x="118.00" y="235.50" class="tick" text-anchor="end">−30</text><path class="grid" d="M132.00 195.00L1106.00 195.00"/><text x="118.00" y="201.00" class="tick" text-anchor="end">−20</text><path class="grid" d="M132.00 160.50L1106.00 160.50"/><text x="118.00" y="166.50" class="tick" text-anchor="end">−10</text><path class="zero" d="M132.00 126.00L1106.00 126.00"/><text x="118.00" y="132.00" class="baseline" text-anchor="end">0</text><path class="grid" d="M132.00 91.50L1106.00 91.50"/><text x="118.00" y="97.50" class="tick" text-anchor="end">10</text><path class="grid" d="M132.00 57.00L1106.00 57.00"/><text x="118.00" y="63.00" class="tick" text-anchor="end">20</text><text x="118.00" y="329.00" class="axis" text-anchor="end">样本</text><path class="grid" d="M132.00 375.00L1106.00 375.00"/><text x="123.00" y="403.00" class="unit human" text-anchor="end">人驾（辆/小时）</text><text x="123.00" y="433.00" class="unit auto" text-anchor="end">智驾（辆/小时）</text><path class="grid" d="M136.00 342.00L615.00 342.00"/><text x="375.50" y="365.00" class="category" text-anchor="middle">L1 自适应巡航</text><a class="sample auto" href="#ref-2" aria-label="L1 自适应巡航，短挡，通行能力增幅 +13.0%，人驾 2,300 辆/小时，智驾 2,600 辆/小时。查看文献 [2]"><title>L1 自适应巡航，短挡，通行能力增幅 +13.0%，人驾 2,300 辆/小时，智驾 2,600 辆/小时。查看文献 [2]</title><rect class="target" x="134.00" width="239.50" y="34" height="302"/><path class="stem" d="M253.75 126.00L253.75 81.00"/><path class="symbol" d="M253.75 73.00l8 8 -8 8 -8 -8Z"/><text x="253.75" y="66.00" class="value" text-anchor="middle">+13.0%</text><text x="253.75" y="305.00" class="sample-name" text-anchor="middle">短挡</text><text x="253.75" y="329.00" class="citation" text-anchor="middle">[2]</text><text x="253.75" y="403.00" class="original human" text-anchor="middle">2,300</text><text x="253.75" y="433.00" class="original auto" text-anchor="middle">2,600</text></a><a class="sample auto" href="#ref-2" aria-label="L1 自适应巡航，长挡，通行能力增幅 −30.4%，人驾 2,300 辆/小时，智驾 1,600 辆/小时。查看文献 [2]"><title>L1 自适应巡航，长挡，通行能力增幅 −30.4%，人驾 2,300 辆/小时，智驾 1,600 辆/小时。查看文献 [2]</title><rect class="target" x="377.50" width="239.50" y="34" height="302"/><path class="stem" d="M497.25 126.00L497.25 231.00"/><path class="symbol" d="M497.25 223.00l8 8 -8 8 -8 -8Z"/><text x="497.25" y="257.00" class="value" text-anchor="middle">−30.4%</text><text x="497.25" y="305.00" class="sample-name" text-anchor="middle">长挡</text><text x="497.25" y="329.00" class="citation" text-anchor="middle">[2]</text><text x="497.25" y="403.00" class="original human" text-anchor="middle">2,300</text><text x="497.25" y="433.00" class="original auto" text-anchor="middle">1,600</text></a><path class="grid" d="M623.00 342.00L1102.00 342.00"/><text x="862.50" y="365.00" class="category" text-anchor="middle">L4 Waymo</text><path class="split" d="M619.00 46.00L619.00 335.00"/><a class="sample auto" href="#ref-3" aria-label="L4 Waymo，干道，通行能力增幅 −17.8%，人驾 2,398 辆/小时，智驾 1,972 辆/小时。查看文献 [3]"><title>L4 Waymo，干道，通行能力增幅 −17.8%，人驾 2,398 辆/小时，智驾 1,972 辆/小时。查看文献 [3]</title><rect class="target" x="621.00" width="239.50" y="34" height="302"/><path class="stem" d="M740.75 126.00L740.75 187.29"/><path class="symbol" d="M740.75 179.29l8 8 -8 8 -8 -8Z"/><text x="740.75" y="213.29" class="value" text-anchor="middle">−17.8%</text><text x="740.75" y="305.00" class="sample-name" text-anchor="middle">干道</text><text x="740.75" y="329.00" class="citation" text-anchor="middle">[3]</text><text x="740.75" y="403.00" class="original human" text-anchor="middle">2,398</text><text x="740.75" y="433.00" class="original auto" text-anchor="middle">1,972</text></a><a class="sample auto" href="#ref-3" aria-label="L4 Waymo，高速，通行能力增幅 −19.4%，人驾 2,740 辆/小时，智驾 2,208 辆/小时。查看文献 [3]"><title>L4 Waymo，高速，通行能力增幅 −19.4%，人驾 2,740 辆/小时，智驾 2,208 辆/小时。查看文献 [3]</title><rect class="target" x="864.50" width="239.50" y="34" height="302"/><path class="stem" d="M984.25 126.00L984.25 192.99"/><path class="symbol" d="M984.25 184.99l8 8 -8 8 -8 -8Z"/><text x="984.25" y="218.99" class="value" text-anchor="middle">−19.4%</text><text x="984.25" y="305.00" class="sample-name" text-anchor="middle">高速</text><text x="984.25" y="329.00" class="citation" text-anchor="middle">[3]</text><text x="984.25" y="403.00" class="original human" text-anchor="middle">2,740</text><text x="984.25" y="433.00" class="original auto" text-anchor="middle">2,208</text></a></svg></div>
+      <p class="interpretation">同一车速下，Waymo 通常比人驾留出更大的间距，估算容量也更低。高速结果由较低车速下的跟车轨迹外推。<a href="#ref-3">[3]</a></p>
+      <p id="queue-storage" class="readout">停车间距也影响排队长度。按卡罗拉实测停车密度折算，20 辆车用短挡约排 189 米，长挡约排 227 米。<a href="#ref-4">[4]</a></p>
+    </figure>
+</section>
+
+<section class="behavior-section" id="with-penetration">
+<h2>4.2.2 交通仿真中的跟车策略与交通需求</h2>
+
+    <div class="table-scroll"><table class="strategy-comparison">
+      <caption><span class="org-status sim">交通仿真</span>各试验的智驾车占比从 0% 升至 100% 时，高速公路平均延误的变化</caption>
+      <thead><tr><th scope="col">场景与占比口径</th><th scope="col">智驾与人驾的跟车时距</th><th scope="col">每车道每小时来车量</th><th scope="col">平均延误变化</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">迪拜 E311 · L5 <a href="#ref-5">[5]</a><br>全部车辆中 L5 车辆占比</th><td>智驾更短，未列具体秒数</td><td>约 1,600 辆（假设容量的 80%）</td><td class="better">减少</td></tr>
+      </tbody>
+      <tbody>
+        <tr><th scope="rowgroup" rowspan="5">L3Pilot · L3 <a href="#ref-6">[6]</a><br>小客车中 L3 车辆占比</th>
+          <td rowspan="5">智驾更长<br><span class="auto">智驾 1.60 秒</span>，<span class="human">人驾 1.05 秒</span></td><td>500 辆</td>
+          <td class="better">每车公里少 0.2 秒</td></tr><tr><td>1,000 辆</td>
+          <td class="worse">每车公里多 0.7 秒</td></tr><tr><td>1,500 辆</td>
+          <td class="worse">每车公里多 3.2 秒</td></tr><tr><td>2,000 辆</td>
+          <td class="worse">每车公里多 4.3 秒</td></tr><tr><td>2,500 辆</td>
+          <td class="better">每车公里少 4.7 秒</td></tr>
+      </tbody>
+    </table></div>
+    <p class="readout">L3Pilot 仿真假设采用成熟的单车智驾功能，未用上述原型车试验标定。L3Pilot 的延误差值由原图估读，货车全程由人驾驶。两项研究的道路和车种构成也不同，无法单独判断跟车策略或自动驾驶等级的影响。</p>
+    <figure id="discharge">
+      <figcaption><span class="org-status sim">交通仿真</span>不同来车量下的双车道高速主线平均延误（L3Pilot，限速 120 公里/小时）</figcaption>
+      <p class="interpretation">小客车中 L3 车辆占比从 0% 升至 100% 时，每车道每小时来车 2,000 辆，平均每车公里延误约多 4.3 秒。来车 2,500 辆时，延误约少 4.7 秒。</p>
+      <p class="readout">延误指每辆车每公里比按限速行驶多用的时间。货车始终由人驾驶，横轴的 100% 只表示全部小客车使用 L3。</p>
+      <div id="demand-chart">
+        <div class="plot-wrap"><svg viewBox="0 0 1120 485" role="group" aria-label="五档来车量下的平均延误随小客车中 L3 车辆占比变化，读数见下表" xmlns="http://www.w3.org/2000/svg"><text x="0.00" y="25.00" class="axis" text-anchor="start">平均延误（秒/车公里）</text><path class="zero" d="M82.00 398.00L865.00 398.00"/><text x="68.00" y="404.00" class="baseline" text-anchor="end">0</text><path class="grid" d="M82.00 333.00L865.00 333.00"/><text x="68.00" y="339.00" class="tick" text-anchor="end">5</text><path class="grid" d="M82.00 268.00L865.00 268.00"/><text x="68.00" y="274.00" class="tick" text-anchor="end">10</text><path class="grid" d="M82.00 203.00L865.00 203.00"/><text x="68.00" y="209.00" class="tick" text-anchor="end">15</text><path class="grid" d="M82.00 138.00L865.00 138.00"/><text x="68.00" y="144.00" class="tick" text-anchor="end">20</text><path class="grid" d="M82.00 73.00L865.00 73.00"/><text x="68.00" y="79.00" class="tick" text-anchor="end">25</text><text x="1008.00" y="25.00" class="axis" text-anchor="middle">每车道每小时来车量</text><text x="473.50" y="468.00" class="axis" text-anchor="middle">小客车中 L3 车辆占比（%）</text><text x="82.00" y="429.00" class="tick" text-anchor="middle">0</text><path class="guide at-0" d="M82.00 46.00L82.00 398.00"/><text x="121.15" y="429.00" class="tick" text-anchor="middle">5</text><path class="guide at-1" d="M121.15 46.00L121.15 398.00"/><text x="160.30" y="429.00" class="tick" text-anchor="middle">10</text><path class="guide at-2" d="M160.30 46.00L160.30 398.00"/><text x="316.90" y="429.00" class="tick" text-anchor="middle">30</text><path class="guide at-3" d="M316.90 46.00L316.90 398.00"/><text x="865.00" y="429.00" class="tick" text-anchor="middle">100</text><path class="guide at-4" d="M865.00 46.00L865.00 398.00"/><g class="flow flow-0"><polyline class="trace demand-line" points="82.00,360.30 121.15,362.90 160.30,360.30 316.90,360.30 865.00,362.90"/><circle class="symbol at-0" cx="82.00" cy="360.30" r="5.5"/><circle class="symbol at-1" cx="121.15" cy="362.90" r="5.5"/><circle class="symbol at-2" cx="160.30" cy="360.30" r="5.5"/><circle class="symbol at-3" cx="316.90" cy="360.30" r="5.5"/><circle class="symbol at-4" cx="865.00" cy="362.90" r="5.5"/><path class="leader" d="M872.00 362.90L910.00 362.90"/><a href="#ref-6" class="series-link" aria-label="每车道每小时 500 辆，查看文献 [6]"><rect class="legend-target" x="913" y="348.90" width="162" height="28" fill="transparent"/><text x="921.00" y="368.90" class="value" text-anchor="start">500 辆</text><text x="1035.00" y="368.90" class="citation" text-anchor="start">[6]</text></a></g><g class="flow flow-1"><polyline class="trace demand-line" points="82.00,342.10 121.15,342.10 160.30,340.80 316.90,338.20 865.00,333.00"/><circle class="symbol at-0" cx="82.00" cy="342.10" r="5.5"/><circle class="symbol at-1" cx="121.15" cy="342.10" r="5.5"/><circle class="symbol at-2" cx="160.30" cy="340.80" r="5.5"/><circle class="symbol at-3" cx="316.90" cy="338.20" r="5.5"/><circle class="symbol at-4" cx="865.00" cy="333.00" r="5.5"/><path class="leader" d="M872.00 333.00L910.00 333.00"/><a href="#ref-6" class="series-link" aria-label="每车道每小时 1,000 辆，查看文献 [6]"><rect class="legend-target" x="913" y="319.00" width="162" height="28" fill="transparent"/><text x="921.00" y="339.00" class="value" text-anchor="start">1,000 辆</text><text x="1035.00" y="339.00" class="citation" text-anchor="start">[6]</text></a></g><g class="flow flow-2"><polyline class="trace demand-line" points="82.00,295.30 121.15,290.10 160.30,291.40 316.90,282.30 865.00,253.70"/><circle class="symbol at-0" cx="82.00" cy="295.30" r="5.5"/><circle class="symbol at-1" cx="121.15" cy="290.10" r="5.5"/><circle class="symbol at-2" cx="160.30" cy="291.40" r="5.5"/><circle class="symbol at-3" cx="316.90" cy="282.30" r="5.5"/><circle class="symbol at-4" cx="865.00" cy="253.70" r="5.5"/><path class="leader" d="M872.00 253.70L910.00 253.70"/><a href="#ref-6" class="series-link" aria-label="每车道每小时 1,500 辆，查看文献 [6]"><rect class="legend-target" x="913" y="239.70" width="162" height="28" fill="transparent"/><text x="921.00" y="259.70" class="value" text-anchor="start">1,500 辆</text><text x="1035.00" y="259.70" class="citation" text-anchor="start">[6]</text></a></g><g class="flow flow-3"><polyline class="trace demand-line" points="82.00,199.10 121.15,193.90 160.30,192.60 316.90,164.00 865.00,143.20"/><circle class="symbol at-0" cx="82.00" cy="199.10" r="5.5"/><circle class="symbol at-1" cx="121.15" cy="193.90" r="5.5"/><circle class="symbol at-2" cx="160.30" cy="192.60" r="5.5"/><circle class="symbol at-3" cx="316.90" cy="164.00" r="5.5"/><circle class="symbol at-4" cx="865.00" cy="143.20" r="5.5"/><path class="leader" d="M872.00 143.20L910.00 156.35"/><a href="#ref-6" class="series-link" aria-label="每车道每小时 2,000 辆，查看文献 [6]"><rect class="legend-target" x="913" y="142.35" width="162" height="28" fill="transparent"/><text x="921.00" y="162.35" class="value" text-anchor="start">2,000 辆</text><text x="1035.00" y="162.35" class="citation" text-anchor="start">[6]</text></a></g><g class="flow flow-4"><polyline class="trace demand-line" points="82.00,70.40 121.15,83.40 160.30,71.70 316.90,78.20 865.00,131.50"/><circle class="symbol at-0" cx="82.00" cy="70.40" r="5.5"/><circle class="symbol at-1" cx="121.15" cy="83.40" r="5.5"/><circle class="symbol at-2" cx="160.30" cy="71.70" r="5.5"/><circle class="symbol at-3" cx="316.90" cy="78.20" r="5.5"/><circle class="symbol at-4" cx="865.00" cy="131.50" r="5.5"/><path class="leader" d="M872.00 131.50L910.00 118.35"/><a href="#ref-6" class="series-link" aria-label="每车道每小时 2,500 辆，查看文献 [6]"><rect class="legend-target" x="913" y="104.35" width="162" height="28" fill="transparent"/><text x="921.00" y="124.35" class="value" text-anchor="start">2,500 辆</text><text x="1035.00" y="124.35" class="citation" text-anchor="start">[6]</text></a></g><rect class="target" tabindex="0" role="img" aria-label="小客车中 L3 车辆占比 0%，每车道每小时来车量及每车公里延误，500 辆时 2.9 秒，1000 辆时 4.3 秒，1500 辆时 7.9 秒，2000 辆时 15.3 秒，2500 辆时 25.2 秒" data-col="0" x="64.00" y="40" width="37.58" height="399"/><rect class="target" tabindex="0" role="img" aria-label="小客车中 L3 车辆占比 5%，每车道每小时来车量及每车公里延误，500 辆时 2.7 秒，1000 辆时 4.3 秒，1500 辆时 8.3 秒，2000 辆时 15.7 秒，2500 辆时 24.2 秒" data-col="1" x="101.58" y="40" width="39.15" height="399"/><rect class="target" tabindex="0" role="img" aria-label="小客车中 L3 车辆占比 10%，每车道每小时来车量及每车公里延误，500 辆时 2.9 秒，1000 辆时 4.4 秒，1500 辆时 8.2 秒，2000 辆时 15.8 秒，2500 辆时 25.1 秒" data-col="2" x="140.73" y="40" width="97.87" height="399"/><rect class="target" tabindex="0" role="img" aria-label="小客车中 L3 车辆占比 30%，每车道每小时来车量及每车公里延误，500 辆时 2.9 秒，1000 辆时 4.6 秒，1500 辆时 8.9 秒，2000 辆时 18.0 秒，2500 辆时 24.6 秒" data-col="3" x="238.60" y="40" width="352.35" height="399"/><rect class="target" tabindex="0" role="img" aria-label="小客车中 L3 车辆占比 100%，每车道每小时来车量及每车公里延误，500 辆时 2.7 秒，1000 辆时 5.0 秒，1500 辆时 11.1 秒，2000 辆时 19.6 秒，2500 辆时 20.5 秒" data-col="4" x="590.95" y="40" width="292.05" height="399"/></svg></div>
+        <div class="table-scroll"><table class="org-data mainline-delay"><caption>L3Pilot 双车道主线平均延误（秒/车公里，限速 120 公里/小时，仿真汇总图估读）</caption><thead><tr><th scope="col" rowspan="2">每车道每小时<br>来车量（辆）</th><th scope="col" rowspan="2">全部来车中<br>货车占比</th><th scope="colgroup" class="rate-group" colspan="5">小客车中 L3 车辆占比（货车均由人驾驶）</th></tr><tr><th scope="col">0%（全人驾）</th><th scope="col">5%</th><th scope="col">10%</th><th scope="col">30%</th><th scope="col">100%</th></tr></thead><tbody><tr><th scope="row">500</th><td>11.8%</td><td>2.9</td><td class="better">2.7<small>少 0.2 秒</small></td><td class="flat">2.9<small>持平</small></td><td class="flat">2.9<small>持平</small></td><td class="better">2.7<small>少 0.2 秒</small></td></tr><tr><th scope="row">1,000</th><td>9.4%</td><td>4.3</td><td class="flat">4.3<small>持平</small></td><td class="worse">4.4<small>多 0.1 秒</small></td><td class="worse">4.6<small>多 0.3 秒</small></td><td class="worse">5.0<small>多 0.7 秒</small></td></tr><tr><th scope="row">1,500</th><td>8.2%</td><td>7.9</td><td class="worse">8.3<small>多 0.4 秒</small></td><td class="worse">8.2<small>多 0.3 秒</small></td><td class="worse">8.9<small>多 1.0 秒</small></td><td class="worse">11.1<small>多 3.2 秒</small></td></tr><tr><th scope="row">2,000</th><td>7.5%</td><td>15.3</td><td class="worse">15.7<small>多 0.4 秒</small></td><td class="worse">15.8<small>多 0.5 秒</small></td><td class="worse">18.0<small>多 2.7 秒</small></td><td class="worse">19.6<small>多 4.3 秒</small></td></tr><tr><th scope="row">2,500</th><td>6.6%</td><td>25.2</td><td class="better">24.2<small>少 1.0 秒</small></td><td class="better">25.1<small>少 0.1 秒</small></td><td class="better">24.6<small>少 0.6 秒</small></td><td class="better">20.5<small>少 4.7 秒</small></td></tr></tbody><tfoot><tr><td colspan="7">有底色的格子中，上行是每辆车每公里的平均延误，下行是与同一行 0% 全人驾组的差值。绿色表示延误减少，橙色表示延误增加，灰色表示估读值相同。</td></tr></tfoot></table></div>
+      </div>
+      <p class="interpretation"><strong>模型让智驾车留出更大间距，同时减少跟车时的速度波动。</strong>车流能连续行驶时，保持更大的间距会限制每小时能放行的车辆数。需求很高、车辆频繁启停时，平稳跟驰可能减少反复加减速带来的时间损失。<a href="#ref-6">[6]</a></p>
+      <p class="readout">原图按双车道汇总，未按有无匝道分列。货车比例随需求变化。仅统计全程通过主线的车辆，不含经匝道进出的车辆。最高需求下，这些车辆的平均延误减少，通过路段的车辆总数仍可能下降。</p>
+    </figure>
+    <figure id="speed-curves">
+      <figcaption><span class="org-status sim">交通仿真</span>迪拜 E311 高速公路平均车速增幅（L5 智驾车和人驾车各自相对全人驾车流）</figcaption>
+      <p class="interpretation"><strong>迪拜仿真假设智驾车跟得更近。</strong>较短的跟车时距让同一段路能容纳更多车辆。模型还为智驾车设定了统一的目标车速。在未饱和的车流中，两类车的均速都随智驾占比上升。</p>
+      <p class="readout">单向五车道，含多个出入口。两条线都以相同需求下全人驾车流的平均车速为基准。</p>
+      <div class="plot-key series-key"><a href="#ref-5" class="series-link auto"><i></i>智驾车 <b>[5]</b></a><a href="#ref-5" class="series-link human"><i></i>人驾车 <b>[5]</b></a></div><div class="plot-wrap"><svg viewBox="0 0 1120 380" role="group" aria-label="平均车速增幅（%），横轴为车流中 L5 车辆占比（%）" xmlns="http://www.w3.org/2000/svg"><text x="0.00" y="25.00" class="axis" text-anchor="start">平均车速增幅（%）</text><path class="zero" d="M92.00 291.00L1064.00 291.00"/><text x="78.00" y="297.00" class="baseline" text-anchor="end">0</text><path class="grid" d="M92.00 232.00L1064.00 232.00"/><text x="78.00" y="238.00" class="tick" text-anchor="end">4</text><path class="grid" d="M92.00 173.00L1064.00 173.00"/><text x="78.00" y="179.00" class="tick" text-anchor="end">8</text><path class="grid" d="M92.00 114.00L1064.00 114.00"/><text x="78.00" y="120.00" class="tick" text-anchor="end">12</text><path class="grid" d="M92.00 55.00L1064.00 55.00"/><text x="78.00" y="61.00" class="tick" text-anchor="end">16</text><text x="92.00" y="323.00" class="tick" text-anchor="middle">0</text><text x="140.60" y="323.00" class="tick" text-anchor="middle">5</text><text x="189.20" y="323.00" class="tick" text-anchor="middle">10</text><text x="237.80" y="323.00" class="tick" text-anchor="middle">15</text><text x="286.40" y="323.00" class="tick" text-anchor="middle">20</text><text x="335.00" y="323.00" class="tick" text-anchor="middle">25</text><text x="480.80" y="323.00" class="tick" text-anchor="middle">40</text><text x="675.20" y="323.00" class="tick" text-anchor="middle">60</text><text x="869.60" y="323.00" class="tick" text-anchor="middle">80</text><text x="1064.00" y="323.00" class="tick" text-anchor="middle">100</text><text x="578.00" y="362.00" class="axis" text-anchor="middle">车流中 L5 车辆占比（%）</text><g class="probe" tabindex="0" role="img" aria-label="车流中 L5 车辆占比 0%，智驾车平均车速增幅 —，人驾车平均车速增幅 0.0%" data-values="0%|—|0.0%"><path class="guide" d="M92.00 45.00L92.00 291.00"/><rect class="target" x="70.00" y="38" width="46.30" height="296"/></g><g class="probe" tabindex="0" role="img" aria-label="车流中 L5 车辆占比 5%，智驾车平均车速增幅 4.3%，人驾车平均车速增幅 0.5%" data-values="5%|4.3%|0.5%"><path class="guide" d="M140.60 45.00L140.60 291.00"/><rect class="target" x="116.30" y="38" width="48.60" height="296"/></g><g class="probe" tabindex="0" role="img" aria-label="车流中 L5 车辆占比 10%，智驾车平均车速增幅 4.9%，人驾车平均车速增幅 1.0%" data-values="10%|4.9%|1.0%"><path class="guide" d="M189.20 45.00L189.20 291.00"/><rect class="target" x="164.90" y="38" width="48.60" height="296"/></g><g class="probe" tabindex="0" role="img" aria-label="车流中 L5 车辆占比 15%，智驾车平均车速增幅 5.5%，人驾车平均车速增幅 1.3%" data-values="15%|5.5%|1.3%"><path class="guide" d="M237.80 45.00L237.80 291.00"/><rect class="target" x="213.50" y="38" width="48.60" height="296"/></g><g class="probe" tabindex="0" role="img" aria-label="车流中 L5 车辆占比 20%，智驾车平均车速增幅 6.1%，人驾车平均车速增幅 1.7%" data-values="20%|6.1%|1.7%"><path class="guide" d="M286.40 45.00L286.40 291.00"/><rect class="target" x="262.10" y="38" width="48.60" height="296"/></g><g class="probe" tabindex="0" role="img" aria-label="车流中 L5 车辆占比 25%，智驾车平均车速增幅 6.8%，人驾车平均车速增幅 2.3%" data-values="25%|6.8%|2.3%"><path class="guide" d="M335.00 45.00L335.00 291.00"/><rect class="target" x="310.70" y="38" width="97.20" height="296"/></g><g class="probe active" tabindex="0" role="img" aria-label="车流中 L5 车辆占比 40%，智驾车平均车速增幅 8.3%，人驾车平均车速增幅 3.4%" data-values="40%|8.3%|3.4%"><path class="guide" d="M480.80 45.00L480.80 291.00"/><rect class="target" x="407.90" y="38" width="170.10" height="296"/></g><g class="probe" tabindex="0" role="img" aria-label="车流中 L5 车辆占比 60%，智驾车平均车速增幅 10.4%，人驾车平均车速增幅 5.1%" data-values="60%|10.4%|5.1%"><path class="guide" d="M675.20 45.00L675.20 291.00"/><rect class="target" x="578.00" y="38" width="194.40" height="296"/></g><g class="probe" tabindex="0" role="img" aria-label="车流中 L5 车辆占比 80%，智驾车平均车速增幅 12.5%，人驾车平均车速增幅 6.8%" data-values="80%|12.5%|6.8%"><path class="guide" d="M869.60 45.00L869.60 291.00"/><rect class="target" x="772.40" y="38" width="194.40" height="296"/></g><g class="probe" tabindex="0" role="img" aria-label="车流中 L5 车辆占比 100%，智驾车平均车速增幅 14.5%，人驾车平均车速增幅 —" data-values="100%|14.5%|—"><path class="guide" d="M1064.00 45.00L1064.00 291.00"/><rect class="target" x="966.80" y="38" width="119.20" height="296"/></g><g class="curve auto"><polyline class="trace auto" points="140.60,227.57 189.20,218.72 237.80,209.88 286.40,201.03 335.00,190.70 480.80,168.57 675.20,137.60 869.60,106.62 1064.00,77.12"/><circle class="symbol solid" cx="140.60" cy="227.57" r="6"/><text x="140.60" y="212.57" class="value" text-anchor="middle">4.3%</text><circle class="symbol solid" cx="189.20" cy="218.72" r="6"/><circle class="symbol solid" cx="237.80" cy="209.88" r="6"/><circle class="symbol solid" cx="286.40" cy="201.03" r="6"/><circle class="symbol solid" cx="335.00" cy="190.70" r="6"/><circle class="symbol solid" cx="480.80" cy="168.57" r="6"/><text x="480.80" y="153.57" class="value" text-anchor="middle">8.3%</text><circle class="symbol solid" cx="675.20" cy="137.60" r="6"/><circle class="symbol solid" cx="869.60" cy="106.62" r="6"/><text x="869.60" y="91.62" class="value" text-anchor="middle">12.5%</text><circle class="symbol solid" cx="1064.00" cy="77.12" r="6"/><text x="1064.00" y="62.12" class="value" text-anchor="middle">14.5%</text></g><g class="curve human"><polyline class="trace human" points="92.00,291.00 140.60,283.62 189.20,276.25 237.80,271.82 286.40,265.93 335.00,257.07 480.80,240.85 675.20,215.78 869.60,190.70"/><rect class="symbol" x="135.1" y="278.125" width="11" height="11"/><text x="140.60" y="268.62" class="value" text-anchor="middle">0.5%</text><rect class="symbol" x="183.7" y="270.75" width="11" height="11"/><rect class="symbol" x="232.3" y="266.325" width="11" height="11"/><rect class="symbol" x="280.9" y="260.425" width="11" height="11"/><rect class="symbol" x="329.5" y="251.575" width="11" height="11"/><rect class="symbol" x="475.3" y="235.35" width="11" height="11"/><text x="480.80" y="266.85" class="value" text-anchor="middle">3.4%</text><rect class="symbol" x="669.7" y="210.275" width="11" height="11"/><rect class="symbol" x="864.1" y="185.2" width="11" height="11"/><text x="869.60" y="216.70" class="value" text-anchor="middle">6.8%</text><rect class="symbol" x="86.5" y="285.5" width="11" height="11"/></g></svg></div><div class="rate-values" aria-live="polite"><span>车流中 L5 车辆占比 <b>40%</b></span><span class="auto">智驾车平均车速增幅 <b>8.3%</b></span><span class="human">人驾车平均车速增幅 <b>3.4%</b></span></div>
+      <p class="interpretation">L5 占比为 40% 时，智驾车比全人驾基准快 8.3%，人驾车也快 3.4%。在这股混合车流中，智驾车比人驾车快约 4.7%。</p>
+      <p class="readout">迪拜模型未用实测车流标定。论文提及车车和车路通信，未单独测算通信的影响。<a href="#ref-5">[5]</a></p>
+    </figure>
+    <figure id="throughput">
+      <figcaption><span class="org-status sim">交通仿真</span>汉堡城市路口通过量增幅（高需求下的 L3 混合车流相对全人驾车流）</figcaption>
+      <p class="interpretation">汉堡沿用 L3Pilot 高速仿真的跟车参数，采用固定配时信号灯，未设置车路协同。路口启停频繁，平稳跟驰可能抵消部分长间距造成的损失。</p>
+      <div class="plot-key series-key"><a href="#ref-6" class="series-link total"><i></i>汉堡路口车流 <b>[6]</b></a></div><div class="plot-wrap"><svg viewBox="0 0 1120 380" role="group" aria-label="路口通过量增幅（%），横轴为城市路网仿真设定的 L3 车辆占比（%）" xmlns="http://www.w3.org/2000/svg"><text x="0.00" y="25.00" class="axis" text-anchor="start">路口通过量增幅（%）</text><path class="zero" d="M92.00 291.00L1064.00 291.00"/><text x="78.00" y="297.00" class="baseline" text-anchor="end">0</text><path class="grid" d="M92.00 243.80L1064.00 243.80"/><text x="78.00" y="249.80" class="tick" text-anchor="end">1</text><path class="grid" d="M92.00 196.60L1064.00 196.60"/><text x="78.00" y="202.60" class="tick" text-anchor="end">2</text><path class="grid" d="M92.00 149.40L1064.00 149.40"/><text x="78.00" y="155.40" class="tick" text-anchor="end">3</text><path class="grid" d="M92.00 102.20L1064.00 102.20"/><text x="78.00" y="108.20" class="tick" text-anchor="end">4</text><path class="grid" d="M92.00 55.00L1064.00 55.00"/><text x="78.00" y="61.00" class="tick" text-anchor="end">5</text><text x="92.00" y="323.00" class="tick" text-anchor="middle">0</text><text x="140.60" y="323.00" class="tick" text-anchor="middle">5</text><text x="189.20" y="323.00" class="tick" text-anchor="middle">10</text><text x="383.60" y="323.00" class="tick" text-anchor="middle">30</text><text x="1064.00" y="323.00" class="tick" text-anchor="middle">100</text><text x="578.00" y="362.00" class="axis" text-anchor="middle">城市路网仿真设定的 L3 车辆占比（%）</text><g class="probe" tabindex="0" role="img" aria-label="城市路网仿真设定的 L3 车辆占比 0%，路口通过量增幅 0.00%" data-values="0%|0.00%"><path class="guide" d="M92.00 45.00L92.00 291.00"/><rect class="target" x="70.00" y="38" width="46.30" height="296"/></g><g class="probe" tabindex="0" role="img" aria-label="城市路网仿真设定的 L3 车辆占比 5%，路口通过量增幅 0.84%" data-values="5%|0.84%"><path class="guide" d="M140.60 45.00L140.60 291.00"/><rect class="target" x="116.30" y="38" width="48.60" height="296"/></g><g class="probe" tabindex="0" role="img" aria-label="城市路网仿真设定的 L3 车辆占比 10%，路口通过量增幅 1.02%" data-values="10%|1.02%"><path class="guide" d="M189.20 45.00L189.20 291.00"/><rect class="target" x="164.90" y="38" width="121.50" height="296"/></g><g class="probe active" tabindex="0" role="img" aria-label="城市路网仿真设定的 L3 车辆占比 30%，路口通过量增幅 2.80%" data-values="30%|2.80%"><path class="guide" d="M383.60 45.00L383.60 291.00"/><rect class="target" x="286.40" y="38" width="437.40" height="296"/></g><g class="probe" tabindex="0" role="img" aria-label="城市路网仿真设定的 L3 车辆占比 100%，路口通过量增幅 4.55%" data-values="100%|4.55%"><path class="guide" d="M1064.00 45.00L1064.00 291.00"/><rect class="target" x="723.80" y="38" width="362.20" height="296"/></g><g class="curve total"><polyline class="trace total" points="92.00,291.00 140.60,251.35 189.20,242.86 383.60,158.84 1064.00,76.24"/><circle class="symbol solid" cx="92.00" cy="291.00" r="6"/><circle class="symbol open" cx="140.60" cy="251.35" r="6"/><text x="140.60" y="277.35" class="value" text-anchor="middle">0.84%</text><circle class="symbol open" cx="189.20" cy="242.86" r="6"/><text x="189.20" y="227.86" class="value" text-anchor="middle">1.02%</text><circle class="symbol solid" cx="383.60" cy="158.84" r="6"/><text x="383.60" y="143.84" class="value" text-anchor="middle">2.80%</text><circle class="symbol solid" cx="1064.00" cy="76.24" r="6"/><text x="1064.00" y="61.24" class="value" text-anchor="middle">4.55%</text></g></svg></div><div class="rate-values" aria-live="polite"><span>城市路网仿真设定的 L3 车辆占比 <b>30%</b></span><span class="total">路口通过量增幅 <b>2.80%</b></span></div>
+      <p class="interpretation">L3 占比为 30% 时，路口通过量增加 2.80%，路网平均延误减少 4.84%。空心点表示通过量与全人驾基准的差异不显著。<a href="#ref-6">[6]</a></p>
+      <p class="readout">每档仿真 100 次，每次统计 40 分钟内经过各路口的车辆数。同样长的时间里通过的车辆更多，并不能说明 <a href="#capacity-points">4.2.1 中的原型车</a>单独过路口更快。研究也未测试路口的最大通行能力。</p>
+    </figure><script>
+    for(const plot of document.querySelectorAll('.behavior-section figure')){
+      const cells=plot.querySelectorAll('.rate-values b')
+      for(const p of plot.querySelectorAll('.probe')){
+        const show=()=>{
+          if(p.classList.contains('active'))return
+          plot.querySelector('.probe.active').classList.remove('active')
+          p.classList.add('active')
+          p.dataset.values.split('|').forEach((v,i)=>cells[i].textContent=v)
+        }
+        for(const event of ['pointermove','focus','click'])p.addEventListener(event,show)
+      }
+    }
+    </script>
+    <script>
+    const demandChart = document.getElementById('demand-chart')
+    const readings = demandChart.querySelector('table')
+    const columns = readings.tHead.rows[1].cells
+    for (const cell of columns) cell.dataset.col = cell.cellIndex
+    for (const row of readings.tBodies[0].rows) {
+      row.classList.add('flow-' + row.sectionRowIndex)
+      for (const cell of columns) row.cells[cell.cellIndex + 2].dataset.col = cell.cellIndex
+    }
+    function selectRate(index) {
+      demandChart.querySelectorAll('.selected').forEach(el => el.classList.remove('selected'))
+      demandChart.querySelectorAll(`.at-${index}, table [data-col="${index}"]`).forEach(el => el.classList.add('selected'))
+    }
+    selectRate(4)
+    for (const type of ['pointerover', 'focusin', 'click']) {
+      demandChart.addEventListener(type, event => {
+        const cell = event.target.closest('[data-col]')
+        if (cell) selectRate(cell.dataset.col)
+      })
+    }
+    </script>
+</section>
+
+<section class="behavior-section" id="capacity-references">
+<h2>参考文献与数据来源</h2>
+<ol class="evidence-refs"><li id="ref-1" tabindex="-1"><span class="ref-no">[1]</span>
+          <div><strong>L3Pilot，2021</strong>　<a href="https://cordis.europa.eu/project/id/723051/results#:~:text=L3Pilot%20Deliverable%20D7.3" target="_blank" rel="noopener">L3Pilot D7.3 Pilot Evaluation Results</a>
+          <p>D7.3 表 3.21、表 3.25。六类路口场景按直行、转弯及交互对象分组。显著性沿用原报告对用时的检验。</p></div><span class="ref-back"><a href="#junctions">↩ 路口通行</a></span></li><li id="ref-2" tabindex="-1"><span class="ref-no">[2]</span>
+          <div><strong>Soleimaniamiri 等，2020</strong>　<a href="https://rosap.ntl.bts.gov/view/dot/54431" target="_blank" rel="noopener">Incorporating Mixed Automated Vehicle Traffic in Capacity Analysis and System Planning Decisions</a>
+          <p>第 12 页图 7 前的容量估计。短挡和长挡均以人驾约 2,300 辆/小时为基准，按报告给出的容量复算。</p></div><span class="ref-back"><a href="#capacity-points">↩ 车道容量</a></span></li><li id="ref-3" tabindex="-1"><span class="ref-no">[3]</span>
+          <div><strong>Chen 等，2026</strong>　<a href="https://link.springer.com/article/10.1007/s42421-026-00177-1" target="_blank" rel="noopener">How Do Waymo Self-Driving Cars Impact Traffic Flow? Evidence from Empirical Data</a>
+          <p>表 11。按 Waymo 跟驰轨迹拟合速度与间距的关系，分别推算全智驾与全人驾车流的容量。干道、高速自由流车速分别取 40、65 英里/小时。</p></div><span class="ref-back"><a href="#capacity-points">↩ 车道容量</a></span></li><li id="ref-4" tabindex="-1"><span class="ref-no">[4]</span>
+          <div><strong>Lapardhaja 等，2024</strong>　<a href="https://doi.org/10.1016/j.trc.2024.104809" target="_blank" rel="noopener">ACC, queue storage, and worrisome news for cities</a>
+          <p>图 2a。卡罗拉短挡和长挡的停车密度分别为每车道每公里 106 和 88 辆。</p></div><span class="ref-back"><a href="#queue-storage">↩ 排队空间</a></span></li><li id="ref-5" tabindex="-1"><span class="ref-no">[5]</span>
+          <div><strong>ElSahly 与 Abdelfatah，2020</strong>　<a href="https://www.athensjournals.gr/ajte/v7i2#:~:text=Influence%20of%20Autonomous%20Vehicles" target="_blank" rel="noopener">Influence of Autonomous Vehicles on Freeway Traffic Performance for Undersaturated Traffic Conditions</a>
+          <p>第 120—125 页。按每车道每小时 2,000 辆的假设容量和 80% 的需求比例折算来车量。分车型均速见表 1、表 2，延误见表 5、表 6。</p></div><span class="ref-back"><a href="#speed-curves">↩ 高速均速</a><a href="#with-penetration">↩ 策略对照</a></span></li><li id="ref-6" tabindex="-1"><span class="ref-no">[6]</span>
+          <div><strong>L3Pilot，2021</strong>　<a href="https://cordis.europa.eu/project/id/723051/results#:~:text=L3Pilot%20Deliverable%20D7.4" target="_blank" rel="noopener">L3Pilot D7.4 Impact Evaluation Results</a>
+          <p>D7.4 表 5.3、5.5、5.6 与附录图 A3.5（第 A160 页）。高速延误取限速 120 公里/小时的双车道汇总组，未按有无匝道分列。每种工况仿真 20 次，每次 30 分钟。汉堡设置与结果见表 5.7、表 A3.3、表 A3.5。模型局限见第 161—165 页。</p></div><span class="ref-back"><a href="#discharge">↩ 高速延误</a><a href="#throughput">↩ 路口通过量</a></span></li></ol>
+</section></div></article></main></div>
+</body>
+</html>

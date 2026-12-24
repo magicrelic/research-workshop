@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>2.3 网联渗透率 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><style>.body .cite{font-size:1rem;white-space:nowrap;margin-left:.16em}
+.group[aria-current]{background:#e5eef6;color:var(--blue);box-shadow:inset 3px 0 var(--blue)}
+.body .numeric :is(th,td){min-width:0;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.body .numeric th:first-child{text-align:left;min-width:6em}
+.body .data-section{margin:20px 0 28px}
+.body .data-section>h4,.body .data-section>h5{margin:0 0 12px;color:var(--blue);font-size:1.05rem;line-height:1.6;font-weight:650}
+.body .numeric td:last-child{font-weight:650;color:var(--teal)}
+.body .distance :is(th,td){font-size:clamp(13px,1.06vw,16px);padding-inline:clamp(5px,.65vw,12px)}
+.body .distance thead th:last-child{white-space:normal;width:9em}
+.delay{max-width:1000px;margin:24px auto;text-align:center;font-variant-numeric:tabular-nums}
+.delay figcaption{font-weight:650;font-size:1.1em}
+.delay svg{width:100%;text-anchor:middle;fill:#415d73;font:16px var(--sans)}
+.delay fieldset,.delay .key{display:inline-flex;gap:12px;align-items:center;margin:16px 12px;border:none;padding:0}
+.delay input{accent-color:var(--blue);margin:0 -7px 0 0}
+.delay label{cursor:pointer}
+.delay legend{float:left;margin-right:12px;color:var(--muted)}
+.delay .key span:before{content:"";display:inline-block;width:.82em;height:.82em;margin-right:.4em;background:#225c86}
+.delay .key span+span:before{background:#087565}
+.delay:has(#peak:checked) .when-3,.delay:has(#off:checked) .when-1{display:none}
+.following:has(#wide:checked) .w30,.following:has(#narrow:checked) .w60{display:none}
+
+.delay svg text{stroke:white;stroke-width:3.5px;paint-order:stroke fill}
+
+.routing .allocations{display:flex;flex-wrap:wrap;gap:8px 22px;margin:20px 0;border-bottom:1px solid var(--line)}
+.routing button{background:transparent;padding:6px 2px;border:none;color:var(--blue);border-bottom:3px solid transparent}
+.routing button[aria-pressed=true]{border-bottom-color:var(--teal);color:var(--teal);font-weight:700}
+.routing input{width:min(44%,420px);accent-color:var(--teal);vertical-align:middle;margin:0 12px}
+.routing output{font-variant-numeric:tabular-nums;color:var(--teal);font-weight:650}
+.body .routing th{white-space:normal}
+</style><style>.body .behavior-section{
+  --human:#bc353b;--auto:#007563;--total:#245c91;
+  --axis:#4d6474;--grid:#dce6eb;--guide:#b8cbd4;
+  margin:24px 0 44px;font-variant-numeric:tabular-nums
+}
+.body .behavior-section:target,.body .behavior-section figure:target{background:transparent}
+.body .behavior-section h2{font-size:clamp(22px,1.75vw,27px);margin:0 0 20px;line-height:1.45}
+.body .behavior-section figure{margin:0;min-width:0;padding:0;break-inside:avoid}
+.body .behavior-section figure:target figcaption{color:var(--auto)}
+.behavior-section figcaption{font-size:clamp(19px,1.6vw,22px);font-weight:700;line-height:1.5}
+.body .behavior-section figure+figure{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.body .behavior-section :is(.readout,.interpretation){margin:9px 0 0;max-width:none;color:var(--muted);font-size:16px;line-height:1.75}
+.body .behavior-section .interpretation{color:var(--ink)}
+.behavior-section .plot-key{display:flex;align-items:center;flex-wrap:wrap;gap:4px 22px;margin:10px 0 6px;font-size:15px;color:var(--axis)}
+.behavior-section .plot-key:not(.pair-key) span:first-child{margin-right:auto}
+.behavior-section .plot-key span{white-space:nowrap}
+.behavior-section .series-key{justify-content:flex-end;gap:5px 25px;margin-bottom:0}
+.behavior-section .plot-wrap{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.behavior-section svg{display:block;width:100%;min-width:890px;height:auto;fill:var(--ink);font:16px var(--sans);font-variant-numeric:tabular-nums}
+.behavior-section :is(.grid,.zero,.split,.stem,.guide,.trace){fill:none;stroke:var(--grid);stroke-width:1;vector-effect:non-scaling-stroke}
+.behavior-section .zero{stroke:#536e83;stroke-width:1.8}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .zero{stroke:var(--human)}
+.behavior-section :is(.axis,.baseline,.sample-name){font-weight:650;font-size:17px}
+.behavior-section :is(.tick,.original,.unit,.category){fill:var(--axis)}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .baseline{fill:var(--human)}
+.behavior-section .unit{font-size:15px}
+.behavior-section .category{font-weight:500}
+.behavior-section .split{stroke-dasharray:4 5;stroke:var(--guide)}
+.behavior-section .sample{cursor:pointer;color:var(--axis)}
+.body .behavior-section .auto{color:var(--auto)}
+.body .behavior-section .human{color:var(--human)}
+.body .behavior-section .total{color:var(--total)}
+.behavior-section text:is(.auto,.human,.total),.behavior-section .pair-name{fill:currentColor;font-weight:600}
+.behavior-section .pair-name{font-size:18px}
+.behavior-section .pair-key{justify-content:flex-end;font-size:16px;font-weight:600}
+.body .behavior-section .network-note{border-left:3px solid var(--total);padding:5px 12px;background:#f1f6fa}
+.body .behavior-section .network-note strong{color:var(--total)}
+.behavior-section .target{fill:transparent}
+.behavior-section .sample:is(:hover,:focus-visible) .target{fill:var(--blue);fill-opacity:.055}
+.behavior-section .sample .stem{stroke:currentColor;stroke-width:2;stroke-opacity:.5}
+.behavior-section .symbol{fill:currentColor;stroke:#fff;stroke-width:1.4}
+.behavior-section .symbol.open{fill:white;stroke:currentColor;stroke-width:2.6}
+.behavior-section .value{font-weight:700;font-size:17px;fill:currentColor;stroke:#fff;stroke-width:4px;paint-order:stroke fill;stroke-linejoin:round}
+.behavior-section .citation,.behavior-section .series-link b{fill:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.behavior-section .sample:hover .sample-name{fill:var(--auto)}
+.behavior-section .series-link{display:inline-flex;align-items:center;gap:6px;font-weight:600;text-decoration:none;white-space:nowrap}
+.behavior-section .series-link:hover{text-decoration:underline}
+.behavior-section .series-link i{height:0;width:36px;border-top:3px solid;position:relative}
+.behavior-section .series-link i:before{content:"";position:absolute;top:-7px;left:12px;width:11px;height:11px;background:currentColor;border-radius:50%}
+.behavior-section .human i:before{border-radius:0}
+.behavior-section .discrete i{border-color:transparent;width:16px}
+.behavior-section .discrete i:before{left:2px}
+.behavior-section .trace{stroke:currentColor;stroke-width:2.8;stroke-linejoin:round}
+.behavior-section .curve{pointer-events:none}
+.behavior-section .probe{cursor:crosshair}
+.behavior-section .guide{visibility:hidden;stroke:#37748c;stroke-opacity:.55;stroke-dasharray:4 4}
+.behavior-section .active .guide{visibility:visible}
+.behavior-section .rate-values{display:flex;justify-content:center;align-items:baseline;gap:8px 30px;flex-wrap:wrap;padding:10px 15px;background:#edf5f8;font-size:16px}
+.behavior-section .rate-values b{font-size:18px;margin-left:4px}
+.body .evidence-refs{list-style:none;margin:0;padding:0}
+.body .evidence-refs li{display:grid;grid-template-columns:42px 1fr auto;gap:10px;align-items:baseline;max-width:none;margin:0;padding:16px 10px;border-top:1px solid var(--line);font-size:16px;line-height:1.7}
+.body .evidence-refs li:target{background:#eaf5f2;box-shadow:inset 3px 0 var(--auto)}
+.body .evidence-refs p{max-width:none;color:var(--muted);margin:3px 0 0}
+.behavior-section .ref-no{color:var(--blue);font-weight:700}
+.behavior-section .ref-back{display:grid;gap:5px;min-width:6em;text-align:right;white-space:nowrap}
+@media(max-width:760px){
+  .body .evidence-refs li{grid-template-columns:32px 1fr;padding:14px 4px}
+  .behavior-section .ref-back{grid-column:2;display:flex;gap:16px}
+  .behavior-section .plot-key{gap:5px 15px}
+}
+.body .link-study{--slate:#5d7489;--sea:#007563;--navy:#245c91;margin-bottom:36px}
+.body .link-study h2{margin-bottom:15px}
+.body .link-study p{max-width:none;margin:14px 0;line-height:1.85}
+.body .link-study .finding{background:#eff5f9;padding:12px 16px;color:#1c4965}
+.body .link-study .cite{color:var(--navy);font-weight:600;font-size:.94em;white-space:nowrap}
+.link-study .slate{color:var(--slate)}
+.link-study .navy{color:var(--navy)}
+.link-study .assist{color:var(--sea)}
+.link-study .driver{color:var(--human)}
+.link-study .table-scroll{margin:14px 0 18px}
+.link-study .matrix{table-layout:fixed;min-width:680px;font-size:16px}
+.link-study .matrix td b{display:block;color:var(--navy);margin-bottom:3px}
+.link-study .matrix th:first-child{width:17%}
+.link-study .matrix td{padding:18px 20px}
+.link-study .matrix tbody th{vertical-align:middle;text-align:center;font-size:20px}
+.link-study .matrix td b{font-size:18px}
+.link-study .matrix tbody tr:first-child b{color:var(--human)}
+.link-study .matrix tbody tr:last-child b{color:var(--sea)}
+.link-study .scenario-table,.link-study .usage-table{font-size:16px}
+.link-study .scenario-table{min-width:760px}
+.link-study .scenario-table td,.link-study .scenario-table thead th:not(:first-child){text-align:center}
+.link-study .scenario-table strong,.link-study .usage-table strong{color:var(--navy);white-space:nowrap;font-size:20px}
+.link-study .scenario-table tbody tr:nth-child(2){background:#f0f6fb}
+.link-study .usage-table th:first-child{width:36%}
+.link-study .usage-table td:nth-child(2){text-align:center;min-width:145px}
+.link-study .calculation{padding:16px 20px;border-left:3px solid var(--navy);background:#f2f6fa}
+.body .link-study .calculation p{margin:6px 0}
+.body .link-study .evidence-refs p{margin:2px 0 0;line-height:1.65}
+.link-study .bars{--wide:clamp(181px,17vw,234px);--indicator:clamp(165px,15vw,206px);--last:105px;min-width:710px;font-size:16px}
+.link-study .baxis,.link-study .bgroup,.link-study .bitem{display:grid;align-items:center}
+.link-study .baxis{grid-template-columns:var(--wide) var(--indicator) 1fr var(--last);color:var(--muted);font-size:14px;padding:5px 0 9px}
+.link-study .baxis div{display:flex;justify-content:space-between}
+.link-study .baxis div span{width:0;display:flex;justify-content:center;white-space:nowrap}
+.link-study .baxis span:last-child{text-align:right}
+.link-study .bgroup{grid-template-columns:var(--wide) 1fr;border-top:1px solid var(--line);padding:10px 0}
+.link-study .bgroup:last-child{border-bottom:1px solid var(--line)}
+.link-study .bgroup>div:first-child{font-weight:600;padding-right:12px;line-height:1.6}
+.link-study .bgroup small{display:block;font-size:14px;color:var(--muted);font-weight:400}
+.link-study .bitem{grid-template-columns:var(--indicator) 1fr var(--last);min-height:38px}
+.link-study .bitem span{color:var(--ink)}
+.link-study .bitem b{text-align:right;font-size:17px}
+.link-study .btrack{height:17px;background:repeating-linear-gradient(to right,#d5e1e9 0 1px,transparent 1px 25%),#eef3f7;border-right:1px solid #d5e1e9}
+.link-study .bound i{position:relative}
+.link-study .bound i:after{content:"";position:absolute;left:100%;border:solid transparent;border-width:8.5px 0 8.5px 10px;border-left-color:currentColor}
+.link-study .btrack i{display:block;background:currentColor;height:100%}
+.link-study .network-table{table-layout:fixed;min-width:820px;font-size:16px;line-height:1.75}
+.link-study .network-table :is(td,th){padding:17px 16px;vertical-align:top}
+.link-study .network-table td b{font-weight:650;color:var(--navy)}
+.link-study .technology-table{min-width:1050px}
+.link-study .technology-table th:first-child{width:18%}
+.link-study .technology-table thead th:nth-child(2){width:28%}
+.link-study .technology-table thead th:nth-child(3){width:31%}
+.link-study .technology-table tbody td:nth-child(2){vertical-align:middle}
+.message-paths{display:grid;gap:15px}
+.message-direct{display:grid;grid-template-columns:76px minmax(82px,1fr) 76px;align-items:center;gap:10px}
+.message-node{display:grid;place-content:center;min-height:43px;padding:7px 4px;border:1px solid #bdd0dd;border-radius:4px;background:white;color:#234b65;text-align:center;font-size:15px;line-height:1.5;white-space:nowrap}
+.message-link{display:grid;gap:5px;align-self:center;color:#245c91;text-align:center;font-size:14px;line-height:1.3;white-space:nowrap}
+.message-link i{position:relative;display:block;margin:0 4px 8px 0;border-top:2px solid #497595}
+.message-link i:after{content:"";position:absolute;right:-5px;top:-5px;border-left:7px solid #497595;border-top:4px solid transparent;border-bottom:4px solid transparent}
+.message-cloud{display:grid;grid-template-columns:minmax(60px,1fr) 18px minmax(89px,1.4fr) 18px minmax(68px,1fr);align-items:center;gap:4px}
+.message-cloud .message-node{min-height:62px}
+.message-relay{background:#e8f1f8;color:#245c91}
+.message-cloud>i{font-style:normal;font-size:22px;color:#497595;text-align:center}
+.link-study .application-table th:first-child{width:14%}
+.link-study .application-table thead th:nth-child(2){width:25%}
+.link-study .application-table thead th:nth-child(3){width:34%}
+.link-study .deployment-table th:first-child{width:18%}
+.link-study .deployment-table thead th:nth-child(2){width:27%}
+.link-study .deployment-table thead th:nth-child(3){width:28%}
+.link-study .net-stage{display:table;margin:0 0 7px;padding:1px 8px;border-radius:4px;background:#dcefe9;color:#176552;font-size:14px;font-weight:650;white-space:nowrap}
+.link-study .net-stage.trial{background:#e5eef9;color:#295987}
+.body .link-study .network-routes{padding:18px 22px;background:#f3f7fa;border:1px solid var(--line)}
+.network-routes figcaption{margin:0 0 15px}
+.network-route{display:grid;grid-template-columns:110px 1fr 36px 1.6fr 36px 1fr;align-items:center;gap:6px;margin:12px 0;font-size:16px}
+.network-route>span{padding:12px 8px;text-align:center;background:white;border:1px solid #bdd0dd;border-radius:4px}
+.network-route .route-medium{background:#e8f1f8;color:#245c91}
+.network-route i,.coordination-flows i{font-style:normal;font-size:23px;color:#497595;text-align:center}
+.coordination-flows{padding:10px 20px;background:#f3f7fa;border-left:3px solid var(--navy);font-size:16px}
+.coordination-flows>div{display:flex;align-items:center;gap:16px;margin:12px 0}
+.coordination-flows b{color:var(--navy);margin-right:10px;white-space:nowrap}
+
+.link-study .technology-table td p{margin:0 0 10px;font-size:16px;line-height:1.75}
+.link-study .technology-table td p:last-child{margin-bottom:0}
+.link-study .supplier-table th:first-child{width:18%}
+.link-study .supplier-table thead th:nth-child(2){width:42%}
+
+main .body{--result-green:#006d5c;--step-blue:#1c5986;--detail:#425f71;font-variant-numeric:tabular-nums}
+.body .link-study .step-answer{display:flex;align-items:baseline;gap:20px;background:#edf5fb;border-left:4px solid #2a6597;padding:15px 20px;margin:22px 0 10px}
+.body .link-study .step-answer>span{white-space:nowrap;color:var(--step-blue);font-weight:650;font-size:15px}
+.body .link-study .step-answer p{margin:0;font-size:18px;line-height:1.75;font-weight:550}
+.body .link-study .step-answer strong{font-size:1.24em;line-height:1.3;color:var(--step-blue);white-space:nowrap}
+.body .link-study .step-answer.overall{background:#e5f4ef;border-color:var(--result-green);padding-block:19px}
+.body .link-study .overall p{font-weight:650;font-size:20px;color:#133f3a}
+.body .link-study .overall>span,.body .link-study .overall strong{color:var(--result-green)}
+.body .link-study .calculation{background:#f7f9fb;border:1px solid var(--line);padding:12px 18px;color:#334e63}
+.body .link-study .calculation p{font-size:16px}
+.body .link-study .scenario-table strong,.body .link-study .usage-table strong{font-size:1.03em}
+.body .link-study .scenario-table tbody tr:nth-child(2){background:transparent}
+.body .link-study .scenario-table tbody tr:hover{background:#f3f7fa}
+.body .link-study .city-fleet tbody tr:last-child > *{background:#e9f4f0;color:#075d51;font-weight:650;border-top:2px solid #9fcbbd}
+.body .link-study .city-fleet tbody tr:last-child strong{color:#075d51}
+
+.link-study .service-table th:first-child{width:16%}
+.link-study .service-table thead th:nth-child(2){width:30%}
+.link-study .service-table thead th:nth-child(3){width:21%}
+.body .link-study .nav-estimate tbody tr:nth-child(2)>*{background:#edf5fb}
+
+.body .method-map{margin:20px 0 34px}
+.method-map figcaption{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 13px;font-size:21px;color:var(--ink)}
+.method-map figcaption span{font-size:15px;color:var(--muted);font-weight:400}
+.method-map .method-defs{position:absolute;width:0;height:0}
+.method-sequence{display:grid;grid-template-columns:repeat(3,1fr);background:#f5f9fc;border-block:1px solid #ccdde8}
+.method-map a{text-decoration:none;color:var(--ink)}
+.method-map .method-node{position:relative;display:flex;flex-direction:column;align-items:center;padding:15px 16px 19px;gap:14px}
+.method-node+.method-node{border-left:1px solid #c7d8e4}
+.method-node+.method-node:before{content:"";position:absolute;height:14px;width:14px;background:#f5f9fc;border-right:2px solid var(--step-blue);border-top:2px solid var(--step-blue);top:50%;left:0;transform:translate(-50%,-50%) rotate(45deg)}
+.method-map .method-node svg{height:auto;width:82%;max-width:240px;display:block}
+.method-name{font-size:clamp(16px,1.3vw,20px);line-height:1.6;font-weight:680}
+.method-name span{font-size:16px;color:var(--step-blue);font-weight:550;margin-right:9px}
+.method-map .method-node:hover .method-name,.method-map .method-total:hover .end-jump{text-decoration:underline;text-underline-offset:4px}
+.fraction{display:grid;min-width:72%;text-align:center;font-size:16px;line-height:1.6;margin-top:auto}
+.fraction span:first-child{font-weight:600;color:var(--step-blue);padding:0 4px 5px;border-bottom:1px solid #839cad}
+.method-node:last-child .fraction span:first-child{color:var(--result-green)}
+.fraction span:last-child{color:var(--detail);padding-top:4px}
+.method-map .method-total{display:flex;align-items:baseline;justify-content:center;gap:14px;flex-wrap:wrap;padding:14px 20px;font-size:17px;background:#e8f4f1;line-height:1.6;color:#154c47}
+.method-total i{font-style:normal;font-weight:600}
+.method-total b{color:var(--result-green)}
+.method-total .end-jump{margin-left:auto;font-size:15px;white-space:nowrap;color:var(--result-green)}
+.body .link-study .vkt-table tbody tr:nth-child(2)>*{background:#f0f6fb}
+.body .link-study .vkt-table :is(th,td){padding:11px 12px;line-height:1.55}
+.body .link-study .vkt-table tbody th{text-align:center}
+.body .vkt-links{display:flex;gap:8px 28px;flex-wrap:wrap;font-size:16px}
+.body .vkt-links a{font-weight:550;text-decoration:underline;text-underline-offset:4px}
+.body .vkt-index{display:grid;grid-template-columns:repeat(2,1fr);background:#f4f8fb;padding:18px 22px}
+.body .link-study figure.signal-trip{padding:16px 22px;background:#f6f9fb}
+.body .link-study .signal-trip figcaption{font-size:17px;margin-bottom:13px}
+.signal-trip>div{display:grid;align-items:center;grid-template-columns:8em 1fr 5em;gap:14px;margin:9px 0;font-size:16px}
+.signal-trip>div>div{display:flex;background:#dee7ee;height:24px}
+.signal-trip b{text-align:right}
+.signal-trip i{width:100%;background:#416c99}
+.signal-trip>div:nth-of-type(2) i{width:45%;background:#097662}
+.signal-trip em{font-style:normal;background:#fde8c9;color:#85400a;width:10%;text-align:center;line-height:24px;font-size:14px}
+.signal-trip>div:last-of-type i{margin-left:80%;width:20%;background:#73529a}
+.body .link-study .signal-trip p{color:var(--detail);margin:10px 0 0;font-size:16px}
+
+.body .link-study .stock-table{font-size:16px}
+.body .link-study .stock-table td:not(:first-child){text-align:center}
+.body .link-study .stock-table thead th:not(:first-child){text-align:center}
+.body .link-study .stock-table td:last-child{color:var(--step-blue)}
+.body .link-study .vehicle-example{margin:24px 0 30px;padding-left:20px;border-left:3px solid #c3d6e4}
+.body .link-study .vehicle-example h3{font-size:20px}
+.body .link-study .vehicle-example p{font-size:16px}
+.body .link-study#result{border-top:2px solid #a1cbc2;padding-top:26px}
+.body .link-study#result h2{color:#105c50}
+.body .link-study .vkt-table td:last-child strong{color:var(--result-green)}
+.body .link-study .scope-table :is(td,th){font-size:16px;line-height:1.65;vertical-align:middle;padding:16px 12px}
+.body .link-study .scope-table :is(td,th):not(:last-child){white-space:nowrap}
+.body .link-study .scope-table :is(td,th):last-child{text-align:left}
+.body .link-study .scope-table td:nth-child(4){background:#e9f5f1}
+.body .link-study .scope-table td:nth-child(4) strong{font-size:19px;color:var(--result-green)}
+.body .link-study .scope-table small{display:block;color:var(--detail);font-weight:400;font-size:14px}
+.body .link-study .scope-table tr:nth-child(3) >*{border-top:2px solid #b3c9d7}
+.body .link-study .scope-table th a{color:#225e8c}
+.body .link-study .vehicle-example:target{background:none}
+@media(max-width:1060px){
+ .method-map .method-total{gap:9px;font-size:16px}
+ .method-map .method-node{padding-inline:10px}
+ .fraction{font-size:15px}
+}
+@media(max-width:920px){
+ .method-sequence,.body .vkt-index{grid-template-columns:1fr}
+ .method-node+.method-node{border-left:0;border-top:1px solid #c7d8e4}
+ .method-node+.method-node:before{left:50%;top:0;transform:translate(-50%,-50%) rotate(135deg)}
+ .body .link-study .step-answer{display:block}
+ .signal-trip>div{grid-template-columns:1fr auto;gap:4px}
+ .signal-trip>div>div{grid-row:2;grid-column:1/-1}
+}
+</style>
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group selected" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html" aria-current="page">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading evolution-history "><article>
+<header class="intro"><p class="location">第二章　智驾与网联</p><h1>2.3 网联渗透率</h1></header>
+<div class="body"><figure class="method-map" aria-label="网联的里程占比测算方法">
+    <svg class="method-defs" width="0" height="0" aria-hidden="true"><defs><g id="method-car">
+    <path d="M-20-15h9m22 0h9m-40 30h9m22 0h9" stroke="#142d46" stroke-width="6" stroke-linecap="round"/>
+    <rect x="-29" y="-15" width="58" height="30" rx="9" fill="currentColor" stroke="#18364a" stroke-width="2.4"/>
+    <path d="M-19-10H12L20-6V6L12 10H-19Q-24 0-19-10Z" fill="#253d50"/>
+    <rect x="-13" y="-8" width="22" height="16" rx="3" fill="currentColor"/></g></defs></svg>
+    <figcaption><b>网联渗透率怎么算</b><span>示意图中，蓝色是所选联网车辆全部里程，绿色是指定服务可用里程</span></figcaption>
+    <div class="method-sequence"><a class="method-node" href="#installed">
+            <span class="method-name"><span>2.3.1</span>哪些车能联网</span>
+            <svg viewBox="0 0 236 107" aria-hidden="true"><g transform="translate(22 16) scale(.58)" color="#fff"><use href="#method-car"/></g><path d="M41 12q5 4 0 8m4 -12q8 8 0 16" stroke="#176299" stroke-width="2" fill="none"/><text x="57" y="21" fill="#175d92" font-size="15" font-weight="650">有指定终端</text><g transform="translate(22 41) scale(.58)" color="#fff"><use href="#method-car"/></g><path d="M41 37q5 4 0 8m4 -12q8 8 0 16" stroke="#176299" stroke-width="2" fill="none"/><text x="57" y="46" fill="#175d92" font-size="15" font-weight="650">有指定终端</text><g transform="translate(22 66) scale(.58)" color="#fff"><use href="#method-car"/></g><text x="57" y="71" fill="#637889" font-size="15" font-weight="400">其余汽车</text><g transform="translate(22 91) scale(.58)" color="#fff"><use href="#method-car"/></g><text x="57" y="96" fill="#637889" font-size="15" font-weight="400">其余汽车</text></svg>
+            <span class="fraction"><span>配备指定终端的汽车数</span><span>全国汽车总数</span></span></a><a class="method-node" href="#distance">
+            <span class="method-name"><span>2.3.2</span>这些车跑了多远</span>
+            <svg viewBox="0 0 236 107" aria-hidden="true"><g transform="translate(22 16) scale(.58)" color="#fff"><use href="#method-car"/></g><path d="M41 12q5 4 0 8m4 -12q8 8 0 16" stroke="#176299" stroke-width="2" fill="none"/><rect x="52" y="10" width="180" height="12" rx="2" fill="#b5cedf"/><rect x="52" y="10" width="180" height="12" rx="2" fill="#286590"/><g transform="translate(22 41) scale(.58)" color="#fff"><use href="#method-car"/></g><path d="M41 37q5 4 0 8m4 -12q8 8 0 16" stroke="#176299" stroke-width="2" fill="none"/><rect x="52" y="35" width="135" height="12" rx="2" fill="#b5cedf"/><rect x="52" y="35" width="135" height="12" rx="2" fill="#286590"/><g transform="translate(22 66) scale(.58)" color="#fff"><use href="#method-car"/></g><rect x="52" y="60" width="90" height="12" rx="2" fill="#e0e7ed"/><g transform="translate(22 91) scale(.58)" color="#fff"><use href="#method-car"/></g><rect x="52" y="85" width="45" height="12" rx="2" fill="#e0e7ed"/></svg>
+            <span class="fraction"><span>这批车的全部里程</span><span>全国汽车总里程</span></span></a><a class="method-node" href="#usage">
+            <span class="method-name"><span>2.3.3</span>哪段路能用上服务</span>
+            <svg viewBox="0 0 236 107" aria-hidden="true"><g transform="translate(22 16) scale(.58)" color="#fff"><use href="#method-car"/></g><path d="M41 12q5 4 0 8m4 -12q8 8 0 16" stroke="#176299" stroke-width="2" fill="none"/><rect x="52" y="10" width="180" height="12" rx="2" fill="#b5cedf"/><rect x="52" y="10" width="115" height="12" rx="1" fill="#007363"/><rect x="197" y="10" width="35" height="12" rx="1" fill="#007363"/><g transform="translate(22 41) scale(.58)" color="#fff"><use href="#method-car"/></g><path d="M41 37q5 4 0 8m4 -12q8 8 0 16" stroke="#176299" stroke-width="2" fill="none"/><rect x="52" y="35" width="135" height="12" rx="2" fill="#b5cedf"/><rect x="52" y="35" width="55" height="12" rx="1" fill="#007363"/><g transform="translate(22 66) scale(.58)" color="#fff"><use href="#method-car"/></g><rect x="52" y="60" width="90" height="12" rx="2" fill="#e0e7ed"/><g transform="translate(22 91) scale(.58)" color="#fff"><use href="#method-car"/></g><rect x="52" y="85" width="45" height="12" rx="2" fill="#e0e7ed"/></svg>
+            <span class="fraction"><span>这批车指定服务可用的里程</span><span>全国汽车总里程</span></span></a></div>
+    <a class="method-total" href="#result"><b>按联网能力统计，计入这批车的全部里程。评估某项服务时，再看它能覆盖哪些路段。</b><span class="end-jump">查看测算结果 ↓</span></a></figure><section id="installed" class="behavior-section link-study"><h2>2.3.1 全国有多少辆车能联网？</h2>
+        <p>一辆后装定位终端的货车、一辆出厂就能上传车况的家用车，都属于广义联网汽车。其中，出厂就有联网设备的乘用车单列为前装联网乘用车。要研究特定通信技术，还要单看配备 5G 或 C-V2X 终端的车辆。</p>
+        <h3 id="stock">现有车队中有多少辆联网汽车？</h3>
+        <p>中国信通院估计，2022 年底全国有 <b>18,500 万辆</b>联网汽车，其中前装联网乘用车约 <b>7,300 万辆</b>。<a class="cite" href="#ref-1" aria-label="参考来源 1">[1]</a> 同期全国有 31,900 万辆汽车，两类车分别占 58.0% 和 22.9%。<a class="cite" href="#ref-2" aria-label="参考来源 2">[2]</a></p>
+        <p id="new-cars">全国新注册汽车包括商用车。估算新增广义联网汽车时，假设全部新注册汽车的联网比例与同期乘用车新车联网标配率相同。只估算前装联网乘用车时，2023 年直接用行业披露的交付量，其余时期用乘用车零售量乘以对应的标配率。</p>
+        <figure><figcaption>2023 年至 2026 年 6 月新增联网汽车　单位为万辆</figcaption><div class="table-scroll"><table class="scenario-table city-fleet"><thead><tr><th scope="col">登记期</th><th scope="col">新注册汽车</th><th scope="col">乘用车零售</th><th scope="col">新车联网标配率<br>及统计月份</th><th scope="col">新增广义<br>联网汽车</th><th scope="col">新增前装<br>联网乘用车</th></tr></thead><tbody><tr><th scope="row">2023 年 <a class="cite" href="#ref-3" aria-label="参考来源 3">[3]</a></th><td>2,456</td><td>直接取交付量</td><td>78.31% <a class="cite" href="#ref-4" aria-label="参考来源 4">[4]</a><br>全年</td><td>1,923.3</td><td>1,653.69 <a class="cite" href="#ref-4" aria-label="参考来源 4">[4]</a></td></tr><tr><th scope="row">2024 年 <a class="cite" href="#ref-5" aria-label="参考来源 5">[5]</a></th><td>2,690</td><td>2,289.4 <a class="cite" href="#ref-6" aria-label="参考来源 6">[6]</a></td><td>84.59% <a class="cite" href="#ref-7" aria-label="参考来源 7">[7]</a><br>1—9 月</td><td>2,275.5</td><td>1,936.6</td></tr><tr><th scope="row">2025 年 <a class="cite" href="#ref-8" aria-label="参考来源 8">[8]</a></th><td>2,619</td><td>2,374.4 <a class="cite" href="#ref-9" aria-label="参考来源 9">[9]</a></td><td>84.99% <a class="cite" href="#ref-10" aria-label="参考来源 10">[10]</a><br>1—11 月</td><td>2,225.9</td><td>2,018.0</td></tr><tr><th scope="row">2026 年上半年 <a class="cite" href="#ref-11" aria-label="参考来源 11">[11]</a></th><td>1,051</td><td>870.1 <a class="cite" href="#ref-12" aria-label="参考来源 12">[12]</a></td><td>89.18% <a class="cite" href="#ref-13" aria-label="参考来源 13">[13]</a><br>1—7 月</td><td>937.3</td><td>776.0</td></tr><tr><th scope="row">累计新增</th><td>8,816</td><td>—</td><td>—</td><td><b>7,361.9</b></td><td><b>6,384.3</b></td></tr></tbody></table></div></figure>
+        <p>例如 2025 年，新注册汽车 2,619 万辆，乘用车零售 2,374.4 万辆。分别乘以当年前 11 个月的标配率 84.99%，估计两类车分别新增 2,225.9 万辆和 2,018.0 万辆。<a href="mileage-notes.html#growth">标配率来源与统计期差异</a></p>
+        <p>同期全国新注册汽车 8,816 万辆，保有量从 31,900 万辆增至 37,100 万辆，净增 5,200 万辆。两者相差的 <b>3,616 万辆</b>按退出车队处理。<a class="cite" href="#ref-2" aria-label="参考来源 2">[2]</a><a class="cite" href="#ref-11" aria-label="参考来源 11">[11]</a></p>
+        <p>退出汽车的联网配置没有逐车记录。低、中、高三档假设退出车的联网率等于 2022 年全车队水平、该水平的一半或零。其中前装联网乘用车沿用 2022 年两类车的数量比，即 7,300 ÷ 18,500 ≈ 39.5%。存量车后装和设备停用按净增为零估算。</p>
+        <figure id="fleet"><figcaption>2026 年 6 月末车数 ＝ 2022 年末车数 ＋ 新增 − 退出　单位为万辆</figcaption><div class="table-scroll"><table class="scenario-table vkt-table"><thead><tr><th scope="col">情景</th><th scope="col">退出汽车中<br>联网车占比假设</th><th scope="col">退出的<br>联网汽车</th><th scope="col">其中退出的前装<br>联网乘用车</th><th scope="col">期末广义<br>联网汽车</th><th scope="col">期末前装<br>联网乘用车</th></tr></thead><tbody><tr><th scope="row">低</th><td>58%</td><td>2,097</td><td>828</td><td>23,765</td><td>12,857</td></tr><tr><th scope="row">中</th><td>29%</td><td>1,049</td><td>414</td><td>24,813</td><td>13,270</td></tr><tr><th scope="row">高</th><td>0%</td><td>0</td><td>0</td><td>25,862</td><td>13,684</td></tr></tbody></table></div></figure>
+        <h3 id="devices">单看 5G 和 C-V2X 终端</h3>
+        <p>工信部披露，截至 2026 年 8 月，国内乘用车已有约 <b>1,600 万辆</b>配备 5G 终端、约 <b>200 万辆</b>配备 C-V2X 终端。用 6 月末全国汽车数作分母，分别约占 4.31% 和 0.54%。同一辆车可以同时装有两种终端。<a class="cite" href="#ref-14" aria-label="参考来源 14">[14]</a><a class="cite" href="#ref-15" aria-label="参考来源 15">[15]</a></p>
+        <div class="step-answer"><span>按车数</span><p>按 2026 年 6 月末车队估算，广义联网汽车约占全国汽车的 <strong>64.1%—69.7%</strong>。</p></div></section><section id="distance" class="behavior-section link-study"><h2>2.3.2 各类联网车辆的里程占全国多少？</h2>
+        <p>每类车都按相同的方法换算。先把其余汽车的车均里程记为 1，再用该类车的数量乘以车均里程倍数。分母同时计入这两组车行驶的里程。</p>
+        <div class="calculation"><b>中间情景　车均里程比其余汽车多 25%，车辆数按万辆计</b>
+        <p>广义联网汽车　24,813 × 1.25 ÷（12,287 ＋ 24,813 × 1.25）≈ <b>71.6%</b></p>
+        <p>C-V2X 乘用车　200 × 1.25 ÷（36,900 ＋ 200 × 1.25）≈ <b>0.67%</b></p></div>
+        <p>各类车缺少同口径的全国年均里程统计。沿用<a href="automation.html#distance">2.2.2 的三档里程假设</a>，每一类车单独与其余汽车比较。广义联网汽车与前装联网乘用车的车数分别取第一步对应档位。5G 和 C-V2X 直接使用披露的装车量，三档只改变里程倍数。</p>
+        <figure><figcaption>各类车辆的全部行驶里程 ÷ 全国汽车总里程</figcaption><div class="table-scroll"><table class="scenario-table vkt-table"><thead><tr><th scope="col">情景</th><th scope="col">车均里程相对<br>其余汽车</th><th scope="col">广义联网汽车</th><th scope="col">前装联网乘用车</th><th scope="col">5G 终端乘用车</th><th scope="col">C-V2X 终端乘用车</th></tr></thead><tbody><tr><th scope="row">低</th><td>1 倍</td><td>64.1%</td><td>34.7%</td><td>4.31%</td><td>0.54%</td></tr><tr><th scope="row">中</th><td>1.25 倍</td><td>71.6%</td><td>41.0%</td><td>5.33%</td><td>0.67%</td></tr><tr><th scope="row">高</th><td>1.5 倍</td><td>77.5%</td><td>46.7%</td><td>6.33%</td><td>0.81%</td></tr></tbody></table></div></figure>
+        <div class="step-answer"><span>按行驶里程</span><p>广义联网汽车行驶的里程约占全国汽车总里程的 <strong>64.1%—77.5%</strong>。</p></div>
+        <div class="vehicle-example" id="retrofit-mileage"><h3>深圳案例　同样后装 1 万辆，能覆盖多少里程？</h3><p>广州已有实际后装案例。如祺出行 2024 年 1 月披露，广州 10,400 辆运营车辆部署 C-V2X 终端，司机端可收到信号灯、行人和道路风险提示。<a class="cite" href="#ref-16" aria-label="参考来源 16">[16]</a></p>
+    <p>以<a href="automation.html#fleet-weighting">深圳车队</a>为例，假设每次只选一类车加装 1 万套终端，每种方案覆盖的车辆都占全市登记汽车的 0.22%。</p>
+    <div class="table-scroll"><table class="scenario-table"><thead><tr><th scope="col">后装对象 · 各 1 万辆</th><th scope="col">单车日均里程<br>（公里）</th><th scope="col">对应日均里程<br>（万公里）</th><th scope="col">占登记车队总里程<br>中间情景及区间</th><th scope="col">相对家用小客车<br>中间情景</th></tr></thead><tbody><tr><th scope="row">家用小客车</th><td>39.7</td><td>39.7</td><td><strong>0.16%</strong><br>0.15%—0.17%</td><td>1.0 倍</td></tr><tr><th scope="row">网约车 · 日均至少 10 单 <a class="cite" href="#ref-17" aria-label="参考来源 17">[17]</a></th><td>165.26</td><td>165.3</td><td><strong>0.66%</strong><br>0.54%—0.83%</td><td>4.2 倍</td></tr><tr><th scope="row">巡游出租车 <a class="cite" href="#ref-18" aria-label="参考来源 18">[18]</a></th><td>255.06</td><td>255.1</td><td><strong>1.01%</strong><br>0.83%—1.28%</td><td>6.4 倍</td></tr></tbody></table></div>
+    <p>家用小客车按年均 1.45 万公里估算。巡游出租车平均每天跑 255.06 公里，同样的终端数量能覆盖前者 <b>6.4 倍</b>的里程。<a href="mileage-notes.html#retrofit-mileage">车辆分组和里程依据</a></p></div></section><section id="usage" class="behavior-section link-study"><h2>2.3.3 联网车辆的里程中，有多少能用上具体服务？</h2>
+        <h3>车况上报　不打开导航，车辆也能联网</h3>
+        <p>车载通信终端（T-Box）可在车辆启动后自动向平台上报车况。北汽新能源监测案例中，车辆每 10 秒自动上报位置、零部件状态和故障信息。驾驶人无需打开导航。<a class="cite" href="#ref-19" aria-label="参考来源 19">[19]</a><a class="cite" href="#ref-20" aria-label="参考来源 20">[20]</a></p>
+        <figure class="signal-trip">
+        <figcaption>假设一辆联网车行驶 100 公里，中途断网 10 公里，最后 20 公里打开导航</figcaption>
+        <div><span>具备联网能力</span><div><i></i></div><b>100 公里</b></div>
+        <div><span>终端实时在线</span><div><i></i><em>断网</em><i></i></div><b>90 公里</b></div>
+        <div><span>车主使用导航</span><div><i></i></div><b>20 公里</b></div>
+        <p>恢复连接后，即使平台补齐全程轨迹，断网的 10 公里仍收不到平台推送的实时路况。<a class="cite" href="#ref-21" aria-label="参考来源 21">[21]</a></p></figure>
+        <p id="denominators">计算实时在线里程，要从联网车辆的全部里程中扣除终端未接通或中途失联的路段。国家平台按车辆上线情况统计，公开数据中缺少全国按公里统计的实时连接比例。<a class="cite" href="#ref-22" aria-label="参考来源 22">[22]</a> <a href="mileage-notes.html#terminal">平台记录与补传机制</a></p>
+        <h3 id="navigation">路线引导　车机与手机导航都可能影响选路</h3>
+        <p>2024 年上半年，百度、高德等 11 家图商每天合计提供 40.1 亿公里导航服务。假设剔除非汽车出行和同车重复导航后保留 75%，则汽车导航里程约 30.1 亿公里／日。<a class="cite" href="#ref-23" aria-label="参考来源 23">[23]</a></p>
+        <p>除以同期估算的全国汽车日均里程 124.7—146.0 亿公里，约占 <b>20.6%—24.1%</b>。只用手机导航的车辆也计入。<a href="mileage-notes.html#navigation">全国里程分母及三档去重假设</a></p>
+        <h3 id="cv-calculation">道路风险预警　车上有终端，路上还要有服务</h3>
+        <p>假设这 200 万辆车都支持同一项预警。只要服务已开通、路段具备预警条件，即使没有触发告警也计入里程。<a href="mileage-notes.html#cv-calculation">服务开通案例</a></p>
+        <figure><figcaption>预警可用里程占全国汽车总里程的比例</figcaption><div class="table-scroll"><table class="scenario-table"><thead><tr><th scope="col">预警可用里程占装备车里程<br>（情景假设）</th><th scope="col">车均里程 1 倍</th><th scope="col">车均里程 1.25 倍</th><th scope="col">车均里程 1.5 倍</th></tr></thead><tbody><tr><th scope="row">25%</th><td>0.13%</td><td>0.17%</td><td>0.20%</td></tr><tr><th scope="row">50%</th><td>0.27%</td><td>0.34%</td><td>0.40%</td></tr><tr><th scope="row">100%</th><td>0.54%</td><td>0.67%</td><td>0.81%</td></tr></tbody></table></div></figure>
+        <div class="step-answer"><span>预警情景</span><p>车均里程取 1.25 倍，若预警只在四分之一的里程中可用，覆盖里程占全国汽车总里程的 0.67% × 25% ≈ <strong>0.17%</strong>。</p></div></section><section id="result" class="behavior-section link-study"><h2>2.3 结论　不同网联配置分别覆盖多少车、多少里程？</h2>
+        <p>前两行按车辆范围区分，后两行按通信终端区分。同一辆车可能同时计入多行，各行占比不能相加。</p>
+        <div class="table-scroll"><table class="scenario-table scope-table"><thead><tr><th scope="col">统计范围</th><th scope="col">车辆数<br>（万辆）</th><th scope="col">占全国汽车数量</th><th scope="col">占全国汽车总里程<br>（情景估算）</th><th scope="col">计入哪些车和里程</th></tr></thead><tbody><tr><th scope="row"><a href="#installed">广义联网汽车</a><small>2026 年 6 月推算</small></th><td>23,765—25,862</td><td>64.1%—69.7%</td><td><strong>64.1%—77.5%</strong></td><td>原厂或后装设备联网，含乘用车和商用车。</td></tr><tr><th scope="row"><a href="#installed">前装联网乘用车</a><small>2026 年 6 月推算</small></th><td>12,857—13,684</td><td>34.7%—36.9%</td><td><strong>34.7%—46.7%</strong></td><td>出厂已有联网配置的乘用车，属于广义网联的一部分。</td></tr><tr><th scope="row"><a href="#devices">5G 终端乘用车</a><small>2026 年 8 月装车量</small></th><td>1,600</td><td>4.31%</td><td><strong>4.31%—6.33%</strong></td><td>统计配备 5G 终端的车辆，包括实际行驶时使用其他网络的路段。</td></tr><tr><th scope="row"><a href="#devices">C-V2X 终端乘用车</a><small>2026 年 8 月装车量</small></th><td>200</td><td>0.54%</td><td><strong>0.54%—0.81%</strong></td><td>统计配备 C-V2X 终端的车辆。用于预警时还要核对具体服务。</td></tr></tbody></table></div>
+        <p>车数占比以 2026 年 6 月末全国汽车保有量为分母。里程列计入相应车辆的全部行驶里程。分析避堵改道或提前制动时，分别采用<a href="#navigation">导航里程</a>或<a href="#cv-calculation">预警可用里程</a>。<a href="interconnection.html#services">查看各项功能与通信方式</a></p></section><section id="sources" class="behavior-section link-study"><h2>参考文献与数据来源</h2><ol class="evidence-refs"><li id="ref-1" tabindex="-1"><span class="ref-no">[1]</span>
+          <div><strong>中国信息通信研究院</strong>　<a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202304/P020230421601499344793.pdf" target="_blank" rel="noopener">智能网联汽车应用服务市场研究报告（2023年）</a>
+          <p>移动通信联网章节列出 2022 年全国联网汽车占比。正文第 36 页图 14 列出 2022 年规模，2023 至 2025 年为预测。同期前装联网乘用车存量约 7,300 万辆。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-2" tabindex="-1"><span class="ref-no">[2]</span>
+          <div><strong>公安部 · 新华社</strong>　<a href="https://app.www.gov.cn/govdata/gov/202301/12/496138/article.html" target="_blank" rel="noopener">2022 年末全国汽车保有量</a>
+          <p>2022 年底全国汽车 3.19 亿辆，机动车合计 4.17 亿辆。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-3" tabindex="-1"><span class="ref-no">[3]</span>
+          <div><strong>公安部 · 深圳市公安局</strong>　<a href="https://ga.sz.gov.cn/gkmlpt/content/11/11275/post_11275905.html?jump=true" target="_blank" rel="noopener">2023 年全国机动车和驾驶人数据</a>
+          <p>年末汽车 3.36 亿辆，全年新注册登记汽车 2,456 万辆。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-4" tabindex="-1"><span class="ref-no">[4]</span>
+          <div><strong>高工智能汽车研究院</strong>　<a href="https://www.eet-china.com/mp/a293055.html" target="_blank" rel="noopener">2023 年国内乘用车车联网和 5G 前装统计</a>
+          <p>全年前装标配车联网 1,653.69 万辆，搭载率 78.31%，不含进出口。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-5" tabindex="-1"><span class="ref-no">[5]</span>
+          <div><strong>公安部 · 南方网</strong>　<a href="https://news.southcn.com/node_179d29f1ce/c85de4dc28.shtml" target="_blank" rel="noopener">2024 年全国机动车和驾驶人数据</a>
+          <p>全年新注册登记汽车 2,690 万辆。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-6" tabindex="-1"><span class="ref-no">[6]</span>
+          <div><strong>乘联分会 · 证券时报</strong>　<a href="https://www.stcn.com/article/detail/1486705.html" target="_blank" rel="noopener">2024 年 12 月全国乘用车市场零售数据</a>
+          <p>2024 年乘用车累计零售 2,289.4 万辆。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-7" tabindex="-1"><span class="ref-no">[7]</span>
+          <div><strong>中国信息通信研究院</strong>　<a href="https://www.caict.ac.cn/kxyj/qwfb/bps/202501/P020250123581914886500.pdf#page=20" target="_blank" rel="noopener">车联网蓝皮书（数据赋能）（2024 年）</a>
+          <p>引高工智能汽车研究院数据，2024 年 1—9 月乘用车新车前装标配车联网 1,312.50 万辆，搭载率 84.59%。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-8" tabindex="-1"><span class="ref-no">[8]</span>
+          <div><strong>公安部 · 人民网</strong>　<a href="https://society.people.com.cn/n1/2026/0126/c1008-40652836.html" target="_blank" rel="noopener">2025 年全国机动车和驾驶人数据</a>
+          <p>全年新注册登记汽车 2,619 万辆。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-9" tabindex="-1"><span class="ref-no">[9]</span>
+          <div><strong>中国汽车流通协会</strong>　<a href="https://www.cada.cn/Trends/info_91_10424.html" target="_blank" rel="noopener">2025 年 12 月份全国乘用车市场分析</a>
+          <p>2025 年乘用车累计零售 2,374.4 万辆。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-10" tabindex="-1"><span class="ref-no">[10]</span>
+          <div><strong>高工智能汽车研究院</strong>　<a href="https://caifuhao.eastmoney.com/news/20260120204831320915230" target="_blank" rel="noopener">中国市场乘用车前装车联网与 5G 配置交付情况</a>
+          <p>2025 年 1—11 月，不含进出口。前装标配车联网 1,759.71 万辆，5G 含选装 561.90 万辆。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-11" tabindex="-1"><span class="ref-no">[11]</span>
+          <div><strong>公安部 · 人民日报</strong>　<a href="https://finance.people.com.cn/n1/2026/0715/c1004-40760661.html" target="_blank" rel="noopener">2026 年上半年全国汽车保有量与新注册登记量</a>
+          <p>6 月底汽车 3.71 亿辆，上半年新注册登记汽车 1,051 万辆。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-12" tabindex="-1"><span class="ref-no">[12]</span>
+          <div><strong>中国汽车流通协会</strong>　<a href="https://www.cada.cn/Trends/info_91_10533.html" target="_blank" rel="noopener">2026 年 6 月份全国乘用车市场分析</a>
+          <p>2026 年上半年乘用车累计零售 870.1 万辆。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-13" tabindex="-1"><span class="ref-no">[13]</span>
+          <div><strong>高工智能汽车</strong>　<a href="https://timeline.sohu.com/news/o4vfkoNqRl?from=news" target="_blank" rel="noopener">车载通讯市场变化与乘用车前装监测</a>
+          <p>2026 年 1—7 月，中国市场不含进出口。乘用车前装标配车联网交付 889.42 万辆，搭载率 89.18%。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-14" tabindex="-1"><span class="ref-no">[14]</span>
+          <div><strong>工信部装备工业一司</strong>　<a href="https://gxt.fujian.gov.cn/zwgk/xw/hydt/xydt/202610/t20261023_7240357.htm" target="_blank" rel="noopener">2026 世界智能网联汽车大会车联网发展数据</a>
+          <p>截至 2026 年 8 月，国内乘用车的 L2、NOA、5G 及 C-V2X 装车规模。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-15" tabindex="-1"><span class="ref-no">[15]</span>
+          <div><strong>公安部交管局 · 新华社</strong>　<a href="https://www.xinhuanet.com/politics/20260714/cf39a138d32d4824a9b7bc9ff3cf8881/c.html" target="_blank" rel="noopener">截至2026年6月底全国机动车保有量4.76亿辆</a>
+          <p>汽车保有量为3.71亿辆；4.76亿辆机动车还包括摩托车等。</p></div><span class="ref-back"><a href="#installed">↩ 2.3.1</a></span></li><li id="ref-16" tabindex="-1"><span class="ref-no">[16]</span>
+          <div><strong>如祺出行</strong>　<a href="https://www.ruqimobility.com/news-center/details/102" target="_blank" rel="noopener">广州成为全国首个车联网常态化运营车辆规模破万城市，如祺出行贡献超九成</a>
+          <p>2024年1月24日。广州10,400辆运营车辆部署C-V2X OBU；如祺占九成以上。PC5连接路侧并向司机端提供16类、55种细分提示。</p></div><span class="ref-back"><a href="#distance">↩ 2.3.2</a></span></li><li id="ref-17" tabindex="-1"><span class="ref-no">[17]</span>
+          <div><strong>深圳市交通运输局</strong>　<a href="https://jtys.sz.gov.cn/gkmlpt/content/12/12935/post_12935390.html" target="_blank" rel="noopener">深圳市2026年上半年度网约车市场运行监测指标信息发布报告</a>
+          <p>2026年8月13日发布。59,578辆日均至少10单的网约车，单车日均运营里程165.26公里；另有29,077辆日均不足10单。运输证143,837张。</p></div><span class="ref-back"><a href="#distance">↩ 2.3.2</a></span></li><li id="ref-18" tabindex="-1"><span class="ref-no">[18]</span>
+          <div><strong>深圳市交通运输局</strong>　<a href="https://jtys.sz.gov.cn/gkmlpt/content/12/12938/post_12938006.html?jump=true" target="_blank" rel="noopener">深圳市2026年上半年度巡游出租汽车市场运行监测指标信息报告</a>
+          <p>2026年6月底巡游车22,402辆，上半年单车日均运营里程255.06公里。按规模乘以日均里程估计车组里程。</p></div><span class="ref-back"><a href="#distance">↩ 2.3.2</a></span></li><li id="ref-19" tabindex="-1"><span class="ref-no">[19]</span>
+          <div><strong>赛力斯汽车</strong>　<a href="https://patents.google.com/patent/CN119380575A/zh" target="_blank" rel="noopener">一种碰撞识别方法、装置、设备及介质（CN119380575A）</a>
+          <p>公开专利说明书描述车辆启动后 T-Box 周期性向云服务平台上报数据的工作方式。</p></div><span class="ref-back"><a href="#usage">↩ 2.3.3</a></span></li><li id="ref-20" tabindex="-1"><span class="ref-no">[20]</span>
+          <div><strong>英特尔 · 北汽新能源</strong>　<a href="https://www.intel.cn/content/dam/www/public/cn/zh/documents/social/dc-big-bang-museum-manufacture.pdf#page=1" target="_blank" rel="noopener">x86 铸就北汽集团转型升级之路</a>
+          <p>北汽新能源监控平台案例记录了车辆位置、零部件状态和故障信息的自动上报周期。</p></div><span class="ref-back"><a href="#usage">↩ 2.3.3</a></span></li><li id="ref-21" tabindex="-1"><span class="ref-no">[21]</span>
+          <div><strong>沃达孚科技</strong>　<a href="https://www.vodofo.com/product/65ec9d84edf34735b0e94e67" target="_blank" rel="noopener">5G T-BOX 智能终端</a>
+          <p>产品说明列出通电唤醒、上传间隔设置和移动通信盲区的轨迹保存与补传。</p></div><span class="ref-back"><a href="#usage">↩ 2.3.3</a></span></li><li id="ref-22" tabindex="-1"><span class="ref-no">[22]</span>
+          <div><strong>新能源汽车国家监测与管理平台</strong>　<a href="https://www.evsmc.cn/newsDetail?id=ea209b90226248a3960f2d1118c5ab9a&amp;type=0" target="_blank" rel="noopener">数据质量及安全监管通报第 267 期</a>
+          <p>2025 年 6 月 20 日至 26 日，按车辆上线率、数据完整率分别统计达到相应水平的企业数。</p></div><span class="ref-back"><a href="#usage">↩ 2.3.3</a></span></li><li id="ref-23" tabindex="-1"><span class="ref-no">[23]</span>
+          <div><strong>自然资源部 · 新华社</strong>　<a href="https://www.guanganqu.gov.cn/gaqrmzf/c116469/pc/content/content_1829323158213160960.html" target="_blank" rel="noopener">全国日均访问电子地图数量超过 1 万亿次</a>
+          <p>2024 年上半年，百度、高德、腾讯、华为等 11 家图商日均提供导航服务 40.1 亿公里。原文未单列汽车及手机与车机的重复里程。</p></div><span class="ref-back"><a href="#usage">↩ 2.3.3</a></span></li></ol></section></div></article></main></div>
+</body>
+</html>

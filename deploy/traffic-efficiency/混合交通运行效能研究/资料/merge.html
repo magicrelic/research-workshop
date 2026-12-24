@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>匝道合流区 · 数据与文献 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><style>.body .cite{font-size:1rem;white-space:nowrap;margin-left:.16em}
+.group[aria-current]{background:#e5eef6;color:var(--blue);box-shadow:inset 3px 0 var(--blue)}
+.body .numeric :is(th,td){min-width:0;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.body .numeric th:first-child{text-align:left;min-width:6em}
+.body .data-section{margin:20px 0 28px}
+.body .data-section>h4,.body .data-section>h5{margin:0 0 12px;color:var(--blue);font-size:1.05rem;line-height:1.6;font-weight:650}
+.body .numeric td:last-child{font-weight:650;color:var(--teal)}
+.body .distance :is(th,td){font-size:clamp(13px,1.06vw,16px);padding-inline:clamp(5px,.65vw,12px)}
+.body .distance thead th:last-child{white-space:normal;width:9em}
+.delay{max-width:1000px;margin:24px auto;text-align:center;font-variant-numeric:tabular-nums}
+.delay figcaption{font-weight:650;font-size:1.1em}
+.delay svg{width:100%;text-anchor:middle;fill:#415d73;font:16px var(--sans)}
+.delay fieldset,.delay .key{display:inline-flex;gap:12px;align-items:center;margin:16px 12px;border:none;padding:0}
+.delay input{accent-color:var(--blue);margin:0 -7px 0 0}
+.delay label{cursor:pointer}
+.delay legend{float:left;margin-right:12px;color:var(--muted)}
+.delay .key span:before{content:"";display:inline-block;width:.82em;height:.82em;margin-right:.4em;background:#225c86}
+.delay .key span+span:before{background:#087565}
+.delay:has(#peak:checked) .when-3,.delay:has(#off:checked) .when-1{display:none}
+.following:has(#wide:checked) .w30,.following:has(#narrow:checked) .w60{display:none}
+
+.delay svg text{stroke:white;stroke-width:3.5px;paint-order:stroke fill}
+
+.routing .allocations{display:flex;flex-wrap:wrap;gap:8px 22px;margin:20px 0;border-bottom:1px solid var(--line)}
+.routing button{background:transparent;padding:6px 2px;border:none;color:var(--blue);border-bottom:3px solid transparent}
+.routing button[aria-pressed=true]{border-bottom-color:var(--teal);color:var(--teal);font-weight:700}
+.routing input{width:min(44%,420px);accent-color:var(--teal);vertical-align:middle;margin:0 12px}
+.routing output{font-variant-numeric:tabular-nums;color:var(--teal);font-weight:650}
+.body .routing th{white-space:normal}
+</style><style>.body .behavior-section{
+  --human:#bc353b;--auto:#007563;--total:#245c91;
+  --axis:#4d6474;--grid:#dce6eb;--guide:#b8cbd4;
+  margin:24px 0 44px;font-variant-numeric:tabular-nums
+}
+.body .behavior-section:target,.body .behavior-section figure:target{background:transparent}
+.body .behavior-section h2{font-size:clamp(22px,1.75vw,27px);margin:0 0 20px;line-height:1.45}
+.body .behavior-section figure{margin:0;min-width:0;padding:0;break-inside:avoid}
+.body .behavior-section figure:target figcaption{color:var(--auto)}
+.behavior-section figcaption{font-size:clamp(19px,1.6vw,22px);font-weight:700;line-height:1.5}
+.body .behavior-section figure+figure{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.body .behavior-section :is(.readout,.interpretation){margin:9px 0 0;max-width:none;color:var(--muted);font-size:16px;line-height:1.75}
+.body .behavior-section .interpretation{color:var(--ink)}
+.behavior-section .plot-key{display:flex;align-items:center;flex-wrap:wrap;gap:4px 22px;margin:10px 0 6px;font-size:15px;color:var(--axis)}
+.behavior-section .plot-key:not(.pair-key) span:first-child{margin-right:auto}
+.behavior-section .plot-key span{white-space:nowrap}
+.behavior-section .series-key{justify-content:flex-end;gap:5px 25px;margin-bottom:0}
+.behavior-section .plot-wrap{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.behavior-section svg{display:block;width:100%;min-width:890px;height:auto;fill:var(--ink);font:16px var(--sans);font-variant-numeric:tabular-nums}
+.behavior-section :is(.grid,.zero,.split,.stem,.guide,.trace){fill:none;stroke:var(--grid);stroke-width:1;vector-effect:non-scaling-stroke}
+.behavior-section .zero{stroke:#536e83;stroke-width:1.8}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .zero{stroke:var(--human)}
+.behavior-section :is(.axis,.baseline,.sample-name){font-weight:650;font-size:17px}
+.behavior-section :is(.tick,.original,.unit,.category){fill:var(--axis)}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .baseline{fill:var(--human)}
+.behavior-section .unit{font-size:15px}
+.behavior-section .category{font-weight:500}
+.behavior-section .split{stroke-dasharray:4 5;stroke:var(--guide)}
+.behavior-section .sample{cursor:pointer;color:var(--axis)}
+.body .behavior-section .auto{color:var(--auto)}
+.body .behavior-section .human{color:var(--human)}
+.body .behavior-section .total{color:var(--total)}
+.behavior-section text:is(.auto,.human,.total),.behavior-section .pair-name{fill:currentColor;font-weight:600}
+.behavior-section .pair-name{font-size:18px}
+.behavior-section .pair-key{justify-content:flex-end;font-size:16px;font-weight:600}
+.body .behavior-section .network-note{border-left:3px solid var(--total);padding:5px 12px;background:#f1f6fa}
+.body .behavior-section .network-note strong{color:var(--total)}
+.behavior-section .target{fill:transparent}
+.behavior-section .sample:is(:hover,:focus-visible) .target{fill:var(--blue);fill-opacity:.055}
+.behavior-section .sample .stem{stroke:currentColor;stroke-width:2;stroke-opacity:.5}
+.behavior-section .symbol{fill:currentColor;stroke:#fff;stroke-width:1.4}
+.behavior-section .symbol.open{fill:white;stroke:currentColor;stroke-width:2.6}
+.behavior-section .value{font-weight:700;font-size:17px;fill:currentColor;stroke:#fff;stroke-width:4px;paint-order:stroke fill;stroke-linejoin:round}
+.behavior-section .citation,.behavior-section .series-link b{fill:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.behavior-section .sample:hover .sample-name{fill:var(--auto)}
+.behavior-section .series-link{display:inline-flex;align-items:center;gap:6px;font-weight:600;text-decoration:none;white-space:nowrap}
+.behavior-section .series-link:hover{text-decoration:underline}
+.behavior-section .series-link i{height:0;width:36px;border-top:3px solid;position:relative}
+.behavior-section .series-link i:before{content:"";position:absolute;top:-7px;left:12px;width:11px;height:11px;background:currentColor;border-radius:50%}
+.behavior-section .human i:before{border-radius:0}
+.behavior-section .discrete i{border-color:transparent;width:16px}
+.behavior-section .discrete i:before{left:2px}
+.behavior-section .trace{stroke:currentColor;stroke-width:2.8;stroke-linejoin:round}
+.behavior-section .curve{pointer-events:none}
+.behavior-section .probe{cursor:crosshair}
+.behavior-section .guide{visibility:hidden;stroke:#37748c;stroke-opacity:.55;stroke-dasharray:4 4}
+.behavior-section .active .guide{visibility:visible}
+.behavior-section .rate-values{display:flex;justify-content:center;align-items:baseline;gap:8px 30px;flex-wrap:wrap;padding:10px 15px;background:#edf5f8;font-size:16px}
+.behavior-section .rate-values b{font-size:18px;margin-left:4px}
+.body .evidence-refs{list-style:none;margin:0;padding:0}
+.body .evidence-refs li{display:grid;grid-template-columns:42px 1fr auto;gap:10px;align-items:baseline;max-width:none;margin:0;padding:16px 10px;border-top:1px solid var(--line);font-size:16px;line-height:1.7}
+.body .evidence-refs li:target{background:#eaf5f2;box-shadow:inset 3px 0 var(--auto)}
+.body .evidence-refs p{max-width:none;color:var(--muted);margin:3px 0 0}
+.behavior-section .ref-no{color:var(--blue);font-weight:700}
+.behavior-section .ref-back{display:grid;gap:5px;min-width:6em;text-align:right;white-space:nowrap}
+@media(max-width:760px){
+  .body .evidence-refs li{grid-template-columns:32px 1fr;padding:14px 4px}
+  .behavior-section .ref-back{grid-column:2;display:flex;gap:16px}
+  .behavior-section .plot-key{gap:5px 15px}
+}
+.body .behavior-section .base{color:#586c7c}
+.body .behavior-section .connected{color:#146044}
+.behavior-section .pair-span{stroke:#a8c1cf;stroke-width:4}
+.behavior-section .base i{border-top-style:dashed}
+.behavior-section .base i:before{border-radius:0}
+.behavior-section .trace.base{stroke-dasharray:9 6}
+.behavior-section .trace.connected{stroke-dasharray:4 5}
+.behavior-section .connected i{border-top-style:dashed}
+.behavior-section .connected i:before{border-radius:0;transform:rotate(45deg)}
+.behavior-section .probe:focus-visible .target{stroke:var(--total);stroke-width:1.5}
+.behavior-section .rate-values span{white-space:nowrap}
+.behavior-section .leader{stroke:currentColor;stroke-width:1.3;fill:none}
+
+.body .org-study{margin-top:0}
+.body .org-study p{max-width:none;margin-block:9px}
+.org-study :is(.org-topic,.org-case):target{background:none}
+.body .org-study h2{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:32px 0 0;padding-bottom:10px;border-bottom:2px solid #bbd1dd}
+.org-case{padding:18px 0}
+.org-case+.org-case{border-top:1px solid var(--line)}
+.body .org-case h3{margin:0 0 8px;color:var(--ink);font-size:clamp(19px,1.42vw,22px);text-wrap:pretty}
+.org-study .org-case:target h3{color:var(--teal);text-decoration:underline;text-decoration-color:#a2cac1;text-underline-offset:6px}
+.body .org-study .org-result{margin-top:12px;color:#193d51}
+.body .org-study .org-result strong{color:#144d78;font-weight:750}
+.body .org-study .readout{font-size:15px}
+.body .org-study .org-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:15px 18px;margin:16px 0;gap:14px 36px;background:#f2f7fa}
+.body .org-steps li{padding:0;margin:0;position:relative;line-height:1.72}
+.org-steps b{display:block;color:#225b79;margin-bottom:4px}
+.org-steps li+li:before{content:"→";position:absolute;left:-29px;top:-2px;color:#427a97;font-size:19px}
+.body .org-case figure{margin:18px auto}
+.org-study figcaption,.org-study caption{font-weight:650;font-size:1.08rem;color:#173f59;text-align:left;line-height:1.6}
+.org-study caption{padding-bottom:10px}
+.org-study .org-road svg{min-width:0;max-width:990px;margin:auto}
+.body .org-study .org-data{font-size:1rem;line-height:1.6;min-width:580px}
+.body .org-study .org-data :is(th,td){min-width:0;padding:9px 13px;text-align:right;vertical-align:middle}
+.body .org-study .org-data thead th{background:#eaf2f7;color:#23475c}
+.body .org-study .org-data th:first-child,.body .org-study .decisions :is(td,th){text-align:left}
+.body .org-study .decisions :is(th,td):nth-child(-n+2){white-space:nowrap}
+.body .org-study .wide :is(th,td){padding-inline:8px;font-size:.94rem}
+.body .org-study .ring-bars{min-width:680px}
+.body .org-study .ring-bars :is(th,td){padding-block:7px;white-space:nowrap}
+.org-study .ring-bars th:nth-child(n+3){width:31%}
+.ring-bars .bar-cell{position:relative;height:1.6em;margin-right:62px}
+.bar-cell i{position:absolute;left:0;top:50%;transform:translateY(-50%);height:12px;background:var(--auto)}
+.ring-bars tbody tr:first-child i{background:var(--human)}
+.bar-cell b{position:absolute;right:-62px;font-weight:600}
+.org-study .ref-back{max-width:14em;white-space:normal;flex-wrap:wrap}
+.body .org-study .evidence-refs p{margin:4px 0}
+.body .org-study .evidence-refs li{grid-template-columns:40px minmax(0,1fr) minmax(8em,21%);padding:12px 7px}
+@media(min-width:761px){
+  .org-study .plot-wrap svg{min-width:min(100%,890px)}
+}
+@media(max-width:1120px){
+  .body .org-study .org-data :is(th,td){font-size:.9rem;padding-inline:8px}
+}
+@media(max-width:760px){
+  .body .org-study .org-steps{grid-template-columns:1fr}
+  .org-steps li+li:before{content:none}
+  .body .org-study .evidence-refs li{grid-template-columns:32px minmax(0,1fr)}
+  .org-study .ref-back{max-width:none}
+}
+.org-status{display:inline-block;margin-right:12px;padding:3px 9px;border-radius:3px;font-size:14px;line-height:1.55;font-weight:650;vertical-align:2px;white-space:nowrap}
+.org-status.field{color:#086451;background:#dcf3eb}
+.org-status.sim{color:#854409;background:#fff0d6}
+.org-status.use{color:#265a87;background:#e4effc}
+.evidence-badge rect{fill:#dcf3eb}
+.evidence-badge text{fill:#086451;font-size:16px;font-weight:650}
+.body .coord-symbols{position:absolute;width:0;min-width:0;height:0}
+.org-study .org-case{padding-block:26px}
+.org-study .org-case+.org-case{border-top:1px solid #b4cbd6}
+.org-study .coord-method{display:grid;gap:12px 30px;align-items:center}
+.org-study .coord-method.with-plate{grid-template-columns:minmax(0,1.55fr) minmax(290px,1fr)}
+.body .coord-method h4{font-size:1rem;line-height:1.6;color:#096b60;margin:0 0 5px}
+.body .coord-method p+h4{margin-top:16px}
+.body .org-study .coord-method p{margin:0;text-wrap:pretty}
+.body .org-case .org-plate{width:100%;margin:2px 0 0}
+.plate-zoom{display:block;position:relative;width:100%;border:1px solid #dce6eb;background:white;padding:9px;cursor:zoom-in}
+.body .plate-zoom img{height:auto;width:100%;max-height:253px;min-height:60px;object-fit:contain}
+.plate-zoom span{position:absolute;top:0;right:0;color:#1b526b;font-size:14px;background:#e8f3fa;padding:4px 10px;opacity:0}
+.plate-zoom:is(:hover,:focus-visible) span{opacity:1}
+.org-study .org-plate figcaption{font-weight:400;font-size:14px;color:#506976;line-height:1.65;margin:6px 0 0}
+.body .org-plate .cite{font-size:14px}
+.plate-dialog{border:0;padding:14px 22px 18px;width:fit-content;max-width:min(1200px,95vw);max-height:94vh;color:var(--ink);border-radius:4px}
+.plate-dialog::backdrop{background:#071e30c9}
+.plate-dialog form{display:flex;justify-content:flex-end;gap:10px;margin-bottom:10px}
+.plate-viewport{overflow:auto;max-width:100%;max-height:69vh;overscroll-behavior:contain}
+.body .plate-dialog .full-size img{max-width:none;max-height:none}
+.body .plate-dialog img{object-fit:contain;max-width:100%;width:auto;max-height:69vh;margin:auto}
+.body .plate-dialog p{max-width:70ch;font-size:15px;line-height:1.55}
+.plate-dialog button,.playback button{background:white;color:#23587b;border:1px solid #a8c5d3;border-radius:4px;padding:4px 12px;font-size:14px;line-height:1.6}
+.playback button:hover,.plate-dialog button:hover{background:#e1f0f6}
+.org-study .org-data.coord-compare{min-width:0}
+.org-study .coord-compare tbody td:last-child{font-weight:600;color:#1f5371}
+.body .org-case .org-result{border-left:3px solid #468b82;padding-left:14px;margin-top:17px}
+.body .org-case .coord-play{margin:22px 0 20px;break-inside:avoid}
+.coord-play figcaption,.motion-key,.playback{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.coord-play figcaption{justify-content:space-between;margin-bottom:9px}
+.motion-key{font-size:14px;color:#456476;font-weight:500}
+.motion-key i{width:23px;height:12px;background:#ffad00;border:1px solid #1d3849;border-radius:4px;margin:0 -4px 0 9px}
+.motion-key i+i{background:white}
+.road-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.road-view{background:#f6fafb;min-width:0;border-top:2px solid #9aafbb}
+.road-view+.road-view{border-color:#308477}
+.road-view b{display:block;padding:8px 10px 1px;text-align:center;color:#425e70;font-size:16px;line-height:1.6}
+.road-view+.road-view b{color:#006956}
+.body .org-study .road-view svg{display:block;width:100%;min-width:0;aspect-ratio:560/176}
+.org-study .playback{margin-top:9px;gap:8px}
+.body .coord-play .coord-stages{margin:0 auto 0 0;display:flex;flex-wrap:wrap;padding:0;list-style:none}
+.body .coord-play .coord-stages li{padding:3px 0;margin:0;font-size:15px;line-height:1.6;color:#506976}
+.body .coord-play .coord-stages li+li:before{content:"→";color:#7893a4;font-weight:400;margin:0 12px}
+.body .coord-play .coord-stages .now{color:#006955;font-weight:650}
+.playback .toggle{color:#006955;border-color:#95bfb6}
+.playback .toggle:hover{background:#e5f3f0}
+@media(max-width:1140px){
+  .org-study .coord-method.with-plate{grid-template-columns:1.35fr 1fr;gap:16px}
+  .road-view b{font-size:15px}
+}
+@media(max-width:980px){
+  .org-study .coord-method.with-plate,.road-pair{grid-template-columns:minmax(0,1fr)}
+}
+.observed-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.body .observed-pair .org-plate{padding:0;border:0}
+.body .observed-pair .plate-zoom img{max-height:385px}
+.body .org-study .org-case :is(figure,figcaption){margin-inline:0}
+.body .org-study .connected{color:#075659}
+.body .org-study .trace.connected{stroke-dasharray:9 5}
+.body .org-study .table-scroll{margin:15px 0}
+.body .org-study .org-data :is(td,th){line-height:1.6;padding:11px 12px}
+.body .org-study .org-data tbody th{background:#f4f8fa}
+.body .org-study .org-data thead th{vertical-align:middle}
+.body .org-study .org-data tr:hover td:not([class]){background:#f3f9fa}
+.body .org-study .org-data:not(.scene-text,.low-control,.effects) :is(td,thead th:not(:first-child)),
+.body .org-study .org-data.scene-split thead tr+tr th{text-align:center}
+.body .org-study .scene-text :is(th,td),.body .org-study .org-data.scene-count :is(th,td):nth-child(2){text-align:left}
+.body .org-study .scene-overview{min-width:0;table-layout:fixed}
+.body .scene-overview th:first-child{width:16%}
+.body .scene-overview th:nth-child(2){width:19%}
+.body .scene-overview th:nth-child(3){width:27%}
+.body .org-study .scene-overview :is(th,td){padding:14px 15px;line-height:1.65}
+.body .org-study .scene-overview tbody th{text-align:center;background:white}
+.body .scene-overview .org-status{margin-right:7px;padding:1px 6px;vertical-align:1px}
+.body .org-study .scene-defs{height:0;width:0;min-width:0;position:absolute}
+.body .org-study svg.lane-plan{min-width:0;width:112px;height:40px;max-width:100%;margin:0 auto 3px;fill:none}
+.body .org-study .scene-overview td.scene-findings{padding:0}
+.body .scene-findings div{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:9px 13px;flex-wrap:wrap}
+.body .scene-findings div+div{border-top:1px solid white}
+.body .scene-findings b{margin-left:auto}
+.body .org-study .org-data td:is(.better,.worse,.flat){text-align:center;white-space:nowrap;font-weight:650;font-variant-numeric:tabular-nums}
+.body .org-study .org-data td small{display:block;font-size:.88em;font-weight:500}
+.body .org-study .org-data td:has(>small){padding-block:6px}
+.body .org-study .scene-count :is(td,th):not(:nth-child(2)){white-space:nowrap}
+.body .org-study .scene-count tr>:nth-child(2){width:40%}
+.body .org-study .ref-back{min-width:0}
+.body .org-study .ref-back a{font-size:.92rem;line-height:1.5}
+.body .org-study .org-case:target h3{color:var(--ink);text-decoration:none}
+.body .org-study figure .rate-values{column-gap:20px}
+@media(max-width:1260px){
+ .body .org-study .org-data :is(th,td){padding:10px 8px;font-size:.94rem}
+}
+.body .org-study .scene-overview th:first-child{text-align:center}
+.body .org-study .scene-split thead tr:first-child th[colspan]{text-align:center;background:#dcebf2}
+.body .org-study .scene-split thead tr:first-child th+th,
+.body .org-study .scene-split thead tr+tr th:nth-child(odd),
+.body .org-study .scene-split tbody tr>:nth-child(even){border-left:2px solid #b7cbd6}
+.body .org-study .scene-split tr>th,.body .org-study .scene-split td{padding-block:8px}
+.body .org-study .scene-scope :is(th,td):first-child{white-space:nowrap}
+.body .org-study .scene-scope :is(th,td):is(:nth-child(2),:nth-child(3)){width:27%}
+.body .org-study .scene-scope .org-status{display:table;margin-bottom:5px}
+.body .org-study .series-link.human i{border-top-color:transparent;width:19px}
+.body .org-study .series-link.human i:before{left:4px}
+.body .org-study .scene-scope .org-status{display:block;width:max-content}
+.body .org-study .effects{font-variant-numeric:tabular-nums;white-space:nowrap}
+.body .org-study .effects :is(th,td){padding:8px 10px;text-align:center}
+.body .org-study .effects :is(th,td):first-child{text-align:left}
+.body .org-study .effects tbody th{font-weight:550;background:white}
+.body .org-study .effects .group-start>*,.body .org-study .heat tbody+tbody tr:first-child>*{border-top:2px solid #bad0dc}
+.body .org-study .org-data .better,.effect-key b:first-child{color:#006249;background:#e3f5ec}
+.body .org-study .org-data .worse,.effect-key b+b{color:#942d33;background:#ffebec}
+.body .org-study .org-data .better.strong{background:#bfe8d7;color:#004b3d}
+.body .org-study .org-data .flat{background:#f1f4f6;color:#596f7b}
+.body .org-study .heat td{padding:0;width:13%}
+.body .org-study .heat th[scope=row]{font-size:.93em;background:#f7fafb;color:#405e70}
+.body .org-study .heat th small{display:block;font-size:.88em;font-weight:400;color:#456173}
+.body .org-study .heat button{display:block;width:100%;border:0;padding:8px 3px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.body .org-study .heat button:is(.current,:focus-visible){outline:2px solid #245375;outline-offset:-2px}
+.eff-tip{position:fixed;z-index:100;pointer-events:none;background:#173e52;color:#fff;white-space:pre-line;border-radius:5px;box-shadow:0 4px 12px #1233;padding:10px 14px;line-height:1.7;font-size:15px}
+.effect-key{display:flex;gap:8px 14px;align-items:center;margin:16px 0 10px;color:#526a77;font-size:15px;flex-wrap:wrap}
+.effect-key b{padding:2px 10px;border-radius:3px;font-weight:600}
+@media(max-width:1260px){.body .org-study .effects :is(th,td){padding-inline:5px;font-size:.9rem}.body .org-study .heat td{padding:0}}
+.body .org-study .low-control :is(th,td){text-align:left;padding-inline:8px;white-space:nowrap}
+.body .org-study .low-control th:last-child{text-align:center}
+@media(max-width:1260px){
+ .body .org-study .low-control :is(th,td){padding-inline:5px;font-size:.87rem}
+}
+.body .org-study .org-data thead th.rate-group{background:#daeaf0;color:#12455b;text-align:center}
+.body .org-study .org-data thead th[rowspan]{vertical-align:middle}
+.body .org-study .org-data thead tr+tr th[scope="col"]{text-align:center}
+.body .org-study .mainline-delay thead th:first-child{white-space:nowrap}
+.body .org-study .mainline-delay tfoot td{font-size:.92rem;text-align:left;background:#f7fafc;color:#3f5866;white-space:normal}
+.body .org-study table.effects caption{white-space:normal}
+.body .org-study .org-case .coord-play figcaption>span:first-child{display:flex;align-items:baseline;flex-wrap:wrap}
+.body .org-study .org-case figure:not(.coord-play)>figcaption{margin-bottom:8px}
+.body .org-study table.low-control td:nth-child(4){white-space:normal}
+.body .org-study .scene-split thead tr th{text-wrap:balance}
+.body .org-study table.mainline-delay th[scope="col"],.body .org-study table.mainline-delay th[scope="row"]{text-align:center}
+.body .org-study .effects.low thead th[colspan]{background:#daeaf0;color:#12455b;text-align:center}
+.body .org-study .effects.low tr.basis th{white-space:normal;text-align:left;background:#f1f6f9;font-size:.92rem;padding:7px 10px}
+.body .org-study .effects.low thead tr+tr th:first-child{text-align:center}
+.body .org-study .effects.heat tbody th[scope="row"]{text-align:center}
+.body .org-study .org-data .worse.strong{color:#862229;background:#ffd8db}
+.body .org-study .org-data .better a,.body .org-study .org-data .worse a{color:inherit}
+.body .scene-guide .org-data{table-layout:fixed;min-width:0;line-height:1.55}
+.body .scene-guide .org-data :is(th,td){padding:11px 13px;text-align:left;white-space:normal;text-wrap:pretty;word-break:normal;overflow-wrap:break-word}
+.body .scene-guide .guide-map th:first-child{width:27%}
+.body .scene-guide .guide-map th:nth-child(2){width:23%}
+.body .scene-guide .guide-map tbody th:first-child{text-align:center;background:#f4f8fa;padding:9px 10px}
+.body .scene-guide .guide-map tbody tr:has(.scene-name:target) th{box-shadow:inset 4px 0 #177d80}
+.scene-name{display:block;text-decoration:none;color:#193e51;font-weight:650;scroll-margin-top:85px}
+.scene-name svg{display:block;min-width:0;width:100%;max-width:232px;margin:3px auto 0}
+.body .guide-case{display:inline-block;color:#185d89;text-decoration:none;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:550;line-height:1.8}
+.body .guide-case:hover{color:#006a58;text-decoration:underline}
+.body .scene-guide .guide-effects td:is(.better,.worse){white-space:normal}
+.body .scene-guide .guide-effects th:first-child{width:13%}
+.body .scene-guide .guide-effects th:nth-child(2){width:15%}
+.body .scene-guide .guide-effects th:nth-child(3){width:26%}
+.body .scene-guide .guide-effects th:nth-child(4){width:23%}
+.body .scene-guide .guide-modes th:first-child{width:19%}
+.body .scene-guide .guide-modes th:nth-child(2){width:26%}
+.body .scene-guide .guide-modes th:last-child{width:18%}
+.scene-guide .map-key,.scene-back{display:flex;align-items:center;gap:7px 20px;flex-wrap:wrap;margin:14px 0;color:#38596c;font-size:1rem}
+.scene-guide .map-key button{font:inherit;color:#1c5675;background:white;border:1px solid #acc5d4;padding:3px 11px;border-radius:4px;cursor:pointer;margin-left:auto}
+.scene-guide .map-key i{display:inline-block;border:1px solid #879daa;background:#ffb323;vertical-align:0;width:21px;height:12px;margin-right:6px;border-radius:4px}
+.scene-guide .map-key span+span i{background:white}
+.scene-back{border-block:1px solid #c8dde7;padding:10px 0}
+.body .scene-guide section:first-child h2{margin-top:0}
+@media(max-width:1200px){
+.body .scene-guide .org-data :is(th,td){padding:10px 8px;font-size:.94rem}
+}
+.body .scene-guide .scene-terms{display:grid;gap:4px;margin:0;padding:0;list-style:none}
+.body .scene-guide .scene-terms li{display:flex;align-items:baseline;gap:9px;line-height:1.6;margin:0;padding:0}
+.scene-terms li::before{content:"";flex:none;width:5px;height:5px;align-self:flex-start;margin-top:.65em;border-radius:50%;background:#62809a}
+.guide-map td:last-child li::before{background:#188370}
+.guide-map .scene-terms li span:first-child{flex:0 0 9em}
+.guide-map .scene-terms li span:last-child{display:flex;flex-wrap:wrap;gap:0 9px}
+.body .guide-map .guide-case{line-height:1.6}
+.scene-unverified{color:#526775;margin-bottom:3px}
+.body .scene-guide .scene-sources{margin-top:8px}
+</style>
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group selected" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations" aria-current="page">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading evolution-history "><article>
+<header class="intro"><p class="location">第六章　典型交通场景下的效率影响</p><h1>匝道合流区 · 数据与文献</h1></header>
+<div class="body"><nav class="scene-back"><a href="scenes.html#map-merge">← 典型交通场景</a><span>第五章相关案例　<a class="guide-case" href="control.html#merge-model" title="案例 06　美国 CARMA 合流仿真，主线留隙与匝道定时放行" aria-label="案例 06　美国 CARMA 合流仿真，主线留隙与匝道定时放行">[06]</a> <a class="guide-case" href="mixed.html#merge-types" title="案例 30　主线与匝道相遇，按两车能否自动执行分配让行动作" aria-label="案例 30　主线与匝道相遇，按两车能否自动执行分配让行动作">[30]</a> <a class="guide-case" href="mixed.html#driver-loop" title="案例 32　双驾驶模拟器，谁收到合流车速建议" aria-label="案例 32　双驾驶模拟器，谁收到合流车速建议">[32]</a> <a class="guide-case" href="control.html#merge-road" title="案例 05　美国 CARMA 实车合流，匝道车由谁加速追上队尾" aria-label="案例 05　美国 CARMA 实车合流，匝道车由谁加速追上队尾">[05]</a> <a class="guide-case" href="control.html#gap-info" title="案例 07　日本短加速车道，提前获知主线车位置有多大帮助" aria-label="案例 07　日本短加速车道，提前获知主线车位置有多大帮助">[07]</a> <a class="guide-case" href="mixed.html#merge-assist" title="案例 31　匝道汇入车队，主线协同后再给匝道车加自动调速" aria-label="案例 31　匝道汇入车队，主线协同后再给匝道车加自动调速">[31]</a> <a class="guide-case" href="mixed.html#cloud-human-merge" title="案例 34　加州三辆人驾车，云端给车速建议、司机执行" aria-label="案例 34　加州三辆人驾车，云端给车速建议、司机执行">[34]</a> <a class="guide-case" href="control.html#flow-merge" title="案例 08　全车联网合流，匝道车队怎样对准主线空隙" aria-label="案例 08　全车联网合流，匝道车队怎样对准主线空隙">[08]</a> <a class="guide-case" href="mixed.html#guided" title="案例 25　自动驾驶车占 10% 时，主线与匝道交替带队合流" aria-label="案例 25　自动驾驶车占 10% 时，主线与匝道交替带队合流">[25]</a> <a class="guide-case" href="mixed.html#batch-merge" title="案例 27　主线留大空隙，匝道成批汇入会让谁多等" aria-label="案例 27　主线留大空隙，匝道成批汇入会让谁多等">[27]</a> <a class="guide-case" href="lanes.html#moving-zone" title="案例 35　高速公路限速，固定上限、固定标志调速与移动限速区" aria-label="案例 35　高速公路限速，固定上限、固定标志调速与移动限速区">[35]</a></span></nav><div class="behavior-section org-study">
+          <section id="merge-policy" class="org-topic"><h2><span>1. 主线与匝道车辆的通行顺序</span></h2><section class="org-case" id="game">
+          <h3><span class="org-status sim">交通仿真</span>两车协商先后顺序与主线、匝道平均车速 <a class="cite" href="#ref-1">[1]</a></h3>
+          <p>遇到智驾车，双方交换先行与跟随的代价。遇到人驾车，智驾车估计对方选择再决定如何调速。各组限速 20 米/秒，合流段长 89 米。</p><div class="table-scroll"><table class="org-data "><caption>不同网联智驾车占比下的平均车速（米/秒，网联智驾车使用博弈策略）</caption><thead><tr><th scope="col">总需求（辆/小时）</th><th scope="col">车流</th><th scope="col">全人驾</th><th scope="col">30%</th><th scope="col">70%</th><th scope="col">100%</th></tr></thead><tbody><tr><th scope="row">1,400</th><td>匝道</td><td>17.84</td><td>18.52</td><td>19.07</td><td>19.11</td></tr><tr><th scope="row">1,400</th><td>主线</td><td>18.94</td><td>18.98</td><td>19.07</td><td>19.24</td></tr><tr><th scope="row">2,400</th><td>匝道</td><td>14.88</td><td>16.55</td><td>18.15</td><td>19.07</td></tr><tr><th scope="row">2,400</th><td>主线</td><td>18.26</td><td>18.48</td><td>18.94</td><td>19.14</td></tr><tr><th scope="row">3,400</th><td>匝道</td><td>9.07</td><td>13.61</td><td>17.47</td><td>19.01</td></tr><tr><th scope="row">3,400</th><td>主线</td><td>14.32</td><td>17.28</td><td>18.65</td><td>18.90</td></tr></tbody></table></div>
+          <p class="org-result">需求较高时两组速度差更大。<strong>与全人驾组相比，车辆构成与控制策略都已改变，无法单独归因于博弈算法。</strong> <a href="mixed.html#merge-types">按两车可控能力分配动作</a> · <a href="mixed.html#batch-merge">同占比下比较主线与匝道延误</a></p></section></section><section id="metering" class="org-topic"><h2><span>2. 道路组织对照 · 匝道放行节奏与整段用时</span></h2><section class="org-case" id="ramp-time">
+          <h3><span class="org-status sim">交通仿真</span>荷兰高速公路匝道控制前后的车辆总用时 <a class="cite" href="#ref-2">[2]</a></h3>
+          <p>荷兰研究比较匝道车辆自由驶入和信号分批放行。仿真中 L1 车使用自适应巡航，由驾驶员转向。每档用 L2 车替换一部分 L1 车，统计所有车辆行驶时间之和。</p><figure class="coord-play" data-kind="merge">
+        <figcaption><span>匝道放行节奏与主线让行示意</span><span class="motion-key"><i></i>L2 车<i></i>L1 车</span></figcaption>
+        <div class="road-pair"><div class="road-view"><b>匝道车辆连续驶入</b>
+        <svg role="img" aria-label="匝道车辆连续驶入" viewBox="0 0 560 176"></svg></div><div class="road-view"><b>匝道信号分批放行</b>
+        <svg role="img" aria-label="匝道信号分批放行" viewBox="0 0 560 176"></svg></div></div>
+        <div class="playback">
+          <ol class="coord-stages"><li>两辆车接近入口</li><li>观察主线后车减速</li><li>比较两处等待</li></ol>
+          <button class="toggle" type="button">播放</button>
+          <button class="reset" type="button">重播</button>
+        </div>
+        </figure><figure id="ramp-plot"><figcaption>荷兰匝道两种放行方式下的全体车辆总用时（0% 为全 L1 车流）</figcaption><div class="plot-key series-key"><a href="#ref-2" class="series-link base"><i></i>自由驶入 <b>[2]</b></a><a href="#ref-2" class="series-link total"><i></i>信号分批放行 <b>[2]</b></a></div><div class="plot-wrap"><svg viewBox="0 0 1120 401" role="group" aria-label="车辆总用时（车小时），横轴为L2 车占全部车辆的比例（%，其余为 L1 车）" xmlns="http://www.w3.org/2000/svg"><text x="0.00" y="25.00" class="axis" text-anchor="start">车辆总用时（车小时）</text><path class="grid" d="M92.00 290.00L1064.00 290.00"/><text x="78.00" y="296.00" class="tick" text-anchor="end">220</text><path class="grid" d="M92.00 233.75L1064.00 233.75"/><text x="78.00" y="239.75" class="tick" text-anchor="end">240</text><path class="grid" d="M92.00 177.50L1064.00 177.50"/><text x="78.00" y="183.50" class="tick" text-anchor="end">260</text><path class="grid" d="M92.00 121.25L1064.00 121.25"/><text x="78.00" y="127.25" class="tick" text-anchor="end">280</text><path class="grid" d="M92.00 65.00L1064.00 65.00"/><text x="78.00" y="71.00" class="tick" text-anchor="end">300</text><text x="578.00" y="383.00" class="axis" text-anchor="middle">L2 车占全部车辆的比例（%，其余为 L1 车）</text><text x="132.00" y="348.00" class="tick" text-anchor="middle">0</text><g class="probe" tabindex="0" role="img" aria-label="L2 车占全部车辆的比例 0%，自由驶入 262 车小时，信号分批放行 246 车小时" data-values="0%|262 车小时|246 车小时"><path class="guide" d="M132.00 49.00L132.00 290.00"/><rect class="target" x="53.00" y="40" width="170.60" height="301"/></g><text x="315.20" y="348.00" class="tick" text-anchor="middle">10</text><g class="probe active" tabindex="0" role="img" aria-label="L2 车占全部车辆的比例 10%，自由驶入 271 车小时，信号分批放行 248 车小时" data-values="10%|271 车小时|248 车小时"><path class="guide" d="M315.20 49.00L315.20 290.00"/><rect class="target" x="223.60" y="40" width="183.20" height="301"/></g><text x="498.40" y="348.00" class="tick" text-anchor="middle">20</text><g class="probe" tabindex="0" role="img" aria-label="L2 车占全部车辆的比例 20%，自由驶入 287 车小时，信号分批放行 247 车小时" data-values="20%|287 车小时|247 车小时"><path class="guide" d="M498.40 49.00L498.40 290.00"/><rect class="target" x="406.80" y="40" width="183.20" height="301"/></g><text x="681.60" y="348.00" class="tick" text-anchor="middle">30</text><g class="probe" tabindex="0" role="img" aria-label="L2 车占全部车辆的比例 30%，自由驶入 284 车小时，信号分批放行 256 车小时" data-values="30%|284 车小时|256 车小时"><path class="guide" d="M681.60 49.00L681.60 290.00"/><rect class="target" x="590.00" y="40" width="183.20" height="301"/></g><text x="864.80" y="348.00" class="tick" text-anchor="middle">40</text><g class="probe" tabindex="0" role="img" aria-label="L2 车占全部车辆的比例 40%，自由驶入 272 车小时，信号分批放行 246 车小时" data-values="40%|272 车小时|246 车小时"><path class="guide" d="M864.80 49.00L864.80 290.00"/><rect class="target" x="773.20" y="40" width="183.20" height="301"/></g><text x="1048.00" y="348.00" class="tick" text-anchor="middle">50</text><g class="probe" tabindex="0" role="img" aria-label="L2 车占全部车辆的比例 50%，自由驶入 249 车小时，信号分批放行 228 车小时" data-values="50%|249 车小时|228 车小时"><path class="guide" d="M1048.00 49.00L1048.00 290.00"/><rect class="target" x="956.40" y="40" width="148.60" height="301"/></g><g class="curve base"><polyline class="trace base" points="132.00,171.88 315.20,146.56 498.40,101.56 681.60,110.00 864.80,143.75 1048.00,208.44"/></g><g class="curve total"><polyline class="trace total" points="132.00,216.88 315.20,211.25 498.40,214.06 681.60,188.75 864.80,216.88 1048.00,267.50"/></g><g class="curve base"><text x="132.00" y="156.88" class="value" text-anchor="middle">262</text></g><g class="curve total"><text x="132.00" y="241.88" class="value" text-anchor="middle">246</text></g><g class="curve base"><rect class="symbol" x="126.00" y="165.88" width="12" height="12"/></g><g class="curve total"><circle class="symbol solid" cx="132.00" cy="216.88" r="6.5"/></g><g class="curve base"><text x="315.20" y="131.56" class="value" text-anchor="middle">271</text></g><g class="curve total"><text x="315.20" y="236.25" class="value" text-anchor="middle">248</text></g><g class="curve base"><rect class="symbol" x="309.20" y="140.56" width="12" height="12"/></g><g class="curve total"><circle class="symbol solid" cx="315.20" cy="211.25" r="6.5"/></g><g class="curve base"><text x="498.40" y="86.56" class="value" text-anchor="middle">287</text></g><g class="curve total"><text x="498.40" y="239.06" class="value" text-anchor="middle">247</text></g><g class="curve base"><rect class="symbol" x="492.40" y="95.56" width="12" height="12"/></g><g class="curve total"><circle class="symbol solid" cx="498.40" cy="214.06" r="6.5"/></g><g class="curve base"><text x="681.60" y="95.00" class="value" text-anchor="middle">284</text></g><g class="curve total"><text x="681.60" y="213.75" class="value" text-anchor="middle">256</text></g><g class="curve base"><rect class="symbol" x="675.60" y="104.00" width="12" height="12"/></g><g class="curve total"><circle class="symbol solid" cx="681.60" cy="188.75" r="6.5"/></g><g class="curve base"><text x="864.80" y="128.75" class="value" text-anchor="middle">272</text></g><g class="curve total"><text x="864.80" y="241.88" class="value" text-anchor="middle">246</text></g><g class="curve base"><rect class="symbol" x="858.80" y="137.75" width="12" height="12"/></g><g class="curve total"><circle class="symbol solid" cx="864.80" cy="216.88" r="6.5"/></g><g class="curve base"><text x="1048.00" y="193.44" class="value" text-anchor="middle">249</text></g><g class="curve total"><text x="1048.00" y="292.50" class="value" text-anchor="middle">228</text></g><g class="curve base"><rect class="symbol" x="1042.00" y="202.44" width="12" height="12"/></g><g class="curve total"><circle class="symbol solid" cx="1048.00" cy="267.50" r="6.5"/></g></svg></div><div class="rate-values" aria-live="polite"><span class="">L2 车占全部车辆的比例 <b>10%</b></span><span class="base">自由驶入 <b>271 车小时</b></span><span class="total">信号分批放行 <b>248 车小时</b></span></div></figure>
+          <p class="org-result"><strong>L2 占 10% 时，分批放行将总用时从 271 降至 248 车小时，减少 8.5%。</strong>同样分批放行时，全 L1 组用时 246 车小时。这 23 车小时的节省来自匝道控制，不能算作提高智驾占比或车车协同的收益。</p><p class="readout">不设匝控时，总用时先随 L2 占比上升，在 20% 时达到测试各档中的最高值，到 50% 时低于全 L1 组。</p></section></section><section id="cross-section" class="org-topic"><h2><span>3. 合流点下游的通行能力</span></h2><section class="org-case" id="capacity">
+          <h3><span class="org-status sim">交通仿真</span>I-405 合流区下游的单车道通行能力 <a class="cite" href="#ref-3">[3]</a></h3>
+          <p>限速 104 公里/小时。<span class="human">全人驾时每车道每小时可通过 2,089 辆</span>。两组分别用单车智驾车、协同智驾车替换同等比例的人驾车，剩余车辆仍由人驾驶。</p><figure id="capacity-plot"><figcaption>I-405 合流区下游单车道通行能力（限速 104 公里/小时，全人驾为两条曲线的共同起点）</figcaption><div class="plot-key series-key"><a href="#ref-3" class="series-link human"><i></i>全人驾 <b>[3]</b></a><a href="#ref-3" class="series-link auto"><i></i>单车智驾混行 <b>[3]</b></a><a href="#ref-3" class="series-link connected"><i></i>协同智驾混行 <b>[3]</b></a></div><div class="plot-wrap"><svg viewBox="0 0 1120 401" role="group" aria-label="单车道通行能力（辆/小时），横轴为智驾车占全部车辆的比例（%）" xmlns="http://www.w3.org/2000/svg"><text x="0.00" y="25.00" class="axis" text-anchor="start">单车道通行能力（辆/小时）</text><path class="grid" d="M92.00 290.00L1064.00 290.00"/><text x="78.00" y="296.00" class="tick" text-anchor="end">1000</text><path class="grid" d="M92.00 257.86L1064.00 257.86"/><text x="78.00" y="263.86" class="tick" text-anchor="end">1500</text><path class="grid" d="M92.00 225.71L1064.00 225.71"/><text x="78.00" y="231.71" class="tick" text-anchor="end">2000</text><path class="grid" d="M92.00 193.57L1064.00 193.57"/><text x="78.00" y="199.57" class="tick" text-anchor="end">2500</text><path class="grid" d="M92.00 161.43L1064.00 161.43"/><text x="78.00" y="167.43" class="tick" text-anchor="end">3000</text><path class="grid" d="M92.00 129.29L1064.00 129.29"/><text x="78.00" y="135.29" class="tick" text-anchor="end">3500</text><path class="grid" d="M92.00 97.14L1064.00 97.14"/><text x="78.00" y="103.14" class="tick" text-anchor="end">4000</text><path class="grid" d="M92.00 65.00L1064.00 65.00"/><text x="78.00" y="71.00" class="tick" text-anchor="end">4500</text><text x="578.00" y="383.00" class="axis" text-anchor="middle">智驾车占全部车辆的比例（%）</text><text x="132.00" y="348.00" class="tick" text-anchor="middle">0</text><g class="probe" tabindex="0" role="img" aria-label="智驾车占全部车辆的比例 0%，单车智驾混行 2,089 辆/小时，协同智驾混行 2,089 辆/小时" data-values="0%|2,089 辆/小时|2,089 辆/小时"><path class="guide" d="M132.00 49.00L132.00 290.00"/><rect class="target" x="53.00" y="40" width="170.60" height="301"/></g><text x="315.20" y="348.00" class="tick" text-anchor="middle">20</text><g class="probe active" tabindex="0" role="img" aria-label="智驾车占全部车辆的比例 20%，单车智驾混行 2,175 辆/小时，协同智驾混行 1,582 辆/小时" data-values="20%|2,175 辆/小时|1,582 辆/小时"><path class="guide" d="M315.20 49.00L315.20 290.00"/><rect class="target" x="223.60" y="40" width="183.20" height="301"/></g><text x="498.40" y="348.00" class="tick" text-anchor="middle">40</text><g class="probe" tabindex="0" role="img" aria-label="智驾车占全部车辆的比例 40%，单车智驾混行 2,220 辆/小时，协同智驾混行 2,524 辆/小时" data-values="40%|2,220 辆/小时|2,524 辆/小时"><path class="guide" d="M498.40 49.00L498.40 290.00"/><rect class="target" x="406.80" y="40" width="183.20" height="301"/></g><text x="681.60" y="348.00" class="tick" text-anchor="middle">60</text><g class="probe" tabindex="0" role="img" aria-label="智驾车占全部车辆的比例 60%，单车智驾混行 2,357 辆/小时，协同智驾混行 3,823 辆/小时" data-values="60%|2,357 辆/小时|3,823 辆/小时"><path class="guide" d="M681.60 49.00L681.60 290.00"/><rect class="target" x="590.00" y="40" width="183.20" height="301"/></g><text x="864.80" y="348.00" class="tick" text-anchor="middle">80</text><g class="probe" tabindex="0" role="img" aria-label="智驾车占全部车辆的比例 80%，单车智驾混行 2,404 辆/小时，协同智驾混行 3,902 辆/小时" data-values="80%|2,404 辆/小时|3,902 辆/小时"><path class="guide" d="M864.80 49.00L864.80 290.00"/><rect class="target" x="773.20" y="40" width="183.20" height="301"/></g><text x="1048.00" y="348.00" class="tick" text-anchor="middle">100</text><g class="probe" tabindex="0" role="img" aria-label="智驾车占全部车辆的比例 100%，单车智驾混行 2,476 辆/小时，协同智驾混行 3,947 辆/小时" data-values="100%|2,476 辆/小时|3,947 辆/小时"><path class="guide" d="M1048.00 49.00L1048.00 290.00"/><rect class="target" x="956.40" y="40" width="148.60" height="301"/></g><g class="curve auto"><polyline class="trace auto" points="132.00,219.99 315.20,214.46 498.40,211.57 681.60,202.76 864.80,199.74 1048.00,195.11"/></g><g class="curve connected"><polyline class="trace connected" points="132.00,219.99 315.20,252.59 498.40,192.03 681.60,108.52 864.80,103.44 1048.00,100.55"/></g><g class="curve human"><rect class="symbol" x="126.00" y="213.99" width="12" height="12"/><text x="132.00" y="203.99" class="value" text-anchor="middle">2,089</text></g><g class="curve auto"><text x="315.20" y="199.46" class="value" text-anchor="middle">2,175</text></g><g class="curve connected"><text x="315.20" y="277.59" class="value" text-anchor="middle">1,582</text></g><g class="curve auto"><circle class="symbol solid" cx="315.20" cy="214.46" r="6.5"/></g><g class="curve connected"><path class="symbol" d="M315.20 244.59l8 8 -8 8 -8 -8Z"/></g><g class="curve connected"><text x="498.40" y="177.03" class="value" text-anchor="middle">2,524</text></g><g class="curve auto"><text x="498.40" y="236.57" class="value" text-anchor="middle">2,220</text></g><g class="curve auto"><circle class="symbol solid" cx="498.40" cy="211.57" r="6.5"/></g><g class="curve connected"><path class="symbol" d="M498.40 184.03l8 8 -8 8 -8 -8Z"/></g><g class="curve connected"><text x="681.60" y="93.52" class="value" text-anchor="middle">3,823</text></g><g class="curve auto"><text x="681.60" y="227.76" class="value" text-anchor="middle">2,357</text></g><g class="curve auto"><circle class="symbol solid" cx="681.60" cy="202.76" r="6.5"/></g><g class="curve connected"><path class="symbol" d="M681.60 100.52l8 8 -8 8 -8 -8Z"/></g><g class="curve connected"><text x="864.80" y="88.44" class="value" text-anchor="middle">3,902</text></g><g class="curve auto"><text x="864.80" y="224.74" class="value" text-anchor="middle">2,404</text></g><g class="curve auto"><circle class="symbol solid" cx="864.80" cy="199.74" r="6.5"/></g><g class="curve connected"><path class="symbol" d="M864.80 95.44l8 8 -8 8 -8 -8Z"/></g><g class="curve connected"><text x="1048.00" y="85.55" class="value" text-anchor="middle">3,947</text></g><g class="curve auto"><text x="1048.00" y="220.11" class="value" text-anchor="middle">2,476</text></g><g class="curve auto"><circle class="symbol solid" cx="1048.00" cy="195.11" r="6.5"/></g><g class="curve connected"><path class="symbol" d="M1048.00 92.55l8 8 -8 8 -8 -8Z"/></g></svg></div><div class="rate-values" aria-live="polite"><span class="">智驾车占全部车辆的比例 <b>20%</b></span><span class="auto">单车智驾混行 <b>2,175 辆/小时</b></span><span class="connected">协同智驾混行 <b>1,582 辆/小时</b></span></div></figure>
+          <p class="org-result">协同组在 20% 时每车道每小时通过 1,582 辆，比全人驾少 507 辆。在 40% 时通过 2,524 辆，比全人驾多 435 辆。<strong>下游通过量反映合流后的车流，无法单独说明匝道车辆等了多久。</strong></p><p class="readout">协同车跟随协同车时，模型将期望跟车时距设为 0.6 秒，其他智驾跟驰组合为 0.9 秒。横轴表示车辆构成，实际形成短间距车列的比例还取决于前后车的组合。</p></section></section><section id="observed" class="org-topic"><h2><span>4. 主线后车对车辆汇入的反应</span></h2><section class="org-case" id="rear-speed">
+          <h3><span class="org-status field">道路实测</span>美国 I-395 早高峰主线后车的速度变化 <a class="cite" href="#ref-4">[4]</a></h3>
+          <p>匝道车辆汇入主线后，紧随其后的车辆可能减速，也可能随前方车队一同提速。按后车汇入前的平均速度分组，逐次计算汇入后与汇入前的均速差。</p><div class="table-scroll"><table class="org-data "><caption>I-395 匝道车辆汇入前后，主线后车的 3 秒均速变化（绿色为提速，红色为减速）</caption><thead><tr><th scope="col">后车初始速度（公里/小时）</th><th scope="col">汇入次数</th><th scope="col">速度变化中位数（公里/小时）</th><th scope="col">减速次数（占本组汇入次数）</th></tr></thead><tbody><tr><th scope="row">低于 20</th><td>309</td><td class="better">+3.0</td><td>65（21.0%）</td></tr><tr><th scope="row">20 至不足 40</th><td>657</td><td class="better">+3.5</td><td>163（24.8%）</td></tr><tr><th scope="row">40 及以上</th><td>146</td><td class="worse">-4.5</td><td>112（76.7%）</td></tr></tbody></table></div>
+          <p class="org-result">后车原先时速达到或超过 40 公里时，约四分之三的后车减速。低速组多数车辆仍在提速。两组的起始速度和拥堵状态不同，不能据此认定汇入造成了全部速度变化。</p><p class="readout">2,006 次汇入中，1,112 次可连续识别同车道后车并排除重复汇入等干扰。仅 11 次后车带试验车标记，智驾启用状态未知。此处按汇入事件统计，<a href="empirical.html#i395">4.4</a> 用同源轨迹比较车列通过时间。</p></section></section><section id="trial-design" class="org-topic"><h2><span>5. 匝道控制与车辆引导的三组对照</span></h2><section class="org-case" id="three-arm-trial">
+        <h3><span class="org-status sim">试验设计建议</span>分别测出放行优化和车辆引导的贡献</h3>
+        <p>采用相同的主线与匝道需求、车型配置、初始车速和排队状态，依次比较以下三组。</p><div class="table-scroll"><table class="org-data "><caption>三组保持相同需求与车辆组成，逐步增加干预</caption><thead><tr><th scope="col">试验组</th><th scope="col">匝道如何放行</th><th scope="col">车辆如何行驶</th><th scope="col">与哪组比较</th></tr></thead><tbody><tr><th scope="row">A · 现状</th><td>沿用现状放行规则</td><td>各车按原有驾驶方式行驶</td><td>提供基准</td></tr><tr><th scope="row">B · 放行优化</th><td>优化放行节奏</td><td>与 A 相同</td><td>B − A：放行优化的贡献</td></tr><tr><th scope="row">C · 增加车辆引导</th><td>沿用 B 的放行方案</td><td>部分车辆接收车速或间隙建议，记录实际执行</td><td>C − B：增加车辆引导的贡献</td></tr></tbody></table></div><p><b>主要结果：</b>统计主线与匝道全部车辆的累计用时，包含入口等待；报告期末未通过车辆数、剩余队列及其等待，不能把少放进来的车从评价中删掉。</p>
+        <p><b>覆盖与副作用：</b>按车辆实际收到建议和执行建议的记录分组，分别报告覆盖比例；同时比较匝道排队长度、急减速次数与速度波动。全市装备率用于设置情景范围，现场占比由试验路段记录确定。</p>
+        <p>人驾执行可参考 <a href="mixed.html#cloud-human-merge">三辆车的云端合流实车试验</a>，其速度波动结果不预设为本试验的总用时收益。</p></section></section><section id="merge-references" class="org-topic"><h2>参考文献与数据来源</h2>
+          <ol class="evidence-refs"><li id="ref-1" tabindex="-1"><span class="ref-no">[1]</span>
+          <div><strong></strong>　<a href="https://doi.org/10.1109/TSMC.2021.3131431" target="_blank" rel="noopener">Game Theory-Based Ramp Merging for Mixed Traffic With Unity-SUMO Co-Simulation</a>
+          <p>Liao 等，Unity 与 SUMO 联合仿真，作者稿表 1 至表 4。各组运行 30 分钟。</p></div><span class="ref-back"><a href="#game">↩ 两车协商先后顺序与主线、匝道平均车速</a></span></li><li id="ref-2" tabindex="-1"><span class="ref-no">[2]</span>
+          <div><strong></strong>　<a href="https://repository.tudelft.nl/record/uuid%3Aecb3796f-ff68-400f-bf2d-a1ad3b340154" target="_blank" rel="noopener">Analysis of current Dutch traffic management effectiveness with automated vehicles: a ramp-metering case study</a>
+          <p>Zhou，代尔夫特理工大学，表 3.2、3.3 与附表 A.5，11 次仿真均值。</p></div><span class="ref-back"><a href="#ramp-time">↩ 荷兰高速公路匝道控制前后的车辆总用时</a></span></li><li id="ref-3" tabindex="-1"><span class="ref-no">[3]</span>
+          <div><strong></strong>　<a href="https://rosap.ntl.bts.gov/view/dot/61597" target="_blank" rel="noopener">Impact of Connected and Automated Vehicles (CAVs) on Freeway Capacity</a>
+          <p>Fan、Liu（2019），加州高速公路，VISSIM 仿真。表 5.5。</p></div><span class="ref-back"><a href="#capacity">↩ I-405 合流区下游的单车道通行能力</a></span></li><li id="ref-4" tabindex="-1"><span class="ref-no">[4]</span>
+          <div><strong></strong>　<a href="https://catalog.data.gov/dataset/third-generation-simulation-data-tgsim-i-395-trajectories" target="_blank" rel="noopener">Third Generation Simulation Data (TGSIM) · I-395 Trajectories</a>
+          <p>美国联邦公路管理局，2023 年 1 月 26 日。按汇入时刻前后各 3 秒的后车均速复算。</p></div><span class="ref-back"><a href="#rear-speed">↩ 美国 I-395 早高峰主线后车的速度变化</a></span></li></ol></section>
+          </div><script>
+    for(const plot of document.querySelectorAll('.behavior-section figure')){
+      const cells=plot.querySelectorAll('.rate-values b')
+      for(const p of plot.querySelectorAll('.probe')){
+        const show=()=>{
+          if(p.classList.contains('active'))return
+          plot.querySelector('.probe.active').classList.remove('active')
+          p.classList.add('active')
+          p.dataset.values.split('|').forEach((v,i)=>cells[i].textContent=v)
+        }
+        for(const event of ['pointermove','focus','click'])p.addEventListener(event,show)
+      }
+    }
+    </script><svg class="coord-symbols" aria-hidden="true" width="0" height="0">
+        <defs><g id="coord-car">
+      <path d="M-21-16h10m21 0h10m-41 32h10m21 0h10" stroke="#132033" stroke-width="5" stroke-linecap="round"/>
+      <rect x="-31" y="-15.5" width="62" height="31" rx="9" fill="currentColor" stroke="#172938" stroke-width="2"/>
+      <path d="M-21-11H13L20-8Q24 0 20 8L13 11H-21Q-25 0-21-11Z" fill="#23374b"/>
+      <path d="M-14-9H9L13-6V6L9 9H-14L-16 6V-6Z" fill="currentColor"/>
+      <path d="M27-10v6m0 8v6" stroke="#fff" stroke-width="4"/>
+      <path d="M-27-11v6m0 10v6" stroke="#be3031" stroke-width="3"/>
+    </g></defs></svg><script>(() => {
+  const root = document.querySelector('.org-study')
+  // 两个面板共用归一化时间。道路坐标仅用于说明动作顺序。
+  const ns = 'http://www.w3.org/2000/svg'
+  const clamp = x => Math.max(0, Math.min(1, x))
+  const ease = x => x * x * (3 - 2 * x)
+  const step = (t,a,b) => ease(clamp((t-a)/(b-a)))
+  const gray = '#657885', green = '#007563', blue = '#225f99'
+  function node(parent, tag, props, value) {
+    const e = document.createElementNS(ns,tag)
+    for (const [k,v] of Object.entries(props)) e.setAttribute(k,v)
+    if (value) e.textContent = value
+    parent.append(e)
+    return e
+  }
+  function paint(svg, kind, joint) {
+    const listeners = []
+    const path = (d,stroke,width,more={}) => node(svg,'path',{d,stroke,'stroke-width':width,fill:'none',...more})
+    const box = (x,y,width,height,fill,rx=0) => node(svg,'rect',{x,y,width,height,rx,fill})
+    const label = (x,y,value,fill='#244759',size=17) =>
+      node(svg,'text',{x,y,fill,'text-anchor':'middle','font-size':size,'font-weight':600},value)
+    const road = (top=42,lanes=2) => {
+      box(0,top,560,lanes*46,gray)
+      for(let j=1;j<lanes;j++) path('M0 '+(top+46*j)+'h560','#fff',2,{'stroke-dasharray':'15 10'})
+      path('M0 '+(top+4)+'h560M0 '+(top+46*lanes-4)+'h560','#e7f2f7',1.4)
+    }
+    function vehicle(auto, position, shape='car',brake) {
+      const group=node(svg,'g',{'data-vehicle':shape})
+      const tint=auto?'#ffad00':'#fff'
+      if (shape==='car') node(group,'use',{href:'#coord-car',color:tint,transform:'scale(.64)'})
+      else {
+        const bus=shape==='bus'
+        node(group,'rect',{x:-30,y:-12,width:60,height:24,rx:4,fill:bus?'#98dddf':tint,stroke:'#193b51','stroke-width':1.7})
+        node(group,'path',{d:bus?'M-23 -7H22M-23 7H22M21-7v14':'M12-11V11 M22-8v16',stroke:'#284859','stroke-width':bus?4:3})
+        if(!bus)node(group,'rect',{x:-26,y:-9,width:34,height:18,rx:1,fill:'#c9d8df'})
+      }
+      const light=brake?node(group,'path',{d:'M-20-8V8',stroke:'#ff3d3d','stroke-width':5}):null
+      listeners.push(t=>{
+        const [x,y,angle=0]=position(t)
+        group.setAttribute('transform','translate('+x+' '+y+') rotate('+angle+')')
+        if(light)light.setAttribute('opacity',brake(t)?1:0)
+      })
+    }
+    function link(from,to,y=34) {
+      const p=path('',blue,2.5,{'stroke-dasharray':'7 5'})
+      listeners.push(t=>{
+        const [x1,y1]=from(t), [x2,y2]=to(t)
+        p.setAttribute('d','M'+x1+' '+y1+'V'+y+'H'+x2+'V'+y2)
+        p.setAttribute('stroke-dashoffset',-t*160)
+      })
+    }
+    function space(x,y,w){
+      const e=box(x,y-16,w,32,'none',5)
+      e.setAttribute('stroke','#caffdf')
+      e.setAttribute('stroke-width',2)
+      e.setAttribute('stroke-dasharray','7 4')
+    }
+    function signal(x,y,active) {
+      box(x-15,y-12,30,23,'#213a4a',5)
+      const lamp=node(svg,'circle',{cx:x,cy:y,r:7})
+      listeners.push(t=>lamp.setAttribute('fill',active(t)))
+    }
+    const red='#ff5757',go='#55edb7'
+    // 共用时钟，仅比较排队、等待与放行过程。示意车辆不参与文献数值计算。
+    box(0,0,560,176,'#f6fafb')
+    function status(x,y,format) {
+      const text=label(x,y,'',joint?green:blue,19)
+      listeners.push(t=>{
+        const value=format(t)
+        if(text.textContent!==value)text.textContent=value
+      })
+    }
+    const guide=(x,y,h)=>path('M'+x+' '+y+'v'+h,'#d3f7ff',3,{'stroke-dasharray':'6 4'})
+    function shift(t,a,b) {
+      const u=clamp((t-a)/(b-a))
+      return [step(t,a,b),4*u*(1-u)]
+    }
+    function freeway() {
+      road(61,1)
+      guide(434,50,66)
+      label(434,34,'观测断面',blue)
+      const positions=[]
+      for(let i=0;i<6;i++){
+        const x=t=>409-76*i+408*t+(joint&&i>=2?26*step(t,.05,.49):0)
+        positions.push(x)
+        vehicle(i===1||i===(joint?2:4),t=>[x(t),84])
+      }
+      status(280,148,t=>'整车通过断面　'+positions.filter(x=>x(t)>454).length+' 辆')
+    }
+    function merge() {
+      path('M0 43H560V89H390C316 89 294 137 220 137H0Z','none',0,{fill:gray})
+      path('M0 47H560M0 133H220C294 133 316 85 390 85H560','#e7f2f7',1.5)
+      path('M0 87H332','#fff',2,{'stroke-dasharray':'12 10'})
+      label(73,28,'高速主线')
+      label(65,162,'入口匝道')
+      if(joint){
+        path('M143 93V133','#fff',4)
+        signal(143,152,t=>t<.22?red:go)
+      }
+      for(const [i,start] of [242,105,-37,-143].entries()){
+        const loss=joint||!i?0:i===1?50:32
+        vehicle(false,t=>[start+340*t-loss*step(t,.03,.44),66],'car',t=>loss&&t>.04&&t<.4)
+      }
+      for(const i of [0,1])vehicle(!i,t=>{
+        const x=(i?117:175)+340*Math.max(0,t-(i&&joint ? .22 : 0))
+        const [u,v]=shift(x,231,375)
+        return [x,114-48*u,-23*v]
+      },'car',t=>i&&joint&&t<.22)
+      status(403,28,t=>joint?(t<.22?'第二辆车在匝道等待':'两辆车分开汇入'):
+        (t<.42?'主线后车减速让行':'两辆车连续汇入'))
+    }
+    function weaving() {
+      road(31,3)
+      guide(491,31,138)
+      label(78,22,'内侧专用道')
+      label(459,22,'引导区终点',blue)
+      const lag=t=>joint?63*step(t,.1,.67):0
+      for(const [i,start] of [320,247,174,101,28].entries()){
+        vehicle(true,t=>[start+286*t-(i>=2?lag(t):0),54],'car',t=>joint&&i>=2&&t>.1&&t<.63)
+      }
+      vehicle(false,t=>[50+286*t,100])
+      vehicle(false,t=>[312+286*t,100+46*step(t,.16,.65),16*Math.sin(Math.PI*clamp((t-.16)/.49))])
+      vehicle(true,t=>{
+        const [u,v]=shift(t,.06,.44)
+        const [s,w]=shift(t,.53,.93)
+        return [174+286*t,146-46*u-(joint?46*s:0),-20*v-(joint?20*w:0)]
+      })
+      const caption=label(150,147,'','#fff',16)
+      listeners.push(t=>caption.textContent=t<.45?'':joint?'车队留隙，入口车继续向内':'空隙不足，入口车留在中间')
+    }
+    function intersection() {
+      const start=.16,end=.86
+      const greenAt=t=>t>=start&&t<end
+      box(403,0,78,176,gray)
+      path('M442 0V176','#fff',2,{'stroke-dasharray':'12 8'})
+      road(62,1)
+      box(403,62,78,46,gray)
+      path('M394 64V106','#fff',5)
+      signal(380,34,t=>greenAt(t)?go:red)
+      label(306,39,'停止线')
+      const cars=[]
+      for(let i=0;i<7;i++){
+        const reaction=.094*i-(joint?Math.min(3,i)*.064:0)
+        const run=t=>{
+          const d=Math.max(0,t-start-reaction)
+          return 365-52*i+425*d*d/(d+.17)
+        }
+        const ahead=cars.filter(x=>x(end)+20>=394).length
+        const stop=365-52*(i-ahead)
+        const x=run(end)+20>=394?run:t=>{
+          const d=stop-run(t)
+          return d>=25?run(t):stop-25*Math.exp((d-25)/25)
+        }
+        cars.push(x)
+        vehicle(i<4,t=>[x(t),85],'car',t=>t<=start+reaction||x(t)>=stop-12&&x(t)<stop)
+      }
+      status(186,146,t=>'通过 '+cars.filter(x=>x(t)+20>=394).length+' 辆　等候 '+cars.filter(x=>x(t)+20<394).length+' 辆')
+    }
+    function curbside() {
+      road(44,1)
+      box(0,90,560,45,'#84949c')
+      path('M0 50H560M0 54H560','#ffcf61',2)
+      for(let x=20;x<560;x+=80)path('M'+x+' 96v32h-77','#e2edf1',2)
+      label(86,29,'行车道')
+      label(88,161,'路边泊位')
+      vehicle(true,t=>{
+        const [u,v]=shift(t,.32,.61)
+        return [210+(joint?250:105)*step(t,0,.63),70+(joint?42*u:0),joint?22*v:0]
+      },'car',t=>t>.42)
+      for(let i=0;i<2;i++){
+        const from=98-i*93
+        vehicle(false,t=>[from+(joint?515*t:(155+i*34)*step(t,0,.64+i*.13)),70],
+          'car',t=>!joint&&t>.33+i*.11)
+      }
+      vehicle(false,t=>{
+        const [u,v]=shift(t,.73,.99)
+        return [300+(joint?113*u:0),112-(joint?42*u:0),joint?-23*v:0]
+      })
+      status(363,161,t=>joint?(t<.73?'前方泊位可用，后车直行':'后车通过，路边车驶离'):'后车排队，路边车无法驶离')
+    }
+    const drawScene={freeway,merge,weaving,intersection,curbside}
+    drawScene[kind]()
+    return t=>listeners.forEach(update=>update(t))
+  }
+
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
+  for (const figure of root.querySelectorAll('.coord-play')) {
+    const pair = figure.querySelector('.road-pair')
+    const screens = [...pair.querySelectorAll('svg')].map((svg,i)=>paint(svg,figure.dataset.kind,i===1))
+    const steps = [...figure.querySelectorAll('.coord-stages li')]
+    const toggle = figure.querySelector('.toggle')
+    const duration = steps.length * 2200
+    const cycle = duration + 650  // 保留末帧，方便比较两侧结果。
+    let playing = !reducedMotion.matches, visible = false
+    let frame = null, previous = null, elapsed = 0, stage = -1
+
+    function draw() {
+      const t = Math.min(1,elapsed/duration)
+      screens.forEach(render=>render(t))
+      const index = Math.min(steps.length-1,Math.floor(t*steps.length))
+      if (index !== stage) {
+        steps.forEach((step,i)=>step.classList.toggle('now',i===index))
+        stage = index
+      }
+    }
+    function tick(now) {
+      // 从第一帧开始计时，避免混用事件时刻和浏览器的帧时间。
+      if (previous !== null) elapsed = (elapsed + Math.max(0,now-previous)) % cycle
+      previous = now
+      draw()
+      frame = requestAnimationFrame(tick)
+    }
+    function sync() {
+      if (frame !== null) cancelAnimationFrame(frame)
+      previous = null
+      frame = playing && visible && !document.hidden ? requestAnimationFrame(tick) : null
+      toggle.textContent = playing ? '暂停' : elapsed ? '继续' : '播放'
+    }
+    toggle.addEventListener('click',()=>{
+      playing = !playing
+      sync()
+    })
+    figure.querySelector('.reset').addEventListener('click',()=>{
+      elapsed = 0
+      playing = true
+      draw()
+      sync()
+    })
+    document.addEventListener('visibilitychange',sync)
+    const observer = new IntersectionObserver(entries=>{
+      visible = entries[entries.length-1].isIntersecting
+      sync()
+    })
+    draw()
+    observer.observe(pair)
+  }
+})()
+</script></div></article></main></div>
+</body>
+</html>

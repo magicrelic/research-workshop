@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>典型交通场景下的效率影响 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><style>.body .cite{font-size:1rem;white-space:nowrap;margin-left:.16em}
+.group[aria-current]{background:#e5eef6;color:var(--blue);box-shadow:inset 3px 0 var(--blue)}
+.body .numeric :is(th,td){min-width:0;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.body .numeric th:first-child{text-align:left;min-width:6em}
+.body .data-section{margin:20px 0 28px}
+.body .data-section>h4,.body .data-section>h5{margin:0 0 12px;color:var(--blue);font-size:1.05rem;line-height:1.6;font-weight:650}
+.body .numeric td:last-child{font-weight:650;color:var(--teal)}
+.body .distance :is(th,td){font-size:clamp(13px,1.06vw,16px);padding-inline:clamp(5px,.65vw,12px)}
+.body .distance thead th:last-child{white-space:normal;width:9em}
+.delay{max-width:1000px;margin:24px auto;text-align:center;font-variant-numeric:tabular-nums}
+.delay figcaption{font-weight:650;font-size:1.1em}
+.delay svg{width:100%;text-anchor:middle;fill:#415d73;font:16px var(--sans)}
+.delay fieldset,.delay .key{display:inline-flex;gap:12px;align-items:center;margin:16px 12px;border:none;padding:0}
+.delay input{accent-color:var(--blue);margin:0 -7px 0 0}
+.delay label{cursor:pointer}
+.delay legend{float:left;margin-right:12px;color:var(--muted)}
+.delay .key span:before{content:"";display:inline-block;width:.82em;height:.82em;margin-right:.4em;background:#225c86}
+.delay .key span+span:before{background:#087565}
+.delay:has(#peak:checked) .when-3,.delay:has(#off:checked) .when-1{display:none}
+.following:has(#wide:checked) .w30,.following:has(#narrow:checked) .w60{display:none}
+
+.delay svg text{stroke:white;stroke-width:3.5px;paint-order:stroke fill}
+
+.routing .allocations{display:flex;flex-wrap:wrap;gap:8px 22px;margin:20px 0;border-bottom:1px solid var(--line)}
+.routing button{background:transparent;padding:6px 2px;border:none;color:var(--blue);border-bottom:3px solid transparent}
+.routing button[aria-pressed=true]{border-bottom-color:var(--teal);color:var(--teal);font-weight:700}
+.routing input{width:min(44%,420px);accent-color:var(--teal);vertical-align:middle;margin:0 12px}
+.routing output{font-variant-numeric:tabular-nums;color:var(--teal);font-weight:650}
+.body .routing th{white-space:normal}
+</style><style>.body .behavior-section{
+  --human:#bc353b;--auto:#007563;--total:#245c91;
+  --axis:#4d6474;--grid:#dce6eb;--guide:#b8cbd4;
+  margin:24px 0 44px;font-variant-numeric:tabular-nums
+}
+.body .behavior-section:target,.body .behavior-section figure:target{background:transparent}
+.body .behavior-section h2{font-size:clamp(22px,1.75vw,27px);margin:0 0 20px;line-height:1.45}
+.body .behavior-section figure{margin:0;min-width:0;padding:0;break-inside:avoid}
+.body .behavior-section figure:target figcaption{color:var(--auto)}
+.behavior-section figcaption{font-size:clamp(19px,1.6vw,22px);font-weight:700;line-height:1.5}
+.body .behavior-section figure+figure{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.body .behavior-section :is(.readout,.interpretation){margin:9px 0 0;max-width:none;color:var(--muted);font-size:16px;line-height:1.75}
+.body .behavior-section .interpretation{color:var(--ink)}
+.behavior-section .plot-key{display:flex;align-items:center;flex-wrap:wrap;gap:4px 22px;margin:10px 0 6px;font-size:15px;color:var(--axis)}
+.behavior-section .plot-key:not(.pair-key) span:first-child{margin-right:auto}
+.behavior-section .plot-key span{white-space:nowrap}
+.behavior-section .series-key{justify-content:flex-end;gap:5px 25px;margin-bottom:0}
+.behavior-section .plot-wrap{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.behavior-section svg{display:block;width:100%;min-width:890px;height:auto;fill:var(--ink);font:16px var(--sans);font-variant-numeric:tabular-nums}
+.behavior-section :is(.grid,.zero,.split,.stem,.guide,.trace){fill:none;stroke:var(--grid);stroke-width:1;vector-effect:non-scaling-stroke}
+.behavior-section .zero{stroke:#536e83;stroke-width:1.8}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .zero{stroke:var(--human)}
+.behavior-section :is(.axis,.baseline,.sample-name){font-weight:650;font-size:17px}
+.behavior-section :is(.tick,.original,.unit,.category){fill:var(--axis)}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .baseline{fill:var(--human)}
+.behavior-section .unit{font-size:15px}
+.behavior-section .category{font-weight:500}
+.behavior-section .split{stroke-dasharray:4 5;stroke:var(--guide)}
+.behavior-section .sample{cursor:pointer;color:var(--axis)}
+.body .behavior-section .auto{color:var(--auto)}
+.body .behavior-section .human{color:var(--human)}
+.body .behavior-section .total{color:var(--total)}
+.behavior-section text:is(.auto,.human,.total),.behavior-section .pair-name{fill:currentColor;font-weight:600}
+.behavior-section .pair-name{font-size:18px}
+.behavior-section .pair-key{justify-content:flex-end;font-size:16px;font-weight:600}
+.body .behavior-section .network-note{border-left:3px solid var(--total);padding:5px 12px;background:#f1f6fa}
+.body .behavior-section .network-note strong{color:var(--total)}
+.behavior-section .target{fill:transparent}
+.behavior-section .sample:is(:hover,:focus-visible) .target{fill:var(--blue);fill-opacity:.055}
+.behavior-section .sample .stem{stroke:currentColor;stroke-width:2;stroke-opacity:.5}
+.behavior-section .symbol{fill:currentColor;stroke:#fff;stroke-width:1.4}
+.behavior-section .symbol.open{fill:white;stroke:currentColor;stroke-width:2.6}
+.behavior-section .value{font-weight:700;font-size:17px;fill:currentColor;stroke:#fff;stroke-width:4px;paint-order:stroke fill;stroke-linejoin:round}
+.behavior-section .citation,.behavior-section .series-link b{fill:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.behavior-section .sample:hover .sample-name{fill:var(--auto)}
+.behavior-section .series-link{display:inline-flex;align-items:center;gap:6px;font-weight:600;text-decoration:none;white-space:nowrap}
+.behavior-section .series-link:hover{text-decoration:underline}
+.behavior-section .series-link i{height:0;width:36px;border-top:3px solid;position:relative}
+.behavior-section .series-link i:before{content:"";position:absolute;top:-7px;left:12px;width:11px;height:11px;background:currentColor;border-radius:50%}
+.behavior-section .human i:before{border-radius:0}
+.behavior-section .discrete i{border-color:transparent;width:16px}
+.behavior-section .discrete i:before{left:2px}
+.behavior-section .trace{stroke:currentColor;stroke-width:2.8;stroke-linejoin:round}
+.behavior-section .curve{pointer-events:none}
+.behavior-section .probe{cursor:crosshair}
+.behavior-section .guide{visibility:hidden;stroke:#37748c;stroke-opacity:.55;stroke-dasharray:4 4}
+.behavior-section .active .guide{visibility:visible}
+.behavior-section .rate-values{display:flex;justify-content:center;align-items:baseline;gap:8px 30px;flex-wrap:wrap;padding:10px 15px;background:#edf5f8;font-size:16px}
+.behavior-section .rate-values b{font-size:18px;margin-left:4px}
+.body .evidence-refs{list-style:none;margin:0;padding:0}
+.body .evidence-refs li{display:grid;grid-template-columns:42px 1fr auto;gap:10px;align-items:baseline;max-width:none;margin:0;padding:16px 10px;border-top:1px solid var(--line);font-size:16px;line-height:1.7}
+.body .evidence-refs li:target{background:#eaf5f2;box-shadow:inset 3px 0 var(--auto)}
+.body .evidence-refs p{max-width:none;color:var(--muted);margin:3px 0 0}
+.behavior-section .ref-no{color:var(--blue);font-weight:700}
+.behavior-section .ref-back{display:grid;gap:5px;min-width:6em;text-align:right;white-space:nowrap}
+@media(max-width:760px){
+  .body .evidence-refs li{grid-template-columns:32px 1fr;padding:14px 4px}
+  .behavior-section .ref-back{grid-column:2;display:flex;gap:16px}
+  .behavior-section .plot-key{gap:5px 15px}
+}
+.body .behavior-section .base{color:#586c7c}
+.body .behavior-section .connected{color:#146044}
+.behavior-section .pair-span{stroke:#a8c1cf;stroke-width:4}
+.behavior-section .base i{border-top-style:dashed}
+.behavior-section .base i:before{border-radius:0}
+.behavior-section .trace.base{stroke-dasharray:9 6}
+.behavior-section .trace.connected{stroke-dasharray:4 5}
+.behavior-section .connected i{border-top-style:dashed}
+.behavior-section .connected i:before{border-radius:0;transform:rotate(45deg)}
+.behavior-section .probe:focus-visible .target{stroke:var(--total);stroke-width:1.5}
+.behavior-section .rate-values span{white-space:nowrap}
+.behavior-section .leader{stroke:currentColor;stroke-width:1.3;fill:none}
+
+.body .org-study{margin-top:0}
+.body .org-study p{max-width:none;margin-block:9px}
+.org-study :is(.org-topic,.org-case):target{background:none}
+.body .org-study h2{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:32px 0 0;padding-bottom:10px;border-bottom:2px solid #bbd1dd}
+.org-case{padding:18px 0}
+.org-case+.org-case{border-top:1px solid var(--line)}
+.body .org-case h3{margin:0 0 8px;color:var(--ink);font-size:clamp(19px,1.42vw,22px);text-wrap:pretty}
+.org-study .org-case:target h3{color:var(--teal);text-decoration:underline;text-decoration-color:#a2cac1;text-underline-offset:6px}
+.body .org-study .org-result{margin-top:12px;color:#193d51}
+.body .org-study .org-result strong{color:#144d78;font-weight:750}
+.body .org-study .readout{font-size:15px}
+.body .org-study .org-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:15px 18px;margin:16px 0;gap:14px 36px;background:#f2f7fa}
+.body .org-steps li{padding:0;margin:0;position:relative;line-height:1.72}
+.org-steps b{display:block;color:#225b79;margin-bottom:4px}
+.org-steps li+li:before{content:"→";position:absolute;left:-29px;top:-2px;color:#427a97;font-size:19px}
+.body .org-case figure{margin:18px auto}
+.org-study figcaption,.org-study caption{font-weight:650;font-size:1.08rem;color:#173f59;text-align:left;line-height:1.6}
+.org-study caption{padding-bottom:10px}
+.org-study .org-road svg{min-width:0;max-width:990px;margin:auto}
+.body .org-study .org-data{font-size:1rem;line-height:1.6;min-width:580px}
+.body .org-study .org-data :is(th,td){min-width:0;padding:9px 13px;text-align:right;vertical-align:middle}
+.body .org-study .org-data thead th{background:#eaf2f7;color:#23475c}
+.body .org-study .org-data th:first-child,.body .org-study .decisions :is(td,th){text-align:left}
+.body .org-study .decisions :is(th,td):nth-child(-n+2){white-space:nowrap}
+.body .org-study .wide :is(th,td){padding-inline:8px;font-size:.94rem}
+.body .org-study .ring-bars{min-width:680px}
+.body .org-study .ring-bars :is(th,td){padding-block:7px;white-space:nowrap}
+.org-study .ring-bars th:nth-child(n+3){width:31%}
+.ring-bars .bar-cell{position:relative;height:1.6em;margin-right:62px}
+.bar-cell i{position:absolute;left:0;top:50%;transform:translateY(-50%);height:12px;background:var(--auto)}
+.ring-bars tbody tr:first-child i{background:var(--human)}
+.bar-cell b{position:absolute;right:-62px;font-weight:600}
+.org-study .ref-back{max-width:14em;white-space:normal;flex-wrap:wrap}
+.body .org-study .evidence-refs p{margin:4px 0}
+.body .org-study .evidence-refs li{grid-template-columns:40px minmax(0,1fr) minmax(8em,21%);padding:12px 7px}
+@media(min-width:761px){
+  .org-study .plot-wrap svg{min-width:min(100%,890px)}
+}
+@media(max-width:1120px){
+  .body .org-study .org-data :is(th,td){font-size:.9rem;padding-inline:8px}
+}
+@media(max-width:760px){
+  .body .org-study .org-steps{grid-template-columns:1fr}
+  .org-steps li+li:before{content:none}
+  .body .org-study .evidence-refs li{grid-template-columns:32px minmax(0,1fr)}
+  .org-study .ref-back{max-width:none}
+}
+.org-status{display:inline-block;margin-right:12px;padding:3px 9px;border-radius:3px;font-size:14px;line-height:1.55;font-weight:650;vertical-align:2px;white-space:nowrap}
+.org-status.field{color:#086451;background:#dcf3eb}
+.org-status.sim{color:#854409;background:#fff0d6}
+.org-status.use{color:#265a87;background:#e4effc}
+.evidence-badge rect{fill:#dcf3eb}
+.evidence-badge text{fill:#086451;font-size:16px;font-weight:650}
+.body .org-study .org-case :is(figure,figcaption){margin-inline:0}
+.body .org-study .connected{color:#075659}
+.body .org-study .trace.connected{stroke-dasharray:9 5}
+.body .org-study .table-scroll{margin:15px 0}
+.body .org-study .org-data :is(td,th){line-height:1.6;padding:11px 12px}
+.body .org-study .org-data tbody th{background:#f4f8fa}
+.body .org-study .org-data thead th{vertical-align:middle}
+.body .org-study .org-data tr:hover td:not([class]){background:#f3f9fa}
+.body .org-study .org-data:not(.scene-text,.low-control,.effects) :is(td,thead th:not(:first-child)),
+.body .org-study .org-data.scene-split thead tr+tr th{text-align:center}
+.body .org-study .scene-text :is(th,td),.body .org-study .org-data.scene-count :is(th,td):nth-child(2){text-align:left}
+.body .org-study .scene-overview{min-width:0;table-layout:fixed}
+.body .scene-overview th:first-child{width:16%}
+.body .scene-overview th:nth-child(2){width:19%}
+.body .scene-overview th:nth-child(3){width:27%}
+.body .org-study .scene-overview :is(th,td){padding:14px 15px;line-height:1.65}
+.body .org-study .scene-overview tbody th{text-align:center;background:white}
+.body .scene-overview .org-status{margin-right:7px;padding:1px 6px;vertical-align:1px}
+.body .org-study .scene-defs{height:0;width:0;min-width:0;position:absolute}
+.body .org-study svg.lane-plan{min-width:0;width:112px;height:40px;max-width:100%;margin:0 auto 3px;fill:none}
+.body .org-study .scene-overview td.scene-findings{padding:0}
+.body .scene-findings div{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:9px 13px;flex-wrap:wrap}
+.body .scene-findings div+div{border-top:1px solid white}
+.body .scene-findings b{margin-left:auto}
+.body .org-study .org-data td:is(.better,.worse,.flat){text-align:center;white-space:nowrap;font-weight:650;font-variant-numeric:tabular-nums}
+.body .org-study .org-data td small{display:block;font-size:.88em;font-weight:500}
+.body .org-study .org-data td:has(>small){padding-block:6px}
+.body .org-study .scene-count :is(td,th):not(:nth-child(2)){white-space:nowrap}
+.body .org-study .scene-count tr>:nth-child(2){width:40%}
+.body .org-study .ref-back{min-width:0}
+.body .org-study .ref-back a{font-size:.92rem;line-height:1.5}
+.body .org-study .org-case:target h3{color:var(--ink);text-decoration:none}
+.body .org-study figure .rate-values{column-gap:20px}
+@media(max-width:1260px){
+ .body .org-study .org-data :is(th,td){padding:10px 8px;font-size:.94rem}
+}
+.body .org-study .scene-overview th:first-child{text-align:center}
+.body .org-study .scene-split thead tr:first-child th[colspan]{text-align:center;background:#dcebf2}
+.body .org-study .scene-split thead tr:first-child th+th,
+.body .org-study .scene-split thead tr+tr th:nth-child(odd),
+.body .org-study .scene-split tbody tr>:nth-child(even){border-left:2px solid #b7cbd6}
+.body .org-study .scene-split tr>th,.body .org-study .scene-split td{padding-block:8px}
+.body .org-study .scene-scope :is(th,td):first-child{white-space:nowrap}
+.body .org-study .scene-scope :is(th,td):is(:nth-child(2),:nth-child(3)){width:27%}
+.body .org-study .scene-scope .org-status{display:table;margin-bottom:5px}
+.body .org-study .series-link.human i{border-top-color:transparent;width:19px}
+.body .org-study .series-link.human i:before{left:4px}
+.body .org-study .scene-scope .org-status{display:block;width:max-content}
+.body .org-study .effects{font-variant-numeric:tabular-nums;white-space:nowrap}
+.body .org-study .effects :is(th,td){padding:8px 10px;text-align:center}
+.body .org-study .effects :is(th,td):first-child{text-align:left}
+.body .org-study .effects tbody th{font-weight:550;background:white}
+.body .org-study .effects .group-start>*,.body .org-study .heat tbody+tbody tr:first-child>*{border-top:2px solid #bad0dc}
+.body .org-study .org-data .better,.effect-key b:first-child{color:#006249;background:#e3f5ec}
+.body .org-study .org-data .worse,.effect-key b+b{color:#942d33;background:#ffebec}
+.body .org-study .org-data .better.strong{background:#bfe8d7;color:#004b3d}
+.body .org-study .org-data .flat{background:#f1f4f6;color:#596f7b}
+.body .org-study .heat td{padding:0;width:13%}
+.body .org-study .heat th[scope=row]{font-size:.93em;background:#f7fafb;color:#405e70}
+.body .org-study .heat th small{display:block;font-size:.88em;font-weight:400;color:#456173}
+.body .org-study .heat button{display:block;width:100%;border:0;padding:8px 3px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.body .org-study .heat button:is(.current,:focus-visible){outline:2px solid #245375;outline-offset:-2px}
+.eff-tip{position:fixed;z-index:100;pointer-events:none;background:#173e52;color:#fff;white-space:pre-line;border-radius:5px;box-shadow:0 4px 12px #1233;padding:10px 14px;line-height:1.7;font-size:15px}
+.effect-key{display:flex;gap:8px 14px;align-items:center;margin:16px 0 10px;color:#526a77;font-size:15px;flex-wrap:wrap}
+.effect-key b{padding:2px 10px;border-radius:3px;font-weight:600}
+@media(max-width:1260px){.body .org-study .effects :is(th,td){padding-inline:5px;font-size:.9rem}.body .org-study .heat td{padding:0}}
+.body .org-study .low-control :is(th,td){text-align:left;padding-inline:8px;white-space:nowrap}
+.body .org-study .low-control th:last-child{text-align:center}
+@media(max-width:1260px){
+ .body .org-study .low-control :is(th,td){padding-inline:5px;font-size:.87rem}
+}
+.body .org-study .org-data thead th.rate-group{background:#daeaf0;color:#12455b;text-align:center}
+.body .org-study .org-data thead th[rowspan]{vertical-align:middle}
+.body .org-study .org-data thead tr+tr th[scope="col"]{text-align:center}
+.body .org-study .mainline-delay thead th:first-child{white-space:nowrap}
+.body .org-study .mainline-delay tfoot td{font-size:.92rem;text-align:left;background:#f7fafc;color:#3f5866;white-space:normal}
+.body .org-study table.effects caption{white-space:normal}
+.body .org-study .org-case .coord-play figcaption>span:first-child{display:flex;align-items:baseline;flex-wrap:wrap}
+.body .org-study .org-case figure:not(.coord-play)>figcaption{margin-bottom:8px}
+.body .org-study table.low-control td:nth-child(4){white-space:normal}
+.body .org-study .scene-split thead tr th{text-wrap:balance}
+.body .org-study table.mainline-delay th[scope="col"],.body .org-study table.mainline-delay th[scope="row"]{text-align:center}
+.body .org-study .effects.low thead th[colspan]{background:#daeaf0;color:#12455b;text-align:center}
+.body .org-study .effects.low tr.basis th{white-space:normal;text-align:left;background:#f1f6f9;font-size:.92rem;padding:7px 10px}
+.body .org-study .effects.low thead tr+tr th:first-child{text-align:center}
+.body .org-study .effects.heat tbody th[scope="row"]{text-align:center}
+.body .org-study .org-data .worse.strong{color:#862229;background:#ffd8db}
+.body .org-study .org-data .better a,.body .org-study .org-data .worse a{color:inherit}
+.body .scene-guide .org-data{table-layout:fixed;min-width:0;line-height:1.55}
+.body .scene-guide .org-data :is(th,td){padding:11px 13px;text-align:left;white-space:normal;text-wrap:pretty;word-break:normal;overflow-wrap:break-word}
+.body .scene-guide .guide-map th:first-child{width:27%}
+.body .scene-guide .guide-map th:nth-child(2){width:23%}
+.body .scene-guide .guide-map tbody th:first-child{text-align:center;background:#f4f8fa;padding:9px 10px}
+.body .scene-guide .guide-map tbody tr:has(.scene-name:target) th{box-shadow:inset 4px 0 #177d80}
+.scene-name{display:block;text-decoration:none;color:#193e51;font-weight:650;scroll-margin-top:85px}
+.scene-name svg{display:block;min-width:0;width:100%;max-width:232px;margin:3px auto 0}
+.body .guide-case{display:inline-block;color:#185d89;text-decoration:none;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:550;line-height:1.8}
+.body .guide-case:hover{color:#006a58;text-decoration:underline}
+.body .scene-guide .guide-effects td:is(.better,.worse){white-space:normal}
+.body .scene-guide .guide-effects th:first-child{width:13%}
+.body .scene-guide .guide-effects th:nth-child(2){width:15%}
+.body .scene-guide .guide-effects th:nth-child(3){width:26%}
+.body .scene-guide .guide-effects th:nth-child(4){width:23%}
+.body .scene-guide .guide-modes th:first-child{width:19%}
+.body .scene-guide .guide-modes th:nth-child(2){width:26%}
+.body .scene-guide .guide-modes th:last-child{width:18%}
+.scene-guide .map-key,.scene-back{display:flex;align-items:center;gap:7px 20px;flex-wrap:wrap;margin:14px 0;color:#38596c;font-size:1rem}
+.scene-guide .map-key button{font:inherit;color:#1c5675;background:white;border:1px solid #acc5d4;padding:3px 11px;border-radius:4px;cursor:pointer;margin-left:auto}
+.scene-guide .map-key i{display:inline-block;border:1px solid #879daa;background:#ffb323;vertical-align:0;width:21px;height:12px;margin-right:6px;border-radius:4px}
+.scene-guide .map-key span+span i{background:white}
+.scene-back{border-block:1px solid #c8dde7;padding:10px 0}
+.body .scene-guide section:first-child h2{margin-top:0}
+@media(max-width:1200px){
+.body .scene-guide .org-data :is(th,td){padding:10px 8px;font-size:.94rem}
+}
+.body .scene-guide .scene-terms{display:grid;gap:4px;margin:0;padding:0;list-style:none}
+.body .scene-guide .scene-terms li{display:flex;align-items:baseline;gap:9px;line-height:1.6;margin:0;padding:0}
+.scene-terms li::before{content:"";flex:none;width:5px;height:5px;align-self:flex-start;margin-top:.65em;border-radius:50%;background:#62809a}
+.guide-map td:last-child li::before{background:#188370}
+.guide-map .scene-terms li span:first-child{flex:0 0 9em}
+.guide-map .scene-terms li span:last-child{display:flex;flex-wrap:wrap;gap:0 9px}
+.body .guide-map .guide-case{line-height:1.6}
+.scene-unverified{color:#526775;margin-bottom:3px}
+.body .scene-guide .scene-sources{margin-top:8px}
+</style>
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group selected" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations" aria-current="page">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading evolution-history "><article>
+<header class="intro"><p class="location">第六章</p><h1>典型交通场景下的效率影响</h1></header>
+<div class="body"><div class="behavior-section org-study scene-guide"><section class="org-topic" id="situations"><h2>6.1 典型交通场景与协同需求</h2><div class="map-key"><span><i></i>智驾车</span><span><i></i>人驾车</span>
+        <button type="button" aria-pressed="false">暂停动图</button></div><div class="table-scroll"><table class="org-data scene-text guide-map"><thead><tr><th scope="col">交通场景</th><th scope="col">主要交通问题</th><th scope="col">协同方式与第五章案例</th></tr></thead><tbody><tr><th scope="row"><div class="scene-name" id="map-freeway">高快速路基本路段<svg viewBox="0 0 252 76" data-track="freeway" aria-hidden="true"></svg></div></th><td><ul class="scene-terms"><li>跟驰扰动</li><li>走停波</li></ul></td><td><ul class="scene-terms"><li><span>提前调速</span><span><a class="guide-case" href="mixed.html#ring-trial" title="案例 19　美国环道，21 辆车里仅 1 辆自动控速" aria-label="案例 19　美国环道，21 辆车里仅 1 辆自动控速">[19]</a> <a class="guide-case" href="mixed.html#local-i24" title="案例 20　美国 I-24 高速，单车控速后方多远仍较平稳" aria-label="案例 20　美国 I-24 高速，单车控速后方多远仍较平稳">[20]</a> <a class="guide-case" href="mixed.html#i66" title="案例 21　美国 I-66 高速，三辆车提前调速能否减少走停" aria-label="案例 21　美国 I-66 高速，三辆车提前调速能否减少走停">[21]</a> <a class="guide-case" href="mixed.html#circles" title="案例 22　美国 I-24 高速，百辆试验车中有多少同时在控速" aria-label="案例 22　美国 I-24 高速，百辆试验车中有多少同时在控速">[22]</a> <a class="guide-case" href="mixed.html#speed-planner" title="案例 23　I-24 速度规划仿真，让 4% 的车辆提前减速" aria-label="案例 23　I-24 速度规划仿真，让 4% 的车辆提前减速">[23]</a></span></li><li><span>协同跟驰</span><span><a class="guide-case" href="control.html#carma-follow" title="案例 01　美国 CARMA 五车跟驰，两代联网控制器怎样选前车" aria-label="案例 01　美国 CARMA 五车跟驰，两代联网控制器怎样选前车">[01]</a> <a class="guide-case" href="mixed.html#deep-lcc" title="案例 26　九车跟驰仿真，用两辆自动车缓和车列波动" aria-label="案例 26　九车跟驰仿真，用两辆自动车缓和车列波动">[26]</a></span></li><li><span>车辆编队</span><span><a class="guide-case" href="control.html#ensemble" title="案例 09　欧洲七品牌重卡，跨品牌车队怎样加入和退出" aria-label="案例 09　欧洲七品牌重卡，跨品牌车队怎样加入和退出">[09]</a> <a class="guide-case" href="control.html#form" title="案例 12　高速公路编队，同车道就近编队与主动换道找车队" aria-label="案例 12　高速公路编队，同车道就近编队与主动换道找车队">[12]</a> <a class="guide-case" href="mixed.html#vad" title="案例 28　加州 SR-99，人驾车只广播状态，后方智驾车自动跟随" aria-label="案例 28　加州 SR-99，人驾车只广播状态，后方智驾车自动跟随">[28]</a></span></li></ul></td></tr><tr><th scope="row"><div class="scene-name" id="map-merge">匝道合流区<svg viewBox="0 0 252 76" data-track="merge" aria-hidden="true"></svg></div></th><td><ul class="scene-terms"><li>间隙争用</li><li>主线急减速</li></ul></td><td><ul class="scene-terms"><li><span>协商让行</span><span><a class="guide-case" href="control.html#merge-model" title="案例 06　美国 CARMA 合流仿真，主线留隙与匝道定时放行" aria-label="案例 06　美国 CARMA 合流仿真，主线留隙与匝道定时放行">[06]</a> <a class="guide-case" href="mixed.html#merge-types" title="案例 30　主线与匝道相遇，按两车能否自动执行分配让行动作" aria-label="案例 30　主线与匝道相遇，按两车能否自动执行分配让行动作">[30]</a> <a class="guide-case" href="mixed.html#driver-loop" title="案例 32　双驾驶模拟器，谁收到合流车速建议" aria-label="案例 32　双驾驶模拟器，谁收到合流车速建议">[32]</a></span></li><li><span>车速协调</span><span><a class="guide-case" href="control.html#merge-road" title="案例 05　美国 CARMA 实车合流，匝道车由谁加速追上队尾" aria-label="案例 05　美国 CARMA 实车合流，匝道车由谁加速追上队尾">[05]</a> <a class="guide-case" href="control.html#gap-info" title="案例 07　日本短加速车道，提前获知主线车位置有多大帮助" aria-label="案例 07　日本短加速车道，提前获知主线车位置有多大帮助">[07]</a> <a class="guide-case" href="mixed.html#merge-assist" title="案例 31　匝道汇入车队，主线协同后再给匝道车加自动调速" aria-label="案例 31　匝道汇入车队，主线协同后再给匝道车加自动调速">[31]</a> <a class="guide-case" href="mixed.html#cloud-human-merge" title="案例 34　加州三辆人驾车，云端给车速建议、司机执行" aria-label="案例 34　加州三辆人驾车，云端给车速建议、司机执行">[34]</a></span></li><li><span>成批汇入</span><span><a class="guide-case" href="control.html#flow-merge" title="案例 08　全车联网合流，匝道车队怎样对准主线空隙" aria-label="案例 08　全车联网合流，匝道车队怎样对准主线空隙">[08]</a> <a class="guide-case" href="mixed.html#guided" title="案例 25　自动驾驶车占 10% 时，主线与匝道交替带队合流" aria-label="案例 25　自动驾驶车占 10% 时，主线与匝道交替带队合流">[25]</a> <a class="guide-case" href="mixed.html#batch-merge" title="案例 27　主线留大空隙，匝道成批汇入会让谁多等" aria-label="案例 27　主线留大空隙，匝道成批汇入会让谁多等">[27]</a></span></li><li><span>动态限速</span><span><a class="guide-case" href="lanes.html#moving-zone" title="案例 35　高速公路限速，固定上限、固定标志调速与移动限速区" aria-label="案例 35　高速公路限速，固定上限、固定标志调速与移动限速区">[35]</a></span></li></ul></td></tr><tr><th scope="row"><div class="scene-name" id="map-weaving">高快速路交织区<svg viewBox="0 0 252 76" data-track="weaving" aria-hidden="true"></svg></div></th><td><ul class="scene-terms"><li>交叉换道</li><li>出口抢道</li></ul></td><td><ul class="scene-terms"><li><span>换道选隙</span><span><a class="guide-case" href="control.html#ocm" title="案例 04　高速换道，司机自行找空隙与自动车联合调速" aria-label="案例 04　高速换道，司机自行找空隙与自动车联合调速">[04]</a></span></li><li><span>限速、控流与留隙</span><span><a class="guide-case" href="lanes.html#weaving-control" title="案例 36　高速交织区，专用道汇入成功率与全体车辆行程时间" aria-label="案例 36　高速交织区，专用道汇入成功率与全体车辆行程时间">[36]</a></span></li></ul></td></tr><tr><th scope="row"><div class="scene-name" id="map-intersection">城市道路交叉口<svg viewBox="0 0 252 76" data-track="intersection" aria-hidden="true"></svg></div></th><td><ul class="scene-terms"><li>起步损失</li><li>排队滞留</li></ul></td><td><ul class="scene-terms"><li><span>绿灯调速</span><span><a class="guide-case" href="control.html#cloud-green" title="案例 13　北京亦庄，智驾车按沿途绿灯时间调整车速" aria-label="案例 13　北京亦庄，智驾车按沿途绿灯时间调整车速">[13]</a> <a class="guide-case" href="lanes.html#eco-driving" title="案例 39　弗吉尼亚试验场，看到倒计时、听到建议与自动调速" aria-label="案例 39　弗吉尼亚试验场，看到倒计时、听到建议与自动调速">[39]</a></span></li><li><span>起步与绿灯延长</span><span><a class="guide-case" href="control.html#arterial" title="案例 15　荷兰五个路口实测，车队请求延长绿灯" aria-label="案例 15　荷兰五个路口实测，车队请求延长绿灯">[15]</a> <a class="guide-case" href="control.html#corridor-model" title="案例 16　荷兰路口仿真，自动起步和延长绿灯分别做了什么" aria-label="案例 16　荷兰路口仿真，自动起步和延长绿灯分别做了什么">[16]</a></span></li><li><span>通行预约</span><span><a class="guide-case" href="control.html#reservation" title="案例 17　交叉口通行，按信号放行与预约冲突区时段" aria-label="案例 17　交叉口通行，按信号放行与预约冲突区时段">[17]</a></span></li><li><span>跟随领车</span><span><a class="guide-case" href="mixed.html#white-phase" title="案例 33　交叉口白相位，允许人驾车跟随前车通过" aria-label="案例 33　交叉口白相位，允许人驾车跟随前车通过">[33]</a></span></li></ul></td></tr><tr><th scope="row"><div class="scene-name" id="map-work-zone">车道缩减与施工区<svg viewBox="0 0 252 76" data-track="work-zone" aria-hidden="true"></svg></div></th><td><ul class="scene-terms"><li>强制并线</li><li>车道末端排队</li></ul></td><td><ul class="scene-terms"><li><span>协商让行</span><span><a class="guide-case" href="control.html#gcdc" title="案例 03　欧洲协同驾驶挑战赛，两列车怎样交替并成一列" aria-label="案例 03　欧洲协同驾驶挑战赛，两列车怎样交替并成一列">[03]</a></span></li><li><span>错位调速、交替合流</span><span><a class="guide-case" href="control.html#zone-rl" title="案例 18　施工区两车道并一条，封闭车道的车提前对准空隙" aria-label="案例 18　施工区两车道并一条，封闭车道的车提前对准空隙">[18]</a></span></li></ul></td></tr><tr><th scope="row"><div class="scene-name" id="map-curbside">城市道路停靠与驶离区<svg viewBox="0 0 252 76" data-track="curbside" aria-hidden="true"></svg></div></th><td><ul class="scene-terms"><li>占道上客</li><li>驶离受阻</li></ul><a href="https://www.sfmta.com/sites/default/files/reports-and-documents/2023/06/2023.05.31_filing_waymo_comments_tl-191442.pdf" target="_blank" rel="noopener" title="San Francisco Comments on the Draft Resolution Approving Authorization for Waymo Autonomous Vehicle Passenger Service Phase 1 Driverless Deployment Program">旧金山现场记录 ↗</a></td><td><div class="scene-unverified">措施待验证</div><ul class="scene-terms"><li><span>泊位分配</span><span></span></li><li><span>错时停靠</span><span></span></li><li><span>驶离让行</span><span></span></li></ul></td></tr></tbody></table></div></section><section class="org-topic" id="effects"><h2>6.2 不同场景下的协同效率</h2><p><strong>匝道合流要把主线节省的时间和匝道增加的等待一起算。交织区要同时看进入专用道的成功率和所有车辆的通行时间。</strong></p><div class="table-scroll"><table class="org-data scene-text guide-effects"><caption>实车、试验场与驾驶模拟器</caption><thead><tr><th scope="col">场景</th><th scope="col">证据</th><th scope="col">比较条件</th><th scope="col">观察结果</th><th scope="col">适用范围</th></tr></thead><tbody><tr><th scope="row">基本路段<br><a class="guide-case" href="mixed.html#i66" title="案例 21　美国 I-66 高速，三辆车提前调速能否减少走停" aria-label="案例 21　美国 I-66 高速，三辆车提前调速能否减少走停">[21]</a></th><td>道路实测</td><td>I-66 三辆试验车提前调速</td><td>后车周期性波动减小</td><td>全程用时未显著缩短</td></tr><tr><th scope="row">匝道合流<br><a class="guide-case" href="mixed.html#cloud-human-merge" title="案例 34　加州三辆人驾车，云端给车速建议、司机执行" aria-label="案例 34　加州三辆人驾车，云端给车速建议、司机执行">[34]</a></th><td>实车试验</td><td>三辆人驾车，匝道车提示中途关闭 → 持续提供</td><td class="better">主线后车速度方差<br>−67.41%</td><td>未测全路段用时和容量</td></tr><tr><th scope="row">匝道合流<br><a class="guide-case" href="mixed.html#merge-assist" title="案例 31　匝道汇入车队，主线协同后再给匝道车加自动调速" aria-label="案例 31　匝道汇入车队，主线协同后再给匝道车加自动调速">[31]</a></th><td>驾驶模拟器</td><td>主线协同巡航，匝道由司机调速改为系统调速</td><td class="better">平均汇入距离<br>缩短 38.23 米</td><td>前两次差异不显著，后两次显著</td></tr><tr><th scope="row">信号路口<br><a class="guide-case" href="lanes.html#eco-driving" title="案例 39　弗吉尼亚试验场，看到倒计时、听到建议与自动调速" aria-label="案例 39　弗吉尼亚试验场，看到倒计时、听到建议与自动调速">[39]</a></th><td>试验场</td><td>固定配时，试验车从无提示人驾改为自动调速</td><td class="better">单车平均少用 3.1 秒</td><td>比语音建议平均少用 0.5 秒，部分工况反而慢</td></tr></tbody></table></div><div class="table-scroll"><table class="org-data scene-text guide-effects"><caption>交通仿真</caption><thead><tr><th scope="col">场景</th><th scope="col">参与条件</th><th scope="col">对照方案 → 协同方案</th><th scope="col">主要结果</th><th scope="col">其他影响与条件</th></tr></thead><tbody><tr><th scope="row">高速瓶颈<br><a class="guide-case" href="mixed.html#speed-planner" title="案例 23　I-24 速度规划仿真，让 4% 的车辆提前减速" aria-label="案例 23　I-24 速度规划仿真，让 4% 的车辆提前减速">[23]</a></th><td>4% 受控车</td><td>全体常规跟驰 → 部分车辆提前调速</td><td class="better">瓶颈通过量 +5.01%</td><td class="worse">全路段均速 −1.76%</td></tr><tr><th scope="row">匝道合流<br><a class="guide-case" href="mixed.html#guided" title="案例 25　自动驾驶车占 10% 时，主线与匝道交替带队合流" aria-label="案例 25　自动驾驶车占 10% 时，主线与匝道交替带队合流">[25]</a></th><td>10% 智驾车</td><td>先到先行或匝道信号 → 智驾车交替带队</td><td class="better">通过量最高增幅<br>较先到先行 +33%<br>较匝道信号 +12%</td><td>两个峰值的来车量均未披露</td></tr><tr><th scope="row">匝道合流<br><a class="guide-case" href="mixed.html#batch-merge" title="案例 27　主线留大空隙，匝道成批汇入会让谁多等" aria-label="案例 27　主线留大空隙，匝道成批汇入会让谁多等">[27]</a></th><td>30% 网联智驾车</td><td>各自找空隙 → 主线留隙，匝道组队</td><td class="better">全部车辆平均延误<br>−201.4 秒/车</td><td class="worse">匝道车平均延误<br>+37.2 秒/车</td></tr><tr><th scope="row">交织区<br><a class="guide-case" href="lanes.html#weaving-control" title="案例 36　高速交织区，专用道汇入成功率与全体车辆行程时间" aria-label="案例 36　高速交织区，专用道汇入成功率与全体车辆行程时间">[36]</a></th><td>30% 网联智驾车</td><td>高需求，单独优化道路控制 → 重新优化车路联合控制</td><td class="better">进入专用道成功率<br>+12.59 pp</td><td class="worse">全体平均行程时间<br>+23.37 秒/车</td></tr><tr><th scope="row">信号路口<br><a class="guide-case" href="mixed.html#white-phase" title="案例 33　交叉口白相位，允许人驾车跟随前车通过" aria-label="案例 33　交叉口白相位，允许人驾车跟随前车通过">[33]</a></th><td>10% 智驾车</td><td>共同优化信号与轨迹 → 加设跟随领车的白相位</td><td class="better">路口总延误 −3.2%</td><td>人驾车也需联网</td></tr><tr><th scope="row">施工缩道<br><a class="guide-case" href="control.html#zone-rl" title="案例 18　施工区两车道并一条，封闭车道的车提前对准空隙" aria-label="案例 18　施工区两车道并一条，封闭车道的车提前对准空隙">[18]</a></th><td>100% 网联智驾车</td><td>每小时来车 2,000 辆，延迟合流 → 提前调速后交替并线</td><td class="better">通过量（辆/小时）<br>1,526 → 1,979<br>+29.7%</td><td>要求两列车都能执行调速与并线</td></tr></tbody></table></div><p>4 项研究共比较了 221 组仿真工况。在智驾车占 20% 的 43 组中，协同组相对单车智驾组
+        <strong>更优 21 组、持平 1 组、较差 21 组</strong>。
+        高速路段看通行能力，信号路口看延误。同一研究包含多组工况，这些比例不能当作实际成功率。</p>
+        <p class="scene-sources">数据来源　<a href="https://rosap.ntl.bts.gov/view/dot/61597" target="_blank" rel="noopener" title="Impact of Connected and Automated Vehicles (CAVs) on Freeway Capacity">Fan、Liu</a>　<a href="https://hdl.handle.net/10919/103012" target="_blank" rel="noopener" title="Modeling Automated Vehicles and Connected Automated Vehicles on Highways">Kim</a>　<a href="https://lisong2019.github.io/web/files/PAPER/Song_TPT_2021_Exploring%20the%20effects%20of%20connected%20and%20automated%20vehicles%20at%20fixed%20and%20actuated%20signalized%20intersections%20with%20different%20market%20penetration%20rates.pdf" target="_blank" rel="noopener" title="Exploring the effects of connected and automated vehicles at fixed and actuated signalized intersections with different market penetration rates">Song 等</a>　<a href="https://doi.org/10.3390/en15186669" target="_blank" rel="noopener" title="Impacts of Different Types of Automated Vehicles on Traffic Flow Characteristics and Emissions: A Microscopic Traffic Simulation of Different Freeway Segments">Beza 等</a></p></section></div><script>(() => {
+  const root=document.querySelector('.scene-guide')
+  const toggle=root.querySelector('.map-key button')
+  function diagram(svg) {
+    function add(tag,attrs){
+      const e=document.createElementNS('http://www.w3.org/2000/svg',tag)
+      for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v)
+      svg.append(e)
+      return e
+    }
+    const road=(d,width=24)=>add('path',{d,fill:'none',stroke:'#5b7180','stroke-width':width})
+    const thin=(d,color='#fff',dash='6 5')=>add('path',{d,fill:'none',stroke:color,'stroke-width':1.6,'stroke-dasharray':dash})
+    const rect=(x,y,width,height,fill,rx=0)=>add('rect',{x,y,width,height,fill,rx})
+    const frames=[]
+    function car(auto,at) {
+      const g=add('g',{})
+      const shell=rect(-11,-6,22,12,auto?'#ffb323':'#fff',3.5)
+      g.append(shell,rect(-7,-4.7,12,9.4,'#274e65',2),rect(-5,-4,7,8,auto?'#ffd060':'#f3f7fa',1),rect(9,-4,1.3,8,'#d0e6f0',.5))
+      frames.push(t=>{const [x,y,a=0]=at(t);g.setAttribute('transform',`translate(${x} ${y}) rotate(${a})`)})
+    }
+    function ease(t,a,b){
+      const x=Math.min(1,Math.max(0,(t-a)/(b-a)))
+      return x*x*(3-2*x)
+    }
+    function lateral(t,x,y,d,a,b){
+      const u=ease(t,a,b)
+      return [x,y+d*u,Math.sign(d)*82*u*(1-u)]
+    }
+    const id=svg.dataset.track
+    if(id==='freeway'){
+      road('M0 38H252',34)
+      thin('M0 24H252 M0 52H252','#e3eef2','none')
+      for(let i=0;i<8;i++)car(i===2||i===3,t=>[192-42*i+171*t-30*ease(t,.08*i,.36+.08*i),38])
+    } else if(id==='merge'){
+      road('M0 62H63C118 62 119 21 178 21H252')
+      road('M0 21H252')
+      thin('M112 33H198')
+      for(let i=0;i<3;i++)car(i===1,t=>[126-57*i+158*t-(i?37*ease(t,.03,.53):0),21])
+      car(true,t=>lateral(t,41+153*t,62,-41,.16,.89))
+    } else if(id==='weaving'){
+      road('M0 23H252 M0 70L51 48H198L252 70')
+      thin('M38 35H211')
+      car(true,t=>lateral(t,83+164*t,23,25,.12,.52).map((v,i)=>i===1?v+19*ease(t,.69,1):i===2?v+20*ease(t,.68,.82):v))
+      car(false,t=>lateral(t,4+170*t,48,-25,.37,.83).map((v,i)=>i===1?v+21*(1-ease(t,0,.29)):i===2?v-20*(1-ease(t,.15,.31)):v))
+      car(true,t=>[-44+161*t,23])
+    } else if(id==='intersection'){
+      road('M0 38H252 M148 0V76')
+      thin('M122 26V50','#fff','none')
+      rect(109,5,26,13,'#1d3c51',4)
+      const lamp=add('circle',{cx:122,cy:11.5,r:4.3})
+      frames.push(t=>lamp.setAttribute('fill',t<.22?'#ff635d':'#42ecae'))
+      for(let i=0;i<5;i++)car(i<2,t=>[108-32*i+167*Math.max(0,t-.22-.055*i),38])
+    } else if(id==='work-zone'){
+      road('M0 25H252 M0 51H170L197 25',26)
+      thin('M0 38H161')
+      for(let i=0;i<5;i++)thin('M'+(183+14*i)+' 61l13-20','#da7438','none')
+      car(false,t=>[145+161*t,25])
+      car(true,t=>[35+155*t,25])
+      car(true,t=>lateral(t,66+170*t,51,-26,.24,.69))
+      car(false,t=>lateral(t,-43+178*t,51,-26,.68,1.14))
+    } else {
+      road('M0 29H252 M103 53H198')
+      thin('M103 41H198')
+      car(true,t=>lateral(t,85+61*ease(t,.06,.66),29,24,.11,.60))
+      car(false,t=>[38+186*t-49*ease(t,.08,.54),29])
+      car(false,t=>[-15+186*t-49*ease(t,.08,.54),29])
+    }
+    return t=>frames.forEach(f=>f(t))
+  }
+  const paint=[...root.querySelectorAll('[data-track]')].map(diagram)
+  let playing=!matchMedia('(prefers-reduced-motion: reduce)').matches
+  let handle,last,visible=false,elapsed=playing?0:2900
+  function draw(){paint.forEach(f=>f(Math.min(1,elapsed/5900)))}
+  function tick(now){
+    if(last!==undefined)elapsed=(elapsed+now-last)%6600
+    last=now
+    draw()
+    handle=requestAnimationFrame(tick)
+  }
+  function sync(){
+    cancelAnimationFrame(handle)
+    last=undefined
+    toggle.textContent=playing?'暂停动图':'播放动图'
+    toggle.setAttribute('aria-pressed',String(!playing))
+    if(visible&&playing&&!document.hidden)handle=requestAnimationFrame(tick)
+  }
+  toggle.addEventListener('click',()=>{playing=!playing;sync()})
+  document.addEventListener('visibilitychange',sync)
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(root.querySelector('.guide-map'))
+  draw()
+  sync()
+  const links=[...document.querySelectorAll('#contents a[href^="scenes.html#"]')]
+  const parts=[...root.querySelectorAll('.org-topic')]
+  function mark(){
+    let index=parts.filter(t=>t.getBoundingClientRect().top<innerHeight*.34).length-1
+    if(window.scrollY+innerHeight>=document.documentElement.scrollHeight-2)index=parts.length-1
+    links.forEach((a,i)=>{if(i===Math.max(0,index))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
+  }
+  window.addEventListener('scroll',mark,{passive:true})
+  mark()
+})()
+</script></div></article></main></div>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>车企云、座舱与地图 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><link rel="stylesheet" href="assets/industry-style.77f4820b737a.css">
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group" aria-current="page">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading industry "><article>
+<header class="intro"><p class="location"><a href="industry-search.html">市场与技术调研</a>　/　<a href="industry-net.html">网联产业</a></p><h1>车企云、座舱与地图</h1><nav aria-label="产业专题" class="subnav"><a href="industry-net.html">总览</a><a href="industry-net-1.html">市场结构</a><a href="industry-net-2.html">终端和通信</a><a href="industry-net-3.html" aria-current="page">车企云、座舱与地图</a><a href="industry-net-4.html">交通信息上车</a><a href="industry-net-5.html">跨品牌互联</a><a href="industry-net-6.html">谁为服务付费</a></nav></header>
+<div class="body"><div class="see"><b>专题对照</b><div><a href="industry-makers.html">16 家车企的网联技术演进</a>　<a href="industry-roles.html">自研、合作与采购分工</a>　<a href="industry-traffic.html">车企和图商如何取得交通数据</a></div></div><div class="material"><b>专题明细</b><a href="industry-net-3-data-1.html">车机接入 · 11</a><a href="industry-net-3-data-2.html">车型服务 · 52</a><a href="industry-net-3-data-3.html">开发与采购 · 22</a><a href="industry-net-3-data-4.html">分部收入 · 51</a><a href="industry-net-3-data-5.html">双向购销 · 65</a><a href="industry-net-3-data-6.html">上下游明细 · 30</a><a href="industry-search.html">跨专题检索</a></div><div class="paths-nav"><a href="#topic-1">车企自建平台之后，外部供应商在做什么</a><a href="#topic-2">第三方程序能走哪些门</a><a href="#topic-3">同车不同版本，哪些信息能对齐到驾驶系统</a><a href="#topic-4">集成商买了什么，谁有软件权利</a><a href="#topic-5">一辆车的联网服务有几种时钟</a></div><h2 id="topic-1">车企自建平台之后，外部供应商在做什么</h2>
+<p>神龙体系先后披露四项采购。四份文件的采购主体、平台层级、交接和时间都不同，可以按时间读，不宜合成一份订单。</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>公告</th>
+<th>平台及角色</th>
+<th>外部工作与状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025 年 11 月</td>
+<td>CVMP 底层平台，公示称由 STLA 开发</td>
+<td>2026 年运行维护拟交深圳引望，涉及多类车机、远程更新、救援和导航等。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014009/20251121/b5a63466-8676-48b7-a2b9-81efc3836cd8.html" rel="noopener noreferrer" target="_blank" title="东风采购 2025-11-21 直接采购项目批前公示— 2026年CVMP RUN运维服务项目">[1]</a></td>
+</tr>
+<tr>
+<td>2025 年 12 月</td>
+<td>NTSP 应用层中台，依赖 CVMP 底层及原通信服务</td>
+<td>拟由原建设方联通智网继续运营维护。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014009/20251209/b34640b3-a7b7-4932-8dd1-8fc03192b5b7.html" rel="noopener noreferrer" target="_blank" title="东风采购 2025-12-09 直接采购项目批前公示—2026年NTSP平台运营及运维服务项目">[2]</a></td>
+</tr>
+<tr>
+<td>2026 年 7 月</td>
+<td>东风标致雪铁龙汽车销售公司的 CVMP 自建项目</td>
+<td>对外招标开发，设置同类业绩要求。尚缺切换验收记录。<a class="source" href="https://etp.dfmc.com.cn/jyxx/004001/004001001/20260727/d635da40-25f4-4f19-8056-82ffc2f5a6cf.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-07-27 cvmp车联网平台自建项目">[3]</a></td>
+</tr>
+<tr>
+<td>2026 年 12 月</td>
+<td>神龙汽车科技（武汉）2027 年运营与运维</td>
+<td>公开采购，服务 12 个月，交接期 15 天，按季度结算，涉及三类车机兼容。<a class="source" href="https://etp.dfmc.com.cn/jyxx/004002/004002001/20261218/5c5803fe-d866-482a-b7af-260fb8958d21.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-12-18 2027年车联网运营与运维服务采购项目">[4]</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>博泰披露了一份更具体的运维合同。2024 年 11 月至 2025 年 8 月，为一家国内车企维护服务器、应用、通信盒监控，参与迭代测试和发布。收费以接入平台的车辆数乘月费率，有上限，每四个月结算，超阈值工作按岗位工日另算。另一份合资车企客服中心合同按工时开账。2024 年博泰维护 14 个平台、服务 10 家车企，用户支持业务覆盖 8 家车企。二者可能重合。<a class="source" href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092200012_c.pdf#page=261" rel="noopener noreferrer" target="_blank" title="博泰车联网 招股章程（2025-09-22） · 第 261 页">[5]</a> <a class="source" href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092200012_c.pdf#page=262" rel="noopener noreferrer" target="_blank" title="博泰车联网 招股章程（2025-09-22） · 第 262 页">[6]</a> <a class="source" href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092200012_c.pdf#page=263" rel="noopener noreferrer" target="_blank" title="博泰车联网 招股章程（2025-09-22） · 第 263 页">[7]</a></p>
+<h2 id="topic-2">第三方程序能走哪些门</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>路径</th>
+<th>进入哪一层</th>
+<th>谁控制显示和使用</th>
+<th>证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>车载应用商店</td>
+<td>华为文档所述 Android 等车机独立安装</td>
+<td>开发者认证、平台审核、车主安装。行驶中禁止主动拉起界面或弹出消息框，应用不可占用系统通知栏推消息。规则限该文档渠道</td>
+<td><a class="source" href="https://developer.huawei.com/consumer/cn/doc/App/ins-0000001064954596" rel="noopener noreferrer" target="_blank" title="华为开发者联盟 车机应用市场业务介绍及接入要求">[8]</a></td>
+</tr>
+<tr>
+<td>手机互联</td>
+<td>HiCar 应用装在手机上，用户看到车机适配界面</td>
+<td>需要相应手机、车机和专用界面，地图能力有单独组件</td>
+<td><a class="source" href="https://developer.huawei.com/consumer/cn/doc/HiCar-Guides/carengine-0000001195195891/" rel="noopener noreferrer" target="_blank" title="华为开发者联盟 HiCar开放能力与架构原理">[9]</a></td>
+</tr>
+<tr>
+<td>车载小程序</td>
+<td>百度车载小程序、腾讯 TAI 小场景</td>
+<td>百度资料列企业认证、代码包审核、语音接入和平台推荐。腾讯案例由车企维护小场景服务库</td>
+<td><a class="source" href="https://iov-www.cdn.bcebos.com/chelianwang%2F%E7%99%BE%E5%BA%A6%E8%BD%A6%E8%BD%BD%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%99%BD%E7%9A%AE%E4%B9%A6_v1.0.pdf#page=41" rel="noopener noreferrer" target="_blank" title="百度车载小程序白皮书（页眉 v2.0） · 第 41 页">[10]</a> <a class="source" href="https://iov-www.cdn.bcebos.com/chelianwang%2F%E7%99%BE%E5%BA%A6%E8%BD%A6%E8%BD%BD%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%99%BD%E7%9A%AE%E4%B9%A6_v1.0.pdf#page=56" rel="noopener noreferrer" target="_blank" title="百度车载小程序白皮书（页眉 v2.0） · 第 56 页">[11]</a> <a class="source" href="https://developer.cloud.tencent.com/news/649070" rel="noopener noreferrer" target="_blank" title="腾讯车联TAI3.0发布 两个车载APP助力车企构建生态车联网 - 腾讯云开发者社区-腾讯云">[12]</a></td>
+</tr>
+<tr>
+<td>导航内置能力</td>
+<td>百度的红绿灯服务接口、高德导航 SDK</td>
+<td>一方提供数据服务接口，另一份文档说明开发者可设置倒计时显示。车企或导航集成方负责在具体版本使用</td>
+<td><a class="source" href="https://cloud.baidu.com/solution/vehicle.html" rel="noopener noreferrer" target="_blank" title="车路协同 TLI 数据服务解决方案-百度智能云">[13]</a> <a class="source" href="https://lbsyun.baidu.com/docs/webapi?title=lamp_service%2Fcountlight%2Fbase" rel="noopener noreferrer" target="_blank" title="服务概览 | 红绿灯倒计时 | 百度地图开放平台文档中心">[14]</a> <a class="source" href="https://a.amap.com/lbs/static/unzip/iOS_Navi_Doc/interface_a_map_navi_drive_manager.html" rel="noopener noreferrer" target="_blank" title="高德地图SDK(导航): AMapNaviDriveManager Class Reference">[15]</a></td>
+</tr>
+<tr>
+<td>交付车厂项目</td>
+<td>东风智驾应用的车道级数据和周边环境显示</td>
+<td>由车厂明确车型、硬件平台及需接入的服务，按项目采购</td>
+<td><a class="source" href="https://etp.dfmc.com.cn/tbgs/014019/20261028/a722d1a9-c67a-4fed-9dbc-6a84b8701736.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-10-28 直接采购项目批前公示-智驾APK百度车道级及SR开发项目">[16]</a></td>
+</tr>
+<tr>
+<td>仪表或抬头显示</td>
+<td>斑马仪表适配、问界 M6 导航倒计时</td>
+<td>前者按区域接入和维护城市路口信息，后者手册说明抬头倒计时默认关闭</td>
+<td><a class="source" href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=30" rel="noopener noreferrer" target="_blank" title="中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 30 页">[17]</a> <a class="source" href="https://aito.auto/dam/content/dam/aito/cn/service/pdf/260930/%E9%97%AE%E7%95%8CM6%E7%BA%AF%E7%94%B5%E7%89%88%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf#page=28" rel="noopener noreferrer" target="_blank" title="问界 M6 纯电版使用说明书 · 第 28 页">[18]</a></td>
+</tr>
+<tr>
+<td>车队已有司机端</td>
+<td>广州如祺司机应用与后装终端</td>
+<td>车队组织设备部署、司机应用接收事件。不能据此判断车辆控制器是否接入</td>
+<td><a class="source" href="https://www.ruqimobility.com/news-center/details/102" rel="noopener noreferrer" target="_blank" title="广州成为全国首个车联网常态化运营车辆规模破万城市，如祺出行贡献超九成">[19]</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>长城、长安和极氪都有面向开发者的公开入口。长城还把应用商店、座舱服务、云服务和硬件共创分别列出。这些门户没有说明第三方可以随时在仪表插入告警或修改车辆控制。核实单项业务仍要看适用车款、数据权限、行驶状态、程序签名、审核和撤回条件。<a class="source" href="https://opc.gwm.com.cn/" rel="noopener noreferrer" target="_blank" title="长城汽车众创平台">[20]</a> <a class="source" href="https://open.sda.changan.com.cn/" rel="noopener noreferrer" target="_blank" title="长安开发者平台">[21]</a> <a class="source" href="https://developer.zeekrlife.com/" rel="noopener noreferrer" target="_blank" title="极氪开放平台">[22]</a></p>
+<h2 id="topic-3">同车不同版本，哪些信息能对齐到驾驶系统</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>车型</th>
+<th>可核实的配置和功能</th>
+<th>仍缺的关联证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>广汽丰田铂智 7</td>
+<td>官网列全系鸿蒙座舱 5。丰云悦享的流量权益按适用条件和购车日期计算</td>
+<td>座舱配置表没有给出信号数据进入驾驶模型的接口。各配置的驾驶方案须另查。<a class="source" href="https://www.gac-toyota.com.cn/vehicle/detail/boz-7" rel="noopener noreferrer" target="_blank" title="铂智7 - 广汽丰田官方网站">[23]</a> <a class="source" href="https://www.gac-toyota.com.cn/minisite/Campaigns/bozhi7Table?module=700maxjhldb" rel="noopener noreferrer" target="_blank" title="铂智7配置">[24]</a></td>
+</tr>
+<tr>
+<td>星途星纪元 ES、ET</td>
+<td>2025 年 6 月的 8295 平台 2.6.0 版引入高德 810、绿灯倒计时等。8155 平台部分车型 1.6.0 版另有辅助驾驶升级</td>
+<td>同期发布涉及两个软件分支，需分别核对车型和选装。<a class="source" href="https://www.exeedcars.com/world/news/690549283557445.html" rel="noopener noreferrer" target="_blank" title="星途星纪元OTA焕新发布会：一次升级，N种惊喜！解锁更智能的出行伙伴_EXEED星途汽车官网">[25]</a> <a class="source" href="https://www.exeedcars.com/world/news/692717960536133.html" rel="noopener noreferrer" target="_blank" title="星途星纪元ES纯电和增程迎来重磅OTA升级 智能辅助驾驶与智能座舱再焕新_EXEED星途汽车官网">[26]</a> <a class="source" href="https://m.ithome.com/html/863114.htm" rel="noopener noreferrer" target="_blank" title="奇瑞星途星纪元推送 EXEED OS 2.6.0 与 1.6.0 双版本升级，高德 810 版本、猎鹰 700 辅助驾驶 - IT之家">[27]</a></td>
+</tr>
+<tr>
+<td>小鹏 P7、P7i</td>
+<td>2021 年 P7 的导航与驾驶辅助状态显示，2023 年 P7i 4.3.0 的灯时和等待轮次，有不同的公告与版本</td>
+<td>P7i 显示倒计时的说明没有交代是否写入规划模块。<a class="source" href="https://www.xiaopeng.com/news/company_news/3753.html" rel="noopener noreferrer" target="_blank" title="全球首家量产车搭载SR智能辅助驾驶环境模拟显示 高德第三代导航赋能小鹏汽车NGP-小鹏汽车官网">[28]</a> <a class="source" href="https://bbs.xiaopeng.com/article/1843187" rel="noopener noreferrer" target="_blank" title="P7i 4.3.0 更新说明 | 小鹏汽车 在线社区">[29]</a></td>
+</tr>
+<tr>
+<td>蔚来 ET9</td>
+<td>高德导航 SDK 810 的联合发布中列无灯路口、弯道盲区会车提示</td>
+<td>需另查逐批推送与其他车型扩展。<a class="source" href="https://www.crsa.net/news/article/10284" rel="noopener noreferrer" target="_blank" title="高德地图联合蔚来发布全域车道级导航 - 中国道路交通安全网">[30]</a></td>
+</tr>
+<tr>
+<td>大众 ID.UNYX 07</td>
+<td>大众中国科技、CARIAD 中国和小鹏共同开发电子电气架构，支持整车远程升级</td>
+<td>架构合作没有拆出导航运营商和最终软件发布人。<a class="source" href="https://www.volkswagen-group.com/en/press-releases/volkswagen-group-china-starts-production-of-its-first-locally-developed-zonal-electronic-architecture-20144" rel="noopener noreferrer" target="_blank" title="First locally developed zonal electronic architecture">[31]</a> <a class="source" href="https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-and-volkswagen-group-announce-entry-framework-agreement-ee" rel="noopener noreferrer" target="_blank" title="XPENG and the Volkswagen Group Announce Entry into the Framework Agreement on E/E Architecture Technical Collabo…">[32]</a></td>
+</tr>
+<tr>
+<td>宝马 iX3 长轴距版</td>
+<td>与高德合作开发导航，语音助手涉及阿里及 DeepSeek</td>
+<td>不同应用的供应方分开披露，未见语音模型控制驾驶动作。<a class="source" href="https://newsroom.bmwgroup.com/global/bmw-ix3-long-wheelbase-advances-toward-world-premiere" rel="noopener noreferrer" target="_blank" title="BMW iX3 Long Wheelbase Advances Toward World Premiere">[33]</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="topic-4">集成商买了什么，谁有软件权利</h2>
+<p>斑马 2026 年申请文件分别列出几种合同关系。</p>
+<ul>
+<li><strong>向整车厂指定的一级供应商供货。</strong> 匿名客户 C 整合斑马的软件和语音服务后再交给车企。另一个客户 D 是智能交通项目协调方，委托斑马做路测、云测和软件服务。客户代号仅在本文件的相应表内有效。<a class="source" href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=178" rel="noopener noreferrer" target="_blank" title="斑马智能 港交所上市申请版本（2026-03-18） · 第 178 页">[34]</a></li>
+<li><strong>向专业企业买模块。</strong> 语音供应商保留模块权利，斑马负责接入车控和多乘员功能，按装车部署产品数付版税。另一家供应商提供通信数据，由斑马设计车用服务包。<a class="source" href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=182" rel="noopener noreferrer" target="_blank" title="斑马智能 港交所上市申请版本（2026-03-18） · 第 182 页">[35]</a></li>
+<li><strong>系统开发、许可和持续服务分开收款。</strong> 定制软件在验收时确认，按车使用权在车辆下线时确认，持续服务按期间确认，部分平台交易收取订单佣金。<a class="source" href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=331" rel="noopener noreferrer" target="_blank" title="斑马智能 港交所上市申请版本（2026-03-18） · 第 331 页">[36]</a> <a class="source" href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=332" rel="noopener noreferrer" target="_blank" title="斑马智能 港交所上市申请版本（2026-03-18） · 第 332 页">[37]</a></li>
+</ul>
+<p>该文件同时记录 2025 年采购数据服务 1,833.6 万元，供应商 E 提供的数据包括车辆评估用保险信息。将整笔金额记为交通路况采购会误读项目。<a class="source" href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=181" rel="noopener noreferrer" target="_blank" title="斑马智能 港交所上市申请版本（2026-03-18） · 第 181 页">[38]</a> <a class="source" href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=182" rel="noopener noreferrer" target="_blank" title="斑马智能 港交所上市申请版本（2026-03-18） · 第 182 页">[35]</a></p>
+<h2 id="topic-5">一辆车的联网服务有几种时钟</h2>
+<p>奔驰在华服务说明把同一车机中的业务分别列出。<strong>两次采集之间隔多久</strong>取决于采用哪项功能。这里列的是条款约定的采集条件，实际成功传输还要看车辆端和平台端的日志。<a class="source" href="https://asset.prod.cms.mercedes-benz.com.cn/dots-oneweb/PDF/digital-service/M_Bc_Privacy_Notice_25_03_CHN_chn_1_b7f814d7df.pdf#page=8" rel="noopener noreferrer" target="_blank" title="奔驰在华车载互联服务说明（含Car-to-X和C-V2X） · 第 8 页">[39]</a> <a class="source" href="https://asset.prod.cms.mercedes-benz.com.cn/dots-oneweb/PDF/digital-service/M_Bc_Privacy_Notice_25_03_CHN_chn_1_b7f814d7df.pdf#page=9" rel="noopener noreferrer" target="_blank" title="奔驰在华车载互联服务说明（含Car-to-X和C-V2X） · 第 9 页">[40]</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>功能</th>
+<th>服务方或信息来源</th>
+<th>何时采集或检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>附近实时路况</td>
+<td>奔驰实时路况服务</td>
+<td>每两分钟采集位置，用户可取消激活</td>
+</tr>
+<tr>
+<td>在线导航</td>
+<td>奔驰与高德软件</td>
+<td>使用在线导航期间，每 120 秒或距离变化超过 1,200 米采集位置</td>
+</tr>
+<tr>
+<td>续航范围</td>
+<td>车辆电量和位置</td>
+<td>每 60 秒或位置变化超过 50 米</td>
+</tr>
+<tr>
+<td>地图更新</td>
+<td>对照车辆识别代号和省级区域</td>
+<td>每 3 至 7 天检查更新</td>
+</tr>
+<tr>
+<td>交通限行</td>
+<td>奔驰与北京世纪高通</td>
+<td>根据车牌、位置等显示限行区域，未见同样的周期说明</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>导航用实时路况选路线</strong>和<strong>车主在地图上看实时路况</strong>也可对应不同权益。特斯拉中国支持页说明，新车从首次交付起可免费使用 8 年标准包，保留按实时路况规划路线、行程规划和超充可用情况等功能。高级包增加实时路况地图、卫星地图和车载网络娱乐等功能。展车等从首次投入使用起算。<a class="source" href="https://www.tesla.cn/support/connectivity" rel="noopener noreferrer" target="_blank" title="车载娱乐服务包 | 特斯拉中国">[41]</a></p>
+<p>自 2025 年 10 月 1 日起，Model 3 和 Model Y 新车订单可在交付前选购高级包，1 年 118 元、2 年 208 元。交付后可按月订阅，9.99 元每月，到期自动续订。这个组合售价无法直接拆出路况采购成本。只统计高级包订户，也会漏掉使用实时路况规划路线的标准包用户。<a class="source" href="https://www.tesla.cn/support/1-year-premium-connectivity" rel="noopener noreferrer" target="_blank" title="高级车载娱乐服务年包 | 特斯拉中国">[42]</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>车型或服务</th>
+<th>官方资料中能区分的权益</th>
+<th>核对实际使用时还要查什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>沃尔沃全新 XC70</td>
+<td>在华配置表所列五个版本均列 5G 网络，媒体数据流量免费 4 年，远程服务和远程软件更新另列。东软在年报中将 XC70 列入 4G T-Box 与 5G Box 合并名单。<a class="source" href="https://www.volvocars.com.cn/files/cs/v3/assets/blt0feaa88e629251fc/blt9a6e0ae182d4985b/69d8b3a93550687fbfbd9e11/XC70_Brochure.pdf?branch=prod_alias#page=28" rel="noopener noreferrer" target="_blank" title="XC70 Brochure · 第 28 页">[43]</a> <a class="source" href="https://static.cninfo.com.cn/finalpage/2026-04-23/1225153302.PDF#page=19" rel="noopener noreferrer" target="_blank" title="东软集团股份有限公司2025年年度报告 · 第 19 页">[44]</a></td>
+<td>四年期针对媒体流量。要确定某批车的终端供应商、通信版本和到期后的远程服务，仍需匹配配置和合同</td>
+</tr>
+<tr>
+<td>宝马互联驾驶</td>
+<td>增强型组合中有远程车控、实时路况、在线语音和地图更新等。<a class="source" href="https://myprofile.bmw.com.cn/api/gateway/views/legal-documents/service-agreement-zh_CN.html" rel="noopener noreferrer" target="_blank" title="宝马互联驾驶服务条款和条件">[45]</a></td>
+<td>按生产年份、配置及订阅组合确认单项功能</td>
+</tr>
+<tr>
+<td>上汽通用安吉星</td>
+<td>适用于 2017 年 1 月 1 日起搭载安吉星系统新车的历史说明列出车内激活流程，基础服务五年，多项增值服务首年提供。<a class="source" href="https://www.onstar.com.cn/portal/ZH/index/owner-service.html" rel="noopener noreferrer" target="_blank" title="车主服务">[46]</a></td>
+<td>新批次应另查当期权益</td>
+</tr>
+</tbody>
+</table></div>
+<p>长安车主支持页把“增值服务不可用”拆成几种检查。先看有效期，再核车机到通信盒的连接，并分别测试在线地图和语音查询。车主说“上不了网”时，仅凭这一项反馈，无法判定通信盒是否仍能传输车辆数据。<a class="source" href="https://family.iov.changan.com.cn/wiki/thread/view?tid=1126365397563088896" rel="noopener noreferrer" target="_blank" title="车联网售后常见问题及解决方案">[47]</a></p><section class="sources"><h2 id="sources">资料来源</h2><ol><li><a href="https://etp.dfmc.com.cn/tbgs/014009/20251121/b5a63466-8676-48b7-a2b9-81efc3836cd8.html" rel="noopener noreferrer" target="_blank">东风采购 2025-11-21 直接采购项目批前公示— 2026年CVMP RUN运维服务项目</a></li><li><a href="https://etp.dfmc.com.cn/tbgs/014009/20251209/b34640b3-a7b7-4932-8dd1-8fc03192b5b7.html" rel="noopener noreferrer" target="_blank">东风采购 2025-12-09 直接采购项目批前公示—2026年NTSP平台运营及运维服务项目</a></li><li><a href="https://etp.dfmc.com.cn/jyxx/004001/004001001/20260727/d635da40-25f4-4f19-8056-82ffc2f5a6cf.html" rel="noopener noreferrer" target="_blank">东风采购 2026-07-27 cvmp车联网平台自建项目</a></li><li><a href="https://etp.dfmc.com.cn/jyxx/004002/004002001/20261218/5c5803fe-d866-482a-b7af-260fb8958d21.html" rel="noopener noreferrer" target="_blank">东风采购 2026-12-18 2027年车联网运营与运维服务采购项目</a></li><li><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092200012_c.pdf#page=261" rel="noopener noreferrer" target="_blank">博泰车联网 招股章程（2025-09-22） · 第 261 页</a></li><li><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092200012_c.pdf#page=262" rel="noopener noreferrer" target="_blank">博泰车联网 招股章程（2025-09-22） · 第 262 页</a></li><li><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092200012_c.pdf#page=263" rel="noopener noreferrer" target="_blank">博泰车联网 招股章程（2025-09-22） · 第 263 页</a></li><li><a href="https://developer.huawei.com/consumer/cn/doc/App/ins-0000001064954596" rel="noopener noreferrer" target="_blank">华为开发者联盟 车机应用市场业务介绍及接入要求</a></li><li><a href="https://developer.huawei.com/consumer/cn/doc/HiCar-Guides/carengine-0000001195195891/" rel="noopener noreferrer" target="_blank">华为开发者联盟 HiCar开放能力与架构原理</a></li><li><a href="https://iov-www.cdn.bcebos.com/chelianwang%2F%E7%99%BE%E5%BA%A6%E8%BD%A6%E8%BD%BD%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%99%BD%E7%9A%AE%E4%B9%A6_v1.0.pdf#page=41" rel="noopener noreferrer" target="_blank">百度车载小程序白皮书（页眉 v2.0） · 第 41 页</a></li><li><a href="https://iov-www.cdn.bcebos.com/chelianwang%2F%E7%99%BE%E5%BA%A6%E8%BD%A6%E8%BD%BD%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%99%BD%E7%9A%AE%E4%B9%A6_v1.0.pdf#page=56" rel="noopener noreferrer" target="_blank">百度车载小程序白皮书（页眉 v2.0） · 第 56 页</a></li><li><a href="https://developer.cloud.tencent.com/news/649070" rel="noopener noreferrer" target="_blank">腾讯车联TAI3.0发布 两个车载APP助力车企构建生态车联网 - 腾讯云开发者社区-腾讯云</a></li><li><a href="https://cloud.baidu.com/solution/vehicle.html" rel="noopener noreferrer" target="_blank">车路协同 TLI 数据服务解决方案-百度智能云</a></li><li><a href="https://lbsyun.baidu.com/docs/webapi?title=lamp_service%2Fcountlight%2Fbase" rel="noopener noreferrer" target="_blank">服务概览 | 红绿灯倒计时 | 百度地图开放平台文档中心</a></li><li><a href="https://a.amap.com/lbs/static/unzip/iOS_Navi_Doc/interface_a_map_navi_drive_manager.html" rel="noopener noreferrer" target="_blank">高德地图SDK(导航): AMapNaviDriveManager Class Reference</a></li><li><a href="https://etp.dfmc.com.cn/tbgs/014019/20261028/a722d1a9-c67a-4fed-9dbc-6a84b8701736.html" rel="noopener noreferrer" target="_blank">东风采购 2026-10-28 直接采购项目批前公示-智驾APK百度车道级及SR开发项目</a></li><li><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=30" rel="noopener noreferrer" target="_blank">中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 30 页</a></li><li><a href="https://aito.auto/dam/content/dam/aito/cn/service/pdf/260930/%E9%97%AE%E7%95%8CM6%E7%BA%AF%E7%94%B5%E7%89%88%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf#page=28" rel="noopener noreferrer" target="_blank">问界 M6 纯电版使用说明书 · 第 28 页</a></li><li><a href="https://www.ruqimobility.com/news-center/details/102" rel="noopener noreferrer" target="_blank">广州成为全国首个车联网常态化运营车辆规模破万城市，如祺出行贡献超九成</a></li><li><a href="https://opc.gwm.com.cn/" rel="noopener noreferrer" target="_blank">长城汽车众创平台</a></li><li><a href="https://open.sda.changan.com.cn/" rel="noopener noreferrer" target="_blank">长安开发者平台</a></li><li><a href="https://developer.zeekrlife.com/" rel="noopener noreferrer" target="_blank">极氪开放平台</a></li><li><a href="https://www.gac-toyota.com.cn/vehicle/detail/boz-7" rel="noopener noreferrer" target="_blank">铂智7 - 广汽丰田官方网站</a></li><li><a href="https://www.gac-toyota.com.cn/minisite/Campaigns/bozhi7Table?module=700maxjhldb" rel="noopener noreferrer" target="_blank">铂智7配置</a></li><li><a href="https://www.exeedcars.com/world/news/690549283557445.html" rel="noopener noreferrer" target="_blank">星途星纪元OTA焕新发布会：一次升级，N种惊喜！解锁更智能的出行伙伴_EXEED星途汽车官网</a></li><li><a href="https://www.exeedcars.com/world/news/692717960536133.html" rel="noopener noreferrer" target="_blank">星途星纪元ES纯电和增程迎来重磅OTA升级 智能辅助驾驶与智能座舱再焕新_EXEED星途汽车官网</a></li><li><a href="https://m.ithome.com/html/863114.htm" rel="noopener noreferrer" target="_blank">奇瑞星途星纪元推送 EXEED OS 2.6.0 与 1.6.0 双版本升级，高德 810 版本、猎鹰 700 辅助驾驶 - IT之家</a></li><li><a href="https://www.xiaopeng.com/news/company_news/3753.html" rel="noopener noreferrer" target="_blank">全球首家量产车搭载SR智能辅助驾驶环境模拟显示 高德第三代导航赋能小鹏汽车NGP-小鹏汽车官网</a></li><li><a href="https://bbs.xiaopeng.com/article/1843187" rel="noopener noreferrer" target="_blank">P7i 4.3.0 更新说明 | 小鹏汽车 在线社区</a></li><li><a href="https://www.crsa.net/news/article/10284" rel="noopener noreferrer" target="_blank">高德地图联合蔚来发布全域车道级导航 - 中国道路交通安全网</a></li><li><a href="https://www.volkswagen-group.com/en/press-releases/volkswagen-group-china-starts-production-of-its-first-locally-developed-zonal-electronic-architecture-20144" rel="noopener noreferrer" target="_blank">First locally developed zonal electronic architecture</a></li><li><a href="https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-and-volkswagen-group-announce-entry-framework-agreement-ee" rel="noopener noreferrer" target="_blank">XPENG and the Volkswagen Group Announce Entry into the Framework Agreement on E/E Architecture Technical Collabo…</a></li><li><a href="https://newsroom.bmwgroup.com/global/bmw-ix3-long-wheelbase-advances-toward-world-premiere" rel="noopener noreferrer" target="_blank">BMW iX3 Long Wheelbase Advances Toward World Premiere</a></li><li><a href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=178" rel="noopener noreferrer" target="_blank">斑马智能 港交所上市申请版本（2026-03-18） · 第 178 页</a></li><li><a href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=182" rel="noopener noreferrer" target="_blank">斑马智能 港交所上市申请版本（2026-03-18） · 第 182 页</a></li><li><a href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=331" rel="noopener noreferrer" target="_blank">斑马智能 港交所上市申请版本（2026-03-18） · 第 331 页</a></li><li><a href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=332" rel="noopener noreferrer" target="_blank">斑马智能 港交所上市申请版本（2026-03-18） · 第 332 页</a></li><li><a href="https://www1.hkexnews.hk/app/sehk/2026/108316/documents/sehk26031800037_c.pdf#page=181" rel="noopener noreferrer" target="_blank">斑马智能 港交所上市申请版本（2026-03-18） · 第 181 页</a></li><li><a href="https://asset.prod.cms.mercedes-benz.com.cn/dots-oneweb/PDF/digital-service/M_Bc_Privacy_Notice_25_03_CHN_chn_1_b7f814d7df.pdf#page=8" rel="noopener noreferrer" target="_blank">奔驰在华车载互联服务说明（含Car-to-X和C-V2X） · 第 8 页</a></li><li><a href="https://asset.prod.cms.mercedes-benz.com.cn/dots-oneweb/PDF/digital-service/M_Bc_Privacy_Notice_25_03_CHN_chn_1_b7f814d7df.pdf#page=9" rel="noopener noreferrer" target="_blank">奔驰在华车载互联服务说明（含Car-to-X和C-V2X） · 第 9 页</a></li><li><a href="https://www.tesla.cn/support/connectivity" rel="noopener noreferrer" target="_blank">车载娱乐服务包 | 特斯拉中国</a></li><li><a href="https://www.tesla.cn/support/1-year-premium-connectivity" rel="noopener noreferrer" target="_blank">高级车载娱乐服务年包 | 特斯拉中国</a></li><li><a href="https://www.volvocars.com.cn/files/cs/v3/assets/blt0feaa88e629251fc/blt9a6e0ae182d4985b/69d8b3a93550687fbfbd9e11/XC70_Brochure.pdf?branch=prod_alias#page=28" rel="noopener noreferrer" target="_blank">XC70 Brochure · 第 28 页</a></li><li><a href="https://static.cninfo.com.cn/finalpage/2026-04-23/1225153302.PDF#page=19" rel="noopener noreferrer" target="_blank">东软集团股份有限公司2025年年度报告 · 第 19 页</a></li><li><a href="https://myprofile.bmw.com.cn/api/gateway/views/legal-documents/service-agreement-zh_CN.html" rel="noopener noreferrer" target="_blank">宝马互联驾驶服务条款和条件</a></li><li><a href="https://www.onstar.com.cn/portal/ZH/index/owner-service.html" rel="noopener noreferrer" target="_blank">车主服务</a></li><li><a href="https://family.iov.changan.com.cn/wiki/thread/view?tid=1126365397563088896" rel="noopener noreferrer" target="_blank">车联网售后常见问题及解决方案</a></li></ol></section><div class="foot"><a href="industry-search.html">全部数据与案例</a> · <a href="industry-av.html">智驾产业总览</a> · <a href="industry-net-4.html">下一专题　交通信息上车</a></div></div></article></main></div>
+</body>
+</html>

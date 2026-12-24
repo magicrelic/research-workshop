@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>4.1 跟驰换道 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><style>.body .cite{font-size:1rem;white-space:nowrap;margin-left:.16em}
+.group[aria-current]{background:#e5eef6;color:var(--blue);box-shadow:inset 3px 0 var(--blue)}
+.body .numeric :is(th,td){min-width:0;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.body .numeric th:first-child{text-align:left;min-width:6em}
+.body .data-section{margin:20px 0 28px}
+.body .data-section>h4,.body .data-section>h5{margin:0 0 12px;color:var(--blue);font-size:1.05rem;line-height:1.6;font-weight:650}
+.body .numeric td:last-child{font-weight:650;color:var(--teal)}
+.body .distance :is(th,td){font-size:clamp(13px,1.06vw,16px);padding-inline:clamp(5px,.65vw,12px)}
+.body .distance thead th:last-child{white-space:normal;width:9em}
+.delay{max-width:1000px;margin:24px auto;text-align:center;font-variant-numeric:tabular-nums}
+.delay figcaption{font-weight:650;font-size:1.1em}
+.delay svg{width:100%;text-anchor:middle;fill:#415d73;font:16px var(--sans)}
+.delay fieldset,.delay .key{display:inline-flex;gap:12px;align-items:center;margin:16px 12px;border:none;padding:0}
+.delay input{accent-color:var(--blue);margin:0 -7px 0 0}
+.delay label{cursor:pointer}
+.delay legend{float:left;margin-right:12px;color:var(--muted)}
+.delay .key span:before{content:"";display:inline-block;width:.82em;height:.82em;margin-right:.4em;background:#225c86}
+.delay .key span+span:before{background:#087565}
+.delay:has(#peak:checked) .when-3,.delay:has(#off:checked) .when-1{display:none}
+.following:has(#wide:checked) .w30,.following:has(#narrow:checked) .w60{display:none}
+
+.delay svg text{stroke:white;stroke-width:3.5px;paint-order:stroke fill}
+
+.routing .allocations{display:flex;flex-wrap:wrap;gap:8px 22px;margin:20px 0;border-bottom:1px solid var(--line)}
+.routing button{background:transparent;padding:6px 2px;border:none;color:var(--blue);border-bottom:3px solid transparent}
+.routing button[aria-pressed=true]{border-bottom-color:var(--teal);color:var(--teal);font-weight:700}
+.routing input{width:min(44%,420px);accent-color:var(--teal);vertical-align:middle;margin:0 12px}
+.routing output{font-variant-numeric:tabular-nums;color:var(--teal);font-weight:650}
+.body .routing th{white-space:normal}
+</style><style>.body .behavior-section{
+  --human:#bc353b;--auto:#007563;--total:#245c91;
+  --axis:#4d6474;--grid:#dce6eb;--guide:#b8cbd4;
+  margin:24px 0 44px;font-variant-numeric:tabular-nums
+}
+.body .behavior-section:target,.body .behavior-section figure:target{background:transparent}
+.body .behavior-section h2{font-size:clamp(22px,1.75vw,27px);margin:0 0 20px;line-height:1.45}
+.body .behavior-section figure{margin:0;min-width:0;padding:0;break-inside:avoid}
+.body .behavior-section figure:target figcaption{color:var(--auto)}
+.behavior-section figcaption{font-size:clamp(19px,1.6vw,22px);font-weight:700;line-height:1.5}
+.body .behavior-section figure+figure{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.body .behavior-section :is(.readout,.interpretation){margin:9px 0 0;max-width:none;color:var(--muted);font-size:16px;line-height:1.75}
+.body .behavior-section .interpretation{color:var(--ink)}
+.behavior-section .plot-key{display:flex;align-items:center;flex-wrap:wrap;gap:4px 22px;margin:10px 0 6px;font-size:15px;color:var(--axis)}
+.behavior-section .plot-key:not(.pair-key) span:first-child{margin-right:auto}
+.behavior-section .plot-key span{white-space:nowrap}
+.behavior-section .series-key{justify-content:flex-end;gap:5px 25px;margin-bottom:0}
+.behavior-section .plot-wrap{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.behavior-section svg{display:block;width:100%;min-width:890px;height:auto;fill:var(--ink);font:16px var(--sans);font-variant-numeric:tabular-nums}
+.behavior-section :is(.grid,.zero,.split,.stem,.guide,.trace){fill:none;stroke:var(--grid);stroke-width:1;vector-effect:non-scaling-stroke}
+.behavior-section .zero{stroke:#536e83;stroke-width:1.8}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .zero{stroke:var(--human)}
+.behavior-section :is(.axis,.baseline,.sample-name){font-weight:650;font-size:17px}
+.behavior-section :is(.tick,.original,.unit,.category){fill:var(--axis)}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .baseline{fill:var(--human)}
+.behavior-section .unit{font-size:15px}
+.behavior-section .category{font-weight:500}
+.behavior-section .split{stroke-dasharray:4 5;stroke:var(--guide)}
+.behavior-section .sample{cursor:pointer;color:var(--axis)}
+.body .behavior-section .auto{color:var(--auto)}
+.body .behavior-section .human{color:var(--human)}
+.body .behavior-section .total{color:var(--total)}
+.behavior-section text:is(.auto,.human,.total),.behavior-section .pair-name{fill:currentColor;font-weight:600}
+.behavior-section .pair-name{font-size:18px}
+.behavior-section .pair-key{justify-content:flex-end;font-size:16px;font-weight:600}
+.body .behavior-section .network-note{border-left:3px solid var(--total);padding:5px 12px;background:#f1f6fa}
+.body .behavior-section .network-note strong{color:var(--total)}
+.behavior-section .target{fill:transparent}
+.behavior-section .sample:is(:hover,:focus-visible) .target{fill:var(--blue);fill-opacity:.055}
+.behavior-section .sample .stem{stroke:currentColor;stroke-width:2;stroke-opacity:.5}
+.behavior-section .symbol{fill:currentColor;stroke:#fff;stroke-width:1.4}
+.behavior-section .symbol.open{fill:white;stroke:currentColor;stroke-width:2.6}
+.behavior-section .value{font-weight:700;font-size:17px;fill:currentColor;stroke:#fff;stroke-width:4px;paint-order:stroke fill;stroke-linejoin:round}
+.behavior-section .citation,.behavior-section .series-link b{fill:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.behavior-section .sample:hover .sample-name{fill:var(--auto)}
+.behavior-section .series-link{display:inline-flex;align-items:center;gap:6px;font-weight:600;text-decoration:none;white-space:nowrap}
+.behavior-section .series-link:hover{text-decoration:underline}
+.behavior-section .series-link i{height:0;width:36px;border-top:3px solid;position:relative}
+.behavior-section .series-link i:before{content:"";position:absolute;top:-7px;left:12px;width:11px;height:11px;background:currentColor;border-radius:50%}
+.behavior-section .human i:before{border-radius:0}
+.behavior-section .discrete i{border-color:transparent;width:16px}
+.behavior-section .discrete i:before{left:2px}
+.behavior-section .trace{stroke:currentColor;stroke-width:2.8;stroke-linejoin:round}
+.behavior-section .curve{pointer-events:none}
+.behavior-section .probe{cursor:crosshair}
+.behavior-section .guide{visibility:hidden;stroke:#37748c;stroke-opacity:.55;stroke-dasharray:4 4}
+.behavior-section .active .guide{visibility:visible}
+.behavior-section .rate-values{display:flex;justify-content:center;align-items:baseline;gap:8px 30px;flex-wrap:wrap;padding:10px 15px;background:#edf5f8;font-size:16px}
+.behavior-section .rate-values b{font-size:18px;margin-left:4px}
+.body .evidence-refs{list-style:none;margin:0;padding:0}
+.body .evidence-refs li{display:grid;grid-template-columns:42px 1fr auto;gap:10px;align-items:baseline;max-width:none;margin:0;padding:16px 10px;border-top:1px solid var(--line);font-size:16px;line-height:1.7}
+.body .evidence-refs li:target{background:#eaf5f2;box-shadow:inset 3px 0 var(--auto)}
+.body .evidence-refs p{max-width:none;color:var(--muted);margin:3px 0 0}
+.behavior-section .ref-no{color:var(--blue);font-weight:700}
+.behavior-section .ref-back{display:grid;gap:5px;min-width:6em;text-align:right;white-space:nowrap}
+@media(max-width:760px){
+  .body .evidence-refs li{grid-template-columns:32px 1fr;padding:14px 4px}
+  .behavior-section .ref-back{grid-column:2;display:flex;gap:16px}
+  .behavior-section .plot-key{gap:5px 15px}
+}
+.org-status{display:inline-block;margin-right:12px;padding:3px 9px;border-radius:3px;font-size:14px;line-height:1.55;font-weight:650;vertical-align:2px;white-space:nowrap}
+.org-status.field{color:#086451;background:#dcf3eb}
+.org-status.sim{color:#854409;background:#fff0d6}
+.org-status.use{color:#265a87;background:#e4effc}
+.evidence-badge rect{fill:#dcf3eb}
+.evidence-badge text{fill:#086451;font-size:16px;font-weight:650}
+</style>
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group selected" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html" aria-current="page">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading evolution-history "><article>
+<header class="intro"><p class="location">第四章　运行侧</p><h1>4.1 跟驰换道</h1></header>
+<div class="body"><section class="behavior-section" id="without-penetration">
+<h2>4.1.1 不区分渗透率，比较跟驰均速和换道效率</h2>
+
+    <figure id="speed-points">
+      <figcaption>跟驰均速（智驾车速相对人驾车速）</figcaption>
+      <div class="plot-key"><span><b class="human">红线为人驾基准</b>，线上方表示智驾更快。</span><span>● 差异显著</span><span>○ 差异不显著</span><span>◆ 未检验或未报告显著性</span></div><div class="plot-wrap"><svg viewBox="0 0 1120 484" role="group" aria-label="跟驰均速增幅（%），零线上方表示智驾更快" xmlns="http://www.w3.org/2000/svg"><text x="0.00" y="25.00" class="axis" text-anchor="start">跟驰均速增幅（%）</text><path class="grid" d="M132.00 264.00L1106.00 264.00"/><text x="118.00" y="270.00" class="tick" text-anchor="end">−12</text><path class="grid" d="M132.00 212.25L1106.00 212.25"/><text x="118.00" y="218.25" class="tick" text-anchor="end">−8</text><path class="grid" d="M132.00 160.50L1106.00 160.50"/><text x="118.00" y="166.50" class="tick" text-anchor="end">−4</text><path class="zero" d="M132.00 108.75L1106.00 108.75"/><text x="118.00" y="114.75" class="baseline" text-anchor="end">0</text><path class="grid" d="M132.00 57.00L1106.00 57.00"/><text x="118.00" y="63.00" class="tick" text-anchor="end">4</text><text x="118.00" y="329.00" class="axis" text-anchor="end">跟驰样本</text><path class="grid" d="M132.00 375.00L1106.00 375.00"/><text x="123.00" y="403.00" class="unit human" text-anchor="end">人驾（km/h）</text><text x="123.00" y="433.00" class="unit auto" text-anchor="end">智驾（km/h）</text><path class="grid" d="M136.00 342.00L615.00 342.00"/><text x="375.50" y="365.00" class="category" text-anchor="middle">试验场恒速跟驰 · L1</text><g class="evidence-badge"><rect x="341.50" y="450" width="68" height="28" rx="3"/><text x="375.50" y="470.00" class="" text-anchor="middle">试验场</text></g><a class="sample auto" href="#ref-1" aria-label="试验场恒速跟驰 · L1，Model 3，跟驰均速增幅 +0.03%，人驾 58.82 km/h，智驾 58.84 km/h。查看文献 [1]"><title>试验场恒速跟驰 · L1，Model 3，跟驰均速增幅 +0.03%，人驾 58.82 km/h，智驾 58.84 km/h。查看文献 [1]</title><rect class="target" x="134.00" width="117.75" y="34" height="302"/><path class="stem" d="M192.88 108.75L192.88 108.36"/><path class="symbol" d="M192.88 100.36l8 8 -8 8 -8 -8Z"/><text x="192.88" y="93.36" class="value" text-anchor="middle">+0.03%</text><text x="192.88" y="305.00" class="sample-name" text-anchor="middle">Model 3</text><text x="192.88" y="329.00" class="citation" text-anchor="middle">[1]</text><text x="192.88" y="403.00" class="original human" text-anchor="middle">58.82</text><text x="192.88" y="433.00" class="original auto" text-anchor="middle">58.84</text></a><a class="sample auto" href="#ref-1" aria-label="试验场恒速跟驰 · L1，BMW X5，跟驰均速增幅 +0.44%，人驾 58.60 km/h，智驾 58.86 km/h。查看文献 [1]"><title>试验场恒速跟驰 · L1，BMW X5，跟驰均速增幅 +0.44%，人驾 58.60 km/h，智驾 58.86 km/h。查看文献 [1]</title><rect class="target" x="255.75" width="117.75" y="34" height="302"/><path class="stem" d="M314.62 108.75L314.62 103.03"/><path class="symbol" d="M314.62 95.03l8 8 -8 8 -8 -8Z"/><text x="314.62" y="88.03" class="value" text-anchor="middle">+0.44%</text><text x="314.62" y="305.00" class="sample-name" text-anchor="middle">BMW X5</text><text x="314.62" y="329.00" class="citation" text-anchor="middle">[1]</text><text x="314.62" y="403.00" class="original human" text-anchor="middle">58.60</text><text x="314.62" y="433.00" class="original auto" text-anchor="middle">58.86</text></a><a class="sample auto" href="#ref-1" aria-label="试验场恒速跟驰 · L1，Audi A6，跟驰均速增幅 −0.51%，人驾 59.16 km/h，智驾 58.85 km/h。查看文献 [1]"><title>试验场恒速跟驰 · L1，Audi A6，跟驰均速增幅 −0.51%，人驾 59.16 km/h，智驾 58.85 km/h。查看文献 [1]</title><rect class="target" x="377.50" width="117.75" y="34" height="302"/><path class="stem" d="M436.38 108.75L436.38 115.37"/><path class="symbol" d="M436.38 107.37l8 8 -8 8 -8 -8Z"/><text x="436.38" y="141.37" class="value" text-anchor="middle">−0.51%</text><text x="436.38" y="305.00" class="sample-name" text-anchor="middle">Audi A6</text><text x="436.38" y="329.00" class="citation" text-anchor="middle">[1]</text><text x="436.38" y="403.00" class="original human" text-anchor="middle">59.16</text><text x="436.38" y="433.00" class="original auto" text-anchor="middle">58.85</text></a><a class="sample auto" href="#ref-1" aria-label="试验场恒速跟驰 · L1，奔驰 A级，跟驰均速增幅 −0.43%，人驾 59.09 km/h，智驾 58.84 km/h。查看文献 [1]"><title>试验场恒速跟驰 · L1，奔驰 A级，跟驰均速增幅 −0.43%，人驾 59.09 km/h，智驾 58.84 km/h。查看文献 [1]</title><rect class="target" x="499.25" width="117.75" y="34" height="302"/><path class="stem" d="M558.12 108.75L558.12 114.32"/><path class="symbol" d="M558.12 106.32l8 8 -8 8 -8 -8Z"/><text x="558.12" y="140.32" class="value" text-anchor="middle">−0.43%</text><text x="558.12" y="305.00" class="sample-name" text-anchor="middle">奔驰 A级</text><text x="558.12" y="329.00" class="citation" text-anchor="middle">[1]</text><text x="558.12" y="403.00" class="original human" text-anchor="middle">59.09</text><text x="558.12" y="433.00" class="original auto" text-anchor="middle">58.84</text></a><path class="grid" d="M623.00 342.00L980.25 342.00"/><text x="801.62" y="365.00" class="category" text-anchor="middle">按前车速度轨迹匹配</text><g class="evidence-badge"><rect x="759.62" y="450" width="84" height="28" rx="3"/><text x="801.62" y="470.00" class="" text-anchor="middle">道路实测</text></g><path class="split" d="M619.00 46.00L619.00 335.00"/><a class="sample auto" href="#ref-2" aria-label="按前车速度轨迹匹配，TGSIM，跟驰均速增幅 −2.4%，p = 0.695，人驾 26.06 km/h，智驾 25.43 km/h。查看文献 [2]"><title>按前车速度轨迹匹配，TGSIM，跟驰均速增幅 −2.4%，p = 0.695，人驾 26.06 km/h，智驾 25.43 km/h。查看文献 [2]</title><rect class="target" x="621.00" width="117.75" y="34" height="302"/><path class="stem" d="M679.88 108.75L679.88 140.03"/><circle class="symbol open" cx="679.88" cy="140.03" r="6"/><text x="679.88" y="166.03" class="value" text-anchor="middle">−2.4%</text><text x="679.88" y="305.00" class="sample-name" text-anchor="middle">TGSIM</text><text x="679.88" y="329.00" class="citation" text-anchor="middle">[2]</text><text x="679.88" y="403.00" class="original human" text-anchor="middle">26.06</text><text x="679.88" y="433.00" class="original auto" text-anchor="middle">25.43</text></a><a class="sample auto" href="#ref-2" aria-label="按前车速度轨迹匹配，Lyft，跟驰均速增幅 −8.6%，p &lt; 0.001，人驾 44.51 km/h，智驾 40.68 km/h。查看文献 [2]"><title>按前车速度轨迹匹配，Lyft，跟驰均速增幅 −8.6%，p &lt; 0.001，人驾 44.51 km/h，智驾 40.68 km/h。查看文献 [2]</title><rect class="target" x="742.75" width="117.75" y="34" height="302"/><path class="stem" d="M801.62 108.75L801.62 219.98"/><circle class="symbol solid" cx="801.62" cy="219.98" r="6"/><text x="801.62" y="245.98" class="value" text-anchor="middle">−8.6%</text><text x="801.62" y="305.00" class="sample-name" text-anchor="middle">Lyft</text><text x="801.62" y="329.00" class="citation" text-anchor="middle">[2]</text><text x="801.62" y="403.00" class="original human" text-anchor="middle">44.51</text><text x="801.62" y="433.00" class="original auto" text-anchor="middle">40.68</text></a><a class="sample auto" href="#ref-2" aria-label="按前车速度轨迹匹配，Waymo，跟驰均速增幅 +0.65%，p = 0.943，人驾 49.51 km/h，智驾 49.83 km/h。查看文献 [2]"><title>按前车速度轨迹匹配，Waymo，跟驰均速增幅 +0.65%，p = 0.943，人驾 49.51 km/h，智驾 49.83 km/h。查看文献 [2]</title><rect class="target" x="864.50" width="117.75" y="34" height="302"/><path class="stem" d="M923.38 108.75L923.38 100.38"/><circle class="symbol open" cx="923.38" cy="100.38" r="6"/><text x="923.38" y="85.38" class="value" text-anchor="middle">+0.65%</text><text x="923.38" y="305.00" class="sample-name" text-anchor="middle">Waymo</text><text x="923.38" y="329.00" class="citation" text-anchor="middle">[2]</text><text x="923.38" y="403.00" class="original human" text-anchor="middle">49.51</text><text x="923.38" y="433.00" class="original auto" text-anchor="middle">49.83</text></a><path class="grid" d="M988.25 342.00L1102.00 342.00"/><text x="1045.12" y="365.00" class="category" text-anchor="middle">城市跟驰 · L3</text><g class="evidence-badge"><rect x="1003.12" y="450" width="84" height="28" rx="3"/><text x="1045.12" y="470.00" class="" text-anchor="middle">道路实测</text></g><path class="split" d="M984.25 46.00L984.25 335.00"/><a class="sample auto" href="#ref-3" aria-label="城市跟驰 · L3，L3Pilot，跟驰均速增幅 −11.0%。查看文献 [3]"><title>城市跟驰 · L3，L3Pilot，跟驰均速增幅 −11.0%。查看文献 [3]</title><rect class="target" x="986.25" width="117.75" y="34" height="302"/><path class="stem" d="M1045.12 108.75L1045.12 251.06"/><circle class="symbol solid" cx="1045.12" cy="251.06" r="6"/><text x="1045.12" y="277.06" class="value" text-anchor="middle">−11.0%</text><text x="1045.12" y="305.00" class="sample-name" text-anchor="middle">L3Pilot</text><text x="1045.12" y="329.00" class="citation" text-anchor="middle">[3]</text><text x="1045.12" y="403.00" class="original human" text-anchor="middle">—</text><text x="1045.12" y="433.00" class="original auto" text-anchor="middle">—</text></a></svg></div>
+      <p class="readout">前四辆车来自同一次试验。TGSIM、Lyft 和 Waymo 来自同一项研究。L3Pilot 只报告相对变化。</p>
+      <p class="interpretation">L3Pilot 的城市跟驰中，智驾均速比人驾低 11%，<a href="waves.html#speed-sd">车速标准差也低 18%</a>。<a href="#ref-3">[3]</a></p>
+    </figure>
+    <figure id="duration-points">
+      <figcaption><span class="org-status field">道路实测</span>换道效率（智驾相对人驾节省的换道时间比例）</figcaption>
+      <p class="readout">换道效率＝（人驾用时 − 智驾用时）÷ 人驾用时。正值表示智驾更快，负值表示智驾更慢。</p>
+      <div class="plot-key"><span><b class="human">红线为人驾基准</b>，线上方表示智驾换道用时更短。</span><span>● 差异显著</span><span>◆ 未检验或未报告显著性</span></div><div class="plot-wrap"><svg viewBox="0 0 1120 516" role="group" aria-label="换道效率，三项研究。I-24 五辆车共用一个横轴位置，横线标示五车均值。" xmlns="http://www.w3.org/2000/svg"><text x="0.00" y="25.00" class="axis" text-anchor="start">换道效率（%）</text><path class="grid" d="M94.00 356.00L1106.00 356.00"/><text x="80.00" y="362.00" class="tick" text-anchor="end">−40</text><path class="grid" d="M94.00 280.00L1106.00 280.00"/><text x="80.00" y="286.00" class="tick" text-anchor="end">−20</text><path class="zero" d="M94.00 204.00L1106.00 204.00"/><text x="80.00" y="210.00" class="baseline" text-anchor="end">0</text><path class="grid" d="M94.00 128.00L1106.00 128.00"/><text x="80.00" y="134.00" class="tick" text-anchor="end">20</text><path class="grid" d="M94.00 52.00L1106.00 52.00"/><text x="80.00" y="58.00" class="tick" text-anchor="end">40</text><path class="grid" d="M94.00 446.00L1106.00 446.00"/><text x="85.00" y="472.00" class="unit human" text-anchor="end">人驾（秒）</text><text x="85.00" y="501.00" class="unit auto" text-anchor="end">智驾（秒）</text><text x="262.00" y="433.00" class="category" text-anchor="middle">L2 · 高速公路辅助换道</text><a class="sample auto" href="#ref-4"><rect class="target" x="97" y="35" width="330" height="408"/><text x="262.00" y="407.00" class="citation" text-anchor="middle">I-24 路试（5 辆车） [4]</text><line class="vehicle-range" x1="262" x2="262" y1="66.24999999999997" y2="176.85714285714283" stroke="currentColor" stroke-opacity=".20" stroke-width="17" stroke-linecap="round"/><path d="M244 146.9888502777312h36" stroke="currentColor" stroke-width="3"/><text x="238.00" y="145.99" class="value" text-anchor="end">均值 +15.0%</text><g><title>A 车，人驾 8.2 秒，智驾 7.4 秒</title><path d="M266.5 166.92682926829275L286 177.92682926829275" stroke="currentColor" stroke-opacity=".68"/><path class="symbol" d="M266.50 161.63l5.3 5.3 -5.3 5.3 -5.3 -5.3Z"/><text x="291.00" y="183.93" class="value" text-anchor="start">A 车 +9.8%</text></g><g><title>B 车，人驾 9.9 秒，智驾 8.9 秒</title><path d="M257.5 165.6161616161616L238 167.6161616161616" stroke="currentColor" stroke-opacity=".68"/><path class="symbol" d="M257.50 160.32l5.3 5.3 -5.3 5.3 -5.3 -5.3Z"/><text x="233.00" y="173.62" class="value" text-anchor="end">B 车 +10.1%</text></g><g><title>C 车，人驾 8.4 秒，智驾 7.8 秒</title><path d="M262 176.85714285714283L238 193.85714285714283" stroke="currentColor" stroke-opacity=".68"/><path class="symbol" d="M262.00 171.56l5.3 5.3 -5.3 5.3 -5.3 -5.3Z"/><text x="233.00" y="199.86" class="value" text-anchor="end">C 车 +7.1%</text></g><g><title>D 车，人驾 8.0 秒，智驾 5.1 秒</title><path d="M262 66.24999999999997L286 66.24999999999997" stroke="currentColor" stroke-opacity=".68"/><path class="symbol" d="M262.00 60.95l5.3 5.3 -5.3 5.3 -5.3 -5.3Z"/><text x="291.00" y="72.25" class="value" text-anchor="start">D 车 +36.3%</text></g><g><title>E 车，人驾 8.5 秒，智驾 7.5 秒</title><path d="M262 159.2941176470588L286 145.2941176470588" stroke="currentColor" stroke-opacity=".68"/><path class="symbol" d="M262.00 153.99l5.3 5.3 -5.3 5.3 -5.3 -5.3Z"/><text x="291.00" y="151.29" class="value" text-anchor="start">E 车 +11.8%</text></g><text x="262.00" y="472.00" class="original human" text-anchor="middle">8.0 ～ 9.9</text><text x="262.00" y="501.00" class="original auto" text-anchor="middle">5.1 ～ 8.9</text></a><path class="split" d="M430.00 45.00L430.00 439.00"/><text x="598.00" y="433.00" class="category" text-anchor="middle">L3 · 城市道路换道</text><a class="sample auto" href="#ref-3"><rect class="target" x="433" y="35" width="330" height="408"/><text x="598.00" y="407.00" class="citation" text-anchor="middle">L3Pilot [3]</text><path class="stem" d="M598.00 204.00L598.00 371.20"/><circle class="symbol solid" cx="598.00" cy="371.20" r="7.5"/><text x="613.00" y="377.20" class="value" text-anchor="start">−44.0%</text><text x="598.00" y="472.00" class="original human" text-anchor="middle">—</text><text x="598.00" y="501.00" class="original auto" text-anchor="middle">—</text></a><path class="split" d="M766.00 45.00L766.00 439.00"/><text x="934.00" y="433.00" class="category" text-anchor="middle">L4 · Waymo 自由换道</text><a class="sample auto" href="#ref-5"><rect class="target" x="769" y="35" width="330" height="408"/><text x="934.00" y="407.00" class="citation" text-anchor="middle">Ali 等 [5]</text><path class="stem" d="M934.00 204.00L934.00 313.49"/><path class="symbol" d="M934.00 305.99l7.5 7.5 -7.5 7.5 -7.5 -7.5Z"/><text x="949.00" y="319.49" class="value" text-anchor="start">−28.8%</text><text x="934.00" y="472.00" class="original human" text-anchor="middle">5.9</text><text x="934.00" y="501.00" class="original auto" text-anchor="middle">7.6</text></a></svg></div>
+      <p class="readout">I-24 路试中，驾驶员发出指令，系统控制车辆横移。五辆车分别与本车人驾时的用时中位数比较。竖线表示五车的取值范围，短横线表示平均值。用时中位数按原图估读。</p>
+      <p class="interpretation">I-24 和 L3Pilot 均只计横移用时，不含寻找空隙的等待时间。前者在高速公路测试，后者在城市道路测试，换道发起条件也不同。Waymo 自由换道统计平均用时。</p>
+    </figure>
+</section>
+
+<section class="behavior-section" id="with-penetration">
+<h2>4.1.2 人驾与智驾的四种跟驰组合</h2>
+
+    <figure id="follow-curves">
+      <figcaption><span class="org-status field">道路实测</span>四种跟驰组合的间距与时距（按前车驾驶方式分组）</figcaption>
+      <p class="readout">先读后车，再读前车。“人跟机”指人驾车跟随开启自适应巡航（ACC）的车，“机跟人”指开启 ACC 的车跟随人驾车。</p>
+      <div class="plot-key pair-key"><span class="human">■ 人驾后车</span><span class="auto">● 智驾后车</span></div>
+      <div class="plot-wrap"><svg viewBox="0 0 1120 336" role="group" aria-label="人跟人、机跟人、人跟机、机跟机的平均净距、平均净时距、后车均速与配对记录数" xmlns="http://www.w3.org/2000/svg"><text x="65.00" y="31.00" class="axis" text-anchor="middle">前车</text><text x="197.00" y="31.00" class="axis" text-anchor="middle">跟驰组合</text><text x="916.00" y="31.00" class="axis" text-anchor="middle">后车均速</text><text x="916.00" y="57.00" class="tick" text-anchor="middle">公里/小时</text><text x="1052.00" y="31.00" class="axis" text-anchor="middle">记录数</text><text x="1052.00" y="57.00" class="tick" text-anchor="middle">条</text><text x="418.00" y="31.00" class="axis" text-anchor="middle">平均净距（米）</text><text x="310.00" y="59.00" class="tick" text-anchor="middle">38</text><path class="grid" d="M310.00 73.00L310.00 321.00"/><text x="353.20" y="59.00" class="tick" text-anchor="middle">39</text><path class="grid" d="M353.20 73.00L353.20 321.00"/><text x="396.40" y="59.00" class="tick" text-anchor="middle">40</text><path class="grid" d="M396.40 73.00L396.40 321.00"/><text x="439.60" y="59.00" class="tick" text-anchor="middle">41</text><path class="grid" d="M439.60 73.00L439.60 321.00"/><text x="482.80" y="59.00" class="tick" text-anchor="middle">42</text><path class="grid" d="M482.80 73.00L482.80 321.00"/><text x="526.00" y="59.00" class="tick" text-anchor="middle">43</text><path class="grid" d="M526.00 73.00L526.00 321.00"/><text x="708.00" y="31.00" class="axis" text-anchor="middle">平均净时距（秒）</text><text x="600.00" y="59.00" class="tick" text-anchor="middle">1.24</text><path class="grid" d="M600.00 73.00L600.00 321.00"/><text x="643.20" y="59.00" class="tick" text-anchor="middle">1.28</text><path class="grid" d="M643.20 73.00L643.20 321.00"/><text x="686.40" y="59.00" class="tick" text-anchor="middle">1.32</text><path class="grid" d="M686.40 73.00L686.40 321.00"/><text x="729.60" y="59.00" class="tick" text-anchor="middle">1.36</text><path class="grid" d="M729.60 73.00L729.60 321.00"/><text x="772.80" y="59.00" class="tick" text-anchor="middle">1.40</text><path class="grid" d="M772.80 73.00L772.80 321.00"/><text x="816.00" y="59.00" class="tick" text-anchor="middle">1.44</text><path class="grid" d="M816.00 73.00L816.00 321.00"/><path class="split" d="M0.00 197.00L1118.00 197.00"/><text x="65.00" y="143.00" class="axis human" text-anchor="middle">人驾</text><text x="65.00" y="269.00" class="axis auto" text-anchor="middle">智驾</text><a class="sample human" href="#ref-1" aria-label="人跟人，净距 40.29 米，净时距 1.340 秒，后车均速 108.64 公里/小时，188 条记录。查看文献 [1]"><title>人跟人，净距 40.29 米，净时距 1.340 秒，后车均速 108.64 公里/小时，188 条记录。查看文献 [1]</title><rect class="target" x="122" width="992" y="77" height="54"/><text x="177.00" y="110.00" class="pair-name" text-anchor="middle">人跟人</text><text x="234.00" y="110.00" class="citation" text-anchor="middle">[1]</text><text x="916.00" y="110.00" class="pair-name" text-anchor="middle">108.64</text><text x="1052.00" y="110.00" class="tick" text-anchor="middle">188</text><rect class="symbol" x="402.8395969753866" y="98" width="12" height="12"/><text x="421.84" y="110.00" class="value" text-anchor="start">40.29</text><rect class="symbol" x="701.8575496225315" y="98" width="12" height="12"/><text x="720.86" y="110.00" class="value" text-anchor="start">1.340</text></a><a class="sample auto" href="#ref-1" aria-label="机跟人，净距 38.66 米，净时距 1.275 秒，后车均速 110.24 公里/小时，212 条记录。查看文献 [1]"><title>机跟人，净距 38.66 米，净时距 1.275 秒，后车均速 110.24 公里/小时，212 条记录。查看文献 [1]</title><rect class="target" x="122" width="992" y="137" height="54"/><text x="177.00" y="170.00" class="pair-name" text-anchor="middle">机跟人</text><text x="234.00" y="170.00" class="citation" text-anchor="middle">[1]</text><text x="916.00" y="170.00" class="pair-name" text-anchor="middle">110.24</text><text x="1052.00" y="170.00" class="tick" text-anchor="middle">212</text><circle class="symbol solid" cx="338.32" cy="164.00" r="7"/><text x="351.32" y="170.00" class="value" text-anchor="start">38.66</text><circle class="symbol solid" cx="637.40" cy="164.00" r="7"/><text x="650.40" y="170.00" class="value" text-anchor="start">1.275</text></a><a class="sample human" href="#ref-1" aria-label="人跟机，净距 41.91 米，净时距 1.404 秒，后车均速 109.52 公里/小时，53 条记录。查看文献 [1]"><title>人跟机，净距 41.91 米，净时距 1.404 秒，后车均速 109.52 公里/小时，53 条记录。查看文献 [1]</title><rect class="target" x="122" width="992" y="203" height="54"/><text x="177.00" y="236.00" class="pair-name" text-anchor="middle">人跟机</text><text x="234.00" y="236.00" class="citation" text-anchor="middle">[1]</text><text x="916.00" y="236.00" class="pair-name" text-anchor="middle">109.52</text><text x="1052.00" y="236.00" class="tick" text-anchor="middle">53</text><rect class="symbol" x="472.91287151096833" y="224" width="12" height="12"/><text x="491.91" y="236.00" class="value" text-anchor="start">41.91</text><rect class="symbol" x="770.9543281111186" y="224" width="12" height="12"/><text x="789.95" y="236.00" class="value" text-anchor="start">1.404</text></a><a class="sample auto" href="#ref-1" aria-label="机跟机，净距 39.04 米，净时距 1.281 秒，后车均速 110.11 公里/小时，583 条记录。查看文献 [1]"><title>机跟机，净距 39.04 米，净时距 1.281 秒，后车均速 110.11 公里/小时，583 条记录。查看文献 [1]</title><rect class="target" x="122" width="992" y="263" height="54"/><text x="177.00" y="296.00" class="pair-name" text-anchor="middle">机跟机</text><text x="234.00" y="296.00" class="citation" text-anchor="middle">[1]</text><text x="916.00" y="296.00" class="pair-name" text-anchor="middle">110.11</text><text x="1052.00" y="296.00" class="tick" text-anchor="middle">583</text><circle class="symbol solid" cx="354.85" cy="290.00" r="7"/><text x="367.85" y="296.00" class="value" text-anchor="start">39.04</text><circle class="symbol solid" cx="644.03" cy="290.00" r="7"/><text x="657.03" y="296.00" class="value" text-anchor="start">1.281</text></a></svg></div>
+      <p class="interpretation">前车由人驾驶时，智驾后车平均比人驾后车少留 1.63 米。前车开启 ACC 时，智驾后车平均少留 2.87 米。四种组合的后车均速相差不到 2 公里/小时。</p>
+      <p class="readout">意大利 Vicolungo 公路<a href="empirical.html#road">五车实测</a>中，领车均速达到 100 且低于 120 公里/小时的片段有 259 个，每段 10 秒。每段统计 4 对相邻车，共 1,036 条记录。净距从前车车尾量到后车车头，净时距为净距除以后车速度。</p>
+      <p class="readout">“人跟机”的 53 条记录仅来自同一天的队尾车辆。“机跟人”的后车均在第 2 位。车序、日期和速度不同也会影响间距。</p>
+    </figure>
+</section>
+
+<section class="behavior-section" id="behavior-references">
+<h2>参考文献与数据来源</h2>
+<ol class="evidence-refs"><li id="ref-1" tabindex="-1"><span class="ref-no">[1]</span>
+          <div><strong>欧盟联合研究中心，2019 年试验</strong>　<a href="https://data.jrc.ec.europa.eu/dataset/9702c950-c80f-4d2f-982f-44d06ea0009f" target="_blank" rel="noopener">OpenACC. An open database of car-following experiments to study the properties of commercial adaptive cruise control systems</a>
+          <p>AstaZero 第 3、9 趟，同一车序的 180 秒恒速段。Vicolungo 五车试验取驾驶模式不变、四段净距均大于 0 且不超过 150 米的片段，按相邻前后车的驾驶模式分组，同一辆车可重复出现。© European Union，CC BY 4.0。</p></div><span class="ref-back"><a href="#speed-points">↩ 跟驰均速</a><a href="#follow-curves">↩ 跟驰组合</a></span></li><li id="ref-2" tabindex="-1"><span class="ref-no">[2]</span>
+          <div><strong>Chu 等，2026</strong>　<a href="https://doi.org/10.1038/s44172-026-00793-3" target="_blank" rel="noopener">Automated vehicles drive safer but induce riskier behavior in human drivers in car-following scenarios</a>
+          <p id="headway">正文第 5、8 页和补充表 16、20。TGSIM 合并 L1、L2 样本，Lyft 未分级，Waymo 为 L4。三套数据分别有 303、3,104、50 组匹配。Waymo 位置轨迹组的平均车头时距为智驾 3.168 秒、人驾 2.113 秒。</p></div><span class="ref-back"><a href="#speed-points">↩ 跟驰均速</a></span></li><li id="ref-3" tabindex="-1"><span class="ref-no">[3]</span>
+          <div><strong>L3Pilot，2021</strong>　<a href="https://cordis.europa.eu/project/id/723051/results#:~:text=L3Pilot%20Deliverable%20D7.3" target="_blank" rel="noopener">L3Pilot D7.3 Pilot Evaluation Results</a>
+          <p>表 3.19 的城市跟驰均速和表 3.24 的城市换道用时。两项均比较 L3 功能启用和人驾时的表现。</p></div><span class="ref-back"><a href="#speed-points">↩ 跟驰均速</a><a href="#duration-points">↩ 换道效率</a></span></li><li id="ref-4" tabindex="-1"><span class="ref-no">[4]</span>
+          <div><strong>Mattas 等，2025</strong>　<a href="https://arxiv.org/abs/2508.09233" target="_blank" rel="noopener">Safety Perspective on Assisted Lane Changes: Insights from Open-Road, Live-Traffic Experiments</a>
+          <p>图 3a。五辆 L2 车辆分别比较辅助换道与人驾换道的用时中位数。</p></div><span class="ref-back"><a href="#duration-points">↩ 换道效率</a></span></li><li id="ref-5" tabindex="-1"><span class="ref-no">[5]</span>
+          <div><strong>Ali 等，2024</strong>　<a href="https://doi.org/10.1016/j.amar.2024.100332" target="_blank" rel="noopener">Investigating autonomous vehicle discretionary lane-changing execution behaviour: Similarities, differences, and insights from Waymo dataset</a>
+          <p>图 3。Waymo 自由换道样本，采用小波分析识别换道起止时刻。</p></div><span class="ref-back"><a href="#duration-points">↩ 换道效率</a></span></li></ol>
+</section></div></article></main></div>
+</body>
+</html>

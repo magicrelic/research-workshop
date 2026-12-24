@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>车企研发与采购 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><link rel="stylesheet" href="assets/industry-style.77f4820b737a.css">
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group" aria-current="page">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading industry "><article>
+<header class="intro"><p class="location"><a href="industry-search.html">市场与技术调研</a>　/　<a href="industry-av.html">智驾产业</a></p><h1>车企研发与采购</h1><nav aria-label="产业专题" class="subnav"><a href="industry-av.html">总览</a><a href="industry-av-1.html">市场结构</a><a href="industry-av-2.html">谁在供货</a><a href="industry-av-3.html">厂商技术换代</a><a href="industry-av-4.html" aria-current="page">车企研发与采购</a><a href="industry-av-5.html">数据、训练与仿真</a><a href="industry-av-6.html">哪些环节值得投入</a></nav></header>
+<div class="body"><div class="material"><b>专题明细</b><a href="industry-av-4-data-1.html">车型分工 · 59</a><a href="industry-av-4-data-2.html">模块责任 · 46</a><a href="industry-av-4-data-3.html">配套变动 · 14</a><a href="industry-av-4-data-4.html">关联客户交易 · 28</a><a href="industry-av-4-data-5.html">车企准入 · 7</a><a href="industry-av-4-data-6.html">地平线合同 · 7</a><a href="industry-av-4-data-7.html">联合开发条款 · 16</a><a href="industry-av-4-data-8.html">商业条款 · 59</a><a href="industry-av-4-data-9.html">商用与专用车 · 28</a><a href="industry-search.html">跨专题检索</a></div><div class="paths-nav"><a href="#c4-1">同一款车的五个版本</a><a href="#c4-2">蔚来萤火虫，谁提供感知，谁决定怎么开</a><a href="#c4-3">小米的两代硬件与三种软件交付方式</a><a href="#c4-4">采购关系如何随车系和配置改变</a><a href="#c4-5">比亚迪，自研、集团内供和外部合作如何并存</a><a href="#c4-6">Momenta 的服务具体卖给了谁</a><a href="#c4-7">极氪 001 更换智驾方案后，原供应商的生意怎样变化</a><a href="#c4-8">吉利、极氪和千里，谁出技术，谁买软件，谁买测试设备</a><a href="#c4-9">博世与文远知行，二级供应商要交到哪一步</a><a href="#c4-10">大众在华项目，从合资研发到合同授权</a><a href="#c4-11">七家车企如何审核同一家供应商</a><a href="#fleet">营运车辆与专用车辆</a><a href="#c5-1">一个码头的两笔交易</a><a href="#c5-2">干线、接驳、城市配送及出行</a><a href="#c5-3">同一家企业怎样收四种钱</a></div><p>同一品牌可以在不同配置上采用自研、联合开发和外部供货。确认销售关系时，需要把决定方案的车企、签约方、供货方和负责验收的团队分别找出来。</p>
+<h2 id="c4-1">同一款车的五个版本</h2><div class="table-scroll" tabindex="0"><table class=""><thead><tr><th>广汽丰田</th><th>官方建议零售价</th><th>座舱</th><th>配置页列出的辅助功能</th></tr></thead><tbody><tr><td>铂智7 600 Pro</td><td>16.98万元</td><td>鸿蒙座舱 5</td><td>自动泊车、遥控泊车、智慧躲闪</td></tr><tr><td>铂智7 600 Pro激光雷达版</td><td>18.98万元</td><td>鸿蒙座舱 5</td><td>R6 · 高速及城区领航</td></tr><tr><td>铂智7 700 Max</td><td>18.98万元</td><td>鸿蒙座舱 5</td><td>自动泊车、遥控泊车、智慧躲闪</td></tr><tr><td>铂智7 700 Max激光雷达版</td><td>20.98万元</td><td>鸿蒙座舱 5</td><td>R6 · 高速及城区领航</td></tr><tr><td>铂智7 710 Ultra激光雷达版</td><td>22.98万元</td><td>鸿蒙座舱 5</td><td>R6 · 高速及城区领航</td></tr></tbody></table></div><p>广汽集团、广汽丰田与 IEM by TOYOTA 参与整车研发。五款均列鸿蒙座舱 5。三款激光雷达版的配置亮点明确列出 Momenta R6 和高速、城区 INP。另两款亮点列出自动泊车、遥控泊车和智慧躲闪，未列 R6。两组同名版本的指导价各差 2 万元，包含整车配置差异。<a href="https://www.gac-toyota.com.cn/vehicle/detail/boz-7" rel="noopener noreferrer" target="_blank" title="广汽丰田 铂智7 5款车型配置和建议零售价">车型配置</a> <a href="https://www.toyota.com.cn/mediacenter/show.php?newsid=5248" rel="noopener noreferrer" target="_blank" title="丰田中国 上海车展 铂智7">整车分工</a> <a href="https://www.momenta.ai/article/365.html" rel="noopener noreferrer" target="_blank" title="Momenta 铂智7 R6">联合开发</a></p>
+<p>同一车企的铂智 3X 入门版又采用单颗征程 6B，四维图新与鉴智机器人承担 PhiGo Entry 适配、集成、验证和量产。两款车不能合并成一条“广汽丰田的智驾供应商”。<a href="https://www.horizon.auto/news/partnership/452" rel="noopener noreferrer" target="_blank" title="地平线征程®6B全球首发量产，广汽丰田铂智3X成首款搭载车型-地平线HorizonRobotics">芯片厂商</a> <a href="https://www.seewayai.com/gongsixinwen/743" rel="noopener noreferrer" target="_blank" title="四维图新携鉴智机器人全链路交付 征程6B量产落地广汽丰田铂智3X">方案交付</a></p>
+<h2 id="c4-2">蔚来萤火虫，谁提供感知，谁决定怎么开</h2>
+<p>2025 年 4 月上市的萤火虫标配地平线计算方案，算力 128 TOPS。地平线负责人回忆，双方在 2023 年开始合作，当时就选了征程 5，征程 6 还没有推出。按车展当年的最新芯片推定在售车型的硬件，很容易错一代。<a href="https://www.horizon.auto/news/partnership/353" rel="noopener noreferrer" target="_blank" title="地平线 蔚来萤火虫上市及配置">地平线上市公告</a> <a href="https://www.42how.com/article/17749" rel="noopener noreferrer" target="_blank" title="42号车库 对话地平线余凯 2025年4月">余凯访谈</a></p>
+<p>盖世汽车进一步披露，地平线提供芯片和感知算法支持，蔚来团队负责决策与控制。车企和地平线的发布稿可以交叉确认硬件规格。双方尚未公开哪一方能批准第三方修改感知模型，或把外部预测接入决策模块。<a href="https://auto.gasgoo.com/news/202503/16I70420552C601.shtml" rel="noopener noreferrer" target="_blank" title="盖世汽车 2025年供应体系">供应分工</a> <a href="https://www.firefly.com.cn/news/20250419001" rel="noopener noreferrer" target="_blank" title="萤火虫 2025年4月上市配置">车企配置</a></p>
+<p>按上市政策，用户在 2025 年 7 月 31 日或之前付定金，可获标称价值 1.5 万元的十年领航辅助使用权。2026 年 4 月，品牌公布紫菀 1.4.0 系统升级，近 30 项变化涉及座舱、智能伙伴、辅助驾驶和整车体验。免费期、软件更新次数、车企付给供应商的费用各有自己的计算依据。<a href="https://www.firefly.com.cn/news/20250419001" rel="noopener noreferrer" target="_blank" title="萤火虫 2025年4月上市配置">购车权益</a> <a href="https://www.firefly.com.cn/news/20260414001" rel="noopener noreferrer" target="_blank" title="萤火虫 2026年焕新款与软件升级">升级公告</a></p>
+<h2 id="c4-3">小米的两代硬件与三种软件交付方式</h2>
+<p>英伟达在 2024 年 1 月介绍小米 SU7 时提到两颗 Orin。3 月公布的车型配置表给出了更细的区分。首代 <strong>SU7 Pro 配的是 Pilot Max</strong>，标准版反而配 Pilot Pro。只按名称中的 Pro 归类，会把计算平台和城市领航能力都记错。<a href="https://blogs.nvidia.cn/blog/wave-of-ev-makers-choose-nvidia-drive-for-automated-driving/" rel="noopener noreferrer" target="_blank" title="英伟达 SU7车载计算平台 2024年1月">芯片商介绍</a> <a href="https://s1.xiaomiev.com/activity-outer-assets/0328/env/SU7%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE%E8%A1%A8328.pdf" rel="noopener noreferrer" target="_blank" title="小米汽车 第一代SU7参数配置表">小米配置表第 5、6 页</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>首发配置</th>
+<th>计算及感知</th>
+<th>对车主提供的功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一代 SU7 标准版</td>
+<td>单 Orin，84 TOPS，无激光雷达</td>
+<td>Pilot Pro 增强功能列高速领航，未列城市领航</td>
+</tr>
+<tr>
+<td>第一代 SU7 Pro、Max</td>
+<td>双 Orin，508 TOPS，1 颗激光雷达</td>
+<td>Pilot Max 增强功能列高速和城市领航</td>
+</tr>
+<tr>
+<td>新一代 SU7 全系</td>
+<td>英伟达 Thor，700 TOPS，禾赛激光雷达</td>
+<td>开始交付即搭载采用 XLA 的辅助驾驶系统</td>
+</tr>
+</tbody>
+</table></div>
+<p>小米把首代两个增强包分别标为价值 1.8 万元和 2.6 万元，2024 年下定用户享随车终身免费使用权。即使知道当年各配置销量，把它乘以标示价值也算不出车主支付的软件费。<a href="https://s1.xiaomiev.com/activity-outer-assets/0328/env/SU7%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE%E8%A1%A8328.pdf" rel="noopener noreferrer" target="_blank" title="小米汽车 第一代SU7参数配置表">首发权益</a> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0324/2026032400608.pdf#page=8" rel="noopener noreferrer" target="_blank" title="小米集团 2025年业绩公告">新一代配置</a> <a href="https://www.xiaomiev.com/pilot" rel="noopener noreferrer" target="_blank" title="小米汽车 辅助驾驶功能及适用车型">小米技术页</a> <a href="https://www.hesaitech.com/cn/news/1458" rel="noopener noreferrer" target="_blank" title="禾赛科技 2026年北京车展配套车型">禾赛配套</a></p>
+<p><strong>同一套模型，交付时间不同。</strong> 小米 2026 年 5 月答复，新的 YU7 标准版出厂就带 XLA。6 月又说明，长续航、Pro 和 Max 需升级至 1.16。首代 SU7 的 1.16 公告则点名 Pro 和 Max 新增语音控车等功能，1.17 的画框泊车还列入了 Ultra。统计时要分别查出厂标配、购车获得的使用权，以及后续实际升级的车辆。<a href="https://www.xiaomiev.com/yu7" rel="noopener noreferrer" target="_blank" title="小米汽车 YU7配置及辅助驾驶系统">YU7 硬件</a> <a href="https://www.ithome.com/0/957/866.htm" rel="noopener noreferrer" target="_blank" title="IT之家 转引小米汽车答网友问 YU7标准版">第 251 集</a> <a href="https://www.ithome.com/0/959/562.htm" rel="noopener noreferrer" target="_blank" title="IT之家 转引小米汽车答网友问 YU7的1.16版本">第 252 集</a> <a href="https://www.ithome.com/0/950/030.htm" rel="noopener noreferrer" target="_blank" title="IT之家 第一代SU7 OTA 1.16推送说明">首代 1.16</a> <a href="https://finance.sina.com.cn/roll/2026-08-08/doc-inimqptt4278909.shtml" rel="noopener noreferrer" target="_blank" title="小米汽车 第一代SU7及Ultra OTA 1.17">1.17</a></p>
+<p><strong>自研和外采分别在哪一层？</strong> 小米披露，MiMo-Embodied 结合机器人操作和驾驶任务训练，车端 XLA 融合视觉、测距、导航和声音等信息。世界模型生成驾驶情境，强化学习用这些情境训练策略。计算平台和激光雷达能查到外部厂商，整套训练工具中哪些组件另行采购，还缺对应订单。<a href="https://finance.sina.com.cn/wm/2026-04-09/doc-inhtxcuy0877454.shtml" rel="noopener noreferrer" target="_blank" title="小米汽车 详解Xiaomi XLA训练与部署">小米技术说明</a></p>
+<h2 id="c4-4">采购关系如何随车系和配置改变</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>对照方式</th>
+<th>样本</th>
+<th>分工与证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>相同雷达，不同驾驶系统</td>
+<td>理想 i8 Pro、Max、Ultra</td>
+<td>三款均用禾赛 ATL。Pro 配 AD Pro，后两款配 AD Max。L 系列的联合开发证据限于对应配置。<a href="https://www.hesaitech.com/cn/news/1334" rel="noopener noreferrer" target="_blank" title="标配禾赛ATL激光雷达，理想i8家庭六座纯电SUV正式发布！">禾赛</a></td>
+</tr>
+<tr>
+<td>同车系的开发团队</td>
+<td>理想 L 系列</td>
+<td>智能焕新版 AD Pro 4.0 由理想主导，轻舟联合开发，单征程 6M。AD Max 的 VLA 由理想披露为自研。&lt;a href="https://www.nbd.com.cn/articles/2026-01-21/4229464.html" rel="noreferrer" target="_blank" title="轻舟智航城市NOA首发上车理想多款车型</td>
+</tr>
+<tr>
+<td>同集团不同方案</td>
+<td>奇瑞星途与猎鹰</td>
+<td>星途 ET5 用地平线 HSD 和征程 6P。星纪元 ES、ET 的 WePilot 3.0 项目中，文远负责算法，博世负责工业化和面向车企的交付。猎鹰两档另有德赛域控。<a href="https://www.horizon.auto/news/press/400" rel="noopener noreferrer" target="_blank" title="从千万芯片到千万系统，地平线HSD量产首秀叩响辅助驾驶“4G时刻”-地平线HorizonRobotics">地平线</a> <a href="https://ir.weride.ai/news-releases/news-release-details/weride-achieves-sop-one-stage-end-end-adas-solution-setting-new" rel="noopener noreferrer" target="_blank" title="文远博世 星途量产公告">博世与文远</a> <a href="https://www.desaysv.com/newsDetails/531.html" rel="noopener noreferrer" target="_blank" title="德赛西威携三大产品亮相 2025 奇瑞全球创新大会，共筑汽车智能化进阶之路-德赛西威">德赛</a></td>
+</tr>
+<tr>
+<td>一个项目，多层供货</td>
+<td>吉利与知行</td>
+<td>Mobileye 供应基础控制器与许可，知行完成系统集成和测试。2025 年知行对吉利销售 6.103 亿元，其中 SuperVision 5.6105 亿元。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042906258.pdf#page=56" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2025年年度报告">知行年报</a></td>
+</tr>
+<tr>
+<td>整车厂兼任供应商</td>
+<td>吉利与福瑞泰克</td>
+<td>2025 年福瑞泰克向吉利销售约 17.98 亿元，又向其采购约 9.65 亿元芯片及电子件。客户临时更改指定芯片后，供货按集团渠道调整。<a href="https://www1.hkexnews.hk/app/sehk/2026/108574/documents/sehk26052602072_c.pdf#page=173" rel="noopener noreferrer" target="_blank" title="福瑞泰克 香港上市申请稿 2026年5月">销售</a> <a href="https://www1.hkexnews.hk/app/sehk/2026/108574/documents/sehk26052602072_c.pdf#page=179" rel="noopener noreferrer" target="_blank" title="福瑞泰克 香港上市申请稿 2026年5月">采购原因</a></td>
+</tr>
+<tr>
+<td>同一方案商跨车企</td>
+<td>Momenta</td>
+<td>一汽丰田 bZ5、国产纯电奔驰 CLA、新世代宝马 iX3 分别披露联合开发。技术发布、开启预订、正式交付分别登记。<a href="https://www.momenta.cn/article/251.html" rel="noopener noreferrer" target="_blank" title="一汽丰田携手Momenta树立安全辅助驾驶新标杆，庞博跨界体验bZ5">丰田</a> <a href="https://www.momenta.ai/article/336.html" rel="noopener noreferrer" target="_blank" title="梅赛德斯-奔驰携手Momenta：全新城区及高速领航辅助驾驶系统即将上车">奔驰</a> <a href="https://momenta.ai/en/article/284.html" rel="noopener noreferrer" target="_blank" title="BMW partners with Momenta to co-develop new intelligent driving assistance solution tailored for the Chinese market.">宝马</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>同在 2025 年 8 月，地平线公布的征程 6E 首批车型包括埃安霸王龙家庭版、名爵 MG4 和荣威 M7 DMH。供应商确认了硬件平台和部分车型的领航、泊车功能。要查客户能否引进新的预测模块，还需知道三款车各自的行车软件由谁维护。<a href="https://www.horizon.auto/news/product/390" rel="noopener noreferrer" target="_blank" title="地平线 征程6E首批车型">首批车型</a></p>
+<h2 id="c4-5">比亚迪，自研、集团内供和外部合作如何并存</h2>
+<p>2024 年腾势发布 Z9 系列时，称天神之眼属于集团自研技术。盖世在次年又把腾势 Z9 列入与 Momenta 合作的车型。两份资料都没有给出同一配置的软件清单。要核实具体分工，可以把交易拆成四层。<a href="https://www.byd.com/cn/news/2024/detail543" rel="noopener noreferrer" target="_blank" title="比亚迪 腾势Z9GT与Z9发布">腾势发布</a> <a href="https://auto.gasgoo.com/news/202503/16I70420552C601.shtml" rel="noopener noreferrer" target="_blank" title="盖世汽车 2025年供应体系">盖世调查</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>环节</th>
+<th>已披露的交易或交付</th>
+<th>仍需按车型核对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>集团内供货</td>
+<td>比亚迪电子与母公司签订 2025 至 2027 年供货协议，包含智能驾驶和域控。2025 年交易总额约 252.14 亿元。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200749_c.pdf#page=81" rel="noopener noreferrer" target="_blank" title="比亚迪电子 2025年年报">比亚迪电子年报</a></td>
+<td>金额还含座舱、悬架、结构件等，缺少智驾拆分</td>
+</tr>
+<tr>
+<td>外采计算方案</td>
+<td>地平线披露，征程 6 于 2025 年 2 月配合部分天神之眼 C 车型交付。公司是两家核心计算方案供应商之一。<a href="https://www.horizon.auto/news/partnership/326" rel="noopener noreferrer" target="_blank" title="地平线 比亚迪天神之眼征程6量产">地平线</a></td>
+<td>同次公布的 21 款车是系统发布范围，具体芯片配置未逐款列明</td>
+</tr>
+<tr>
+<td>自研芯片与系统</td>
+<td>2026 年 5 月比亚迪披露璇玑 A3 已规模量产。8 月盖世将大汉 EV 天神之眼 B 软件与集成归于比亚迪。<a href="https://www.byd.com/cn/detail626" rel="noopener noreferrer" target="_blank" title="比亚迪率先承诺为城市领航安全兜底 发布中国首款4nm智驾芯片">芯片发布</a> <a href="https://i.gasgoo.com/news/70470643.html" rel="noopener noreferrer" target="_blank" title="盖世汽车 比亚迪大汉EV关键供应商">车型调查</a></td>
+<td>两项披露未指明该车型用 A3，也没有给出外购芯片替换量</td>
+</tr>
+<tr>
+<td>合营企业采购</td>
+<td>比亚迪将迪派智行列为合营企业。Momenta 披露 2023 年向迪派提供约 6,806 万元服务，年末应收约 1,629 万元。<a href="https://static.cninfo.com.cn/finalpage/2026-08-28/1225532750.PDF#page=185" rel="noopener noreferrer" target="_blank" title="比亚迪 2026年半年度报告">比亚迪</a> <a href="https://ir.momenta.cn/media/024jbr4w/global-offering_cn.pdf#page=387" rel="noopener noreferrer" target="_blank" title="Momenta 2026年6月全球发售招股文件">服务</a> <a href="https://ir.momenta.cn/media/024jbr4w/global-offering_cn.pdf#page=386" rel="noopener noreferrer" target="_blank" title="Momenta 2026年6月全球发售招股文件">应收</a></td>
+<td>未指明车型。2024 和 2025 年同一行没有列出金额</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>能用车企公布的数据估算启用里程吗？</strong> 比亚迪 2024 年底发布稿称智能驾驶车型搭载超过 400 万辆，2025 年报和 2026 年中报写的是辅助驾驶车型保有量，分别超过 256 万和 333 万辆。两份财报同时披露每天生成的数据超过 1.6 亿、2.1 亿公里。早期发布稿的车辆范围与财报缺少对照，数据生成里程中也未拆出系统实际控制的部分。<a href="https://www.byd.com/cn/news/2024/detail558" rel="noopener noreferrer" target="_blank" title="比亚迪 2024年城市领航升级条件">早期发布</a> <a href="https://static.cninfo.com.cn/finalpage/2026-03-28/1225045351.PDF#page=18" rel="noopener noreferrer" target="_blank" title="比亚迪 2025年度报告">年报</a> <a href="https://static.cninfo.com.cn/finalpage/2026-08-28/1225532750.PDF#page=17" rel="noopener noreferrer" target="_blank" title="比亚迪 2026年半年度报告">中报</a></p>
+<h2 id="c4-6">Momenta 的服务具体卖给了谁</h2>
+<p>2026 年上半年，Momenta 向关联方提供服务的交易额为 <strong>6.51 亿元</strong>，上年同期为 3.22 亿元。中报逐家列出了六家客户的交易额。奔驰集团与奔驰的上海数字技术公司各有一行，上汽集团、上汽通用、上汽大众和智己汽车也分开披露。<a href="https://ir.momenta.cn/media/pkhdvelv/hkex-eps_20260930_12352520_0.pdf#page=71" rel="noopener noreferrer" target="_blank" title="Momenta 2026年中期报告">客户关系</a> <a href="https://ir.momenta.cn/media/pkhdvelv/hkex-eps_20260930_12352520_0.pdf#page=74" rel="noopener noreferrer" target="_blank" title="Momenta 2026年中期报告">服务交易</a></p><figure><h3>2026 年上半年关联方服务交易与期末贸易应收</h3><div class="table-scroll" tabindex="0"><table class="figures"><thead><tr><th>客户</th><th>交易额（万元）</th><th>占关联服务</th><th>期末应收（万元）</th></tr></thead><tbody><tr><td>上汽通用</td><td>17,175.9</td><td>26.40%</td><td>5,666.9</td></tr><tr><td>梅赛德斯-奔驰集团</td><td>27,476.7</td><td>42.24%</td><td>9,305.8</td></tr><tr><td>上汽大众</td><td>10,374.2</td><td>15.95%</td><td>6,867.6</td></tr><tr><td>智己汽车</td><td>5,730.7</td><td>8.81%</td><td>7,047.2</td></tr><tr><td>上汽集团</td><td>2,803.3</td><td>4.31%</td><td>3,305.6</td></tr><tr><td>梅赛德斯-奔驰（上海）数字技术</td><td>1,291.6</td><td>1.99%</td><td>1,459.5</td></tr><tr><td>其他关联方</td><td>198.7</td><td>0.31%</td><td>245.0</td></tr></tbody></table></div><figcaption><a href="https://ir.momenta.cn/media/pkhdvelv/hkex-eps_20260930_12352520_0.pdf#page=74" rel="noopener noreferrer" target="_blank" title="Momenta 2026年中期报告">中报 · 交易</a>　<a href="https://ir.momenta.cn/media/pkhdvelv/hkex-eps_20260930_12352520_0.pdf#page=72" rel="noopener noreferrer" target="_blank" title="Momenta 2026年中期报告">应收余额</a>　应收为计提信用损失前金额。其他关联方按原表合并。</figcaption></figure><p>以智己为例，2026 年上半年服务交易约 5,731 万元，6 月末应收约 7,047 万元。应收高于半年的交易额，并不矛盾。2025 年末对智己的应收已有约 1.46 亿元。要知道客户本期究竟支付了多少，还得查期初余额、当期开票与收款等往来记录。<a href="https://ir.momenta.cn/media/024jbr4w/global-offering_cn.pdf#page=386" rel="noopener noreferrer" target="_blank" title="Momenta 2026年6月全球发售招股文件">上年余额</a> <a href="https://ir.momenta.cn/media/pkhdvelv/hkex-eps_20260930_12352520_0.pdf#page=72" rel="noopener noreferrer" target="_blank" title="Momenta 2026年中期报告">本期余额</a></p>
+<p><strong>上汽通用与通用汽车中国也要分开看。</strong> 2025 年两家服务交易分别约 1.08 亿元和 3,840 万元。上汽大众为 6,040 万元。按集团或品牌笼统登记，既看不清哪家合资企业发生了采购，也容易把同一产品线的多家客户混成一家。<a href="https://ir.momenta.cn/media/024jbr4w/global-offering_cn.pdf#page=387" rel="noopener noreferrer" target="_blank" title="Momenta 2026年6月全球发售招股文件">2025 年分项</a></p>
+<p>这张表仅覆盖会计附注中的关联客户。奔驰集团占本期关联服务的 42.24%，分母不包含非关联客户。整车厂在技术上选定方案商后，还可能指定一级供应商签约。要定位一款车的付款方，需要核对具体车型的采购订单与许可条款。<a href="https://ir.momenta.cn/media/024jbr4w/global-offering_cn.pdf#page=196" rel="noopener noreferrer" target="_blank" title="Momenta 2026年6月全球发售招股文件">项目定点与签约</a></p>
+<h2 id="c4-7">极氪 001 更换智驾方案后，原供应商的生意怎样变化</h2>
+<p><strong>原来的钱分两路走。</strong> 知行科技是极氪 001 相关框架采购协议下的非独家供应商。它向 Mobileye 采购基础版控制器、软件许可和技术支持，自己为吉利做整车集成、测试及验证。还有一项软件研发服务，由知行代吉利把钱付给 Mobileye。从交易流水识别研发收入时，这笔代付款要单独看。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1212/2023121200020_c.pdf#page=283" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2023年全球发售招股书">吉利框架</a> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1212/2023121200020_c.pdf#page=299" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2023年全球发售招股书">上游协议</a> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042906258.pdf#page=56" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2025年年度报告">系统集成</a></p>
+<p><strong>采购范围改变，也会改变报价。</strong> 2023 年上半年，知行部分客户改为自行采购摄像头和超声波传感器，知行的相关服务缩至部分测试和验证。公司披露 SuperVision 平均售价下降，毛利率却上升。这一调整未点名具体车企。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1212/2023121200020_c.pdf#page=71" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2023年全球发售招股书">采购范围变化</a> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1212/2023121200020_c.pdf#page=239" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2023年全球发售招股书">服务边界</a></p>
+<p>2024 年 8 月 1 日，极氪和 Mobileye 公布深化合作计划。8 月 14 日，极氪又解释新一批 001 引入自研方案，老款因芯片、线束和系统布局有别，当时无法直接换装，两种版本的座舱仍可同步更新。Mobileye 后来在 10-K 中确认，极氪决定让后续生产中相当一部分 001 改用内部系统。原平台继续维护与新车更换方案可以同时发生。<a href="https://www.mobileye.com/news/zeekr-and-mobileye-to-accelerate-technology-collaboration-in-china/" rel="noopener noreferrer" target="_blank" title="Zeekr and Mobileye to accelerate technology collaboration in China | Mobileye News">双方合作公告</a> <a href="https://www.weibo.com/ttarticle/p/show?id=2309405067280865427465" rel="noopener noreferrer" target="_blank" title="极氪 2025款新品答用户问 2024年8月14日">极氪答复</a> <a href="https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm" rel="noopener noreferrer" target="_blank" title="Mobileye 2025财年10-K">Mobileye 年报 · 风险因素</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>知行科技收入，人民币百万元</th>
+<th>2024 年</th>
+<th>2025 年</th>
+<th>同比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来自吉利集团的全部收入</td>
+<td>1,043.90</td>
+<td>610.30</td>
+<td>−41.54%</td>
+</tr>
+<tr>
+<td>其中，向吉利销售 SuperVision</td>
+<td>1,017.20</td>
+<td>561.05</td>
+<td>−44.84%</td>
+</tr>
+<tr>
+<td>全部客户的域控制器收入</td>
+<td>1,134.61</td>
+<td>782.56</td>
+<td>−31.03%</td>
+</tr>
+<tr>
+<td>其中，自研 iDC 域控制器</td>
+<td>93.77</td>
+<td>195.67</td>
+<td>+108.67%</td>
+</tr>
+</tbody>
+</table></div>
+<p>前两行按客户看，后两行按产品看。知行将域控收入减少主要归于 SuperVision 订单下降，未披露极氪 001 单一车型的影响。自研 iDC 同期增加约 1.02 亿元，所有域控产品合计仍减少约 3.52 亿元。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042800766_c.pdf#page=49" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2024年年度报告">2024 年报</a> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042906258.pdf#page=56" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2025年年度报告">2025 年客户</a> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042906258.pdf#page=14" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2025年年度报告">2025 年产品</a></p>
+<p><strong>后来的增长来自哪些产品？</strong> 2026 年上半年知行域控收入同比增加约 2.53 亿元，前视摄像头增加约 0.84 亿元，辅助驾驶研发服务收入反而从 2,579 万元降到 1,786 万元。同期，使用征程 6B 的 iDC310、使用 6M 的 iDC510 Pro 均已装车。公司中报没有把新增收入逐款分配。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091801766.pdf#page=10" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2026年中期报告">中报产品明细</a> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091801766.pdf#page=11" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2026年中期报告">装车</a> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091801766.pdf#page=39" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2026年中期报告">收入附注</a></p>
+<p>2026 年 6 月末，知行还披露代一家车企收取、尚未付给一家供应商的研发服务费余额为 3,630.6 万元。报告未说明这两家企业的名称。这一余额跨期滚存，不能加进上半年的研发服务收入。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091801766.pdf#page=64" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2026年中期报告">中报往来款</a></p>
+<h2 id="c4-8">吉利、极氪和千里，谁出技术，谁买软件，谁买测试设备</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>交易</th>
+<th>能核实的分工</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025 年</td>
+<td>吉利汽车向千里智驾集团投入约 35.8 亿元技术与 2 亿元现金</td>
+<td>技术按评估作价出资。宁波千里浩瀚由千里智驾持股 48%、极氪研发 47%、激励平台 5%。平台将投票权委托给千里智驾，千里智驾取得控制权。<a href="https://static.cninfo.com.cn/finalpage/2026-04-27/1225203731.PDF#page=20" rel="noopener noreferrer" target="_blank" title="吉利汽车控股 2025年年度报告">吉利年报</a></td>
+</tr>
+<tr>
+<td>2026 年上半年</td>
+<td>千里科技向吉利汽车研究院（宁波）提供 ASD 约 10.88 亿元</td>
+<td>同一客户另列研发销售约 3,886 万元。反方向的研发采购约 481 万元，分属三行。<a href="https://static.cninfo.com.cn/finalpage/2026-08-25/1225500347.PDF#page=191" rel="noopener noreferrer" target="_blank" title="重庆千里科技 2026年半年度报告">销售</a> <a href="https://static.cninfo.com.cn/finalpage/2026-08-25/1225500347.PDF#page=189" rel="noopener noreferrer" target="_blank" title="重庆千里科技 2026年半年度报告">采购</a></td>
+</tr>
+<tr>
+<td>2026 年 7 月</td>
+<td>千里智驾收购融感科技全部股权，交易价 2,590.8 万元</td>
+<td>标的开发 4D 成像毫米波雷达，已有小批量交付。7 月 2 日完成工商变更，具体配套车型另查。<a href="https://static.cninfo.com.cn/finalpage/2026-06-12/1225366350.PDF#page=12" rel="noopener noreferrer" target="_blank" title="千里科技 2026-036 子公司收购融感科技公告">标的业务</a> <a href="https://static.cninfo.com.cn/finalpage/2026-08-25/1225500347.PDF#page=29" rel="noopener noreferrer" target="_blank" title="重庆千里科技 2026年半年度报告">变更</a></td>
+</tr>
+<tr>
+<td>2026 年 9 月</td>
+<td>千里智驾拟向浙江极氪购买设备及安装工程，含税 3,443.88 万元</td>
+<td>包括 265 项电子设备和测试、标定场地工程。董事会已通过，约定交付、验收并收票后付款。<a href="https://static.cninfo.com.cn/finalpage/2026-09-30/1225589441.PDF#page=4" rel="noopener noreferrer" target="_blank" title="千里科技 2026-061 子公司向浙江极氪购买研发设备公告">资产清单</a> <a href="https://static.cninfo.com.cn/finalpage/2026-09-30/1225589441.PDF#page=8" rel="noopener noreferrer" target="_blank" title="千里科技 2026-061 子公司向浙江极氪购买研发设备公告">付款</a> <a href="https://static.cninfo.com.cn/finalpage/2026-09-30/1225589440.PDF#page=1" rel="noopener noreferrer" target="_blank" title="千里科技 2026-060 董事会决议">董事会决议</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>同一家公司也可以同时做自研和合作开发。千里科技半年报披露，ASD 4.0 用车端模型生成驾驶动作，云端世界模型承担仿真训练。公司还与阶跃星辰合作开发基础模型。上半年辅助驾驶板块收入约 12.35 亿元，研发费用约 8.37 亿元。前表单列的 ASD 关联销售额约相当于板块收入的 <strong>88%</strong>，没有披露按车、按激活还是按项目结算。<a href="https://static.cninfo.com.cn/finalpage/2026-08-25/1225500347.PDF#page=8" rel="noopener noreferrer" target="_blank" title="重庆千里科技 2026年半年度报告">车型覆盖</a> <a href="https://static.cninfo.com.cn/finalpage/2026-08-25/1225500347.PDF#page=9" rel="noopener noreferrer" target="_blank" title="重庆千里科技 2026年半年度报告">收入</a> <a href="https://static.cninfo.com.cn/finalpage/2026-08-25/1225500347.PDF#page=10" rel="noopener noreferrer" target="_blank" title="重庆千里科技 2026年半年度报告">研发合作</a> <a href="https://static.cninfo.com.cn/finalpage/2026-08-25/1225500347.PDF#page=11" rel="noopener noreferrer" target="_blank" title="重庆千里科技 2026年半年度报告">模型分工</a></p>
+<h2 id="c4-9">博世与文远知行，二级供应商要交到哪一步</h2>
+<p>文远知行在年报中把自己列为二级供应商。博世向整车厂销售，负责供应链、工业设计、质量控制与验证。文远提供辅助驾驶技术与产品研发，收取开发服务费及与销量挂钩的里程碑许可费。双方早期方案在 2023 年底已集成到奇瑞车型。文远在 2025 年 11 月公布星纪元 ES、ET 的 WePilot 3.0 量产进展。<a href="https://noncdn.webspace.bosch.com/stories/advanced-driver-assistance-system-adas/" rel="noopener noreferrer" target="_blank" title="博世 中国与德国的驾驶辅助系统开发">博世项目</a> <a href="https://ir.weride.ai/static-files/940c7c23-d985-4436-be23-0adfdfdcd137#page=74" rel="noopener noreferrer" target="_blank" title="文远知行 2025年年度报告 20-F">文远年报</a> <a href="https://ir.weride.ai/news-releases/news-release-details/weride-achieves-sop-one-stage-end-end-adas-solution-setting-new" rel="noopener noreferrer" target="_blank" title="文远博世 星途量产公告">车型与版本</a></p>
+<p>公开资料能追到两份合同文件。<strong>2022 年合作协议</strong>规定了装车前测试、有条件验收、终验和缺陷整改。交付范围或价格等重大变更需双方事先书面同意。文远原有技术涉及的第三方软件清单要列明许可类型，更新这份清单需要博世书面批准。<a href="https://www.sec.gov/Archives/edgar/data/1867729/000119312524197868/d343706dex1011.htm" rel="noopener noreferrer" target="_blank" title="文远知行与博世 2022年合作协议 EX-10.11">原协议第 3、6 至 8、14 条</a></p>
+<p><strong>2024 年后续合作协议</strong>另附下一份许可合作合同的拟议条款。其第 3.3 条说明细节仍需磋商。下表列出当时提出的分工，最终项目合同的删改情况未公开。<a href="https://www.sec.gov/Archives/edgar/data/1867729/000119312524186293/d343706dex1012.htm" rel="noopener noreferrer" target="_blank" title="文远知行与博世 2024年后续合作协议及附件 EX-10.12">后续合作协议及附件二</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>工作</th>
+<th>拟议分工</th>
+<th>第三方若参与，先向谁核实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>采集与标注</td>
+<td>双方共同设计采集车硬件，文远运营车队并脱敏。符合条件可找双方认可的第三方标注</td>
+<td>车队运营方和博世是否均认可标注商，数据能用于哪一批训练</td>
+</tr>
+<tr>
+<td>软件与集成</td>
+<td>文远按约定交付接口、架构、质量指标、训练流程说明和过程文件。博世集成并声明产品发布</td>
+<td>博世可提供哪些测试入口，是否还要取得文远对研发许可的同意</td>
+</tr>
+<tr>
+<td>客户适配</td>
+<td>部分合理可行的定制需求拟由文远承担，原则上不单独加价</td>
+<td>新增算法是已有定制义务，还是另有项目和预算</td>
+</tr>
+<tr>
+<td>服务及托管</td>
+<td>软件版本按约定托管，达到触发条件后才可申请释放</td>
+<td>维护团队日常能取得什么权限，哪些材料只在供应中断时可用</td>
+</tr>
+</tbody>
+</table></div>
+<p>另一种交易关系见 Mobileye。2025 财年公司约 91% 收入来自 EyeQ 芯片，采埃孚、法雷奥、安波福三家一级供应商分别贡献公司收入的 30%、17%、15%。Mobileye 直接与整车厂沟通定制和验证，芯片的付款方往往是一级供应商。要判断一个外部团队能向谁报价，至少要核对提出需求的工程团队、采购合同的签约方和实际付款方。<a href="https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm" rel="noopener noreferrer" target="_blank" title="Mobileye 2025财年10-K">Mobileye 10-K · 第 1A、7 项</a></p>
+<h2 id="c4-10">大众在华项目，从合资研发到合同授权</h2>
+<p>2023 年 11 月，酷睿程成立，大众持股 60%，地平线持股 40%。地平线向合资公司提供底层技术。合资公司可以在授权范围内修改并保留新增研发成果的权利。2026 年，一汽-大众 ID. AURA T6 披露了酷睿程、征程 6H 与 HSD 的分工。同期上汽大众 ID. ERA 9X 采用 Momenta 方案。<a href="https://www.hkexnews.hk/listedco/listconews/sehk/2024/1016/11405813/2024101600075_c.pdf#page=54" rel="noopener noreferrer" target="_blank" title="地平线 2024年招股书业务分册">成立过程</a> <a href="https://www.horizon.auto/news/product/481" rel="noopener noreferrer" target="_blank" title="地平线征程6H和HSD基座模型赋能，一汽‑大众ID. AURA T6正式上市-地平线HorizonRobotics">应用与芯片</a> <a href="https://www.momenta.ai/article/472.html" rel="noopener noreferrer" target="_blank" title="物理AI上车！上汽大众ID. ERA 9X正式上市，将全球首发搭载Momenta R7强化学习世界模型">上汽大众</a></p><div class="table-scroll" tabindex="0"><table class=""><thead><tr><th>客户</th><th>合同范围</th><th>含税合同价</th><th>交付时间</th><th>付款节点</th></tr></thead><tbody><tr><td>酷睿程</td><td>增强高速领航和城市领航</td><td>101,700 万元</td><td>2023至2024年</td><td>交付、余额付款与验收等</td></tr><tr><td>酷睿程</td><td>开发中国本地辅助驾驶方案</td><td>18,440 万元</td><td>2023年</td><td>验收完成</td></tr><tr><td>CARIAD中国</td><td>评估中国定制NOA技术</td><td>2,858 万元</td><td>2024年</td><td>服务完成且全部交付</td></tr></tbody></table></div><p>上表是地平线按各期收入贡献选列的合同。酷睿程的 10.17 亿元授权在 2023 年与 2024 年上半年重复入选，按一份计。两个期间分别确认 2.719 亿元和 3.272 亿元。另有其他项目，集团间还存在权益法抵销。披露的合同金额、当期收入和收到的现金各有不同用途。<a href="https://www.hkexnews.hk/listedco/listconews/sehk/2024/1016/11405813/2024101600075_c.pdf#page=26" rel="noopener noreferrer" target="_blank" title="地平线 2024年招股书业务分册">合同原表</a> <a href="https://www.hkexnews.hk/listedco/listconews/sehk/2024/1016/11405813/2024101600075_c.pdf#page=27" rel="noopener noreferrer" target="_blank" title="地平线 2024年招股书业务分册">续表和脚注</a> <a href="https://www.hkexnews.hk/listedco/listconews/sehk/2024/1016/11405813/2024101600075_c.pdf#page=57" rel="noopener noreferrer" target="_blank" title="地平线 2024年招股书业务分册">关联方确认</a></p>
+<p><strong>合资公司能修改代码，外部团队能拿到什么？</strong> 按 2024 年披露，原技术归地平线，酷睿程获中国内地非独占授权。向第三方再许可受到严格限制，必要时主要以黑盒方式提供。在特定集成检查场合，关键代码仍留在原权利人的环境。谁批准外部团队接入、交付可调用接口还是代码，必须看对应项目条款。<a href="https://www.hkexnews.hk/listedco/listconews/sehk/2024/1016/11405813/2024101600075_c.pdf#page=55" rel="noopener noreferrer" target="_blank" title="地平线 2024年招股书业务分册">授权地区和交付</a> <a href="https://www.hkexnews.hk/listedco/listconews/sehk/2024/1016/11405813/2024101600075_c.pdf#page=56" rel="noopener noreferrer" target="_blank" title="地平线 2024年招股书业务分册">再许可、期限与付款</a></p>
+<h2 id="c4-11">七家车企如何审核同一家供应商</h2><div class="table-scroll" tabindex="0"><table class=""><thead><tr><th>车企</th><th>审核方式</th><th>考察范围</th><th>有效期</th></tr></thead><tbody><tr><td>理想</td><td>质量、采购、供应链、研发联合审查</td><td>技术、质量、采购</td><td>采购周期内有效</td></tr><tr><td>小鹏</td><td>潜在供应商审核、发包、技术交流、竞标、入围</td><td>技术、质量、采购和物流评分</td><td>采购周期内有效</td></tr><tr><td>东风日产</td><td>潜在供应商跨部门评审</td><td>技术、质量、供应链，物流部门参与</td><td>长期有效</td></tr><tr><td>上汽大众</td><td>POT审核</td><td>各项打分合格</td><td>长期有效</td></tr><tr><td>吉利汽车</td><td>3A审核</td><td>技术、质量、供应链</td><td>长期有效</td></tr><tr><td>长城汽车</td><td>潜在供应商审核、发包、技术交流、竞标、入围</td><td>技术、质量、采购</td><td>采购周期内有效</td></tr><tr><td>一汽大众</td><td>POT审核</td><td>各项打分合格</td><td>2年</td></tr></tbody></table></div><p>这组记录对应豪恩汽电自己的零部件供应业务。采购周期内有效与两年有效说的是资质有效期，表中没有公开从第一次接洽到通过审核花了多少个月。<a href="https://pdf.dfcfw.com/pdf/H2_AN202601201818155619_1.pdf#page=14" rel="noopener noreferrer" target="_blank" title="豪恩汽电 定向发行审核问询函回复 2026年1月">审核问询回复</a></p>
+<p>截至 2025 年 9 月，豪恩估算已获定点信约 209 亿元。其中视觉 144 亿元、雷达 41 亿元、域控 24 亿元。公司把 3 至 5 年的生命周期按 4 年平均，再按 50% 转化测算，得到年收入约 26 亿元。文件同时列出六至七成的经验值。两种比例均属于该供应商的说明，量产后的价格还可能按产品协议逐年下降。<a href="https://pdf.dfcfw.com/pdf/H2_AN202601201818155619_1.pdf#page=67" rel="noopener noreferrer" target="_blank" title="豪恩汽电 定向发行审核问询函回复 2026年1月">定点测算</a> <a href="https://pdf.dfcfw.com/pdf/H2_AN202601201818155619_1.pdf#page=94" rel="noopener noreferrer" target="_blank" title="豪恩汽电 定向发行审核问询函回复 2026年1月">年降条款</a></p><h2 class="break" id="fleet">营运车辆与专用车辆</h2><p>港口、机场、物流和出行平台采购的对象不同。一次采购可能只交付算法，也可以包含车辆、调度、运维和持续承运。合同的计量单位直接影响可比性。</p>
+<h2 id="c5-1">一个码头的两笔交易</h2>
+<p>宁波大榭的无人集卡管控系统二期由招商智行中标，金额 <strong>59.35 万元</strong>。另一次水平运输服务由斯年智驾中标，每年 <strong>1,503.36 万元</strong>，在三年服务期内一年一签。前者交付系统开发，后者需要持续完成运输任务。<a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2024-10-18/88183.html" rel="noopener noreferrer" target="_blank" title="大榭码头｜无人集卡管控系统二期 · HJ-FW-2024-51 · 成交结果">系统结果</a> <a href="https://hgdzzb.nbport.com.cn/sdny_bulletin/2025-06-10/116151.html" rel="noopener noreferrer" target="_blank" title="大榭码头｜自动驾驶水平运输服务 · ZJHG-FW-2025-60 · 采购公告">运输范围</a> <a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2025-07-14/120476.html" rel="noopener noreferrer" target="_blank" title="大榭码头｜自动驾驶水平运输服务 · ZJHG-FW-2025-60 · 成交结果">年价</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>客户或项目</th>
+<th>买了什么</th>
+<th>供应方和金额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>浙江智港通</td>
+<td>调度算法、设备调度优化、路径导航、运维接口，分四个项目</td>
+<td>飞步 809.85 万元、瑞奇创想 179.5 万元、宇维共心 47.05 万元、中国电信宁波 39.8 万元。<a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-05-22/159087.html" rel="noopener noreferrer" target="_blank" title="智港通｜港口水平运输调度算法模块研发 · ZJHG-FW-2026-196 · 成交结果">调度算法</a> <a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-04-22/155093.html" rel="noopener noreferrer" target="_blank" title="智港通｜智能设备调度系统优化提升 · ZJHG-FW-2026-154 · 成交结果">优化</a> <a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-09-19/175676.html" rel="noopener noreferrer" target="_blank" title="智港通｜港口生产车辆最优路径及导航系统 · 成交结果">导航</a> <a href="https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-11-30/185246.html" rel="noopener noreferrer" target="_blank" title="智港通｜无人集卡统一运维平台接口开发 · 成交结果">接口</a></td>
+</tr>
+<tr>
+<td>东风畅行厦门港</td>
+<td>20 套内嵌软件的自动驾驶套件及配套设备</td>
+<td>东风悦享成交 456 万元，平均每套含配套设备 22.8 万元。<a href="https://etp.dfmc.com.cn/jyxx/004002/004002001/20260520/ce95979c-90d6-4419-b7fd-f687b04dec45.html" rel="noopener noreferrer" target="_blank" title="东风畅行 · 厦门港20套内嵌软件的自动驾驶套件及配套设备 · 询比采购公告">范围</a> <a href="https://etp.dfmc.com.cn/jyxx/004002/004002004/20260602/ff135a3f-a675-4688-a875-7a2ac7a5bb95.html" rel="noopener noreferrer" target="_blank" title="东风畅行 · 厦门港20套内嵌软件的自动驾驶套件及配套设备 · 成交结果公告">结果</a></td>
+</tr>
+<tr>
+<td>东风畅行妈湾港</td>
+<td>16 套设备、嵌入软件及远程驾驶接口</td>
+<td>厦门中科星晨，直接采购估算 512 万元，尚缺对应成交金额。<a href="https://etp.dfmc.com.cn/tbgs/014021/20260911/5c6cc939-40b6-43a8-a64f-af1e0d4dc8cf.html" rel="noopener noreferrer" target="_blank" title="东风畅行 · 妈湾港16套设备、嵌入软件及远程驾驶接口 · 项目公告">公示</a></td>
+</tr>
+<tr>
+<td>东莞空港中心码头南岸</td>
+<td>智能导引车、水平运输和车队管理整包</td>
+<td>西井科技中标 4,918.4334 万元。车辆与调度软件未分价。<a href="https://www.gdebidding.com/zbxxgg/176685.jhtml" rel="noopener noreferrer" target="_blank" title="广东省机电设备招标中心｜东莞空港中心码头南岸招标公告">范围</a> <a href="https://www.gdebidding.com/zbjggs/180748.jhtml" rel="noopener noreferrer" target="_blank" title="广东省机电设备招标中心｜西井科技中标结果">中标</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="c5-2">干线、接驳、城市配送及出行</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>用途</th>
+<th>车辆、驾驶和运营分工</th>
+<th>当前能确认的数量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>快递干线</td>
+<td>东风商用车供车，嬴彻提供驾驶系统，申通组织线路</td>
+<td>500 台采购合作，南昌交付首批，首批数量未列明。<a href="https://www.inceptio.ai/news/235.html" rel="noopener noreferrer" target="_blank" title="申通快递首批智能驾驶重卡批量交付完成">交付报道</a></td>
+</tr>
+<tr>
+<td>港区及干线</td>
+<td>主线科技在天津港等场景对接车辆、调度、解锁和充电</td>
+<td>项目介绍披露多地多场景合计超 900 台，包含干线。&lt;a href="https://www.cicas.cn/News/Detail/244" rel="noreferrer" target="_blank" title="获奖项目巡礼</td>
+</tr>
+<tr>
+<td>机场接驳</td>
+<td>香港航天走廊由冠忠与合壹合资公司承担，百度提供智能运输技术，厦门金龙供车</td>
+<td>初期设计为单向每小时 500 人次，单车 16 人。实际客流有待运营数据。<a href="https://www.hongkongairport.com/sc/media-centre/press-release/2024/pr_1728" rel="noopener noreferrer" target="_blank" title="香港机管局｜航天走廊旅客运输合同授予冠忠—合壹汽车合资公司">机管局公告</a></td>
+</tr>
+<tr>
+<td>无人配送</td>
+<td>佑驾创新在河南签销售合同，在无锡由合作方协调路权和牌照</td>
+<td>河南销售合同 500 台，无锡合作约定 1,000 台及软件。合同性质和履行进度不同。<a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0624/2026062401473_c.pdf#page=1" rel="noopener noreferrer" target="_blank" title="佑驾创新 河南项目销售合同公告">河南</a> <a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0616/2026061601132_c.pdf#page=1" rel="noopener noreferrer" target="_blank" title="佑驾创新 无锡项目合作公告">无锡</a></td>
+</tr>
+<tr>
+<td>自动驾驶出租车</td>
+<td>小马与丰田联合开发第七代铂智 4X Robotaxi，广州通过小马渠道叫车</td>
+<td>2026 年 11 月 16 日广州开放接单，约 1,000 台为后续部署目标。<a href="https://www.toyota.com.cn/mediacenter/show.php?newsid=5265" rel="noopener noreferrer" target="_blank" title="丰田中国 北京车展">车型</a> <a href="https://pony.ai/news/V501qW0v?lang=zh" rel="noopener noreferrer" target="_blank" title="车队上新！小马智行第七代铂智4X Robotaxi广州开启接单">广州接单</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>同期行业数字可作参照。艾瑞估算 2025 年国内无人城配车销售约 2.2 万辆，新石器和九识分别占 51.6% 和 32.3%。小马智行披露 2026 年 9 月底全球 Robotaxi 车队 2,768 台，三季度自动驾驶出行和卡车服务收入分别为 1,780 万美元、1,800 万美元。全球期末车数不能直接用作单个城市平均在营车数。<a href="https://pdf.dfcfw.com/pdf/H3_AP202605191822435887_1.pdf#page=30" rel="noopener noreferrer" target="_blank" title="艾瑞咨询 2025年中国无人城配车行业白皮书">城配车白皮书</a> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800597_c.pdf#page=3" rel="noopener noreferrer" target="_blank" title="小马智行 2026年第三季度业绩公告">车队</a> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800597_c.pdf#page=6" rel="noopener noreferrer" target="_blank" title="小马智行 2026年第三季度业绩公告">业务收入</a></p>
+<h2 id="c5-3">同一家企业怎样收四种钱</h2>
+<p>驭势在上市文件中分别列举整车解决方案、套件、定制软件和车辆租赁。整车项目可按交付和质保节点付款，运维按月或年。套件以交付验收为主。定制软件通常历时 9 个月至 1 年，客户通常拥有定制成果，厂商保留原有技术。租赁按月计费。若要复用已有项目训练的模型，仍需查定制成果的具体清单。<a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0512/2026051200148_c.pdf#page=156" rel="noopener noreferrer" target="_blank" title="驭势科技 上市文件">合同表</a></p><div class="see"><b>关联研究</b><div><a href="industry-makers.html">逐家对照网联分工</a>　<a href="industry-roles.html">车企自研与服务外包</a>　<a href="industry-net-4.html#s33">东风 S33 车云和域控项目</a></div></div><div class="foot"><a href="industry-search.html">全部数据与案例</a> · <a href="industry-net.html">网联产业总览</a> · <a href="industry-av-5.html">下一专题　数据、训练与仿真</a></div></div></article></main></div>
+</body>
+</html>

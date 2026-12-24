@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>厂商技术换代 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><link rel="stylesheet" href="assets/industry-style.77f4820b737a.css">
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group" aria-current="page">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading industry "><article>
+<header class="intro"><p class="location"><a href="industry-search.html">市场与技术调研</a>　/　<a href="industry-av.html">智驾产业</a></p><h1>厂商技术换代</h1><nav aria-label="产业专题" class="subnav"><a href="industry-av.html">总览</a><a href="industry-av-1.html">市场结构</a><a href="industry-av-2.html">谁在供货</a><a href="industry-av-3.html" aria-current="page">厂商技术换代</a><a href="industry-av-4.html">车企研发与采购</a><a href="industry-av-5.html">数据、训练与仿真</a><a href="industry-av-6.html">哪些环节值得投入</a></nav></header>
+<div class="body"><div class="material"><b>专题明细</b><a href="industry-av-3-data-1.html">技术代际 · 119</a><a href="industry-av-3-data-2.html">匝道案例 · 10</a><a href="industry-av-3-data-3.html">道路实测 · 5</a><a href="industry-av-3-data-4.html">车速引导实测 · 4</a><a href="industry-search.html">跨专题检索</a></div><div class="paths-nav"><a href="#c3-1">四条技术路线的前后变化</a><a href="#c3-2">供应商交付的产品也在换代</a><a href="#c3-3">从规则规划到世界模型，Momenta 在哪一步改变了训练方法</a><a href="#c3-4">匝道汇入，车上究竟需要判断什么</a><a href="#c3-5">重卡按提示调速，能否既省油又省时间</a></div><p>同样写着“端到端”，车上运行的模块和云端训练方法可以不同。观察一代技术的变化，需要跟踪输入怎样变成驾驶动作、哪些判断交给独立安全系统，以及哪一天真正推给了用户。</p>
+<h2 id="c3-1">四条技术路线的前后变化</h2><div class="paths"><div><b>小鹏</b><div><strong>2024 年 XNGP</strong>多帧图像 → XNet 空间感知 → XPlanner 规控，XBrain 处理语义</div><i>→</i><div><strong>2026 年 3 月开始推送</strong>第二代 VLA 从视觉直接生成动作，去掉显式语言转译。云端 X-World 生成训练环境。</div><small><a href="https://pdf.dfcfw.com/pdf/H3_AP202504011649829155_1.pdf#page=27" rel="noopener noreferrer" target="_blank" title="国元证券-汽车智能驾驶行业深度报告：端到端与AI共振，智驾平权开启新时代-250331">资料1</a> <a href="https://www.xiaopeng.com/news/company_news/5511.html" rel="noopener noreferrer" target="_blank" title="小鹏第二代 VLA 发布">资料2</a> <a href="https://www.xiaopeng.com/news/company_news/5556.html" rel="noopener noreferrer" target="_blank" title="小鹏GX全系车色亮相北京车展，小鹏第二代VLA智驾报告迎来首发：全系Ultra车型订单环比提升118%">资料3</a> <a href="https://www.xiaopeng.com/tech_research/5612.html" rel="noopener noreferrer" target="_blank" title="小鹏汽车｜X-World 技术报告，VLA 训练和验证">资料4</a></small></div><div><b>理想</b><div><strong>2024 年 10 月 AD Max</strong>端到端驾驶模型处理驾驶动作，视觉语言模型辅助理解复杂语义</div><i>→</i><div><strong>2025 年 9 月 AD Max</strong>云端世界模型生成情境，闭环训练视觉语言动作模型。车端部署 VLA。</div><small><a href="https://static.cninfo.com.cn/finalpage/2024-10-31/1221586479.PDF#page=5" rel="noopener noreferrer" target="_blank" title="理想 2024年第三季度公告 OTA6.4">资料1</a> <a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0410/2026041000367_c.pdf#page=7" rel="noopener noreferrer" target="_blank" title="理想汽车 2025年年度报告">资料2</a></small></div><div><b>蔚来</b><div><strong>2024 年 NWM</strong>多源时序输入 → 自回归基础模型 → 多类驾驶任务输出</div><i>→</i><div><strong>2026 年 1 月推送，11 月再发布</strong>前一版本引入闭环强化学习。NWM 3.0 增加观测与潜空间双环训练，11 月为发布节点。</div><small><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0410/2026041001292_c.pdf#page=122" rel="noopener noreferrer" target="_blank" title="蔚来 2025年年度报告">资料1</a> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120102890.pdf#page=4" rel="noopener noreferrer" target="_blank" title="蔚来 2026年第三季度业绩公告">资料2</a></small></div><div><b>华为乾崑</b><div><strong>ADS 3.0 与 ADS 4</strong>由 GOD 感知、PDP 决策规划、独立安全网络发展至云端世界引擎与车端行为模型协作</div><i>→</i><div><strong>2026 年 4 月 ADS 5</strong>云端多智能体交互与在线强化学习，车端风险场辅助实时决策。车型适配按版本核实。</div><small><a href="https://www-file.huawei.com/dam/asset/view/dda7ee674ced41d4bb989b365ea0a028.pdf#page=29" rel="noopener noreferrer" target="_blank" title="华为 工业与AI融合应用指南">资料1</a> <a href="https://auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch" rel="noopener noreferrer" target="_blank" title="华为发布乾崑智驾ADS 4等解决方案 携手伙伴共向未来">资料2</a> <a href="https://auto.huawei.com/cn/news/2026/2026-04-23-jishu" rel="noopener noreferrer" target="_blank" title="华为乾崑｜ADS 5、WEWA 2.0 技术发布">资料3</a></small></div></div><p>模型由谁训练、哪家提供芯片、谁组装控制器是三条独立的供应关系。小鹏 P7 最初使用德赛西威 IPU03 和英伟达 Xavier，2023 年盖世统计捷普代工小鹏部分车型域控，2025 年 G7 Ultra 披露采用三颗自研图灵芯片。这三条记录对应不同车型和工序，公开材料无法据此认定早期供应商已经退出。<a href="https://www.desaysv.com/newsDetails/229.html" rel="noopener noreferrer" target="_blank" title="全球首发，德赛西威IPU03助力小鹏P7量产L3级智能驾驶-德赛西威">P7</a> <a href="https://auto.gasgoo.com/news/202402/27I70383513C601.shtml" rel="noopener noreferrer" target="_blank" title="2023年智驾域控及芯片TOP10：自主、外资各有千秋-盖世汽车资讯">制造商统计</a> <a href="https://www.xiaopeng.com/news/company_news/5481.html" rel="noopener noreferrer" target="_blank" title="19.58万元起售，跨时代的AI汽车小鹏G7正式上市">G7 Ultra</a></p>
+<h2 id="c3-2">供应商交付的产品也在换代</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>企业</th>
+<th>早期产品与分工</th>
+<th>后续产品与已核实的状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>元戎启行与长城</td>
+<td>2024 年 8 月魏牌蓝山引入无图端到端方案。<a href="https://auto.gasgoo.com/news/202511/27I70437843C111.shtml" rel="noopener noreferrer" target="_blank" title="​40%市占率背后的“元戎模式”：技术、数据与战略定力-盖世汽车资讯">车型记录</a></td>
+<td>2025 年 8 月发布视觉语言动作模型，12 月蓝山智能进阶版上市，语义和文字引导等功能按计划分批交付。<a href="https://auto.sina.com.cn/news/hy/2025-12-23/detail-inhcucqp7008270.shtml" rel="noopener noreferrer" target="_blank" title="元戎启行VLA模型首次量产上车，助力魏牌蓝山智能进阶版正式上市-新浪汽车">发布与搭载</a></td>
+</tr>
+<tr>
+<td>轻舟与理想</td>
+<td>2025 年 4 月披露单征程 6M 的端到端城市领航方案，12 月仍按即将量产介绍。<a href="https://www.horizon.auto/news/press/428" rel="noopener noreferrer" target="_blank" title="首批单征程6M城区辅助驾驶方案进入量产期，加速普惠10万元国民车型！-地平线HorizonRobotics">技术大会</a></td>
+<td>2026 年 1 月理想 L 系列智能焕新版 AD Pro 4.0 推送。理想主导，轻舟联合开发。轻舟另列多款合作车型，不同年款分别查证。<a href="https://www.horizon.auto/news/product/431" rel="noopener noreferrer" target="_blank" title="理想AD Pro重大升级，行业首个基于单颗征程®6M芯片的城市NOA量产上车！-地平线HorizonRobotics">推送节点</a> <a href="https://www.qcraft.ai/cn/products" rel="noopener noreferrer" target="_blank" title="轻舟智航 量产产品及代表车型">量产清单</a></td>
+</tr>
+<tr>
+<td>卓驭</td>
+<td>2024 年 12 月公布七摄像头、32 TOPS 平台，复用高算力平台的训练数据。<a href="https://www.pcauto.com.cn/news/4642/46424471.html" rel="noopener noreferrer" target="_blank" title="卓驭科技推出32TOPS中算力平台端到端城市领航_太平洋汽车">早期产品</a></td>
+<td>2025 年 12 月公布单征程 6M 准量产方案，2026 年 4 月又发布原生多模态模型。两次发布对应的硬件与模型需要逐款配对。<a href="https://www.horizon.auto/news/press/428" rel="noopener noreferrer" target="_blank" title="首批单征程6M城区辅助驾驶方案进入量产期，加速普惠10万元国民车型！-地平线HorizonRobotics">芯片合作</a> <a href="https://www.zyt.com/zh/news/" rel="noopener noreferrer" target="_blank" title="卓驭 2026年4月北京车展厂商发布">模型发布</a></td>
+</tr>
+<tr>
+<td>知行科技</td>
+<td>早期为 Mobileye 的基础域控做集成，也用瑞萨 V4H 开发自有 iDC500。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042906258.pdf#page=16" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2025年年度报告">产品路线</a></td>
+<td>2026 年中报披露 iDC310 的感知采用稀疏 4D Transformer，配合交互博弈模型，泊车路径规划仍使用混合 A 星算法。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091801766.pdf#page=11" rel="noopener noreferrer" target="_blank" title="知行汽车科技 2026年中期报告">量产结构</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="c3-3">从规则规划到世界模型，Momenta 在哪一步改变了训练方法</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>产品阶段</th>
+<th>车端如何处理</th>
+<th>车型或工程证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2022 年，2.0</td>
+<td>感知分为多项任务，规划主要依靠规则</td>
+<td>厂商对技术主线的回溯。<a href="https://ir.momenta.cn/media/024jbr4w/global-offering_cn.pdf#page=187" rel="noopener noreferrer" target="_blank" title="Momenta 2026年6月全球发售招股文件">版本对照表</a></td>
+</tr>
+<tr>
+<td>2023 年，3.0 到 4.0</td>
+<td>先合并时序感知任务，再扩大任务整合，逐步用数据训练规划</td>
+<td>车端技术合并，未在该图披露外部预测软件合同变化。<a href="https://ir.momenta.cn/media/024jbr4w/global-offering_cn.pdf#page=187" rel="noopener noreferrer" target="_blank" title="Momenta 2026年6月全球发售招股文件">同表</a></td>
+</tr>
+<tr>
+<td>2024 年，5.0</td>
+<td>一段式端到端，以模仿人类示范为主</td>
+<td>一汽丰田 bZ5 发布时披露了车型团队对飞轮大模型 5.0 的联合调整和验证。<a href="https://www.momenta.cn/article/251.html" rel="noopener noreferrer" target="_blank" title="一汽丰田携手Momenta树立安全辅助驾驶新标杆，庞博跨界体验bZ5">项目披露</a></td>
+</tr>
+<tr>
+<td>2025 年，R6</td>
+<td>在真实行驶数据和复杂仿真场景中增加强化学习</td>
+<td>铂智 7 激光雷达版把丰田提出的 14 项安全要求纳入适配。<a href="https://www.momenta.ai/article/365.html" rel="noopener noreferrer" target="_blank" title="Momenta 铂智7 R6">联合开发</a></td>
+</tr>
+<tr>
+<td>2026 年，R7</td>
+<td>在世界模型中尝试不同动作、评估结果，改进驾驶策略</td>
+<td>上汽大众 ID. ERA 9X 宣布首搭。奥迪 E7X 在 11 月公布 12 月升级计划。两者分别按首发和预告登记。<a href="https://ir.momenta.cn/media/pkhdvelv/hkex-eps_20260930_12352520_0.pdf#page=9" rel="noopener noreferrer" target="_blank" title="Momenta 2026年中期报告">中报</a> <a href="https://www.momenta.ai/article/472.html" rel="noopener noreferrer" target="_blank" title="物理AI上车！上汽大众ID. ERA 9X正式上市，将全球首发搭载Momenta R7强化学习世界模型">首发</a> <a href="https://www.momenta.cn/article/628.html" rel="noopener noreferrer" target="_blank" title="奥迪 E7X即将升级Momenta R7，全场景掌控，从容前行">升级预告</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>算法统一以后，车型差异仍然落在传感器、交互、控制器底层和生产流程上。Momenta 披露用 Adaptor 和 Framework 做这些适配，并用 Momenta Box 在实车上采集真值和调试。单独采购了哪些测试设备和模型，还要查对应买方的采购清单。<a href="https://ir.momenta.cn/media/024jbr4w/global-offering_cn.pdf#page=189" rel="noopener noreferrer" target="_blank" title="Momenta 2026年6月全球发售招股文件">工程平台</a></p>
+<h2 id="c3-4">匝道汇入，车上究竟需要判断什么</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>行驶环节</th>
+<th>公开材料里看到了什么</th>
+<th>要比较两代系统还缺什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入弯及遮挡</td>
+<td>smart 精灵 6 号在双车道匝道遇到左侧大车，先减速，再超越。<a href="https://www.xchuxing.com/article/171696" rel="noopener noreferrer" target="_blank" title="XCX 辅助驾驶体验 18期：体验 smart 精灵 6 号「千里浩瀚」_体验_新出行">新出行案例 2</a></td>
+<td>大车首次被识别的时刻、侧距和本车减速度</td>
+</tr>
+<tr>
+<td>合流前选道</td>
+<td>宋 Ultra EV 和尚界 Z7T 各自的测试均选中间匝道上桥。<a href="https://www.autohome.com.cn/news/202606/1315143.html?from=m&amp;platform-key=pc" rel="noopener noreferrer" target="_blank" title="〖图〗天神之眼5.0兜底，底气何来？宋Ultra EV智驾表现解析_汽车之家">宋</a> <a href="https://www.autohome.com.cn/drive/202607/1315395.html?from=m&amp;platform-key=pc" rel="noopener noreferrer" target="_blank" title="〖图〗尚界Z7T智驾到底啥水平？智考晚高峰20场景深度解读。_汽车之家">尚界</a></td>
+<td>同一时段的排队长度、遮挡、来车速度及可用间隙</td>
+</tr>
+<tr>
+<td>汇入及后续换道</td>
+<td>宋进入主线后第一次变道受阻，等待到下一空隙。尚界的报道记录了后车让行。两次体验的交通条件不同</td>
+<td>后车是否额外制动、谁先改变速度、通过合流点后队列多长</td>
+</tr>
+<tr>
+<td>错过间隙</td>
+<td>向往 M8 手册列出邻道车辆识别过晚、短距离换道失败等情形。ES8 手册提示汇入可能提速，也可能错过变道时机。<a href="https://www.gacmotor.com/static/upload/explanation/%E5%90%91%E5%BE%80M8_PHEV_L_T88-M_PHEV__%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_20261030.pdf#page=158" rel="noopener noreferrer" target="_blank" title="广汽传祺 向往M8 PHEV 用户手册">M8</a> <a href="https://www.nio.com/cdn-static/www/user-instructions/ES8/index.html" rel="noopener noreferrer" target="_blank" title="ES8 User Manual">ES8</a></td>
+<td>每次尝试剩余距离、压线、错失出口、接管原因</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>单车更快和整个合流区通过更多车，需要两组观测。</strong> 在亿欧 2024 年上海约 50 公里的分日测试中，蔚来 ES7 用时 132 分钟，每 10 公里接管 5.8 次。阿维塔 12 用时 159 分钟，每 10 公里接管 3.2 次。车辆版本、日期和天气不同，原报告没有主线受影响车辆的延误记录。<a href="https://pdf.dfcfw.com/pdf/H3_AP202501091641865753_1.pdf#page=6" rel="noopener noreferrer" target="_blank" title="亿欧智库-智能驾驶行业：2024中国智能驾驶城区NOA功能测评报告-250108">版本</a> <a href="https://pdf.dfcfw.com/pdf/H3_AP202501091641865753_1.pdf#page=25" rel="noopener noreferrer" target="_blank" title="亿欧智库-智能驾驶行业：2024中国智能驾驶城区NOA功能测评报告-250108">接管及变道</a> <a href="https://pdf.dfcfw.com/pdf/H3_AP202501091641865753_1.pdf#page=31" rel="noopener noreferrer" target="_blank" title="亿欧智库-智能驾驶行业：2024中国智能驾驶城区NOA功能测评报告-250108">行程时间</a></p>
+<p>现有样本能定位驾驶动作。要把变化归因到某次升级，还缺同一辆车升级前后的同步轨迹、前后车响应及主线断面流量。车企的架构发布也没有逐项说明原预测模块由哪位供应商接续。</p>
+<h2 id="c3-5">重卡按提示调速，能否既省油又省时间</h2>
+<p>加州大学河滨分校雇用一名职业司机驾驶同一辆沃尔沃重卡，往返洛杉矶港周边两条走廊。车内显示基于信号信息的建议，司机负责驾驶。下表的常规组与提示组记录同一方向通过的次数。时间、油耗和停车次数都按每英里计算，相对常规驾驶比较。<a href="https://www.energy.ca.gov/sites/default/files/2024-03/CEC-600-2024-007.pdf#page=94" rel="noopener noreferrer" target="_blank" title="加州能源委员会 洛杉矶港重卡Eco-Drive示范项目 2024年3月">试验设计</a> <a href="https://www.energy.ca.gov/sites/default/files/2024-03/CEC-600-2024-007.pdf#page=98" rel="noopener noreferrer" target="_blank" title="加州能源委员会 洛杉矶港重卡Eco-Drive示范项目 2024年3月">原始样本</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>走廊与方向</th>
+<th>常规 / 提示次数</th>
+<th>用时变化</th>
+<th>油耗变化</th>
+<th>停车次数变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alameda 北向</td>
+<td>41 / 76</td>
+<td>+6.5%</td>
+<td>−6.1%</td>
+<td>+7.6%</td>
+</tr>
+<tr>
+<td>Alameda 南向</td>
+<td>56 / 73</td>
+<td>+4.1%</td>
+<td>−6.2%</td>
+<td>−11.3%</td>
+</tr>
+<tr>
+<td>Wilmington 北向</td>
+<td>45 / 63</td>
+<td>−7.1%</td>
+<td>−12.0%</td>
+<td>−28.8%</td>
+</tr>
+<tr>
+<td>Wilmington 南向</td>
+<td>34 / 60</td>
+<td>−11.2%</td>
+<td>−15.0%</td>
+<td>−32.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p>四个方向的油耗都下降，<strong>两条走廊的用时变化方向相反</strong>。报告按 5% 水平检验，四个方向的时间和油耗变化都显著，停车和延误变化只在 Wilmington 两个方向显著。车队若有到达时间要求，就要看每条线路实际减少多少停车、是否赶得上作业时段。该试验没有测量全路段放行量，也没有测试车端自动执行。<a href="https://www.energy.ca.gov/sites/default/files/2024-03/CEC-600-2024-007.pdf#page=99" rel="noopener noreferrer" target="_blank" title="加州能源委员会 洛杉矶港重卡Eco-Drive示范项目 2024年3月">时间、延误与停车</a> <a href="https://www.energy.ca.gov/sites/default/files/2024-03/CEC-600-2024-007.pdf#page=100" rel="noopener noreferrer" target="_blank" title="加州能源委员会 洛杉矶港重卡Eco-Drive示范项目 2024年3月">油耗及显著性</a></p><div class="see"><b>关联研究</b><div><a href="industry-net-4.html">路口信息如何进入驾驶决策</a>　<a href="industry-net-5.html">协同汇入的执行条件</a></div></div><div class="foot"><a href="industry-search.html">全部数据与案例</a> · <a href="industry-net.html">网联产业总览</a> · <a href="industry-av-4.html">下一专题　车企研发与采购</a></div></div></article></main></div>
+</body>
+</html>

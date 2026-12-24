@@ -1,0 +1,697 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>第一章计算附录 · 蜂窝联网及前装直连</title><style>:root{--ink:#18364a;--blue:#245d84;--teal:#23695f;--muted:#536b79;--line:#d9e3e9;--pale:#f5f8fb;--sans:"Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);font:16px/1.85 var(--sans);background:#fff}
+*{box-sizing:border-box}body{margin:0}a{color:var(--blue);text-underline-offset:.22em}a:hover{color:var(--teal)}button{font:inherit;color:inherit;cursor:pointer}a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid #4088ae;outline-offset:3px}.skip{position:fixed;top:-5em;left:1em;z-index:10;background:white;padding:.5em}.skip:focus{top:.5em}
+.mast{min-height:65px;position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:16px;padding:14px 26px;border-bottom:1px solid var(--line);background:#fff}.brand{display:flex;align-items:center;gap:11px;color:var(--ink);font-weight:700;font-size:1.12rem;text-decoration:none}.menu{display:none}
+.shell{display:grid;grid-template-columns:248px minmax(0,1fr);align-items:start}.shell>aside{position:sticky;top:65px;height:calc(100dvh - 65px);overflow:auto;border-right:1px solid var(--line);background:#f7f9fc;padding:24px 14px;scrollbar-width:thin}nav ul{padding:0;margin:0;list-style:none}.groups>li+li{margin-top:10px}.group,.children a{display:block;line-height:1.55;text-decoration:none;color:#3b5262;padding:10px 12px;border-radius:3px}.group{font-weight:650;font-size:.98rem}.children{margin:4px 0 16px 12px;padding-left:0}.children a{font-size:.875rem;padding:8px 10px}.group:hover,.children a:hover{background:#ebf1f5}.group.selected{color:var(--blue)}.children a[aria-current]{background:#e5eef6;color:var(--blue);box-shadow:inset 3px 0 var(--blue)}.children a[aria-current]{font-weight:700}
+#contents .groups>li:is(:nth-child(1),:nth-child(2),:nth-child(5),:nth-child(6)){--change-color:#1768b2;--change-bg:#e8f1fb}
+#contents .groups>li:is(:nth-child(1),:nth-child(2),:nth-child(5),:nth-child(6)) a{color:var(--change-color)}
+#contents .groups>li:is(:nth-child(1),:nth-child(2),:nth-child(5),:nth-child(6)) a:hover{background:var(--change-bg)}
+#contents .groups>li:is(:nth-child(1),:nth-child(2),:nth-child(5),:nth-child(6)) a[aria-current]{background:var(--change-bg);box-shadow:inset 3px 0 var(--change-color)}
+main{isolation:isolate;min-width:0;padding:32px clamp(22px,4vw,70px) 90px}article{max-width:1080px;margin:auto}.location{font-size:.875rem;color:var(--muted);margin:0 0 10px}h1{font-size:clamp(1.7rem,2.55vw,2.35rem);line-height:1.45;margin:0;font-weight:750}.intro{padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:22px}.body{overflow-wrap:anywhere}.body p,.body li{max-width:56em}.body p,.body ul,.body ol{margin:14px 0}.body h2{font-size:1.5rem;line-height:1.55;margin:34px 0 14px}.body h3{font-size:1.2rem;line-height:1.6;margin:30px 0 12px;color:#1c566c}.body h4{font-size:1.04rem;line-height:1.7;margin:24px 0 10px}.body [id]{scroll-margin-top:88px}.body :target{background:#edf4f4}.body ul,.body ol{padding-left:1.55em}.body li+li{margin-top:9px}.body strong{color:#284a5d}.body hr{border:0;border-top:1px solid var(--line);margin:30px 0}.body .outcome{border-left:3px solid var(--teal);padding-left:14px;color:#254c56}
+.table-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;margin:20px 0;scrollbar-width:thin}.body table{border-collapse:collapse;width:100%;min-width:650px;text-align:left;font-size:.93rem;line-height:1.75}.body th,.body td{padding:12px 14px;border:1px solid var(--line);vertical-align:top;min-width:110px}.body th{background:var(--pale);color:#345568;font-weight:650}.body tbody tr:nth-child(even){background:#fafcfd}.body table p{margin:0}.body table th:first-child,.body table td:first-child{min-width:130px}
+.body img{display:block;width:100%;height:auto}.body .figure-frame{display:block}.body p:has(img){max-width:none;margin:24px 0 8px}.body p:has(img)+p:has(em:only-child){font-size:.9rem;line-height:1.7;color:var(--muted);margin-top:8px}.body a{overflow-wrap:anywhere}.body ol li{padding-left:4px}
+.scenario-page{padding:20px 20px 54px}.scenario-page>article{max-width:none}.scenario-page .intro{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 18px;padding-bottom:14px;margin-bottom:14px}.scenario-page .location{margin:0}.scenario-page h1{font-size:1.9rem}
+.scenario-viewer{display:block}
+.scenario-panel{display:block;min-width:0}.scenario-panel[hidden]{display:none}.scenario-panel[data-phase="current"]{--scene-ink:#344e63;--scene-accent:#536f87}.scenario-panel[data-phase="high"]{--scene-ink:#124c55;--scene-accent:#006d73}.scenario-panel[data-phase="full"]{--scene-ink:#382d68;--scene-accent:#5b3cac}
+.scene-technologies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:14px 0 12px}.scene-tech{display:grid;grid-template-columns:26px minmax(0,1fr);align-items:start;gap:8px;width:100%;min-width:0;margin:0;padding:0;border:0;border-radius:0;background:none;text-align:left;cursor:help;color:var(--scene-ink)}.scene-tech-code{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--scene-ink);color:#fff;font-size:14px;font-weight:700;line-height:1}.scene-tech-copy{display:block;min-width:0}.scene-tech-name{display:block;color:var(--scene-accent);font-size:16px;font-weight:650;line-height:26px;white-space:nowrap}.scene-tech:hover .scene-tech-name{text-decoration:underline;text-underline-offset:3px}.scene-tech-conditions{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}.scene-tech .tech-condition-tag{padding:0 6px;font-size:12px;font-weight:500;line-height:1.65}
+.scenario-canvas{position:relative;min-width:0}.scenario-canvas :is(img,svg){display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.scene-wide-technologies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;padding-top:14px;margin-top:12px;border-top:1px solid var(--line)}.scenario-panel .scene-tech-group{margin:0 0 6px;color:var(--muted);font-size:14px;font-weight:600;line-height:1.5}.scenario-visions{min-width:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}.scenario-toolbar .scenario-vision{max-width:none;margin:0;padding:4px 0;color:var(--ink);font-size:16px;line-height:1.65;white-space:nowrap}.scenario-vision[hidden]{display:none}
+@media(max-width:1200px){.scene-technologies,.scene-wide-technologies{grid-template-columns:minmax(0,1fr);gap:12px}.scene-tech-name{white-space:normal}}
+@media print{.scene-technologies,.scene-wide-technologies{break-inside:avoid}}
+@media(max-width:1050px){.shell{grid-template-columns:220px minmax(0,1fr)}main{padding:26px 25px 70px}.body th,.body td{padding:10px 12px}}
+@media(max-width:760px){.mast{min-height:58px;padding:12px 15px;gap:8px}.brand{font-size:.96rem;gap:8px}.brand img{width:27px;height:27px}.menu{display:block;margin-left:auto;padding:3px 12px;font-size:.875rem;background:#fff;border:1px solid var(--line);border-radius:4px}.shell{display:block}.shell>aside{display:none;position:fixed;z-index:2;inset:58px 0 auto;height:auto;max-height:calc(100dvh - 58px);border-bottom:1px solid var(--line);padding:12px 18px;box-shadow:0 8px 12px #17354a12}.shell>aside.open{display:block}.groups>li+li{margin-top:3px}.children{margin-left:15px}main{padding:22px 17px 60px}h1{font-size:1.65rem;line-height:1.5}.intro{padding-bottom:18px;margin-bottom:18px}.body h2{font-size:1.3rem}.body h3{font-size:1.14rem}.table-scroll{margin:18px -2px;max-width:calc(100% + 4px)}.body table{font-size:.9rem}.body [id]{scroll-margin-top:75px}}
+@media print{.mast,.shell>aside,.skip{display:none}.shell{display:block}main{padding:0}article{max-width:none}.table-scroll{overflow:visible}.body table{min-width:0;font-size:9pt}.body img{break-inside:avoid}}
+
+
+
+.scenario-canvas [data-tech-id] { cursor: help; }
+.scenario-canvas [data-tech-id] rect { fill-opacity: 0; }
+.scenario-canvas [data-tech-id]:hover rect,
+.scenario-canvas [data-tech-id]:focus-visible rect { fill: currentColor; fill-opacity: .045; }
+.scenario-canvas [data-tech-id]:focus-visible { outline: 2px solid #4088ae; outline-offset: 2px; }
+.tech-tooltip {
+  position: fixed;
+  z-index: 20;
+  width: min(430px, calc(100vw - 24px));
+  max-height: min(520px, calc(100dvh - 24px));
+  overflow: auto;
+  padding: 18px 22px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--teal);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--ink);
+  box-shadow: 0 8px 30px #18364a24;
+  font-size: 1rem;
+  line-height: 1.8;
+  overscroll-behavior-x: contain;
+}
+.tech-tooltip[hidden] { display: none; }
+.tech-tooltip .tech-tooltip-label { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; color: var(--muted); font-size: 1rem; }
+.tech-tooltip-code { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 2em; width: 2em; height: 2em; border-radius: 50%; background: var(--tooltip-accent, var(--ink)); color: #fff; font-size: 1rem; font-weight: 700; line-height: 1; }
+.tech-tooltip h3 { margin: 0 0 12px; font-size: 1.02rem; line-height: 1.65; }
+.tech-tooltip p { margin: 10px 0 0; }
+.research-type-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.research-type-tag { display: inline-flex; padding: 2px 9px; border: 1px solid #d5dfe6; border-radius: 4px; background: #f3f6f8; color: #39576a; font-size: 0.9rem; line-height: 1.5; font-weight: 600; }
+.tech-tooltip .research-details { margin: 0; }
+.tech-tooltip .research-details dt { margin-top: 12px; color: var(--tooltip-accent); font-weight: 650; }
+.tech-tooltip .research-details dd { margin: 2px 0 0; line-height: 1.65; }
+.tech-tooltip .research-technologies a { display: block; padding: 2px 0; }
+.scenario-canvas .research-marker { cursor: help; }
+.research-marker-ring { filter: drop-shadow(0 1px 2px #18364a22); }
+.research-marker:hover .research-marker-ring,
+.research-marker:focus-visible .research-marker-ring { stroke-width: 3.5; }
+.scenario-canvas .research-marker:focus-visible { outline: none; }
+.tech-tooltip .tech-condition-badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+.tech-condition-tag { display: inline-block; padding: 1px 7px; border-radius: 3px; background: #f2f5f7; color: #5f7180; font-size: .875rem; font-weight: 500; line-height: 1.7; }
+@media print { .tech-tooltip { display: none; } }
+
+/* Merged cells express the relationship between links, scenarios and the system. */
+.scenario-technologies-page { padding: 20px clamp(20px, 3vw, 48px) 50px; }
+.scenario-technologies-page > article { max-width: none; }
+.scenario-technologies-page .intro { margin-bottom: 18px; padding-bottom: 14px; }
+.scenario-technologies-page h1 { font-size: 1.9rem; }
+.kt-matrix { --kt-accent: #006d73; border: 1px solid #c6d6df; }
+.kt-matrix > .table-scroll { max-height: calc(100dvh - 230px); min-height: 320px; margin: 0; overflow: auto; scrollbar-gutter: stable; }
+.kt-matrix table { width: 100%; min-width: 940px; table-layout: fixed; border-collapse: separate; border-spacing: 0; font-size: 16px; line-height: 1.75; }
+.kt-col-scene { width: 11%; }
+.kt-col-stage { width: 12%; }
+.kt-col-technology { width: 33%; }
+.kt-col-scenario { width: 24%; }
+.kt-col-system { width: 20%; }
+.kt-matrix table :is(th, td) { min-width: 0; padding: 18px 15px; border: 0; border-right: 1px solid #d9e3e9; border-bottom: 1px solid #d9e3e9; vertical-align: top; text-align: left; }
+.kt-matrix table :is(th, td):first-child { min-width: 0; }
+.kt-matrix table thead th { position: sticky; top: 0; z-index: 2; padding-top: 13px; padding-bottom: 13px; background: #18364a; color: #fff; border-color: #365567; font-weight: 650; }
+.kt-matrix table tbody tr { background: #fff; }
+.kt-matrix table tbody tr:last-child > :is(th, td) { border-bottom: 0; }
+.kt-matrix table .kt-group-start:not(:first-child) > :is(th, td) { border-top: 2px solid #a9c3cf; }
+.kt-matrix table .kt-scene { background: #f4f7fa; font-weight: 500; }
+.kt-matrix .kt-scene > a { display: inline-block; color: var(--ink); font-size: 18px; font-weight: 750; text-decoration-thickness: 1px; }
+.kt-matrix .kt-scene > p { margin: 12px 0 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.kt-matrix table .kt-stage { color: #345568; background: #fff; font-weight: 600; }
+.kt-title { display: flex; align-items: flex-start; gap: 10px; }
+.kt-code { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 30px; width: 30px; height: 30px; border: 1px solid var(--kt-accent); border-radius: 50%; color: var(--kt-accent); font-size: 15px; font-weight: 750; line-height: 1; font-variant-numeric: tabular-nums; }
+.kt-matrix strong { color: var(--ink); font-size: 16px; font-weight: 700; line-height: 1.75; }
+.kt-matrix .kt-direction { margin: 9px 0 0 40px; color: var(--kt-accent); font-size: 15px; line-height: 1.75; }
+.kt-matrix table .kt-scenario-capability { padding: 21px 18px; background: #edf6f5; }
+.kt-scenario-capability > .kt-code, .kt-system-content > .kt-code { display: flex; margin-bottom: 12px; background: var(--kt-accent); color: #fff; }
+.kt-matrix .kt-scenario-capability > strong, .kt-matrix .kt-system-content > strong { display: block; }
+.kt-matrix .kt-scenario-capability > p, .kt-matrix .kt-system-content > p { margin: 14px 0 0; color: #3d5665; font-size: 15px; line-height: 1.8; }
+.kt-matrix table .kt-system-capability { padding: 21px 17px; border-right: 0; background: #f0f5fa; }
+.kt-system-content { position: sticky; top: 77px; }
+.kt-system-content > .kt-code { background: #245d84; border-color: #245d84; }
+.kt-matrix .kt-system-content > ul { margin: 18px 0 0; padding-left: 1.1em; color: #345568; font-size: 15px; line-height: 1.8; }
+.kt-matrix .kt-system-content li + li { margin-top: 10px; }
+@media print { .kt-matrix > .table-scroll { max-height: none; overflow: visible; } .kt-matrix table { min-width: 0; } .kt-matrix table thead th, .kt-system-content { position: static; } }
+
+/* Frames express structure; fills and labels express research priorities. */
+.research-map-page { padding-top: 20px; }
+.research-map-page > article { max-width: none; }
+.research-map-page .intro { margin-bottom: 10px; padding-bottom: 14px; }
+.research-map-page h1 { font-size: 1.9rem; }
+.research-map-viewer { --rd-near: #176b9d; --rd-long: #ad6508; color: var(--ink); font-size: 14px; line-height: 1.55; }
+.rd-toolbar { position: sticky; top: 65px; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 0 14px; background: #fff; }
+.rd-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 14px; }
+.rd-legend-near, .rd-legend-long, .rd-legend-reuse { padding: 5px 11px; border: 1px solid #cbd7e1; border-radius: 3px; background: #f5f7fa; color: #42586a; font-size: 13px; font-weight: 650; }
+.rd-legend-near { border-color: var(--rd-near); background: #dceeff; color: #14567e; }
+.rd-legend-long { border-color: var(--rd-long); background: #ffe4b5; color: #774400; }
+.rd-layer { display: grid; grid-template-columns: 100px minmax(0, 1fr); border-top: 1px solid #d8e3eb; padding: 13px 10px 13px 0; }
+.rd-layer:nth-of-type(even) { background: #f2f6f9; }
+.research-map-viewer .rd-layer-title { align-self: center; margin: 0; padding: 7px 12px; border-left: 3px solid #315f7a; color: var(--ink); font-size: 16px; font-weight: 700; line-height: 1.5; }
+.rd-modules { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; min-width: 0; }
+.rd-module { display: flex; flex-direction: column; min-width: 0; border: 1px solid #cbd7e1; border-radius: 4px; background: #fff; overflow: hidden; }
+.research-map-viewer .rd-module-title { min-height: 3em; margin: 0; padding: 7px 8px; border-bottom: 1px solid #d5dfe8; background: #eaf0f5; color: #274f69; font-size: 14px; font-weight: 650; line-height: 1.4; }
+.research-map-viewer .rd-items { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; max-width: none; margin: 0; padding: 0; list-style: none; }
+.research-map-viewer .rd-module > .rd-items { flex: 1; grid-auto-rows: minmax(min-content, 1fr); padding: 6px; }
+.research-map-viewer .rd-node { display: flex; flex-direction: column; justify-content: center; align-items: stretch; min-width: 0; min-height: 36px; margin: 0; padding: 6px 7px; border: 1px solid #cbd7e1; border-radius: 3px; background: #f5f7fa; color: #42586a; font-size: 13.5px; line-height: 1.5; overflow-wrap: anywhere; }
+.research-map-viewer .rd-node[data-research-focus] { border-color: var(--rd-near); background: #dceeff; color: #153f5b; }
+.research-map-viewer .rd-node[data-research-focus="long"] { border-color: var(--rd-long); background: #ffe4b5; color: #63400b; }
+.rd-layer[data-layer="coordination"] .rd-modules, .rd-layer[data-layer="foundation"] .rd-modules { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.rd-layer[data-layer="coordination"] .rd-module-title { font-size: 15px; font-weight: 700; }
+.rd-layer[data-layer="coordination"] .rd-layer-title, .rd-layer[data-layer="agents"] .rd-layer-title { border-left-width: 4px; color: #1b4c6b; }
+.rd-scenarios { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.rd-scenario { display: flex; flex-direction: column; justify-content: center; gap: 4px; padding: 12px 10px; border: 1px solid #3e6093; border-radius: 4px; background: #3e6093; color: #fff; text-align: center; text-decoration: none; }
+.rd-scenario:hover, .rd-scenario:focus-visible { background: #34527f; color: #fff; }
+.research-map-viewer .rd-scenario strong { color: inherit; font-size: 17px; font-weight: 700; line-height: 1.4; }
+.rd-scenario > span { font-size: 14px; line-height: 1.5; }
+.rd-agent-content { min-width: 0; }
+.rd-agent-roles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 10px; }
+.rd-agent-role { padding: 9px 10px; border: 1px solid #becddc; border-radius: 3px; background: #eef3f8; }
+.research-map-viewer .rd-agent-role h4 { margin: 0 0 3px; color: #274f69; font-size: 14px; font-weight: 650; line-height: 1.45; }
+.research-map-viewer .rd-agent-role p { max-width: none; margin: 0; color: #42586a; font-size: 13px; line-height: 1.5; }
+.research-map-viewer .rd-agent-unit { display: flex; flex-wrap: wrap; gap: 3px 12px; justify-content: center; max-width: none; margin: 8px 0 0; padding: 6px 10px; border: 1px solid #cbd7e1; background: #f2f6f9; color: #4c6577; font-size: 13px; }
+.rd-agent-unit strong { font-weight: 650; }
+.rd-physical { padding: 10px 12px; border: 1px solid #bdcddc; border-radius: 4px; background: #edf2f7; text-align: center; }
+.research-map-viewer .rd-physical h3 { margin: 0 0 5px; color: #274f69; font-size: 16px; line-height: 1.5; }
+.research-map-viewer .rd-physical p { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px; max-width: none; margin: 0; font-size: 13.5px; }
+.rd-physical-separator { color: #8b9fad; }
+.rd-execution-loop { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 12px; margin-top: 5px; color: #536c7f; font-size: 12.5px; }
+@media(max-width:1100px) { .rd-layer { grid-template-columns: 88px minmax(0, 1fr); } .rd-modules { gap: 8px; } }
+@media(max-width:900px) {
+  .rd-layer { display: block; padding: 12px; }
+  .research-map-viewer .rd-layer-title { margin-bottom: 12px; padding: 0 10px; }
+  .rd-layer[data-layer] .rd-modules, .rd-agent-roles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .research-map-viewer .rd-module-title { min-height: 0; }
+  .rd-scenarios { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media(max-width:760px) { .rd-toolbar { top: 58px; gap: 8px; } .rd-legend { gap: 6px; } .rd-legend-reuse { flex-basis: 100%; } }
+@media(max-width:520px) { .rd-layer[data-layer] .rd-modules, .rd-agent-roles { grid-template-columns: minmax(0, 1fr); } }
+@media print { .rd-toolbar { position: static; } .rd-layer { break-inside: avoid; } }
+
+.metrics-page { padding: 24px clamp(20px,3vw,48px) 50px; }
+.metrics-page > article { max-width: none; }
+.metrics-page .body > p { max-width: 78em; }
+.metrics-table { table-layout: fixed; min-width: 1050px!important; }
+.metrics-table th, .metrics-table td { min-width: 0!important; }
+.metrics-table .metric-target { font-size: 1.1rem; font-weight: 700; color: #006d73; }
+.metrics-table tbody+tbody tr:first-child > * { border-top: 2px solid #9bb4c4; }
+.metrics-table th[scope="rowgroup"] { background: #edf3f7; }
+
+
+.p2-map-image { position: relative; margin: 1.5rem 0 .5rem; }
+.p2-map-image > .figure-frame { margin: 0; }
+.p2-node-hit { position: absolute; display: block; border-radius: 3px; }
+.p2-node-hit:hover, .p2-node-hit:focus-visible { outline: 2px solid #246b95; outline-offset: -2px; background: rgb(45 125 174 / 10%); }
+.scenario-page .body > p, .research-map-page .body > p { max-width: 80em; }
+.scenario-page .body > p:has(img), .research-map-page .body > p:has(img) { max-width: none; }
+
+.business-scene article, .business-indicators article, .business-evidence article { max-width: 1120px; }
+.business-scene .body > p, .business-overview .body > p { max-width: 70em; }
+.business-scene .body > p:has(img), .business-overview .body > p:has(img) { max-width: none; }
+.business-scene .table-scroll:first-of-type table { width: 100%; table-layout: fixed; }
+.business-scene .table-scroll:first-of-type thead th { background: #eaf1f5; }
+.business-scene .table-scroll:first-of-type thead th:nth-child(2) { color: #145e64; background: #e1f1ef; }
+.business-scene .table-scroll:first-of-type td:nth-child(2) { background: #f4f9f8; }
+.business-scene .business-chart { max-width: 100%; overflow-x: auto; }
+.business-scene .business-chart picture { display: block; min-width: 880px; }
+.business-indicators tbody td:nth-child(3) { min-width: 9em; }
+.business-evidence .body h3[id] { scroll-margin-top: 88px; }
+@media (max-width: 760px) {
+  .business-scene .table-scroll:first-of-type table { min-width: 0; }
+  .business-scene .table-scroll:first-of-type thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .business-scene .table-scroll:first-of-type :is(tbody,tr,td) { display: block; }
+  .business-scene .table-scroll:first-of-type td + td { border-top: 0; }
+  .business-scene .table-scroll:first-of-type td::before { display: block; font-weight: 700; color: #244957; }
+  .business-scene .table-scroll:first-of-type td:nth-child(1)::before { content: "环节自主"; }
+  .business-scene .table-scroll:first-of-type td:nth-child(2)::before { content: "任务自主"; }
+  .business-scene .table-scroll:first-of-type td:nth-child(3)::before { content: "体系自主"; }
+}
+
+
+.research-lead{border-left:4px solid #177a73;padding:14px 18px 14px 18px;margin:8px 0 20px;background:#f3f8f7;max-width:none;line-height:1.5}
+.body .research-lead>strong{display:block;font-size:clamp(1.3rem,1.75vw,1.65rem);font-weight:760;color:#173e42;letter-spacing:.005em}
+.body .research-lead p{font-size:1.02rem;max-width:none;margin:7px 0 0;color:#405d69;line-height:1.7}
+.research-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:12px 0 20px}
+.research-kpi{padding:13px 15px;border:1px solid #d5e3e3;border-radius:7px;background:white;min-width:0}
+.body .research-kpi>span{display:block;font-size:.9rem;color:#4a626c;font-weight:620;line-height:1.55}
+.body .research-kpi>strong{display:block;font-size:clamp(1.3rem,1.7vw,1.9rem);line-height:1.35;margin:5px 0;color:#126b65;font-weight:760;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.body .research-kpi p{font-size:.91rem;line-height:1.6;color:#425b66;margin:0;max-width:none}
+.research-kpis.single{grid-template-columns:1fr}.research-kpis.single .research-kpi{display:grid;grid-template-columns:minmax(150px,auto) auto 1fr;align-items:center;gap:12px}
+.research-kpis.single .research-kpi>strong{font-size:2.1rem;margin:0}.research-kpis.stage-summary .research-kpi:nth-child(2){border-color:#5a9c91;background:#f3f8f7}
+.research-kpis.metric-five{grid-template-columns:repeat(3,minmax(0,1fr))}.research-kpis.rd-choices .research-kpi>strong{font-size:1.25rem}
+.body h3{margin-top:25px}.body .table-scroll{margin:13px 0 20px}.body th,.body td{padding:10px 12px;line-height:1.62}.body table{font-size:.96rem}.body h4{margin:17px 0 8px}.body .research-kpis+ p{margin-top:10px}
+.business-scene .body h3{margin-top:26px}.business-scene .body p:has(img){margin-top:14px}
+@media screen {
+  :is(.evolution-history, .evolution-future, .evolution-analysis-details) .body > h3 {
+    font-size: clamp(1.375rem, 1.2rem + .4vw, 1.5rem);
+  }
+  :is(.evolution-analysis-details, .rd-task-details) .body > h4[id]:not([id^="table"]) {
+    font-size: 1.3125rem;
+  }
+}
+.evolution-history article,.evolution-future article{max-width:1160px}.evolution-history .figure-frame:has(img[src*="fig01_evolution_model"]){max-width:760px;margin-inline:auto}
+.research-map-page .figure-frame{width:100%}.research-map-page .body p:has(img){margin:12px 0 18px}
+@media(max-width:900px){.research-kpis.metric-five{grid-template-columns:repeat(2,minmax(0,1fr))}.research-kpis.single .research-kpi{grid-template-columns:1fr 1fr}.research-kpis.single .research-kpi p{grid-column:1/-1}}
+@media(max-width:560px){.research-kpis{grid-template-columns:1fr}.research-kpis.metric-five{grid-template-columns:1fr 1fr}.research-kpis.single .research-kpi{grid-template-columns:1fr}.research-kpi{padding:10px}.research-lead{padding:11px 12px}.research-kpis.single .research-kpi p{grid-column:auto}}
+@media print{.research-lead,.research-kpi{break-inside:avoid}}
+
+@media screen and (min-width:761px) {
+  .shell > main#main:not(.presenting) {
+    padding-inline:clamp(20px,2vw,40px);
+    padding-top:26px;
+  }
+  main#main:not(.presenting) > article {
+    width:100%;
+    max-width:1448px;
+    margin-inline:auto;
+  }
+  main#main .intro .location {margin-bottom:10px;line-height:1.65}
+  main#main .intro h1,
+  main#main article .body > :is(h2,h3,h4),
+  .pass-network .pn-top h3 {text-align:left}
+  main#main.business-scene #stage-figures .scenario-canvas {--figure-width:100%}
+}
+
+#contents .children a{padding-inline:8px}
+@media screen and (min-width:761px){
+  .shell{grid-template-columns:clamp(260px,23.25vw,274px) minmax(0,1fr)}
+  .shell #contents{padding:clamp(8px,1.4vh,23px) 6px}
+  #contents nav{container-type:inline-size}
+  #contents .groups>li+li{margin-top:clamp(3px,.65vh,10px)}
+  #contents .group{
+    font-size:clamp(14px,5.9cqi,15px);line-height:1.4;
+    padding:clamp(3px,calc(1.75vh - 10px),9px) 6px;
+  }
+  #contents .children{margin:1px 0 0 8px}
+  #contents .children a{
+    font-size:clamp(13px,5.65cqi,14px);line-height:1.4;
+    padding:clamp(1.75px,calc(1.75vh - 11.6px),8px) 6px;
+    padding-left:10px;
+  }
+}
+@media screen and (min-width:761px) and (max-height:750px){
+  #contents .children a{line-height:1.28}
+  #contents .groups>li+li{margin-top:3px}
+}
+
+.mast .rr-jump{margin-left:auto;text-decoration:none;font-size:15px;font-weight:650;white-space:nowrap;padding:4px 4px 3px;border-bottom:2px solid #388273;line-height:1.45}
+.mast .rr-jump[aria-current]{color:var(--teal)}
+.body .rr-brief,.body .rr-block,.body .rr-summary{font-family:var(--sans);font-size:16px;line-height:1.85;text-align:left;color:var(--ink);max-width:1140px}
+.body .rr-brief{display:flex;gap:26px;justify-content:space-between;align-items:center;border-left:3px solid #27736c;background:#f1f7f6;margin:0 0 24px;padding:13px 18px}
+.body .rr-brief p{margin:0;max-width:none;color:#224e50;font-weight:600}
+.body .rr-brief a{flex-shrink:0;white-space:nowrap;font-weight:550;font-size:14px}
+.body .rr-block{margin:42px 0 38px;padding-top:2px;border-top:1px solid #bfced8;scroll-margin-top:86px}
+.body .rr-block:target,.body .rr-summary :target{background:inherit}
+.body .rr-block h2,.body .rr-summary h2{font-size:23px;color:var(--ink);line-height:1.5;margin:22px 0 16px;font-weight:700;letter-spacing:0}
+.body .rr-summary h2{margin-top:32px}
+.body .rr-block h3,.body .rr-summary h3{font-weight:650;font-size:19px;margin:26px 0 9px;color:#1b5969;line-height:1.6}
+.body .rr-block p,.body .rr-summary p{font-size:16px;line-height:1.88;max-width:66em;margin:12px 0;letter-spacing:0}
+.body .rr-block p.rr-take,.body .rr-summary p.rr-take{font-size:17px;color:#175d55;font-weight:650;border-left:3px solid #258073;padding-left:14px;margin:16px 0}
+.body .rr-block p.rr-small,.body .rr-block p.rr-source,.body .rr-summary p.rr-source,.body .rr-block p.rr-next{font-size:14px;line-height:1.8;color:#506775;max-width:none;margin:10px 0}
+.rr-source a,.rr-next a,.rr-findings a,.rr-brief a{text-underline-offset:4px;text-decoration-color:#abc4d0}
+.body .rr-block table.rr-grid,.body .rr-summary table.rr-grid{width:100%;margin:15px 0 12px;border-collapse:collapse;min-width:0;table-layout:fixed;font-size:15px;line-height:1.75}
+.body .rr-block table.rr-grid caption,.body .rr-block .rr-plot figcaption{font-size:16px;font-weight:650;text-align:left;color:#294e62;margin:0 0 10px}
+.body .rr-block table.rr-grid :is(td,th),.body .rr-summary table.rr-grid :is(td,th){font-size:15px;line-height:1.7;padding:12px 16px;vertical-align:middle;color:var(--ink);text-align:right;border:0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;white-space:normal;min-width:0}
+.body .rr-block table.rr-grid th:first-child{width:29%;text-align:left}
+.body .rr-block table.rr-grid thead th,.body .rr-summary table.rr-grid thead th{background:#e9f1f7;font-weight:600;color:#24536e}
+.body .rr-block table.rr-grid tbody th,.body .rr-summary table.rr-grid tbody th{background:inherit;text-align:left;font-weight:600}
+.body .rr-block table.rr-grid tbody tr,.body .rr-summary table.rr-grid tbody tr{background:#fff}
+.body table.rr-grid.rr-protocol :is(th,td){text-align:left;vertical-align:top}
+.body .rr-block table.rr-grid.rr-protocol th:first-child,.body .rr-summary table.rr-grid.rr-protocol th:first-child{width:18%;text-align:left}
+.body .rr-summary table.rr-grid.rr-protocol th:nth-child(2){width:36%}
+.body .rr-summary p.rr-lead{max-width:none;font-size:clamp(19px,1.42vw,23px);line-height:1.8;color:#134e4c;font-weight:600;background:#eff7f5;padding:19px 25px;border-left:4px solid var(--teal);text-wrap:pretty}
+.rr-summary .rr-findings{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.rr-findings>div{display:flex;flex-direction:column;border-top:2px solid #5a889d;padding:0 1px 4px}
+.body .rr-summary .rr-findings h3{font-size:18px;color:var(--blue);margin:13px 0 0}
+.body .rr-summary .rr-findings p{font-size:15.5px;line-height:1.8;margin:8px 0 13px}
+.rr-findings footer{font-size:14px;margin-top:auto}
+.body .rr-block .rr-plot,.body .rr-block .rr-calc{margin:20px 0 16px;background:#f5f8fb;padding:20px 26px;border:1px solid #dde7ec;max-width:none}
+.rr-calc .rr-presets{display:flex;align-items:center;gap:12px;color:#254f68;font-weight:600}
+.rr-presets button{padding:5px 13px;font-size:14px;border:1px solid #c7d7df;color:#275274;border-radius:4px;background:white}
+.rr-presets button[aria-pressed=true]{background:#255c80;border-color:#255c80;color:white}
+.rr-knobs{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin:20px 0 15px}
+.rr-knobs label{font-size:15px;line-height:1.8}
+.rr-knobs output{float:right;color:#17675c;font-variant-numeric:tabular-nums;font-size:17px;font-weight:700}
+.rr-knobs input{display:block;width:100%;accent-color:#1e7468;margin:10px 0;cursor:pointer}
+.rr-bars{border-top:1px solid #d5e0e6;padding-top:14px}
+.rr-bars>div:first-child{font-weight:600;margin-bottom:8px}
+.rr-bars>div+div{display:grid;grid-template-columns:155px 1fr 114px;align-items:center;font-size:15px;gap:12px;line-height:2.1}
+.rr-bars b{font-variant-numeric:tabular-nums;text-align:right}
+.rr-rail{height:14px;background:#e2eaf0}
+.rr-rail i{height:100%;display:block;background:#3a7596}
+.rr-bars>div:last-child i{background:#288376}
+.rr-legend{display:flex;gap:24px;font-size:14px;color:#425f70;padding-bottom:6px}
+.rr-legend span:before{display:inline-block;content:"";width:12px;height:12px;margin-right:7px;background:#467d9d}
+.rr-legend span+span:before{background:#238073}
+.rr-rows>div{display:grid;grid-template-columns:122px minmax(0,1fr) 120px;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #dbe5ed;line-height:1.3;font-size:15px}
+.rr-rows>div>div{background:repeating-linear-gradient(90deg,#dae5eb 0 1px,transparent 1px 25%);border-right:1px solid #dae5eb}
+.rr-rows span{display:flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums;font-size:14px}
+.rr-rows span+span{margin-top:5px}
+.rr-rows span:before{content:"";width:var(--v);height:14px;background:#467d9d}
+.rr-rows span+span:before{background:#238073}
+.rr-rows em{text-align:right;font-style:normal;font-size:14px;font-weight:550;color:#35536a}
+@media print{.rr-jump{display:none}.rr-block figure,.rr-grid,.rr-calc,.rr-findings{break-inside:avoid;print-color-adjust:exact}}
+
+.body .mx{max-width:1170px;color:#19384a;font-family:var(--sans);font-size:16px;line-height:1.85;--green:#076f64;--steel:#265c7c;font-variant-numeric:tabular-nums}
+.mx a{color:#225e82;text-decoration-color:#abc4d0;text-underline-offset:.24em}
+.mx a:hover{color:#006f60;text-decoration-color:currentColor}
+.body .mx p{font-size:16px;line-height:1.87;max-width:68em;margin:12px 0}
+.body .mx p strong,.mx b{color:#145951}
+.body .mx p.mx-small,.body .mx p.mx-cite,.body .mx p#mx-match{font-size:14px;line-height:1.75;color:#516b7a;margin:10px 0 15px;max-width:100%}
+.body .mx p.mx-cite{padding-bottom:6px}
+.mx-cite a{display:inline;margin-right:18px}
+.body .mx h2{font-size:23px;line-height:1.5;padding-top:18px;margin:38px 0 15px;color:#1d4054;border-top:1px solid #c6d6df}
+.body .mx h2 span{font-size:.9em;color:var(--steel);display:inline-block;margin-right:16px;font-weight:600}
+.body .mx h3{font-size:18.5px;line-height:1.5;color:#21546a;margin:26px 0 10px}
+.body .mx .mx-lead{padding:15px 20px 14px 21px;background:#eff7f5;border-left:4px solid #21796f}
+.body .mx .mx-lead strong{display:block;font-size:clamp(17px,1.32vw,21px);line-height:1.65;color:#104e49;letter-spacing:0;font-weight:650;text-wrap:pretty}
+.body .mx .mx-lead p{color:#315557;margin:5px 0 0;max-width:none;font-size:15px;line-height:1.7}
+.mx-nav,.mx-end{display:flex;flex-wrap:wrap;gap:7px 0;margin:19px 0 0;align-items:center}
+.mx-nav a,.mx-end a{font-size:14px;line-height:1.25;font-weight:550;padding:0 16px;border-left:1px solid #c3d1da;text-decoration:none}
+.mx-nav a:first-child,.mx-end a:first-child{padding-left:0;border-left:0}
+.mx-nav a:hover,.mx-end a:hover{text-decoration:underline}
+.body .mx .mx-nav{position:sticky;top:65px;z-index:2;background:white;box-shadow:0 1px #d6e3eb;margin-top:6px;padding:14px 0;row-gap:9px}
+.body .mx .mx-nav+h2{margin-top:0;border-top:0}
+.body .mx [id],.body .mx [id]:target{scroll-margin-top:119px}
+.body .mx .mx-nav+h2{margin-top:20px}
+.mx-end{border-top:1px solid var(--line);padding:24px 0 8px;justify-content:space-between}
+.mx-end a{padding:0;border:none}
+.body .mx :target{background:transparent;scroll-margin-top:80px}
+.body .mx .mx-comparison{margin:17px 0 21px;padding:0;width:100%;max-width:none}
+.body .mx .mx-comparison figcaption{color:#4e6876;font-size:14px;margin:0 0 7px;font-weight:450;text-align:left}
+.mx-g{display:grid;grid-template-columns:minmax(150px,18%) repeat(2,minmax(0,1fr));gap:28px;align-items:center;min-height:39px;border-bottom:1px solid #e1eaf0}
+.body .mx-g strong{font-size:15px;font-weight:500;color:#325368}
+.mx-g:nth-last-child(-n+2) strong{font-weight:650;color:#13584e}
+.mx-g.mx-axis{min-height:30px;background:#f3f7fa;font-size:14px}
+.mx-axis b:nth-child(2){color:#376684}
+.mx-one{display:flex;align-items:center;gap:10px}
+.mx-one span{height:12px;flex:1;background:linear-gradient(to right,var(--bar) var(--wid),#eaf0f4 var(--wid));border-radius:1px}
+.mx-one b{display:block;min-width:74px;padding-right:6px;font-size:15.5px;text-align:right;color:#193c4e}
+.mx-one:last-child b{color:#07665e}
+.mx-formula{border-left:3px solid #779cb0;background:#f3f7fa;padding:12px 17px;margin:12px 0 14px;line-height:1.95;font-size:15px;color:#263f51;overflow-wrap:anywhere}
+.mx-formula b{font-size:16px}
+.body .mx p.mx-path{font-size:15px;margin:10px 0 18px}
+.mx-table{padding:0;overflow-x:auto;margin:20px 0 12px;scrollbar-width:thin}
+.body .mx .mx-table table{width:100%;min-width:0;margin:0;font-size:15px;line-height:1.55;border-collapse:collapse;table-layout:auto}
+.body .mx table caption{padding:0;text-align:left;font-size:16px;color:#274c61;font-weight:650;margin:0 0 10px}
+.body .mx .mx-table :is(th,td),.body .mx .mx-table :is(th,td):first-child{font-size:15px;min-width:0;white-space:normal;vertical-align:middle;border:none;border-bottom:1px solid #dde7ec;padding:9px 12px;text-align:right;color:#284452;font-weight:450;background:transparent}
+.body .mx .mx-table th:first-child{text-align:left;font-weight:550}
+.body .mx .mx-table thead th{color:#275575;background:#eaf2f8;font-weight:650}
+.body .mx .mx-table tbody tr:nth-child(even){background:#f8fafc}
+.body .mx .mx-table tbody tr.mx-pick{background:#ecf7f4}
+.body .mx .mx-table tr.mx-pick>*,.body .mx .mx-table .mx-last td:last-child{color:#0e6055;font-weight:650}
+.body .mx .mx-table tbody tr:hover{background:#e7f1f7}
+.body .mx .mx-table .mx-mini :is(td,th){padding:7px 10px;font-size:14.5px}
+.body .mx .mx-table .mx-text :is(td,th):last-child{text-align:left;padding-left:24px}
+#mx-controls{border:1px solid #cbdce5;border-radius:4px;background:#f6f9fb;padding:17px 22px 14px;margin:21px 0 4px}
+.mx-line{display:flex;align-items:center;gap:20px;line-height:1.4}
+.mx-line b{font-size:18px;color:#23495f}
+.mx-line span{font-size:14px;color:#4d6878}
+.mx-line button{font-size:14px;background:white;border:1px solid #b0c6d4;padding:5px 14px;border-radius:4px;color:#235875;margin-left:auto}
+.mx-line button:hover{background:#e6f1f8}
+.mx-fields{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 16px;margin:14px 0}
+#mx-controls[data-topic=net] .mx-fields{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mx-fields label,.mx-ranges label{font-size:14px;line-height:1.7;color:#354f60}
+.mx-fields select{display:block;margin-top:3px;width:100%;font:inherit;font-size:14px;color:#173b50;border:1px solid #c1d4de;background:white;border-radius:4px;padding:6px;min-height:36px}
+.mx-fields select:disabled{color:#68818f;background:#eef3f6}
+.mx-ranges{display:flex;gap:30px;margin:17px 0}
+.mx-ranges label{flex:1;min-width:0}
+.mx-ranges output{font-weight:650;color:#076e61;float:right;font-size:16px}
+.mx-ranges input{display:block;width:100%;margin:8px 0 0;accent-color:#15766b;cursor:pointer}
+#mx-result{border-top:1px solid #cddde7;padding-top:8px}
+#mx-result>div{display:grid;grid-template-columns:142px 96px auto;gap:8px;align-items:center;font-size:15px;padding:2px 0}
+#mx-result strong{color:#00675b;font-size:21px}
+.mx-math{font-size:14px;color:#3b5869}
+.body .mx p#mx-match{margin:6px 0 0}
+@media print{.mx-nav,.mx-end{display:none}.mx-table, .mx-lead, .mx-comparison, #mx-controls{break-inside:avoid;print-color-adjust:exact}.mx-table{overflow:visible}}
+
+.body .mx .mx-summary{margin:17px 0 0;overflow-x:auto;break-inside:avoid}
+.body .mx .mx-summary table{margin:0;min-width:0;width:100%;table-layout:fixed;border-collapse:collapse}
+.body .mx .mx-summary .mx-region{width:13%}
+.body .mx .mx-summary caption{font-size:17px;line-height:1.6;margin-bottom:8px;color:#1d4054}
+.body .mx .mx-summary caption span{float:right;color:#526e7c;font-size:14px;font-weight:400;line-height:1.95}
+.body .mx .mx-summary table tr>:is(th,td){min-width:0;padding:8px 2px;font-size:16px;font-weight:525;line-height:1.45;text-align:center;white-space:nowrap;color:#1c4156;background:transparent;border:none;border-bottom:1px solid #d8e5ea}
+.body .mx .mx-summary table thead th{font-size:14px;color:#355a6d;font-weight:500;background:#f3f7fa;padding:6px 1px}
+.body .mx .mx-summary table thead tr:first-child th{font-size:15px;background:#e7f0f6;color:#184865;font-weight:650}
+.body .mx .mx-summary table thead tr:first-child th:nth-child(n+2),.body .mx .mx-summary table thead tr:last-child :is(:first-child,:nth-child(4),:nth-child(6)),.body .mx .mx-summary table tbody tr :is(:nth-child(2),:nth-child(5),:nth-child(7)){border-left:1px solid #c8dbe3}
+.body .mx .mx-summary table tbody tr{background:#fff}
+.body .mx .mx-summary table tbody tr[data-year="2030"]{background:#f2f7fa}
+.body .mx .mx-summary table tbody tr[data-region="sz"]{background:#e6f5f1}
+.body .mx .mx-summary table tbody tr[data-year="2030"]>*{font-weight:680}
+.body .mx .mx-summary table tbody tr[data-region="sz"]>*{color:#006456}
+.body .mx .mx-summary table tbody tr:hover{background:#e4f0f7}
+.body .mx p#mx-definitions{margin:10px 0 0;color:#506c7c;font-size:14px;line-height:1.75;max-width:none}
+.body .mx .mx-nav+h2{margin-top:4px}
+@media(min-width:1100px) and (max-width:1320px){.body .mx .mx-summary table thead tr:last-child th{font-size:13px}.body .mx .mx-nav a:not(:first-child){padding:0 11px}}
+
+.mast .p7-jump{margin-left:auto;color:var(--blue);text-decoration:none;font-weight:650;white-space:nowrap;font-size:15px;line-height:1.5;padding:4px 4px 3px;border-bottom:2px solid var(--blue)}
+.mast .p7-jump+.rr-jump{margin-left:6px}
+#contents .p7-group .group{color:var(--blue)}
+.p7-follow{margin:24px 0;font-weight:650}
+.shell main#main.p7>article{max-width:1120px;margin-inline:auto}
+main#main.p7 .intro{padding-bottom:14px;margin-bottom:16px}
+main#main.p7 .intro h1{font-size:clamp(26px,2.18vw,34px);letter-spacing:.01em;line-height:1.4}
+main#main.p7 .intro .location{margin-bottom:4px;color:var(--teal);font-weight:600;font-size:15px}
+.p7 .body{font-size:17px;line-height:1.96;text-align:left}
+.p7 .body p{max-width:none;margin:12px 0;line-height:1.94;font-size:17px;letter-spacing:.008em}
+.p7 .body p.p7-lead{margin:12px 0;padding:13px 22px;background:#edf6f3;border-left:4px solid var(--teal);color:#204c4a;font-size:18px;line-height:1.8}
+.p7 .body p.p7-lead strong{color:#08574e}
+.p7 .body h2{font-size:23px;line-height:1.5;margin:23px 0 12px;font-weight:700;color:var(--ink);letter-spacing:0}
+.p7 .body h2 b{margin-right:.7em;display:inline-block;font-variant-numeric:tabular-nums;font-size:.86em;color:var(--teal)}
+.p7 .body h3{font-size:19px;margin:22px 0 8px;color:#23586d;line-height:1.7}
+.p7 .body section{margin:0 0 32px}
+.p7 .body section+section{border-top:1px solid #c7d7e2;padding-top:5px}
+.p7 .body :target{background:none}
+.p7 .body sup{line-height:0;margin-left:3px;font-size:12.5px;white-space:nowrap}
+.p7 .body sup a{font-weight:600;text-decoration:none;font-variant-numeric:tabular-nums}
+.p7 .body sup a:hover{text-decoration:underline}
+.p7-local{display:flex;align-items:center;flex-wrap:wrap;gap:3px 22px;padding:4px 0 12px;border-bottom:1px solid var(--line)}
+.p7-local a{font-size:14.5px;white-space:nowrap;text-decoration:none;font-weight:600}
+.p7-local a:last-child{color:var(--muted);margin-left:auto}
+.p7-local a:hover,.p7-pager a:hover{text-decoration:underline}
+.p7 .body figure{margin:15px 0 18px;padding:15px 20px 12px;border:1px solid #d4e1e8;border-radius:5px;background:white;break-inside:avoid}
+.p7 figure figcaption{display:flex;align-items:baseline;gap:12px;text-align:left;font-size:18px;line-height:1.6;font-weight:650;color:var(--ink);margin:0}
+.p7 figure figcaption span{display:inline-block;flex-shrink:0;color:var(--teal);font-size:14px;letter-spacing:.04em;font-weight:600;border-right:1px solid #b0c8cc;padding-right:12px}
+.p7 svg.pt-graphic{display:block;width:100%;max-width:1000px;height:auto;margin:10px auto 7px;overflow:visible;text-anchor:start;font-family:var(--sans);font-variant-numeric:tabular-nums;line-height:1.4}
+.p7 svg.pt-graphic text{letter-spacing:0}
+.p7 .body p.p7-note,.p7 .body figure footer{font-size:14px;color:#526d7b;line-height:1.7;text-align:left;margin-top:8px;max-width:none}
+.p7 .body figure footer{border-top:1px solid #e0e8ed;padding-top:8px}
+.pt-toggle,.pt-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:13px}
+.pt-toggle button{border:1px solid #c6d6df;background:#fff;border-radius:4px;line-height:1.6;padding:5px 14px;color:#264d62;font-size:15px;font-weight:550}
+.pt-toggle button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:white}
+.pt-toggle button:hover{border-color:var(--blue)}
+.pt-caption{font-size:15.5px;line-height:1.78;color:#235a5a;text-align:left;background:#f1f7f6;padding:9px 14px;margin:10px 0}
+.pt-controls{gap:26px;margin:14px 12px}
+.pt-controls label{flex:1;min-width:188px;max-width:580px;display:grid;grid-template-columns:auto auto;gap:3px;color:var(--muted);font-size:15px}
+.pt-controls output{color:var(--teal);font-weight:650;text-align:right;font-variant-numeric:tabular-nums}
+.pt-controls input{grid-column:1/-1;display:block;width:100%;margin:0;cursor:pointer;accent-color:var(--teal)}
+.p7 .body .p7-judgement{padding:6px 18px;border-left:3px solid var(--teal);font-weight:600;color:#195f56;margin-top:17px}
+.p7-formula{background:#f1f6f9;border-left:3px solid var(--blue);font-family:var(--sans);font-size:16px;line-height:1.8;font-variant-numeric:tabular-nums;padding:12px 20px;margin:14px 0}
+.p7-tab{margin:15px 0 22px}
+.p7 .body table{width:100%;table-layout:fixed;border:none;border-collapse:collapse;min-width:0;margin:0;text-align:left}
+.p7 .body table :is(th,td){padding:13px 15px;font-size:15.7px;line-height:1.78;border:none;border-bottom:1px solid #dbe6eb;min-width:0;text-align:left;vertical-align:top;font-weight:400;background:white;word-break:normal}
+.p7 .body table thead th{background:#e9f1f6;color:#1c5070;font-weight:650}
+.p7 .body table tbody th{color:#214958;font-weight:600}
+.p7 .body table tbody tr:hover :is(td,th){background:#f3f8fa}
+.p7 .body table tr th:first-child{width:19%}
+.p7 .body table.n4 tr th:first-child{width:16%}
+.p7 .body table.n3 tr th:nth-child(2){width:39%}
+.p7 .body #firms table.n3 tr th:nth-child(2){width:47%}
+.p7 .body #firms table.n3 tr th:first-child{width:17%}
+.p7 .body #types table.n4 tr th:nth-child(3){width:37%}
+.p7 .body #types table.n4 tr th:first-child{width:14%}
+.p7-pager{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin:28px 0;padding:16px 0;border-top:1px solid #ccdae1;font-size:15px}
+.p7-pager a{text-decoration:none;font-weight:650}
+.p7 .body #sources li{max-width:none;padding:5px 0 5px 3px;margin:0;font-size:14.5px;line-height:1.72}
+.p7 #sources li a{text-decoration-color:#c2d6df}
+.p7 #sources li:target{background:#e9f4f1}
+.p7 #sources li::marker{color:#1e7065;font-weight:600}
+.p7 [hidden]{display:none!important}
+@media print{.p7-jump,.p7-local,.p7-pager,.pt-controls,.pt-toggle{display:none!important}.p7 .body :is(h2,h3){break-after:avoid}.p7 .body tr{break-inside:avoid}.p7 .body{print-color-adjust:exact}.p7 #firms tbody tr[hidden]{display:table-row!important}.p7 .body p{font-size:14px}.p7 .body table :is(th,td){font-size:13px}}
+
+@media screen and (min-width:761px){
+  .shell #contents{padding-block:clamp(6px,calc(3vh - 15px),16px)}
+  #contents nav .groups>li+li{margin-top:clamp(2px,calc(1.45vh - 9.4px),9px)}
+  #contents nav .group{font-size:14.5px;line-height:1.36;padding-block:clamp(1px,calc(1.6vh - 11.5px),7px)}
+  #contents nav .children{margin-block:0}
+  #contents nav .children a{font-size:14px;line-height:1.34;padding-block:clamp(.65px,calc(1.15vh - 8.4px),5.5px)}
+}
+@media screen and (min-width:761px) and (max-height:819px){
+  #contents nav .children a{font-size:13.5px;line-height:1.28}
+  #contents nav .group{font-size:14px;line-height:1.28}
+}
+.p7 .body figure footer{ text-wrap:pretty }
+.p7 .body figure footer sup{display:inline-block}
+.p7 .body .pt-variant[hidden]{display:none}
+
+.p7 .body h2 b{white-space:nowrap}
+.p7 .body .p7-lead a{white-space:normal}
+.p7 .body #plot-t1cost .pt-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px}
+.p7 .body #plot-t1cost .pt-controls label{width:100%;max-width:none}
+@media screen and (min-width:761px) and (max-height:900px){#contents nav .groups>li+li{margin-top:3px}#contents nav .group{padding-block:2px}#contents nav .children a{padding-block:1.3px}}
+@media screen and (min-width:761px) and (max-height:819px){#contents nav .groups>li+li{margin-top:2px}#contents nav .children a{padding-block:.55px}#contents nav .group{padding-block:1.2px}}
+
+@media screen and (min-width:761px) and (min-height:901px) {#contents nav .children a{padding-block:clamp(1.35px,calc(1.15vh - 9.55px),4.4px)}#contents nav .groups>li+li{margin-top:clamp(3px,calc(1.45vh - 11px),8px)}#contents nav .group{padding-block:clamp(2px,calc(1.6vh - 12.5px),6.2px)}}
+@media screen and (min-width:761px) and (max-height:750px) {#contents nav .children a{line-height:1.21;padding-block:.3px}#contents nav .group{padding-block:.3px}}
+@media screen and (min-width:761px) and (min-height:820px) and (max-height:879px){#contents nav .group{padding-block:1px}#contents nav .children a{padding-block:.7px;line-height:1.28}}
+
+@media screen and (min-width:1024px){
+ .p7 .body :is(#terminal,#airfield,#position,#proof) table.n3 tr th:first-child{width:20%}
+ .p7 .body #contracts table.n4 tr th:first-child{width:21%}
+ .p7 .body #contracts table.n4 tr th:nth-child(2){width:23%}
+ .p7 .body #contracts table.n4 tr th:nth-child(3){width:21%}
+ .p7 .body #scope table.n3 tr th:first-child{width:16%}
+ .p7 .body #contracts table td,.p7 .body #contracts table th{overflow-wrap:anywhere}
+}
+body{margin:0;background:#f4f6f8}main.reading#main{width:auto!important;margin:0 auto!important;max-width:1130px!important;padding:24px 32px 60px!important}main article{margin:0 auto;max-width:100%!important}header.intro{margin-top:14px!important} .appBack{margin:0 auto;padding:14px 25px;max-width:1120px;display:flex;justify-content:space-between;color:#29466f;background:white;letter-spacing:.2px;border-bottom:1px solid #d9e0e7;font:15px/1.6 'Microsoft YaHei',sans-serif} .appBack a{color:#275784}.mx{max-width:100%}</style><body><div class="appBack"><a href="../混合交通系统运行效率提升关键技术研究_第一二章精编稿.html#s1-2-4">← 返回第一章</a><span>计算附录　/　蜂窝联网及前装直连　·　保留原模型的表号和数据来源</span></div><main class="reading evolution-history" id="main"><article>
+<header class="intro"><p class="location">第一章计算附录　·　原模型小节编号</p><h1>2.3 网联渗透率</h1></header>
+<div class="body"><div class="mx"><div class="mx-lead"><strong>预计 2030 年深圳普通网联车辆渗透率为 65.73%，里程渗透率为 65.27%。</strong><p>C-V2X 直连前装车辆渗透率为 3.90%，里程渗透率为 3.52%。按 50% 的启用率测算，直连启用里程占全市总里程的 1.76%。</p></div><div class="mx-summary" id="penetration"><table aria-describedby="mx-definitions">
+ <caption>智驾与网联渗透率<span>2026 年为全年估算，2030 年和 2035 年为基准预测</span></caption>
+ <colgroup><col class="mx-region"></colgroup><colgroup span="3"></colgroup><colgroup span="2"></colgroup><colgroup span="3"></colgroup>
+ <thead><tr><th rowspan="2" scope="col">地区与年份</th><th scope="colgroup" colspan="3">智驾（L2 及以上）</th><th scope="colgroup" colspan="2">普通网联（蜂窝）</th><th scope="colgroup" colspan="3">C-V2X 直连（前装）</th></tr>
+ <tr><th scope="col">车辆渗透率</th><th scope="col">里程渗透率</th><th scope="col">启用里程占比</th><th scope="col">车辆渗透率</th><th scope="col">里程渗透率</th><th scope="col">车辆渗透率</th><th scope="col">里程渗透率</th><th scope="col">启用里程占比</th></tr></thead><tbody><tr data-region="cn" data-year="2026"><th scope="row">全国　2026</th><td>19.97%</td><td>19.12%</td><td>4.37%</td><td>38.34%</td><td>38.14%</td><td>0.73%</td><td>0.65%</td><td>0.33%</td></tr><tr data-region="cn" data-year="2030"><th scope="row">全国　2030</th><td>37.58%</td><td>37.14%</td><td>9.82%</td><td>54.54%</td><td>54.38%</td><td>2.62%</td><td>2.43%</td><td>1.21%</td></tr><tr data-region="sz" data-year="2030"><th scope="row">深圳　2030</th><td>50.72%</td><td>49.47%</td><td>13.43%</td><td>65.73%</td><td>65.27%</td><td>3.90%</td><td>3.52%</td><td>1.76%</td></tr><tr data-region="cn" data-year="2035"><th scope="row">全国　2035</th><td>61.84%</td><td>61.32%</td><td>18.54%</td><td>74.65%</td><td>73.99%</td><td>10.65%</td><td>9.96%</td><td>4.98%</td></tr></tbody></table></div>
+ <p id="mx-definitions"><b>车辆渗透率</b>按年末在册车辆中的配备比例计算。<b>里程渗透率</b>为配备车辆全年行驶里程占全部里程的比例。<b>启用里程占比</b>只计打开相应功能后行驶的里程，分母仍为全部里程。普通网联和直连可由同一辆车同时配备。</p><div class="mx-nav"><a href="#penetration">渗透率总表</a><a href="#denominators">直连启用</a><a href="#sim">情景复算</a><a href="#new-cars">前装路径</a><a href="#installed">在册与里程</a><a href="#after">全国后装</a><a href="#coverage">深圳定向投放</a><a href="#sources">原始数据</a></div><h2 id="denominators"><span>2.3.1</span>从联网车辆到直连功能启用</h2><p>2030 年深圳直连启用里程占比预计为 1.76%。合流场景优先采用路侧观测和单车引导。中心城区夜间优先投放巡游车，外围优先投放网约车。新增 1 万辆巡游车终端，中心城区 22—24 时直连启用里程占比可由 1.93% 增至 5.39%。</p><figure class="mx-comparison"><figcaption>2030 年基准情景　·　占全部乘用车行驶里程的比例，满格为 100%</figcaption><div class="mx-g mx-axis"><span></span><b>全国</b><b>深圳</b></div><div class="mx-g"><strong>蜂窝联网装备</strong><div class="mx-one"><span style="--wid:54.37613438581227%;--bar:#5181a1"></span><b>54.38%</b></div><div class="mx-one"><span style="--wid:65.2659556864181%;--bar:#148174"></span><b>65.27%</b></div></div><div class="mx-g"><strong>直连前装</strong><div class="mx-one"><span style="--wid:2.4250265039808645%;--bar:#5181a1"></span><b>2.43%</b></div><div class="mx-one"><span style="--wid:3.5186103373643687%;--bar:#148174"></span><b>3.52%</b></div></div><div class="mx-g"><strong>直连启用</strong><div class="mx-one"><span style="--wid:1.2125132519904323%;--bar:#5181a1"></span><b>1.21%</b></div><div class="mx-one"><span style="--wid:1.7593051686821843%;--bar:#148174"></span><b>1.76%</b></div></div></figure><p class="mx-small">普通蜂窝联网用于估计车机信息触达潜力。直连按 C-V2X 前装车辆里程乘以 50% 的指定功能启用率。协商让行还要满足车辆相遇、消息送达和执行条件。</p><h3>深圳 2030 年的计算</h3><div class="mx-formula">直连装备　普通车、网约车、巡游车的里程占比 × 各组直连配置率，再求和 ≈ <b>3.519%</b><br>直连功能启用　3.519% × 50% ≈ <b>1.76%</b></div><p class="mx-path">两节沿用同一批在册车辆、年行驶里程和深圳分时权重。车辆进入直连装备组后，根据功能启用时间对应的行驶距离计算启用里程。 <a href="#new-cars">查看逐步推导 ↓</a></p><div id="sim"><form id="mx-controls" data-topic="net">
+ <div class="mx-line"><b>情景复算</b><span id="mx-place">2030 年 · 深圳全市 · 全天</span><button type="reset">恢复基准</button></div>
+ <div class="mx-fields">
+ <label>范围<select name="loc"><option value="0">全国</option><option value="1" selected>深圳全市</option><option value="2">深圳中心城区</option><option value="3">深圳外围区域</option></select></label><label>年度<select name="year"><option value="2026">2026</option><option value="2027">2027</option><option value="2028">2028</option><option value="2029">2029</option><option value="2030" selected>2030</option><option value="2031">2031</option><option value="2032">2032</option><option value="2033">2033</option><option value="2034">2034</option><option value="2035">2035</option></select></label><label>时段<select name="time" data-sz><option value="0" selected>全天</option><option value="1">07–10 时</option><option value="2">10–17 时</option><option value="3">17–20 时</option><option value="4">20–22 时</option><option value="5">22–24 时</option><option value="6">00–07 时</option></select></label>
+ <label>退出曲线<select name="years"><option value="5">较慢 · 近五年</option><option value="3" selected>基准 · 近三年</option><option value="1">较快 · 最近一年</option></select></label>
+ <label>留深率 / 年留存率<select name="retention" data-sz><option value="0.7/0.95">70% / 95%</option><option value="0.9/0.97" selected>90% / 97%</option><option value="0.95/0.99">95% / 99%</option></select></label>
+ <label>直连前装路径<select name="rate"><option value="0">等增量</option><option value="1" selected>基准扩散</option><option value="2">路线图目标</option></select></label><label>营运车相对配置率<select name="oprate"><option value="0.5">同龄车的 50%</option><option value="0.8">同龄车的 80%</option><option value="1" selected>同龄车的 100%</option></select></label><label>深圳新增终端<select name="post" data-sz><option value="0" selected>仅前装</option><option value="1">网约车 1 万辆</option><option value="2">巡游车 1 万辆</option></select></label>
+ </div>
+ <div class="mx-ranges"><label>直连功能启用率<output for="mx-on">50%</output><input id="mx-on" type="range" min="0" max="100" step="1" name="on" value="50"></label></div>
+ <div id="mx-result" aria-live="polite"><div><span>直连功能启用</span><strong>1.76%</strong><span class="mx-math">3.519% × 50%</span></div><div><span>直连装备覆盖</span><strong>3.52%</strong><span class="mx-math">前装 3.519% ＋ 后装新增 0.000%</span></div></div>
+ <p id="mx-match"></p>
+ </form>
+ <p class="mx-small">滑块表示该组车辆行驶里程中开启相应功能的比例。深圳按 2030 年测算，全国可选 2026—2035 年。复算区即时计算，正文与表格保留基准值。新增终端按全年在用、投向未前装车辆测算。</p></div><div class="mx-table"><table class="mx-last"><caption>全国逐年推算　·　在册按年末车数计，装备与启用按全年里程计</caption><thead><tr><th scope="col">年份</th><th scope="col">新车直连</th><th scope="col">在册直连</th><th scope="col">在册普通网联</th><th scope="col">普通网联里程</th><th scope="col">直连装备里程</th><th scope="col">直连启用</th></tr></thead><tbody><tr class=""><th scope="row">2026</th><td>4.03%</td><td>0.73%</td><td>38.34%</td><td>38.14%</td><td>0.65%</td><td>0.33%</td></tr><tr class=""><th scope="row">2027</th><td>5.43%</td><td>1.01%</td><td>42.27%</td><td>42.16%</td><td>0.92%</td><td>0.46%</td></tr><tr class=""><th scope="row">2028</th><td>7.27%</td><td>1.40%</td><td>46.29%</td><td>46.21%</td><td>1.29%</td><td>0.64%</td></tr><tr class=""><th scope="row">2029</th><td>9.67%</td><td>1.92%</td><td>50.39%</td><td>50.29%</td><td>1.77%</td><td>0.89%</td></tr><tr class="mx-pick"><th scope="row">2030</th><td>12.77%</td><td>2.62%</td><td>54.54%</td><td>54.38%</td><td>2.43%</td><td>1.21%</td></tr><tr class=""><th scope="row">2031</th><td>16.66%</td><td>3.55%</td><td>58.71%</td><td>58.44%</td><td>3.29%</td><td>1.64%</td></tr><tr class=""><th scope="row">2032</th><td>21.46%</td><td>4.76%</td><td>62.86%</td><td>62.46%</td><td>4.41%</td><td>2.21%</td></tr><tr class=""><th scope="row">2033</th><td>27.18%</td><td>6.32%</td><td>66.93%</td><td>66.42%</td><td>5.87%</td><td>2.93%</td></tr><tr class=""><th scope="row">2034</th><td>33.77%</td><td>8.27%</td><td>70.88%</td><td>70.29%</td><td>7.70%</td><td>3.85%</td></tr><tr class="mx-pick"><th scope="row">2035</th><td>41.06%</td><td>10.65%</td><td>74.65%</td><td>73.99%</td><td>9.96%</td><td>4.98%</td></tr></tbody></table></div><p class="mx-small">2026 年按已披露月份估计全年，2027—2035 年为模型推演。各年基准使用相同启用率，便于观察车队更新的影响。所有结果用未取整值计算。</p><h3>启用率如何影响结论</h3>
+ <p>直连功能启用里程只统计终端已装车、服务已开通且行驶时功能处于开启状态的里程。以装有直连终端的车辆总里程为分母，取 25%、50%、100% 三种启用假设。基准 50% 表示平均每两公里有一公里开启指定直连功能。</p><div class="mx-table"><table class=""><caption>改变启用率，保持车队和里程分布不变</caption><thead><tr><th scope="col">直连功能启用率</th><th scope="col">2030 年全国</th><th scope="col">2030 年深圳</th><th scope="col">中心城区 22—24 时</th><th scope="col">2035 年全国</th></tr></thead><tbody><tr class=""><th scope="row">25%</th><td>0.61%</td><td>0.88%</td><td>0.97%</td><td>2.49%</td></tr><tr class=""><th scope="row">50%</th><td>1.21%</td><td>1.76%</td><td>1.93%</td><td>4.98%</td></tr><tr class=""><th scope="row">100%</th><td>2.43%</td><td>3.52%</td><td>3.86%</td><td>9.96%</td></tr></tbody></table></div><p class="mx-small">启用率为情景参数。大众 Car2X 的功能激活和 Stellantis 预警服务的开通记录说明车机存在独立的启用环节。实测时以车端日志中目标功能开启的有效行驶里程替换假设。</p><p class="mx-cite">依据　<a href="https://www.volkswagen-newsroom.com/en/press-releases/a-milestone-for-greater-road-safety-more-than-two-million-vehicles-produced-with-car2x-19909" target="_blank" rel="noopener noreferrer">大众汽车　搭载 Car2X 的车型累计生产超过 200 万辆</a><a href="https://www.stellantis.com/en/news/press-releases/2023/may/safely-aware-industry-leading-v2x-activation-equips-1-8-million-stellantis-vehicles-with-emergency-vehicle-alert-system" target="_blank" rel="noopener noreferrer">Stellantis　北美紧急车辆预警服务激活情况</a></p><h2 id="new-cars"><span>2.3.2</span>从市场装配数据推到每批新车</h2><p>普通蜂窝联网可用于车机和平台传递路况信息，C-V2X 直连可用于附近车辆和路侧设备直接交换消息。同一辆车可同时具备这两种能力。合流方案按直连功能启用里程选择，导航和车机服务按平台实际接入量选取。</p><div class="mx-table"><table class="mx-text"><caption>前装数据与模型取值　·　公开样本先换算到对应上牌批次</caption><thead><tr><th scope="col">年份</th><th scope="col">普通联网</th><th scope="col">直连批次输入</th><th scope="col">直连换算依据</th></tr></thead><tbody><tr class=""><th scope="row">2020</th><td>47.40%</td><td>按零近似</td><td>早期零星装配</td></tr><tr class=""><th scope="row">2021</th><td>58.30%</td><td>按零近似</td><td>早期零星装配</td></tr><tr class=""><th scope="row">2022</th><td>66.70%</td><td>0.67%</td><td>13.9 万辆 ÷ 2,061.09 万辆</td></tr><tr class=""><th scope="row">2023</th><td>77.78%</td><td>1.24%</td><td>26.9 万辆 ÷ 2,173.24 万辆</td></tr><tr class=""><th scope="row">2024</th><td>84.59%</td><td>2.06%</td><td>50 万辆 ÷ 2,421.35 万辆</td></tr><tr class=""><th scope="row">2025</th><td>83.00%</td><td>3.20%</td><td>1—11 月 V2X 标配 3.20%</td></tr><tr class=""><th scope="row">2026</th><td>86.79%</td><td>4.03%</td><td>上半年 C-V2X 标配 4.03%</td></tr></tbody></table></div><p class="mx-small">普通联网取原厂车联网或 4G/5G 装配率，2026 年为拟合值。2023 年 1—10 月市场样本直连前装率 1.45%，批次模型用全年装车量除以年度新注册量。2026 年上半年国内乘用车前装标配 C-V2X 交付 34.4 万辆。</p><p class="mx-cite">依据　<a href="https://www3.xinhuanet.com/info/20260920/debe289932a046289504829a7b7d72cd/c.html" target="_blank" rel="noopener noreferrer">新华网　中国信科陈山枝，2026 年上半年 C-V2X 搭载量和搭载率</a><a href="https://www.eefocus.com/article/2094437.html" target="_blank" rel="noopener noreferrer">与非网　高工智能汽车，2025 年 1—11 月 V2X 标配量</a><a href="https://static.cninfo.com.cn/finalpage/2025-08-30/1224626738.PDF#page=12" target="_blank" rel="noopener noreferrer">大唐高鸿 2025 半年报　盖世汽车 2022、2023 年前装量</a><a href="https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202609/RAS_202609_031635E27446A0CF86411DAF48754EE905E4C6.pdf#page=75" target="_blank" rel="noopener noreferrer">宸芯科技首轮审核问询回复　2024 装配规模、2028 预测及路线图 3.0</a><a href="https://reportify-1252068037.cos.ap-beijing.myqcloud.com/media/production/s_628f9ef1_628f9ef1cf116ebdaa38632eca798b93.pdf#page=17" target="_blank" rel="noopener noreferrer">行业报告　2020—2023 乘用车车联网前装标配搭载率图</a><a href="https://aigc.idigital.com.cn/djyanbao/%E3%80%90%E4%B8%AD%E5%9B%BD%E4%BF%A1%E9%80%9A%E9%99%A2%E3%80%91%E8%BD%A6%E8%81%94%E7%BD%91%E7%99%BD%E7%9A%AE%E4%B9%A6%EF%BC%882023%E5%B9%B4%EF%BC%89-2023-12-20.pdf#page=22" target="_blank" rel="noopener noreferrer">信通院　车联网白皮书（2023 年），车联网与 C-V2X 搭载</a><a href="https://www.caict.ac.cn/kxyj/qwfb/bps/202501/P020250123581914886500.pdf#page=20" target="_blank" rel="noopener noreferrer">信通院　车联网蓝皮书（数据赋能），2024 年前 9 月数据</a><a href="https://auto.gasgoo.com/news/202507/1I70428147C108.shtml" target="_blank" rel="noopener noreferrer">盖世汽车　2025 年 1—4 月 4G/5G 移动通信搭载率</a></p><h3>新车采用三条直连普及路径</h3><div class="mx-formula">令 L(p) ＝ ln[p/(1 − p)]，p ＝ 1/(1 ＋ exp(−L))<br>基准年增量 ＝ [L(4.03%) − L(2.2%)] ÷ 2 ≈ 0.31210<br>2030 年新车直连率 ＝ 1 ÷ {1 ＋ exp[−L(4.03%) − 4 × 0.31210]} ≈ <b>12.77%</b></div><p>2024 年的 2.2% 取自装配市场样本，用于拟合扩散速度。等增量路径每年增加 0.915 个百分点。路线图路径将 2026 年 4.03%、2030 年 30%、2035 年 70% 在对数几率尺度上分段插值。每条路径都进入同一套批次留存、里程加权和启用率计算。</p><div class="mx-table"><table class=""><caption>前装普及速度对直连启用里程的影响　·　按 50% 启用率测算</caption><thead><tr><th scope="col">路径</th><th scope="col">年份</th><th scope="col">新车直连</th><th scope="col">在册直连</th><th scope="col">全年直连装备</th><th scope="col">全年直连启用</th></tr></thead><tbody><tr class=""><th scope="row">等增量</th><td>2030</td><td>7.69%</td><td>2.06%</td><td>1.98%</td><td>0.99%</td></tr><tr class="mx-pick"><th scope="row">基准</th><td>2030</td><td>12.77%</td><td>2.62%</td><td>2.43%</td><td>1.21%</td></tr><tr class=""><th scope="row">路线图目标</th><td>2030</td><td>30.00%</td><td>4.49%</td><td>3.90%</td><td>1.95%</td></tr><tr class=""><th scope="row">等增量</th><td>2035</td><td>12.27%</td><td>4.93%</td><td>4.80%</td><td>2.40%</td></tr><tr class="mx-pick"><th scope="row">基准</th><td>2035</td><td>41.06%</td><td>10.65%</td><td>9.96%</td><td>4.98%</td></tr><tr class=""><th scope="row">路线图目标</th><td>2035</td><td>70.00%</td><td>19.99%</td><td>19.00%</td><td>9.50%</td></tr></tbody></table></div><p><strong>2030 年按约 1%—2% 的全国前装直连启用里程设计试验。</strong>新车直连搭载率达到 30% 的目标情景下，全年启用里程约为 1.95%。扩大可服务车辆规模，应同时利用路侧观测和既有车机。</p><p class="mx-small">普通联网的 2017—2019 年取 2020—2021 年对数几率增量向前回推，2016 年及以前按零近似。2026 年起以 2025 年 83% 为起点，每年加 [L(83%) − L(66.7%)] ÷ 3 后逆变换。</p><p class="mx-cite">依据　<a href="https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202609/RAS_202609_031635E27446A0CF86411DAF48754EE905E4C6.pdf#page=75" target="_blank" rel="noopener noreferrer">宸芯科技首轮审核问询回复　2024 装配规模、2028 预测及路线图 3.0</a><a href="https://pdf.dfcfw.com/pdf/H3_AP202511141781018104_1.pdf?1763115948000.pdf=#page=18" target="_blank" rel="noopener noreferrer">智能网联汽车网络技术路线图（2025—2030）· 直连通信目标</a><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=18" target="_blank" rel="noopener noreferrer">信通院　“十城十车”交通信息服务规模上车技术与应用实践，2026 年 12 月</a><a href="https://www.mot.gov.cn/xinwen/jiaotongyaowen/202609/t20260922_4224742.html" target="_blank" rel="noopener noreferrer">交通运输部　湖南高速“车路云听”接入量与在线情况</a></p><h2 id="installed"><span>2.3.3</span>把前装量放回在册车队，按里程和启用率折算</h2><p>新车注册数、每批退出概率和营运车使用强度均取自 <a href="automation.html#fleet">2.2 车辆更新模型</a>。乘用车装车量逐批计算，普通车配置率由全国总数扣除营运车后反推。</p><div class="mx-formula">前装在册量 ＝ Σ（每批新车注册数 × 留存至当年的比例 × 该批前装率）<br>2030 年直连前装在册量约 944.57 万辆，占 36,036.73 万辆乘用车的 <b>2.62%</b>。</div><div class="mx-table"><table class="mx-mini"><caption>各批次的前装贡献与后续新车配置　·　万辆</caption><thead><tr><th scope="col">注册年份</th><th scope="col">当年新注册</th><th scope="col">普通联网率</th><th scope="col">直连前装率</th><th scope="col">新增直连</th><th scope="col">留存至 2030</th><th scope="col">其中直连</th></tr></thead><tbody><tr class=""><th scope="row">2016 及以前</th><td>—</td><td>≈0</td><td>≈0</td><td>≈0</td><td>7,610.97</td><td>≈0</td></tr><tr class=""><th scope="row">2017</th><td>2,458.42</td><td>19.44%</td><td>0.00%</td><td>0.00</td><td>1,984.93</td><td>0.00</td></tr><tr class=""><th scope="row">2018</th><td>2,294.40</td><td>27.24%</td><td>0.00%</td><td>0.00</td><td>1,959.80</td><td>0.00</td></tr><tr class=""><th scope="row">2019</th><td>2,167.66</td><td>36.74%</td><td>0.00%</td><td>0.00</td><td>1,935.84</td><td>0.00</td></tr><tr class=""><th scope="row">2020</th><td>1,961.40</td><td>47.40%</td><td>0.00%</td><td>0.00</td><td>1,813.05</td><td>0.00</td></tr><tr class=""><th scope="row">2021</th><td>2,185.17</td><td>58.30%</td><td>0.00%</td><td>0.00</td><td>2,073.06</td><td>0.00</td></tr><tr class=""><th scope="row">2022</th><td>2,061.09</td><td>66.70%</td><td>0.67%</td><td>13.90</td><td>1,992.81</td><td>13.44</td></tr><tr class=""><th scope="row">2023</th><td>2,173.24</td><td>77.78%</td><td>1.24%</td><td>26.90</td><td>2,129.41</td><td>26.36</td></tr><tr class=""><th scope="row">2024</th><td>2,421.35</td><td>84.59%</td><td>2.06%</td><td>50.00</td><td>2,393.72</td><td>49.43</td></tr><tr class=""><th scope="row">2025</th><td>2,337.00</td><td>83.00%</td><td>3.20%</td><td>74.78</td><td>2,323.30</td><td>74.35</td></tr><tr class=""><th scope="row">2026</th><td>1,867.32</td><td>86.79%</td><td>4.03%</td><td>75.25</td><td>1,862.40</td><td>75.05</td></tr><tr class=""><th scope="row">2027</th><td>1,908.24</td><td>89.84%</td><td>5.43%</td><td>103.54</td><td>1,906.40</td><td>103.44</td></tr><tr class=""><th scope="row">2028</th><td>1,958.60</td><td>92.25%</td><td>7.27%</td><td>142.37</td><td>1,958.11</td><td>142.34</td></tr><tr class=""><th scope="row">2029</th><td>2,015.91</td><td>94.12%</td><td>9.67%</td><td>195.02</td><td>2,015.85</td><td>195.02</td></tr><tr class="mx-pick"><th scope="row">2030</th><td>2,077.08</td><td>95.57%</td><td>12.77%</td><td>265.14</td><td>2,077.08</td><td>265.14</td></tr><tr class=""><th scope="row">2031</th><td>2,138.64</td><td>96.67%</td><td>16.66%</td><td>356.34</td><td>—</td><td>—</td></tr><tr class=""><th scope="row">2032</th><td>2,197.15</td><td>97.50%</td><td>21.46%</td><td>471.41</td><td>—</td><td>—</td></tr><tr class=""><th scope="row">2033</th><td>2,249.44</td><td>98.13%</td><td>27.18%</td><td>611.37</td><td>—</td><td>—</td></tr><tr class=""><th scope="row">2034</th><td>2,292.99</td><td>98.61%</td><td>33.77%</td><td>774.39</td><td>—</td><td>—</td></tr><tr class="mx-pick"><th scope="row">2035</th><td>2,326.09</td><td>98.96%</td><td>41.06%</td><td>955.15</td><td>—</td><td>—</td></tr></tbody></table></div><p>营运车按最近八个上牌批次等权计算。2030 年营运车直连前装率约 5.71%，普通车约 2.59%。将三类车辆数量分别乘 10,300、64,224、80,000 公里，再乘各自前装率，得到每类直连车的年行驶里程。复算时，营运车相对配置率用于调整同龄车的平均前装率。全国在册直连总量保持固定，深圳普通车沿用本地批次配置。</p><div class="mx-table"><table class=""><caption>2030 年全年里程的推导　·　两端均按年化亿车公里计</caption><thead><tr><th scope="col">时间</th><th scope="col">全部乘用车里程</th><th scope="col">蜂窝联网车辆里程</th><th scope="col">直连前装车辆里程</th></tr></thead><tbody><tr class=""><th scope="row">年初</th><td>38,658.06</td><td>20,223.37</td><td>792.84</td></tr><tr class=""><th scope="row">年末</th><td>39,305.87</td><td>22,170.41</td><td>1,097.81</td></tr></tbody></table></div><div class="mx-formula">全国直连前装里程占比 ＝（792.84 ＋ 1,097.81）÷（38,658.06 ＋ 39,305.87）≈ 2.425%<br>全国直连启用里程占比 ＝ 2.425% × 50% ≈ <b>1.21%</b></div><p class="mx-small">按全部精度计算后取两位小数。车辆用途与年行驶里程见 <a href="automation.html#mileage">2.2.5</a>。终端启用后，每次协同还要检查相遇条件、信息送达和驾驶人采纳。</p><h2 id="after"><span>2.3.4</span>后装终端优先装在哪些车上？</h2><p>广州已部署约 1.04 万辆运营车终端。用同等规模设定推广情景，2030 年按 20 个项目、2035 年按 45 个项目计算。每个项目只计当年在用、已去重且原车未前装的乘用车。新增 1 个百分点的全国在册覆盖，2030 年需要约 360 万辆净新增车辆。</p><div class="mx-table"><table class=""><caption>全国定向后装规模　·　按项目数乘单项目净新增数</caption><thead><tr><th scope="col">每个项目</th><th scope="col">2030 后装量</th><th scope="col">占在册车辆</th><th scope="col">2035 后装量</th><th scope="col">占在册车辆</th></tr></thead><tbody><tr class=""><th scope="row">1,000 辆</th><td>2.0 万辆</td><td>0.006%</td><td>4.5 万辆</td><td>0.012%</td></tr><tr class=""><th scope="row">10,000 辆</th><td>20.0 万辆</td><td>0.055%</td><td>45.0 万辆</td><td>0.117%</td></tr><tr class=""><th scope="row">40,000 辆</th><td>80.0 万辆</td><td>0.222%</td><td>180.0 万辆</td><td>0.469%</td></tr></tbody></table></div><p class="mx-cite">依据　<a href="https://www.miit.gov.cn/jgsj/zbys/wjfb/art/2024/art_140d86b63e494628ae039dd23a3cc539.html" target="_blank" rel="noopener noreferrer">五部门　车路云一体化试点通知，第二项车载终端装配率</a><a href="https://www.ruqimobility.com/news-center/details/102" target="_blank" rel="noopener noreferrer">如祺出行　广州 10,400 辆运营车部署 PC5 终端</a><a href="https://picpolicy.mofcom.gov.cn/file/20210628/64831624867607000.pdf#page=26" target="_blank" rel="noopener noreferrer">柳州车联网先导区建设文件　4 万辆后装规划，含多类车辆</a><a href="https://www.miit.gov.cn/jgsj/zbys/gzdt/art/2024/art_cf0002e2f07440d4a80edc369770d492.html" target="_blank" rel="noopener noreferrer">五部门　车路云一体化 20 个试点城市（联合体）名单</a></p><h3>把新增设备换成当年能够覆盖的行驶里程</h3><div class="mx-formula">后装新增里程占比 ＝ 全年等效在用车辆数 × 该组年均公里 ÷ 全国全年总里程<br>改造后直连启用占比 ＝（前装里程占比 ＋ 后装新增里程占比）× 启用率</div><div class="mx-table"><table class=""><caption>2030 年同样投放 20 万辆　·　假设全年在用，启用率 50%</caption><thead><tr><th scope="col">投放对象</th><th scope="col">单车年均公里</th><th scope="col">新增装备里程占比</th><th scope="col">合计装备里程占比</th><th scope="col">合计启用里程占比</th></tr></thead><tbody><tr class=""><th scope="row">普通乘用车</th><td>10,300</td><td>0.053%</td><td>2.478%</td><td>1.239%</td></tr><tr class=""><th scope="row">网约车</th><td>64,224</td><td>0.330%</td><td>2.755%</td><td>1.377%</td></tr><tr class=""><th scope="row">巡游车</th><td>80,000</td><td>0.410%</td><td>2.835%</td><td>1.418%</td></tr><tr class=""><th scope="row">两类营运车按数量分配</th><td>69,911</td><td>0.359%</td><td>2.784%</td><td>1.392%</td></tr></tbody></table></div><p class="mx-small">按年初、年末车队的里程均值，全国 2030 年总里程约 38,981.97 亿车公里。年内分批投放时，各车按年内实际在用天数占比折算。20 万辆仅为部署规模假设。</p><p>按巡游车年均 80,000 公里、普通车 10,300 公里估算，同样 20 万辆终端，投给巡游车覆盖的里程约为投给普通车的 7.8 倍。到 2035 年，若 45 万辆全年在用终端按两类营运车数量分配，直连启用里程占比约为 5.36%。</p><h2 id="coverage"><span>2.3.5</span>深圳分区、分时选择投放车辆</h2><p>按<a href="automation.html#sz-stock">深圳各类车辆的配置率</a>计算，2030 年末普通网联车辆约 285.12 万辆，直连前装车辆约 16.90 万辆，分别占全市在册小客车的 65.73% 和 3.90%。按全年里程加权，普通车直连前装率为 3.34%，两类营运车为 4.95%。区域和时段只改变三类车辆的里程权重，保持相同的启用率。</p><div class="mx-formula">全市直连装备里程占比 ＝ 88.729% × 3.336% ＋ 11.271% × 4.953% ≈ <b>3.52%</b></div><div class="mx-table"><table class="mx-mini"><caption>深圳 2030 年直连功能启用里程占比 · 仅前装</caption><thead><tr><th scope="col">范围</th><th scope="col">全天</th><th scope="col">07–10 时</th><th scope="col">10–17 时</th><th scope="col">17–20 时</th><th scope="col">20–22 时</th><th scope="col">22–24 时</th><th scope="col">00–07 时</th></tr></thead><tbody><tr class=""><th scope="row">全市</th><td>1.76%</td><td>1.74%</td><td>1.76%</td><td>1.74%</td><td>1.77%</td><td>1.86%</td><td>1.80%</td></tr><tr class="mx-pick"><th scope="row">中心城区</th><td>1.80%</td><td>1.77%</td><td>1.81%</td><td>1.77%</td><td>1.82%</td><td>1.93%</td><td>1.88%</td></tr><tr class=""><th scope="row">外围区域</th><td>1.74%</td><td>1.73%</td><td>1.74%</td><td>1.73%</td><td>1.75%</td><td>1.82%</td><td>1.76%</td></tr></tbody></table></div><div class="mx-table"><table class="mx-mini"><caption>2030 年深圳定向后装　·　各增 1 万辆终端，方案独立实施，启用率取 50%</caption><thead><tr><th scope="col">区域与时段</th><th scope="col">蜂窝联网装备</th><th scope="col">仅前装</th><th scope="col">加装网约车后</th><th scope="col">加装巡游车后</th><th scope="col">网约车方案启用</th><th scope="col">巡游车方案启用</th></tr></thead><tbody><tr class=""><th scope="row">全市 全天</th><td>65.27%</td><td>3.52%</td><td>4.62%</td><td>5.22%</td><td>2.31%</td><td>2.61%</td></tr><tr class=""><th scope="row">全市 07–10 时</th><td>64.68%</td><td>3.48%</td><td>4.44%</td><td>4.50%</td><td>2.22%</td><td>2.25%</td></tr><tr class=""><th scope="row">中心城区 全天</th><td>66.59%</td><td>3.61%</td><td>4.91%</td><td>7.20%</td><td>2.46%</td><td>3.60%</td></tr><tr class=""><th scope="row">中心城区 07–10 时</th><td>65.50%</td><td>3.53%</td><td>4.61%</td><td>5.75%</td><td>2.30%</td><td>2.88%</td></tr><tr class=""><th scope="row">中心城区 10–17 时</th><td>66.66%</td><td>3.61%</td><td>4.93%</td><td>7.31%</td><td>2.46%</td><td>3.66%</td></tr><tr class=""><th scope="row">中心城区 17–20 时</th><td>65.70%</td><td>3.55%</td><td>4.74%</td><td>5.81%</td><td>2.37%</td><td>2.91%</td></tr><tr class=""><th scope="row">中心城区 22–24 时</th><td>70.31%</td><td>3.86%</td><td>6.40%</td><td>10.78%</td><td>3.20%</td><td>5.39%</td></tr><tr class=""><th scope="row">外围区域 全天</th><td>64.68%</td><td>3.48%</td><td>4.49%</td><td>4.35%</td><td>2.25%</td><td>2.17%</td></tr><tr class=""><th scope="row">外围区域 07–10 时</th><td>64.33%</td><td>3.45%</td><td>4.36%</td><td>3.97%</td><td>2.18%</td><td>1.99%</td></tr><tr class=""><th scope="row">外围区域 22–24 时</th><td>67.00%</td><td>3.64%</td><td>5.78%</td><td>5.48%</td><td>2.89%</td><td>2.74%</td></tr></tbody></table></div><p class="mx-small">第 2—5 列为装备车辆里程占比，最后两列为指定直连功能的启用里程占比。分时权重和订单分布见 <a href="automation.html#time">深圳分时测算</a>。</p><h3>算例　中心城区 22—24 时</h3>
+ <p>该时段网约车占小客车里程的 17.18%，巡游车占 15.49%。网约车终端投给日均运营 165.26 公里的高单量车辆，按其贡献的里程份额计算。巡游车按组内等里程分配。</p><div class="mx-formula">网约车新增 ＝ 17.178% ×（1 万辆 × 165.26 公里 ÷ 1,119.59 万公里）≈ 2.54 个百分点<br>巡游车新增 ＝ 15.486% ×（1 万辆 ÷ 2.2402 万辆）≈ 6.91 个百分点<br>巡游车方案启用占比 ＝（3.864% ＋ 6.913%）× 50% ≈ <b>5.39%</b></div><p><strong>中心城区夜间优先选巡游车，外围全天优先选网约车。</strong>全市早高峰两种方案的启用里程仅相差 0.03 个百分点。早高峰试点按目标匝道的车辆重复通行频次筛选车队。</p><p class="mx-cite">依据　<a href="https://www.chinautc.com/upload/accessorychinautc/202512/20251219113256964551.pdf#page=1" target="_blank" rel="noopener noreferrer">马亮，《城市交通》2025年第6期，深圳网约车与巡游车研究，表1及图4、5</a><a href="https://jtys.sz.gov.cn/gkmlpt/content/12/12935/post_12935390.html" target="_blank" rel="noopener noreferrer">深圳市交通运输局，2026年上半年网约车运行监测</a><a href="https://jtys.sz.gov.cn/gkmlpt/content/12/12938/post_12938006.html?jump=true" target="_blank" rel="noopener noreferrer">深圳市交通运输局，2026年上半年巡游车运行监测</a><a href="https://www.sohu.com/a/418526560_818343" target="_blank" rel="noopener noreferrer">深圳交通中心，2019年居民出行调查，图14–17，转载</a></p><h2 id="sources"><span>附表</span>设备规模与行业数据</h2><p>2026 年上半年全国汽车约 3.71 亿辆，8 月披露的乘用车中约 1,600 万辆配备 5G 终端，约 200 万辆配备 C-V2X。模型推得 2026 年末约 241 万辆乘用车具备直连前装配置。年度推算按同一批乘用车的注册、退出、里程和启用率计算。</p><div class="mx-table"><table class="mx-text"><caption>新车联网情况　·　按披露样本列示</caption><thead><tr><th scope="col">统计期</th><th scope="col">配置</th><th scope="col">占比</th><th scope="col">范围</th></tr></thead><tbody><tr class=""><th scope="row">2023 年 1—10 月</th><td>基础联网 / 5G / C-V2X</td><td>77.78% / 7.88% / 1.45%</td><td>乘用车新车</td></tr><tr class=""><th scope="row">2025 年 1—7 月</th><td>广义联网</td><td>超过 80%</td><td>乘用车新车</td></tr><tr class=""><th scope="row">2025 年 1—11 月</th><td>5G / V2X 标配</td><td>27.14% / 3.20%</td><td>国内交付，5G 含选装</td></tr><tr class=""><th scope="row">2026 年上半年</th><td>C-V2X 标配</td><td>4.03%</td><td>国内交付，剔除进出口</td></tr></tbody></table></div><p class="mx-cite">依据　<a href="https://www.cqcaict.ac.cn/uploads/soft/240424/1-240424161251.pdf#page=22" target="_blank" rel="noopener noreferrer">中国信通院　车联网白皮书（2023 年）</a><a href="https://pdf.dfcfw.com/pdf/H3_AP202511141781018104_1.pdf?1763115948000.pdf=#page=18" target="_blank" rel="noopener noreferrer">中国通信工业协会　智能网联汽车网络技术路线图（2025—2030）</a><a href="https://finance.sina.com.cn/roll/2026-01-30/doc-inhkacxp3657036.shtml" target="_blank" rel="noopener noreferrer">中国汽车报　从高频词到热度下降，V2X 遭遇阶段性阵痛？</a><a href="https://m.nbd.com.cn/articles/2026-10-26/4618518.html" target="_blank" rel="noopener noreferrer">每日经济新闻　国内乘用车 C-V2X 前装与应用进展</a><a href="https://www3.xinhuanet.com/info/20260920/debe289932a046289504829a7b7d72cd/c.html" target="_blank" rel="noopener noreferrer">新华网　陈山枝谈 C-V2X 产业发展与规模应用</a><a href="https://gxt.fujian.gov.cn/zwgk/xw/hydt/xydt/202610/t20261023_7240357.htm" target="_blank" rel="noopener noreferrer">工信部装备工业一司　2026 世界智能网联汽车大会车联网发展数据</a><a href="https://www.xinhuanet.com/politics/20260714/cf39a138d32d4824a9b7bc9ff3cf8881/c.html" target="_blank" rel="noopener noreferrer">公安部交管局　新华社　截至2026年6月底全国机动车保有量4.76亿辆</a></p><div class="mx-end"><a href="#main">回到本节开头 ↑</a></div></div></div></article><script>(() => {
+"use strict";
+const historyTable=[[2002, null, 205.24, 1022.08], [2003, null, 290.31, 1287.09], [2004, null, 309.75, 1533.31], [2005, null, 395.27, 1918.67], [2006, null, 450.05, 2395.23], [2007, 461.52, 483.69, 2961.65], [2008, 507.93, 605, 3595.33], [2009, 798, 1006.4, 4591.34], [2010, 1020.08, 1232.21, 5861.61], [2011, 1042.6, 1345.48, 7204.42], [2012, 1199.8, 1501.43, 8683.1], [2013, 1396.07, 1727.27, 10313.32], [2014, 1579.04, 1913.56, 12075.02], [2015, 1938.71, 2094.46, 13866.14], [2016, 2304.55, 2439.34, 16048.38], [2017, 2313.52, 2458.42, 18237.64], [2018, 2122.83, 2294.4, 20321.66], [2019, 2040.96, 2167.66, 22241.6], [2020, 1928.8, 1961.4, 23940.87], [2021, 2014.6, 2185.17, 25797.38], [2022, 2054.3, 2061.09, 27506.05], [2023, 2169.9, 2173.24, 29194.49], [2024, 2289.4, 2421.35, 30819.8], [2025, 2374.4, 2337, 32165.8]];
+const autoRates={"2001": [0.0, 0.0, 0.0], "2002": [0.0, 0.0, 0.0], "2003": [0.0, 0.0, 0.0], "2004": [0.0, 0.0, 0.0], "2005": [0.0, 0.0, 0.0], "2006": [0.0, 0.0, 0.0], "2007": [0.0, 0.0, 0.0], "2008": [0.0, 0.0, 0.0], "2009": [0.0, 0.0, 0.0], "2010": [0.0, 0.0, 0.0], "2011": [0.0, 0.0, 0.0], "2012": [0.0, 0.0, 0.0], "2013": [0.0, 0.0, 0.0], "2014": [0.0, 0.0, 0.0], "2015": [0.0, 0.0, 0.0], "2016": [0.0, 0.0, 0.0], "2017": [0.008, 0.0, 0.0], "2018": [0.032, 0.0, 0.0], "2019": [0.076, 0.0, 0.0], "2020": [0.136, 0.0, 0.0], "2021": [0.204, 0.0, 0.0], "2022": [0.294, 0.0, 0.0], "2023": [0.376, 0.01, 0.0], "2024": [0.574, 0.095, 0.0], "2025": [0.637, 0.151, 0.0], "2026": [0.7239, 0.25, 0.0], "2027": [0.8082638074477884, 0.32, 0.005], "2028": [0.8714282027903384, 0.4, 0.02], "2029": [0.9159479987826167, 0.48, 0.05], "2030": [0.9460073213201742, 0.55, 0.1], "2031": [0.9657189384638565, 0.6, 0.15], "2032": [0.9783985720829753, 0.65, 0.21], "2033": [0.9864541368073771, 0.7, 0.27], "2034": [0.9915316363565538, 0.75, 0.33], "2035": [0.9947160925268576, 0.8, 0.4]};
+
+const sum=xs=>xs.reduce((a,b)=>a+b,0),avg=xs=>sum(xs)/xs.length,seq=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i),mul=(a,b)=>a.map((v,i)=>v*b[i]),dot=(a,b)=>sum(mul(a,b)),norm=a=>a.map(x=>x/sum(a)),mix=(v,w)=>dot(v,norm(w)),L=p=>Math.log(p/(1-p)),logistic=x=>1/(1+Math.exp(-x)),at=(a,b,p)=>a+(b-a)*p;
+const base={years:3,shape:4,demand:1,rate:1,oprate:1,keep:.9,stay:.97,low:5,part:.75,night:1,proxy:0,km:11600,post:20};
+function calc(opt={}){
+ const c={...base,...opt}, h=Object.fromEntries(historyTable.map(a=>[a[0],a])), yr={},fit=[],cohort={};
+ for(const y of seq(2002,2012))cohort[y]=h[y][2];
+ cohort[2001]=h[2012][3]-sum(Object.values(cohort));
+ function attrition(t,m,update=false){
+   let out=0;
+   for(let y=2001;y<t;y++){
+     const a=t-y-.5,q=-Math.expm1(-Math.LN2*(((a+1)/m)**c.shape-(a/m)**c.shape)),v=cohort[y]*q;
+     out+=v;if(update)cohort[y]-=v;
+   }
+   return out;
+ }
+ yr[2012]={s:h[2012][3],cohort:{...cohort}};
+ for(let y=2013;y<=2025;y++){
+   const n=h[y][2],out=y===2025?991:yr[y-1].s+n-h[y][3];
+   let lo=1,hi=200;
+   for(let i=0;i<72;i++){let mid=(lo+hi)/2;if(attrition(y,mid)>out)lo=mid;else hi=mid}
+   const m=(lo+hi)/2;fit.push(m);attrition(y,m,true);cohort[y]=n;
+   yr[y]={s:sum(Object.values(cohort)),m,out,n,cohort:{...cohort}};
+ }
+ const t=seq(2015,2025),x=t.map(i=>Math.log(yr[i-1].s)),z=t.map(i=>Math.log(yr[i].s/yr[i-1].s)),dx=x.map(v=>v-avg(x));
+ const b=dot(dx,z.map(v=>v-avg(z)))/dot(dx,dx),m=avg(fit.slice(-c.years));
+ const ratio=seq(2023,2025).map(i=>h[i][2]/h[i][1]).sort((a,b)=>a-b)[1],n26=(1670+226.1*.86)*ratio;
+ let g=0;
+ for(const y of seq(2026,2035)){
+   const prev=yr[y-1].s,out=attrition(y,m,true);
+   if(y>2026)g*=(1+b);
+   const n=(y===2026||c.demand===0)?n26:out+prev*Math.expm1(g);
+   cohort[y]=n;
+   const s=sum(Object.values(cohort));yr[y]={s,m,n,out,cohort:{...cohort}};
+   if(y===2026)g=Math.log(s/prev);
+ }
+ const ado=[0,1,2].map(k=>Object.fromEntries(Object.entries(autoRates).map(([y,v])=>[y,v[k]])));
+ const pc={2022:13.9/h[2022][2],2023:26.9/h[2023][2],2024:50/h[2024][2],2025:.032,2026:.0403};
+ const inc=(L(pc[2026])-L(.022))/2;
+ for(const i of seq(2027,2035)){
+   if(c.rate===0)pc[i]=.0403+.00915*(i-2026);
+   if(c.rate===1)pc[i]=logistic(L(.0403)+inc*(i-2026));
+   if(c.rate===2)pc[i]=logistic(i<=2030?at(L(.0403),L(.30),(i-2026)/4):at(L(.30),L(.70),(i-2030)/5));
+ }
+ const net={2020:.474,2021:.583,2022:.667,2023:.7778,2024:.8459,2025:.83};
+ for(let i=2017;i<2020;i++)net[i]=logistic(L(.474)+(i-2020)*(L(.583)-L(.474)));
+ for(let i=2026;i<=2035;i++)net[i]=logistic(L(.83)+(i-2025)*(L(.83)-L(.667))/3);
+ const rw=2624*365/(13.6*300),tw=132.31;
+ for(const y of seq(2025,2035)){
+   const r=yr[y],w=[r.s-rw-tw,rw,tw],v=mul(w,[10300,64224,80000]);
+   Object.assign(r,{w,v});
+   for(const [type,rt] of [['pc',pc],['net',net],['l2',ado[0]],['noa',ado[1]],['l3',ado[2]]]){
+     const count=sum(seq(2001,y).map(i=>r.cohort[i]*(rt[i]||0))),op=avg(seq(y-7,y).map(i=>(rt[i]||0)))*(type==='pc'?c.oprate:1);
+     const eq=[(count-op*(rw+tw))/w[0],op,op];
+     const vk=dot(v,eq);r[type]={count,eq,new:rt[y],s:count/r.s,vk,end:vk/sum(v)};
+     if(y>=2026)r[type].annual=(vk+yr[y-1][type].vk)/(sum(v)+sum(yr[y-1].v));
+   }
+   r.post=c.post*mix([64224,80000],[rw,tw])/sum(v);
+ }
+ const R=8.8655,H=5.9578,B=2.9077,T=2.2402,op=R+T,hi=(R*13.6-B*c.low)/H,kmLow=165.26*c.low/hi,vR=H*165.26+B*kmLow,vT=T*255.06;
+ const now=[(387.16-op)*c.km/365,vR,vT],sold={2024:50.4101/1.019,2025:50.4101},sz={};
+ for(let y=2026;y<=2030;y++)sold[y]=50.4101*yr[y].n/2337;
+ for(const y of [2029,2030]){
+  const s=387.16*yr[y].s/yr[2025].s,v=[(s-op)*c.km/365,vR,vT],recent=seq(2024,y),weights=recent.map(i=>sold[i]*c.keep*c.stay**(y-i)-op/8),old=s-op-sum(weights);
+  if(old<0||Math.min(...weights)<0)throw Error('所选留存假设对应的本地车辆超过总量，请降低留存率。');
+  const f=sz[y]={s,v,weights,old,years:recent};
+  for(const [type,rt] of [['pc',pc],['net',net],['l2',ado[0]],['noa',ado[1]],['l3',ado[2]]]){
+   const older=mix(seq(2001,2023).map(i=>rt[i]||0),seq(2001,2023).map(i=>yr[y].cohort[i]));
+   const ordinary=mix([older,...recent.map(i=>rt[i])],[old,...weights]);
+   const opRate=avg(seq(y-7,y).map(i=>rt[i]||0))*(type==='pc'?c.oprate:1);
+   const eq=[ordinary,opRate,opRate];f[type]={older,eq,stock:mix(eq,[s-op,R,T]),end:mix(eq,v)};
+  }
+ }
+ const a=sz[2029],b2=sz[2030],v=a.v.map((d,i)=>(d+b2.v[i])/2);
+ const combine=type=>seq(0,2).map(i=>mix([a[type].eq[i],b2[type].eq[i]],[a.v[i],b2.v[i]])),eq=combine('pc'),neq=combine('net');
+ const p0=[24.6,33.5,22,9.4,4.7,6.2],to=[14.3,34.4,13.2,10.85,11.1,15.8],sub=[31.8,25.7,27.5,10.8,4,1],bus=[33.3,26,26,8.5,2.5,2.6];
+ const po=norm(c.proxy?p0.map((e,i)=>e-.19*sub[i]-.29*bus[i]-.058*to[i]):p0),tt=norm(to);
+ const load=(a,b)=>.574*a+.426*b,prop=(a,b)=>.426*b/load(a,b);
+ const r0=norm([load(.62,.36)*3,load(.5,.13)*7,load(.58,.31)*3,load(.10,.01)*7]);
+ const non=1-c.night*(tt[3]+tt[4]),rt=[...r0.slice(0,3).map(x=>x*non),tt[3]*c.night,tt[4]*c.night,r0[3]*non];
+ const cen=.738*.40+.262*.354,cp=.345+.02*prop(.62,.36),cm=.42-.09*prop(.50,.13),rest=(cen-cp*rt[0]-cm*rt[1])/(1-rt[0]-rt[1]);
+ const rows=[];
+ for(let area=0;area<=2;area++)for(let i=0;i<=6;i++){
+   const time=[po,rt,tt].map(x=>i===0?1:x[i-1]),coeff=[.287,[cen,cp,cm,rest,rest,rest,rest][i],.766].map(q=>.287+c.part*(q-.287));
+   const weights=mul(time,coeff.map(q=>area===0?1:area===1?q:1-q));
+   const miles=mul(v,weights),w=norm(miles),nowW=norm(mul(now,weights)),pre=dot(w,eq),app=dot(w,neq),rr=165.26*w[1]/vR,tx=w[2]/T;
+   rows.push({area,i,miles,w,nowW,pre,app,rr,tx});
+ }
+ return {combine,yr,m,g,b,n26,pc,net,rw,tw,inc,hi,kmLow,now,sold,sz,v,eq,neq,rows,po,rt,tt,cen,ratio};
+}
+
+// Shared yearly vehicle-km denominator. Inputs for use rates are fractions of equipped kilometres.
+const labels=['全市','中心城区','外围区域'], times=['全天','07–10 时','10–17 时','17–20 时','20–22 时','22–24 时','00–07 时'];
+const types=['l2','noa','l3','net','pc'];
+const f=(x,n=2)=>x==null?'—':x.toLocaleString('zh-CN',{minimumFractionDigits:n,maximumFractionDigits:n});
+const pct=(x,n=2)=>f(x*100,n)+'%';
+const yearData=(model,y)=>Object.fromEntries(types.map(k=>[k,model.yr[y][k].annual]));
+const localData=(model,r)=>Object.fromEntries(types.map(k=>[k,dot(r.w,model.combine(k))]));
+function use(p,lo=.20,hi=.40,city=.25,on=.5){
+  const normal=(p.l2-p.noa)*lo, advanced=p.noa*hi, urban=p.noa*city;
+  return {normal,advanced,urban,assisted:normal+advanced,direct:p.pc*on};
+}
+function formatEq(p,u,auto){
+ const a=use(p,...u);
+ return auto ? [
+   ['辅助驾驶',pct(a.assisted),'（'+pct(p.l2,3)+' − '+pct(p.noa,3)+'）× '+pct(u[0],0)+' ＋ '+pct(p.noa,3)+' × '+pct(u[1],0)],
+   ['其中城市 NOA',pct(a.urban),pct(p.noa,3)+' × '+pct(u[2],0)]
+ ] : [
+   ['直连功能启用',pct(a.direct),pct(p.pc,3)+' × '+pct(u[3],0)],
+   ['直连装备覆盖',pct(p.pc),'前装 '+pct(p.front,3)+' ＋ 后装新增 '+pct(p.added,3)]
+ ];
+}
+function calculate(s){
+ const m=calc({years:s.years,rate:s.rate,stay:s.stay,keep:s.keep,oprate:s.oprate});
+ const sz=s.loc>0,row=m.rows[(s.loc-1)*7+s.time];
+ let p=sz?localData(m,row):yearData(m,s.year);
+ p.front=p.pc;
+ p.added=0;
+ if(sz && s.post) p.added=s.post===1?row.rr:row.tx;
+ p.pc+=p.added;
+ return {p,eq:formatEq(p,s.u,s.auto)};
+}
+function eqBox(eq){
+ return eq.map(([title,val,formula])=>`<div><span>${title}</span><strong>${val}</strong><span class="mx-math">${formula}</span></div>`).join('');
+}
+
+const form=document.getElementById('mx-controls'), auto=form.dataset.topic==='auto';
+const get=name=>form.elements.namedItem(name),number=(name,fallback=0)=>get(name)?+get(name).value:fallback;
+function refresh(e){
+ const loc=number('loc'),sz=loc>0;
+ for(const it of form.querySelectorAll('[data-sz]'))it.disabled=!sz;
+ const yr=get('year');
+ if(sz){yr.value='2030';}
+ yr.disabled=sz;
+ if(auto && number('city')>number('hi')) {
+   if(e && e.target===get('city'))get('hi').value=get('city').value;
+   else get('city').value=get('hi').value;
+ }
+ for (const slider of form.querySelectorAll('input[type=range]')) {
+   slider.closest('label').querySelector('output').textContent=slider.value+'%';
+ }
+ const [keep,stay]=get('retention').value.split('/').map(Number);
+ const u=[number('lo',20),number('hi',40),number('city',25),number('on',50)].map(x=>x/100);
+ const s={auto,loc,time:sz?number('time'):0,year:number('year'),u,keep,stay,years:number('years'),rate:number('rate',1),post:sz?number('post'):0,oprate:number('oprate',1)};
+ const {p,eq}=calculate(s);
+ document.getElementById('mx-result').innerHTML=eqBox(eq);
+ document.getElementById('mx-place').textContent=s.year+' 年 · '+(sz?'深圳'+labels[loc-1]+' · '+times[s.time]:'全国乘用车 · 全年');
+ document.getElementById('mx-match').textContent=auto?
+ 'L2 及以上装备里程 '+pct(p.l2)+'，其中城市 NOA 装备里程占全部里程 '+pct(p.noa)+'。':
+ '具备普通联网功能的车辆贡献 '+pct(p.net)+' 的里程。直连启用按已装车辆行驶时开启指定功能的里程计算。';
+}
+form.addEventListener('input',refresh);
+form.addEventListener('change',refresh);
+form.addEventListener('submit',e=>e.preventDefault());
+form.addEventListener('reset',()=>setTimeout(refresh,0));
+refresh();
+
+})();
+</script></main></body></html>

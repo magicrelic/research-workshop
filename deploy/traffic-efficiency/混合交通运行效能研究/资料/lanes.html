@@ -1,0 +1,1173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>5.4 混合交通流道路组织 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><style>.body .cite{font-size:1rem;white-space:nowrap;margin-left:.16em}
+.group[aria-current]{background:#e5eef6;color:var(--blue);box-shadow:inset 3px 0 var(--blue)}
+.body .numeric :is(th,td){min-width:0;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.body .numeric th:first-child{text-align:left;min-width:6em}
+.body .data-section{margin:20px 0 28px}
+.body .data-section>h4,.body .data-section>h5{margin:0 0 12px;color:var(--blue);font-size:1.05rem;line-height:1.6;font-weight:650}
+.body .numeric td:last-child{font-weight:650;color:var(--teal)}
+.body .distance :is(th,td){font-size:clamp(13px,1.06vw,16px);padding-inline:clamp(5px,.65vw,12px)}
+.body .distance thead th:last-child{white-space:normal;width:9em}
+.delay{max-width:1000px;margin:24px auto;text-align:center;font-variant-numeric:tabular-nums}
+.delay figcaption{font-weight:650;font-size:1.1em}
+.delay svg{width:100%;text-anchor:middle;fill:#415d73;font:16px var(--sans)}
+.delay fieldset,.delay .key{display:inline-flex;gap:12px;align-items:center;margin:16px 12px;border:none;padding:0}
+.delay input{accent-color:var(--blue);margin:0 -7px 0 0}
+.delay label{cursor:pointer}
+.delay legend{float:left;margin-right:12px;color:var(--muted)}
+.delay .key span:before{content:"";display:inline-block;width:.82em;height:.82em;margin-right:.4em;background:#225c86}
+.delay .key span+span:before{background:#087565}
+.delay:has(#peak:checked) .when-3,.delay:has(#off:checked) .when-1{display:none}
+.following:has(#wide:checked) .w30,.following:has(#narrow:checked) .w60{display:none}
+
+.delay svg text{stroke:white;stroke-width:3.5px;paint-order:stroke fill}
+
+.routing .allocations{display:flex;flex-wrap:wrap;gap:8px 22px;margin:20px 0;border-bottom:1px solid var(--line)}
+.routing button{background:transparent;padding:6px 2px;border:none;color:var(--blue);border-bottom:3px solid transparent}
+.routing button[aria-pressed=true]{border-bottom-color:var(--teal);color:var(--teal);font-weight:700}
+.routing input{width:min(44%,420px);accent-color:var(--teal);vertical-align:middle;margin:0 12px}
+.routing output{font-variant-numeric:tabular-nums;color:var(--teal);font-weight:650}
+.body .routing th{white-space:normal}
+</style><style>.body .behavior-section{
+  --human:#bc353b;--auto:#007563;--total:#245c91;
+  --axis:#4d6474;--grid:#dce6eb;--guide:#b8cbd4;
+  margin:24px 0 44px;font-variant-numeric:tabular-nums
+}
+.body .behavior-section:target,.body .behavior-section figure:target{background:transparent}
+.body .behavior-section h2{font-size:clamp(22px,1.75vw,27px);margin:0 0 20px;line-height:1.45}
+.body .behavior-section figure{margin:0;min-width:0;padding:0;break-inside:avoid}
+.body .behavior-section figure:target figcaption{color:var(--auto)}
+.behavior-section figcaption{font-size:clamp(19px,1.6vw,22px);font-weight:700;line-height:1.5}
+.body .behavior-section figure+figure{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.body .behavior-section :is(.readout,.interpretation){margin:9px 0 0;max-width:none;color:var(--muted);font-size:16px;line-height:1.75}
+.body .behavior-section .interpretation{color:var(--ink)}
+.behavior-section .plot-key{display:flex;align-items:center;flex-wrap:wrap;gap:4px 22px;margin:10px 0 6px;font-size:15px;color:var(--axis)}
+.behavior-section .plot-key:not(.pair-key) span:first-child{margin-right:auto}
+.behavior-section .plot-key span{white-space:nowrap}
+.behavior-section .series-key{justify-content:flex-end;gap:5px 25px;margin-bottom:0}
+.behavior-section .plot-wrap{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.behavior-section svg{display:block;width:100%;min-width:890px;height:auto;fill:var(--ink);font:16px var(--sans);font-variant-numeric:tabular-nums}
+.behavior-section :is(.grid,.zero,.split,.stem,.guide,.trace){fill:none;stroke:var(--grid);stroke-width:1;vector-effect:non-scaling-stroke}
+.behavior-section .zero{stroke:#536e83;stroke-width:1.8}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .zero{stroke:var(--human)}
+.behavior-section :is(.axis,.baseline,.sample-name){font-weight:650;font-size:17px}
+.behavior-section :is(.tick,.original,.unit,.category){fill:var(--axis)}
+.behavior-section .plot-key:not(.series-key)+.plot-wrap .baseline{fill:var(--human)}
+.behavior-section .unit{font-size:15px}
+.behavior-section .category{font-weight:500}
+.behavior-section .split{stroke-dasharray:4 5;stroke:var(--guide)}
+.behavior-section .sample{cursor:pointer;color:var(--axis)}
+.body .behavior-section .auto{color:var(--auto)}
+.body .behavior-section .human{color:var(--human)}
+.body .behavior-section .total{color:var(--total)}
+.behavior-section text:is(.auto,.human,.total),.behavior-section .pair-name{fill:currentColor;font-weight:600}
+.behavior-section .pair-name{font-size:18px}
+.behavior-section .pair-key{justify-content:flex-end;font-size:16px;font-weight:600}
+.body .behavior-section .network-note{border-left:3px solid var(--total);padding:5px 12px;background:#f1f6fa}
+.body .behavior-section .network-note strong{color:var(--total)}
+.behavior-section .target{fill:transparent}
+.behavior-section .sample:is(:hover,:focus-visible) .target{fill:var(--blue);fill-opacity:.055}
+.behavior-section .sample .stem{stroke:currentColor;stroke-width:2;stroke-opacity:.5}
+.behavior-section .symbol{fill:currentColor;stroke:#fff;stroke-width:1.4}
+.behavior-section .symbol.open{fill:white;stroke:currentColor;stroke-width:2.6}
+.behavior-section .value{font-weight:700;font-size:17px;fill:currentColor;stroke:#fff;stroke-width:4px;paint-order:stroke fill;stroke-linejoin:round}
+.behavior-section .citation,.behavior-section .series-link b{fill:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.behavior-section .sample:hover .sample-name{fill:var(--auto)}
+.behavior-section .series-link{display:inline-flex;align-items:center;gap:6px;font-weight:600;text-decoration:none;white-space:nowrap}
+.behavior-section .series-link:hover{text-decoration:underline}
+.behavior-section .series-link i{height:0;width:36px;border-top:3px solid;position:relative}
+.behavior-section .series-link i:before{content:"";position:absolute;top:-7px;left:12px;width:11px;height:11px;background:currentColor;border-radius:50%}
+.behavior-section .human i:before{border-radius:0}
+.behavior-section .discrete i{border-color:transparent;width:16px}
+.behavior-section .discrete i:before{left:2px}
+.behavior-section .trace{stroke:currentColor;stroke-width:2.8;stroke-linejoin:round}
+.behavior-section .curve{pointer-events:none}
+.behavior-section .probe{cursor:crosshair}
+.behavior-section .guide{visibility:hidden;stroke:#37748c;stroke-opacity:.55;stroke-dasharray:4 4}
+.behavior-section .active .guide{visibility:visible}
+.behavior-section .rate-values{display:flex;justify-content:center;align-items:baseline;gap:8px 30px;flex-wrap:wrap;padding:10px 15px;background:#edf5f8;font-size:16px}
+.behavior-section .rate-values b{font-size:18px;margin-left:4px}
+.body .evidence-refs{list-style:none;margin:0;padding:0}
+.body .evidence-refs li{display:grid;grid-template-columns:42px 1fr auto;gap:10px;align-items:baseline;max-width:none;margin:0;padding:16px 10px;border-top:1px solid var(--line);font-size:16px;line-height:1.7}
+.body .evidence-refs li:target{background:#eaf5f2;box-shadow:inset 3px 0 var(--auto)}
+.body .evidence-refs p{max-width:none;color:var(--muted);margin:3px 0 0}
+.behavior-section .ref-no{color:var(--blue);font-weight:700}
+.behavior-section .ref-back{display:grid;gap:5px;min-width:6em;text-align:right;white-space:nowrap}
+@media(max-width:760px){
+  .body .evidence-refs li{grid-template-columns:32px 1fr;padding:14px 4px}
+  .behavior-section .ref-back{grid-column:2;display:flex;gap:16px}
+  .behavior-section .plot-key{gap:5px 15px}
+}
+.body .behavior-section .base{color:#586c7c}
+.body .behavior-section .connected{color:#146044}
+.behavior-section .pair-span{stroke:#a8c1cf;stroke-width:4}
+.behavior-section .base i{border-top-style:dashed}
+.behavior-section .base i:before{border-radius:0}
+.behavior-section .trace.base{stroke-dasharray:9 6}
+.behavior-section .trace.connected{stroke-dasharray:4 5}
+.behavior-section .connected i{border-top-style:dashed}
+.behavior-section .connected i:before{border-radius:0;transform:rotate(45deg)}
+.behavior-section .probe:focus-visible .target{stroke:var(--total);stroke-width:1.5}
+.behavior-section .rate-values span{white-space:nowrap}
+.behavior-section .leader{stroke:currentColor;stroke-width:1.3;fill:none}
+
+.body .org-study{margin-top:0}
+.body .org-study p{max-width:none;margin-block:9px}
+.org-study :is(.org-topic,.org-case):target{background:none}
+.body .org-study h2{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:32px 0 0;padding-bottom:10px;border-bottom:2px solid #bbd1dd}
+.org-case{padding:18px 0}
+.org-case+.org-case{border-top:1px solid var(--line)}
+.body .org-case h3{margin:0 0 8px;color:var(--ink);font-size:clamp(19px,1.42vw,22px);text-wrap:pretty}
+.org-study .org-case:target h3{color:var(--teal);text-decoration:underline;text-decoration-color:#a2cac1;text-underline-offset:6px}
+.body .org-study .org-result{margin-top:12px;color:#193d51}
+.body .org-study .org-result strong{color:#144d78;font-weight:750}
+.body .org-study .readout{font-size:15px}
+.body .org-study .org-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:15px 18px;margin:16px 0;gap:14px 36px;background:#f2f7fa}
+.body .org-steps li{padding:0;margin:0;position:relative;line-height:1.72}
+.org-steps b{display:block;color:#225b79;margin-bottom:4px}
+.org-steps li+li:before{content:"→";position:absolute;left:-29px;top:-2px;color:#427a97;font-size:19px}
+.body .org-case figure{margin:18px auto}
+.org-study figcaption,.org-study caption{font-weight:650;font-size:1.08rem;color:#173f59;text-align:left;line-height:1.6}
+.org-study caption{padding-bottom:10px}
+.org-study .org-road svg{min-width:0;max-width:990px;margin:auto}
+.body .org-study .org-data{font-size:1rem;line-height:1.6;min-width:580px}
+.body .org-study .org-data :is(th,td){min-width:0;padding:9px 13px;text-align:right;vertical-align:middle}
+.body .org-study .org-data thead th{background:#eaf2f7;color:#23475c}
+.body .org-study .org-data th:first-child,.body .org-study .decisions :is(td,th){text-align:left}
+.body .org-study .decisions :is(th,td):nth-child(-n+2){white-space:nowrap}
+.body .org-study .wide :is(th,td){padding-inline:8px;font-size:.94rem}
+.body .org-study .ring-bars{min-width:680px}
+.body .org-study .ring-bars :is(th,td){padding-block:7px;white-space:nowrap}
+.org-study .ring-bars th:nth-child(n+3){width:31%}
+.ring-bars .bar-cell{position:relative;height:1.6em;margin-right:62px}
+.bar-cell i{position:absolute;left:0;top:50%;transform:translateY(-50%);height:12px;background:var(--auto)}
+.ring-bars tbody tr:first-child i{background:var(--human)}
+.bar-cell b{position:absolute;right:-62px;font-weight:600}
+.org-study .ref-back{max-width:14em;white-space:normal;flex-wrap:wrap}
+.body .org-study .evidence-refs p{margin:4px 0}
+.body .org-study .evidence-refs li{grid-template-columns:40px minmax(0,1fr) minmax(8em,21%);padding:12px 7px}
+@media(min-width:761px){
+  .org-study .plot-wrap svg{min-width:min(100%,890px)}
+}
+@media(max-width:1120px){
+  .body .org-study .org-data :is(th,td){font-size:.9rem;padding-inline:8px}
+}
+@media(max-width:760px){
+  .body .org-study .org-steps{grid-template-columns:1fr}
+  .org-steps li+li:before{content:none}
+  .body .org-study .evidence-refs li{grid-template-columns:32px minmax(0,1fr)}
+  .org-study .ref-back{max-width:none}
+}
+.org-status{display:inline-block;margin-right:12px;padding:3px 9px;border-radius:3px;font-size:14px;line-height:1.55;font-weight:650;vertical-align:2px;white-space:nowrap}
+.org-status.field{color:#086451;background:#dcf3eb}
+.org-status.sim{color:#854409;background:#fff0d6}
+.org-status.use{color:#265a87;background:#e4effc}
+.evidence-badge rect{fill:#dcf3eb}
+.evidence-badge text{fill:#086451;font-size:16px;font-weight:650}
+.body .coord-symbols{position:absolute;width:0;min-width:0;height:0}
+.org-study .org-case{padding-block:26px}
+.org-study .org-case+.org-case{border-top:1px solid #b4cbd6}
+.org-study .coord-method{display:grid;gap:12px 30px;align-items:center}
+.org-study .coord-method.with-plate{grid-template-columns:minmax(0,1.55fr) minmax(290px,1fr)}
+.body .coord-method h4{font-size:1rem;line-height:1.6;color:#096b60;margin:0 0 5px}
+.body .coord-method p+h4{margin-top:16px}
+.body .org-study .coord-method p{margin:0;text-wrap:pretty}
+.body .org-case .org-plate{width:100%;margin:2px 0 0}
+.plate-zoom{display:block;position:relative;width:100%;border:1px solid #dce6eb;background:white;padding:9px;cursor:zoom-in}
+.body .plate-zoom img{height:auto;width:100%;max-height:253px;min-height:60px;object-fit:contain}
+.plate-zoom span{position:absolute;top:0;right:0;color:#1b526b;font-size:14px;background:#e8f3fa;padding:4px 10px;opacity:0}
+.plate-zoom:is(:hover,:focus-visible) span{opacity:1}
+.org-study .org-plate figcaption{font-weight:400;font-size:14px;color:#506976;line-height:1.65;margin:6px 0 0}
+.body .org-plate .cite{font-size:14px}
+.plate-dialog{border:0;padding:14px 22px 18px;width:fit-content;max-width:min(1200px,95vw);max-height:94vh;color:var(--ink);border-radius:4px}
+.plate-dialog::backdrop{background:#071e30c9}
+.plate-dialog form{display:flex;justify-content:flex-end;gap:10px;margin-bottom:10px}
+.plate-viewport{overflow:auto;max-width:100%;max-height:69vh;overscroll-behavior:contain}
+.body .plate-dialog .full-size img{max-width:none;max-height:none}
+.body .plate-dialog img{object-fit:contain;max-width:100%;width:auto;max-height:69vh;margin:auto}
+.body .plate-dialog p{max-width:70ch;font-size:15px;line-height:1.55}
+.plate-dialog button,.playback button{background:white;color:#23587b;border:1px solid #a8c5d3;border-radius:4px;padding:4px 12px;font-size:14px;line-height:1.6}
+.playback button:hover,.plate-dialog button:hover{background:#e1f0f6}
+.org-study .org-data.coord-compare{min-width:0}
+.org-study .coord-compare tbody td:last-child{font-weight:600;color:#1f5371}
+.body .org-case .org-result{border-left:3px solid #468b82;padding-left:14px;margin-top:17px}
+.body .org-case .coord-play{margin:22px 0 20px;break-inside:avoid}
+.coord-play figcaption,.motion-key,.playback{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.coord-play figcaption{justify-content:space-between;margin-bottom:9px}
+.motion-key{font-size:14px;color:#456476;font-weight:500}
+.motion-key i{width:23px;height:12px;background:#ffad00;border:1px solid #1d3849;border-radius:4px;margin:0 -4px 0 9px}
+.motion-key i+i{background:white}
+.road-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.road-view{background:#f6fafb;min-width:0;border-top:2px solid #9aafbb}
+.road-view+.road-view{border-color:#308477}
+.road-view b{display:block;padding:8px 10px 1px;text-align:center;color:#425e70;font-size:16px;line-height:1.6}
+.road-view+.road-view b{color:#006956}
+.body .org-study .road-view svg{display:block;width:100%;min-width:0;aspect-ratio:560/176}
+.org-study .playback{margin-top:9px;gap:8px}
+.body .coord-play .coord-stages{margin:0 auto 0 0;display:flex;flex-wrap:wrap;padding:0;list-style:none}
+.body .coord-play .coord-stages li{padding:3px 0;margin:0;font-size:15px;line-height:1.6;color:#506976}
+.body .coord-play .coord-stages li+li:before{content:"→";color:#7893a4;font-weight:400;margin:0 12px}
+.body .coord-play .coord-stages .now{color:#006955;font-weight:650}
+.playback .toggle{color:#006955;border-color:#95bfb6}
+.playback .toggle:hover{background:#e5f3f0}
+@media(max-width:1140px){
+  .org-study .coord-method.with-plate{grid-template-columns:1.35fr 1fr;gap:16px}
+  .road-view b{font-size:15px}
+}
+@media(max-width:980px){
+  .org-study .coord-method.with-plate,.road-pair{grid-template-columns:minmax(0,1fr)}
+}
+.observed-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.body .observed-pair .org-plate{padding:0;border:0}
+.body .observed-pair .plate-zoom img{max-height:385px}
+.org-study .better{--result-ink:#006249;--result-bg:#e3f5ec}
+.org-study .worse{--result-ink:#962e30;--result-bg:#fce7e6}
+.org-study .flat{--result-ink:#526775;--result-bg:#f1f4f6}
+.outcome-key{display:flex;align-items:center;flex-wrap:wrap;gap:7px 14px;font-size:15px;color:#405d70;margin:16px 0 22px}
+.outcome-key b{color:#17374b}
+.outcome-key :is(.better,.worse,.flat){padding:3px 11px;border-radius:3px;background:var(--result-bg);color:var(--result-ink);font-weight:600}
+.body .org-study .org-data{min-width:0;font-variant-numeric:tabular-nums}
+.body .org-study .org-data:not(.decisions) :is(th,td):not(:first-child){text-align:center}
+.body .org-study .org-data tbody th{color:#193d51;background:white;font-weight:550}
+.body .org-study .org-data td{background:white;color:#193d51;font-weight:450}
+.body .org-study .org-data td:is(.better,.worse,.flat){background:var(--result-bg);color:var(--result-ink);font-weight:650}
+.body .org-study .org-data td:has(small){padding-block:6px}
+.body .org-study .org-data td small{display:block;font-size:1rem;line-height:1.45;font-weight:500;font-variant-numeric:tabular-nums}
+.body .org-study .org-data td.context small{color:#466478}
+.body .org-study .org-data :is(td.better,td.worse,td.flat,td.context){white-space:nowrap}
+.body .org-study .ring-bars td small{text-align:right}
+.body .org-study .ring-bars tbody tr:first-child i{background:#7790a3}
+.body .org-study .ring-bars .bar-cell{margin-right:68px}
+.body .org-study .ring-bars .bar-cell b{right:-68px}
+.body .org-study .ring-bars :is(.better,.worse) .bar-cell i{background:var(--result-ink);opacity:.65}
+.org-study svg .outcome rect{fill:var(--result-bg)}
+.org-study svg .outcome text{fill:var(--result-ink)}
+.org-study svg text.pair-delta{font-size:16px;font-weight:550;font-variant-numeric:tabular-nums}
+.body .org-case .org-result{border-left-color:#afc7d6;margin:18px 0 22px}
+.body .org-case .case-number{margin-right:.5em;font-variant-numeric:tabular-nums;color:#276888}
+.body .org-case .case-lead{margin:10px 0 16px}
+.body .org-study .org-plate figcaption{font-size:1rem}
+.body .org-study .org-data th{text-wrap:balance}
+.body .org-study .org-data :is(td,th){overflow-wrap:anywhere}
+.body .org-study .org-data td:is(.better,.worse,.flat,.context):not(:has(small)){white-space:normal}
+.body .org-study #driver-loop .org-data tr:nth-child(5)>*{border-top:3px solid #abc4cf}
+@media(max-width:1140px){
+  .body .org-study .org-data :is(th,td){padding-inline:7px;font-size:15px}
+  .body .org-study .org-data td small{font-size:15px}
+}
+
+/* 案例关系图。窄栏将解读移到图下，保持道路和文字的相对位置。 */
+.body .org-case .coord-topology{
+  display:grid;grid-template-columns:minmax(0,1.72fr) minmax(320px,1fr);align-items:center;
+  margin:10px 0 16px;border-block:1px solid #ccdee8;background:#f4f8fb;
+  padding:12px 20px 12px 10px;column-gap:18px
+}
+.body .coord-topology svg{display:block;width:100%;max-width:802px;min-width:0;margin:auto;overflow:visible}
+.coord-topology text{font:600 18px var(--sans);text-anchor:middle}
+.body .org-study .coord-topology figcaption{
+  padding:3px 0 3px 20px;border-left:1px solid #cbdce6;font-size:1rem;font-weight:450;
+  line-height:1.57;color:#193d51;display:grid;gap:12px;text-wrap:pretty
+}
+.coord-topology figcaption div{display:grid;grid-template-columns:max-content 1fr;gap:12px}
+.coord-topology figcaption b{font-weight:650}
+.org-case{container-type:inline-size}
+@container (max-width:1010px){
+  .body .org-case .coord-topology{padding:9px 14px 10px 6px;column-gap:8px;grid-template-columns:1.85fr 1fr}
+  .body .org-study .coord-topology figcaption{padding-left:12px;gap:9px}
+  .coord-topology figcaption div{gap:8px}
+}
+@container (max-width:885px){
+  .body .org-case .coord-topology{grid-template-columns:minmax(0,1fr);padding:6px 14px 14px}
+  .body .org-study .coord-topology figcaption{display:grid;grid-template-columns:repeat(3,1fr);border-left:0;border-top:1px solid #cbdce6;padding:12px 0 0;gap:16px}
+  .coord-topology figcaption div{display:block}
+  .coord-topology figcaption b{display:block;margin-bottom:3px}
+}
+@container (max-width:560px){
+  .body .org-study .coord-topology figcaption{grid-template-columns:1fr;gap:7px}
+  .coord-topology figcaption div{display:grid}
+}
+
+.body .org-case h4{font-size:1.08rem;font-weight:700;line-height:1.65;color:#096b60;margin:21px 0 9px;display:flex;align-items:center;gap:14px;break-after:avoid}
+.body .org-case h4:after{content:"";height:1px;flex:1;background:#d4e2e8}
+.body .org-case p{text-wrap:pretty}
+.body .case-effects .coord-method{grid-template-columns:1fr 1.22fr;margin-top:16px}
+.body .case-effects .coord-method .org-result{margin:0}
+.body .case-effects>.org-result{margin:12px 0 0}
+.body .case-process .coord-play{margin:9px 0 14px}
+.body .case-process .org-plate{display:grid;grid-template-columns:minmax(0,1.35fr) 1fr;align-items:center;gap:24px;margin:16px 0}
+.body .case-process .coord-play:first-child{margin-top:21px}
+.body .case-process figcaption h4{flex:1;margin:0}
+@container (max-width:700px){
+  .body .org-case :is(.coord-method.with-plate,.case-process .org-plate){grid-template-columns:minmax(0,1fr);gap:10px}
+}
+.case-process .motion-key i.human{background:white}
+.body .org-case .case-related{margin:18px 0 4px;padding:14px 18px;background:#f0f6f9;border-left:3px solid #327494}
+.body .org-case .case-related h4,.body .org-case .case-related p:last-child{margin:0}
+</style>
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group selected" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html" aria-current="page">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading evolution-history "><article>
+<header class="intro"><p class="location">第五章　组织侧</p><h1>5.4 混合交通流道路组织</h1></header>
+<div class="body"><div class="behavior-section org-study">
+          <div class="outcome-key"><b>相对对照组的表现</b><span class="better">改善</span><span class="worse">恶化</span><span class="flat">持平或差异不显著</span><span>白底为基准或说明项</span><span>20% → 25% 记为 +5 pp</span></div><section id="speed-limit" class="org-topic"><h2><span>5.4.1 可变限速</span></h2><section class="org-case" id="moving-zone">
+          <h3><span class="org-status sim">交通仿真</span><span class="case-number">35</span>高速公路限速，固定上限、固定标志调速与移动限速区 <a class="cite" href="#ref-1">[1]</a></h3>
+          <p class="case-lead">限速区跟着拥堵队尾移动，主线车辆提前减速，让匝道车辆更容易汇入。全路段总用时和主线车辆平均用时会一起下降吗？</p>
+      <div class="case-principle"><h4>协同原理</h4><figure class="coord-topology"><svg viewBox="0 0 672 252" role="img" aria-labelledby="roles-moving-zone"><rect x="6" y="113" width="660" height="58" fill="#dae5ec"/><path d="M6 116h660M6 168h660" stroke="#94acbc" stroke-width="1.6" fill="none" /><path d="M638 134l10 8 -10 8" stroke="#849fad" stroke-width="3" fill="none" /><rect x="237.0" y="11" width="210" height="40" rx="7" fill="#ede8f7"/><g transform="translate(261.0 31)" stroke-linecap="round"><path d="M-10 -10H10V10H-10ZM-4 -4H4V4H-4ZM-5 -14V-10M5 -14V-10M-5 10V14M5 10V14M-14 -5H-10M-14 5H-10M10 -5H14M10 5H14" stroke="#7049a0" stroke-width="2" fill="none" /></g><text x="357" y="37" fill="#7049a0">移动限速控制器</text><rect x="49" y="105" width="349" height="74" rx="4" fill="#7049a012" stroke="#7049a0" stroke-width="2"/><use href="#coord-car" color="#ffad00" transform="translate(101 142) rotate(0) scale(0.88)"/><use href="#coord-car" color="#fff" transform="translate(193 142) rotate(0) scale(0.88)"/><use href="#coord-car" color="#ffad00" transform="translate(283 142) rotate(0) scale(0.88)"/><use href="#coord-car" color="#b3c7d5" transform="translate(433 142) rotate(0) scale(0.88)"/><use href="#coord-car" color="#b3c7d5" transform="translate(502 142) rotate(0) scale(0.88)"/><use href="#coord-car" color="#b3c7d5" transform="translate(573 142) rotate(0) scale(0.88)"/><path d="M101 119V31H233" stroke="#17639f" stroke-width="2.5" fill="none" marker-end="url(#net-17639f)"/><text x="164" y="21" fill="#17639f">位置与速度</text><path d="M311 54V82H283V119" stroke="#7049a0" stroke-width="2.5" fill="none" marker-end="url(#net-7049a0)"/><text x="400" y="88" fill="#7049a0">区域速度上限</text><text x="525" y="101" fill="#17394d">拥堵队尾</text><text x="225" y="206" fill="#7049a0">上游限速区</text><text x="485" y="226" fill="#006f5c">随队尾位置移动</text><path d="M386 221H172" stroke="#006f5c" stroke-width="2.5" fill="none" marker-end="url(#net-006f5c)"/></svg><figcaption id="roles-moving-zone"><div><b style="color:#17639f">车辆上报</b><span>每 5 分钟汇总网联智驾车位置和车速，更新拥堵边界。</span></div><div><b style="color:#7049a0">限速决策</b><span>用全路段累计用时评价限速方案，以 Q 学习选择速度上限。</span></div><div><b style="color:#006f5c">接收范围</b><span>移动方案只发给区内网联智驾车。固定标志方案面向所有车。</span></div></figcaption></figure><p>固定标志按规则调速。移动方案先跟踪拥堵边界，再用 Q 学习从允许的速度上限中选择，保留相似路况下全路段总耗时较低的动作。相邻周期的限速变化不超过 30 公里/小时，避免车辆急减速。</p></div>
+      <div class="case-process"><figure class="coord-play" data-kind="zone">
+        <figcaption><h4>协同过程</h4><span class="motion-key"><i></i>智驾车<i></i>人驾车</span></figcaption>
+        <div class="road-pair"><div class="road-view"><b>固定上限 130 公里/小时</b>
+        <svg role="img" aria-label="固定上限 130 公里/小时" viewBox="0 0 560 176"></svg></div><div class="road-view"><b>随拥堵队尾移动限速区并调速</b>
+        <svg role="img" aria-label="随拥堵队尾移动限速区并调速" viewBox="0 0 560 176"></svg></div></div>
+        <div class="playback">
+          <ol class="coord-stages"><li>检测低速区</li><li>重选限速位置</li><li>车流提前减速</li></ol>
+          <button class="toggle" type="button">播放</button>
+          <button class="reset" type="button">重播</button>
+        </div>
+        </figure><figure class="org-plate">
+        <button class="plate-zoom" aria-label="放大文献原图" aria-haspopup="dialog">
+        <img loading="lazy" src="assets/coordination/moving-zone.png" alt="《Machines》原文图 7。横轴为道路位置，纵轴为时间。不同深浅的区域显示各时刻限速生效的位置与数值。"><span aria-hidden="true">放大 ↗</span></button>
+        <figcaption>《Machines》原文图 7。横轴为道路位置，纵轴为时间。不同深浅的区域显示各时刻限速生效的位置与数值。 <a class="cite" href="#ref-1">[1]</a></figcaption></figure></div>
+      <div class="case-effects"><h4>协同效果</h4><figure id="speed-sum"><figcaption>全路段总行程时间（固定上限与移动限速区）</figcaption><div class="plot-key series-key"><a href="#ref-1" class="series-link base"><i></i>固定 130 公里/小时 <b>[1]</b></a><a href="#ref-1" class="series-link total"><i></i>移动限速区并调速 <b>[1]</b></a></div><div class="plot-wrap"><svg viewBox="0 0 1120 401" role="group" aria-label="总行程时间（车小时），横轴为网联自动驾驶车占比（%）" xmlns="http://www.w3.org/2000/svg"><text x="0.00" y="25.00" class="axis" text-anchor="start">总行程时间（车小时）</text><path class="grid" d="M92.00 290.00L1064.00 290.00"/><text x="78.00" y="296.00" class="tick" text-anchor="end">400</text><path class="grid" d="M92.00 245.00L1064.00 245.00"/><text x="78.00" y="251.00" class="tick" text-anchor="end">470</text><path class="grid" d="M92.00 200.00L1064.00 200.00"/><text x="78.00" y="206.00" class="tick" text-anchor="end">540</text><path class="grid" d="M92.00 155.00L1064.00 155.00"/><text x="78.00" y="161.00" class="tick" text-anchor="end">610</text><path class="grid" d="M92.00 110.00L1064.00 110.00"/><text x="78.00" y="116.00" class="tick" text-anchor="end">680</text><path class="grid" d="M92.00 65.00L1064.00 65.00"/><text x="78.00" y="71.00" class="tick" text-anchor="end">750</text><text x="578.00" y="383.00" class="axis" text-anchor="middle">网联自动驾驶车占比（%）</text><text x="132.00" y="348.00" class="tick" text-anchor="middle">10</text><g class="probe active" tabindex="0" role="img" aria-label="网联自动驾驶车占比 10%，固定 130 公里/小时 713.0 车小时，移动限速区并调速 671.1 车小时" data-values="10%|713.0 车小时|671.1 车小时"><path class="guide" d="M132.00 49.00L132.00 290.00"/><rect class="target" x="53.00" y="40" width="180.78" height="301"/></g><text x="335.56" y="348.00" class="tick" text-anchor="middle">30</text><g class="probe" tabindex="0" role="img" aria-label="网联自动驾驶车占比 30%，固定 130 公里/小时 664.4 车小时，移动限速区并调速 613.8 车小时" data-values="30%|664.4 车小时|613.8 车小时"><path class="guide" d="M335.56 49.00L335.56 290.00"/><rect class="target" x="233.78" y="40" width="203.56" height="301"/></g><text x="539.11" y="348.00" class="tick" text-anchor="middle">50</text><g class="probe" tabindex="0" role="img" aria-label="网联自动驾驶车占比 50%，固定 130 公里/小时 628.1 车小时，移动限速区并调速 594.6 车小时" data-values="50%|628.1 车小时|594.6 车小时"><path class="guide" d="M539.11 49.00L539.11 290.00"/><rect class="target" x="437.33" y="40" width="203.56" height="301"/></g><text x="742.67" y="348.00" class="tick" text-anchor="middle">70</text><g class="probe" tabindex="0" role="img" aria-label="网联自动驾驶车占比 70%，固定 130 公里/小时 548.4 车小时，移动限速区并调速 535.8 车小时" data-values="70%|548.4 车小时|535.8 车小时"><path class="guide" d="M742.67 49.00L742.67 290.00"/><rect class="target" x="640.89" y="40" width="203.56" height="301"/></g><text x="946.22" y="348.00" class="tick" text-anchor="middle">90</text><g class="probe" tabindex="0" role="img" aria-label="网联自动驾驶车占比 90%，固定 130 公里/小时 489.2 车小时，移动限速区并调速 473.2 车小时" data-values="90%|489.2 车小时|473.2 车小时"><path class="guide" d="M946.22 49.00L946.22 290.00"/><rect class="target" x="844.44" y="40" width="152.67" height="301"/></g><text x="1048.00" y="348.00" class="tick" text-anchor="middle">100</text><g class="probe" tabindex="0" role="img" aria-label="网联自动驾驶车占比 100%，固定 130 公里/小时 412.9 车小时，移动限速区并调速 412.2 车小时" data-values="100%|412.9 车小时|412.2 车小时"><path class="guide" d="M1048.00 49.00L1048.00 290.00"/><rect class="target" x="997.11" y="40" width="107.89" height="301"/></g><g class="curve base"><polyline class="trace base" points="132.00,88.79 335.56,120.03 539.11,143.36 742.67,194.60 946.22,232.66 1048.00,281.71"/></g><g class="curve total"><polyline class="trace total" points="132.00,115.72 335.56,152.56 539.11,164.90 742.67,202.70 946.22,242.94 1048.00,282.16"/></g><g class="curve base"><text x="132.00" y="73.79" class="value" text-anchor="middle">713.0</text></g><g class="curve total"><text x="132.00" y="140.72" class="value" text-anchor="middle">671.1</text></g><g class="curve base"><rect class="symbol" x="126.00" y="82.79" width="12" height="12"/></g><g class="curve total"><circle class="symbol solid" cx="132.00" cy="115.72" r="6.5"/></g><g class="curve base"><text x="335.56" y="105.03" class="value" text-anchor="middle">664.4</text></g><g class="curve total"><text x="335.56" y="177.56" class="value" text-anchor="middle">613.8</text></g><g class="curve base"><rect class="symbol" x="329.56" y="114.03" width="12" height="12"/></g><g class="curve total"><circle class="symbol solid" cx="335.56" cy="152.56" r="6.5"/></g><g class="curve base"><text x="539.11" y="128.36" class="value" text-anchor="middle">628.1</text></g><g class="curve total"><text x="539.11" y="189.90" class="value" text-anchor="middle">594.6</text></g><g class="curve base"><rect class="symbol" x="533.11" y="137.36" width="12" height="12"/></g><g class="curve total"><circle class="symbol solid" cx="539.11" cy="164.90" r="6.5"/></g><g class="curve base"><text x="742.67" y="179.60" class="value" text-anchor="middle">548.4</text></g><g class="curve total"><text x="742.67" y="227.70" class="value" text-anchor="middle">535.8</text></g><g class="curve base"><rect class="symbol" x="736.67" y="188.60" width="12" height="12"/></g><g class="curve total"><circle class="symbol solid" cx="742.67" cy="202.70" r="6.5"/></g><g class="curve base"><text x="946.22" y="217.66" class="value" text-anchor="middle">489.2</text></g><g class="curve total"><text x="946.22" y="267.94" class="value" text-anchor="middle">473.2</text></g><g class="curve base"><rect class="symbol" x="940.22" y="226.66" width="12" height="12"/></g><g class="curve total"><circle class="symbol solid" cx="946.22" cy="242.94" r="6.5"/></g><g class="curve base"><text x="1048.00" y="266.71" class="value" text-anchor="middle">412.9</text></g><g class="curve total"><text x="1048.00" y="307.16" class="value" text-anchor="middle">412.2</text></g><g class="curve base"><rect class="symbol" x="1042.00" y="275.71" width="12" height="12"/></g><g class="curve total"><circle class="symbol solid" cx="1048.00" cy="282.16" r="4.1"/></g></svg></div><div class="rate-values" aria-live="polite"><span class="">网联自动驾驶车占比 <b>10%</b></span><span class="base">固定 130 公里/小时 <b>713.0 车小时</b></span><span class="total">移动限速区并调速 <b>671.1 车小时</b></span></div></figure><div class="table-scroll"><table class="org-data "><caption>全路段总行程时间（车小时，含匝道车辆，各行均与固定上限比较）</caption><thead><tr><th scope="col">网联智驾车占比</th><th scope="col">固定 130 公里/小时</th><th scope="col">固定位置按规则调速</th><th scope="col">移动限速区并调速</th></tr></thead><tbody><tr><th scope="row">10%</th><td>713.0</td><td class="worse">717.4<small>+4.4 · +0.6%</small></td><td class="better">671.1<small>−41.9 · −5.9%</small></td></tr><tr><th scope="row">30%</th><td>664.4</td><td class="better">649.3<small>−15.1 · −2.3%</small></td><td class="better">613.8<small>−50.6 · −7.6%</small></td></tr><tr><th scope="row">50%</th><td>628.1</td><td class="better">627.4<small>−0.7 · −0.1%</small></td><td class="better">594.6<small>−33.5 · −5.3%</small></td></tr><tr><th scope="row">70%</th><td>548.4</td><td class="worse">565.1<small>+16.7 · +3.0%</small></td><td class="better">535.8<small>−12.6 · −2.3%</small></td></tr><tr><th scope="row">90%</th><td>489.2</td><td class="worse">506.5<small>+17.3 · +3.5%</small></td><td class="better">473.2<small>−16.0 · −3.3%</small></td></tr><tr><th scope="row">100%</th><td>412.9</td><td class="flat">412.9<small>持平</small></td><td class="better">412.2<small>−0.7 · −0.2%</small></td></tr></tbody></table></div><div class="table-scroll"><table class="org-data "><caption>主线车辆平均行程时间（排除进出匝道的车辆，各行均与固定上限比较）</caption><thead><tr><th scope="col">网联智驾车占比</th><th scope="col">固定 130 公里/小时</th><th scope="col">固定位置按规则调速</th><th scope="col">移动限速区并调速</th></tr></thead><tbody><tr><th scope="row">10%</th><td>373.3 秒</td><td class="worse">375.6 秒<small>+2.3 秒 · +0.6%</small></td><td class="better">352.2 秒<small>−21.1 秒 · −5.7%</small></td></tr><tr><th scope="row">30%</th><td>340.5 秒</td><td class="better">333.0 秒<small>−7.5 秒 · −2.2%</small></td><td class="better">319.5 秒<small>−21.0 秒 · −6.2%</small></td></tr><tr><th scope="row">50%</th><td>315.2 秒</td><td class="worse">315.5 秒<small>+0.3 秒 · +0.1%</small></td><td class="better">305.4 秒<small>−9.8 秒 · −3.1%</small></td></tr><tr><th scope="row">70%</th><td>278.6 秒</td><td class="worse">284.7 秒<small>+6.1 秒 · +2.2%</small></td><td class="flat">278.6 秒<small>持平</small></td></tr><tr><th scope="row">90%</th><td>254.2 秒</td><td class="worse">259.2 秒<small>+5.0 秒 · +2.0%</small></td><td class="worse">255.1 秒<small>+0.9 秒 · +0.4%</small></td></tr><tr><th scope="row">100%</th><td>230.7 秒</td><td class="flat">230.7 秒<small>持平</small></td><td class="worse">233.0 秒<small>+2.3 秒 · +1.0%</small></td></tr></tbody></table></div><p class="org-result">网联智驾车占 90% 时，相对固定上限，移动限速让<strong>全路段少用 16.0 车小时，主线车辆平均却多用 0.9 秒</strong>。匝道车辆更容易汇入，主线车辆可能为此减速。</p></div></section></section><section id="ramp-control" class="org-topic"><h2><span>5.4.2 交织区控制</span></h2><section class="org-case" id="weaving-control">
+          <h3><span class="org-status sim">交通仿真</span><span class="case-number">36</span>高速交织区，专用道汇入成功率与全体车辆行程时间 <a class="cite" href="#ref-2">[2]</a></h3>
+          <p class="case-lead">匝道智驾车需要连续换两条车道才能进入内侧专用道。研究分别训练道路控制和车路联合控制策略，比较谁能进入专用道，以及所有车辆为此花费的时间。</p>
+      <div class="case-principle"><h4>协同原理</h4><figure class="coord-topology"><svg viewBox="0 0 672 252" role="img" aria-labelledby="roles-weaving-control"><rect x="6" y="57" width="660" height="174" fill="#dae5ec"/><path d="M6 60h660M6 228h660" stroke="#94acbc" stroke-width="1.6" fill="none" /><path d="M6 115h660" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="15 10"/><path d="M6 173h660" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="15 10"/><path d="M638 78l10 8 -10 8" stroke="#849fad" stroke-width="3" fill="none" /><path d="M638 136l10 8 -10 8" stroke="#849fad" stroke-width="3" fill="none" /><path d="M638 194l10 8 -10 8" stroke="#849fad" stroke-width="3" fill="none" /><rect x="250.0" y="6" width="202" height="40" rx="7" fill="#ede8f7"/><g transform="translate(274.0 26)" stroke-linecap="round"><path d="M-10 -10H10V10H-10ZM-4 -4H4V4H-4ZM-5 -14V-10M5 -14V-10M-5 10V14M5 10V14M-14 -5H-10M-14 5H-10M10 -5H14M10 5H14" stroke="#7049a0" stroke-width="2" fill="none" /></g><text x="366" y="32" fill="#7049a0">交织区联合控制</text><use href="#coord-car" color="#ffad00" transform="translate(135 86) rotate(0) scale(0.88)"/><use href="#coord-car" color="#ffad00" transform="translate(562 86) rotate(0) scale(0.88)"/><use href="#coord-car" color="#b3c7d5" transform="translate(116 144) rotate(0) scale(0.88)"/><use href="#coord-car" color="#fff" transform="translate(546 144) rotate(0) scale(0.88)"/><use href="#coord-car" color="#ffad00" transform="translate(135 202) rotate(0) scale(0.88)"/><path d="M247 26H135V64" stroke="#7049a0" stroke-width="2.5" fill="none" marker-end="url(#net-7049a0)"/><text x="82" y="43" fill="#7049a0">调车距</text><path d="M454 26H607V175" stroke="#7049a0" stroke-width="2.5" fill="none" marker-end="url(#net-7049a0)"/><text x="535" y="204" fill="#7049a0">限速与放行量</text><path d="M171 202C234 202 226 144 312 144" stroke="#006f5c" stroke-width="2.5" fill="none" marker-end="url(#net-006f5c)"/><path d="M320 144C417 144 394 86 506 86" stroke="#006f5c" stroke-width="2.5" fill="none" marker-end="url(#net-006f5c)"/><text x="329" y="94" fill="#17394d">内侧专用道</text><text x="334" y="211" fill="#006f5c">连续两次换道</text></svg><figcaption id="roles-weaving-control"><div><b style="color:#17639f">交织状态</b><span>中心每分钟读取主线、匝道和内侧车队状态。</span></div><div><b style="color:#7049a0">联合优化</b><span>深度确定性策略梯度算法同时调整限速、匝道放行量和队内间隙。</span></div><div><b style="color:#006f5c">车辆执行</b><span>匝道车连续换两条车道，内侧车队调距配合，其他车辆可能因此减速。</span></div></figcaption></figure><div class="coord-method with-plate"><p>道路控制只优化分车道限速和匝道放行量。联合控制还优化队内间隙，兼顾进入专用道、主线效率与匝道排队。两套策略独立训练，限速和放行量也可能随之改变。</p><figure class="org-plate">
+        <button class="plate-zoom" aria-label="放大文献原图" aria-haspopup="dialog">
+        <img loading="lazy" src="assets/coordination/weaving-control.png" alt="《哈尔滨工业大学学报》图 1。最内侧为专用道，匝道车辆需要跨越两条车道。"><span aria-hidden="true">放大 ↗</span></button>
+        <figcaption>《哈尔滨工业大学学报》图 1。最内侧为专用道，匝道车辆需要跨越两条车道。 <a class="cite" href="#ref-2">[2]</a></figcaption></figure></div></div>
+      <div class="case-process"><figure class="coord-play" data-kind="weave">
+        <figcaption><h4>协同过程</h4><span class="motion-key"><i></i>智驾车<i></i>人驾车</span></figcaption>
+        <div class="road-pair"><div class="road-view"><b>已限速、已控制入口，车队照常跟车</b>
+        <svg role="img" aria-label="已限速、已控制入口，车队照常跟车" viewBox="0 0 560 176"></svg></div><div class="road-view"><b>联合优化限速、入口放行与车队间隙</b>
+        <svg role="img" aria-label="联合优化限速、入口放行与车队间隙" viewBox="0 0 560 176"></svg></div></div>
+        <div class="playback">
+          <ol class="coord-stages"><li>进入交织区</li><li>目标车道腾出空间</li><li>连续两次换道</li></ol>
+          <button class="toggle" type="button">播放</button>
+          <button class="reset" type="button">重播</button>
+        </div>
+        </figure></div>
+      <div class="case-effects"><h4>协同效果</h4><div class="table-scroll"><table class="org-data "><caption>高需求下四种策略与无控制比较（网联智驾车占 30%，主线直行 3,000 辆/小时，入口 900 辆/小时）</caption><thead><tr><th scope="col">控制方案</th><th scope="col">匝道网联智驾车在引导区内<br>进入专用道的比例</th><th scope="col">全体车辆平均行程时间</th></tr></thead><tbody><tr><th scope="row">三项都关闭</th><td>19.26%</td><td>305.04 秒</td></tr><tr><th scope="row">只让专用道车队留隙</th><td class="better">24.44%<small>+5.18 pp</small></td><td class="better">297.52 秒<small>−7.52 秒 · −2.5%</small></td></tr><tr><th scope="row">分车道限速和匝道控流</th><td class="better">32.22%<small>+12.96 pp</small></td><td class="better">218.69 秒<small>−86.35 秒 · −28.3%</small></td></tr><tr><th scope="row">限速、匝道控流和车队留隙</th><td class="better">44.81%<small>+25.55 pp</small></td><td class="better">242.06 秒<small>−62.98 秒 · −20.6%</small></td></tr></tbody></table></div><div class="table-scroll"><table class="org-data "><caption>专用道汇入成功率与全体车辆平均行程时间（网联智驾车占 30%，联合控制与道路控制比较）</caption><thead><tr><th scope="col">需求</th><th scope="col">主线直行 / 驶出 / 匝道驶入<br>（辆/小时）</th><th scope="col">道路控制<br>成功率</th><th scope="col">联合控制<br>成功率</th><th scope="col">道路控制<br>用时</th><th scope="col">联合控制<br>用时</th></tr></thead><tbody><tr><th scope="row">低</th><td>1,800 / 180 / 500</td><td>38.67%</td><td class="better">48.67%<small>+10.00 pp</small></td><td>143.95 秒</td><td class="worse">150.83 秒<small>+6.88 秒</small></td></tr><tr><th scope="row">中</th><td>2,400 / 240 / 700</td><td>35.71%</td><td class="better">46.19%<small>+10.48 pp</small></td><td>174.39 秒</td><td class="worse">196.46 秒<small>+22.07 秒</small></td></tr><tr><th scope="row">高</th><td>3,000 / 300 / 900</td><td>32.22%</td><td class="better">44.81%<small>+12.59 pp</small></td><td>218.69 秒</td><td class="worse">242.06 秒<small>+23.37 秒</small></td></tr></tbody></table></div><p class="org-result">高需求下，相比仅优化道路控制，联合方案让<strong>进入专用道的比例提高 12.59 pp，全体车辆平均多用 23.37 秒</strong>。两套策略的限速和放行量也会调整，无法把时间差全部归因于留隙。</p></div></section></section><section id="lane-control" class="org-topic"><h2><span>5.4.3 车道配置</span></h2><section class="org-case" id="hov">
+          <h3><span class="org-status sim">交通仿真</span><span class="case-number">37</span>美国 I-66 高速，协同巡航专用道是否允许多人同乘车进入 <a class="cite" href="#ref-3">[3]</a></h3>
+          <p class="case-lead">协同巡航车还很少时，专用道可能空着。仿真检验把至少两人同乘的车也纳入准入范围，能否改善车道利用。</p>
+      <div class="case-principle"><h4>协同原理</h4><figure class="coord-topology"><svg viewBox="0 0 672 252" role="img" aria-labelledby="roles-hov"><rect x="6" y="70" width="660" height="116" fill="#dae5ec"/><path d="M6 73h660M6 183h660" stroke="#94acbc" stroke-width="1.6" fill="none" /><path d="M6 128h660" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="15 10"/><path d="M638 91l10 8 -10 8" stroke="#849fad" stroke-width="3" fill="none" /><path d="M638 149l10 8 -10 8" stroke="#849fad" stroke-width="3" fill="none" /><rect x="67.5" y="12" width="189" height="40" rx="7" fill="#ede8f7"/><g transform="translate(91.5 32)" stroke-linecap="round"><path d="M-11 -10H11V7H-11ZM0 7V13M-6 -4H6M-6 1H3" stroke="#7049a0" stroke-width="2" fill="none" /></g><text x="177" y="38" fill="#7049a0">共享准入规则</text><use href="#coord-car" color="#ffad00" transform="translate(82 99) rotate(0) scale(0.88)"/><use href="#coord-car" color="#ffad00" transform="translate(266 99) rotate(0) scale(0.88)"/><use href="#coord-car" color="#fff" transform="translate(540 99) rotate(0) scale(0.88)"/><use href="#coord-car" color="#fff" transform="translate(81 157) rotate(0) scale(0.88)"/><use href="#coord-car" color="#b3c7d5" transform="translate(241 157) rotate(0) scale(0.88)"/><use href="#coord-car" color="#b3c7d5" transform="translate(583 157) rotate(0) scale(0.88)"/><path d="M232 99H116" stroke="#17639f" stroke-width="2.5" fill="none" marker-end="url(#net-17639f)"/><text x="431" y="45" fill="#7049a0">允许至少 2 人同乘的车进入</text><text x="397" y="106" fill="#17394d">共享车道</text><text x="397" y="164" fill="#17394d">普通车道</text><text x="166" y="219" fill="#17639f">协同车可共享前车状态</text><text x="516" y="219" fill="#546c7b">多人同乘车由司机跟车</text></svg><figcaption id="roles-hov"><div><b style="color:#17639f">准入条件</b><span>专用方案只允许协同巡航车，改为共享后也允许至少两人同乘的车辆。</span></div><div><b style="color:#7049a0">跟车方式</b><span>进入同一车道不等于加入车队，车端按自身能力选择跟车方式。</span></div><div><b style="color:#006f5c">人驾参与</b><span>高乘员人驾车只需满足准入条件，不必安装协同巡航系统。</span></div></figcaption></figure><p>研究在约 13 英里的高速公路上改变准入规则，用包含换道规则的跟车模型计算通过量。</p></div>
+      <div class="case-process"><figure class="coord-play" data-kind="hov">
+        <figcaption><h4>协同过程</h4><span class="motion-key"><i></i>智驾车<i></i>人驾车</span></figcaption>
+        <div class="road-pair"><div class="road-view"><b>只允许协同巡航车</b>
+        <svg role="img" aria-label="只允许协同巡航车" viewBox="0 0 560 176"></svg></div><div class="road-view"><b>另允许至少 2 人同乘的车辆</b>
+        <svg role="img" aria-label="另允许至少 2 人同乘的车辆" viewBox="0 0 560 176"></svg></div></div>
+        <div class="playback">
+          <ol class="coord-stages"><li>核对资格</li><li>分配车道</li><li>观察车道利用</li></ol>
+          <button class="toggle" type="button">播放</button>
+          <button class="reset" type="button">重播</button>
+        </div>
+        </figure></div>
+      <div class="case-effects"><h4>协同效果</h4><p>仅允许协同巡航车时，装备率 25% 的通过量仍略低于研究基准，35%、45% 时分别最高增加 32%、60%。</p><div class="table-scroll"><table class="org-data coord-compare"><caption>I-66 专用车道的准入方案与最大通过量（研究基准的准入细则未披露）</caption><thead><tr><th scope="col">目标车道准入规则</th><th scope="col">协同巡航车占 10% 时，车道最大通过量相对研究基准的变化</th></tr></thead><tbody><tr><th scope="row">只允许协同巡航车</th><td class="worse">约 −60%</td></tr><tr><th scope="row">另允许至少 2 人同乘的车辆</th><td class="better">最高 +21%</td></tr></tbody></table></div><p class="org-result">装备率仅 10% 时，独享车道因合格车辆过少而利用不足。美国交通部摘要未列基准准入细则及各峰值对应的来车量，<strong>不能用两个极值相减来估算全路收益</strong>。</p></div></section><section class="org-case" id="dynamic-bus">
+          <h3><span class="org-status sim">交通仿真</span><span class="case-number">38</span>公交专用道限时出借，两类车辆分别节省的时间 <a class="cite" href="#ref-4">[4]</a></h3>
+          <p class="case-lead">公交车尚未到达时，允许部分智驾车临时借道，能否让留在普通车道的人驾车也少等一会儿？</p>
+      <div class="case-principle"><h4>协同原理</h4><figure class="coord-topology"><svg viewBox="0 0 672 252" role="img" aria-labelledby="roles-dynamic-bus"><rect x="6" y="75" width="660" height="116" fill="#dae5ec"/><path d="M6 78h660M6 188h660" stroke="#94acbc" stroke-width="1.6" fill="none" /><path d="M6 133h660" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="15 10"/><path d="M638 96l10 8 -10 8" stroke="#849fad" stroke-width="3" fill="none" /><path d="M638 154l10 8 -10 8" stroke="#849fad" stroke-width="3" fill="none" /><rect x="254.0" y="11" width="186" height="40" rx="7" fill="#ede8f7"/><g transform="translate(278.0 31)" stroke-linecap="round"><path d="M-10 -10H10V10H-10ZM-4 -4H4V4H-4ZM-5 -14V-10M5 -14V-10M-5 10V14M5 10V14M-14 -5H-10M-14 5H-10M10 -5H14M10 5H14" stroke="#7049a0" stroke-width="2" fill="none" /></g><text x="362" y="37" fill="#7049a0">动态路权分配</text><g transform="translate(99 164) rotate(0) scale(0.88)" stroke="#223d52" stroke-width="2"><rect x="-49" y="-16" width="98" height="32" rx="5" fill="#96d7d4"/><path d="M-39 -12H39V12H-39Z" fill="#fff"/><path d="M43 -12V12" stroke-width="5"/></g><use href="#coord-car" color="#ffad00" transform="translate(130 104) rotate(0) scale(0.88)"/><path d="M98 144V128H67V31H250" stroke="#17639f" stroke-width="2.5" fill="none" marker-end="url(#net-17639f)"/><text x="162" y="21" fill="#17639f">公交到达时间</text><path d="M443 31H615V95" stroke="#7049a0" stroke-width="2.5" fill="none" marker-end="url(#net-7049a0)"/><text x="532" y="62" fill="#7049a0">借道与返回轨迹</text><path d="M165 104C236 104 219 162 300 162H363C447 162 424 104 585 104" stroke="#006f5c" stroke-width="2.5" fill="none" marker-end="url(#net-006f5c)"/><text x="373" y="112" fill="#17394d">普通车道</text><text x="552" y="171" fill="#17394d">公交专用道</text><text x="103" y="220" fill="#17394d">公交车优先</text><text x="422" y="220" fill="#006f5c">智驾车限时借道，提前返回</text></svg><figcaption id="roles-dynamic-bus"><div><b style="color:#17639f">路权输入</b><span>中心汇集公交到站时间、车辆位置和信号时段，优先预留公交空间。</span></div><div><b style="color:#7049a0">借道计算</b><span>混合整数规划同时决定可否借道、何时进入以及怎样回到普通车道。</span></div><div><b style="color:#006f5c">按时退出</b><span>只允许能在公交到来前返回的车辆借道，进站和右转需求会压缩可借时间。</span></div></figcaption></figure><div class="coord-method with-plate"><p>控制中心用信号相位和剩余时间预留公交进站、通过的空间。混合整数规划将是否借道作为离散选择，将车辆位置和速度作为连续变量，以缩短总行程时间为目标。</p><figure class="org-plate">
+        <button class="plate-zoom" aria-label="放大文献原图" aria-haspopup="dialog">
+        <img loading="lazy" src="assets/coordination/dynamic-bus.png" alt="Li 等，图 1。橙色为公交专用道，箭头给出不同车辆允许的运动方向。"><span aria-hidden="true">放大 ↗</span></button>
+        <figcaption>Li 等，图 1。橙色为公交专用道，箭头给出不同车辆允许的运动方向。 <a class="cite" href="#ref-4">[4]</a></figcaption></figure></div></div>
+      <div class="case-process"><figure class="coord-play" data-kind="bus">
+        <figcaption><h4>协同过程</h4><span class="motion-key"><i></i>智驾车<i></i>人驾车</span></figcaption>
+        <div class="road-pair"><div class="road-view"><b>公交专用道只供公交使用</b>
+        <svg role="img" aria-label="公交专用道只供公交使用" viewBox="0 0 560 176"></svg></div><div class="road-view"><b>智驾车获准借道，公交到达前返回</b>
+        <svg role="img" aria-label="智驾车获准借道，公交到达前返回" viewBox="0 0 560 176"></svg></div></div>
+        <div class="playback">
+          <ol class="coord-stages"><li>检查公交位置</li><li>授权借道</li><li>归还车道</li></ol>
+          <button class="toggle" type="button">播放</button>
+          <button class="reset" type="button">重播</button>
+        </div>
+        </figure></div>
+      <div class="case-effects"><h4>协同效果</h4><p>每小时驶入 720 辆私家车，40% 为网联智驾车。公交车平均每 60 秒到达一辆，站点距路段入口 150 米。有右转专用段的场景还设有 20% 的右转需求。</p><figure id="bus-lane"><figcaption>允许智驾车借道后，每类车比公交独享时平均节省的时间（约数）</figcaption><div class="plot-wrap"><svg viewBox="0 0 1120 199" role="group" aria-label="每车节省时间（秒），未借道人驾车与可借道智驾车" xmlns="http://www.w3.org/2000/svg"><text x="10.00" y="43.00" class="axis" text-anchor="start">路口设置</text><text x="467.50" y="24.00" class="axis" text-anchor="middle">每车节省时间（秒）</text><g class="human"><rect class="symbol" x="739.00" y="31.00" width="12" height="12"/><text x="817.00" y="43.00" class="pair-name" text-anchor="middle">未借道人驾车</text></g><g class="auto"><circle class="symbol solid" cx="942.00" cy="37.00" r="6.5"/><text x="1014.00" y="43.00" class="pair-name" text-anchor="middle">可借道智驾车</text></g><text x="231.00" y="58.00" class="tick" text-anchor="middle">0</text><path class="grid" d="M231.00 72.00L231.00 191.00"/><text x="325.60" y="58.00" class="tick" text-anchor="middle">3</text><path class="grid" d="M325.60 72.00L325.60 191.00"/><text x="420.20" y="58.00" class="tick" text-anchor="middle">6</text><path class="grid" d="M420.20 72.00L420.20 191.00"/><text x="514.80" y="58.00" class="tick" text-anchor="middle">9</text><path class="grid" d="M514.80 72.00L514.80 191.00"/><text x="609.40" y="58.00" class="tick" text-anchor="middle">12</text><path class="grid" d="M609.40 72.00L609.40 191.00"/><text x="704.00" y="58.00" class="tick" text-anchor="middle">15</text><path class="grid" d="M704.00 72.00L704.00 191.00"/><a class="sample" href="#ref-4" aria-label="无右转专用段，每车节省时间（秒），未借道人驾车 9 秒，可借道智驾车 13 秒。查看文献 [4]"><title>无右转专用段，每车节省时间（秒），未借道人驾车 9 秒，可借道智驾车 13 秒。查看文献 [4]</title><rect class="target" y="75" width="1118" height="54"/><text x="10.00" y="108.00" class="sample-name" text-anchor="start">无右转专用段</text><text x="192.00" y="108.00" class="citation" text-anchor="middle">[4]</text><path class="pair-span" d="M514.80 102.00L640.93 102.00"/><g class="human"><rect class="symbol" x="508.80" y="96.00" width="12" height="12"/></g><g class="outcome better"><rect x="716" y="75" width="188" height="54"/><text x="810.00" y="108.00" class="pair-name" text-anchor="middle">9 秒</text></g><g class="auto"><circle class="symbol solid" cx="640.93" cy="102.00" r="6.5"/></g><g class="outcome better"><rect x="913" y="75" width="188" height="54"/><text x="1007.00" y="108.00" class="pair-name" text-anchor="middle">13 秒</text></g></a><a class="sample" href="#ref-4" aria-label="有右转专用段，每车节省时间（秒），未借道人驾车 3 秒，可借道智驾车 5 秒。查看文献 [4]"><title>有右转专用段，每车节省时间（秒），未借道人驾车 3 秒，可借道智驾车 5 秒。查看文献 [4]</title><rect class="target" y="133" width="1118" height="54"/><text x="10.00" y="166.00" class="sample-name" text-anchor="start">有右转专用段</text><text x="192.00" y="166.00" class="citation" text-anchor="middle">[4]</text><path class="pair-span" d="M325.60 160.00L388.67 160.00"/><g class="human"><rect class="symbol" x="319.60" y="154.00" width="12" height="12"/></g><g class="outcome better"><rect x="716" y="133" width="188" height="54"/><text x="810.00" y="166.00" class="pair-name" text-anchor="middle">3 秒</text></g><g class="auto"><circle class="symbol solid" cx="388.67" cy="160.00" r="6.5"/></g><g class="outcome better"><rect x="913" y="133" width="188" height="54"/><text x="1007.00" y="166.00" class="pair-name" text-anchor="middle">5 秒</text></g></a></svg></div></figure><p class="org-result">没有右转车流时，部分智驾车离开普通车道，<strong>留在普通车道的人驾车平均也节省约 9 秒</strong>。有右转需求时，可借用的时间和空间缩小，不能把节时差异全部归因于车道设置。</p></div></section></section><section id="signal-control" class="org-topic"><h2><span>5.4.4 按信号灯时调速</span></h2><section class="org-case" id="eco-driving">
+          <h3><span class="org-status field">试验场</span><span class="case-number">39</span>弗吉尼亚试验场，看到倒计时、听到建议与自动调速 <a class="cite" href="#ref-5">[5]</a> <a class="cite" href="#ref-6">[6]</a></h3>
+          <p class="case-lead">路口配时不变，司机只看倒计时、听取语音建议或把加减速交给系统，分别能省多少时间？</p>
+      <div class="case-principle"><h4>协同原理</h4><figure class="coord-topology"><svg viewBox="0 0 672 252" role="img" aria-labelledby="roles-eco-driving"><rect x="6" y="101" width="660" height="58" fill="#dae5ec"/><path d="M6 104h660M6 156h660" stroke="#94acbc" stroke-width="1.6" fill="none" /><path d="M638 122l10 8 -10 8" stroke="#849fad" stroke-width="3" fill="none" /><use href="#coord-car" color="#ffad00" transform="translate(261 130) rotate(0) scale(0.88)"/><g transform="translate(554 100)"><rect x="-14" y="-34" width="28" height="68" rx="8" fill="#20394c"/><circle cx="0" cy="-21" r="8" fill="#597183"/><circle cx="0" cy="0" r="8" fill="#597183"/><circle cx="0" cy="21" r="8" fill="#44e0ae"/></g><rect x="166.0" y="13" width="188" height="40" rx="7" fill="#ede8f7"/><g transform="translate(190.0 33)" stroke-linecap="round"><path d="M-10 -10H10V10H-10ZM-4 -4H4V4H-4ZM-5 -14V-10M5 -14V-10M-5 10V14M5 10V14M-14 -5H-10M-14 5H-10M10 -5H14M10 5H14" stroke="#7049a0" stroke-width="2" fill="none" /></g><text x="275" y="39" fill="#7049a0">车载节能规划</text><path d="M554 62V33H358" stroke="#17639f" stroke-width="2.5" fill="none" marker-end="url(#net-17639f)"/><text x="452" y="21" fill="#17639f">灯色与剩余时间</text><path d="M261 56V107" stroke="#7049a0" stroke-width="2.5" fill="none" marker-end="url(#net-7049a0)"/><text x="353" y="81" fill="#7049a0">目标速度</text><text x="550" y="178" fill="#17394d">配时固定</text><text x="149" y="230" fill="#006f5c">语音提示，司机调速</text><text x="494" y="230" fill="#006f5c">自动调速，司机转向</text><path d="M255 152L151 201" stroke="#006f5c" stroke-width="2.5" fill="none" marker-end="url(#net-006f5c)"/><path d="M277 152L480 201" stroke="#006f5c" stroke-width="2.5" fill="none" marker-end="url(#net-006f5c)"/></svg><figcaption id="roles-eco-driving"><div><b style="color:#17639f">车路信息</b><span>信号机单向提供灯色与剩余时间，车辆结合车速、距离和坡度计算。</span></div><div><b style="color:#7049a0">选取轨迹</b><span>先判断能否赶上当前绿灯，再比较不同速度轨迹的预计油耗。</span></div><div><b style="color:#006f5c">两种执行</b><span>语音组由司机调速，自动组每 0.1 秒跟踪目标。两组均由司机转向。</span></div></figcaption></figure><div class="coord-method with-plate"><p>规划器结合车辆位置、距停车线的距离、车速和纵坡判断能否赶上绿灯。若要等下一次绿灯，就组合减速、匀速和重新加速轨迹，用车辆燃油模型选择耗油较少的可行方案。</p><figure class="org-plate">
+        <button class="plate-zoom" aria-label="放大文献原图" aria-haspopup="dialog">
+        <img loading="lazy" src="assets/coordination/eco-driving.png" alt="弗吉尼亚理工大学报告，图 1。三条线示意红灯转绿时不同的接近与加速方式。"><span aria-hidden="true">放大 ↗</span></button>
+        <figcaption>弗吉尼亚理工大学报告，图 1。三条线示意红灯转绿时不同的接近与加速方式。 <a class="cite" href="#ref-5">[5]</a></figcaption></figure></div></div>
+      <div class="case-process"><figure class="coord-play" data-kind="eco">
+        <figcaption><h4>协同过程</h4><span class="motion-key"><i></i>智驾车<i></i>人驾车</span></figcaption>
+        <div class="road-pair"><div class="road-view"><b>无提示，司机自行操作</b>
+        <svg role="img" aria-label="无提示，司机自行操作" viewBox="0 0 560 176"></svg></div><div class="road-view"><b>系统自动调速，司机掌握方向</b>
+        <svg role="img" aria-label="系统自动调速，司机掌握方向" viewBox="0 0 560 176"></svg></div></div>
+        <div class="playback">
+          <ol class="coord-stages"><li>读取灯时</li><li>控制到达</li><li>绿灯通行</li></ol>
+          <button class="toggle" type="button">播放</button>
+          <button class="reset" type="button">重播</button>
+        </div>
+        </figure></div>
+      <div class="case-effects"><h4>协同效果</h4><p>32 名参与者共完成 2,048 趟试验。各组信号配时相同，司机始终负责转向。</p><div class="table-scroll"><table class="org-data "><caption>试验车平均用时（秒，自动调速与普通人驾比较）</caption><thead><tr><th scope="col">行驶方向</th><th scope="col">普通人驾</th><th scope="col">司机按语音建议调速</th><th scope="col">车辆自动调速</th></tr></thead><tbody><tr><th scope="row">下坡</th><td>33.5</td><td>31.1</td><td class="better">30.8 秒<small>−2.7 秒</small></td></tr><tr><th scope="row">上坡</th><td>34.0</td><td>31.3</td><td class="better">30.6 秒<small>−3.4 秒</small></td></tr><tr><th scope="row">总体</th><td>33.8</td><td>31.2</td><td class="better">30.7 秒<small>−3.1 秒</small></td></tr></tbody></table></div><div class="table-scroll"><table class="org-data "><caption>下坡、红灯剩余 20 秒时的通行用时（各组与无提示人驾比较）</caption><thead><tr><th scope="col">试验车指标</th><th scope="col">人驾无提示</th><th scope="col">司机看倒计时</th><th scope="col">司机听语音调速</th><th scope="col">系统调速、司机转向</th></tr></thead><tbody><tr><th scope="row">平均用时</th><td>36.7 秒</td><td class="better">35.3 秒<small>−1.4 秒 · −3.8%</small></td><td class="better">33.0 秒<small>−3.7 秒 · −10.1%</small></td><td class="better">32.6 秒<small>−4.1 秒 · −11.2%</small></td></tr></tbody></table></div><figure id="harmonization"><figcaption>系统调速与司机按语音建议调速的用时（同坡向、同红灯剩余时间，均由司机转向）</figcaption><div class="plot-wrap"><svg viewBox="0 0 1120 547" role="group" aria-label="测试路段用时（秒），语音建议与自动调速" xmlns="http://www.w3.org/2000/svg"><text x="10.00" y="43.00" class="axis" text-anchor="start">坡向与剩余红灯</text><text x="467.50" y="24.00" class="axis" text-anchor="middle">测试路段用时（秒）</text><g class="human"><rect class="symbol" x="759.00" y="31.00" width="12" height="12"/><text x="817.00" y="43.00" class="pair-name" text-anchor="middle">语音建议</text></g><g class="auto"><circle class="symbol solid" cx="962.00" cy="37.00" r="6.5"/><text x="1014.00" y="43.00" class="pair-name" text-anchor="middle">自动调速</text></g><text x="231.00" y="58.00" class="tick" text-anchor="middle">20</text><path class="grid" d="M231.00 72.00L231.00 539.00"/><text x="325.60" y="58.00" class="tick" text-anchor="middle">25</text><path class="grid" d="M325.60 72.00L325.60 539.00"/><text x="420.20" y="58.00" class="tick" text-anchor="middle">30</text><path class="grid" d="M420.20 72.00L420.20 539.00"/><text x="514.80" y="58.00" class="tick" text-anchor="middle">35</text><path class="grid" d="M514.80 72.00L514.80 539.00"/><text x="609.40" y="58.00" class="tick" text-anchor="middle">40</text><path class="grid" d="M609.40 72.00L609.40 539.00"/><text x="704.00" y="58.00" class="tick" text-anchor="middle">45</text><path class="grid" d="M704.00 72.00L704.00 539.00"/><a class="sample" href="#ref-5" aria-label="下坡 · 10 秒，测试路段用时（秒），语音建议 24.2，自动调速 24.1。查看文献 [5]"><title>下坡 · 10 秒，测试路段用时（秒），语音建议 24.2，自动调速 24.1。查看文献 [5]</title><rect class="target" y="75" width="1118" height="54"/><text x="10.00" y="108.00" class="sample-name" text-anchor="start">下坡 · 10 秒</text><text x="192.00" y="108.00" class="citation" text-anchor="middle">[5]</text><path class="pair-span" d="M310.46 102.00L308.57 102.00"/><g class="human"><rect class="symbol" x="304.46" y="96.00" width="12" height="12"/><text x="810.00" y="108.00" class="pair-name" text-anchor="middle">24.2</text></g><g class="auto"><circle class="symbol solid" cx="308.57" cy="102.00" r="6.5"/></g><g class="outcome better"><rect x="913" y="75" width="188" height="54"/><text x="1007.00" y="98.00" class="pair-name" text-anchor="middle">24.1</text><text x="1007.00" y="119.00" class="pair-delta" text-anchor="middle">−0.1 · −0.4%</text></g></a><a class="sample" href="#ref-5" aria-label="下坡 · 15 秒，测试路段用时（秒），语音建议 26.8，自动调速 26.6。查看文献 [5]"><title>下坡 · 15 秒，测试路段用时（秒），语音建议 26.8，自动调速 26.6。查看文献 [5]</title><rect class="target" y="133" width="1118" height="54"/><text x="10.00" y="166.00" class="sample-name" text-anchor="start">下坡 · 15 秒</text><text x="192.00" y="166.00" class="citation" text-anchor="middle">[5]</text><path class="pair-span" d="M359.66 160.00L355.87 160.00"/><g class="human"><rect class="symbol" x="353.66" y="154.00" width="12" height="12"/><text x="810.00" y="166.00" class="pair-name" text-anchor="middle">26.8</text></g><g class="auto"><circle class="symbol solid" cx="355.87" cy="160.00" r="6.5"/></g><g class="outcome better"><rect x="913" y="133" width="188" height="54"/><text x="1007.00" y="156.00" class="pair-name" text-anchor="middle">26.6</text><text x="1007.00" y="177.00" class="pair-delta" text-anchor="middle">−0.2 · −0.7%</text></g></a><a class="sample" href="#ref-5" aria-label="下坡 · 20 秒，测试路段用时（秒），语音建议 33.0，自动调速 32.6。查看文献 [5]"><title>下坡 · 20 秒，测试路段用时（秒），语音建议 33.0，自动调速 32.6。查看文献 [5]</title><rect class="target" y="191" width="1118" height="54"/><text x="10.00" y="224.00" class="sample-name" text-anchor="start">下坡 · 20 秒</text><text x="192.00" y="224.00" class="citation" text-anchor="middle">[5]</text><path class="pair-span" d="M476.96 218.00L469.39 218.00"/><g class="human"><rect class="symbol" x="470.96" y="212.00" width="12" height="12"/><text x="810.00" y="224.00" class="pair-name" text-anchor="middle">33.0</text></g><g class="auto"><circle class="symbol solid" cx="469.39" cy="218.00" r="6.5"/></g><g class="outcome better"><rect x="913" y="191" width="188" height="54"/><text x="1007.00" y="214.00" class="pair-name" text-anchor="middle">32.6</text><text x="1007.00" y="235.00" class="pair-delta" text-anchor="middle">−0.4 · −1.2%</text></g></a><a class="sample" href="#ref-5" aria-label="下坡 · 25 秒，测试路段用时（秒），语音建议 39.4，自动调速 38.9。查看文献 [5]"><title>下坡 · 25 秒，测试路段用时（秒），语音建议 39.4，自动调速 38.9。查看文献 [5]</title><rect class="target" y="249" width="1118" height="54"/><text x="10.00" y="282.00" class="sample-name" text-anchor="start">下坡 · 25 秒</text><text x="192.00" y="282.00" class="citation" text-anchor="middle">[5]</text><path class="pair-span" d="M598.05 276.00L588.59 276.00"/><g class="human"><rect class="symbol" x="592.05" y="270.00" width="12" height="12"/><text x="810.00" y="282.00" class="pair-name" text-anchor="middle">39.4</text></g><g class="auto"><circle class="symbol solid" cx="588.59" cy="276.00" r="6.5"/></g><g class="outcome better"><rect x="913" y="249" width="188" height="54"/><text x="1007.00" y="272.00" class="pair-name" text-anchor="middle">38.9</text><text x="1007.00" y="293.00" class="pair-delta" text-anchor="middle">−0.5 · −1.3%</text></g></a><path class="split" d="M0.00 305.00L1118.00 305.00"/><a class="sample" href="#ref-5" aria-label="上坡 · 10 秒，测试路段用时（秒），语音建议 24.1，自动调速 24.7。查看文献 [5]"><title>上坡 · 10 秒，测试路段用时（秒），语音建议 24.1，自动调速 24.7。查看文献 [5]</title><rect class="target" y="307" width="1118" height="54"/><text x="10.00" y="340.00" class="sample-name" text-anchor="start">上坡 · 10 秒</text><text x="192.00" y="340.00" class="citation" text-anchor="middle">[5]</text><path class="pair-span" d="M308.57 334.00L319.92 334.00"/><g class="human"><rect class="symbol" x="302.57" y="328.00" width="12" height="12"/><text x="810.00" y="340.00" class="pair-name" text-anchor="middle">24.1</text></g><g class="auto"><circle class="symbol solid" cx="319.92" cy="334.00" r="6.5"/></g><g class="outcome worse"><rect x="913" y="307" width="188" height="54"/><text x="1007.00" y="330.00" class="pair-name" text-anchor="middle">24.7</text><text x="1007.00" y="351.00" class="pair-delta" text-anchor="middle">+0.6 · +2.5%</text></g></a><a class="sample" href="#ref-5" aria-label="上坡 · 15 秒，测试路段用时（秒），语音建议 27.4，自动调速 26.4。查看文献 [5]"><title>上坡 · 15 秒，测试路段用时（秒），语音建议 27.4，自动调速 26.4。查看文献 [5]</title><rect class="target" y="365" width="1118" height="54"/><text x="10.00" y="398.00" class="sample-name" text-anchor="start">上坡 · 15 秒</text><text x="192.00" y="398.00" class="citation" text-anchor="middle">[5]</text><path class="pair-span" d="M371.01 392.00L352.09 392.00"/><g class="human"><rect class="symbol" x="365.01" y="386.00" width="12" height="12"/><text x="810.00" y="398.00" class="pair-name" text-anchor="middle">27.4</text></g><g class="auto"><circle class="symbol solid" cx="352.09" cy="392.00" r="6.5"/></g><g class="outcome better"><rect x="913" y="365" width="188" height="54"/><text x="1007.00" y="388.00" class="pair-name" text-anchor="middle">26.4</text><text x="1007.00" y="409.00" class="pair-delta" text-anchor="middle">−1.0 · −3.6%</text></g></a><a class="sample" href="#ref-5" aria-label="上坡 · 20 秒，测试路段用时（秒），语音建议 33.4，自动调速 32.8。查看文献 [5]"><title>上坡 · 20 秒，测试路段用时（秒），语音建议 33.4，自动调速 32.8。查看文献 [5]</title><rect class="target" y="423" width="1118" height="54"/><text x="10.00" y="456.00" class="sample-name" text-anchor="start">上坡 · 20 秒</text><text x="192.00" y="456.00" class="citation" text-anchor="middle">[5]</text><path class="pair-span" d="M484.53 450.00L473.18 450.00"/><g class="human"><rect class="symbol" x="478.53" y="444.00" width="12" height="12"/><text x="810.00" y="456.00" class="pair-name" text-anchor="middle">33.4</text></g><g class="auto"><circle class="symbol solid" cx="473.18" cy="450.00" r="6.5"/></g><g class="outcome better"><rect x="913" y="423" width="188" height="54"/><text x="1007.00" y="446.00" class="pair-name" text-anchor="middle">32.8</text><text x="1007.00" y="467.00" class="pair-delta" text-anchor="middle">−0.6 · −1.8%</text></g></a><a class="sample" href="#ref-5" aria-label="上坡 · 25 秒，测试路段用时（秒），语音建议 39.7，自动调速 39.1。查看文献 [5]"><title>上坡 · 25 秒，测试路段用时（秒），语音建议 39.7，自动调速 39.1。查看文献 [5]</title><rect class="target" y="481" width="1118" height="54"/><text x="10.00" y="514.00" class="sample-name" text-anchor="start">上坡 · 25 秒</text><text x="192.00" y="514.00" class="citation" text-anchor="middle">[5]</text><path class="pair-span" d="M603.72 508.00L592.37 508.00"/><g class="human"><rect class="symbol" x="597.72" y="502.00" width="12" height="12"/><text x="810.00" y="514.00" class="pair-name" text-anchor="middle">39.7</text></g><g class="auto"><circle class="symbol solid" cx="592.37" cy="508.00" r="6.5"/></g><g class="outcome better"><rect x="913" y="481" width="188" height="54"/><text x="1007.00" y="504.00" class="pair-name" text-anchor="middle">39.1</text><text x="1007.00" y="525.00" class="pair-delta" text-anchor="middle">−0.6 · −1.5%</text></g></a></svg></div></figure><p class="org-result">下坡、红灯剩 20 秒时，系统调速比语音建议快 0.4 秒。上坡、红灯剩 10 秒时，系统调速却慢 0.6 秒。<strong>司机按语音建议调速，已能取得大部分节时收益。</strong></p></div></section></section><section id="routing" class="org-topic"><h2><span>5.4.5 路径引导与交通分配</span></h2><section class="org-case" id="yangshan">
+          <h3><span class="org-status use">项目实施披露</span><span class="case-number">40</span>洋山港，集卡任务分配与东海大桥错峰通行 <a class="cite" href="#ref-7">[7]</a></h3>
+          <p class="case-lead">港内集卡集中完成任务，可能把车流高峰带到东海大桥。调度系统如何将港内作业与过桥时间统筹安排？</p>
+      <div class="case-principle"><h4>协同原理</h4><figure class="coord-topology"><svg viewBox="0 0 672 252" role="img" aria-labelledby="roles-yangshan"><rect x="6" y="103" width="660" height="116" fill="#dae5ec"/><path d="M6 106h660M6 216h660" stroke="#94acbc" stroke-width="1.6" fill="none" /><path d="M6 161h660" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="15 10"/><path d="M638 124l10 8 -10 8" stroke="#849fad" stroke-width="3" fill="none" /><path d="M638 182l10 8 -10 8" stroke="#849fad" stroke-width="3" fill="none" /><rect x="44.5" y="13" width="151" height="40" rx="7" fill="#e3eff9"/><g transform="translate(68.5 33)" stroke-linecap="round"><path d="M-12 -9H12V9H-12ZM-8 4L-3 -2L1 2L8 -5M-5 13H5M0 9V13" stroke="#17639f" stroke-width="2" fill="none" /></g><text x="135" y="39" fill="#17639f">港区作业</text><rect x="256.5" y="13" width="151" height="40" rx="7" fill="#ede8f7"/><g transform="translate(280.5 33)" stroke-linecap="round"><path d="M-10 -10H10V10H-10ZM-4 -4H4V4H-4ZM-5 -14V-10M5 -14V-10M-5 10V14M5 10V14M-14 -5H-10M-14 5H-10M10 -5H14M10 5H14" stroke="#7049a0" stroke-width="2" fill="none" /></g><text x="347" y="39" fill="#7049a0">港区调度</text><rect x="469.5" y="13" width="151" height="40" rx="7" fill="#e3eff9"/><g transform="translate(493.5 33)" stroke-linecap="round"><path d="M-12 -9H12V9H-12ZM-8 4L-3 -2L1 2L8 -5M-5 13H5M0 9V13" stroke="#17639f" stroke-width="2" fill="none" /></g><text x="560" y="39" fill="#17639f">桥上车流</text><path d="M199 33H252" stroke="#17639f" stroke-width="2.5" fill="none" marker-end="url(#net-17639f)"/><path d="M467 33H412" stroke="#17639f" stroke-width="2.5" fill="none" marker-end="url(#net-17639f)"/><g transform="translate(118 132) rotate(0) scale(0.88)" stroke="#223d52" stroke-width="2"><rect x="-49" y="-16" width="71" height="32" rx="2" fill="#f3f7fa"/><rect x="23" y="-16" width="26" height="32" rx="5" fill="#ffad00"/><path d="M40 -11V11" stroke-width="6"/><path d="M-43 -9H16M-43 9H16" stroke="#adbfca"/></g><g transform="translate(118 190) rotate(0) scale(0.88)" stroke="#223d52" stroke-width="2"><rect x="-49" y="-16" width="71" height="32" rx="2" fill="#f3f7fa"/><rect x="23" y="-16" width="26" height="32" rx="5" fill="#fff"/><path d="M40 -11V11" stroke-width="6"/><path d="M-43 -9H16M-43 9H16" stroke="#adbfca"/></g><path d="M300 55V79H118V111" stroke="#7049a0" stroke-width="2.5" fill="none" marker-end="url(#net-7049a0)"/><text x="208" y="68" fill="#7049a0">分配任务</text><text x="253" y="139" fill="#17394d">无人集卡</text><text x="253" y="197" fill="#17394d">有人集卡</text><path d="M315 132H494" stroke="#006f5c" stroke-width="2.5" fill="none" marker-end="url(#net-006f5c)"/><path d="M315 190H494" stroke="#006f5c" stroke-width="2.5" fill="none" marker-end="url(#net-006f5c)"/><path d="M371 57V82H566V109" stroke="#7049a0" stroke-width="2.5" fill="none" marker-end="url(#net-7049a0)"/><text x="471" y="73" fill="#7049a0">过桥错峰</text><text x="562" y="140" fill="#17394d">无人车流线</text><text x="562" y="197" fill="#17394d">有人车流线</text><text x="339" y="246" fill="#006f5c">港内分开作业，过桥需求分时调节</text></svg><figcaption id="roles-yangshan"><div><b style="color:#17639f">平台汇集</b><span>调度系统接收作业计划、集卡运行信息与大桥车流。</span></div><div><b style="color:#7049a0">两类决策</b><span>港内给自动驾驶集卡分配任务，过桥时分散高峰需求。排程算法未公开。</span></div><div><b style="color:#006f5c">执行范围</b><span>有人、无人集卡分别作业。项目披露的是多项措施合并后的效果。</span></div></figcaption></figure><p>港内按有人、无人分开作业流线，桥上按时段分散到达需求。项目未公布具体的错峰时段。</p></div>
+      <div class="case-process"><figure class="coord-play" data-kind="dispatch">
+        <figcaption><h4>协同过程</h4><span class="motion-key"><i></i>智驾车<i></i>人驾车</span></figcaption>
+        <div class="road-pair"><div class="road-view"><b>原理示意，过桥需求集中</b>
+        <svg role="img" aria-label="原理示意，过桥需求集中" viewBox="0 0 560 176"></svg></div><div class="road-view"><b>原理示意，过桥需求分散</b>
+        <svg role="img" aria-label="原理示意，过桥需求分散" viewBox="0 0 560 176"></svg></div></div>
+        <div class="playback">
+          <ol class="coord-stages"><li>汇集任务</li><li>调整发车时刻</li><li>分批过桥</li></ol>
+          <button class="toggle" type="button">播放</button>
+          <button class="reset" type="button">重播</button>
+        </div>
+        </figure></div>
+      <div class="case-effects"><h4>协同效果</h4><div class="table-scroll"><table class="org-data coord-compare"><caption>港区综合措施的项目结果（未披露实施前后的系数原值）</caption><thead><tr><th scope="col">实施措施</th><th scope="col">项目统计指标</th><th scope="col">披露的变化</th></tr></thead><tbody><tr><th scope="row">作业调度、集卡分流和过桥错峰</th><td>东海大桥交通流高峰不均衡系数</td><td class="better">降幅达 18%</td></tr></tbody></table></div><p class="org-result"><strong>高峰不均衡系数的降幅反映多项措施的共同作用</strong>。项目未公布计算公式、高峰时段边界、实施前后原值或单项对照，无法单独估计自动驾驶的贡献。</p></div></section><section class="org-case" id="milan">
+          <h3><span class="org-status sim">交通仿真</span><span class="case-number">41</span>米兰环路，统一绕行能覆盖多少车、减少多少延误 <a class="cite" href="#ref-8">[8]</a></h3>
+          <p class="case-lead">模型设定全人驾路网中有 70% 的车辆固定按习惯选路，统一绕行最多覆盖 30%。全自动驾驶路网中，全部车辆都可接受引导。</p>
+      <div class="case-principle"><h4>协同原理</h4><figure class="coord-topology"><svg viewBox="0 0 672 252" role="img" aria-labelledby="roles-milan"><rect x="13.0" y="12" width="166" height="40" rx="7" fill="#e3eff9"/><g transform="translate(37.0 32)" stroke-linecap="round"><path d="M-12 -9H12V9H-12ZM-8 4L-3 -2L1 2L8 -5M-5 13H5M0 9V13" stroke="#17639f" stroke-width="2" fill="none" /></g><text x="111" y="38" fill="#17639f">交通管理方</text><rect x="266.0" y="12" width="152" height="40" rx="7" fill="#ede8f7"/><g transform="translate(290.0 32)" stroke-linecap="round"><path d="M-9 8a6 6 0 0 1-1-12a9 9 0 0 1 17-1a7 7 0 0 1 1 13Z" stroke="#7049a0" stroke-width="2" fill="none" /></g><text x="357" y="38" fill="#7049a0">协调平台</text><rect x="504.5" y="12" width="143" height="40" rx="7" fill="#e3eff9"/><g transform="translate(528.5 32)" stroke-linecap="round"><path d="M-12 -9H12V9H-12ZM-8 4L-3 -2L1 2L8 -5M-5 13H5M0 9V13" stroke="#17639f" stroke-width="2" fill="none" /></g><text x="591" y="38" fill="#17639f">导航商</text><path d="M183 32H262" stroke="#17639f" stroke-width="2.5" fill="none" marker-end="url(#net-17639f)"/><path d="M421 32H501" stroke="#17639f" stroke-width="2.5" fill="none" marker-end="url(#net-17639f)"/><rect x="6" y="105" width="660" height="58" fill="#dae5ec"/><path d="M6 108h660M6 160h660" stroke="#94acbc" stroke-width="1.6" fill="none" /><path d="M638 126l10 8 -10 8" stroke="#849fad" stroke-width="3" fill="none" /><path d="M143 134C205 134 193 215 271 215H393C475 215 470 134 538 134" stroke="#dae5ec" stroke-width="38" fill="none" /><use href="#coord-car" color="#b3c7d5" transform="translate(75 134) rotate(0) scale(0.88)"/><use href="#coord-car" color="#b3c7d5" transform="translate(262 134) rotate(0) scale(0.88)"/><use href="#coord-car" color="#b3c7d5" transform="translate(337 134) rotate(0) scale(0.88)"/><use href="#coord-car" color="#b3c7d5" transform="translate(412 134) rotate(0) scale(0.88)"/><path d="M576 55V84H75V111" stroke="#17639f" stroke-width="2.5" fill="none" marker-end="url(#net-17639f)"/><text x="332" y="76" fill="#17639f">导航商决定是否推荐绕行</text><path d="M145 134C205 134 193 215 271 215H393C475 215 470 134 527 134" stroke="#006f5c" stroke-width="2.5" fill="none" marker-end="url(#net-006f5c)"/><text x="74" y="192" fill="#7049a0">用户选择</text><text x="335" y="181" fill="#17394d">原路拥堵</text><text x="560" y="221" fill="#006f5c">备选路线</text></svg><figcaption id="roles-milan"><div><b style="color:#17639f">平台协调</b><span>管理方提供拥堵和备选路径信息，协调平台把路线代价传给导航商。</span></div><div><b style="color:#7049a0">绕行规则</b><span>流量与通行能力之比超过 95% 时，提高该路段在选路计算中的代价。</span></div><div><b style="color:#006f5c">两次选择</b><span>导航商是否推荐、用户是否采纳分别决定实际分流量。</span></div></figcaption></figure><p>当路段接近饱和，平台在选路时提高该路段的时间成本。导航商决定是否推荐绕行，可引导车辆再决定是否采纳。仿真没有区分人驾和智驾的跟车能力。</p></div>
+      <div class="case-process"><figure class="coord-play" data-kind="milan">
+        <figcaption><h4>协同过程</h4><span class="motion-key"><i class="human"></i>人驾车</span></figcaption>
+        <div class="road-pair"><div class="road-view"><b>仅共享路况，司机仍走原路</b>
+        <svg role="img" aria-label="仅共享路况，司机仍走原路" viewBox="0 0 560 176"></svg></div><div class="road-view"><b>导航商推荐绕行，司机选择支路</b>
+        <svg role="img" aria-label="导航商推荐绕行，司机选择支路" viewBox="0 0 560 176"></svg></div></div>
+        <div class="playback">
+          <ol class="coord-stages"><li>识别拥堵</li><li>导航选路</li><li>车辆分流</li></ol>
+          <button class="toggle" type="button">播放</button>
+          <button class="reset" type="button">重播</button>
+        </div>
+        </figure></div>
+      <div class="case-effects"><h4>协同效果</h4><div class="table-scroll"><table class="org-data "><caption>统一绕行可覆盖的车辆占比（模型设定）</caption><thead><tr><th scope="col">车辆是否受统一引导</th><th scope="col">全人驾路网</th><th scope="col">全自动驾驶路网</th></tr></thead><tbody><tr><th scope="row">按习惯选路，不受统一引导</th><td>70%</td><td>0%</td></tr><tr><th scope="row">可执行统一绕行安排</th><td>30%</td><td>100%</td></tr></tbody></table></div><div class="table-scroll"><table class="org-data "><caption>全网延误变化率（每列与本路网无协同的情景比较，负值表示延误减少）</caption><thead><tr><th scope="col">导航商和车辆如何选路</th><th scope="col">全人驾路网<br>最多覆盖 30%</th><th scope="col">全自动驾驶路网<br>最多覆盖 100%</th></tr></thead><tbody><tr><th scope="row">只共享路况，各自选路</th><td class="better">−0.4%</td><td class="better">−1.4%</td></tr><tr><th scope="row">部分导航商采纳，用户也可拒绝</th><td class="better">−1.0%</td><td class="better">−4.1%</td></tr><tr><th scope="row">导航商必须采纳，用户可拒绝</th><td class="better">−2.1%</td><td class="better">−7.3%</td></tr><tr><th scope="row">导航商和可引导车辆全部执行</th><td class="better">−4.2%</td><td class="better">−12.5%</td></tr></tbody></table></div><div class="coord-method with-plate"><figure class="org-plate">
+        <button class="plate-zoom" aria-label="放大文献原图" aria-haspopup="dialog">
+        <img loading="lazy" src="assets/coordination/milan.png" alt="米兰环路研究，图 5。原图为上午九时的网络状态，颜色表示不同路段的交通状况。"><span aria-hidden="true">放大 ↗</span></button>
+        <figcaption>米兰环路研究，图 5。原图为上午九时的网络状态，颜色表示不同路段的交通状况。 <a class="cite" href="#ref-8">[8]</a></figcaption></figure><p class="org-result">导航商和可引导车辆全部执行时，两组全网延误分别减少 4.2% 和 12.5%，总行程时间分别减少 0.4% 和 1.1%。<strong>两组能调动的车辆比例不同，不能用延误降幅推算单车驾驶效率。</strong></p></div></div></section></section><section id="lanes-references" class="org-topic"><h2>参考文献与数据来源</h2>
+          <ol class="evidence-refs"><li id="ref-1" tabindex="-1"><span class="ref-no">[1]</span>
+          <div><strong></strong>　<a href="https://doi.org/10.3390/machines11121058" target="_blank" rel="noopener">Reinforcement Learning-Based Dynamic Zone Positions for Mixed Traffic Flow Variable Speed Limit Control with Congestion Detection</a>
+          <p>Machines，2023。表 2。总行程时间计入全部车辆，主线平均用时排除进出匝道的车辆。</p></div><span class="ref-back"><a href="#moving-zone">↩ 高速公路限速</a></span></li><li id="ref-2" tabindex="-1"><span class="ref-no">[2]</span>
+          <div><strong></strong>　<a href="https://doi.org/10.11918/202410035" target="_blank" rel="noopener">考虑CAV专用道汇入需求的高速公路交织区集成控制策略</a>
+          <p>《哈尔滨工业大学学报》，表 2–4。低、中、高三种交通需求下，网联智驾车均占 30%。</p></div><span class="ref-back"><a href="#weaving-control">↩ 高速交织区</a></span></li><li id="ref-3" tabindex="-1"><span class="ref-no">[3]</span>
+          <div><strong></strong>　<a href="https://www.itskrs.its.dot.gov/2018-b01308" target="_blank" rel="noopener">Cooperative Adaptive Cruise Control (CACC) and Dynamic Speed Harmonization (DSH) applications that share dedicated lanes with HOVs can improve throughput by 21 percent with 10 percent market penetration. | ITS Deployment Evaluation</a>
+          <p>美国交通部案例摘要，2018。比较协同巡航车辆与高乘员车辆共享和独享车道。</p></div><span class="ref-back"><a href="#hov">↩ 美国 I-66 高速</a></span></li><li id="ref-4" tabindex="-1"><span class="ref-no">[4]</span>
+          <div><strong></strong>　<a href="https://doi.org/10.1016/j.trc.2025.105425" target="_blank" rel="noopener">A dynamic bus lane strategy for integrated management of human-driven and autonomous vehicles</a>
+          <p>Li 等，2025。图 12、图 16 及正文。各组节省时间均相对于固定公交专用道，图中数值取约数。</p></div><span class="ref-back"><a href="#dynamic-bus">↩ 公交专用道限时出借</a></span></li><li id="ref-5" tabindex="-1"><span class="ref-no">[5]</span>
+          <div><strong></strong>　<a href="https://hdl.handle.net/10919/72260" target="_blank" rel="noopener">Field Testing of Eco-Speed Control Using V2I Communication</a>
+          <p>弗吉尼亚理工大学，2016。表 2 和表 3，32 名参与者共完成 2,048 趟试验。</p></div><span class="ref-back"><a href="#eco-driving">↩ 弗吉尼亚试验场</a></span></li><li id="ref-6" tabindex="-1"><span class="ref-no">[6]</span>
+          <div><strong></strong>　<a href="https://vtechworks.lib.vt.edu/server/api/core/bitstreams/9b0c2599-c467-4858-ac85-975994ccc12e/content" target="_blank" rel="noopener">Field Evaluation of Eco-Cooperative Adaptive Cruise Control in the Vicinity of Signalized Intersections</a>
+          <p>Almannaa（2016），表 4-3。按坡向与总体汇总。</p></div><span class="ref-back"><a href="#eco-driving">↩ 弗吉尼亚试验场</a></span></li><li id="ref-7" tabindex="-1"><span class="ref-no">[7]</span>
+          <div><strong></strong>　<a href="https://www.chinaports.org/site/content/259184.html" target="_blank" rel="noopener">中港协科技奖：自动驾驶赋能的大型集装箱港口智能集疏运系统关键技术</a>
+          <p>中国港口协会，2025。自动驾驶集卡任务指派、作业分流与大桥车流调节。</p></div><span class="ref-back"><a href="#yangshan">↩ 洋山港</a></span></li><li id="ref-8" tabindex="-1"><span class="ref-no">[8]</span>
+          <div><strong></strong>　<a href="https://doi.org/10.59490/ejtir.2025.25.2.7194" target="_blank" rel="noopener">Impact of stakeholder cooperation for centralized route guidance and full automated vehicle compliance</a>
+          <p>European Journal of Transport and Infrastructure Research，2025。第 13、15–18 页，图 6–8。</p></div><span class="ref-back"><a href="#milan">↩ 米兰环路</a></span></li></ol></section>
+          </div><svg class="coord-symbols" aria-hidden="true" width="0" height="0">
+        <defs><g id="coord-car">
+      <path d="M-21-16h10m21 0h10m-41 32h10m21 0h10" stroke="#132033" stroke-width="5" stroke-linecap="round"/>
+      <rect x="-31" y="-15.5" width="62" height="31" rx="9" fill="currentColor" stroke="#172938" stroke-width="2"/>
+      <path d="M-21-11H13L20-8Q24 0 20 8L13 11H-21Q-25 0-21-11Z" fill="#23374b"/>
+      <path d="M-14-9H9L13-6V6L9 9H-14L-16 6V-6Z" fill="currentColor"/>
+      <path d="M27-10v6m0 8v6" stroke="#fff" stroke-width="4"/>
+      <path d="M-27-11v6m0 10v6" stroke="#be3031" stroke-width="3"/>
+    </g><marker id="net-17639f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#17639f"/></marker><marker id="net-7049a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#7049a0"/></marker><marker id="net-006f5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#006f5c"/></marker><marker id="net-546c7b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#546c7b"/></marker></defs></svg>
+        <dialog class="plate-dialog" aria-label="文献原图">
+        <form method="dialog"><button type="button" class="plate-scale">原始尺寸</button><button autofocus>关闭 ×</button></form>
+        <div class="plate-viewport" tabindex="0" aria-label="图像浏览区域"><img alt=""></div><p></p></dialog><script>(() => {
+  const root = document.querySelector('.org-study')
+  const dialog = document.querySelector('.plate-dialog')
+  const viewport = dialog.querySelector('.plate-viewport')
+  const img = viewport.querySelector('img')
+  const scale = dialog.querySelector('.plate-scale')
+  function sizeImage(full) {
+    viewport.classList.toggle('full-size',full)
+    scale.textContent = full?'适应窗口':'原始尺寸'
+    viewport.scrollTo(0,0)
+  }
+  scale.addEventListener('click',()=>sizeImage(!viewport.classList.contains('full-size')))
+  for (const zoom of root.querySelectorAll('.plate-zoom')) {
+    zoom.addEventListener('click', () => {
+      const thumb = zoom.querySelector('img')
+      sizeImage(false)
+      img.src = thumb.src
+      img.alt = thumb.alt
+      dialog.querySelector('p').textContent = thumb.alt
+      dialog.showModal()
+      scale.hidden = thumb.naturalWidth <= img.clientWidth && thumb.naturalHeight <= img.clientHeight
+    })
+  }
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close()
+  })
+
+  // 两个面板共用归一化时间。道路坐标仅用于说明动作顺序。
+  const ns = 'http://www.w3.org/2000/svg'
+  const clamp = x => Math.max(0, Math.min(1, x))
+  const ease = x => x * x * (3 - 2 * x)
+  const step = (t,a,b) => ease(clamp((t-a)/(b-a)))
+  const gray = '#657885', green = '#007563', blue = '#225f99'
+  function node(parent, tag, props, value) {
+    const e = document.createElementNS(ns,tag)
+    for (const [k,v] of Object.entries(props)) e.setAttribute(k,v)
+    if (value) e.textContent = value
+    parent.append(e)
+    return e
+  }
+  function paint(svg, kind, joint) {
+    const listeners = []
+    const path = (d,stroke,width,more={}) => node(svg,'path',{d,stroke,'stroke-width':width,fill:'none',...more})
+    const box = (x,y,width,height,fill,rx=0) => node(svg,'rect',{x,y,width,height,rx,fill})
+    const label = (x,y,value,fill='#244759',size=17) =>
+      node(svg,'text',{x,y,fill,'text-anchor':'middle','font-size':size,'font-weight':600},value)
+    const road = (top=42,lanes=2) => {
+      box(0,top,560,lanes*46,gray)
+      for(let j=1;j<lanes;j++) path('M0 '+(top+46*j)+'h560','#fff',2,{'stroke-dasharray':'15 10'})
+      path('M0 '+(top+4)+'h560M0 '+(top+46*lanes-4)+'h560','#e7f2f7',1.4)
+    }
+    function vehicle(auto, position, shape='car',brake) {
+      const group=node(svg,'g',{'data-vehicle':shape})
+      const tint=auto?'#ffad00':'#fff'
+      if (shape==='car') node(group,'use',{href:'#coord-car',color:tint,transform:'scale(.64)'})
+      else {
+        const bus=shape==='bus'
+        node(group,'rect',{x:-30,y:-12,width:60,height:24,rx:4,fill:bus?'#98dddf':tint,stroke:'#193b51','stroke-width':1.7})
+        node(group,'path',{d:bus?'M-23 -7H22M-23 7H22M21-7v14':'M12-11V11 M22-8v16',stroke:'#284859','stroke-width':bus?4:3})
+        if(!bus)node(group,'rect',{x:-26,y:-9,width:34,height:18,rx:1,fill:'#c9d8df'})
+      }
+      const light=brake?node(group,'path',{d:'M-20-8V8',stroke:'#ff3d3d','stroke-width':5}):null
+      listeners.push(t=>{
+        const [x,y,angle=0]=position(t)
+        group.setAttribute('transform','translate('+x+' '+y+') rotate('+angle+')')
+        if(light)light.setAttribute('opacity',brake(t)?1:0)
+      })
+    }
+    function link(from,to,y=34) {
+      const p=path('',blue,2.5,{'stroke-dasharray':'7 5'})
+      listeners.push(t=>{
+        const [x1,y1]=from(t), [x2,y2]=to(t)
+        p.setAttribute('d','M'+x1+' '+y1+'V'+y+'H'+x2+'V'+y2)
+        p.setAttribute('stroke-dashoffset',-t*160)
+      })
+    }
+    function space(x,y,w){
+      const e=box(x,y-16,w,32,'none',5)
+      e.setAttribute('stroke','#caffdf')
+      e.setAttribute('stroke-width',2)
+      e.setAttribute('stroke-dasharray','7 4')
+    }
+    function signal(x,y,active) {
+      box(x-15,y-12,30,23,'#213a4a',5)
+      const lamp=node(svg,'circle',{cx:x,cy:y,r:7})
+      listeners.push(t=>lamp.setAttribute('fill',active(t)))
+    }
+    const red='#ff5757',go='#55edb7'
+    function row() {
+      const fleet=kind==='freight', msg=kind==='vad'
+      road(62,1)
+      const count=fleet?4:5
+      const phrase=msg?'车辆状态广播':fleet?'领航车引导':'多辆前车共享车速'
+      label(280,23,joint?phrase:msg?'人驾车无广播器':fleet?'各自控制速度':'前车消息与雷达测距',joint?blue:gray)
+      const pos=i=>t=>{
+        const lag=i*(joint?.017:kind==='follow'?.05:.086)
+        const v=step(t,.06+lag,.55+lag)
+        const gain=fleet&&joint?i*18*step(t,.1,.83):0
+        return [396+197*t-54*v-i*(fleet?104:83)+gain,85]
+      }
+      if(kind==='follow'){
+        for(let i=1;i<count;i++)link(pos(joint?0:i-1),pos(i),joint?35+5*i:39)
+      }else if(joint)link(pos(0),pos(msg?1:count-1),39)
+      for(let i=0;i<count;i++){
+        vehicle(msg?i===1:fleet?joint&&i>0:true,pos(i),fleet?'truck':'car',
+          t=>{const dt=t-i*(joint?.017:kind==='follow'?.05:.086);return dt>.12&&dt<.37})
+      }
+      label(280,145,msg?'驾驶员控制前车，后车自动跟驰':fleet?'领航方向 →':'车头在右，制动影响向后传播')
+    }
+    function oscillation(){
+      road(64,1)
+      const zone=kind==='zone', remote=kind!=='ring'
+      const pos=i=>t=>{
+        const k=i-3
+        const phase=.065*i
+        const normal=112*t-38*step(t,.035+phase,.565+phase)+18*step(t,.59+phase,.99+phase)
+        const buffered=76*t-14*step(t,.13+.018*k,.55+.018*k)
+        return [447-58*i+(joint&&i>=3?buffered:normal)+(joint&&i<3?28:0),87]
+      }
+      if(zone){
+        const band=box(0,56,joint?146:560,62,'#137a702b',2)
+        const sign=label(0,34,joint?'移动限速区':'全段限速 130 公里/小时',green)
+        listeners.push(t=>{
+          const x=joint?268-150*step(t,.09,.75):0
+          band.setAttribute('x',x);sign.setAttribute('x',joint?x+73:280)
+        })
+      }else{
+        label(110,31,'后方车辆',gray)
+        label(442,31,'前方走停波',gray)
+        label(278,31,joint?'控速车':'跟随车',joint?green:gray)
+      }
+      if(joint&&remote&&!zone)link(()=>[427,49],pos(3),49)
+      if(joint&&!remote)path('M300 56q22 -18 47 0',green,2.6)
+      for(let i=0;i<8;i++)vehicle((joint||zone)&&i===3,pos(i),'car',
+        t=>(!joint||i<3)&&t>.10+i*.065&&t<.40+i*.065)
+      label(280,147,joint?'在车距内消化前车的短时减速':'邻车依次刹车，再重新加速',joint?green:gray)
+    }
+    function merge(){
+      const batch=kind==='batch', yieldLane=kind==='yield'
+      const lift=yieldLane?24:0, y=63+lift
+      road(y-23-(yieldLane?46:0),yieldLane?2:1)
+      const ramp='M0 147H146C238 147 252 '+y+' 353 '+y+'H560'
+      path(ramp,gray,43)
+      path('M0 130H146C225 130 244 '+(y-12)+' 325 '+(y-12),'#e7f2f7',1.7,{'stroke-dasharray':'15 8'})
+      path('M0 165H146C243 165 264 '+(y+19)+' 355 '+(y+19),'#e7f2f7',1.4)
+      const track=path(ramp,'none',0)
+      const at=d=>{
+        const a=track.getPointAtLength(Math.max(0,d)),b=track.getPointAtLength(Math.max(0,d)+1)
+        return [a.x,a.y,Math.atan2(b.y-a.y,b.x-a.x)*180/Math.PI]
+      }
+      const free=kind==='sense'
+      const lead=t=>[(free?236:291)+305*t,y]
+      const yieldPos=t=>{
+        if(free)return [65+226*t,y]
+        const x=joint?153+(batch?81:130)*t:214+300*t
+        const slide=joint&&yieldLane?step(t,.08,.59):0
+        return [x,y-46*slide,-21*Math.sin(slide*Math.PI)]
+      }
+      const progress=t=>{
+        if(free) return joint?124+332*t:124+115*step(t,0,.48)+195*step(t,.48,1)
+        if(!joint) return 124+115*step(t,0,.65)+90*step(t,.63,1)
+        if(batch)return 124+373*step(t,.29,1)
+        return 124+337*step(t,.14,1)
+      }
+      const front=t=>at(progress(t))
+      if(!yieldLane){
+        label(65,24,'主线 →')
+        label(260,24,joint?(kind==='sense'?'提前获知来车':batch?'头车协调':'预留车隙'):'车辆各自判断',joint?green:gray)
+      }
+      if(joint && !yieldLane) {
+        if(kind==='sense')link(()=>[351,43],front,36)
+        else {link(()=>[260,35],yieldPos,35);link(()=>[260,35],front,35)}
+      }
+      if(joint&&!yieldLane&&!free)space(329,y,batch?145:92)
+      vehicle(false,lead)
+      vehicle(!free,yieldPos)
+      for(let i=1;i<3;i++)vehicle(false,t=>{const [x]=yieldPos(t);return [x-i*70,y]})
+      vehicle(!yieldLane,front)
+      if(batch)for(let i=1;i<3;i++)vehicle(false,t=>{
+        const d=progress(t)
+        return at(d-54*i)
+      })
+      label(428,148,joint?(batch?'主线留隙，匝道整队进入':yieldLane?'主线车移至邻道':'匝道车与间隙对齐'):'匝道车辆等待可用间隙',joint?green:gray,16)
+    }
+    function lanes(){
+      const weave=kind==='weave', cut=kind==='cut', bus=kind==='bus', hov=kind==='hov', form=kind==='form', zip=kind==='zip'
+      const y=weave?40:62
+      road(y-23,weave?3:2)
+      if(weave||bus||hov)box(0,y-19,560,38,'#0c5a5c',0)
+      if(zip){
+        path('M368 132L455 86H560V150H368Z','#f6fafb',1,{fill:'#f6fafb'})
+        path('M368 131L455 86','#e1a227',3)
+      }
+      if(!weave)label(280,23,bus?'公交专用道':hov?'上方为限制准入车道':zip?'下方车道即将结束':cut?'邻车接近车队':'目标车道',gray)
+      if(bus){
+        vehicle(false,t=>[10+265*t,y],'bus')
+        vehicle(true,t=>{
+          const up=joint?step(t,.04,.31):0, down=joint?step(t,.62,.9):0
+          return [122+355*t,y+46*(1-up+down),24*(Math.sin(down*Math.PI)-Math.sin(up*Math.PI))]
+        })
+        vehicle(false,t=>[41+(joint?305:239)*t,y+46])
+        label(280,161,joint?'提前返回普通车道，给公交留路':'公交车单独使用上方车道',green)
+        return
+      }
+      if(hov){
+        vehicle(true,t=>[305+213*t,y])
+        for(let i=0;i<5;i++)vehicle(false,t=>{
+          const eligible=joint&&i%2===0
+          const slide=eligible?step(t,.1+.055*i,.57+.055*i):0
+          return [243-56*i+119*t+(eligible?73*step(t,.60,1):0),y+46-46*slide,-26*Math.sin(slide*Math.PI)]
+        })
+        label(280,161,joint?'高乘员车辆也可进入上方车道':'未装备的高乘员车辆留在下方车道')
+        return
+      }
+      const cross=t=>(joint?step(t,.38,.80):0)
+      const lead=t=>[320+188*t,y]
+      const tail=t=>[189+188*t-(joint?80:0)*step(t,.05,.72),y]
+      const mergeCar=t=>{
+        const v=weave?(step(t,.06,.42)+cross(t)):cross(t)
+        return [231+(joint?171:zip?103:171)*t,y+(weave?92:46)-46*v,-21*Math.sin(v*Math.PI)**2]
+      }
+      if(joint&&!cut&&!form)link(lead,tail,weave?11:32)
+      const automated=kind!=='change'||joint
+      vehicle(automated,lead,cut?'truck':'car')
+      vehicle(automated&&!form,tail,cut?'truck':'car')
+      vehicle(automated&&!cut,mergeCar)
+      vehicle(false,t=>[71+129*t,y+(weave?92:46)])
+      if(!weave)label(280,161,joint?(cut?'后车拉开距离':form?'组队伴随邻车减速':'车辆进入目标车道'):(zip?'车道末端等待':'各车保持原来的车道'),joint?green:gray)
+      else label(280,172,joint?'第二次换道进入专用道':'仍在中间车道',gray,14)
+    }
+    function lights(){
+      const white=kind==='white', two=kind==='green', ext=kind==='corridor'
+      const x=two?405:333,y=93
+      road(y-23,1)
+      function cross(cx,greenAt){
+        path('M'+cx+' 0V176',gray,52)
+        path('M'+cx+' 0V67M'+cx+' 119V176','#fff',2,{'stroke-dasharray':'9 8'})
+        path('M'+(cx-33)+' 73v39','#fff',4)
+        signal(cx-38,50,t=>white&&joint&&t>.28&&t<.83?'white':greenAt(t)?go:red)
+      }
+      if(two)cross(186,()=>true)
+      const greenTime=white?.46:two?.655:.60
+      cross(x,t=>ext?t<(joint?.93:.37):t>greenTime)
+      label(78,27,white?(joint?'领车带队':'按灯色通行'):ext?(joint?'延长绿灯':'不延长'):'按信号接近',gray)
+      if(white)vehicle(false,t=>[x,4+200*step(t,0,.405),90])
+      const pos=i=>t=>{
+        if(ext){
+          const d=250+(joint?412:274)*t-60*i
+          return [joint||i===0?d:Math.min(d,x-58-55*(i-1)),y]
+        }
+        const start=two?68:55
+        const stop=x-60-start
+        const x0=start+stop*step(t,.01,greenTime-.12)+181*step(t,greenTime+.01,1)
+        const x1=start+(white?469:two?422:371)*t
+        return [(joint?x1:x0)-61*i,y]
+      }
+      if(joint)link(()=>[x-38,39],pos(0),32)
+      for(let i=0;i<(ext?5:white?2:1);i++)vehicle(white?i===0:ext||two||joint,pos(i))
+      label(two?81:130,150,joint?(ext?'信号延长，队尾通过':white?'白相位引导跟车':'减少停车等待'):(ext?'红灯截断车队':'停车等待放行'),joint?green:gray)
+    }
+    function dispatch(){
+      road(62,1)
+      path('M270 45H560M270 125H560','#9dc9da',11)
+      label(413,24,'跨桥路段',blue)
+      label(115,24,'任务出发区')
+      for(let i=0;i<5;i++)vehicle(i%2===1,t=>[224-73*i+290*(joint?Math.max(0,t-.16*i):t),85],'truck')
+      label(280,159,joint?'到桥时间分散':'同一时段到达桥头',joint?green:gray)
+    }
+    // 两侧使用相同时间轴。标注跟随下方的三个动作阶段切换。
+    function phase(x,y,words,color=green){
+      const text=label(x,y,'',color)
+      let current=-1
+      listeners.push(t=>{
+        const i=Math.min(words.length-1,Math.floor(t*words.length))
+        if(i!==current){current=i;text.textContent=words[i]}
+      })
+    }
+    function wire(from,to,top,active=()=>true,color=blue){
+      const line=path('',color,2.3,{'stroke-dasharray':'6 5'})
+      const tip=node(svg,'circle',{r:3.7,fill:color})
+      listeners.push(t=>{
+        const show=active(t)
+        line.setAttribute('opacity',show?1:0)
+        tip.setAttribute('opacity',show?1:0)
+        if(!show)return
+        const [x,y]=from(t),[u,v]=to(t)
+        line.setAttribute('d','M'+x+' '+y+'V'+top+'H'+u+'V'+v)
+        line.setAttribute('stroke-dashoffset',-t*130)
+        tip.setAttribute('cx',x+(u-x)*(t*5%1))
+        tip.setAttribute('cy',top)
+      })
+    }
+    function slot(pos){
+      const outline=box(-29,-16,58,32,'none',5)
+      for(const [k,v] of Object.entries({stroke:'#adffe3','stroke-width':2,'stroke-dasharray':'7 4'}))outline.setAttribute(k,v)
+      listeners.push(t=>{
+        const [x,y,opacity=1]=pos(t)
+        outline.setAttribute('transform','translate('+x+' '+y+')')
+        outline.setAttribute('opacity',opacity)
+      })
+    }
+    function cruiseCutIn(){
+      road(43,2)
+      const leader=t=>[359+154*t,112], follower=t=>[66+154*t-26*step(t,.49,.94),112]
+      const intruder=t=>{
+        const f=step(t,.20,.61)
+        return [218+133*t,66+46*f,18*Math.sin(Math.PI*f)]
+      }
+      if(joint)wire(leader,follower,36,t=>t<.60)
+      const radar=path('', '#b6ffea',3,{'stroke-dasharray':'5 4'})
+      listeners.push(t=>{
+        const [x]=follower(t)
+        const end=t<.52?leader(t)[0]-32:intruder(t)[0]-21
+        radar.setAttribute('d','M'+(x+31)+' 112H'+end)
+      })
+      vehicle(true,leader,'truck')
+      vehicle(true,follower,'truck',t=>t>.53&&t<.75)
+      vehicle(false,intruder)
+      label(280,23,joint?'蓝线传送原领车状态，绿线为雷达测距':'绿线为雷达测距',joint?blue:gray)
+      phase(280,163,joint?['定位与雷达距离一致','雷达发现更近的车辆','退出协同，改跟插入车']:['雷达锁定前方卡车','插入车进入本车道','普通巡航改跟插入车'])
+    }
+    function truckProtocol(){
+      road(65,1)
+      const a=t=>[333+153*t,88]
+      const b=t=>[75+153*t+(joint?81-48*step(t,.62,.99):81*step(t,.23,.93)),88]
+      wire(b,a,42,t=>joint?t<.39:t<.43)
+      wire(a,b,53,t=>joint?t<.39:t>=.33)
+      label(97,26,'品牌 B · 后车')
+      label(463,26,'品牌 A · 前车')
+      const status=label(280,26,'',joint?'#a4412e':blue)
+      const range=path('', '#afffdd',2.5,{'stroke-dasharray':'6 4'})
+      listeners.push(t=>{
+        const [x]=b(t),[y]=a(t)
+        range.setAttribute('d','M'+(x+33)+' 88H'+(y-33))
+        const text=joint?(t<.39?'周期消息':t<.64?'消息中断':'超过 150 毫秒'):(t<.33?'请求加入':t<.66?'同意加入':'每秒 20 次')
+        if(status.textContent!==text)status.textContent=text
+      })
+      vehicle(true,a,'truck')
+      vehicle(true,b,'truck')
+      phase(280,146,joint?['按协议交换相邻车辆状态','等待相邻车辆恢复通信','超过时限，两车解除编队关系']:['后车向开放入队的前车申请','核对位置、车长与雷达距离','确认队内位置，保持至少 1.5 秒时距'])
+    }
+    function slope(){
+      const curve='M0 113H97C179 113 178 56 276 56S387 113 468 113H560'
+      path(curve,gray,45)
+      const track=path(curve,'#d8e4e8',1.6,{'stroke-dasharray':'13 9'})
+      const length=track.getTotalLength()
+      const ahead=joint?path(curve,'#8ef5da',5):null
+      if(joint)ahead.setAttribute('stroke-dasharray','126 '+length)
+      const pos=t=>{
+        const d=42+(length-84)*t+(joint?12*Math.sin(2*Math.PI*t):0)
+        const a=track.getPointAtLength(d-2),b=track.getPointAtLength(d+2)
+        if(ahead)ahead.setAttribute('stroke-dashoffset',-d)
+        return [(a.x+b.x)/2,(a.y+b.y)/2,Math.atan2(b.y-a.y,b.x-a.x)*180/Math.PI]
+      }
+      vehicle(true,pos,'truck')
+      label(280,22,joint?'提前读取前方约 2 公里的坡度与限速':'保持设定车速',joint?blue:gray)
+      phase(280,161,joint?['入坡前规划动力与挡位','将上坡和下坡一起考虑','随位置更新目标车速和挡位']:['按当前车速巡航','车速下降后增加动力','下坡提速后修正车速'])
+    }
+    function extension(){
+      road(70,1)
+      path('M366 35V143',gray,60)
+      path('M366 36V70M366 116V143','#fff',2,{'stroke-dasharray':'8 8'})
+      path('M329 76V110','#fff',4)
+      signal(327,49,t=>t<(joint?.99:.45)?go:red)
+      label(280,22,'信号机收到车队状态消息',blue)
+      const pos=i=>t=>{
+        const start=217-83*i
+        if(joint||!i)return [start+373*t,93]
+        const s=clamp((t-.29)/.35)
+        return [start+373*Math.min(t,.29)+65.275*(2*s-s*s),93]
+      }
+      for(let i=0;i<3;i++){
+        if(i)wire(pos(i),()=>[327,48],33,t=>t<.34)
+        vehicle(true,pos(i),'car',t=>!joint&&i&&t>.29&&t<.64)
+      }
+      phase(209,154,joint?['车队接近路口','信号机延长绿灯','队尾随前车通过']:['车队接近路口','维持原定绿灯结束时间','后两辆停车等待下一次绿灯'])
+    }
+    // 观察范围随试验车移动。两个视图展示同一趟试验的前、后车流。
+    function onBoard(){
+      road(58,1)
+      const ref=t=>[(joint?351:46)+137*t-19*step(t,.32,.87),81]
+      const band=box(0,54,0,54,'#0c5c6355')
+      const brace=path('',blue,2)
+      const mark=label(0,34,'试验车',green)
+      listeners.push(t=>{
+        const x=ref(t)[0]
+        const from=joint?x-26-100-207*step(t,.27,.97):x+26
+        const to=joint?x-26:x+337
+        band.setAttribute('x',from);band.setAttribute('width',to-from)
+        brace.setAttribute('d','M'+from+' 48V40H'+to+'V48')
+        mark.setAttribute('x',x)
+      })
+      for(let i=1;i<=4;i++){
+        const start=joint?351-i*74:46+20+i*74
+        const lag=joint?.32+.055*i:.08-.015*i
+        vehicle(false,t=>[start+137*t-(joint?19:40)*step(t,lag,lag+(joint?.46:.39)),81],'car',
+          t=>t>lag+.04&&t<lag+(joint?.24:.29))
+      }
+      vehicle(true,ref,'car',t=>t>.4&&t<.6)
+      label(280,131,joint?'每次都从车尾向后累计':'基准范围从车头向前 1,400 米',blue)
+      label(280,159,joint?'比较 200 米至 1,400 米内的车速方差':'道路摄像机记录轨迹，不下发指令',gray)
+    }
+    function threeLanes(){
+      road(34,3)
+      const c=i=>t=>[(joint?306:88)+156*t-25*step(t,.21,.85),57+i*46]
+      label(280,23,'中心每 2 秒向三辆受控车发送速度建议',blue)
+      for(let i=0;i<3;i++){
+        const y=57+i*46
+        const x0=joint?72:318
+        const probe=t=>[x0+156*t-(joint?23*step(t,.36,.96):38*step(t,.08,.48)-19*step(t,.61,.99)),y]
+        const obs=joint?i!==1:i===1
+        if(obs) {
+          vehicle(false,probe,'car',t=>joint?t>.5&&t<.68:t>.12&&t<.42)
+          const name=label(0,y+6,joint?i?'P2':'P1':'P0','white')
+          listeners.push(t=>name.setAttribute('x',probe(t)[0]+(joint?-43:43)))
+        }
+        wire(()=>[joint?256:54,31],c(i),31,t=>t<.81)
+        vehicle(true,c(i),'car',t=>t>.32&&t<.61)
+      }
+    }
+    function fleetAdvice(){
+      road(63,1)
+      const front=t=>[392+181*t-57*step(t,.30,.84),86]
+      const trial=t=>[260+181*t-(joint?53*step(t,.04,.90):57*step(t,.51,.97)),86]
+      const info=joint?'当前位置的目标速度':'原厂巡航'
+      label(280,23,info,joint?blue:gray)
+      if(joint){
+        wire(()=>[280,28],trial,44,()=>true)
+        path('M222 58V114M376 58V114','#dce8ec',2,{'stroke-dasharray':'6 4'})
+      }
+      const radar=path('','#bcffe3',2.5,{'stroke-dasharray':'6 4'})
+      listeners.push(t=>radar.setAttribute('d','M'+(trial(t)[0]+21)+' 86H'+(front(t)[0]-21)))
+      vehicle(false,front,'car',t=>t>.39&&t<.7)
+      vehicle(true,trial,'car',t=>joint?t>.24&&t<.45:t>.6&&t<.85)
+      for(let i=1;i<=2;i++)vehicle(false,t=>[trial(t)[0]-i*95+8*step(t,.44,.84),86])
+      phase(280,148,joint?['路段平均速度与车辆位置匹配','按位置读取目标速度','前车更慢时优先跟车']:['只看前车和本车状态','车距缩小时调速','保持与前车的间隔'])
+    }
+    function modelResponse(){
+      road(58,1)
+      // 两侧的领车执行同一减速轨迹，后车分别按模型和驾驶员反应调整间隔。
+      const distance=(t,lag)=>{
+        const u=Math.max(0,t-.08-lag)
+        return 200*t-40*(u<.38?u*u/.76:u-.19)
+      }
+      const base=t=>358+distance(t,0)
+      vehicle(true,t=>[base(t),81],'car',t=>t>.09&&t<.42)
+      for(let i=1;i<=4;i++){
+        const lag=.045*i
+        const offset=t=>joint?32*step(t,.17+lag,.54+lag)-25*step(t,.63+lag*.6,.97+lag*.1):0
+        vehicle(false,t=>[358-76*i+distance(t,lag)-offset(t),81],
+          'car',t=>t>.09+lag&&t<.42+lag)
+      }
+      label(280,32,'协同车从 100 降至 80 公里/小时',blue)
+      phase(280,145,joint?['司机自己选择跟车距离','司机放大间距','部分司机重新加速']:['后车按跟驰模型行驶','后车依次降低车速','车列逐渐稳定'])
+    }
+    function prediction(){
+      road(68,1)
+      const pos=i=>t=>{
+        const delay=.045*i
+        const change=joint&&i>=3?21:34
+        return [445-51*i-(i>=3?15:0)+124*t-change*step(t,.02+delay,.53+delay),91]
+      }
+      label(280,21,joint?'用前 1 秒轨迹预测未来 2.5 秒':'前导车减速，影响向后传递',joint?blue:gray)
+      if(joint)for(const i of [3,6])wire(()=>[280,27],pos(i),35)
+      for(let i=0;i<=8;i++){
+        const controlled=joint&&(i===3||i===6)
+        vehicle(controlled,pos(i),'car',t=>t>.09+.045*i&&t<(controlled?.26:.38)+.045*i)
+        const mark=label(0,137,i?String(i):'前导',controlled?green:gray,16)
+        listeners.push(t=>mark.setAttribute('x',pos(i)(t)[0]))
+      }
+      label(280,164,joint?'两辆车只执行第一步，随新观测重算':'跟随车从前向后编号',joint?green:gray,16)
+    }
+    // FHWA 试验的入口在行驶方向左侧。两组的车队、空隙、转向责任完全相同。
+    function mergeAssist(){
+      box(0,35,560,99,gray)
+      path('M398 35H560V87H507Q463 35 398 35','#f6fafb',1,{'fill':'#f6fafb'})
+      path('M0 39H398Q461 39 505 91H560M0 130H560','#e7f2f7',1.7)
+      path('M0 84H430','#fff',1.8,{'stroke-dasharray':'14 9'})
+      const gap=t=>111+380*t
+      const start=joint?.535:.605, end=start+.29
+      const ramp=t=>{
+        const u=clamp((t-start)/(end-start))
+        const offset=65*(1-step(t,joint?.04:.175,start))
+        const angle=Math.atan2(52*6*u*(1-u),380*(end-start))*180/Math.PI
+        return [gap(t)-offset,58+52*ease(u),angle]
+      }
+      slot(t=>[gap(t),110,1-step(t,start,end)])
+      const guide=path('','#bffce8',2,{'stroke-dasharray':'5 4'})
+      listeners.push(t=>{
+        const [x,y]=ramp(t)
+        guide.setAttribute('d','M'+x+' '+(y+10)+'L'+gap(t)+' 110')
+        guide.setAttribute('opacity',1-step(t,start,end))
+      })
+      for(const d of [-204,-68,68,204])vehicle(true,t=>[gap(t)+d,110])
+      vehicle(false,ramp)
+      label(111,23,'左侧匝道 →')
+      label(429,23,joint?'系统控制加减速':'司机控制加减速',joint?green:blue)
+      phase(280,161,['主线车队时距均为 1.1 秒',joint?'系统自动对准车隙、匹配车速':'司机自行对准车隙、匹配车速','司机观察后转向并入车队'])
+    }
+    function rampStudy(){
+      const hint=kind==='smart-road', chase=kind==='merge-road', three=kind==='cloud-human-merge'
+      const y=hint?77:58, h=142-y
+      road(y-23-(hint?46:0),hint?2:1)
+      const curve='M0 142H178C244 142 310 '+y+' 376 '+y+'H560'
+      path(curve,gray,43)
+      path('M0 123H178C238 123 250 '+(y+19)+' 345 '+(y+19),'#e7f2f7',1.7,{'stroke-dasharray':'12 9'})
+      path('M0 161H178C244 161 310 '+(y+19)+' 376 '+(y+19)+'H560','#e7f2f7',1.6)
+      function at(x){
+        const u=clamp((x-178)/198)
+        return [x,142-h*ease(u),-Math.atan2(6*u*(1-u)*h,198)*180/Math.PI]
+      }
+      if(hint){
+        const pos=t=>{
+          const u=joint?clamp((t-.23)/.41):0
+          return [117+329*t-(joint?0:48*step(t,.20,.68)),y-46*ease(u),-Math.atan2(276*u*(1-u),135)*180/Math.PI]
+        }
+        vehicle(false,pos,'car',t=>!joint&&t>.27&&t<.55)
+        vehicle(false,t=>at(65+352*t-(joint?0:81*step(t,.17,.71))))
+        phase(434,144,joint?['提示向左换道','司机移入左道','完成换道，计为遵从']:['提示右道限速','司机留在右道','只减速，未计为遵从'])
+        return
+      }
+      if(chase){
+        const tail=t=>[92+372*t,y]
+        const depart=joint?.17:.19
+        const ramp=t=>{
+          const dt=Math.max(0,t-depart)
+          const accel=dt<.15?dt*dt/.30:dt-.075
+          return at(70+433*accel)
+        }
+        if(joint)wire(()=>[192,30],ramp,31,t=>t<.78)
+        vehicle(true,tail)
+        vehicle(true,t=>[175+372*t,y])
+        vehicle(false,ramp)
+        label(280,21,joint?'路侧每秒发送 10 次速度指令':'放行后由司机控制油门和制动',joint?blue:gray)
+        phase(433,142,['等待主线车队','驶向队尾','计时至追上队尾'])
+        return
+      }
+      const lead=t=>[201+342*t,y]
+      const rear=t=>[95+352*t-80*step(t,joint?.025:.245,joint?.82:.655),y]
+      const ramp=t=>at(125+320*t)
+      if(three)vehicle(false,lead)
+      if(!three){
+        const pairLine=path('',joint?blue:gray,2,{'stroke-dasharray':'5 4'})
+        listeners.push(t=>{
+          const a=rear(t), b=ramp(t)
+          pairLine.setAttribute('d','M'+a[0]+' '+(a[1]+14)+'L'+b[0]+' '+(b[1]-14))
+          pairLine.setAttribute('opacity',1-step(t,.36,.52))
+        })
+      }
+      if(joint){
+        if(three)wire(()=>[268,26],lead,30)
+        wire(()=>[268,26],rear,30)
+        wire(()=>[268,26],ramp,30)
+      }else if(three)wire(()=>[268,26],ramp,30,t=>t<.30)
+      vehicle(false,rear,'car',t=>joint?t>.26&&t<.52:t>.31&&t<.59)
+      vehicle(false,ramp)
+      label(280,20,three?(joint?'云端为三辆车分别计算建议车速':'匝道车只在相遇前接收提示'):
+        (joint?'双方交换计划，司机决定是否采纳':'两名司机自行判断车隙'),joint?blue:gray)
+      phase(436,139,three?(joint?['三车持续接收建议','主线后车提前留隙','司机按建议汇入']:['匝道车接收提示','提示已关闭','司机自己完成汇入']):
+        (joint?['预计同时到达','建议匝道车先行','两名司机调速']:['两车接近合流点','主线司机减速','匝道车先行']))
+    }
+    // 按车辆实际到达的横坐标切换车道，避免追随前车的车辆在汇入前横移。
+    function slideInto(x,start,end) {
+      const u=clamp((x-start)/(end-start))
+      return [x,111-46*ease(u),-Math.atan(276*u*(1-u)/(end-start))*180/Math.PI]
+    }
+    function flowMerge(){
+      road()
+      path('M275 134Q348 134 414 88H560V134Z','#f6fafb',1,{fill:'#f6fafb'})
+      path('M275 134Q348 134 414 88H560','#cedfe9',2)
+      label(66,26,'主线')
+      label(501,122,'合流点',blue)
+      vehicle(true,t=>[259+317*t,65])
+      for(const x of [152,45])
+        vehicle(true,t=>[x+317*t-(joint?102:40)*step(t,0,.65),65],'car',t=>t<.56)
+      vehicle(true,t=>slideInto(187+317*t,254,374))
+      vehicle(true,t=>slideInto(104+317*t+(joint?11:-46)*step(t,.12,.61),248,371),'car',
+              t=>!joint&&t>.18&&t<.53)
+      phase(290,26,joint?['选择让行车','让行车扩大间隙','一段空隙容纳两辆车']:['各车自行并线','主线后车减速','第二辆车等待下一个空隙'],joint?green:gray)
+      label(129,160,joint?'匝道车辆组队':'匝道车辆分开汇入')
+    }
+    function workZone(){
+      road()
+      path('M398 134L466 88H560V134Z','#fff',1,{fill:'#fbe5c9'})
+      for(let i=0;i<4;i++)path('M'+(401+19*i)+' '+(124-13*i)+'l-5 10h10Z','#ac551a',1,{fill:'#ff9830'})
+      label(509,120,'施工区','#903e13')
+      label(73,26,'开放车道')
+      const start=joint ? .01 : .28, end=joint ? .55 : .81
+      vehicle(true,t=>[246+322*t,65])
+      vehicle(true,t=>[150+322*t-53*step(t,start,end),65],'car',t=>t>start&&t<end)
+      vehicle(true,t=>[54+322*t-93*step(t,start,end),65],'car',t=>t>start&&t<end)
+      vehicle(true,t=>slideInto(164+329*t,293,407))
+      vehicle(true,t=>slideInto(71+322*t-43*step(t,start,end),287,402),'car',t=>t>start&&t<end)
+      phase(308,26,joint?['两列车拉开距离','在原车道内错位','轮流并入左侧车道']:['两列车驶向封闭点','接近末端开始让行','减速后交替并线'],joint?green:gray)
+      label(181,160,joint?'先调速，再并线':'接近末端才调整间距')
+    }
+    function detour(){
+      road(45,1)
+      const branch='M0 68H117C178 68 170 145 257 145H361C443 145 429 68 517 68H560'
+      path(branch,gray,39)
+      path(branch,'#ddebf2',1.6,{'stroke-dasharray':'12 10'})
+      const route=path(joint?branch:'M0 68H560',joint?'#81f0cd':'#f5d596',4)
+      for(let i=0;i<4;i++)vehicle(false,t=>[209+i*62+79*t,68],'car',t=>t>.14&&t<.53)
+      const follow=t=>{
+        const d=joint?37+397*t:37+79*t+95*(1-(1-clamp(t/.49))**2)
+        const a=route.getPointAtLength(d-1),b=route.getPointAtLength(d+1)
+        return [(a.x+b.x)/2,(a.y+b.y)/2,Math.atan2(b.y-a.y,b.x-a.x)*180/Math.PI]
+      }
+      vehicle(false,follow)
+      label(280,24,'流量与通行能力之比超过 95%',blue)
+      label(292,110,joint?'导航推荐支路':'原路排队',joint?green:gray,16)
+      label(78,152,joint?'接受绕行':'未绕行',joint?green:gray)
+    }
+
+
+    box(0,0,560,176,'#f6fafb')
+    const scenes={
+      ring:oscillation,zone:oscillation,damp:oscillation,
+      zip:lanes,change:lanes,cut:lanes,form:lanes,weave:lanes,hov:lanes,bus:lanes,
+      green:lights,corridor:lights,eco:lights,white:lights,
+      follow:row,vad:row,freight:row,dispatch,
+      slot:merge,batch:merge,sense:merge,yield:merge,
+      umneo:cruiseCutIn,ensemble:truckProtocol,pcc:slope,arterial:extension,
+      'local-i24':onBoard,i66:threeLanes,circles:fleetAdvice,
+      'human-response':modelResponse,'deep-lcc':prediction,assist:mergeAssist,
+      'smart-road':rampStudy,'driver-loop':rampStudy,'cloud-human-merge':rampStudy,'merge-road':rampStudy,
+      'flow-merge':flowMerge,'zone-rl':workZone,
+      milan:detour
+    }
+    scenes[kind]()
+    return t=>listeners.forEach(update=>update(t))
+  }
+
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
+  for (const figure of root.querySelectorAll('.coord-play')) {
+    const pair = figure.querySelector('.road-pair')
+    const screens = [...pair.querySelectorAll('svg')].map((svg,i)=>paint(svg,figure.dataset.kind,i===1))
+    const steps = [...figure.querySelectorAll('.coord-stages li')]
+    const toggle = figure.querySelector('.toggle')
+    const duration = steps.length * 2200
+    const cycle = duration + 650  // 保留末帧，方便比较两侧结果。
+    let playing = !reducedMotion.matches, visible = false
+    let frame = null, previous = null, elapsed = 0, stage = -1
+
+    function draw() {
+      const t = Math.min(1,elapsed/duration)
+      screens.forEach(render=>render(t))
+      const index = Math.min(steps.length-1,Math.floor(t*steps.length))
+      if (index !== stage) {
+        steps.forEach((step,i)=>step.classList.toggle('now',i===index))
+        stage = index
+      }
+    }
+    function tick(now) {
+      // 从第一帧开始计时，避免混用事件时刻和浏览器的帧时间。
+      if (previous !== null) elapsed = (elapsed + Math.max(0,now-previous)) % cycle
+      previous = now
+      draw()
+      frame = requestAnimationFrame(tick)
+    }
+    function sync() {
+      if (frame !== null) cancelAnimationFrame(frame)
+      previous = null
+      frame = playing && visible && !document.hidden ? requestAnimationFrame(tick) : null
+      toggle.textContent = playing ? '暂停' : elapsed ? '继续' : '播放'
+    }
+    toggle.addEventListener('click',()=>{
+      playing = !playing
+      sync()
+    })
+    figure.querySelector('.reset').addEventListener('click',()=>{
+      elapsed = 0
+      playing = true
+      draw()
+      sync()
+    })
+    document.addEventListener('visibilitychange',sync)
+    const observer = new IntersectionObserver(entries=>{
+      visible = entries[entries.length-1].isIntersecting
+      sync()
+    })
+    draw()
+    observer.observe(pair)
+  }
+})()
+</script><script>
+    for(const plot of document.querySelectorAll('.behavior-section figure')){
+      const cells=plot.querySelectorAll('.rate-values b')
+      for(const p of plot.querySelectorAll('.probe')){
+        const show=()=>{
+          if(p.classList.contains('active'))return
+          plot.querySelector('.probe.active').classList.remove('active')
+          p.classList.add('active')
+          p.dataset.values.split('|').forEach((v,i)=>cells[i].textContent=v)
+        }
+        for(const event of ['pointermove','focus','click'])p.addEventListener(event,show)
+      }
+    }
+    </script></div></article></main></div>
+</body>
+</html>

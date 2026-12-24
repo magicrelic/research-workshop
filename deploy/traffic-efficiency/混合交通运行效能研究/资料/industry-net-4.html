@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>交通信息上车 | 智驾渗透率对交通系统运行效率的影响</title>
+<link rel="icon" href="assets/brand.svg">
+<link rel="stylesheet" href="assets/reader.5a52e34178d9.css"><link rel="stylesheet" href="assets/chapters.a76c4069eb9e.css"><link rel="stylesheet" href="assets/industry-style.77f4820b737a.css">
+<script defer src="assets/reader.36a69a1dcf59.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><a class="brand" href="index.html"><img src="assets/brand.svg" width="32" height="32" alt="">智驾渗透率对交通系统运行效率的影响</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="contents">目录</button></header>
+<div class="shell"><aside id="contents"><nav aria-label="研究目录"><ul class="groups"><li><a class="group" href="index.html">第一章　调研框架</a></li><li><a class="group" href="classification.html">第二章　智驾与网联</a><ul class="children"><li><a href="classification.html">2.1 智驾与网联的二维分类</a></li><li><a href="automation.html">2.2 智驾渗透率</a></li><li><a href="connectivity.html">2.3 网联渗透率</a></li><li><a href="interconnection.html">2.4 网联技术、标准与应用</a></li></ul></li><li><a class="group" href="travel.html">第三章　需求侧</a><ul class="children"><li><a href="travel.html">3.1 出行需求</a></li><li><a href="empty.html">3.2 空驶需求</a></li></ul></li><li><a class="group" href="behavior.html">第四章　运行侧</a><ul class="children"><li><a href="behavior.html">4.1 跟驰换道</a></li><li><a href="capacity.html">4.2 通行效率</a></li><li><a href="waves.html">4.3 交通流稳定性</a></li><li><a href="empirical.html">4.4 开源数据研析</a></li></ul></li><li><a class="group" href="cooperation.html">第五章　组织侧</a><ul class="children"><li><a href="cooperation.html">5.1 交通协同概览</a></li><li><a href="control.html">5.2 智驾车辆协同</a></li><li><a href="mixed.html">5.3 混驾车辆协同</a></li><li><a href="lanes.html">5.4 混合交通流道路组织</a></li></ul></li><li><a class="group" href="scenes.html">第六章　典型交通场景下的效率影响</a><ul class="children"><li><a href="scenes.html#situations">6.1 典型交通场景与协同需求</a></li><li><a href="scenes.html#effects">6.2 不同场景下的协同效率</a></li></ul></li><li id="industry-nav"><a href="industry-av.html" class="group">第七章　智能驾驶</a></li><li><a href="industry-net.html" class="group" aria-current="page">第八章　车联网</a></li><li><a href="opportunities.html" class="group">第九章　深城交的介入机会</a></li><li><a class="group" href="balance.html">第十章　总结</a></li></ul></nav></aside>
+<main id="main" tabindex="-1" class="reading industry "><article>
+<header class="intro"><p class="location"><a href="industry-search.html">市场与技术调研</a>　/　<a href="industry-net.html">网联产业</a></p><h1>交通信息上车</h1><nav aria-label="产业专题" class="subnav"><a href="industry-net.html">总览</a><a href="industry-net-1.html">市场结构</a><a href="industry-net-2.html">终端和通信</a><a href="industry-net-3.html">车企云、座舱与地图</a><a href="industry-net-4.html" aria-current="page">交通信息上车</a><a href="industry-net-5.html">跨品牌互联</a><a href="industry-net-6.html">谁为服务付费</a></nav></header>
+<div class="body"><div class="see"><b>专题对照</b><div><a href="industry-traffic.html#case05">信号灯服务</a>　<a href="industry-traffic.html#case07">高速公路事件</a>　<a href="industry-traffic.html#case09">深圳项目</a>　<a href="industry-av-3.html#c3-4">车端如何决策</a></div></div><div class="material"><b>专题明细</b><a href="industry-net-4-data-1.html">交通信息应用 · 28</a><a href="industry-search.html">跨专题检索</a></div><div class="paths-nav"><a href="#topic-1">无锡的信号灯案例</a><a href="#topic-2">一盏灯可以有五种不同的作用</a><a href="#topic-3">施工、事故与队尾的时间链</a></div><figure class="routes"><h3>同一类信号信息，车端能做什么？</h3><div><a href="https://www.ford.com.cn/engineering/v2i/" rel="noopener noreferrer" target="_blank">福特在华车型</a><span>城市交通平台</span><span>商用 4G 网络</span><strong>车机显示灯态与绿波车速</strong></div><div><a href="https://bbs.xiaopeng.com/article/1843187" rel="noopener noreferrer" target="_blank">小鹏 P7i</a><span>高德导航服务</span><span>车机 4.3.0 更新</span><strong>倒计时与等待轮次提示</strong></div><div><a href="https://www.ruqimobility.com/news-center/details/102" rel="noopener noreferrer" target="_blank">广州如祺</a><span>路侧单元直连</span><span>后装终端与司机应用</span><strong>司机接收灯态及施工提示</strong></div><div><a href="https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202510/t20251022_4245476.html" rel="noopener noreferrer" target="_blank">亦庄测试车</a><span>信号、排队与本车状态</span><span>云端计算建议车速</span><strong>试验车辆执行调速</strong></div></figure><h2 id="topic-1">无锡的信号灯案例</h2>
+<p>国家数据局 2025 年案例将职责分为三层。无锡市交通集团旗下车联网产业发展集团承担基础设施投建运营，公安交管部门开放交通信号数据，车城智联承担数据运营。城市云控平台分别对接车企平台和图商平台，另有路侧设备直连。跨城案例列上海嘉定和浙江德清。<a class="source" href="https://www.nda.gov.cn/sjj/ywpd/szsh/0103/20250103144426074526375_pc.html" rel="noopener noreferrer" target="_blank" title="国家数据局 无锡交通信号数据授权运营（2025）">[1]</a></p>
+<p>中科创达披露的数字信号覆盖 <strong>4,200 余个路口</strong>，其中另一项业务指标为 <strong>2,675 个信号路口联网联控</strong>，接入车辆 <strong>超 5 万台</strong>。另列服务公交 2,655 辆、出租车 4,000 余辆、网约车万余辆。企业给出 95 分位时延不超过 500 毫秒，未按车厂、路口和交付链路分别列起止点。平台服务有阶梯价格和不同订阅模式，尚缺公开费率与结算单。<a class="source" href="https://www.thundersoft.com/news/wuxi-vehicle-road-cloud-2026/" rel="noopener noreferrer" target="_blank" title="中科创达分享无锡实践：车路云解锁可订阅、可运营的智慧交通新模式 | 中科创达 ThunderSoft">[2]</a></p>
+<h3 id="s33">以东风 S33 为线索分开核对实车和采购</h3>
+<p>中国信通院 2026 年 12 月《“十城十车”交通信息服务规模上车技术与应用实践》记录了量产准备过程。城市侧调整信号机程序、传输网关并核对路口车道与灯组关系。车端集成方向箭头、灯色、剩余时间，还要检查跳秒、提前归零、特殊灯态与驶离路口后如何退出。<a class="source" href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=30" rel="noopener noreferrer" target="_blank" title="中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 30 页">[3]</a> <a class="source" href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=31" rel="noopener noreferrer" target="_blank" title="中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 31 页">[4]</a></p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>2026 年时间</th>
+<th>采购主体与项目</th>
+<th>已知结果</th>
+<th>尚不能确认</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6 月 17 日</td>
+<td>东风研发总院，S33 车云协议开发</td>
+<td>国汽（北京）智能网联汽车研究院成交 11.66 万元。<a class="source" href="https://etp.dfmc.com.cn/jyxx/004002/004002004/20260617/8d52cc59-e825-4582-aea6-04fd48af2f7e.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-06-17 车路云一体化S33车路云车云协议开发成交结果公告">[5]</a></td>
+<td>车云协议与无锡信号数据字段是否一一对应</td>
+</tr>
+<tr>
+<td>6 月 30 日</td>
+<td>东风研发总院，S33 车路云应用平台外委</td>
+<td>批前公示拟由南斗六星承担。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014019/20260630/68f8e2fc-e406-415b-9a81-b7a1c39e7551.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-06-30 直接采购项目批前公示:车路云一体化S33车型应用平台软件外委开发项目">[6]</a></td>
+<td>最终成交、平台对外接口、运营责任</td>
+</tr>
+<tr>
+<td>11 月 25 日</td>
+<td>南斗六星，S33 RTK 4G TBOX PCBA 治具</td>
+<td>苏州德祥电子成交 3.18 万元。<a class="source" href="https://etp.dfmc.com.cn/jyxx/004002/004002004/20261125/bf352872-bb2d-44f0-b6de-0bf71cdb805f.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-11-25 S33 RTK 4G TBOX PCBA治具成交结果公告">[7]</a></td>
+<td>治具价格不能用作量产终端单价，不能由此认定全系通信制式</td>
+</tr>
+<tr>
+<td>12 月 8 日</td>
+<td>南斗六星，车路云一体化应用平台开发</td>
+<td>候选公示，第一候选为云控智行，报价 1,469,955 元。<a class="source" href="https://etp.dfmc.com.cn/jyxx/004002/004002001/20261124/2007a98e-b404-4451-bb76-de900b7cefe8.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-11-24 车路云一体化应用平台开发">[8]</a> <a class="source" href="https://etp.dfmc.com.cn/dongfeng/0825253f-678f-4207-987f-a901c3f9164a/c0b9ad2e-8a0f-48da-ac01-f6091fe669f9/%E6%88%90%E4%BA%A4%E5%80%99%E9%80%89%E4%BA%BA%E5%85%AC%E7%A4%BA.pdf#page=1" rel="noopener noreferrer" target="_blank" title="南斗六星 车路云一体化应用平台开发候选公示附件 · 第 1 页">[9]</a></td>
+<td>名称未写 S33，不能据此并入 6 月项目</td>
+</tr>
+<tr>
+<td>12 月 17 日</td>
+<td>东风奕派，S33-8155 适配</td>
+<td>拟由镁佳（北京）实施，基于既有项目适配，含测试与售后。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014003/20261217/8a8ef825-587c-416f-9c43-dc47df54ae5a.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-12-17 直接采购项目批前公示:S33-8155开发项目">[10]</a></td>
+<td>车机平台和驾驶控制之间的接口</td>
+</tr>
+<tr>
+<td>12 月 18 日</td>
+<td>东风奕派，S33 低配 L2 行泊小域控调整</td>
+<td>拟由杭州海康汽车技术适配，量产为计划。<a class="source" href="https://etp.dfmc.com.cn/tbgs/014003/20261218/9effc4a6-04c1-421d-8c2a-cc55be31b14b.html" rel="noopener noreferrer" target="_blank" title="东风采购 2026-12-18 直接采购项目批前公示:S33 L2智能驾驶方案采购">[11]</a></td>
+<td>该配置是否接收信号消息，谁批准车辆执行</td>
+</tr>
+</tbody>
+</table></div>
+<p>将这些材料连接起来，仍要有同一配置的接口字典、软件版本、路口验收记录和实际发布批次。仅靠项目名称不能把协议、平台、工装、座舱和驾驶域串成已上线的产品。</p>
+<h2 id="topic-2">一盏灯可以有五种不同的作用</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>车辆或项目</th>
+<th>信息路径</th>
+<th>可见动作和验证阶段</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>福特在华六款车型</td>
+<td>城市交通平台经商用 4G 接入适配车辆，可通过软件更新扩城</td>
+<td>无锡、长沙、广州、西安、武汉、南京部分路段显示灯态、提供绿波车速和起步提醒。按 2022 年当期公告记录。<a class="source" href="https://www.ford.com.cn/engineering/v2i/" rel="noopener noreferrer" target="_blank" title="福特车路协同-智能驾乘-福特汽车官方网站">[12]</a> <a class="source" href="https://www.ford.com.cn/newsroom/2022/20221226" rel="noopener noreferrer" target="_blank" title="六城覆盖 六款车型标配 福特车路协同落地武汉和南京 实现业内最大规模量产应用">[13]</a></td>
+</tr>
+<tr>
+<td>小鹏 P7i 与高德</td>
+<td>导航服务经车厂 4.3.0 更新进入车机</td>
+<td>倒计时、等待轮次，部分导航信息联动仪表。<a class="source" href="https://bbs.xiaopeng.com/article/1843187" rel="noopener noreferrer" target="_blank" title="P7i 4.3.0 更新说明 | 小鹏汽车 在线社区">[14]</a></td>
+</tr>
+<tr>
+<td>广州如祺运营车辆</td>
+<td>路侧单元直连后装车载终端，终端与司机应用交互</td>
+<td>如祺披露广州全市已部署 10,400 辆运营车，其中超九成属于如祺平台，列有灯态和施工提示。没有公布逐次接收成功率。<a class="source" href="https://www.ruqimobility.com/news-center/details/102" rel="noopener noreferrer" target="_blank" title="广州成为全国首个车联网常态化运营车辆规模破万城市，如祺出行贡献超九成">[15]</a></td>
+</tr>
+<tr>
+<td>北京亦庄测试车</td>
+<td>云端把信号、排队和本车状态合成建议车速，车端执行</td>
+<td>小规模实车与单车模式相比，测试路线全程不停车通过次数平均约增加 50%。观察单位是路线通过次数，无法换算为路口每小时通行量。<a class="source" href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=32" rel="noopener noreferrer" target="_blank" title="中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 32 页">[16]</a> <a class="source" href="https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202510/t20251022_4245476.html" rel="noopener noreferrer" target="_blank" title="两项车路云一体化功能完成小规模上车测试_创新展示_北京经济技术开发区">[17]</a></td>
+</tr>
+<tr>
+<td>长沙智慧公交</td>
+<td>路侧获得公交位置与速度，同信号控制系统联动</td>
+<td>调整放行条件，控制对象为信号灯。<a class="source" href="https://jtt.hunan.gov.cn/jtt/xxgk/gzdt/szdt1/202005/t20200506_12029132.html" rel="noopener noreferrer" target="_blank" title="全国首条智慧公交在长沙首发 - 湖南省交通运输厅">[18]</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>百度的公开产品资料还分开了两种数据来源，一种利用大范围交通数据推算，一种接入地区实时信号。辨认具体路口采用哪一路，需要图商数据源标记、更新时间和方向匹配记录。<a class="source" href="https://cloud.baidu.com/solution/vehicle.html" rel="noopener noreferrer" target="_blank" title="车路协同 TLI 数据服务解决方案-百度智能云">[19]</a> <a class="source" href="https://lbsyun.baidu.com/docs/webapi?title=lamp_service%2Fcountlight%2Fbase" rel="noopener noreferrer" target="_blank" title="服务概览 | 红绿灯倒计时 | 百度地图开放平台文档中心">[20]</a></p>
+<h2 id="topic-3">施工、事故与队尾的时间链</h2>
+<ol>
+<li><strong>哪一步生成事件。</strong> 南京案例由交管通知地图公司标注施工。深圳的申报数据经交通信息汇聚平台向车企更新。北京六环等试点还涉及把公路桩号转换为地图位置。三种流程分别要核对报送时间、实际起止时间和占用车道。<a class="source" href="https://www.njzf.gov.cn/pajs/201811/t20181115_2088602.html" rel="noopener noreferrer" target="_blank" title="南京交警推动交通治理水平现代化">[21]</a> <a class="source" href="https://www.sutpc.com/cn/news/77.html" rel="noopener noreferrer" target="_blank" title="深圳智能网联汽车“踩油门”-深城交">[22]</a> <a class="source" href="https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_12214105.html" rel="noopener noreferrer" target="_blank" title="智能驾驶商业化落地再提速，深圳发布“车路云一体化”系列成果-深圳政府在线_深圳市人民政府门户网站">[23]</a> <a class="source" href="https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202311/t20231129_3320444.html" rel="noopener noreferrer" target="_blank" title="本市试点高速公路标志标线数字化 占路施工信息将及时提示司机_信息提示_首都之窗_北京市人民政府门户网站">[24]</a></li>
+<li><strong>从哪里传到车上。</strong> 贵州 G69 试验由应急调度系统经车企云向一汽奥迪 Q5L 传输，披露端到端约 1 秒。山东高速试验从多车急减速等识别异常，经地图向后车预警。后者披露了测试提醒距离，未给出持续跟踪队尾位置的误差分布。<a class="source" href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=33" rel="noopener noreferrer" target="_blank" title="中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 33 页">[25]</a> <a class="source" href="https://www.mem.gov.cn/xw/yjglbgzdt/202509/t20250928_560012.shtml" rel="noopener noreferrer" target="_blank" title="中国安科院联合高德发布“鹰眼守护” 科技赋能公路重大突发事件高效应急--中华人民共和国应急管理部">[26]</a></li>
+<li><strong>接收后谁动作。</strong> 北京亦庄的障碍物测试中，前车驶离露出静止障碍，云端风险信息比本车独立感知早约 1 秒，车端结合自身判断再制动。这 1 秒衡量风险发现提前量，与上一项的消息传递耗时不同。<a class="source" href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=34" rel="noopener noreferrer" target="_blank" title="中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 34 页">[27]</a> <a class="source" href="https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202510/t20251022_4245476.html" rel="noopener noreferrer" target="_blank" title="两项车路云一体化功能完成小规模上车测试_创新展示_北京经济技术开发区">[17]</a></li>
+<li><strong>谁持续检查。</strong> 北京经开区 2025 年智能网联路口数据质量评价成交 390 万元，2026 年亦庄新城相关项目中标 412 万元。范围从信号灯和感知目标等质量测试，到另列事件、信控指标和效果评价。项目范围有变化，不能当作同一服务的单价上涨。<a class="source" href="https://kfqgw.beijing.gov.cn/zwgkkfq/zdlyxxgk/zfcg/202512/t20251202_4316881.html" rel="noopener noreferrer" target="_blank" title="经开区智能网联路口数据质量评价服务成交公告_政府采购_北京经济技术开发区">[28]</a> <a class="source" href="https://kfqgw.beijing.gov.cn/zwgkkfq/zdlyxxgk/zfcg/202611/t20261113_4944391.html" rel="noopener noreferrer" target="_blank" title="亦庄新城地区智能网联路口数据质量评价服务公开招标公告_政府采购_北京经济技术开发区">[29]</a> <a class="source" href="https://kfqgw.beijing.gov.cn/zwgkkfq/zdlyxxgk/zfcg/202612/t20261208_4975609.html" rel="noopener noreferrer" target="_blank" title="亦庄新城地区智能网联路口数据质量评价服务中标公告_政府采购_北京经济技术开发区">[30]</a></li>
+</ol>
+<p>中国信通院还记录了实际运维问题。交管平台用于控制的相位与驾驶人所在车道要持续对应，路口渠化和信号方案变化后还需重新校核。开通接口、修复现场数据、保障车端显示是三项不同工作，报告没有给出覆盖这些成本的统一车企付费价。<a class="source" href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=36" rel="noopener noreferrer" target="_blank" title="中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 36 页">[31]</a> <a class="source" href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=37" rel="noopener noreferrer" target="_blank" title="中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 37 页">[32]</a></p><section class="sources"><h2 id="sources">资料来源</h2><ol><li><a href="https://www.nda.gov.cn/sjj/ywpd/szsh/0103/20250103144426074526375_pc.html" rel="noopener noreferrer" target="_blank">国家数据局 无锡交通信号数据授权运营（2025）</a></li><li><a href="https://www.thundersoft.com/news/wuxi-vehicle-road-cloud-2026/" rel="noopener noreferrer" target="_blank">中科创达分享无锡实践：车路云解锁可订阅、可运营的智慧交通新模式 | 中科创达 ThunderSoft</a></li><li><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=30" rel="noopener noreferrer" target="_blank">中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 30 页</a></li><li><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=31" rel="noopener noreferrer" target="_blank">中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 31 页</a></li><li><a href="https://etp.dfmc.com.cn/jyxx/004002/004002004/20260617/8d52cc59-e825-4582-aea6-04fd48af2f7e.html" rel="noopener noreferrer" target="_blank">东风采购 2026-06-17 车路云一体化S33车路云车云协议开发成交结果公告</a></li><li><a href="https://etp.dfmc.com.cn/tbgs/014019/20260630/68f8e2fc-e406-415b-9a81-b7a1c39e7551.html" rel="noopener noreferrer" target="_blank">东风采购 2026-06-30 直接采购项目批前公示:车路云一体化S33车型应用平台软件外委开发项目</a></li><li><a href="https://etp.dfmc.com.cn/jyxx/004002/004002004/20261125/bf352872-bb2d-44f0-b6de-0bf71cdb805f.html" rel="noopener noreferrer" target="_blank">东风采购 2026-11-25 S33 RTK 4G TBOX PCBA治具成交结果公告</a></li><li><a href="https://etp.dfmc.com.cn/jyxx/004002/004002001/20261124/2007a98e-b404-4451-bb76-de900b7cefe8.html" rel="noopener noreferrer" target="_blank">东风采购 2026-11-24 车路云一体化应用平台开发</a></li><li><a href="https://etp.dfmc.com.cn/dongfeng/0825253f-678f-4207-987f-a901c3f9164a/c0b9ad2e-8a0f-48da-ac01-f6091fe669f9/%E6%88%90%E4%BA%A4%E5%80%99%E9%80%89%E4%BA%BA%E5%85%AC%E7%A4%BA.pdf#page=1" rel="noopener noreferrer" target="_blank">南斗六星 车路云一体化应用平台开发候选公示附件 · 第 1 页</a></li><li><a href="https://etp.dfmc.com.cn/tbgs/014003/20261217/8a8ef825-587c-416f-9c43-dc47df54ae5a.html" rel="noopener noreferrer" target="_blank">东风采购 2026-12-17 直接采购项目批前公示:S33-8155开发项目</a></li><li><a href="https://etp.dfmc.com.cn/tbgs/014003/20261218/9effc4a6-04c1-421d-8c2a-cc55be31b14b.html" rel="noopener noreferrer" target="_blank">东风采购 2026-12-18 直接采购项目批前公示:S33 L2智能驾驶方案采购</a></li><li><a href="https://www.ford.com.cn/engineering/v2i/" rel="noopener noreferrer" target="_blank">福特车路协同-智能驾乘-福特汽车官方网站</a></li><li><a href="https://www.ford.com.cn/newsroom/2022/20221226" rel="noopener noreferrer" target="_blank">六城覆盖 六款车型标配 福特车路协同落地武汉和南京 实现业内最大规模量产应用</a></li><li><a href="https://bbs.xiaopeng.com/article/1843187" rel="noopener noreferrer" target="_blank">P7i 4.3.0 更新说明 | 小鹏汽车 在线社区</a></li><li><a href="https://www.ruqimobility.com/news-center/details/102" rel="noopener noreferrer" target="_blank">广州成为全国首个车联网常态化运营车辆规模破万城市，如祺出行贡献超九成</a></li><li><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=32" rel="noopener noreferrer" target="_blank">中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 32 页</a></li><li><a href="https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202510/t20251022_4245476.html" rel="noopener noreferrer" target="_blank">两项车路云一体化功能完成小规模上车测试_创新展示_北京经济技术开发区</a></li><li><a href="https://jtt.hunan.gov.cn/jtt/xxgk/gzdt/szdt1/202005/t20200506_12029132.html" rel="noopener noreferrer" target="_blank">全国首条智慧公交在长沙首发 - 湖南省交通运输厅</a></li><li><a href="https://cloud.baidu.com/solution/vehicle.html" rel="noopener noreferrer" target="_blank">车路协同 TLI 数据服务解决方案-百度智能云</a></li><li><a href="https://lbsyun.baidu.com/docs/webapi?title=lamp_service%2Fcountlight%2Fbase" rel="noopener noreferrer" target="_blank">服务概览 | 红绿灯倒计时 | 百度地图开放平台文档中心</a></li><li><a href="https://www.njzf.gov.cn/pajs/201811/t20181115_2088602.html" rel="noopener noreferrer" target="_blank">南京交警推动交通治理水平现代化</a></li><li><a href="https://www.sutpc.com/cn/news/77.html" rel="noopener noreferrer" target="_blank">深圳智能网联汽车“踩油门”-深城交</a></li><li><a href="https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_12214105.html" rel="noopener noreferrer" target="_blank">智能驾驶商业化落地再提速，深圳发布“车路云一体化”系列成果-深圳政府在线_深圳市人民政府门户网站</a></li><li><a href="https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202311/t20231129_3320444.html" rel="noopener noreferrer" target="_blank">本市试点高速公路标志标线数字化 占路施工信息将及时提示司机_信息提示_首都之窗_北京市人民政府门户网站</a></li><li><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=33" rel="noopener noreferrer" target="_blank">中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 33 页</a></li><li><a href="https://www.mem.gov.cn/xw/yjglbgzdt/202509/t20250928_560012.shtml" rel="noopener noreferrer" target="_blank">中国安科院联合高德发布“鹰眼守护” 科技赋能公路重大突发事件高效应急--中华人民共和国应急管理部</a></li><li><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=34" rel="noopener noreferrer" target="_blank">中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 34 页</a></li><li><a href="https://kfqgw.beijing.gov.cn/zwgkkfq/zdlyxxgk/zfcg/202512/t20251202_4316881.html" rel="noopener noreferrer" target="_blank">经开区智能网联路口数据质量评价服务成交公告_政府采购_北京经济技术开发区</a></li><li><a href="https://kfqgw.beijing.gov.cn/zwgkkfq/zdlyxxgk/zfcg/202611/t20261113_4944391.html" rel="noopener noreferrer" target="_blank">亦庄新城地区智能网联路口数据质量评价服务公开招标公告_政府采购_北京经济技术开发区</a></li><li><a href="https://kfqgw.beijing.gov.cn/zwgkkfq/zdlyxxgk/zfcg/202612/t20261208_4975609.html" rel="noopener noreferrer" target="_blank">亦庄新城地区智能网联路口数据质量评价服务中标公告_政府采购_北京经济技术开发区</a></li><li><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=36" rel="noopener noreferrer" target="_blank">中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 36 页</a></li><li><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261214585329565224.pdf#page=37" rel="noopener noreferrer" target="_blank">中国信通院 “十城十车”交通信息服务规模上车技术与应用实践（2026年12月） · 第 37 页</a></li></ol></section><div class="foot"><a href="industry-search.html">全部数据与案例</a> · <a href="industry-av.html">智驾产业总览</a> · <a href="industry-net-5.html">下一专题　跨品牌互联</a></div></div></article></main></div>
+</body>
+</html>
