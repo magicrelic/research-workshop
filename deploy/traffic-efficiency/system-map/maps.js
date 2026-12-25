@@ -8,6 +8,7 @@ for(const [city,data] of Object.entries(maps)){
  const center=m.unproject(m.project(bounds.getNorthWest(),0).add(m.project(bounds.getSouthEast(),0)).divideBy(2),0);
  let z;
  function fit(){
+   m.setMinZoom(0);
    m.invalidateSize({pan:false});
    z=m.getBoundsZoom(bounds,true);
    m.setMinZoom(z).setMaxZoom(z+3).setView(center,z,{animate:false});
