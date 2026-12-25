@@ -125,6 +125,47 @@ figcaption{margin-top:10px;font-size:15px}
  .bars94{font-size:14px}
 }
 @media print{aside,.skip{display:none}main,.paper{padding:0;margin:0;max-width:none}*{print-color-adjust:exact}}
+/* 单车决策 */
+.ego-evidence{--warm:#aa4828;--car:#126891;--pale:#e7eff4}
+.ego-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;padding-top:22px;margin-top:24px;border-top:1px solid var(--rule)}
+.ego-pair figure{min-width:0;break-inside:avoid}
+.ego-pair h4{font-size:18px}
+.ego-pair .casehead{margin-bottom:12px}
+.ego-pair p{margin-top:10px;text-wrap:pretty}
+.ego-pair b{color:var(--blue);font-weight:650}
+.ego-pair a{color:var(--blue)}
+.ego-road{width:100%;height:auto;background:#f3f7f9;font-size:17px;fill:var(--ink)}
+.ego-road .hot{fill:var(--warm)}
+.ego-road .key{font-weight:650}
+.ego-time{list-style:none;padding:0;margin:0;display:grid;row-gap:6px;line-height:1.55}
+.ego-time li{display:grid;grid-template-columns:5.2em 1fr;position:relative;align-items:baseline;padding-left:21px}
+.ego-time li:before{content:"";position:absolute;top:.55em;left:2px;width:9px;height:9px;border-radius:50%;background:var(--car)}
+.ego-time li:not(:last-child):after{content:"";position:absolute;top:calc(.55em + 9px);bottom:calc(-.55em - 6px);left:6px;border-left:1px solid #8aadc0}
+.ego-time li:last-child:before{background:var(--warm)}
+.ego-time time{color:var(--blue);font-weight:600}
+.ego-data{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+.ego-data th,.ego-data td{padding:4px 6px;line-height:1.55;text-align:left;font-weight:400}
+.ego-data thead th{color:#456173;background:#eff4f7}
+.ego-data tbody th{padding-left:0}
+.ego-data tbody tr:hover{background:#f5f8fa}
+.ego-data td,.ego-data thead th:not(:first-child){text-align:right}
+.ego-data .amount{display:grid;grid-template-columns:1fr 3.5em;align-items:center;gap:5px}
+.ego-data .amount:before{content:"";height:10px;background:linear-gradient(to right,var(--tone,var(--car)) var(--n),var(--pale) var(--n))}
+.ego-data td:nth-child(2){--tone:#829fb2}
+.ego-data .emph{font-weight:650;color:var(--blue)}
+.ego-data .risk{color:var(--warm)}
+.ego-study .ego-data th,.ego-study .ego-data td{padding-top:6px;padding-bottom:6px}
+.ego-study .ego-data tr:nth-child(3) th,.ego-study .ego-data tr:nth-child(3) td{border-top:1px solid var(--rule)}
+.ego-study .ego-data .amount{grid-template-columns:1fr 4em}
+.ego-bars{margin-top:10px}
+.ego-bars .label{font-size:15px;font-weight:600;color:var(--ink);margin-top:12px}
+.ego-bars .line{display:grid;grid-template-columns:7em 1fr 4.6em;align-items:center;gap:8px;font-size:15px;text-align:right;line-height:2}
+.ego-bars .line span:first-child{text-align:left}
+.ego-bars .line i{height:11px;background:linear-gradient(to right,var(--tone,#829fb2) var(--n),var(--pale) var(--n))}
+.ego-bars .line:last-child{--tone:var(--car)}
+@media(max-width:1210px){.ego-pair{gap:20px}.ego-data td,.ego-data th{padding-inline:3px}.ego-pair .casehead{align-items:start;flex-direction:column}}
+@media(max-width:960px){.ego-pair{grid-template-columns:1fr}.ego-pair .casehead{flex-direction:row;align-items:baseline}}
+@media(max-width:490px){.ego-data{font-size:14px}.ego-data .amount,.ego-study .ego-data .amount{grid-template-columns:1fr;gap:0}.ego-data .amount:before{display:none}}
 </style>
 </head>
 <body>
@@ -225,6 +266,121 @@ figcaption{margin-top:10px;font-size:15px}
 <article class="qcase"><header class="casehead"><h4>效率 · 领克 900 绕行后难以并回</h4><time datetime="2025-08" title="新出行第 2 期路测发布月份">发布 2025.08</time></header><video aria-label="新出行第 2 期实测，第 26 段视频，4 倍速" controls="" controlslist="nodownload" height="404" loop="" muted="" playsinline="" poster="impact94/queue.webp" preload="none" src="impact94/queue.mp4" title="新出行第 2 期实测，第 26 段视频，4 倍速" width="720"></video><p><a href="https://www.xchuxing.com/article/156574" rel="noopener noreferrer" target="_blank" title="2025 年 8 月发布 · 新出行对测试行为的解读，画面为 4 倍速">领克 900 路测记录</a>显示，车辆绕过了正在等灯的车队。车队启动后，原车道可供并回的空隙缩小，驾驶人接管。</p></article>
 </div>
 <figure class="plots"><div class="plotgrid"><div class="stat"><div class="plotname">41 起典型辅助驾驶事故的失效类型</div><div aria-label="各类事故数量与占比" class="bars94" role="group"><div class="accent" title="静止或慢速目标识别失败，14 / 41 起"><span>静止或慢速目标识别失败</span><span aria-hidden="true" class="meter"><span style="--bar:85.3659%"></span></span><span class="qty">14 起</span><span class="pc">34.1%</span></div><div class="accent" title="动态目标误判或漏判，12 / 41 起"><span>动态目标误判或漏判</span><span aria-hidden="true" class="meter"><span style="--bar:73.1707%"></span></span><span class="qty">12 起</span><span class="pc">29.3%</span></div><div class="base" title="路径规划或控制逻辑错误，11 / 41 起"><span>路径规划或控制逻辑错误</span><span aria-hidden="true" class="meter"><span style="--bar:67.0732%"></span></span><span class="qty">11 起</span><span class="pc">26.8%</span></div><div class="base" title="除前三类以外的 4 起事故，按总数扣减"><span>其余案例</span><span aria-hidden="true" class="meter"><span style="--bar:24.3902%"></span></span><span class="qty">4 起</span><span class="pc">9.8%</span></div></div><p class="metric">感知识别失效占 <b>63.4%</b></p></div><div class="stat"><div class="plotname">深圳 7 款车路测中的 74 次接管</div><div aria-label="各场景接管次数与占比" class="bars94" role="group"><div class="accent" title="走错路，13 / 74 次"><span>走错路</span><span aria-hidden="true" class="meter"><span style="--bar:43.9189%"></span></span><span class="qty">13 次</span><span class="pc">17.6%</span></div><div class="accent" title="绕行，12 / 74 次"><span>绕行</span><span aria-hidden="true" class="meter"><span style="--bar:40.5405%"></span></span><span class="qty">12 次</span><span class="pc">16.2%</span></div><div class="accent" title="掉头，11 / 74 次"><span>掉头</span><span aria-hidden="true" class="meter"><span style="--bar:37.1622%"></span></span><span class="qty">11 次</span><span class="pc">14.9%</span></div><div class="base" title="避让，9 / 74 次"><span>避让</span><span aria-hidden="true" class="meter"><span style="--bar:30.4054%"></span></span><span class="qty">9 次</span><span class="pc">12.2%</span></div><div class="base" title="换道，6 / 74 次"><span>换道</span><span aria-hidden="true" class="meter"><span style="--bar:20.2703%"></span></span><span class="qty">6 次</span><span class="pc">8.1%</span></div><div class="base" title="信号灯，6 / 74 次"><span>信号灯</span><span aria-hidden="true" class="meter"><span style="--bar:20.2703%"></span></span><span class="qty">6 次</span><span class="pc">8.1%</span></div><div class="base" title="公交车道识别 1 次、左转 2 次、右转 2 次、窄道 4 次、可变车道识别 1 次、复杂路口 4 次、上下匝道 1 次、修路 1 次、可变车道 1 次"><span>其他场景</span><span aria-hidden="true" class="meter"><span style="--bar:57.4324%"></span></span><span class="qty">17 次</span><span class="pc">23.0%</span></div></div><p class="metric">走错路、绕行和掉头合计占 <b>48.6%</b></p></div></div><figcaption>各类事故数量按<a href="https://www.ctdsb.net/c1666_202507/2491317.html" title="中南大学、懂车帝《智能网联汽车辅助驾驶安全场景研究报告》，2025 年。占比只描述公开报道的典型案例。" rel="noopener noreferrer" target="_blank">中南大学与懂车帝</a>公布的典型案例占比反算。接管次数取自<a href="https://pdf.dfcfw.com/pdf/H3_AP202512171802397022_1.pdf#page=30" title="东吴证券深圳路测，2025 年 11 月，第 30–36 页。其余为避让 9 次、换道 6 次、信号灯 6 次及其他 17 次。" rel="noopener noreferrer" target="_blank">东吴证券</a> 2025 年 11 月深圳路测。</figcaption></figure>
+<div class="ego-evidence" id="single-decision">
+<div class="ego-pair">
+<figure>
+<header class="casehead"><h4>福特 Mach-E 检出前车，未触发紧急制动</h4><time datetime="2024-03-03">2024.03.03</time></header>
+<svg class="ego-road" viewBox="0 0 520 195" role="img" aria-label="费城事故车载记录。碰撞前0.4秒和0.2秒，系统分别测得前车距离15米和8米，对威胁的置信等级均为0，自动紧急制动需要达到5级。">
+<defs>
+<g id="sd-car">
+<rect x="-26" y="-13" width="52" height="26" rx="7" fill="currentColor" stroke="#fff" stroke-width="1.5"/>
+<path d="M-17-10L-12-8V8L-17 10ZM6-8L13-10V10L6 8Z" fill="#e3eff6"/><path d="M-8-10H3M-8 10H3" stroke="#c7dde6" stroke-width="2"/>
+<path d="M-24-9V-4M-24 4V9" stroke="#ffc3ab" stroke-width="2.5"/><path d="M23-9V-4M23 4V9" stroke="#fff" stroke-width="2.5"/>
+</g>
+</defs>
+<g text-anchor="middle">
+<text class="key" x="80" y="27" fill="#126891">碰撞前 0.4 秒</text>
+<text class="key" x="262" y="27" fill="#126891">前 0.2 秒</text>
+<text class="key hot" x="444" y="27">碰撞</text>
+<path d="M0 41H520V106H0Z" fill="#dce6eb"/>
+<path d="M0 45H520M0 102H520" stroke="#fff" stroke-width="3" stroke-dasharray="25 13"/>
+<path d="M104 74H416" stroke="#126891" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M208 68L219 74 208 80M385 68L396 74 385 80" fill="none" stroke="#126891" stroke-width="3"/>
+<use href="#sd-car" transform="translate(80 74)" color="#126891"/><use href="#sd-car" transform="translate(262 74)" color="#126891"/><use href="#sd-car" transform="translate(444 74)" color="#ad492a"/>
+<text x="80" y="130">距前车 15 米</text><text x="262" y="130">距前车 8 米</text><text x="444" y="130" class="hot">静止前车</text>
+</g>
+<path d="M20 144H500" stroke="#d2dfe5"/>
+<text x="23" y="176">威胁置信等级</text>
+<path d="M166 170H352" stroke="#bdcfd8" stroke-width="4"/>
+<g fill="#9cb5c3"><circle cx="203" cy="170" r="4"/><circle cx="240" cy="170" r="4"/><circle cx="277" cy="170" r="4"/><circle cx="314" cy="170" r="4"/></g>
+<circle cx="166" cy="170" r="6" fill="#ad492a"/><circle cx="352" cy="170" r="6" fill="#126891"/>
+<text x="166" y="161" text-anchor="middle" class="key hot">0</text><text x="352" y="161" text-anchor="middle" fill="#126891" class="key">5</text><text x="376" y="176" fill="#126891">紧急制动门槛</text>
+</svg>
+<p>费城事故中，福特车速约 116 公里/小时，施工区限速约 72 公里/小时。<a target="_blank" rel="noopener noreferrer" href="https://www.ntsb.gov/investigations/AccidentReports/Reports/HIR2602.pdf#page=49">车载记录</a>显示，系统在碰撞前 0.4 秒才检出静止前车。<a target="_blank" rel="noopener noreferrer" href="https://www.ntsb.gov/investigations/AccidentReports/Reports/HIR2602.pdf#page=76">美国事故调查报告</a>指出，系统对碰撞威胁的置信等级为 0，未达到自动紧急制动所需的 5 级。</p>
+</figure>
+<figure>
+<header class="casehead"><h4>Zoox 误判来车动向，向停车处避让</h4><time datetime="2025-04-08">2025.04.08</time></header>
+<svg class="ego-road" viewBox="0 0 520 195" role="img" aria-label="拉斯维加斯事故示意。Zoox 预计侧方车辆会驶入行车道，减速向右避让，但对方停在路肩，两车发生碰撞。">
+<defs><marker id="sd-blue" viewBox="0 0 10 10" markerWidth="3.5" markerHeight="3.5" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#126891"/></marker><marker id="sd-orange" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#ad492a"/></marker></defs>
+<path d="M0 41H520V151H0Z" fill="#dce6eb"/><path d="M337 195V165Q337 151 317 151H445Q425 151 425 165V195Z" fill="#dce6eb"/>
+<path d="M0 45H520" stroke="#fff" stroke-width="3" stroke-dasharray="25 13"/><path d="M0 104H520" stroke="#fff" stroke-width="3"/>
+<text x="23" y="27" class="key" fill="#126891">Zoox 减速向右避让</text><text x="265" y="27" class="key hot">预测 · 对方将驶入车道</text>
+<text x="22" y="134" fill="#506b7e">路肩</text>
+<use href="#sd-car" transform="translate(66 74)" color="#126891"/>
+<path d="M96 74C204 74 235 74 307 112L351 130" fill="none" stroke="#126891" stroke-width="4" marker-end="url(#sd-blue)"/>
+<path d="M381 193V164" stroke="#ad492a" stroke-width="4" marker-end="url(#sd-orange)"/>
+<path d="M381 103V49" stroke="#ad492a" fill="none" stroke-dasharray="6 5" stroke-width="4" marker-end="url(#sd-orange)"/>
+<use href="#sd-car" transform="translate(381 132) rotate(-90)" color="#ad492a"/>
+<path d="M353 124L365 136M365 124L353 136" stroke="#a43920" stroke-width="3"/>
+<path d="M303 172H325L352 144" stroke="#ad492a" fill="none"/>
+<text class="hot key" x="282" y="178" text-anchor="end">实际 · 对方停在路肩</text>
+<text x="497" y="178" text-anchor="end" fill="#526b79">示意</text>
+</svg>
+<p><a target="_blank" rel="noopener noreferrer" href="https://zoox.com/journal/2025-april-safety-recall-report">Zoox 复盘</a>显示，在拉斯维加斯，侧方来车接近车道时，无人车减速并向右避让。对方却停在右侧路肩，两车相撞。<a target="_blank" rel="noopener noreferrer" href="https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E029-4731.PDF">召回报告</a>指出，系统过于确信对方会继续前进，按这一预测规划的避让轨迹恰好经过对方停车的位置。</p>
+</figure>
+</div>
+<div class="ego-pair">
+<figure>
+<header class="casehead"><h4>小鹏 X9 变道途中，前车突然减速</h4><time datetime="2026-07-24">2026.07.24</time></header>
+<ol class="ego-time">
+<li><time>11:50:33</time><span>系统判断左侧通畅，向左变道。</span></li>
+<li><time>11:50:35</time><span>原车道前车急刹，系统减速。</span></li>
+<li><time>11:50:36</time><span>变道约 55%，驾驶人介入转向。</span></li>
+<li><time>11:50:37</time><span>为避免剐蹭前车，本车停下。</span></li>
+<li><time>11:50:38</time><span>驾驶人踩加速踏板，左后方货车追尾。</span></li>
+</ol>
+<p><a target="_blank" rel="noopener noreferrer" href="https://news.sina.com.cn/minsheng/2026-09-08/doc-inircmeq9269593.shtml">小鹏提供的时间线</a>显示，变道开始后仅 2 秒，前车急刹就改变了并入条件。变道尚未完成，本车减速避开前车，与左后方货车的间距随之缩小。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.autohome.com.cn/news/202606/1315143.html">2026 年 6 月比亚迪宋 Ultra EV 路测</a>记录了两次并线。车辆试图挤入大客车旁的空隙时，驾驶人接管。另一次变道受阻后，车辆等到下一个空隙，在实线前完成变道。</p>
+</figure>
+<figure>
+<header class="casehead"><h4>上海五款车的变道成功率与有效率</h4><time datetime="2024-12">报告 2024.12</time></header>
+<table class="ego-data" aria-label="上海约50公里城区领航辅助驾驶路测，按报告原顺序列出五款车的两项变道指标">
+<colgroup><col style="width:30%"><col><col></colgroup>
+<thead><tr><th scope="col">测试车型</th><th scope="col">自主变道成功率</th><th scope="col">有效变道率</th></tr></thead>
+<tbody>
+<tr><th scope="row">小鹏 G6 Max</th><td><span class="amount" style="--n:88.0000%">88%</span></td><td><span class="amount" style="--n:72.7000%">72.7%</span></td></tr>
+<tr><th scope="row">理想 L9 Ultra</th><td><span class="amount" style="--n:88.2000%">88.2%</span></td><td><span class="amount" style="--n:82.2000%">82.2%</span></td></tr>
+<tr><th scope="row">蔚来 ES7</th><td><span class="amount" style="--n:83.3000%">83.3%</span></td><td><span class="amount" style="--n:68.6000%">68.6%</span></td></tr>
+<tr><th scope="row">阿维塔 12</th><td><span class="amount" style="--n:73.3000%">73.3%</span></td><td><span class="amount" style="--n:86.4000%">86.4%</span></td></tr>
+<tr><th scope="row">智己 LS6</th><td><span class="amount" style="--n:97.5000%">97.5%</span></td><td><span class="amount" style="--n:87.2000%">87.2%</span></td></tr>
+</tbody></table>
+<p><a target="_blank" rel="noopener noreferrer" href="https://pdf.dfcfw.com/pdf/H3_AP202501091641865753_1.pdf#page=28">亿欧智库</a>在约 50 公里的同一路线上测试了五款车。自主完成变道算成功，变道后能畅行或更符合导航路线才算有效。五款车的有效变道率为 <b>68.6% 至 87.2%</b>。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://pdf.dfcfw.com/pdf/H3_AP202603231820708190_1.pdf#page=38">东吴证券 2026 年 3 月上海路测</a>中，一辆无人出租车全程零接管，小鹏测试车接管两次。在约 3 公里的可比路段，前者多用约 <b>5 分钟</b>。</p>
+</figure>
+</div>
+<div class="ego-pair" id="decision-tests">
+<figure>
+<header class="casehead"><h4>本车改变动作，周车会如何反应？</h4><time datetime="2026-12">仿真 2026.12</time></header>
+<p>研究人员在相同初始条件下让本车分别执行两种方案，一次保持车道，另一次换道或减速。配对训练让模型额外学习两种方案下周车轨迹的差异。</p>
+<div class="ego-bars">
+<div><div class="label">路测轨迹预测误差（nuPlan，六条预测中取最小值）</div>
+<div class="line"><span>常规训练</span><i aria-hidden="true" style="--n:26.4000%"></i><span>0.792 米</span></div>
+<div class="line"><span>配对训练</span><i aria-hidden="true" style="--n:26.2333%"></i><span>0.787 米</span></div>
+</div>
+<div><div class="label">周车响应预测误差（CARLA，68 组场景）</div>
+<div class="line"><span>常规训练</span><i aria-hidden="true" style="--n:84.6667%"></i><span>2.540 米</span></div>
+<div class="line"><span>配对训练</span><i aria-hidden="true" style="--n:37.0333%"></i><span>1.111 米</span></div>
+</div>
+</div>
+<p><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2612.05887#page=6">同济大学的对照试验</a>中，两组模型对路测轨迹的预测误差相差 0.005 米。预测周车在随后 8 秒内的反应时，配对训练将误差降低了 <b>56%</b>。</p>
+</figure>
+<figure class="ego-study">
+<header class="casehead"><h4>如何判断主路来车会不会让行？</h4><time datetime="2026-08">仿真 2026.08</time></header>
+<p>匝道车可以先小幅调整行驶轨迹，观察主路来车是否减速，再决定何时汇入。研究人员改变来车的让行意愿，每种策略测试 20 次。</p>
+<table class="ego-data" aria-label="不同预测规划策略的汇入时间和20次仿真中发生碰撞的次数">
+<colgroup><col style="width:46%"><col style="width:34%"><col></colgroup>
+<thead><tr><th scope="col">如何预测来车反应</th><th scope="col">平均汇入时间</th><th scope="col">碰撞</th></tr></thead>
+<tbody>
+<tr><th scope="row">忽略本车动作的影响</th><td><span class="amount" style="--n:95.8333%">11.50 秒</span></td><td><span class="risk">2 次</span></td></tr>
+<tr><th scope="row">仅依据上次行驶计划</th><td><span class="amount" style="--n:65.3333%">7.84 秒</span></td><td><span class="risk">5 次</span></td></tr>
+<tr><th scope="row">只取最可能的反应</th><td><span class="amount" style="--n:62.4167%">7.49 秒</span></td><td><span class="risk">4 次</span></td></tr>
+<tr><th scope="row">多种反应，概率固定</th><td><span class="amount" style="--n:76.0833%">9.13 秒</span></td><td><span class="risk">3 次</span></td></tr>
+<tr><th scope="row">试探后更新让行概率</th><td><span class="amount" style="--n:69.0000%">8.28 秒</span></td><td><span class="emph">0 次</span></td></tr>
+</tbody></table>
+<p><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2608.21400#page=7">代尔夫特理工大学等团队的仿真</a>中，主动试探比忽略本车动作的策略平均快 <b>3.22 秒</b>，20 次均未碰撞。只考虑最可能的反应，汇入更快，但有 4 次发生碰撞。</p>
+</figure>
+</div>
+</div>
 </section>
 <section class="issues" id="s1-1-4" data-index="1.1.4　三个关键技术问题">
 <h3><span>1.1.4</span>三个关键技术问题</h3>
