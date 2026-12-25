@@ -140,20 +140,6 @@ h3{font-size:22px;break-after:avoid}
  .handoff-grid::before{display:none}
  .handoff-grid figure{display:block;grid-row:auto}
 }
-#junction-stats .category.short{width:9.5em}
-#junction-stats .count{width:7.4em}
-#junction-stats .bottom>*{border-top:1px solid var(--rule);font-weight:650}
-.proof .caption{font-size:16px;line-height:1.6;margin:9px 0 0}
-#junction-stats .caption b{color:#0e567c}
-#junction-stats figure{overflow-x:auto}
-#junction-stats .taxi{min-width:775px}
-#junction-stats .taxi .units{gap:1px}
-#junction-stats .taxi .impact{width:10em}
-@media(max-width:1220px){
- #junction-stats .taxi :is(th,td){font-size:14px;padding-inline:4px}
- #junction-stats .taxi .n,#junction-stats .taxi .span{width:4.2em}
-}
-
 .context,figcaption{color:#465f6e;line-height:1.65;text-wrap:pretty}
 figcaption{margin-top:10px;font-size:15px}
 .issues{break-inside:avoid}
@@ -219,22 +205,42 @@ figcaption{margin-top:10px;font-size:15px}
 }
 @media(max-width:500px){.play-scene .phase{font-size:15px}.play-scene .tools{gap:4px}}
 @media print{.play-scene button,.play-scene input{display:none}.play-scene .tools{justify-content:flex-end}}
-.proof .mcm-view{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:3%}
-.proof .mcm-view svg{width:100%;height:auto;display:block}
-.proof .mcm-data{display:grid;gap:14px;line-height:1.4}
-.proof .mcm-data b{font-size:17px;color:#18384f}
-.proof .mcm-label{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.proof .mcm-label strong{font-size:23px;color:#163d56}
-.proof .mcm-label:first-child strong{color:#aa3c0b}
-.proof .mcm-bar{display:block;height:13px;background:var(--light);margin-top:3px}
-.proof .mcm-bar i{display:block;height:100%;background:var(--primary)}
-.proof .mcm-data div:first-of-type i{background:#cc4b14}
-.proof .mcm-turn .mcm-label:not(:first-child){margin-top:8px}
-.proof .mcm-turn{display:grid;grid-template-columns:1fr 1fr;gap:5%}
-.proof .mcm-turn .mcm-label strong{font-size:18px;color:var(--ink)}
-.proof .mcm-turn .mcm-bar:nth-of-type(2) i{background:#819ead}
-.proof .mcm-turn b{font-size:16px}
-@media (max-width:980px){.proof .mcm-view,.proof .mcm-turn{grid-template-columns:1fr;gap:14px}.proof .mcm-view svg{max-width:550px;justify-self:center}}
+#junction-stats .survey{display:grid;grid-template-columns:1.09fr 1fr;gap:4%;align-items:center}
+#junction-stats .count-row{display:grid;grid-template-columns:7em 1fr 3.5em;align-items:center;gap:13px;line-height:1.5;margin:7px 0}
+#junction-stats .count-row b{text-align:right;font-size:17px;color:var(--ink)}
+#junction-stats .track{height:13px;background:#edf2f5}
+#junction-stats .track i{display:block;height:100%;background:#91abbc}
+#junction-stats .count-row:first-child .track i{background:#14668c}
+#junction-stats .survey .count-row{grid-template-columns:6em 1fr 3em 3.1em}
+#junction-stats .count-row>span:last-child{text-align:right}
+#junction-stats .survey .count-row:first-child{color:#135d82;font-weight:650}
+#junction-stats .reported{padding-left:22px;border-left:2px solid var(--rule);line-height:1.7}
+#junction-stats .reported strong{font-weight:650;color:#125d80}
+#junction-stats .twoways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:18px;padding-top:19px;border-top:1px solid var(--rule);position:relative}
+#junction-stats .twoways:after{content:'';position:absolute;top:22px;bottom:4px;left:50%;width:1px;background:var(--rule)}
+#junction-stats .twoways figure{padding:0;margin:0;border:0;display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0}
+#junction-stats .twoways h4{align-self:start}
+#junction-stats .twoways svg{width:100%;display:block;height:auto;align-self:end}
+#junction-stats .twoways .unit{margin-top:10px;font-weight:550;color:var(--ink)}
+#junction-stats .twoways .count-row{grid-template-columns:7.1em 1fr 5.1em;gap:10px}
+#junction-stats .twoways figcaption{margin-top:7px}
+#junction-stats .twoways figcaption a{white-space:nowrap}
+#junction-stats .source-note{margin-top:12px;color:#486575;font-size:15px;line-height:1.6}
+#junction-stats .source-note a{white-space:nowrap}
+@media(max-width:1220px){
+ #junction-stats .twoways{gap:22px}
+ #junction-stats .twoways h4{font-size:18px}
+ #junction-stats .survey{gap:3%}
+ #junction-stats .survey .count-row{gap:7px}
+ #junction-stats .reported{padding-left:16px;font-size:15px}
+}
+@media(max-width:960px){
+ #junction-stats .survey,#junction-stats .twoways{display:block}
+ #junction-stats .twoways:after{display:none}
+ #junction-stats .twoways figure{display:block}
+ #junction-stats .twoways figure+figure{margin-top:18px}
+ #junction-stats .reported{border:0;padding:0}
+}
 </style>
 <link rel="stylesheet" href="system-map/leaflet.css">
 <link rel="stylesheet" href="system-map/reach.css?v=2">
@@ -351,18 +357,81 @@ figcaption{margin-top:10px;font-size:15px}
 <h3><span>1.1.2</span>重点区域问题及案例</h3>
 <p class="finding">各车独立决策时，缺乏对下游通行条件及其他车辆通行需求的统筹，局部合理的驾驶行为可能造成区域性拥堵。</p>
 <div class="proof" id="junction-stats">
-<figure><h4>深圳 50 份涉及无人出租车妨碍通行的投诉中，88% 提到停车或停滞，8% 提到慢行</h4>
-<table class="taxi"><thead><tr><th class="category short">无人出租车的行为</th><th class="scale">每格 1 份</th><th class="n">数量</th><th class="span">占比</th><th class="impact">无法通过或错过绿灯</th><th class="count">反映拥堵</th><th class="count">仅提通行不便</th></tr></thead><tbody><tr class="emph"><th scope="row">停车或停滞</th><td><span class="units" style="--steps:44" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>44 份</td><td class="share">88%</td><td>10</td><td>26</td><td>8</td></tr><tr class=""><th scope="row">行驶缓慢</th><td><span class="units" style="--steps:44" aria-hidden="true"><i></i><i></i><i></i><i></i></span></td><td>4 份</td><td class="share">8%</td><td>0</td><td>3</td><td>1</td></tr><tr class="other"><th scope="row">未说明车辆动作</th><td><span class="units" style="--steps:44" aria-hidden="true"><i></i><i></i></span></td><td>2 份</td><td class="share">4%</td><td>0</td><td>1</td><td>1</td></tr><tr class="bottom"><th>合计</th><td></td><td>50 份</td><td>100%</td><td>10</td><td>30</td><td>10</td></tr></tbody></table>
-<p class="caption"><b>10 份明确提到无法通过或错过绿灯的投诉，全部涉及停车或停滞。</b></p>
-<figcaption>深圳客服台账，2026 年 6 至 12 月。从两家运营方的 76 份工单中去重筛选，按来电人描述的具体影响分类。</figcaption></figure>
+<figure>
+<h4>深圳 50 份关于无人出租车妨碍通行的投诉中，88% 涉及停车或停滞</h4>
+<div class="survey">
+<div><div class="count-row"><span>停车或停滞</span><span class="track" aria-hidden="true"><i style="width:88.000%"></i></span><b>44 份</b><span>88%</span></div><div class="count-row"><span>行驶缓慢</span><span class="track" aria-hidden="true"><i style="width:8.000%"></i></span><b>4 份</b><span>8%</span></div><div class="count-row"><span>未说明动作</span><span class="track" aria-hidden="true"><i style="width:4.000%"></i></span><b>2 份</b><span>4%</span></div></div>
+<p class="reported"><strong>10 份投诉提到无法通过或错过绿灯，<br>全部涉及无人出租车停车或停滞。</strong><br>另有 26 份停车投诉反映拥堵，8 份反映通行不便。</p>
+</div>
+<figcaption>深圳客服台账，2026 年 6 至 12 月。样本来自两家运营方的 76 份工单。</figcaption>
+</figure>
+<div class="twoways">
 <figure id="mcm-turn">
-<h4>同一路线，自动接驳车右转时后方排队的车次是人驾对照车的 2.9 倍</h4>
-<div class="mcm-turn"><div><b>每 100 次右转，后车排队辆次</b><div class="mcm-label">自动接驳车<strong>68.9</strong></div><span class="mcm-bar" aria-hidden="true"><i style="width:91.930%"></i></span><div class="mcm-label">人驾对照车<strong>24.0</strong></div><span class="mcm-bar" aria-hidden="true"><i style="width:32.000%"></i></span></div><div><b>每 100 次直行，后车排队辆次</b><div class="mcm-label">自动接驳车<strong>2.1</strong></div><span class="mcm-bar" aria-hidden="true"><i style="width:2.792%"></i></span><div class="mcm-label">人驾对照车<strong>4.0</strong></div><span class="mcm-bar" aria-hidden="true"><i style="width:5.333%"></i></span></div></div>
-<figcaption><a target="_blank" rel="noopener noreferrer" href="https://rosap.ntl.bts.gov/view/dot/81808/dot_81808_DS1.pdf#page=59">美国明尼苏达州交通厅，表 3.14–3.15</a>。随车观察 94 圈，统计让行时后方排队的车辆。接驳车最高时速约 18 公里，人驾车可按道路限速行驶。</figcaption>
+<h4>右转时，接驳车后方排队量是人驾车的 2.9 倍</h4>
+<svg viewBox="0 0 560 234" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自动接驳车右转前停车让行，同车道的三辆后车依次排队。">
+<rect width="560" height="234" fill="#f0f5f7"/>
+<path fill="#cbdbe3" d="M0 36H560V152H514Q492 152 492 174V234H347V174Q347 152 325 152H0Z"/>
+<path d="M0 36H560M0 152H325Q347 152 347 174V234M492 234V174Q492 152 514 152H560" stroke="#93abb8" stroke-width="2" fill="none"/>
+<path stroke="white" stroke-width="4" stroke-dasharray="26 17" d="M0 93H339M503 93H560"/>
+<path d="M351 194H489" stroke="white" stroke-width="57" stroke-dasharray="10 8"/>
+
+<path d="M419.5 227V234" stroke="#eba830" stroke-width="4"/>
+<path d="M336 121Q384 121 384 161" stroke="#12658b" stroke-width="5" fill="none"/>
+<path fill="#12658b" d="M374 153L384 171L394 153Z"/>
+<g stroke="#19506c" stroke-width="4" fill="none"><path d="M430 194H404"/><path d="M411 187L398 194L411 201" fill="#19506c"/></g>
+<g stroke="#bd441a" stroke-width="2.5" fill="none">
+<path d="M18 90V78H253V90M133 78V68"/>
+</g>
+<g fill="#a43a10" font-size="21" font-weight="700" text-anchor="middle">
+<text x="133" y="63">后车排队</text>
+<text x="336" y="25" fill="#0e5579">接驳车右转让行</text>
+<text x="522" y="226" fill="#18384f">行人</text>
+</g>
+<path d="M336 36V87" stroke="#0e5579" stroke-width="2.4" fill="none"/>
+<circle cx="336" cy="87" r="3.5" fill="#0e5579"/>
+<g transform="translate(9 103) scale(.81)">
+<rect width="95" height="46" rx="13" fill="#c74813" stroke="#fff" stroke-width="2"/>
+<path d="M15 6L27 9V37L15 40Q9 23 15 6M60 9L73 5Q82 23 73 41L60 37Z" fill="#203f50"/>
+<rect x="30" y="8" width="28" height="30" rx="4" fill="#f49c68"/>
+<path stroke="#24465a" stroke-width="3" d="M25 4H60M25 42H60"/>
+<path stroke="#fff7cc" stroke-width="4" d="M87 8L91 15M87 38L91 31"/>
+</g>
+<g transform="translate(99 103) scale(.81)">
+<rect width="95" height="46" rx="13" fill="#c74813" stroke="#fff" stroke-width="2"/>
+<path d="M15 6L27 9V37L15 40Q9 23 15 6M60 9L73 5Q82 23 73 41L60 37Z" fill="#203f50"/>
+<rect x="30" y="8" width="28" height="30" rx="4" fill="#f49c68"/>
+<path stroke="#24465a" stroke-width="3" d="M25 4H60M25 42H60"/>
+<path stroke="#fff7cc" stroke-width="4" d="M87 8L91 15M87 38L91 31"/>
+</g>
+<g transform="translate(189 103) scale(.81)">
+<rect width="95" height="46" rx="13" fill="#c74813" stroke="#fff" stroke-width="2"/>
+<path d="M15 6L27 9V37L15 40Q9 23 15 6M60 9L73 5Q82 23 73 41L60 37Z" fill="#203f50"/>
+<rect x="30" y="8" width="28" height="30" rx="4" fill="#f49c68"/>
+<path stroke="#24465a" stroke-width="3" d="M25 4H60M25 42H60"/>
+<path stroke="#fff7cc" stroke-width="4" d="M87 8L91 15M87 38L91 31"/>
+</g>
+<g transform="translate(277 95) scale(.81)">
+<rect width="122" height="65" rx="14" fill="#08648f" stroke="white" stroke-width="2.5"/>
+<rect x="10" y="6" width="101" height="53" rx="9" fill="#14384c"/>
+<rect x="20" y="11" width="76" height="43" rx="5" fill="#62b3da"/>
+<rect x="27" y="16" width="62" height="33" rx="3" fill="#d7edf6"/>
+<path stroke="#66a4c4" stroke-width="3" d="M33 23H50M33 30H50M33 37H50M33 44H50"/>
+<path stroke="#ff5a3c" stroke-width="5" d="M4 11V24M4 41V54"/>
+<path stroke="#fff" stroke-width="4" d="M116 13V25M116 40V52"/>
+</g>
+<g transform="translate(451 194) rotate(-90)" stroke="#153f59" stroke-linecap="round">
+<path stroke-width="7" d="M-7 -17L-12 -6L-9 4L-4 12M7 16L12 7L10 -3L6 -10"/>
+<ellipse rx="15" ry="10" fill="#2677a6" stroke-width="2"/><circle r="9" cy="-4" fill="#ffd1a3" stroke-width="3"/>
+</g>
+</svg>
+
+<div><div class="unit">每 100 次右转，后方有多少车排队？</div>
+<div><div class="count-row"><span>自动接驳车</span><span class="track" aria-hidden="true"><i style="width:91.867%"></i></span><b>68.9 辆次</b></div><div class="count-row"><span>人驾对照车</span><span class="track" aria-hidden="true"><i style="width:32.000%"></i></span><b>24.0 辆次</b></div></div></div>
+<figcaption>接驳车右转 190 次，后车排队 131 辆次。<br>人驾车右转 200 次，后车排队 48 辆次。</figcaption>
 </figure>
 <figure id="mcm-crossing">
-<h4>智驾车停车礼让行人，后车绕行风险反而上升</h4>
-<div class="mcm-view"><svg viewBox="0 0 560 234" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自动接驳车停在斑马线前。后车从左侧绕过，接驳车挡住了后车驾驶人看向行人的视线。">
+<h4>斑马线前，接驳车让行时后车更常绕行</h4>
+<svg viewBox="0 0 560 234" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自动接驳车停在斑马线前。后车从左侧绕过，接驳车挡住了后车驾驶人看向行人的视线。">
 <rect width="560" height="234" fill="#f0f5f7"/>
 <path fill="#cbdbe3" d="M0 36H560V198H0Z"/>
 <path stroke="#93abb8" stroke-width="2" d="M0 36H560M0 198H560"/>
@@ -396,21 +465,20 @@ figcaption{margin-top:10px;font-size:15px}
 </g>
 <circle cx="435" cy="75" r="15" fill="#fff" stroke="#b13514" stroke-width="3"/>
 <path stroke="#b13514" stroke-width="4" d="M428 68L442 82M442 68L428 82"/>
-<g font-size="19" font-weight="700" text-anchor="middle">
+<g font-size="21" font-weight="700" text-anchor="middle">
 <text x="191" y="25" fill="#ac3809">后车绕行</text>
 <text x="435" y="25" fill="#ac3809">冲突点</text>
 <text x="301" y="223" fill="#0e5579">接驳车停车让行</text>
-<text x="435" y="223" fill="#18384f">行人过街</text>
+<text x="435" y="223" fill="#18384f">行人过街</text><text x="504" y="143" fill="#6f4426" font-size="19">视线被挡</text><path d="M475 149L453 166" stroke="#795238" stroke-width="2"/>
 </g>
 </svg>
-<div class="mcm-data">
-<b>行人每过街 100 次，后车绕行多少次？</b>
-<div><div class="mcm-label">有自动接驳车<strong>18.2</strong></div><span class="mcm-bar" aria-hidden="true"><i style="width:90.909%"></i></span></div><div><div class="mcm-label">只有人驾车<strong>0.5</strong></div><span class="mcm-bar" aria-hidden="true"><i style="width:2.706%"></i></span></div>
-</div></div>
-<p class="caption"><b>接驳车可能挡住后车视线。</b>后车绕行时，行人正从接驳车前走出。</p>
-<figcaption><a target="_blank" rel="noopener noreferrer" href="https://rosap.ntl.bts.gov/view/dot/81808/dot_81808_DS1.pdf#page=56">美国明尼苏达州交通厅，表 3.13</a>。2022 年罗切斯特市无信号人行横道实测。有接驳车时，55 次过街记录到 10 辆次绕行。仅有人驾车时，924 次过街记录到 5 辆次绕行。</figcaption>
+
+<div><div class="unit">行人每过街 100 次，后车绕行多少次？</div>
+<div><div class="count-row"><span>有自动接驳车</span><span class="track" aria-hidden="true"><i style="width:91.000%"></i></span><b>18.2 辆次</b></div><div class="count-row"><span>只有人驾车</span><span class="track" aria-hidden="true"><i style="width:2.500%"></i></span><b>0.5 辆次</b></div></div></div>
+<figcaption>有接驳车时，55 次过街中有 10 辆次绕行。<br>仅有人驾车时，924 次过街中有 5 辆次绕行。</figcaption>
 </figure>
-<p class="plain"><strong>对公交的影响</strong>　<a href="https://www.washingtonpost.com/technology/2025/03/13/waymo-robotaxis-parking-tickets/" target="_blank" rel="noopener noreferrer">旧金山交通局记录</a>显示，2024 年 Waymo 阻挡公交或与公交碰撞，累计造成 132 分钟运营时间损失。<a href="https://www.sfmta.com/ar/media/44577/download?inline=#page=7" target="_blank" rel="noopener noreferrer">2025 年 12 月停电期间</a>，7 起 Waymo 停驶事件阻挡了公交，其中一辆公交车延误 41 分钟。</p>
+</div>
+<p class="source-note">美国明尼苏达州交通厅，2022 年罗切斯特市<a target="_blank" rel="noopener noreferrer" href="https://rosap.ntl.bts.gov/view/dot/81808/dot_81808_DS1.pdf#page=60">右转路口</a>与<a target="_blank" rel="noopener noreferrer" href="https://rosap.ntl.bts.gov/view/dot/81808/dot_81808_DS1.pdf#page=56">无信号人行横道</a>实测。接驳车最高时速约 18 公里，人驾对照车可按道路限速行驶。</p>
 </div>
 <div class="footprints" id="junction-cases">
 <article class="city-case gate">
@@ -441,7 +509,7 @@ figcaption{margin-top:10px;font-size:15px}
 <p>Cruise 无人车沿科尔街向北驶入路口，与从右侧驶来的 N 线列车险些相撞。无人车刹停时横跨两条轨道，<a href="https://www.sfmta.com/sites/default/files/reports-and-documents/2023/01/2023.01.25_ccsf_23.0125_cpuc_cruise_tier_2_advice_letter_protest_002.pdf#page=14" target="_blank" rel="noopener noreferrer">西行列车</a>无法通过路口。</p>
 </article>
 </div>
-
+<div class="proof"><p class="plain"><strong>对公交的影响</strong>　<a href="https://www.washingtonpost.com/technology/2025/03/13/waymo-robotaxis-parking-tickets/" target="_blank" rel="noopener noreferrer">旧金山交通局记录</a>显示，2024 年 Waymo 阻挡公交或与公交碰撞，累计造成 132 分钟运营时间损失。<a href="https://www.sfmta.com/ar/media/44577/download?inline=#page=7" target="_blank" rel="noopener noreferrer">2025 年 12 月停电期间</a>，7 起 Waymo 停驶事件阻挡了公交，其中一辆公交车延误 41 分钟。</p></div>
 </section>
 <section class="driver" id="s1-1-3" data-index="1.1.3　单车问题及案例">
 <h3><span>1.1.3</span>单车问题及案例</h3>
