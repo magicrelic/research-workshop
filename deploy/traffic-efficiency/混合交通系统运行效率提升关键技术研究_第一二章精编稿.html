@@ -104,16 +104,14 @@ h3{font-size:22px;break-after:avoid}
  .proof .scale{font-size:0}
 }
 .handoffs{margin-top:20px;padding-top:19px;border-top:1px solid var(--rule);break-inside:avoid}
-.handoffs h4{margin-bottom:15px}
 .handoff-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;position:relative}
 .handoff-grid::before{content:"";position:absolute;inset:0 auto 0 50%;border-left:1px solid var(--rule)}
 .handoff-grid figure{display:grid;grid-row:span 5;grid-template-rows:subgrid;--accent:#135e86}
 .handoff-grid figure+figure{--accent:#09695e;margin:0;padding:0;border:0}
-.handoff-grid h5{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0;color:var(--accent);font-size:19px;line-height:1.5}
-.handoff-grid h5 span{font-size:15px;color:var(--secondary-text);font-weight:450}
-.handoff-grid .focus{display:flex;align-items:baseline;gap:10px;color:var(--ink);margin:4px 0;font-weight:600;font-size:18px;line-height:1.45}
+.handoff-grid h4{margin:0 0 6px;color:var(--accent);font-size:19px;line-height:1.5}
+.handoff-grid .focus{display:flex;align-items:baseline;gap:10px;color:var(--ink);margin:6px 0 9px;font-weight:600;font-size:17px;line-height:1.45}
 .handoff-grid .focus b{font-size:26px;color:var(--accent)}
-.handoff-grid .mechanism{margin:0 0 12px;line-height:1.65;text-wrap:pretty}
+.handoff-grid .mechanism{margin:0;line-height:1.65;text-wrap:pretty}
 .handoff-grid :is(th,td){padding:8px 6px;font-size:16px}
 .handoff-grid tbody tr.emph :is(th,.share){color:var(--accent)}
 .handoff-grid .qty{width:3.5em}
@@ -131,7 +129,7 @@ h3{font-size:22px;break-after:avoid}
  .handoff-grid thead th:first-child{width:9.5em}
  .handoff-grid .focus{font-size:15px;gap:5px}
  .handoff-grid .focus b{font-size:22px}
- .handoff-grid h5 span{font-size:14px}
+ .handoff-grid h4{font-size:17px}
  .handoff-grid .mechanism{font-size:15px}
 }
 @media(max-width:720px){
@@ -523,12 +521,11 @@ figcaption{margin-top:10px;font-size:15px}
 <table class="dist"><thead><tr><th class="category">失效类型</th><th class="scale">每格 1 起</th><th class="n">数量</th><th class="span">占比</th></tr></thead><tbody><tr class="emph"><th scope="row">静止或慢速目标识别失败</th><td><span aria-hidden="true" class="units" style="--steps:14"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>14 起</td><td class="share">34.1%</td></tr><tr class="emph"><th scope="row">动态目标误判或漏判</th><td><span aria-hidden="true" class="units" style="--steps:14"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>12 起</td><td class="share">29.3%</td></tr><tr class="other"><th scope="row">路径规划或控制逻辑错误</th><td><span aria-hidden="true" class="units" style="--steps:14"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>11 起</td><td class="share">26.8%</td></tr><tr class=""><th scope="row">其余案例</th><td><span aria-hidden="true" class="units" style="--steps:14"><i></i><i></i><i></i><i></i></span></td><td>4 起</td><td class="share">9.8%</td></tr></tbody></table>
 <figcaption><a href="https://www.ctdsb.net/c1666_202507/2491317.html" target="_blank" rel="noopener noreferrer">中南大学、懂车帝</a>选取了 41 起公开报道的典型事故。按报告占比折算，两类目标识别失效合计 26 起。</figcaption></figure>
 <div class="handoffs" id="handoffs">
-<h4>通行受阻后，智驾车难以及时调整行驶方案</h4>
 <div class="handoff-grid">
 <figure>
-<h5>乘用车<span>7 款车 · 74 次路测接管</span></h5>
-<p class="focus" title="前两类合计 50 次。每款车在这两类场景中的接管总数都超过走错路接管次数。"><b>67.6%</b><span>集中在动态交互和路口通行</span></p>
-<p class="mechanism">误把违停当排队，或低估掉头所需的空间。</p>
+<h4>乘用车｜对后续交通变化预判不足</h4>
+<p class="mechanism">智驾系统难以准确判断周围车辆接下来会怎么走，以及自己当前的驾驶决策会给后续通行带来什么影响。</p>
+<p class="focus" title="前两类合计 50 次。每款车在这两类场景中的接管总数都超过走错路接管次数。"><b>67.6%</b><span>的接管集中在动态交互和路口通行</span></p>
 <table aria-label="乘用车路测接管场景"><thead><tr><th scope="col">驾驶任务</th><th aria-label="占比条形图"></th><th class="qty" scope="col">次数</th><th class="share" scope="col">占比</th></tr></thead><tbody>
 <tr class="emph"><th scope="row" title="绕障 12、避让 9、换道 6、窄道 4。魏牌蓝山、小鹏P7、理想i6、腾势Z9GT、小米YU7、蔚来ES8">动态交互决策</th><td><span aria-hidden="true" class="meter"><i style="width:83.784%"></i></span></td><td>31</td><td class="share">41.9%</td></tr>
 <tr class="emph"><th scope="row" title="掉头 11、复杂路口 4、左右转各 2。问界M7、魏牌蓝山、理想i6、腾势Z9GT、小米YU7、蔚来ES8">复杂路口通行</th><td><span aria-hidden="true" class="meter"><i style="width:51.351%"></i></span></td><td>19</td><td class="share">25.7%</td></tr>
@@ -536,12 +533,12 @@ figcaption{margin-top:10px;font-size:15px}
 <tr><th scope="row" title="信号灯 6、可变车道 2、公交道 1。问界M7、魏牌蓝山、小鹏P7、理想i6、小米YU7、蔚来ES8">交通规则识别与执行</th><td><span aria-hidden="true" class="meter"><i style="width:24.324%"></i></span></td><td>9</td><td class="share">12.2%</td></tr>
 <tr><th scope="row" title="上下匝道 1、施工 1。小米YU7">其他道路环境</th><td><span aria-hidden="true" class="meter"><i style="width:5.405%"></i></span></td><td>2</td><td class="share">2.7%</td></tr>
 </tbody></table>
-<figcaption><a href="https://pdf.dfcfw.com/pdf/H3_AP202512171802397022_1.pdf#page=29" rel="noopener noreferrer" target="_blank">东吴证券深圳路测</a> · 2025 年 11 月</figcaption>
+<figcaption><a href="https://pdf.dfcfw.com/pdf/H3_AP202512171802397022_1.pdf#page=29" rel="noopener noreferrer" target="_blank">东吴证券深圳路测</a> · 2025.11 · 7 款车共 74 次接管</figcaption>
 </figure>
 <figure>
-<h5>运营车<span>83 份涉及远程接管的受阻投诉</span></h5>
-<p class="focus" title="前四类合计 53 份，其中 43 份涉及动态通行与停靠点调整。"><b>63.9%</b><span>涉及可通过技术改善的场景</span></p>
-<p class="mechanism">让行策略过于保守，泊位被占后未及时改选停靠点。</p>
+<h4>运营车｜对突发情况的自主应变能力不足</h4>
+<p class="mechanism">当实际交通条件发生变化，原有行驶路线或作业计划无法执行时，车辆与调度平台难以及时协调并重新制定方案。</p>
+<p class="focus" title="前四类合计 53 份，其中 43 份涉及动态通行与停靠点调整。"><b>63.9%</b><span>的投诉涉及可通过技术改善的场景</span></p>
 <table aria-label="运营车远程接管相关投诉"><thead><tr><th scope="col">受阻环节</th><th aria-label="占比条形图"></th><th class="qty" scope="col">份数</th><th class="share" scope="col">占比</th></tr></thead><tbody>
 <tr class="emph"><th scope="row" title="混行 11、施工管制 6、绕障选路 6">动态通行决策</th><td><span aria-hidden="true" class="meter"><i style="width:55.422%"></i></span></td><td>23</td><td class="share">27.7%</td></tr>
 <tr class="emph"><th scope="row" title="预定车位被占或停靠空间不足">停靠点选择与调度</th><td><span aria-hidden="true" class="meter"><i style="width:48.193%"></i></span></td><td>20</td><td class="share">24.1%</td></tr>
@@ -550,7 +547,7 @@ figcaption{margin-top:10px;font-size:15px}
 <tr class="other"><th scope="row" title="装卸、上下客与停靠安排">运营作业安排</th><td><span aria-hidden="true" class="meter"><i style="width:53.012%"></i></span></td><td>22</td><td class="share">26.5%</td></tr>
 <tr><th scope="row" title="暴雨 1、原因未明 7">天气及原因未明</th><td><span aria-hidden="true" class="meter"><i style="width:19.277%"></i></span></td><td>8</td><td class="share">9.6%</td></tr>
 </tbody></table>
-<figcaption>深圳客服台账 · 2026 年 4 至 8 月</figcaption>
+<figcaption>深圳客服台账 · 2026.04–08 · 83 份涉及远程接管的受阻投诉</figcaption>
 </figure>
 </div>
 </div>
