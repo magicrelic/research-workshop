@@ -49,6 +49,7 @@ section+section{padding-top:30px;border-top:1px solid var(--rule)}
 #s1-1-1{margin-top:20px}
 h3{font-size:22px;break-after:avoid}
 .finding{background:var(--tint);border-left:3px solid #297095;color:#153e57;font-size:18px;font-weight:550;line-height:1.65;padding:12px 18px;margin:12px 0 22px;text-wrap:pretty;break-after:avoid}
+.finding mark{background:#ffe9a1;color:#16354a;font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .ipair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:26px;row-gap:24px}
 .ipair+.ipair{margin-top:24px}
 .qcase{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;break-inside:avoid}
@@ -326,7 +327,7 @@ figcaption{margin-top:10px;font-size:15px}
 </div>
 <section class="area" id="s1-1-1" data-index="1.1.1　系统问题及案例">
 <h3><span>1.1.1</span>系统问题及案例</h3>
-<p class="finding">大量智能驾驶车辆采用相似的决策和异常处置机制，当外部环境发生大范围变化时，个体决策偏差可能集中出现，超出交通系统的承载和恢复能力。</p>
+<p class="finding"><mark>智驾运营系统的抗扰动能力不足</mark>。系统故障或外部突发事件可能同时影响大量车辆，一旦超出应急处置能力，就可能造成大范围服务中断，延缓运营恢复。</p>
 <div class="footprints" id="system-reach">
 <article class="city-case">
 <header class="casehead"><h4>武汉 · 系统故障后多车停在主路</h4><time datetime="2026-03-31" title="武汉交警通报的事发日期">2026.03.31</time></header>
@@ -357,7 +358,7 @@ figcaption{margin-top:10px;font-size:15px}
 </section>
 <section class="site" data-index="1.1.2　重点区域问题及案例" id="s1-1-2">
 <h3><span>1.1.2</span>重点区域问题及案例</h3>
-<p class="finding">混合交通中，个体最优与区域整体最优并不总是一致。多股车流共用有限的道路空间时，即使单车决策合理，也可能降低区域通行效率，增加其他交通参与者的安全风险。</p>
+<p class="finding">混合交通中，<mark>个体最优与区域整体最优并不总是一致</mark>。多股车流共用有限的道路空间时，即使单车决策合理，也可能降低区域通行效率，增加其他交通参与者的安全风险。</p>
 <div class="proof" id="junction-stats">
 <figure title="深圳客服台账，2026 年 6 至 12 月。两家运营方 76 份工单中筛出 50 份，按每一份描述的最具体影响归类。">
 <h4>深圳 50 份无人出租车妨碍通行投诉中，10 份提到无法通过或错过绿灯</h4>
@@ -515,7 +516,7 @@ figcaption{margin-top:10px;font-size:15px}
 </section>
 <section class="driver" id="s1-1-3" data-index="1.1.3　单车问题及案例">
 <h3><span>1.1.3</span>单车问题及案例</h3>
-<p class="finding">智驾系统对交通环境的认知和预测存在偏差，难以准确判断本车决策引发的连续交互及其后果，可能延长本车行程时间，增加碰撞风险。</p>
+<p class="finding"><mark>智驾系统对交通环境的认知和预测存在偏差</mark>，难以准确判断本车决策引发的连续交互及其后果，可能延长本车行程时间，增加碰撞风险。</p>
 <div class="proof" id="single-statistics">
 <figure><h4>41 起典型辅助驾驶事故中，63.4% 涉及目标识别失效</h4>
 <table class="dist"><thead><tr><th class="category">失效类型</th><th class="scale">每格 1 起</th><th class="n">数量</th><th class="span">占比</th></tr></thead><tbody><tr class="emph"><th scope="row">静止或慢速目标识别失败</th><td><span aria-hidden="true" class="units" style="--steps:14"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>14 起</td><td class="share">34.1%</td></tr><tr class="emph"><th scope="row">动态目标误判或漏判</th><td><span aria-hidden="true" class="units" style="--steps:14"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>12 起</td><td class="share">29.3%</td></tr><tr class="other"><th scope="row">路径规划或控制逻辑错误</th><td><span aria-hidden="true" class="units" style="--steps:14"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>11 起</td><td class="share">26.8%</td></tr><tr class=""><th scope="row">其余案例</th><td><span aria-hidden="true" class="units" style="--steps:14"><i></i><i></i><i></i><i></i></span></td><td>4 起</td><td class="share">9.8%</td></tr></tbody></table>
@@ -601,7 +602,7 @@ figcaption{margin-top:10px;font-size:15px}
 <tbody>
 <tr><th scope="row">单车</th><td><a href="https://proceedings.mlr.press/v202/li23al.html" title="Li 与 Yang，ICML 2023，感知误差如何影响运动规划" rel="noopener noreferrer" target="_blank">感知误差</a>会影响本车的轨迹选择。若未能预判<a href="https://waymo.com/research/identifying-driver-interactions-via-conditional-behavior-prediction/" title="Waymo，基于本车候选轨迹预测其他交通参与者的反应" rel="noopener noreferrer" target="_blank">周车对本车动作的反应</a>，后续决策也容易出错。</td><td><span>交通环境认知、</span><span>连续交互预测与单车决策优化</span></td></tr>
 <tr><th scope="row">重点区域</th><td>各车独立规划，难以统筹<a href="https://www.mdpi.com/2079-9292/14/1/71" title="混合交通下交叉口通行次序与车辆轨迹的联合优化研究" rel="noopener noreferrer" target="_blank">多股车流</a>的通行顺序。单车节省时间，可能增加区域总延误。</td><td><span>混合驾驶条件下的</span><span>群智协同决策与区域通行组织</span></td></tr>
-<tr><th scope="row">系统</th><td>多车同时遇到异常时，<a href="https://waymo.com/blog/2025/12/autonomously-navigating-the-real-world/" title="2025 年 12 月 20 日 · Waymo 对停电期间请求积压的解释" rel="noopener noreferrer" target="_blank">远程协助</a>请求集中积压，局部停驶的影响可能扩散至路网。</td><td><span>规模化智能驾驶条件下的</span><span>交通系统风险推演与协同调控</span></td></tr>
+<tr><th scope="row">系统</th><td>系统难以把异常的影响控制在局部。多车同时停驶时，<a href="https://waymo.com/blog/2025/12/autonomously-navigating-the-real-world/" title="2025 年 12 月 20 日 · Waymo 对停电期间请求积压的解释" rel="noopener noreferrer" target="_blank">远程协助</a>和现场处置能力难以满足骤增的需求。</td><td><span>智驾运营系统的</span><span>故障隔离、应急调度与服务恢复</span></td></tr>
 </tbody>
 </table>
 </section>
