@@ -1,0 +1,35 @@
+.footprints{margin-top:22px;padding-top:18px;border-top:1px solid var(--rule)}
+.footprints figure{min-width:0;display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0;break-inside:avoid}
+.footprints figcaption{font-size:18px;color:var(--ink);font-weight:700}
+.footprints b{color:var(--blue)}
+.footprints p{margin:4px 0 11px;text-wrap:pretty}
+.reach-map{isolation:isolate;width:100%;aspect-ratio:540/354;background:#f3f4ef;font:inherit;outline:1px solid #c8d6db;outline-offset:-1px}
+.reach-map .leaflet-control a{text-decoration:none;color:#224d67}
+.reach-map .leaflet-bar{border:1px solid #afc3cd;box-shadow:0 1px 4px #133d541a}
+.reach-map .leaflet-control-attribution{font:11px/1.6 Arial,sans-serif;background:#ffffffdf}
+.reach-map .leaflet-control-scale-line{font-size:12px;color:#16394b;border-color:#365668;background:#fffc;text-align:center}
+.reach-map .leaflet-marker-icon{font-family:inherit}
+.reach-map .leaflet-popup-content{font-size:15px;line-height:1.58;margin:12px 22px 12px 15px}
+.reach-map .leaflet-popup-content-wrapper{border-radius:5px}
+.reach-map .leaflet-popup-content a{color:#135e86}
+.reach-map .leaflet-popup-close-button{text-decoration:none}
+.reach-map .leaflet-tooltip{font:inherit}
+.reach-key{display:flex;align-items:center;gap:7px;margin-top:6px;color:#425e72;font-size:14px}
+.reach-key span{margin-left:auto;white-space:nowrap}
+.reach-key i{background:#d64221;width:10px;height:10px;border-radius:50%}
+.reach-pin,.reach-place{position:absolute;left:0;top:0;transform-origin:0 0;transform:scale(var(--pin-scale,1))}
+.reach-place span{position:absolute;white-space:nowrap;transform:translate(-50%,-50%);color:#526979;text-shadow:0 0 3px #fff,1px 1px #fff,-1px -1px #fff;font-size:14px;font-weight:550;letter-spacing:1.6px}
+.reach-place.water span{color:#296988;text-shadow:0 0 4px #e2f8ff}
+.reach-pin{--mark:#d64221}
+.reach-pin i{position:absolute;height:1.4px;transform-origin:0 50%;background:#a33a20;box-shadow:0 0 1px #fff}
+.reach-pin span{background:#fffffff2;position:absolute;white-space:nowrap;padding:1px 5px;text-align:center;font-size:14px;line-height:21px;color:#253d4e;font-weight:650;border-radius:3px;box-shadow:0 1px 3px #264a6045;border:1px solid #b2c0c7}
+.reach-pin b{position:absolute;border:2px solid #fff;background:var(--mark);box-shadow:0 1px 3px #6e2d1666;transform:translate(-50%,-50%);color:#fff;border-radius:50%;width:13px;height:13px}
+.reach-pin b:not(:empty){height:22px;width:22px;text-align:center;font:700 13px/18px Arial,sans-serif}
+.leaflet-marker-icon:is(:focus,:hover) .reach-pin span{background:#143e55;color:#fff;border-color:#143e55}
+.leaflet-marker-icon:is(:focus,:hover) .reach-pin b{background:#983213}
+@media(max-width:1100px){.footprints{grid-template-columns:1fr}.footprints figure+figure{margin-top:22px}}
+.reach-map .ticket{font-size:14px;line-height:1.45;margin-top:4px}
+.reach-map .ticket+.ticket{border-top:1px solid #d5e2e7;padding-top:5px}
+.footprints p b{white-space:nowrap}
+.reach-map .leaflet-popup.offset .leaflet-popup-tip-container{display:none}
+.reach-map .leaflet-popup-content{max-height:210px;overflow:auto}
