@@ -85,7 +85,6 @@ h3{font-size:22px;break-after:avoid}
 .proof .span{width:104px}
 .proof .scale{text-align:left}
 .proof .scale::before{content:"";display:inline-block;vertical-align:0;width:13px;height:11px;margin-right:6px;background:var(--primary)}
-.proof .plain{font-size:16px;margin:12px 0 0;padding:9px 12px;background:#f3f7f9;line-height:1.65}
 @media(max-width:1220px){
  .proof :is(th,td){padding-inline:6px}
  .proof .category{width:197px}
@@ -216,23 +215,25 @@ figcaption{margin-top:10px;font-size:15px}
 #junction-stats .survey .count-row:nth-child(2){color:#135d82;font-weight:650}
 #junction-stats .reported{padding-left:22px;border-left:2px solid var(--rule);line-height:1.7}
 #junction-stats .reported strong{font-weight:650;color:#125d80}
-#junction-stats .twoways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;position:relative}
-#junction-stats .twoways:after{content:'';position:absolute;top:4px;bottom:4px;left:50%;width:1px;background:var(--rule)}
-#junction-stats .twoways figure{padding:0;margin:0;border:0;display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0}
+#junction-stats .twoways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:18px;padding-top:18px;border-top:1px solid var(--rule);position:relative}
+#junction-stats .twoways:after{content:'';position:absolute;top:19px;bottom:4px;left:50%;width:1px;background:var(--rule)}
+#junction-stats .twoways figure{padding:0;margin:0;border:0;display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0}
 #junction-stats .twoways h4{align-self:start}
 #junction-stats .twoways svg{width:100%;display:block;height:auto;align-self:end}
-#junction-stats .twoways .unit{margin-top:10px;font-weight:550;color:var(--ink)}
+#junction-stats .twoways .unit{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:12px 0 8px;color:var(--ink)}
+#junction-stats .unit a{white-space:nowrap}
+#s1-1-2 .more-evidence{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;margin-top:18px;font-size:16px}
+#junction-cases .casehead time{font-size:16px}
+#junction-cases .city-case>p{font-size:16px}
+#junction-cases .city-case>p a{color:inherit;text-decoration-color:#a2bccb}
+#junction-cases .city-case h4{font-size:20px}
 #junction-stats .twoways .count-row{grid-template-columns:7.1em 1fr 5.1em;gap:10px}
-#junction-stats .twoways figcaption{margin-top:7px}
-#junction-stats .twoways figcaption a{white-space:nowrap}
-#junction-stats .source-note{margin-top:12px;color:#486575;font-size:15px;line-height:1.6}
-#junction-stats .source-note a{white-space:nowrap}
 @media(max-width:1220px){
  #junction-stats .twoways{gap:22px}
  #junction-stats .twoways h4{font-size:18px}
  #junction-stats .survey{gap:3%}
  #junction-stats .survey .count-row{gap:7px}
- #junction-stats .reported{padding-left:16px;font-size:15px}
+ #junction-stats .reported{padding-left:16px;font-size:16px}
 }
 @media(max-width:960px){
  #junction-stats .survey,#junction-stats .twoways{display:block}
@@ -245,11 +246,7 @@ figcaption{margin-top:10px;font-size:15px}
 #junction-stats .reported ul{list-style:none;padding:0;margin:6px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:7%;row-gap:3px}
 #junction-stats .reported li{display:flex;justify-content:space-between;gap:6px}
 #junction-stats .reported li b{white-space:nowrap;color:var(--ink)}
-#junction-stats .response{border-top:1px solid var(--rule);margin:17px 0 10px;padding-top:15px;color:var(--blue);font-weight:550}
 #s1-1-2 .spread{color:var(--blue);font-weight:550;margin:0 0 10px}
-#junction-cases .proof{margin:0}
-#junction-cases .plain{margin:0;padding:10px 16px}
-#s1-1-2 .joint-goal{color:#163d56;font-weight:550;margin:18px 0 0;line-height:1.7}
 @media(max-width:980px){#junction-stats .reported{margin-top:10px}}
 </style>
 <link rel="stylesheet" href="system-map/leaflet.css">
@@ -258,9 +255,6 @@ figcaption{margin-top:10px;font-size:15px}
 #junction-cases .city-view{grid-template-columns:1fr 1.03fr}
 #junction-cases .diagram{width:100%;height:auto;display:block}
 #junction-cases video{display:block;width:100%;height:100%;min-width:0;object-fit:cover;background:#132737}
-#junction-cases .city-caption{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding-inline:16px}
-#junction-cases .city-caption span:last-child{color:#466477;font-size:12px}
-#junction-cases .city-caption b{color:var(--blue)}
 #junction-cases .tracks .photo img{object-position:center 94%}
 @media(max-width:980px){#junction-cases .city-view{grid-template-columns:1fr}}
 </style>
@@ -363,166 +357,163 @@ figcaption{margin-top:10px;font-size:15px}
 </div>
 <p class="context"><a href="https://www.markey.senate.gov/remote-assistance-operations-raos-report" title="美国参议员马基办公室对七家企业的调查，2026 年，第 2–3 页" rel="noopener noreferrer" target="_blank">美国参议员办公室调查的 7 家企业</a>均使用远程协助。<a href="https://assets.ctfassets.net/7ijaobx36mtm/7E5uOzS5F7Z1yuFoz27BIc/680a27f89a3aae48977db655a5f45005/Sen._Markey_RA_Letter_Waymo__Response.pdf#page=5" title="Waymo 2026 年 2 月 17 日书面答复，第 1、3、5 页。全球同时在班人数，非停电当日当地排班。" rel="noopener noreferrer" target="_blank">Waymo</a> 披露，全球同时在岗的协助员约 70 人。<a href="https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M599/K038/599038903.PDF#page=4" title="市交通局对 2025 年 12 月 20 日 14 至 24 时的去重记录，第 4 页" rel="noopener noreferrer" target="_blank">旧金山交通局</a>在停电当天 14 至 24 时记录了 42 起无人车相关事件，约四分之一涉及多辆无人车。</p>
 </section>
-<section class="site" id="s1-1-2" data-index="1.1.2　重点区域问题及案例">
+<section class="site" data-index="1.1.2　重点区域问题及案例" id="s1-1-2">
 <h3><span>1.1.2</span>重点区域问题及案例</h3>
-<p class="finding">智驾系统若只评估本车的通行条件，就容易低估周围车辆对本车决策的反应。在路口和匝道，后车排队可能堵住其他方向的车流，绕行则可能增加人车冲突风险。</p>
+<p class="finding">在路口和匝道，智驾车若只考虑本车通行，就容易低估后车的反应。后车排队可能堵住其他方向的车流，绕行可能增加人车冲突风险。</p>
 <div class="proof" id="junction-stats">
-<figure>
-<h4>深圳 50 份无人出租车妨碍通行投诉中，10 份明确提到无法通过或错过绿灯</h4>
+<figure title="深圳客服台账，2026 年 6 至 12 月。两家运营方 76 份工单中筛出 50 份，按每一份描述的最具体影响归类。">
+<h4>深圳 50 份无人出租车妨碍通行投诉中，10 份提到无法通过或错过绿灯</h4>
 <div class="survey">
-<div><div class="count-row"><span>反映拥堵</span><span class="track" aria-hidden="true"><i style="width:60%"></i></span><b>30 份</b><span>60%</span></div><div class="count-row"><span>无法通过或错过绿灯</span><span class="track" aria-hidden="true"><i style="width:20%"></i></span><b>10 份</b><span>20%</span></div><div class="count-row"><span>仅提到通行不便</span><span class="track" aria-hidden="true"><i style="width:20%"></i></span><b>10 份</b><span>20%</span></div></div>
-<div class="reported"><strong>这 10 份投诉都涉及无人出租车停车或停滞</strong><ul><li><span>路段无法通行</span><b>4 份</b></li><li><span>出入口被堵</span><b>2 份</b></li><li><span>无法右转</span><b>2 份</b></li><li><span>错过绿灯</span><b>2 份</b></li></ul></div>
+<div><div class="count-row"><span>反映拥堵</span><span aria-hidden="true" class="track"><i style="width:60%"></i></span><b>30 份</b><span>60%</span></div><div class="count-row"><span>无法通过或错过绿灯</span><span aria-hidden="true" class="track"><i style="width:20%"></i></span><b>10 份</b><span>20%</span></div><div class="count-row"><span>仅提到通行不便</span><span aria-hidden="true" class="track"><i style="width:20%"></i></span><b>10 份</b><span>20%</span></div></div>
+<div class="reported"><strong>这 10 份投诉都涉及前车停驶</strong><ul><li><span>路段无法通行</span><b>4 份</b></li><li><span>出入口被堵</span><b>2 份</b></li><li><span>无法右转</span><b>2 份</b></li><li><span>错过绿灯</span><b>2 份</b></li></ul></div>
 </div>
-<figcaption>深圳客服台账，2026 年 6 至 12 月。从两家运营方的 76 份工单中筛出 50 份，每份按来电人描述的最具体影响归类。</figcaption>
+
 </figure>
-<p class="response">即使前车正常停车让行，后车选择等待还是绕行，也会带来不同的交通影响。</p>
+
 <div class="twoways">
 <figure id="mcm-turn">
 <h4>右转时，接驳车后方排队量是人驾车的 2.9 倍</h4>
-<svg viewBox="0 0 560 234" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自动接驳车右转前停车让行，同车道的三辆后车依次排队。">
-<rect width="560" height="234" fill="#f0f5f7"/>
-<path fill="#cbdbe3" d="M0 36H560V152H514Q492 152 492 174V234H347V174Q347 152 325 152H0Z"/>
-<path d="M0 36H560M0 152H325Q347 152 347 174V234M492 234V174Q492 152 514 152H560" stroke="#93abb8" stroke-width="2" fill="none"/>
-<path stroke="white" stroke-width="4" stroke-dasharray="26 17" d="M0 93H339M503 93H560"/>
-<path d="M351 194H489" stroke="white" stroke-width="57" stroke-dasharray="10 8"/>
-
-<path d="M419.5 227V234" stroke="#eba830" stroke-width="4"/>
-<path d="M336 121Q384 121 384 161" stroke="#12658b" stroke-width="5" fill="none"/>
-<path fill="#12658b" d="M374 153L384 171L394 153Z"/>
-<g stroke="#19506c" stroke-width="4" fill="none"><path d="M430 194H404"/><path d="M411 187L398 194L411 201" fill="#19506c"/></g>
-<g stroke="#bd441a" stroke-width="2.5" fill="none">
-<path d="M18 90V78H253V90M133 78V68"/>
+<svg aria-label="自动接驳车右转前停车让行，同车道的三辆后车依次排队。" role="img" viewbox="0 0 560 234" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#f0f5f7" height="234" width="560"></rect>
+<path d="M0 36H560V152H514Q492 152 492 174V234H347V174Q347 152 325 152H0Z" fill="#cbdbe3"></path>
+<path d="M0 36H560M0 152H325Q347 152 347 174V234M492 234V174Q492 152 514 152H560" fill="none" stroke="#93abb8" stroke-width="2"></path>
+<path d="M0 93H339M503 93H560" stroke="white" stroke-dasharray="26 17" stroke-width="4"></path>
+<path d="M351 194H489" stroke="white" stroke-dasharray="10 8" stroke-width="57"></path>
+<path d="M419.5 227V234" stroke="#eba830" stroke-width="4"></path>
+<path d="M336 121Q384 121 384 161" fill="none" stroke="#12658b" stroke-width="5"></path>
+<path d="M374 153L384 171L394 153Z" fill="#12658b"></path>
+<g fill="none" stroke="#19506c" stroke-width="4"><path d="M430 194H404"></path><path d="M411 187L398 194L411 201" fill="#19506c"></path></g>
+<g fill="none" stroke="#bd441a" stroke-width="2.5">
+<path d="M18 90V78H253V90M133 78V68"></path>
 </g>
 <g fill="#a43a10" font-size="21" font-weight="700" text-anchor="middle">
 <text x="133" y="63">后车排队</text>
-<text x="336" y="25" fill="#0e5579">接驳车右转让行</text>
-<text x="522" y="226" fill="#18384f">行人</text>
+<text fill="#0e5579" x="336" y="25">接驳车右转让行</text>
+<text fill="#18384f" x="522" y="226">行人</text>
 </g>
-<path d="M336 36V87" stroke="#0e5579" stroke-width="2.4" fill="none"/>
-<circle cx="336" cy="87" r="3.5" fill="#0e5579"/>
+<path d="M336 36V87" fill="none" stroke="#0e5579" stroke-width="2.4"></path>
+<circle cx="336" cy="87" fill="#0e5579" r="3.5"></circle>
 <g transform="translate(9 103) scale(.81)">
-<rect width="95" height="46" rx="13" fill="#c74813" stroke="#fff" stroke-width="2"/>
-<path d="M15 6L27 9V37L15 40Q9 23 15 6M60 9L73 5Q82 23 73 41L60 37Z" fill="#203f50"/>
-<rect x="30" y="8" width="28" height="30" rx="4" fill="#f49c68"/>
-<path stroke="#24465a" stroke-width="3" d="M25 4H60M25 42H60"/>
-<path stroke="#fff7cc" stroke-width="4" d="M87 8L91 15M87 38L91 31"/>
+<rect fill="#c74813" height="46" rx="13" stroke="#fff" stroke-width="2" width="95"></rect>
+<path d="M15 6L27 9V37L15 40Q9 23 15 6M60 9L73 5Q82 23 73 41L60 37Z" fill="#203f50"></path>
+<rect fill="#f49c68" height="30" rx="4" width="28" x="30" y="8"></rect>
+<path d="M25 4H60M25 42H60" stroke="#24465a" stroke-width="3"></path>
+<path d="M87 8L91 15M87 38L91 31" stroke="#fff7cc" stroke-width="4"></path>
 </g>
 <g transform="translate(99 103) scale(.81)">
-<rect width="95" height="46" rx="13" fill="#c74813" stroke="#fff" stroke-width="2"/>
-<path d="M15 6L27 9V37L15 40Q9 23 15 6M60 9L73 5Q82 23 73 41L60 37Z" fill="#203f50"/>
-<rect x="30" y="8" width="28" height="30" rx="4" fill="#f49c68"/>
-<path stroke="#24465a" stroke-width="3" d="M25 4H60M25 42H60"/>
-<path stroke="#fff7cc" stroke-width="4" d="M87 8L91 15M87 38L91 31"/>
+<rect fill="#c74813" height="46" rx="13" stroke="#fff" stroke-width="2" width="95"></rect>
+<path d="M15 6L27 9V37L15 40Q9 23 15 6M60 9L73 5Q82 23 73 41L60 37Z" fill="#203f50"></path>
+<rect fill="#f49c68" height="30" rx="4" width="28" x="30" y="8"></rect>
+<path d="M25 4H60M25 42H60" stroke="#24465a" stroke-width="3"></path>
+<path d="M87 8L91 15M87 38L91 31" stroke="#fff7cc" stroke-width="4"></path>
 </g>
 <g transform="translate(189 103) scale(.81)">
-<rect width="95" height="46" rx="13" fill="#c74813" stroke="#fff" stroke-width="2"/>
-<path d="M15 6L27 9V37L15 40Q9 23 15 6M60 9L73 5Q82 23 73 41L60 37Z" fill="#203f50"/>
-<rect x="30" y="8" width="28" height="30" rx="4" fill="#f49c68"/>
-<path stroke="#24465a" stroke-width="3" d="M25 4H60M25 42H60"/>
-<path stroke="#fff7cc" stroke-width="4" d="M87 8L91 15M87 38L91 31"/>
+<rect fill="#c74813" height="46" rx="13" stroke="#fff" stroke-width="2" width="95"></rect>
+<path d="M15 6L27 9V37L15 40Q9 23 15 6M60 9L73 5Q82 23 73 41L60 37Z" fill="#203f50"></path>
+<rect fill="#f49c68" height="30" rx="4" width="28" x="30" y="8"></rect>
+<path d="M25 4H60M25 42H60" stroke="#24465a" stroke-width="3"></path>
+<path d="M87 8L91 15M87 38L91 31" stroke="#fff7cc" stroke-width="4"></path>
 </g>
 <g transform="translate(277 95) scale(.81)">
-<rect width="122" height="65" rx="14" fill="#08648f" stroke="white" stroke-width="2.5"/>
-<rect x="10" y="6" width="101" height="53" rx="9" fill="#14384c"/>
-<rect x="20" y="11" width="76" height="43" rx="5" fill="#62b3da"/>
-<rect x="27" y="16" width="62" height="33" rx="3" fill="#d7edf6"/>
-<path stroke="#66a4c4" stroke-width="3" d="M33 23H50M33 30H50M33 37H50M33 44H50"/>
-<path stroke="#ff5a3c" stroke-width="5" d="M4 11V24M4 41V54"/>
-<path stroke="#fff" stroke-width="4" d="M116 13V25M116 40V52"/>
+<rect fill="#08648f" height="65" rx="14" stroke="white" stroke-width="2.5" width="122"></rect>
+<rect fill="#14384c" height="53" rx="9" width="101" x="10" y="6"></rect>
+<rect fill="#62b3da" height="43" rx="5" width="76" x="20" y="11"></rect>
+<rect fill="#d7edf6" height="33" rx="3" width="62" x="27" y="16"></rect>
+<path d="M33 23H50M33 30H50M33 37H50M33 44H50" stroke="#66a4c4" stroke-width="3"></path>
+<path d="M4 11V24M4 41V54" stroke="#ff5a3c" stroke-width="5"></path>
+<path d="M116 13V25M116 40V52" stroke="#fff" stroke-width="4"></path>
 </g>
-<g transform="translate(451 194) rotate(-90)" stroke="#153f59" stroke-linecap="round">
-<path stroke-width="7" d="M-7 -17L-12 -6L-9 4L-4 12M7 16L12 7L10 -3L6 -10"/>
-<ellipse rx="15" ry="10" fill="#2677a6" stroke-width="2"/><circle r="9" cy="-4" fill="#ffd1a3" stroke-width="3"/>
+<g stroke="#153f59" stroke-linecap="round" transform="translate(451 194) rotate(-90)">
+<path d="M-7 -17L-12 -6L-9 4L-4 12M7 16L12 7L10 -3L6 -10" stroke-width="7"></path>
+<ellipse fill="#2677a6" rx="15" ry="10" stroke-width="2"></ellipse><circle cy="-4" fill="#ffd1a3" r="9" stroke-width="3"></circle>
 </g>
 </svg>
+<div><div class="unit">每 100 次右转，后车排队量<a href="https://rosap.ntl.bts.gov/view/dot/81808/dot_81808_DS1.pdf#page=60" rel="noopener noreferrer" target="_blank" title="美国明尼苏达州交通厅，2022 年罗切斯特市实测，表 3.15。接驳车右转 190 次，后车排队 131 辆次。人驾车右转 200 次，后车排队 48 辆次。接驳车最高时速约 18 公里，人驾车可按道路限速行驶。">路测原表</a></div>
+<div><div class="count-row"><span>自动接驳车</span><span aria-hidden="true" class="track"><i style="width:91.867%"></i></span><b>68.9 辆次</b></div><div class="count-row"><span>人驾对照车</span><span aria-hidden="true" class="track"><i style="width:32.000%"></i></span><b>24.0 辆次</b></div></div></div>
 
-<div><div class="unit">每 100 次右转，后方有多少车排队？</div>
-<div><div class="count-row"><span>自动接驳车</span><span class="track" aria-hidden="true"><i style="width:91.867%"></i></span><b>68.9 辆次</b></div><div class="count-row"><span>人驾对照车</span><span class="track" aria-hidden="true"><i style="width:32.000%"></i></span><b>24.0 辆次</b></div></div></div>
-<figcaption>接驳车右转 190 次，后车排队 131 辆次。<br>人驾车右转 200 次，后车排队 48 辆次。</figcaption>
 </figure>
 <figure id="mcm-crossing">
-<h4>后车绕过让行的接驳车，可能看不到行人</h4>
-<svg viewBox="0 0 560 234" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自动接驳车停在斑马线前。后车从左侧绕过，接驳车挡住了后车驾驶人看向行人的视线。">
-<rect width="560" height="234" fill="#f0f5f7"/>
-<path fill="#cbdbe3" d="M0 36H560V198H0Z"/>
-<path stroke="#93abb8" stroke-width="2" d="M0 36H560M0 198H560"/>
-<path stroke="#fff" stroke-width="4" stroke-dasharray="26 17" d="M0 116H387 M485 116H560"/>
-<path stroke="white" stroke-width="70" stroke-dasharray="10 8" d="M435 40V198"/>
-<path stroke="white" stroke-width="5" d="M382 40V194"/>
-<path fill="#f2c47f" opacity=".58" d="M208 75L506 169L506 198H308Z"/>
-<path stroke="#73543c" stroke-width="2.6" stroke-dasharray="5 5" d="M208 75L435 167"/>
-<path stroke="#cc4b14" stroke-width="5" fill="none" stroke-linecap="round" d="M22 157H39C108 157 104 75 156 75H407"/>
-<path fill="#cc4b14" d="M397 65L417 75L397 85Z"/>
+<h4>后车绕过接驳车，可能看不到行人</h4>
+<svg aria-label="自动接驳车停在斑马线前。后车从左侧绕过，接驳车挡住了后车驾驶人看向行人的视线。" role="img" viewbox="0 0 560 234" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#f0f5f7" height="234" width="560"></rect>
+<path d="M0 36H560V198H0Z" fill="#cbdbe3"></path>
+<path d="M0 36H560M0 198H560" stroke="#93abb8" stroke-width="2"></path>
+<path d="M0 116H387 M485 116H560" stroke="#fff" stroke-dasharray="26 17" stroke-width="4"></path>
+<path d="M435 40V198" stroke="white" stroke-dasharray="10 8" stroke-width="70"></path>
+<path d="M382 40V194" stroke="white" stroke-width="5"></path>
+<path d="M208 75L506 169L506 198H308Z" fill="#f2c47f" opacity=".58"></path>
+<path d="M208 75L435 167" stroke="#73543c" stroke-dasharray="5 5" stroke-width="2.6"></path>
+<path d="M22 157H39C108 157 104 75 156 75H407" fill="none" stroke="#cc4b14" stroke-linecap="round" stroke-width="5"></path>
+<path d="M397 65L417 75L397 85Z" fill="#cc4b14"></path>
 <g transform="translate(145 52)">
-<rect width="95" height="46" rx="13" fill="#c74813" stroke="#fff" stroke-width="2"/>
-<path d="M15 6L27 9V37L15 40Q9 23 15 6M60 9L73 5Q82 23 73 41L60 37Z" fill="#203f50"/>
-<rect x="30" y="8" width="28" height="30" rx="4" fill="#f49c68"/>
-<path stroke="#24465a" stroke-width="3" d="M25 4H60M25 42H60"/>
-<path stroke="#fff7cc" stroke-width="4" d="M87 8L91 15M87 38L91 31"/>
+<rect fill="#c74813" height="46" rx="13" stroke="#fff" stroke-width="2" width="95"></rect>
+<path d="M15 6L27 9V37L15 40Q9 23 15 6M60 9L73 5Q82 23 73 41L60 37Z" fill="#203f50"></path>
+<rect fill="#f49c68" height="30" rx="4" width="28" x="30" y="8"></rect>
+<path d="M25 4H60M25 42H60" stroke="#24465a" stroke-width="3"></path>
+<path d="M87 8L91 15M87 38L91 31" stroke="#fff7cc" stroke-width="4"></path>
 </g>
 <g transform="translate(244 124)">
-<rect width="122" height="65" rx="14" fill="#08648f" stroke="white" stroke-width="2.5"/>
-<rect x="10" y="6" width="101" height="53" rx="9" fill="#14384c"/>
-<rect x="20" y="11" width="76" height="43" rx="5" fill="#62b3da"/>
-<rect x="27" y="16" width="62" height="33" rx="3" fill="#d7edf6"/>
-<path stroke="#66a4c4" stroke-width="3" d="M33 23H50M33 30H50M33 37H50M33 44H50"/>
-<path stroke="#ff5a3c" stroke-width="5" d="M4 11V24M4 41V54"/>
-<path stroke="#fff" stroke-width="4" d="M116 13V25M116 40V52"/>
+<rect fill="#08648f" height="65" rx="14" stroke="white" stroke-width="2.5" width="122"></rect>
+<rect fill="#14384c" height="53" rx="9" width="101" x="10" y="6"></rect>
+<rect fill="#62b3da" height="43" rx="5" width="76" x="20" y="11"></rect>
+<rect fill="#d7edf6" height="33" rx="3" width="62" x="27" y="16"></rect>
+<path d="M33 23H50M33 30H50M33 37H50M33 44H50" stroke="#66a4c4" stroke-width="3"></path>
+<path d="M4 11V24M4 41V54" stroke="#ff5a3c" stroke-width="5"></path>
+<path d="M116 13V25M116 40V52" stroke="#fff" stroke-width="4"></path>
 </g>
-<g stroke="#19506c" stroke-width="4" fill="none"><path d="M435 146V107"/><path d="M428 114L435 101L442 114" fill="#19506c"/></g>
-<g transform="translate(435 166)" stroke="#153f59" stroke-linecap="round">
-<path stroke-width="7" d="M-7 -17L-12 -6L-9 4L-4 12M7 16L12 7L10 -3L6 -10"/>
-<ellipse rx="15" ry="10" fill="#2677a6" stroke-width="2"/><circle r="9" cy="-4" fill="#ffd1a3" stroke-width="3"/>
+<g fill="none" stroke="#19506c" stroke-width="4"><path d="M435 146V107"></path><path d="M428 114L435 101L442 114" fill="#19506c"></path></g>
+<g stroke="#153f59" stroke-linecap="round" transform="translate(435 166)">
+<path d="M-7 -17L-12 -6L-9 4L-4 12M7 16L12 7L10 -3L6 -10" stroke-width="7"></path>
+<ellipse fill="#2677a6" rx="15" ry="10" stroke-width="2"></ellipse><circle cy="-4" fill="#ffd1a3" r="9" stroke-width="3"></circle>
 </g>
-<circle cx="435" cy="75" r="15" fill="#fff" stroke="#b13514" stroke-width="3"/>
-<path stroke="#b13514" stroke-width="4" d="M428 68L442 82M442 68L428 82"/>
+<circle cx="435" cy="75" fill="#fff" r="15" stroke="#b13514" stroke-width="3"></circle>
+<path d="M428 68L442 82M442 68L428 82" stroke="#b13514" stroke-width="4"></path>
 <g font-size="21" font-weight="700" text-anchor="middle">
-<text x="191" y="25" fill="#ac3809">后车绕行</text>
-<text x="435" y="25" fill="#ac3809">冲突点</text>
-<text x="301" y="223" fill="#0e5579">接驳车停车让行</text>
-<text x="435" y="223" fill="#18384f">行人过街</text><text x="504" y="143" fill="#6f4426" font-size="19">视线被挡</text><path d="M475 149L453 166" stroke="#795238" stroke-width="2"/>
+<text fill="#ac3809" x="191" y="25">后车绕行</text>
+<text fill="#ac3809" x="435" y="25">冲突点</text>
+<text fill="#0e5579" x="301" y="223">接驳车停车让行</text>
+<text fill="#18384f" x="435" y="223">行人过街</text><text fill="#6f4426" font-size="19" x="504" y="143">视线被挡</text><path d="M475 149L453 166" stroke="#795238" stroke-width="2"></path>
 </g>
 </svg>
+<div><div class="unit">行人每过街 100 次，后车绕行量<a href="https://rosap.ntl.bts.gov/view/dot/81808/dot_81808_DS1.pdf#page=56" rel="noopener noreferrer" target="_blank" title="美国明尼苏达州交通厅，2022 年罗切斯特市实测，表 3.13。无信号人行横道前，有接驳车参与的 55 次过街观察有 10 辆次绕行，只有人驾车的 924 次过街观察有 5 辆次绕行。">路测原表</a></div>
+<div><div class="count-row"><span>有自动接驳车</span><span aria-hidden="true" class="track"><i style="width:91.000%"></i></span><b>18.2 辆次</b></div><div class="count-row"><span>只有人驾车</span><span aria-hidden="true" class="track"><i style="width:2.500%"></i></span><b>0.5 辆次</b></div></div></div>
 
-<div><div class="unit">行人每过街 100 次，后车绕行多少次？</div>
-<div><div class="count-row"><span>有自动接驳车</span><span class="track" aria-hidden="true"><i style="width:91.000%"></i></span><b>18.2 辆次</b></div><div class="count-row"><span>只有人驾车</span><span class="track" aria-hidden="true"><i style="width:2.500%"></i></span><b>0.5 辆次</b></div></div></div>
-<figcaption>有接驳车时，55 次过街中有 10 辆次绕行。<br>仅有人驾车时，924 次过街中有 5 辆次绕行。</figcaption>
 </figure>
 </div>
-<p class="source-note">美国明尼苏达州交通厅，2022 年罗切斯特市<a target="_blank" rel="noopener noreferrer" href="https://rosap.ntl.bts.gov/view/dot/81808/dot_81808_DS1.pdf#page=60">右转路口</a>与<a target="_blank" rel="noopener noreferrer" href="https://rosap.ntl.bts.gov/view/dot/81808/dot_81808_DS1.pdf#page=56">无信号人行横道</a>实测。接驳车最高时速约 18 公里，人驾对照车可按道路限速行驶。</p>
+
 </div>
-<p class="spread">当停车或排队占住共用通道，受影响的就不只是一条车道上的后车。</p>
+
 <div class="footprints" id="junction-cases">
 <article class="city-case fork">
-<header class="casehead"><h4>无人车停在分岔处，另一方向的高速入口也被堵住</h4><time datetime="2024-04-16" title="旧金山当地时间 4 月 16 日晚，TechCrunch 于次日刊发报道">2024.04.16</time></header>
+<header class="casehead"><h4>支路封闭，排队堵住高速入口</h4><time datetime="2024-04-16" title="旧金山当地时间 4 月 16 日晚，TechCrunch 于次日刊发报道">2024.04.16</time></header>
 <div class="city-view">
 <a class="photo" href="https://techcrunch.com/2024/04/17/seven-waymo-robotaxis-block-traffic-to-san-francisco-freeway-on-ramp/" rel="noopener noreferrer" target="_blank" title="2024 年 4 月 · 101 号公路入口，施工锥桶旁的车辆，TechCrunch 报道"><img alt="101 号公路入口，施工锥桶旁的车辆，TechCrunch 报道" height="360" src="impact94/ramp.webp" width="640"/></a>
-<img class="diagram" src="junctions/fork.svg" width="560" height="306" alt="波特雷罗大道南端分为两支，往海湾大道的支路施工封闭，另一支通向 101 号高速。无人车困在分岔处，后车进不了高速。">
+<img alt="波特雷罗大道南端分为两支，往海湾大道的支路施工封闭，另一支通向 101 号高速。无人车困在分岔处，后车进不了高速。" class="diagram" height="306" src="junctions/fork.svg" width="560"/>
 </div>
-<div class="city-caption"><span>旧金山 101 号高速入口　<b>6 辆 Waymo</b> 受困，<b>30 分钟内</b>疏通。</span><span>结构示意　<a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a></span></div>
-<p>两股车流在<a href="https://www.sfchronicle.com/sf/article/s-f-waymo-robotaxis-freeway-19410999.php" target="_blank" rel="noopener noreferrer">分岔前共用一段道路</a>。通往海湾大道的支路施工封闭，另一条路通往高速，超出当时 Waymo 的无人驾驶范围。<a href="https://sfstandard.com/2024/04/18/waymo-leads-drivers-into-closed-road-causes-chaos-on-freeway/" target="_blank" rel="noopener noreferrer">6 辆 Waymo</a> 停在分岔处，后车也<a href="https://techcrunch.com/2024/04/17/seven-waymo-robotaxis-block-traffic-to-san-francisco-freeway-on-ramp/" target="_blank" rel="noopener noreferrer">无法驶入仍然开放的高速入口</a>。</p>
+
+<p>旧金山<a href="https://www.sfchronicle.com/sf/article/s-f-waymo-robotaxis-freeway-19410999.php" rel="noopener noreferrer" target="_blank" title="波特雷罗大道南端分岔，市区支路施工封闭，另一方向的高速超出当时无人驾驶运行范围。">101 号高速入口</a>与支路共用一段道路，<a href="https://sfstandard.com/2024/04/18/waymo-leads-drivers-into-closed-road-causes-chaos-on-freeway/" rel="noopener noreferrer" target="_blank" title="受困车辆共 6 辆。">6 辆 Waymo</a> 受困后，入口在 <a href="https://techcrunch.com/2024/04/17/seven-waymo-robotaxis-block-traffic-to-san-francisco-freeway-on-ramp/" rel="noopener noreferrer" target="_blank" title="运营方派人到场，30 分钟内疏通。">30 分钟内疏通</a>。</p>
 </article>
 <article class="city-case tracks">
-<header class="casehead"><h4>无人车停在交叉口，轻轨双向通行受阻</h4><time datetime="2022-09-30">2022.09.30</time></header>
+<header class="casehead"><h4>无人车占用道口，轻轨双向受阻</h4><time datetime="2022-09-30">2022.09.30</time></header>
 <div class="city-view">
-<a class="photo" target="_blank" rel="noopener noreferrer" href="https://www.sfmta.com/sites/default/files/reports-and-documents/2023/01/2023.01.25_ccsf_23.0125_cpuc_cruise_tier_2_advice_letter_protest_002.pdf#page=14" title="旧金山交通局联合文件 · 图 4，Carl 街与 Cole 街交叉口"><img src="junctions/rail.jpg" width="522" height="546" alt="Cruise 无人车横停在轻轨列车前的双向轨道上"></a>
-<img class="diagram" src="junctions/tracks.svg" width="560" height="306" alt="科尔街北行无人车横停在卡尔街的双向轻轨轨道上，西行的 N 线列车受阻。">
+<a class="photo" href="https://www.sfmta.com/sites/default/files/reports-and-documents/2023/01/2023.01.25_ccsf_23.0125_cpuc_cruise_tier_2_advice_letter_protest_002.pdf#page=14" rel="noopener noreferrer" target="_blank" title="旧金山交通局联合文件 · 图 4，Carl 街与 Cole 街交叉口"><img alt="Cruise 无人车横停在轻轨列车前的双向轨道上" height="546" src="junctions/rail.jpg" width="522"/></a>
+<img alt="科尔街北行无人车横停在卡尔街的双向轻轨轨道上，西行的 N 线列车受阻。" class="diagram" height="306" src="junctions/tracks.svg" width="560"/>
 </div>
-<div class="city-caption"><span>旧金山 N 线轻轨　双向轨道被占约 <b>7 分钟</b>，一列车上 <b>140 名乘客</b>受影响。</span><span>结构示意　<a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a></span></div>
-<p>科尔街与卡尔街交叉口是汽车和轻轨共用的通道。一辆 Cruise 无人车与列车险些相撞，刹停时横跨两条轨道。<a href="https://www.sfmta.com/sites/default/files/reports-and-documents/2023/01/2023.01.25_ccsf_23.0125_cpuc_cruise_tier_2_advice_letter_protest_002.pdf#page=14" target="_blank" rel="noopener noreferrer">西行列车</a>无法绕过无人车，只能等轨道清空。</p>
-<div class="proof"><p class="plain"><strong>对公交的影响</strong>　<a href="https://www.washingtonpost.com/technology/2025/03/13/waymo-robotaxis-parking-tickets/" target="_blank" rel="noopener noreferrer">旧金山交通局记录</a>显示，2024 年 Waymo 阻挡公交或与公交碰撞，累计造成 132 分钟运营时间损失。<a href="https://www.sfmta.com/ar/media/44577/download?inline=#page=7" target="_blank" rel="noopener noreferrer">2025 年 12 月停电期间</a>，7 起 Waymo 停驶事件阻挡了公交，其中一辆公交车延误 41 分钟。</p></div>
+
+<p>旧金山一辆 Cruise 横停在双向轨道上约 <a href="https://www.sfmta.com/sites/default/files/reports-and-documents/2023/01/2023.01.25_ccsf_23.0125_cpuc_cruise_tier_2_advice_letter_protest_002.pdf#page=14" rel="noopener noreferrer" target="_blank">7 分钟</a>，一列轻轨列车上的 140 名乘客受影响。</p>
+
 </article>
 <article class="city-case gate">
-<header class="casehead"><h4>环岛内多车停驶，排队沿连接路回堵至高速公路</h4><time datetime="2026-07-04">2026.07.04</time></header>
+<header class="casehead"><h4>环岛排队，车流回堵至高速公路</h4><time datetime="2026-07-04">2026.07.04</time></header>
 <div class="city-view">
-<video aria-label="ABC7 报道中的旧金山普雷西迪奥园区当晚 多辆 Waymo 排队的画面" controls controlslist="nodownload" muted loop playsinline preload="none" poster="junctions/presidio.webp" src="junctions/presidio.mp4" width="640" height="360" title="ABC7 旧金山 · 当晚园区内排队的车辆"></video>
-<img class="diagram" src="junctions/gate.svg" width="560" height="306" alt="林肯大道环岛受阻，排队沿吉拉德连接路延伸至 101 号高速公路。附近芬斯顿路口另有车辆停驶。">
+<video aria-label="ABC7 报道中的旧金山普雷西迪奥园区当晚 多辆 Waymo 排队的画面" controls="" controlslist="nodownload" height="360" loop="" muted="" playsinline="" poster="junctions/presidio.webp" preload="none" src="junctions/presidio.mp4" title="ABC7 旧金山 · 当晚园区内排队的车辆" width="640"></video>
+<img alt="林肯大道环岛受阻，排队沿吉拉德连接路延伸至 101 号高速公路。附近芬斯顿路口另有车辆停驶。" class="diagram" height="306" src="junctions/gate.svg" width="560"/>
 </div>
-<div class="city-caption"><span>旧金山林肯大道　<b>环岛受阻</b>，驶出 101 号高速的车辆无法进入环岛。</span><span>结构示意　<a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a></span></div>
-<p>烟花活动当晚，行人持续穿过环岛，多辆 <a href="https://abc7news.com/post/waymo-fleet-clogs-presidio-july-4-fireworks-leaving-vehicles-stranded-towed/19455862/" target="_blank" rel="noopener noreferrer">Waymo</a> 停在环岛内。吉拉德路连接高速出口和环岛，车流持续驶入，队尾<a href="https://www.sfgate.com/local/article/waymo-sf-july-4-22334943.php" target="_blank" rel="noopener noreferrer">一直延伸到高速公路</a>。附近的<a href="https://sfstandard.com/2026/08/04/sf-july-4-fireworks-traffic-jam-waymo-records/" target="_blank" rel="noopener noreferrer">芬斯顿路口</a>另有一辆 Waymo 停驶，40 分钟内积压了 10 多辆无人车。</p>
+
+<p>旧金山多辆 <a href="https://abc7news.com/post/waymo-fleet-clogs-presidio-july-4-fireworks-leaving-vehicles-stranded-towed/19455862/" rel="noopener noreferrer" target="_blank">Waymo</a> 停在环岛内，队尾<a href="https://www.sfgate.com/local/article/waymo-sf-july-4-22334943.php" rel="noopener noreferrer" target="_blank">延伸至高速</a>。<a href="https://sfstandard.com/2026/08/04/sf-july-4-fireworks-traffic-jam-waymo-records/" rel="noopener noreferrer" target="_blank" title="同一条大道上的芬斯顿路口另有一辆 Waymo 停驶，40 分钟内积压了 10 多辆无人车。">附近另一处路口</a> 40 分钟内积压了 10 多辆无人车。</p>
 </article>
-</div>
-<p class="joint-goal">混合驾驶条件下，车辆与道路管理者需要协同安排通行顺序和等候位置，在放行一股车流的同时，为其他方向和上游来车留出通道。</p>
+</div><div class="more-evidence"><span>旧金山公交延误记录　<a href="https://www.washingtonpost.com/technology/2025/03/13/waymo-robotaxis-parking-tickets/" rel="noopener noreferrer" target="_blank" title="Waymo 阻挡公交或与公交碰撞，累计造成 132 分钟运营时间损失。">2024 年</a> · <a href="https://www.sfmta.com/ar/media/44577/download?inline=#page=7" rel="noopener noreferrer" target="_blank" title="7 起 Waymo 停驶事件阻挡公交，其中一辆公交车延误 41 分钟。">2025 年停电期间</a></span><div class="map-sources">路网底图 © <a href="https://openfreemap.org/" rel="noopener noreferrer" target="_blank">OpenFreeMap</a> · <a href="https://openmaptiles.org/" rel="noopener noreferrer" target="_blank">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" target="_blank">© OpenStreetMap</a></div></div>
+
 </section>
 <section class="driver" id="s1-1-3" data-index="1.1.3　单车问题及案例">
 <h3><span>1.1.3</span>单车问题及案例</h3>
