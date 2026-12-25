@@ -77,6 +77,13 @@ h3{font-size:22px;break-after:avoid}
 .bars94>div:hover{background:#f3f7f9}
 .meter,.meter span{display:block;height:12px}
 .site .meter{background:#e7eff4}
+.site .plotname span{float:right;font-size:14px;font-weight:400;color:#466477}
+.days{display:grid;flex:1;gap:3px;font-size:15px;margin-top:10px}
+.days>div{display:grid;grid-template-columns:2.25em minmax(0,1fr) 3em;align-items:center;gap:8px;min-height:24px}
+.daily{display:grid;grid-template-columns:repeat(31,minmax(0,1fr));gap:1px}
+.daily i{font:600 12px/19px sans-serif;color:white;text-align:center;border-radius:1px;background:#3680a5}
+.daily .n0{background:#e7eff4}
+.daily .n2,.daily .n3{background:#145277}
 .meter span{width:var(--bar);background:#a4b9c7}
 .accent .meter span{background:#3680a5}
 .qty,.pc{text-align:right;white-space:nowrap}
@@ -84,11 +91,11 @@ h3{font-size:22px;break-after:avoid}
 .context,figcaption{color:#465f6e;line-height:1.65;text-wrap:pretty}
 figcaption{margin-top:10px;font-size:15px}
 .issues{break-inside:avoid}
-.issues table{border-collapse:collapse;table-layout:fixed;width:100%}
+.issues table{margin-top:14px;border-collapse:collapse;table-layout:fixed;width:100%}
 .issues th,.issues td{padding:15px 16px;vertical-align:top;text-align:left;border-bottom:1px solid var(--rule);text-wrap:pretty}
 .issues th{color:var(--ink);white-space:nowrap}
 .issues thead{background:#f3f6f8;border-top:2px solid #648398}
-.issues td:first-of-type{font-weight:600;color:var(--ink)}
+.issues td:last-of-type{font-weight:600;color:var(--ink);text-wrap:balance}.issues td span{display:inline-block}
 @media(max-width:1260px){
  :root{--gap:30px}
  .driver .plotgrid{grid-template-columns:calc(50% + 30px) 1fr}
@@ -189,7 +196,7 @@ figcaption{margin-top:10px;font-size:15px}
 <div id="s1-1" data-index="1.1　智能驾驶的效率与安全问题"><h2><span>1.1</span>智能驾驶的效率与安全问题</h2>
 <svg class="zoom" viewBox="0 0 1080 201" role="img" aria-labelledby="im94title im94desc" xmlns="http://www.w3.org/2000/svg">
 <title id="im94title">智驾问题的三个观察层级</title>
-<desc id="im94desc">从车队和路网，到多车共用道路空间的重点区域，再到单车的驾驶决策。</desc>
+<desc id="im94desc">从规模化智能驾驶与路网运行，到多车共用道路空间的重点区域，再到单车的驾驶决策。</desc>
 <defs>
 <clipPath id="im-map"><rect x="0" y="55" width="316" height="132" rx="3"/></clipPath>
 <clipPath id="im-j"><rect x="382" y="55" width="316" height="132" rx="3"/></clipPath>
@@ -201,7 +208,7 @@ figcaption{margin-top:10px;font-size:15px}
 <path id="im-ramp" d="M365 188C446 188 467 124 549 124H730" fill="none"/>
 </defs>
 <g font-weight="700" font-size="21">
-<text x="0" y="35" fill="#193d55">系统问题　<tspan font-weight="500" font-size="18">车队容错与恢复</tspan></text>
+<text x="0" y="35" fill="#193d55">系统问题　<tspan font-weight="500" font-size="18">路网风险与调控</tspan></text>
 <text x="382" y="35" fill="#193d55">重点区域　<tspan font-weight="500" font-size="18">多车通行协调</tspan></text>
 <text x="764" y="35" fill="#193d55">单车问题　<tspan font-weight="500" font-size="18">感知、预测与决策</tspan></text>
 </g>
@@ -239,10 +246,10 @@ figcaption{margin-top:10px;font-size:15px}
 </div>
 <section class="area" id="s1-1-1" data-index="1.1.1　系统问题及案例">
 <h3><span>1.1.1</span>系统问题及案例</h3>
-<p class="finding">车队的降级策略若过度依赖人工恢复，同一异常就可能使多辆车长时间停驶，导致路网多处受阻。</p>
+<p class="finding">大量智能驾驶车辆采用相似的决策和异常处置机制，当外部环境发生大范围变化时，个体决策偏差可能集中出现，超出交通系统的承载和恢复能力。</p>
 <div class="footprints" id="system-reach">
 <article class="city-case">
-<header class="casehead"><h4>武汉 · 车队故障后多车停在主路</h4><time datetime="2026-03-31" title="武汉交警通报的事发日期">2026.03.31</time></header>
+<header class="casehead"><h4>武汉 · 系统故障后多车停在主路</h4><time datetime="2026-03-31" title="武汉交警通报的事发日期">2026.03.31</time></header>
 <div class="city-view">
 <a class="photo" href="https://static.nfnews.com/content/202604/01/c12299877.html" rel="noopener noreferrer" target="_blank" title="2026 年 3 月 31 日 · 武汉高架上停驶的萝卜快跑及后方车辆，南方都市报现场图片"><img alt="武汉高架上停驶的萝卜快跑及后方车辆，南方都市报现场图片" height="360" src="evidence94/wuhan.webp" width="640"/></a>
 <div id="reach-wh" class="reach-map" role="region" aria-label="武汉停驶报道涉及的道路和桥梁，标注路段概位"></div>
@@ -263,19 +270,19 @@ figcaption{margin-top:10px;font-size:15px}
 <p class="city-total">11 份可定位的停车投诉涉及 <b>7 个街区</b>，最远两处直线相距约 <b>7.4 公里</b>。</p>
 <div class="reach-key"><i></i>311 投诉地点，数字为邻近工单数<span><a href="https://data.sf.gov/City-Infrastructure/311-Cases/vw6y-z8j6" target="_blank" rel="noopener noreferrer" title="2025 年 12 月 20 日 14 至 24 时，311 公开的 13 份无人车投诉中，11 份提及 Waymo 停车并可定位。街区按 DataSF 划分。">DataSF</a></span></div>
 </div>
-<p>大面积停电后，部分 Waymo 需等<a href="https://waymo.com/blog/2025/12/autonomously-navigating-the-real-world/" rel="noopener noreferrer" target="_blank" title="2025 年 12 月 20 日 · Waymo 对停电期间请求积压的解释">远程人员确认</a>才能通过路口。请求积压延长了等待时间，车队当晚暂停服务。停电高峰期，受影响区域内 829 辆车共发生 <a href="https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M597/K305/597305739.PDF#page=3" rel="noopener noreferrer" target="_blank" title="2025 年 12 月 20 日 · Waymo 向加州监管机构提交的答复，第 3–4 页">1,593 次</a> 持续两分钟以上的停驶，含拥堵等原因。</p>
+<p>大面积停电后，部分 Waymo 需等<a href="https://waymo.com/blog/2025/12/autonomously-navigating-the-real-world/" rel="noopener noreferrer" target="_blank" title="2025 年 12 月 20 日 · Waymo 对停电期间请求积压的解释">远程人员确认</a>才能通过路口。请求积压延长了等待时间，Waymo 当晚暂停服务。停电高峰期，受影响区域内 829 辆车共发生 <a href="https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M597/K305/597305739.PDF#page=3" rel="noopener noreferrer" target="_blank" title="2025 年 12 月 20 日 · Waymo 向加州监管机构提交的答复，第 3–4 页">1,593 次</a> 持续两分钟以上的停驶，含拥堵等原因。</p>
 </article>
 </div>
 <p class="context"><a href="https://www.markey.senate.gov/remote-assistance-operations-raos-report" title="美国参议员马基办公室对七家企业的调查，2026 年，第 2–3 页" rel="noopener noreferrer" target="_blank">美国参议员办公室调查的 7 家企业</a>均使用远程协助。<a href="https://assets.ctfassets.net/7ijaobx36mtm/7E5uOzS5F7Z1yuFoz27BIc/680a27f89a3aae48977db655a5f45005/Sen._Markey_RA_Letter_Waymo__Response.pdf#page=5" title="Waymo 2026 年 2 月 17 日书面答复，第 1、3、5 页。全球同时在班人数，非停电当日当地排班。" rel="noopener noreferrer" target="_blank">Waymo</a> 披露，全球同时在岗的协助员约 70 人。<a href="https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M599/K038/599038903.PDF#page=4" title="市交通局对 2025 年 12 月 20 日 14 至 24 时的去重记录，第 4 页" rel="noopener noreferrer" target="_blank">旧金山交通局</a>在停电当天 14 至 24 时记录了 42 起无人车相关事件，约四分之一涉及多辆无人车。</p>
 </section>
 <section class="site" id="s1-1-2" data-index="1.1.2　重点区域问题及案例">
 <h3><span>1.1.2</span>重点区域问题及案例</h3>
-<p class="finding">当多股车流争用有限的道路空间时，各车独立规划的轨迹可能相互冲突，降低区域通行能力。</p>
+<p class="finding">各车独立决策时，缺乏对下游通行条件及其他车辆通行需求的统筹，局部合理的驾驶行为可能造成区域性拥堵。</p>
 <div class="footprints" id="junction-cases">
 <article class="city-case gate">
 <header class="casehead"><h4>旧金山 · 环岛排队回堵至高速公路</h4><time datetime="2026-07-04">2026.07.04</time></header>
 <div class="city-view">
-<video aria-label="ABC7 报道中的旧金山普雷西迪奥园区当晚 Waymo 车队排队画面" controls controlslist="nodownload" muted loop playsinline preload="none" poster="junctions/presidio.webp" src="junctions/presidio.mp4" width="640" height="360" title="ABC7 旧金山 · 当晚园区内的车队"></video>
+<video aria-label="ABC7 报道中的旧金山普雷西迪奥园区当晚 多辆 Waymo 排队的画面" controls controlslist="nodownload" muted loop playsinline preload="none" poster="junctions/presidio.webp" src="junctions/presidio.mp4" width="640" height="360" title="ABC7 旧金山 · 当晚园区内排队的车辆"></video>
 <img class="diagram" src="junctions/gate.svg" width="560" height="306" alt="林肯大道环岛受阻，排队沿吉拉德连接路延伸至 101 号高速公路。附近芬斯顿路口另有车辆停驶。">
 </div>
 <div class="city-caption"><span>林肯大道<b>两处受阻</b>，芬斯顿路口 <b>40 分钟</b>内积压 <b>10 多辆无人车</b>。</span><span>结构示意　<a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a></span></div>
@@ -284,11 +291,11 @@ figcaption{margin-top:10px;font-size:15px}
 <article class="city-case fork">
 <header class="casehead"><h4>旧金山 · 市区支路封闭，高速入口一并受阻</h4><time datetime="2024-04-16" title="旧金山当地时间 4 月 16 日晚，TechCrunch 于次日刊发报道">2024.04.16</time></header>
 <div class="city-view">
-<a class="photo" href="https://techcrunch.com/2024/04/17/seven-waymo-robotaxis-block-traffic-to-san-francisco-freeway-on-ramp/" rel="noopener noreferrer" target="_blank" title="2024 年 4 月 · 101 号公路入口，施工锥桶旁的车队，TechCrunch 报道"><img alt="101 号公路入口，施工锥桶旁的车队，TechCrunch 报道" height="360" src="impact94/ramp.webp" width="640"/></a>
+<a class="photo" href="https://techcrunch.com/2024/04/17/seven-waymo-robotaxis-block-traffic-to-san-francisco-freeway-on-ramp/" rel="noopener noreferrer" target="_blank" title="2024 年 4 月 · 101 号公路入口，施工锥桶旁的车辆，TechCrunch 报道"><img alt="101 号公路入口，施工锥桶旁的车辆，TechCrunch 报道" height="360" src="impact94/ramp.webp" width="640"/></a>
 <img class="diagram" src="junctions/fork.svg" width="560" height="306" alt="波特雷罗大道南端分为两支，往海湾大道的支路施工封闭，另一支通向 101 号高速。无人车困在分岔处，后车进不了高速。">
 </div>
 <div class="city-caption"><span><b>6 辆 Waymo</b> 受困，运营方派人到场，<b>30 分钟内</b>疏通。</span><span>结构示意　<a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a></span></div>
-<p>波特雷罗大道南端<a href="https://www.sfchronicle.com/sf/article/s-f-waymo-robotaxis-freeway-19410999.php" target="_blank" rel="noopener noreferrer">一分为二</a>。去海湾大道的支路施工封闭，另一条路通往高速，超出了当时 Waymo 无人驾驶的运行范围。<a href="https://sfstandard.com/2024/04/18/waymo-leads-drivers-into-closed-road-causes-chaos-on-freeway/" target="_blank" rel="noopener noreferrer">车队</a>停在分岔处，原本可以上高速的人驾车也被<a href="https://techcrunch.com/2024/04/17/seven-waymo-robotaxis-block-traffic-to-san-francisco-freeway-on-ramp/" target="_blank" rel="noopener noreferrer">堵在后方</a>。</p>
+<p>波特雷罗大道南端<a href="https://www.sfchronicle.com/sf/article/s-f-waymo-robotaxis-freeway-19410999.php" target="_blank" rel="noopener noreferrer">一分为二</a>。去海湾大道的支路施工封闭，另一条路通往高速，超出了当时 Waymo 无人驾驶的运行范围。<a href="https://sfstandard.com/2024/04/18/waymo-leads-drivers-into-closed-road-causes-chaos-on-freeway/" target="_blank" rel="noopener noreferrer">6 辆 Waymo</a>停在分岔处，原本可以上高速的人驾车也被<a href="https://techcrunch.com/2024/04/17/seven-waymo-robotaxis-block-traffic-to-san-francisco-freeway-on-ramp/" target="_blank" rel="noopener noreferrer">堵在后方</a>。</p>
 </article>
 <article class="city-case tracks">
 <header class="casehead"><h4>旧金山 · 无人车停在路口，轻轨双向轨道被占</h4><time datetime="2022-09-30">2022.09.30</time></header>
@@ -300,18 +307,36 @@ figcaption{margin-top:10px;font-size:15px}
 <p>Cruise 无人车沿科尔街向北驶入路口，与从右侧驶来的 N 线列车险些相撞。无人车刹停时横跨两条轨道，<a href="https://www.sfmta.com/sites/default/files/reports-and-documents/2023/01/2023.01.25_ccsf_23.0125_cpuc_cruise_tier_2_advice_letter_protest_002.pdf#page=14" target="_blank" rel="noopener noreferrer">西行列车</a>无法通过路口。</p>
 </article>
 </div>
-<figure class="plots"><div class="plotgrid"><div class="stat"><div class="plotname">停驶事件中阻塞路口的比例</div><div aria-label="按月统计停驶中阻塞路口的占比" class="bars94" role="group"><div class="accent" title="7 月 499 次停驶中有 88 次阻挡路口"><span>7 月</span><span aria-hidden="true" class="meter"><span style="--bar:17.6353%"></span></span><span class="qty">88 / 499</span><span class="pc">17.6%</span></div><div class="accent" title="8 月 497 次停驶中有 72 次阻挡路口"><span>8 月</span><span aria-hidden="true" class="meter"><span style="--bar:14.4869%"></span></span><span class="qty">72 / 497</span><span class="pc">14.5%</span></div><div class="accent" title="9 月 529 次停驶中有 77 次阻挡路口"><span>9 月</span><span aria-hidden="true" class="meter"><span style="--bar:14.5558%"></span></span><span class="qty">77 / 529</span><span class="pc">14.6%</span></div></div><p class="metric">237 / 1,525 次，合计 <b>15.5%</b></p></div><div class="stat"><div class="plotname">路口受阻事件中重复发生的比例</div><div aria-label="按月统计同位置重复受阻占比" class="bars94" role="group"><div class="accent" title="7 月的 88 次路口受阻中，53 次在全季有异日异车的邻近记录"><span>7 月</span><span aria-hidden="true" class="meter"><span style="--bar:60.2273%"></span></span><span class="qty">53 / 88</span><span class="pc">60.2%</span></div><div class="accent" title="8 月的 72 次路口受阻中，48 次在全季有异日异车的邻近记录"><span>8 月</span><span aria-hidden="true" class="meter"><span style="--bar:66.6667%"></span></span><span class="qty">48 / 72</span><span class="pc">66.7%</span></div><div class="accent" title="9 月的 77 次路口受阻中，54 次在全季有异日异车的邻近记录"><span>9 月</span><span aria-hidden="true" class="meter"><span style="--bar:70.1299%"></span></span><span class="qty">54 / 77</span><span class="pc">70.1%</span></div></div><p class="metric">155 / 237 次，合计 <b>65.4%</b></p></div></div><figcaption><a href="https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/quarterly-reporting" title="加州公用事业委员会，2026 年第三季度试点报告，Zoox 无人驾驶停驶事件表。1,551 条记录中 26 条未公开详情。" rel="noopener noreferrer" target="_blank">Zoox 加州试点</a>2026 年第三季度共有 1,525 次停驶记录可查。若同一季度内另一天有其他车辆在 30 米内也阻塞路口，该次事件计入重复受阻。</figcaption></figure>
+<figure class="plots" id="junction-repeats">
+<div class="plotgrid">
+<div class="stat">
+<div class="plotname">旧金山 · 格兰特大道与波斯特街路口<span>每格一天</span></div>
+<div class="days" role="group" aria-label="同一地点每天的路口阻塞次数">
+<div><span>7 月</span><span class="daily"><i class="n0" title="7 月 1 日，0 次"></i><i class="n0" title="7 月 2 日，0 次"></i><i class="n1" title="7 月 3 日，1 次">1</i><i class="n0" title="7 月 4 日，0 次"></i><i class="n0" title="7 月 5 日，0 次"></i><i class="n1" title="7 月 6 日，1 次">1</i><i class="n1" title="7 月 7 日，1 次">1</i><i class="n0" title="7 月 8 日，0 次"></i><i class="n0" title="7 月 9 日，0 次"></i><i class="n1" title="7 月 10 日，1 次">1</i><i class="n0" title="7 月 11 日，0 次"></i><i class="n0" title="7 月 12 日，0 次"></i><i class="n1" title="7 月 13 日，1 次">1</i><i class="n0" title="7 月 14 日，0 次"></i><i class="n0" title="7 月 15 日，0 次"></i><i class="n0" title="7 月 16 日，0 次"></i><i class="n0" title="7 月 17 日，0 次"></i><i class="n1" title="7 月 18 日，1 次">1</i><i class="n0" title="7 月 19 日，0 次"></i><i class="n1" title="7 月 20 日，1 次">1</i><i class="n0" title="7 月 21 日，0 次"></i><i class="n0" title="7 月 22 日，0 次"></i><i class="n0" title="7 月 23 日，0 次"></i><i class="n0" title="7 月 24 日，0 次"></i><i class="n0" title="7 月 25 日，0 次"></i><i class="n0" title="7 月 26 日，0 次"></i><i class="n0" title="7 月 27 日，0 次"></i><i class="n0" title="7 月 28 日，0 次"></i><i class="n1" title="7 月 29 日，1 次">1</i><i class="n0" title="7 月 30 日，0 次"></i><i class="n0" title="7 月 31 日，0 次"></i></span><span class="qty">8 次</span></div>
+<div><span>8 月</span><span class="daily"><i class="n0" title="8 月 1 日，0 次"></i><i class="n0" title="8 月 2 日，0 次"></i><i class="n0" title="8 月 3 日，0 次"></i><i class="n0" title="8 月 4 日，0 次"></i><i class="n1" title="8 月 5 日，1 次">1</i><i class="n0" title="8 月 6 日，0 次"></i><i class="n0" title="8 月 7 日，0 次"></i><i class="n1" title="8 月 8 日，1 次">1</i><i class="n0" title="8 月 9 日，0 次"></i><i class="n0" title="8 月 10 日，0 次"></i><i class="n0" title="8 月 11 日，0 次"></i><i class="n0" title="8 月 12 日，0 次"></i><i class="n0" title="8 月 13 日，0 次"></i><i class="n3" title="8 月 14 日，3 次">3</i><i class="n0" title="8 月 15 日，0 次"></i><i class="n0" title="8 月 16 日，0 次"></i><i class="n0" title="8 月 17 日，0 次"></i><i class="n0" title="8 月 18 日，0 次"></i><i class="n0" title="8 月 19 日，0 次"></i><i class="n0" title="8 月 20 日，0 次"></i><i class="n0" title="8 月 21 日，0 次"></i><i class="n0" title="8 月 22 日，0 次"></i><i class="n0" title="8 月 23 日，0 次"></i><i class="n0" title="8 月 24 日，0 次"></i><i class="n0" title="8 月 25 日，0 次"></i><i class="n0" title="8 月 26 日，0 次"></i><i class="n0" title="8 月 27 日，0 次"></i><i class="n0" title="8 月 28 日，0 次"></i><i class="n1" title="8 月 29 日，1 次">1</i><i class="n0" title="8 月 30 日，0 次"></i><i class="n1" title="8 月 31 日，1 次">1</i></span><span class="qty">7 次</span></div>
+<div><span>9 月</span><span class="daily"><i class="n0" title="9 月 1 日，0 次"></i><i class="n0" title="9 月 2 日，0 次"></i><i class="n0" title="9 月 3 日，0 次"></i><i class="n0" title="9 月 4 日，0 次"></i><i class="n1" title="9 月 5 日，1 次">1</i><i class="n0" title="9 月 6 日，0 次"></i><i class="n1" title="9 月 7 日，1 次">1</i><i class="n0" title="9 月 8 日，0 次"></i><i class="n0" title="9 月 9 日，0 次"></i><i class="n0" title="9 月 10 日，0 次"></i><i class="n0" title="9 月 11 日，0 次"></i><i class="n0" title="9 月 12 日，0 次"></i><i class="n0" title="9 月 13 日，0 次"></i><i class="n0" title="9 月 14 日，0 次"></i><i class="n1" title="9 月 15 日，1 次">1</i><i class="n1" title="9 月 16 日，1 次">1</i><i class="n0" title="9 月 17 日，0 次"></i><i class="n1" title="9 月 18 日，1 次">1</i><i class="n1" title="9 月 19 日，1 次">1</i><i class="n2" title="9 月 20 日，2 次">2</i><i class="n0" title="9 月 21 日，0 次"></i><i class="n0" title="9 月 22 日，0 次"></i><i class="n0" title="9 月 23 日，0 次"></i><i class="n0" title="9 月 24 日，0 次"></i><i class="n0" title="9 月 25 日，0 次"></i><i class="n0" title="9 月 26 日，0 次"></i><i class="n0" title="9 月 27 日，0 次"></i><i class="n0" title="9 月 28 日，0 次"></i><i class="n0" title="9 月 29 日，0 次"></i><i class="n0" title="9 月 30 日，0 次"></i></span><span class="qty">8 次</span></div>
+</div>
+<p class="metric"><b>15 辆车</b>在 <b>20 个不同日期</b>共阻塞路口 <b>23 次</b></p>
+</div>
+<div class="stat">
+<div class="plotname">加州试点 · 路口阻塞事件中重复发生的比例</div>
+<div aria-label="按月统计同位置重复受阻占比" class="bars94" role="group"><div class="accent" title="7 月的 88 次路口受阻中，53 次在全季有异日异车的邻近记录"><span>7 月</span><span aria-hidden="true" class="meter"><span style="--bar:60.2273%"></span></span><span class="qty">53 / 88</span><span class="pc">60.2%</span></div><div class="accent" title="8 月的 72 次路口受阻中，48 次在全季有异日异车的邻近记录"><span>8 月</span><span aria-hidden="true" class="meter"><span style="--bar:66.6667%"></span></span><span class="qty">48 / 72</span><span class="pc">66.7%</span></div><div class="accent" title="9 月的 77 次路口受阻中，54 次在全季有异日异车的邻近记录"><span>9 月</span><span aria-hidden="true" class="meter"><span style="--bar:70.1299%"></span></span><span class="qty">54 / 77</span><span class="pc">70.1%</span></div></div>
+<p class="metric">237 次路口阻塞中，<b>155 次</b>为重复受阻，占 <b>65.4%</b></p>
+</div>
+</div>
+<figcaption><a href="https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/quarterly-reporting" title="加州公用事业委员会，2026 年第三季度试点报告，Zoox 无人驾驶停驶事件表。1,551 条记录中 26 条未公开详情。" rel="noopener noreferrer" target="_blank">Zoox 加州试点</a> 2026 年第三季度。左图取半径 10 米内阻塞次数最多的地点。右图中，若当季另一天有其他车辆在 30 米内也阻塞路口，该次计为重复受阻。</figcaption>
+</figure>
 </section>
 <section class="driver" id="s1-1-3" data-index="1.1.3　单车问题及案例">
 <h3><span>1.1.3</span>单车问题及案例</h3>
-<p class="finding">规划算法若低估感知误差和周车反应的不确定性，就容易选出眼前可行、后续风险或延误更大的方案。</p>
+<p class="finding">智驾系统对动态交通环境的认知和预测存在偏差，难以准确判断当前决策对后续连续驾驶行为的影响，造成安全风险和全程效率损失。</p>
 <div class="ipair safety">
 <article class="qcase"><header class="casehead"><h4>安全 · 理想 L9 误触发制动</h4><time datetime="2024-04-17" title="上游新闻采访车主，事故发生于 4 月 17 日">2024.04.17</time></header><video aria-label="理想 L9 行车记录、广告牌特写与车损，新闻综合频道报道节选" controls="" controlslist="nodownload" height="404" loop="" muted="" playsinline="" poster="evidence94/billboard.webp" preload="none" src="evidence94/billboard.mp4" title="理想 L9 行车记录、广告牌特写与车损，新闻综合频道报道节选" width="720"></video><p><a href="https://www.nbd.com.cn/articles/2024-05-11/3385325.html" rel="noopener noreferrer" target="_blank" title="2024 年 4 月 · 每日经济新闻采访理想汽车">理想确认</a>，L9 将广告牌上的货车误判为前方车辆。系统触发制动，车辆用约 <a href="https://www.jfdaily.com/wx/detail.do?id=747611" rel="noopener noreferrer" target="_blank" title="2024 年 4 月 · 上游新闻核对车主行车记录">13 秒</a> 从时速 120 公里降至静止，随后<a href="https://k.sina.com.cn/article_1652484947_v627eeb5302001j82u.html" rel="noopener noreferrer" target="_blank" title="2024 年 4 月 · 新闻综合频道视频">遭到追尾</a>。</p></article>
 <article class="qcase"><header class="casehead"><h4>安全 · 匝道入弯时转向滞后</h4><a href="https://www.sohu.com/a/1014753091_121106875" target="_blank" rel="noopener noreferrer"><time datetime="2026-04-19" title="河池交警于 4 月 19 日晚接警">2026.04.19</time></a></header><video aria-label="宜州西收费站匝道行车记录，澎湃新闻，原速" controls="" controlslist="nodownload" height="404" loop="" muted="" playsinline="" poster="impact94/bend.webp" preload="none" src="impact94/bend.mp4" title="宜州西收费站匝道行车记录，澎湃新闻，原速" width="720"></video><p>汕昆高速宜州西出口的<a href="https://www.thepaper.cn/newsDetail_forward_33037298" rel="noopener noreferrer" target="_blank" title="2026 年 4 月 24 日报道 · 澎湃新闻，辅助驾驶开启状态据驾驶人陈述">行车记录</a>显示，匝道向右弯，车辆仍沿直线行驶，最终撞上左侧护栏。驾驶人称，当时辅助驾驶系统没有自动转弯。</p></article>
 </div>
 <div class="ipair efficiency">
 <article class="qcase"><header class="casehead"><h4>效率 · 小鹏 MONA M03 过早向右选道</h4><time datetime="2026-10" title="新出行第 26 期路测发布月份">发布 2026.10</time></header><video aria-label="新出行第 26 期实测，第 22 段视频，4 倍速" controls="" controlslist="nodownload" height="404" loop="" muted="" playsinline="" poster="impact94/route.webp" preload="none" src="impact94/route.mp4" title="新出行第 26 期实测，第 22 段视频，4 倍速" width="720"></video><p>前往下个路口右转，车辆需先向左汇入主路。小鹏 MONA M03 在<a href="https://www.xchuxing.com/article/177324" rel="noopener noreferrer" target="_blank" title="2026 年 10 月发布 · 新出行同点复测，首段原片第 12–38 秒，画面为 4 倍速">两次测试</a>中都直接向右靠。首次测试时，车辆在临停车后等了约 26 秒，直到驾驶人接管。</p></article>
-<article class="qcase"><header class="casehead"><h4>效率 · 领克 900 绕行后难以并回</h4><time datetime="2025-08" title="新出行第 2 期路测发布月份">发布 2025.08</time></header><video aria-label="新出行第 2 期实测，第 26 段视频，4 倍速" controls="" controlslist="nodownload" height="404" loop="" muted="" playsinline="" poster="impact94/queue.webp" preload="none" src="impact94/queue.mp4" title="新出行第 2 期实测，第 26 段视频，4 倍速" width="720"></video><p><a href="https://www.xchuxing.com/article/156574" rel="noopener noreferrer" target="_blank" title="2025 年 8 月发布 · 新出行对测试行为的解读，画面为 4 倍速">领克 900 路测记录</a>显示，车辆绕过了正在等灯的车队。车队启动后，原车道可供并回的空隙缩小，驾驶人接管。</p></article>
+<article class="qcase"><header class="casehead"><h4>效率 · 领克 900 绕行后难以并回</h4><time datetime="2025-08" title="新出行第 2 期路测发布月份">发布 2025.08</time></header><video aria-label="新出行第 2 期实测，第 26 段视频，4 倍速" controls="" controlslist="nodownload" height="404" loop="" muted="" playsinline="" poster="impact94/queue.webp" preload="none" src="impact94/queue.mp4" title="新出行第 2 期实测，第 26 段视频，4 倍速" width="720"></video><p><a href="https://www.xchuxing.com/article/156574" rel="noopener noreferrer" target="_blank" title="2025 年 8 月发布 · 新出行对测试行为的解读，画面为 4 倍速">领克 900 路测记录</a>显示，车辆绕过了正在等灯的车辆。这些车辆起步后，原车道可供并回的空隙缩小，驾驶人接管。</p></article>
 </div>
 <div class="ego-evidence" id="single-decision">
 <svg class="defs" aria-hidden="true" width="0" height="0"><defs>
@@ -348,14 +373,13 @@ figcaption{margin-top:10px;font-size:15px}
 </section>
 <section class="issues" id="s1-1-4" data-index="1.1.4　三个关键技术问题">
 <h3><span>1.1.4</span>三个关键技术问题</h3>
-<p class="finding">单车决策偏差会通过车辆交互影响局部车流。车队面临的共同故障则可能直接导致路网多处受阻。</p>
 <table>
-<colgroup><col style="width:13%"><col style="width:31%"><col></colgroup>
-<thead><tr><th scope="col">层面</th><th scope="col">关键技术问题</th><th scope="col">对安全和效率的影响</th></tr></thead>
+<colgroup><col style="width:12%"><col style="width:46%"><col></colgroup>
+<thead><tr><th scope="col">层面</th><th scope="col">现有技术的局限</th><th scope="col">关键技术问题</th></tr></thead>
 <tbody>
-<tr><th scope="row">单车问题</th><td>决策规划对感知和预测误差敏感</td><td><a href="https://proceedings.mlr.press/v202/li23al.html" title="Li 与 Yang，ICML 2023，感知误差如何影响运动规划" rel="noopener noreferrer" target="_blank">感知误差</a>会改变系统对可行轨迹的判断。若本车改变策略后，算法仍沿用原先的<a href="https://waymo.com/research/identifying-driver-interactions-via-conditional-behavior-prediction/" title="Waymo，基于本车候选轨迹预测其他交通参与者的反应" rel="noopener noreferrer" target="_blank">周车反应</a>预测，就可能低估后续冲突和延误。</td></tr>
-<tr><th scope="row">重点区域</th><td>单车规划难以协调多车通行次序</td><td>各车独立规划时，可能在同一时刻占用同一空间。<a href="https://www.mdpi.com/2079-9292/14/1/71" title="混合交通下交叉口通行次序与车辆轨迹的联合优化研究" rel="noopener noreferrer" target="_blank">通行次序</a>不明确时，车辆容易相互阻挡，增加冲突和排队。</td></tr>
-<tr><th scope="row">系统问题</th><td>单车安全降级与车队恢复调度脱节</td><td>停车可以降低单车的即时风险。多车同时停车后，若<a href="https://waymo.com/blog/2025/12/autonomously-navigating-the-real-world/" title="2025 年 12 月 20 日 · Waymo 对停电期间请求积压的解释" rel="noopener noreferrer" target="_blank">远程协助</a>和现场救援无法及时响应，分散的停车点就会形成多处拥堵。</td></tr>
+<tr><th scope="row">单车</th><td><a href="https://proceedings.mlr.press/v202/li23al.html" title="Li 与 Yang，ICML 2023，感知误差如何影响运动规划" rel="noopener noreferrer" target="_blank">感知误差</a>会影响轨迹选择。周车的行为可能随自车决策改变，原先的<a href="https://waymo.com/research/identifying-driver-interactions-via-conditional-behavior-prediction/" title="Waymo，基于本车候选轨迹预测其他交通参与者的反应" rel="noopener noreferrer" target="_blank">预测结果</a>随之失效。</td><td>复杂交通环境下的连续交互预测与驾驶决策优化</td></tr>
+<tr><th scope="row">重点区域</th><td>单车规划通常围绕自身任务展开，难以同时协调<a href="https://www.mdpi.com/2079-9292/14/1/71" title="混合交通下交叉口通行次序与车辆轨迹的联合优化研究" rel="noopener noreferrer" target="_blank">多股车流</a>对有限道路空间的使用。</td><td>混合驾驶条件下的多主体协同决策与通行组织</td></tr>
+<tr><th scope="row">系统</th><td>大量车辆同时采取相似的处置策略时，<a href="https://waymo.com/blog/2025/12/autonomously-navigating-the-real-world/" title="2025 年 12 月 20 日 · Waymo 对停电期间请求积压的解释" rel="noopener noreferrer" target="_blank">远程协助</a>请求可能集中积压，车辆调度难以兼顾路网整体通行。</td><td>规模化智能驾驶条件下的<span>交通系统风险推演与协同调控</span></td></tr>
 </tbody>
 </table>
 </section>
