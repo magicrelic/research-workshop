@@ -49,7 +49,7 @@ section+section{padding-top:30px;border-top:1px solid var(--rule)}
 #s1-1-1{margin-top:20px}
 h3{font-size:22px;break-after:avoid}
 .finding{background:var(--tint);border-left:3px solid #297095;color:#153e57;font-size:18px;font-weight:550;line-height:1.65;padding:12px 18px;margin:12px 0 22px;text-wrap:pretty;break-after:avoid}
-.ipair,.plotgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:26px;row-gap:24px}
+.ipair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:26px;row-gap:24px}
 .ipair+.ipair{margin-top:24px}
 .qcase{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;break-inside:avoid}
 .casehead{display:flex;align-items:baseline;justify-content:space-between;gap:2px 10px;flex-wrap:wrap;margin-bottom:10px}
@@ -62,32 +62,90 @@ h3{font-size:22px;break-after:avoid}
 .photo{display:block;align-self:start}
 .qcase img,.qcase video{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;background:#152d3b}
 .qcase img[src$="wuhan.webp"]{object-position:center 44%}
-.plots,.context{border-top:1px solid var(--rule);margin-top:22px;padding-top:18px;break-inside:avoid}
-.plotgrid{gap:0}
-.driver .plotgrid{grid-template-columns:calc(50% + 45px) 1fr}
-.stat{display:flex;flex-direction:column;min-width:0;padding-right:24px}
-.stat+.stat{padding:0 0 0 24px;border-left:1px solid var(--rule)}
-.plotname,.metric{color:var(--ink);font-weight:600}
-.metric{font-weight:400;margin-top:8px}
-.metric b{color:var(--blue)}
-.bars94{display:grid;grid-auto-rows:1fr;gap:3px;flex:1;margin-top:10px;font-size:15px}
-.bars94>div{display:grid;align-items:center;grid-template-columns:2.25em minmax(0,1fr) 5.5em 3.7em;gap:8px;line-height:1.42;min-height:24px}
-.driver .bars94>div{grid-template-columns:11em minmax(0,1fr) 3.3em 3.7em}
-.driver .stat+.stat .bars94>div{grid-template-columns:5em minmax(0,1fr) 3.3em 3.7em}
-.bars94>div:hover{background:#f3f7f9}
-.meter,.meter span{display:block;height:12px}
-.site .meter{background:#e7eff4}
-.site .plotname span{float:right;font-size:14px;font-weight:400;color:#466477}
-.days{display:grid;flex:1;gap:3px;font-size:15px;margin-top:10px}
-.days>div{display:grid;grid-template-columns:2.25em minmax(0,1fr) 3em;align-items:center;gap:8px;min-height:24px}
-.daily{display:grid;grid-template-columns:repeat(31,minmax(0,1fr));gap:1px}
-.daily i{font:600 12px/19px sans-serif;color:white;text-align:center;border-radius:1px;background:#3680a5}
-.daily .n0{background:#e7eff4}
-.daily .n2,.daily .n3{background:#145277}
-.meter span{width:var(--bar);background:#a4b9c7}
-.accent .meter span{background:#3680a5}
-.qty,.pc{text-align:right;white-space:nowrap}
-.accent .pc{font-weight:650;color:var(--blue)}
+.context{border-top:1px solid var(--rule);margin-top:22px;padding-top:18px;break-inside:avoid}
+.proof{--primary:#16678d;--secondary:#90adbf;--light:#e5edf2;--secondary-text:#486575;font-variant-numeric:tabular-nums;margin:0 0 30px}
+.proof figure{break-inside:avoid}
+.proof figure+figure{margin-top:20px;padding-top:19px;border-top:1px solid var(--rule)}
+.proof h4{font-size:20px;line-height:1.5;color:#163d56;text-wrap:pretty;margin:0 0 10px}
+.proof figcaption{font-size:15px;line-height:1.6;margin-top:9px;color:var(--secondary-text)}
+.proof a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#92b6cb}
+.proof table{table-layout:fixed;width:100%;border-collapse:collapse;line-height:1.45}
+.proof :is(th,td){text-align:right;padding:5px 10px;font-weight:450;vertical-align:middle}
+.proof thead th{font-weight:500;color:#496373;font-size:15px;background:#f2f6f8}
+.proof tbody th{text-align:left}
+.proof tr>:first-child{text-align:left}
+.proof tbody tr:hover{background:#f2f7fa}
+.proof tbody tr.emph th,.proof tbody tr.emph .share{font-weight:650;color:#0e567c}
+.proof .units{display:grid;grid-template-columns:repeat(var(--steps),minmax(0,1fr));gap:3px;height:16px}
+.proof .units i{background:var(--secondary);min-width:0;border-radius:1px}
+.proof .emph .units i{background:var(--primary)}
+.proof .other{border-top:1px solid var(--rule)}
+.proof .n{width:80px}
+.proof .category{width:205px}
+.proof .span{width:104px}
+.proof .scale{text-align:left}
+.proof .scale::before{content:"";display:inline-block;vertical-align:0;width:13px;height:11px;margin-right:6px;background:var(--primary)}
+.proof .nmodels{white-space:nowrap}
+.proof .nmodels span{display:inline-block;min-width:2.9em}
+.proof .coverage{width:105px}
+.proof .places th:first-child{width:34%}
+.proof .places th:nth-last-child(-n+3){width:11%}
+.proof .place{display:flex;align-items:center;gap:12px}
+.proof .place svg{width:78px;flex:none}
+.proof .place strong{font-weight:600}
+.proof .place-name{font-size:15px}
+.proof .places tbody th,.proof .places td{padding-block:6px}
+.proof .places td{border-bottom:2px solid white}
+.proof .places .value{color:var(--primary);font-weight:650}
+.proof .monthly{text-align:center;font-weight:650;background:#e1eff5}
+.proof .places .monthly{border-right:3px solid white}
+.proof .monthly.m2{background:#c6e1ec}
+.proof .monthly.m3{background:#a3cddf}
+.proof .monthly.m4{background:var(--primary);color:white}
+.proof .places .month{text-align:center}
+.proof .prior-row{display:grid;grid-template-columns:4em 1fr 7.75em 5em;align-items:center;text-align:right;gap:10px;padding:4px 10px}
+.proof .prior-row>span:first-child{text-align:left}
+.proof .prior-row b{color:#0e567c;font-weight:650}
+.proof .part{height:27px;display:flex;line-height:27px;text-align:center;font-size:15px}
+.proof .part i{background:var(--primary);font-style:normal;font-weight:600;color:white}
+.proof .part i:nth-child(2){background:#8abdd0;color:#133546}
+.proof .part i:last-child{flex:1;background:var(--light);color:#315166}
+.proof .key{display:flex;flex-wrap:wrap;gap:6px 28px;padding:3px 10px 8px;font-size:15px;color:var(--secondary-text)}
+.proof .key span:before{content:"";display:inline-block;width:13px;height:12px;margin-right:6px;background:var(--primary)}
+.proof .key span:nth-child(2):before{background:#8abdd0}
+.proof .key span:nth-child(3):before{background:var(--light)}
+.proof .plain{font-size:16px;margin:12px 0 0;padding:9px 12px;background:#f3f7f9;line-height:1.65}
+@media(max-width:1220px){
+ .proof .places th:first-child{width:36%}
+ .proof .place{gap:7px}
+ .proof .place svg{width:58px}
+ .proof :is(th,td){padding-inline:6px}
+ .proof .category{width:197px}
+ .proof .units{gap:2px}
+}
+@media(max-width:770px){
+ .proof h4{font-size:18px}
+ .proof .category{width:32%}
+ .proof .coverage{width:70px}
+ .proof .n{width:4em}
+ .proof .span{width:4.9em}
+ .proof .place svg{display:none}
+ .proof :is(th,td){padding-inline:3px;font-size:14px}
+ .proof .units{gap:1px}
+ .proof .prior-row{grid-template-columns:2.7em 1fr 5.8em 3.8em;gap:6px;padding-inline:0;font-size:14px}
+ .proof .key{padding-inline:0;font-size:14px;gap:3px 14px}
+ .proof .place-name{font-size:14px}
+ .proof .places th:first-child{width:30%}
+ .proof .places th:nth-last-child(-n+3){width:12%}
+}
+@media(max-width:520px){
+ .proof .scale::before{display:none}
+ .proof .units{gap:0}
+ .proof .part{font-size:12px}
+ .proof .scale{font-size:0}
+ .proof .coverage{width:3.5em}
+ .proof .places :is(th,td){padding-inline:2px}
+}
 .context,figcaption{color:#465f6e;line-height:1.65;text-wrap:pretty}
 figcaption{margin-top:10px;font-size:15px}
 .issues{break-inside:avoid}
@@ -98,15 +156,7 @@ figcaption{margin-top:10px;font-size:15px}
 .issues td:last-of-type{font-weight:600;color:var(--ink);text-wrap:balance}.issues td span{display:inline-block}
 @media(max-width:1260px){
  :root{--gap:30px}
- .driver .plotgrid{grid-template-columns:calc(50% + 30px) 1fr}
- .driver .bars94>div{grid-template-columns:9em minmax(0,1fr) 3em 3.7em}
- .stat{padding-right:16px}.stat+.stat{padding-left:16px}
  .issues th,.issues td{padding:12px 10px}
-}
-@media(max-width:1080px){
- .plotgrid,.driver .plotgrid{grid-template-columns:1fr;row-gap:20px}
- .stat,.stat+.stat{padding:0;border:0}
- .driver .stat .bars94>div,.driver .stat+.stat .bars94>div{grid-template-columns:11em minmax(0,1fr) 3.3em 3.7em}
 }
 @media(max-width:960px){
  aside{position:static;width:auto;border:0}
@@ -125,8 +175,6 @@ figcaption{margin-top:10px;font-size:15px}
  .issues td,.issues th{border:0;padding:3px 0}
  .issues th{color:var(--blue)}
  .issues tr{padding:10px 0;border-bottom:1px solid var(--rule)}
- .driver .stat .bars94>div,.driver .stat+.stat .bars94>div{grid-template-columns:8em minmax(0,1fr) 3em 3.7em;gap:4px}
- .bars94{font-size:14px}
 }
 @media print{aside,.skip{display:none}main,.paper{padding:0;margin:0;max-width:none}*{print-color-adjust:exact}}
 /* 单车决策 */
@@ -278,6 +326,15 @@ figcaption{margin-top:10px;font-size:15px}
 <section class="site" id="s1-1-2" data-index="1.1.2　重点区域问题及案例">
 <h3><span>1.1.2</span>重点区域问题及案例</h3>
 <p class="finding">各车独立决策时，缺乏对下游通行条件及其他车辆通行需求的统筹，局部合理的驾驶行为可能造成区域性拥堵。</p>
+<div class="proof" id="junction-repeats">
+<figure><h4>旧金山这三个路口连续三个月位居 Zoox 路口阻塞次数前三</h4>
+<table class="places"><thead><tr><th>旧金山信号路口</th><th class="month">7 月</th><th class="month">8 月</th><th class="month">9 月</th><th>共计</th><th>涉及车辆</th><th>涉及天数</th></tr></thead><tbody><tr><th scope="row"><div class="place"><svg viewBox="-51 -36 102 72" role="img" aria-label="Columbus Ave / Green St / Stockton St 路口结构及停驶位置"><path fill="#f1f5f7" d="M-51-36H51V36H-51Z"/><path stroke="#bdcfd9" stroke-width="13" d="M-90 0H90" transform="rotate(-9.5)"/><path stroke="#bdcfd9" stroke-width="13" d="M-90 0H90" transform="rotate(79.9)"/><path stroke="#bdcfd9" stroke-width="13" d="M-90 0H90" transform="rotate(41.1)"/><circle cx="-6.07" cy="-27.90" r="3.7" fill="#ffffff"/><circle cx="6.48" cy="31.16" r="3.7" fill="#ffffff"/><circle cx="-6.15" cy="-27.96" r="3.7" fill="#ffffff"/><circle cx="-6.54" cy="-28.08" r="3.7" fill="#ffffff"/><circle cx="-5.89" cy="-28.01" r="3.7" fill="#ffffff"/><circle cx="21.16" cy="-7.28" r="3.7" fill="#ffffff"/><circle cx="-6.51" cy="-28.04" r="3.7" fill="#ffffff"/><circle cx="21.04" cy="-7.66" r="3.7" fill="#ffffff"/><circle cx="-25.55" cy="2.98" r="3.7" fill="#ffffff"/><circle cx="-25.50" cy="3.29" r="3.7" fill="#ffffff"/><circle cx="-11.20" cy="2.21" r="3.7" fill="#ffffff"/><circle cx="6.45" cy="31.23" r="3.7" fill="#ffffff"/><circle cx="-25.53" cy="3.13" r="3.7" fill="#ffffff"/><circle cx="-6.10" cy="-27.93" r="3.7" fill="#ffffff"/><circle cx="-6.49" cy="-28.02" r="3.7" fill="#ffffff"/><circle cx="-25.69" cy="2.53" r="3.7" fill="#ffffff"/><circle cx="-6.45" cy="-28.04" r="3.7" fill="#ffffff"/><circle cx="-9.85" cy="2.94" r="3.7" fill="#ffffff"/><circle cx="-25.61" cy="2.87" r="3.7" fill="#ffffff"/><circle cx="-6.63" cy="-31.26" r="3.7" fill="#ffffff"/><circle cx="-5.66" cy="-27.94" r="3.7" fill="#ffffff"/><circle cx="-25.58" cy="3.11" r="3.7" fill="#ffffff"/><circle cx="21.09" cy="-7.66" r="3.7" fill="#ffffff"/><circle cx="-24.71" cy="3.00" r="3.7" fill="#ffffff"/><circle cx="-25.34" cy="3.24" r="3.7" fill="#ffffff"/><circle cx="-6.14" cy="-27.92" r="3.7" fill="#ffffff"/><circle cx="-25.68" cy="2.59" r="3.7" fill="#ffffff"/><circle cx="-25.65" cy="2.95" r="3.7" fill="#ffffff"/><circle cx="-19.21" cy="1.85" r="3.7" fill="#ffffff"/><circle cx="-10.44" cy="2.82" r="3.7" fill="#ffffff"/><circle cx="-5.88" cy="-27.90" r="3.7" fill="#ffffff"/><circle cx="-6.07" cy="-27.90" r="2.65" fill="#b84726"/><circle cx="6.48" cy="31.16" r="2.65" fill="#b84726"/><circle cx="-6.15" cy="-27.96" r="2.65" fill="#b84726"/><circle cx="-6.54" cy="-28.08" r="2.65" fill="#b84726"/><circle cx="-5.89" cy="-28.01" r="2.65" fill="#b84726"/><circle cx="21.16" cy="-7.28" r="2.65" fill="#b84726"/><circle cx="-6.51" cy="-28.04" r="2.65" fill="#b84726"/><circle cx="21.04" cy="-7.66" r="2.65" fill="#b84726"/><circle cx="-25.55" cy="2.98" r="2.65" fill="#b84726"/><circle cx="-25.50" cy="3.29" r="2.65" fill="#b84726"/><circle cx="-11.20" cy="2.21" r="2.65" fill="#b84726"/><circle cx="6.45" cy="31.23" r="2.65" fill="#b84726"/><circle cx="-25.53" cy="3.13" r="2.65" fill="#b84726"/><circle cx="-6.10" cy="-27.93" r="2.65" fill="#b84726"/><circle cx="-6.49" cy="-28.02" r="2.65" fill="#b84726"/><circle cx="-25.69" cy="2.53" r="2.65" fill="#b84726"/><circle cx="-6.45" cy="-28.04" r="2.65" fill="#b84726"/><circle cx="-9.85" cy="2.94" r="2.65" fill="#b84726"/><circle cx="-25.61" cy="2.87" r="2.65" fill="#b84726"/><circle cx="-6.63" cy="-31.26" r="2.65" fill="#b84726"/><circle cx="-5.66" cy="-27.94" r="2.65" fill="#b84726"/><circle cx="-25.58" cy="3.11" r="2.65" fill="#b84726"/><circle cx="21.09" cy="-7.66" r="2.65" fill="#b84726"/><circle cx="-24.71" cy="3.00" r="2.65" fill="#b84726"/><circle cx="-25.34" cy="3.24" r="2.65" fill="#b84726"/><circle cx="-6.14" cy="-27.92" r="2.65" fill="#b84726"/><circle cx="-25.68" cy="2.59" r="2.65" fill="#b84726"/><circle cx="-25.65" cy="2.95" r="2.65" fill="#b84726"/><circle cx="-19.21" cy="1.85" r="2.65" fill="#b84726"/><circle cx="-10.44" cy="2.82" r="2.65" fill="#b84726"/><circle cx="-5.88" cy="-27.90" r="2.65" fill="#b84726"/></svg><strong class="place-name" title="Columbus Ave / Green St / Stockton St">哥伦布大道六岔口</strong></div></th><td class="monthly m4">12</td><td class="monthly m4">12</td><td class="monthly m2">7</td><td class="value">31 次</td><td>17 辆</td><td>26 天</td></tr><tr><th scope="row"><div class="place"><svg viewBox="-51 -36 102 72" role="img" aria-label="Grant Ave / Post St 路口结构及停驶位置"><path fill="#f1f5f7" d="M-51-36H51V36H-51Z"/><path stroke="#bdcfd9" stroke-width="13" d="M-90 0H90" transform="rotate(-9.2)"/><path stroke="#bdcfd9" stroke-width="13" d="M-90 0H90" transform="rotate(81.3)"/><circle cx="-5.32" cy="-5.86" r="3.7" fill="#ffffff"/><circle cx="-5.89" cy="-5.74" r="3.7" fill="#ffffff"/><circle cx="-5.88" cy="-6.55" r="3.7" fill="#ffffff"/><circle cx="-5.53" cy="-6.83" r="3.7" fill="#ffffff"/><circle cx="-5.76" cy="-6.84" r="3.7" fill="#ffffff"/><circle cx="-5.23" cy="-5.51" r="3.7" fill="#ffffff"/><circle cx="-6.10" cy="-7.27" r="3.7" fill="#ffffff"/><circle cx="-6.32" cy="-7.52" r="3.7" fill="#ffffff"/><circle cx="-2.07" cy="-5.06" r="3.7" fill="#ffffff"/><circle cx="-5.04" cy="-6.93" r="3.7" fill="#ffffff"/><circle cx="-5.90" cy="-7.17" r="3.7" fill="#ffffff"/><circle cx="-6.15" cy="-5.43" r="3.7" fill="#ffffff"/><circle cx="-4.84" cy="-6.04" r="3.7" fill="#ffffff"/><circle cx="-5.48" cy="-7.57" r="3.7" fill="#ffffff"/><circle cx="-6.11" cy="-7.17" r="3.7" fill="#ffffff"/><circle cx="-4.16" cy="-6.82" r="3.7" fill="#ffffff"/><circle cx="-5.08" cy="-5.21" r="3.7" fill="#ffffff"/><circle cx="1.42" cy="-1.99" r="3.7" fill="#ffffff"/><circle cx="4.14" cy="-0.38" r="3.7" fill="#ffffff"/><circle cx="-5.75" cy="-7.48" r="3.7" fill="#ffffff"/><circle cx="-4.39" cy="-5.60" r="3.7" fill="#ffffff"/><circle cx="-5.58" cy="-6.51" r="3.7" fill="#ffffff"/><circle cx="-3.23" cy="-6.81" r="3.7" fill="#ffffff"/><circle cx="-5.32" cy="-5.86" r="2.65" fill="#b84726"/><circle cx="-5.89" cy="-5.74" r="2.65" fill="#b84726"/><circle cx="-5.88" cy="-6.55" r="2.65" fill="#b84726"/><circle cx="-5.53" cy="-6.83" r="2.65" fill="#b84726"/><circle cx="-5.76" cy="-6.84" r="2.65" fill="#b84726"/><circle cx="-5.23" cy="-5.51" r="2.65" fill="#b84726"/><circle cx="-6.10" cy="-7.27" r="2.65" fill="#b84726"/><circle cx="-6.32" cy="-7.52" r="2.65" fill="#b84726"/><circle cx="-2.07" cy="-5.06" r="2.65" fill="#b84726"/><circle cx="-5.04" cy="-6.93" r="2.65" fill="#b84726"/><circle cx="-5.90" cy="-7.17" r="2.65" fill="#b84726"/><circle cx="-6.15" cy="-5.43" r="2.65" fill="#b84726"/><circle cx="-4.84" cy="-6.04" r="2.65" fill="#b84726"/><circle cx="-5.48" cy="-7.57" r="2.65" fill="#b84726"/><circle cx="-6.11" cy="-7.17" r="2.65" fill="#b84726"/><circle cx="-4.16" cy="-6.82" r="2.65" fill="#b84726"/><circle cx="-5.08" cy="-5.21" r="2.65" fill="#b84726"/><circle cx="1.42" cy="-1.99" r="2.65" fill="#b84726"/><circle cx="4.14" cy="-0.38" r="2.65" fill="#b84726"/><circle cx="-5.75" cy="-7.48" r="2.65" fill="#b84726"/><circle cx="-4.39" cy="-5.60" r="2.65" fill="#b84726"/><circle cx="-5.58" cy="-6.51" r="2.65" fill="#b84726"/><circle cx="-3.23" cy="-6.81" r="2.65" fill="#b84726"/></svg><strong class="place-name" title="Grant Ave / Post St">格兰特大道 × 波斯特街</strong></div></th><td class="monthly m3">8</td><td class="monthly m2">7</td><td class="monthly m3">8</td><td class="value">23 次</td><td>15 辆</td><td>20 天</td></tr><tr><th scope="row"><div class="place"><svg viewBox="-51 -36 102 72" role="img" aria-label="Stockton St / Pacific Ave 路口结构及停驶位置"><path fill="#f1f5f7" d="M-51-36H51V36H-51Z"/><path stroke="#bdcfd9" stroke-width="13" d="M-90 0H90" transform="rotate(80.9)"/><path stroke="#bdcfd9" stroke-width="13" d="M-90 0H90" transform="rotate(-8.8)"/><circle cx="2.22" cy="7.37" r="3.7" fill="#ffffff"/><circle cx="2.00" cy="6.58" r="3.7" fill="#ffffff"/><circle cx="1.31" cy="3.95" r="3.7" fill="#ffffff"/><circle cx="2.02" cy="7.24" r="3.7" fill="#ffffff"/><circle cx="1.95" cy="7.06" r="3.7" fill="#ffffff"/><circle cx="2.11" cy="7.28" r="3.7" fill="#ffffff"/><circle cx="1.79" cy="6.33" r="3.7" fill="#ffffff"/><circle cx="1.60" cy="5.51" r="3.7" fill="#ffffff"/><circle cx="1.94" cy="6.85" r="3.7" fill="#ffffff"/><circle cx="1.91" cy="7.86" r="3.7" fill="#ffffff"/><circle cx="2.08" cy="5.78" r="3.7" fill="#ffffff"/><circle cx="2.21" cy="8.77" r="3.7" fill="#ffffff"/><circle cx="2.11" cy="7.42" r="3.7" fill="#ffffff"/><circle cx="2.05" cy="7.09" r="3.7" fill="#ffffff"/><circle cx="1.89" cy="7.42" r="3.7" fill="#ffffff"/><circle cx="1.28" cy="4.03" r="3.7" fill="#ffffff"/><circle cx="2.07" cy="5.22" r="3.7" fill="#ffffff"/><circle cx="2.08" cy="7.29" r="3.7" fill="#ffffff"/><circle cx="2.21" cy="8.87" r="3.7" fill="#ffffff"/><circle cx="2.06" cy="7.25" r="3.7" fill="#ffffff"/><circle cx="1.90" cy="7.03" r="3.7" fill="#ffffff"/><circle cx="1.91" cy="6.84" r="3.7" fill="#ffffff"/><circle cx="2.22" cy="7.37" r="2.65" fill="#b84726"/><circle cx="2.00" cy="6.58" r="2.65" fill="#b84726"/><circle cx="1.31" cy="3.95" r="2.65" fill="#b84726"/><circle cx="2.02" cy="7.24" r="2.65" fill="#b84726"/><circle cx="1.95" cy="7.06" r="2.65" fill="#b84726"/><circle cx="2.11" cy="7.28" r="2.65" fill="#b84726"/><circle cx="1.79" cy="6.33" r="2.65" fill="#b84726"/><circle cx="1.60" cy="5.51" r="2.65" fill="#b84726"/><circle cx="1.94" cy="6.85" r="2.65" fill="#b84726"/><circle cx="1.91" cy="7.86" r="2.65" fill="#b84726"/><circle cx="2.08" cy="5.78" r="2.65" fill="#b84726"/><circle cx="2.21" cy="8.77" r="2.65" fill="#b84726"/><circle cx="2.11" cy="7.42" r="2.65" fill="#b84726"/><circle cx="2.05" cy="7.09" r="2.65" fill="#b84726"/><circle cx="1.89" cy="7.42" r="2.65" fill="#b84726"/><circle cx="1.28" cy="4.03" r="2.65" fill="#b84726"/><circle cx="2.07" cy="5.22" r="2.65" fill="#b84726"/><circle cx="2.08" cy="7.29" r="2.65" fill="#b84726"/><circle cx="2.21" cy="8.87" r="2.65" fill="#b84726"/><circle cx="2.06" cy="7.25" r="2.65" fill="#b84726"/><circle cx="1.90" cy="7.03" r="2.65" fill="#b84726"/><circle cx="1.91" cy="6.84" r="2.65" fill="#b84726"/></svg><strong class="place-name" title="Stockton St / Pacific Ave">斯托克顿街 × 太平洋大道</strong></div></th><td class="monthly m1">6</td><td class="monthly m2">7</td><td class="monthly m3">9</td><td class="value">22 次</td><td>15 辆</td><td>17 天</td></tr></tbody></table>
+<figcaption><a href="https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/quarterly-reporting" target="_blank" rel="noopener noreferrer">Zoox 无人驾驶试运营记录</a>（2026 年第三季度）中，三处占全部 237 次阻塞的 32.1%。红点为<a href="https://data.sf.gov/d/ybh5-27n2" target="_blank" rel="noopener noreferrer">旧金山信号路口</a>中心 40 米内的停驶位置。</figcaption></figure>
+<figure><h4>8、9 月有 47.7% 的路口阻塞发生在 7 月曾受阻的地点附近</h4>
+<div class="key"><span>上述三处，7 月有记录</span><span>其他地点，7 月有记录</span><span>7 月未查到记录</span></div><div class="prior-row" role="group" aria-label="8 月，72 次中有 34 次匹配到 7 月记录，其中三处路口 25 次、其他地点 9 次"><span>8 月</span><span class="part"><i style="width:34.7222%" title="上述三处 25 次">25</i><i style="width:12.5000%" title="其他地点 9 次">9</i><i>38</i></span><span>34 / 72 次</span><b>47.2%</b></div><div class="prior-row" role="group" aria-label="9 月，77 次中有 37 次匹配到 7 月记录，其中三处路口 24 次、其他地点 13 次"><span>9 月</span><span class="part"><i style="width:31.1688%" title="上述三处 24 次">24</i><i style="width:16.8831%" title="其他地点 13 次">13</i><i>40</i></span><span>37 / 77 次</span><b>48.1%</b></div>
+<figcaption>8、9 月的 149 次阻塞中，71 次发生在 7 月其他车辆受阻位置的 30 米内。<strong>其中 49 次集中在上表三个路口。</strong></figcaption></figure>
+<p class="plain"><strong>对公交的影响</strong>　<a href="https://www.washingtonpost.com/technology/2025/03/13/waymo-robotaxis-parking-tickets/" target="_blank" rel="noopener noreferrer">旧金山交通局记录</a>显示，2024 年 Waymo 阻挡公交或与公交碰撞，累计造成 132 分钟运营时间损失。<a href="https://www.sfmta.com/ar/media/44577/download?inline=#page=7" target="_blank" rel="noopener noreferrer">2025 年 12 月停电期间</a>，7 起 Waymo 停驶事件阻挡了公交，其中一辆公交车延误 41 分钟。</p>
+</div>
 <div class="footprints" id="junction-cases">
 <article class="city-case gate">
 <header class="casehead"><h4>旧金山 · 环岛排队回堵至高速公路</h4><time datetime="2026-07-04">2026.07.04</time></header>
@@ -307,29 +364,19 @@ figcaption{margin-top:10px;font-size:15px}
 <p>Cruise 无人车沿科尔街向北驶入路口，与从右侧驶来的 N 线列车险些相撞。无人车刹停时横跨两条轨道，<a href="https://www.sfmta.com/sites/default/files/reports-and-documents/2023/01/2023.01.25_ccsf_23.0125_cpuc_cruise_tier_2_advice_letter_protest_002.pdf#page=14" target="_blank" rel="noopener noreferrer">西行列车</a>无法通过路口。</p>
 </article>
 </div>
-<figure class="plots" id="junction-repeats">
-<div class="plotgrid">
-<div class="stat">
-<div class="plotname">旧金山 · 格兰特大道与波斯特街路口<span>每格一天</span></div>
-<div class="days" role="group" aria-label="同一地点每天的路口阻塞次数">
-<div><span>7 月</span><span class="daily"><i class="n0" title="7 月 1 日，0 次"></i><i class="n0" title="7 月 2 日，0 次"></i><i class="n1" title="7 月 3 日，1 次">1</i><i class="n0" title="7 月 4 日，0 次"></i><i class="n0" title="7 月 5 日，0 次"></i><i class="n1" title="7 月 6 日，1 次">1</i><i class="n1" title="7 月 7 日，1 次">1</i><i class="n0" title="7 月 8 日，0 次"></i><i class="n0" title="7 月 9 日，0 次"></i><i class="n1" title="7 月 10 日，1 次">1</i><i class="n0" title="7 月 11 日，0 次"></i><i class="n0" title="7 月 12 日，0 次"></i><i class="n1" title="7 月 13 日，1 次">1</i><i class="n0" title="7 月 14 日，0 次"></i><i class="n0" title="7 月 15 日，0 次"></i><i class="n0" title="7 月 16 日，0 次"></i><i class="n0" title="7 月 17 日，0 次"></i><i class="n1" title="7 月 18 日，1 次">1</i><i class="n0" title="7 月 19 日，0 次"></i><i class="n1" title="7 月 20 日，1 次">1</i><i class="n0" title="7 月 21 日，0 次"></i><i class="n0" title="7 月 22 日，0 次"></i><i class="n0" title="7 月 23 日，0 次"></i><i class="n0" title="7 月 24 日，0 次"></i><i class="n0" title="7 月 25 日，0 次"></i><i class="n0" title="7 月 26 日，0 次"></i><i class="n0" title="7 月 27 日，0 次"></i><i class="n0" title="7 月 28 日，0 次"></i><i class="n1" title="7 月 29 日，1 次">1</i><i class="n0" title="7 月 30 日，0 次"></i><i class="n0" title="7 月 31 日，0 次"></i></span><span class="qty">8 次</span></div>
-<div><span>8 月</span><span class="daily"><i class="n0" title="8 月 1 日，0 次"></i><i class="n0" title="8 月 2 日，0 次"></i><i class="n0" title="8 月 3 日，0 次"></i><i class="n0" title="8 月 4 日，0 次"></i><i class="n1" title="8 月 5 日，1 次">1</i><i class="n0" title="8 月 6 日，0 次"></i><i class="n0" title="8 月 7 日，0 次"></i><i class="n1" title="8 月 8 日，1 次">1</i><i class="n0" title="8 月 9 日，0 次"></i><i class="n0" title="8 月 10 日，0 次"></i><i class="n0" title="8 月 11 日，0 次"></i><i class="n0" title="8 月 12 日，0 次"></i><i class="n0" title="8 月 13 日，0 次"></i><i class="n3" title="8 月 14 日，3 次">3</i><i class="n0" title="8 月 15 日，0 次"></i><i class="n0" title="8 月 16 日，0 次"></i><i class="n0" title="8 月 17 日，0 次"></i><i class="n0" title="8 月 18 日，0 次"></i><i class="n0" title="8 月 19 日，0 次"></i><i class="n0" title="8 月 20 日，0 次"></i><i class="n0" title="8 月 21 日，0 次"></i><i class="n0" title="8 月 22 日，0 次"></i><i class="n0" title="8 月 23 日，0 次"></i><i class="n0" title="8 月 24 日，0 次"></i><i class="n0" title="8 月 25 日，0 次"></i><i class="n0" title="8 月 26 日，0 次"></i><i class="n0" title="8 月 27 日，0 次"></i><i class="n0" title="8 月 28 日，0 次"></i><i class="n1" title="8 月 29 日，1 次">1</i><i class="n0" title="8 月 30 日，0 次"></i><i class="n1" title="8 月 31 日，1 次">1</i></span><span class="qty">7 次</span></div>
-<div><span>9 月</span><span class="daily"><i class="n0" title="9 月 1 日，0 次"></i><i class="n0" title="9 月 2 日，0 次"></i><i class="n0" title="9 月 3 日，0 次"></i><i class="n0" title="9 月 4 日，0 次"></i><i class="n1" title="9 月 5 日，1 次">1</i><i class="n0" title="9 月 6 日，0 次"></i><i class="n1" title="9 月 7 日，1 次">1</i><i class="n0" title="9 月 8 日，0 次"></i><i class="n0" title="9 月 9 日，0 次"></i><i class="n0" title="9 月 10 日，0 次"></i><i class="n0" title="9 月 11 日，0 次"></i><i class="n0" title="9 月 12 日，0 次"></i><i class="n0" title="9 月 13 日，0 次"></i><i class="n0" title="9 月 14 日，0 次"></i><i class="n1" title="9 月 15 日，1 次">1</i><i class="n1" title="9 月 16 日，1 次">1</i><i class="n0" title="9 月 17 日，0 次"></i><i class="n1" title="9 月 18 日，1 次">1</i><i class="n1" title="9 月 19 日，1 次">1</i><i class="n2" title="9 月 20 日，2 次">2</i><i class="n0" title="9 月 21 日，0 次"></i><i class="n0" title="9 月 22 日，0 次"></i><i class="n0" title="9 月 23 日，0 次"></i><i class="n0" title="9 月 24 日，0 次"></i><i class="n0" title="9 月 25 日，0 次"></i><i class="n0" title="9 月 26 日，0 次"></i><i class="n0" title="9 月 27 日，0 次"></i><i class="n0" title="9 月 28 日，0 次"></i><i class="n0" title="9 月 29 日，0 次"></i><i class="n0" title="9 月 30 日，0 次"></i></span><span class="qty">8 次</span></div>
-</div>
-<p class="metric"><b>15 辆车</b>在 <b>20 个不同日期</b>共阻塞路口 <b>23 次</b></p>
-</div>
-<div class="stat">
-<div class="plotname">加州试点 · 路口阻塞事件中重复发生的比例</div>
-<div aria-label="按月统计同位置重复受阻占比" class="bars94" role="group"><div class="accent" title="7 月的 88 次路口受阻中，53 次在全季有异日异车的邻近记录"><span>7 月</span><span aria-hidden="true" class="meter"><span style="--bar:60.2273%"></span></span><span class="qty">53 / 88</span><span class="pc">60.2%</span></div><div class="accent" title="8 月的 72 次路口受阻中，48 次在全季有异日异车的邻近记录"><span>8 月</span><span aria-hidden="true" class="meter"><span style="--bar:66.6667%"></span></span><span class="qty">48 / 72</span><span class="pc">66.7%</span></div><div class="accent" title="9 月的 77 次路口受阻中，54 次在全季有异日异车的邻近记录"><span>9 月</span><span aria-hidden="true" class="meter"><span style="--bar:70.1299%"></span></span><span class="qty">54 / 77</span><span class="pc">70.1%</span></div></div>
-<p class="metric">237 次路口阻塞中，<b>155 次</b>为重复受阻，占 <b>65.4%</b></p>
-</div>
-</div>
-<figcaption><a href="https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/quarterly-reporting" title="加州公用事业委员会，2026 年第三季度试点报告，Zoox 无人驾驶停驶事件表。1,551 条记录中 26 条未公开详情。" rel="noopener noreferrer" target="_blank">Zoox 加州试点</a> 2026 年第三季度。左图取半径 10 米内阻塞次数最多的地点。右图中，若当季另一天有其他车辆在 30 米内也阻塞路口，该次计为重复受阻。</figcaption>
-</figure>
+
 </section>
 <section class="driver" id="s1-1-3" data-index="1.1.3　单车问题及案例">
 <h3><span>1.1.3</span>单车问题及案例</h3>
 <p class="finding">智驾系统对动态交通环境的认知和预测存在偏差，难以准确判断当前决策对后续连续驾驶行为的影响，造成安全风险和全程效率损失。</p>
+<div class="proof" id="single-statistics">
+<figure><h4>41 起典型辅助驾驶事故中，63.4% 涉及目标识别失效</h4>
+<table class="dist"><thead><tr><th class="category">失效类型</th><th class="scale">每格 1 起</th><th class="n">数量</th><th class="span">占比</th></tr></thead><tbody><tr class="emph"><th scope="row">静止或慢速目标识别失败</th><td><span aria-hidden="true" class="units" style="--steps:14"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>14 起</td><td class="share">34.1%</td></tr><tr class="emph"><th scope="row">动态目标误判或漏判</th><td><span aria-hidden="true" class="units" style="--steps:14"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>12 起</td><td class="share">29.3%</td></tr><tr class="other"><th scope="row">路径规划或控制逻辑错误</th><td><span aria-hidden="true" class="units" style="--steps:14"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>11 起</td><td class="share">26.8%</td></tr><tr class=""><th scope="row">其余案例</th><td><span aria-hidden="true" class="units" style="--steps:14"><i></i><i></i><i></i><i></i></span></td><td>4 起</td><td class="share">9.8%</td></tr></tbody></table>
+<figcaption><a href="https://www.ctdsb.net/c1666_202507/2491317.html" target="_blank" rel="noopener noreferrer">中南大学、懂车帝</a>选取了 41 起公开报道的典型事故。按报告占比折算，两类目标识别失效合计 26 起。</figcaption></figure>
+<figure><h4>深圳路测的 74 次接管中，走错路、绕行和掉头占 48.6%</h4>
+<table class="dist"><thead><tr><th class="category">接管场景</th><th class="scale">每格 1 次</th><th class="n">数量</th><th class="span">占比</th><th class="coverage">涉及车型</th></tr></thead><tbody><tr class="emph"><th scope="row">走错路</th><td><span aria-hidden="true" class="units" style="--steps:17"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>13 次</td><td class="share">17.6%</td><td class="nmodels" title="问界M7、魏牌蓝山、小鹏P7、理想i6、腾势Z9GT、小米YU7、蔚来ES8"><span>7 款</span></td></tr><tr class="emph"><th scope="row">绕行</th><td><span aria-hidden="true" class="units" style="--steps:17"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>12 次</td><td class="share">16.2%</td><td class="nmodels" title="魏牌蓝山、理想i6、腾势Z9GT、蔚来ES8"><span>4 款</span></td></tr><tr class="emph"><th scope="row">掉头</th><td><span aria-hidden="true" class="units" style="--steps:17"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>11 次</td><td class="share">14.9%</td><td class="nmodels" title="问界M7、魏牌蓝山、理想i6、腾势Z9GT、小米YU7、蔚来ES8"><span>6 款</span></td></tr><tr class="other"><th scope="row">避让</th><td><span aria-hidden="true" class="units" style="--steps:17"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>9 次</td><td class="share">12.2%</td><td class="nmodels" title="魏牌蓝山、小鹏P7、理想i6、腾势Z9GT、小米YU7、蔚来ES8"><span>6 款</span></td></tr><tr class=""><th scope="row">换道</th><td><span aria-hidden="true" class="units" style="--steps:17"><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>6 次</td><td class="share">8.1%</td><td class="nmodels" title="理想i6、腾势Z9GT、小米YU7、蔚来ES8"><span>4 款</span></td></tr><tr class=""><th scope="row">信号灯</th><td><span aria-hidden="true" class="units" style="--steps:17"><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>6 次</td><td class="share">8.1%</td><td class="nmodels" title="问界M7、魏牌蓝山、小鹏P7、理想i6、蔚来ES8"><span>5 款</span></td></tr><tr class=""><th scope="row">其他场景</th><td><span aria-hidden="true" class="units" style="--steps:17"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>17 次</td><td class="share">23.0%</td><td class="nmodels" title="问界M7、魏牌蓝山、小鹏P7、理想i6、腾势Z9GT、小米YU7、蔚来ES8"><span>7 款</span></td></tr></tbody></table>
+<figcaption><a href="https://pdf.dfcfw.com/pdf/H3_AP202512171802397022_1.pdf#page=30" target="_blank" rel="noopener noreferrer">东吴证券深圳路测</a>（2025 年 11 月）共记录这三类接管 36 次。7 款车都因走错路发生过接管，绕行接管涉及 4 款车。</figcaption></figure>
+</div>
 <div class="ipair safety">
 <article class="qcase"><header class="casehead"><h4>安全 · 理想 L9 误触发制动</h4><time datetime="2024-04-17" title="上游新闻采访车主，事故发生于 4 月 17 日">2024.04.17</time></header><video aria-label="理想 L9 行车记录、广告牌特写与车损，新闻综合频道报道节选" controls="" controlslist="nodownload" height="404" loop="" muted="" playsinline="" poster="evidence94/billboard.webp" preload="none" src="evidence94/billboard.mp4" title="理想 L9 行车记录、广告牌特写与车损，新闻综合频道报道节选" width="720"></video><p><a href="https://www.nbd.com.cn/articles/2024-05-11/3385325.html" rel="noopener noreferrer" target="_blank" title="2024 年 4 月 · 每日经济新闻采访理想汽车">理想确认</a>，L9 将广告牌上的货车误判为前方车辆。系统触发制动，车辆用约 <a href="https://www.jfdaily.com/wx/detail.do?id=747611" rel="noopener noreferrer" target="_blank" title="2024 年 4 月 · 上游新闻核对车主行车记录">13 秒</a> 从时速 120 公里降至静止，随后<a href="https://k.sina.com.cn/article_1652484947_v627eeb5302001j82u.html" rel="noopener noreferrer" target="_blank" title="2024 年 4 月 · 新闻综合频道视频">遭到追尾</a>。</p></article>
 <article class="qcase"><header class="casehead"><h4>安全 · 匝道入弯时转向滞后</h4><a href="https://www.sohu.com/a/1014753091_121106875" target="_blank" rel="noopener noreferrer"><time datetime="2026-04-19" title="河池交警于 4 月 19 日晚接警">2026.04.19</time></a></header><video aria-label="宜州西收费站匝道行车记录，澎湃新闻，原速" controls="" controlslist="nodownload" height="404" loop="" muted="" playsinline="" poster="impact94/bend.webp" preload="none" src="impact94/bend.mp4" title="宜州西收费站匝道行车记录，澎湃新闻，原速" width="720"></video><p>汕昆高速宜州西出口的<a href="https://www.thepaper.cn/newsDetail_forward_33037298" rel="noopener noreferrer" target="_blank" title="2026 年 4 月 24 日报道 · 澎湃新闻，辅助驾驶开启状态据驾驶人陈述">行车记录</a>显示，匝道向右弯，车辆仍沿直线行驶，最终撞上左侧护栏。驾驶人称，当时辅助驾驶系统没有自动转弯。</p></article>
@@ -369,7 +416,7 @@ figcaption{margin-top:10px;font-size:15px}
 </figure>
 </div>
 </div>
-<figure class="plots"><div class="plotgrid"><div class="stat"><div class="plotname">41 起典型辅助驾驶事故的失效类型</div><div aria-label="各类事故数量与占比" class="bars94" role="group"><div class="accent" title="静止或慢速目标识别失败，14 / 41 起"><span>静止或慢速目标识别失败</span><span aria-hidden="true" class="meter"><span style="--bar:85.3659%"></span></span><span class="qty">14 起</span><span class="pc">34.1%</span></div><div class="accent" title="动态目标误判或漏判，12 / 41 起"><span>动态目标误判或漏判</span><span aria-hidden="true" class="meter"><span style="--bar:73.1707%"></span></span><span class="qty">12 起</span><span class="pc">29.3%</span></div><div class="base" title="路径规划或控制逻辑错误，11 / 41 起"><span>路径规划或控制逻辑错误</span><span aria-hidden="true" class="meter"><span style="--bar:67.0732%"></span></span><span class="qty">11 起</span><span class="pc">26.8%</span></div><div class="base" title="除前三类以外的 4 起事故，按总数扣减"><span>其余案例</span><span aria-hidden="true" class="meter"><span style="--bar:24.3902%"></span></span><span class="qty">4 起</span><span class="pc">9.8%</span></div></div><p class="metric">感知识别失效占 <b>63.4%</b></p></div><div class="stat"><div class="plotname">深圳 7 款车路测中的 74 次接管</div><div aria-label="各场景接管次数与占比" class="bars94" role="group"><div class="accent" title="走错路，13 / 74 次"><span>走错路</span><span aria-hidden="true" class="meter"><span style="--bar:43.9189%"></span></span><span class="qty">13 次</span><span class="pc">17.6%</span></div><div class="accent" title="绕行，12 / 74 次"><span>绕行</span><span aria-hidden="true" class="meter"><span style="--bar:40.5405%"></span></span><span class="qty">12 次</span><span class="pc">16.2%</span></div><div class="accent" title="掉头，11 / 74 次"><span>掉头</span><span aria-hidden="true" class="meter"><span style="--bar:37.1622%"></span></span><span class="qty">11 次</span><span class="pc">14.9%</span></div><div class="base" title="避让，9 / 74 次"><span>避让</span><span aria-hidden="true" class="meter"><span style="--bar:30.4054%"></span></span><span class="qty">9 次</span><span class="pc">12.2%</span></div><div class="base" title="换道，6 / 74 次"><span>换道</span><span aria-hidden="true" class="meter"><span style="--bar:20.2703%"></span></span><span class="qty">6 次</span><span class="pc">8.1%</span></div><div class="base" title="信号灯，6 / 74 次"><span>信号灯</span><span aria-hidden="true" class="meter"><span style="--bar:20.2703%"></span></span><span class="qty">6 次</span><span class="pc">8.1%</span></div><div class="base" title="公交车道识别 1 次、左转 2 次、右转 2 次、窄道 4 次、可变车道识别 1 次、复杂路口 4 次、上下匝道 1 次、修路 1 次、可变车道 1 次"><span>其他场景</span><span aria-hidden="true" class="meter"><span style="--bar:57.4324%"></span></span><span class="qty">17 次</span><span class="pc">23.0%</span></div></div><p class="metric">走错路、绕行和掉头合计占 <b>48.6%</b></p></div></div><figcaption>各类事故数量按<a href="https://www.ctdsb.net/c1666_202507/2491317.html" title="中南大学、懂车帝《智能网联汽车辅助驾驶安全场景研究报告》，2025 年。占比只描述公开报道的典型案例。" rel="noopener noreferrer" target="_blank">中南大学与懂车帝</a>公布的典型案例占比反算。接管次数取自<a href="https://pdf.dfcfw.com/pdf/H3_AP202512171802397022_1.pdf#page=30" title="东吴证券深圳路测，2025 年 11 月，第 30–36 页。其余为避让 9 次、换道 6 次、信号灯 6 次及其他 17 次。" rel="noopener noreferrer" target="_blank">东吴证券</a> 2025 年 11 月深圳路测。</figcaption></figure>
+
 </section>
 <section class="issues" id="s1-1-4" data-index="1.1.4　三个关键技术问题">
 <h3><span>1.1.4</span>三个关键技术问题</h3>
