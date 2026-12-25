@@ -219,6 +219,22 @@ figcaption{margin-top:10px;font-size:15px}
 }
 @media(max-width:500px){.play-scene .phase{font-size:15px}.play-scene .tools{gap:4px}}
 @media print{.play-scene button,.play-scene input{display:none}.play-scene .tools{justify-content:flex-end}}
+.proof .mcm-view{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:3%}
+.proof .mcm-view svg{width:100%;height:auto;display:block}
+.proof .mcm-data{display:grid;gap:14px;line-height:1.4}
+.proof .mcm-data b{font-size:17px;color:#18384f}
+.proof .mcm-label{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.proof .mcm-label strong{font-size:23px;color:#163d56}
+.proof .mcm-label:first-child strong{color:#aa3c0b}
+.proof .mcm-bar{display:block;height:13px;background:var(--light);margin-top:3px}
+.proof .mcm-bar i{display:block;height:100%;background:var(--primary)}
+.proof .mcm-data div:first-of-type i{background:#cc4b14}
+.proof .mcm-turn .mcm-label:not(:first-child){margin-top:8px}
+.proof .mcm-turn{display:grid;grid-template-columns:1fr 1fr;gap:5%}
+.proof .mcm-turn .mcm-label strong{font-size:18px;color:var(--ink)}
+.proof .mcm-turn .mcm-bar:nth-of-type(2) i{background:#819ead}
+.proof .mcm-turn b{font-size:16px}
+@media (max-width:980px){.proof .mcm-view,.proof .mcm-turn{grid-template-columns:1fr;gap:14px}.proof .mcm-view svg{max-width:550px;justify-self:center}}
 </style>
 <link rel="stylesheet" href="system-map/leaflet.css">
 <link rel="stylesheet" href="system-map/reach.css?v=2">
@@ -339,6 +355,61 @@ figcaption{margin-top:10px;font-size:15px}
 <table class="taxi"><thead><tr><th class="category short">无人出租车的行为</th><th class="scale">每格 1 份</th><th class="n">数量</th><th class="span">占比</th><th class="impact">无法通过或错过绿灯</th><th class="count">反映拥堵</th><th class="count">仅提通行不便</th></tr></thead><tbody><tr class="emph"><th scope="row">停车或停滞</th><td><span class="units" style="--steps:44" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td>44 份</td><td class="share">88%</td><td>10</td><td>26</td><td>8</td></tr><tr class=""><th scope="row">行驶缓慢</th><td><span class="units" style="--steps:44" aria-hidden="true"><i></i><i></i><i></i><i></i></span></td><td>4 份</td><td class="share">8%</td><td>0</td><td>3</td><td>1</td></tr><tr class="other"><th scope="row">未说明车辆动作</th><td><span class="units" style="--steps:44" aria-hidden="true"><i></i><i></i></span></td><td>2 份</td><td class="share">4%</td><td>0</td><td>1</td><td>1</td></tr><tr class="bottom"><th>合计</th><td></td><td>50 份</td><td>100%</td><td>10</td><td>30</td><td>10</td></tr></tbody></table>
 <p class="caption"><b>10 份明确提到无法通过或错过绿灯的投诉，全部涉及停车或停滞。</b></p>
 <figcaption>深圳客服台账，2026 年 6 至 12 月。从两家运营方的 76 份工单中去重筛选，按来电人描述的具体影响分类。</figcaption></figure>
+<figure id="mcm-turn">
+<h4>同一路线，自动接驳车右转时后方排队的车次是人驾对照车的 2.9 倍</h4>
+<div class="mcm-turn"><div><b>每 100 次右转，后车排队辆次</b><div class="mcm-label">自动接驳车<strong>68.9</strong></div><span class="mcm-bar" aria-hidden="true"><i style="width:91.930%"></i></span><div class="mcm-label">人驾对照车<strong>24.0</strong></div><span class="mcm-bar" aria-hidden="true"><i style="width:32.000%"></i></span></div><div><b>每 100 次直行，后车排队辆次</b><div class="mcm-label">自动接驳车<strong>2.1</strong></div><span class="mcm-bar" aria-hidden="true"><i style="width:2.792%"></i></span><div class="mcm-label">人驾对照车<strong>4.0</strong></div><span class="mcm-bar" aria-hidden="true"><i style="width:5.333%"></i></span></div></div>
+<figcaption><a target="_blank" rel="noopener noreferrer" href="https://rosap.ntl.bts.gov/view/dot/81808/dot_81808_DS1.pdf#page=59">美国明尼苏达州交通厅，表 3.14–3.15</a>。随车观察 94 圈，统计让行时后方排队的车辆。接驳车最高时速约 18 公里，人驾车可按道路限速行驶。</figcaption>
+</figure>
+<figure id="mcm-crossing">
+<h4>智驾车停车礼让行人，后车绕行风险反而上升</h4>
+<div class="mcm-view"><svg viewBox="0 0 560 234" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自动接驳车停在斑马线前。后车从左侧绕过，接驳车挡住了后车驾驶人看向行人的视线。">
+<rect width="560" height="234" fill="#f0f5f7"/>
+<path fill="#cbdbe3" d="M0 36H560V198H0Z"/>
+<path stroke="#93abb8" stroke-width="2" d="M0 36H560M0 198H560"/>
+<path stroke="#fff" stroke-width="4" stroke-dasharray="26 17" d="M0 116H387 M485 116H560"/>
+<path stroke="white" stroke-width="70" stroke-dasharray="10 8" d="M435 40V198"/>
+<path stroke="white" stroke-width="5" d="M382 40V194"/>
+<path fill="#f2c47f" opacity=".58" d="M208 75L506 169L506 198H308Z"/>
+<path stroke="#73543c" stroke-width="2.6" stroke-dasharray="5 5" d="M208 75L435 167"/>
+<path stroke="#cc4b14" stroke-width="5" fill="none" stroke-linecap="round" d="M22 157H39C108 157 104 75 156 75H407"/>
+<path fill="#cc4b14" d="M397 65L417 75L397 85Z"/>
+<g transform="translate(145 52)">
+<rect width="95" height="46" rx="13" fill="#c74813" stroke="#fff" stroke-width="2"/>
+<path d="M15 6L27 9V37L15 40Q9 23 15 6M60 9L73 5Q82 23 73 41L60 37Z" fill="#203f50"/>
+<rect x="30" y="8" width="28" height="30" rx="4" fill="#f49c68"/>
+<path stroke="#24465a" stroke-width="3" d="M25 4H60M25 42H60"/>
+<path stroke="#fff7cc" stroke-width="4" d="M87 8L91 15M87 38L91 31"/>
+</g>
+<g transform="translate(244 124)">
+<rect width="122" height="65" rx="14" fill="#08648f" stroke="white" stroke-width="2.5"/>
+<rect x="10" y="6" width="101" height="53" rx="9" fill="#14384c"/>
+<rect x="20" y="11" width="76" height="43" rx="5" fill="#62b3da"/>
+<rect x="27" y="16" width="62" height="33" rx="3" fill="#d7edf6"/>
+<path stroke="#66a4c4" stroke-width="3" d="M33 23H50M33 30H50M33 37H50M33 44H50"/>
+<path stroke="#ff5a3c" stroke-width="5" d="M4 11V24M4 41V54"/>
+<path stroke="#fff" stroke-width="4" d="M116 13V25M116 40V52"/>
+</g>
+<g stroke="#19506c" stroke-width="4" fill="none"><path d="M435 146V107"/><path d="M428 114L435 101L442 114" fill="#19506c"/></g>
+<g transform="translate(435 166)" stroke="#153f59" stroke-linecap="round">
+<path stroke-width="7" d="M-7 -17L-12 -6L-9 4L-4 12M7 16L12 7L10 -3L6 -10"/>
+<ellipse rx="15" ry="10" fill="#2677a6" stroke-width="2"/><circle r="9" cy="-4" fill="#ffd1a3" stroke-width="3"/>
+</g>
+<circle cx="435" cy="75" r="15" fill="#fff" stroke="#b13514" stroke-width="3"/>
+<path stroke="#b13514" stroke-width="4" d="M428 68L442 82M442 68L428 82"/>
+<g font-size="19" font-weight="700" text-anchor="middle">
+<text x="191" y="25" fill="#ac3809">后车绕行</text>
+<text x="435" y="25" fill="#ac3809">冲突点</text>
+<text x="301" y="223" fill="#0e5579">接驳车停车让行</text>
+<text x="435" y="223" fill="#18384f">行人过街</text>
+</g>
+</svg>
+<div class="mcm-data">
+<b>行人每过街 100 次，后车绕行多少次？</b>
+<div><div class="mcm-label">有自动接驳车<strong>18.2</strong></div><span class="mcm-bar" aria-hidden="true"><i style="width:90.909%"></i></span></div><div><div class="mcm-label">只有人驾车<strong>0.5</strong></div><span class="mcm-bar" aria-hidden="true"><i style="width:2.706%"></i></span></div>
+</div></div>
+<p class="caption"><b>接驳车可能挡住后车视线。</b>后车绕行时，行人正从接驳车前走出。</p>
+<figcaption><a target="_blank" rel="noopener noreferrer" href="https://rosap.ntl.bts.gov/view/dot/81808/dot_81808_DS1.pdf#page=56">美国明尼苏达州交通厅，表 3.13</a>。2022 年罗切斯特市无信号人行横道实测。有接驳车时，55 次过街记录到 10 辆次绕行。仅有人驾车时，924 次过街记录到 5 辆次绕行。</figcaption>
+</figure>
 <p class="plain"><strong>对公交的影响</strong>　<a href="https://www.washingtonpost.com/technology/2025/03/13/waymo-robotaxis-parking-tickets/" target="_blank" rel="noopener noreferrer">旧金山交通局记录</a>显示，2024 年 Waymo 阻挡公交或与公交碰撞，累计造成 132 分钟运营时间损失。<a href="https://www.sfmta.com/ar/media/44577/download?inline=#page=7" target="_blank" rel="noopener noreferrer">2025 年 12 月停电期间</a>，7 起 Waymo 停驶事件阻挡了公交，其中一辆公交车延误 41 分钟。</p>
 </div>
 <div class="footprints" id="junction-cases">
