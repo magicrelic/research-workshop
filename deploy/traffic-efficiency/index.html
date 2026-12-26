@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>智能驾驶运行案例 · 效率与安全问题</title>
+<title>单车智能技术研判与智能驾驶运行案例</title>
 <style>:root{--ink:#18384f;--text:#284458;--blue:#135e86;--rule:#d6e1e7;--tint:#edf5f9;--rail:clamp(254px,19vw,292px);--gap:clamp(30px,4.6vw,86px)}
 *{box-sizing:border-box}
 html{font:16px/1.7 "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;color:var(--text);font-variant-numeric:tabular-nums;scroll-padding-top:24px}
@@ -46,7 +46,7 @@ h2 span,h3 span{color:var(--blue);white-space:nowrap}
 .zoom{width:100%;height:auto}
 section{margin-top:36px}
 section+section{padding-top:30px;border-top:1px solid var(--rule)}
-#s1-1-1{margin-top:20px}
+#s2-1{margin-top:20px}
 h3{font-size:22px;break-after:avoid}
 .finding{background:var(--tint);border-left:3px solid #297095;color:#153e57;font-size:18px;font-weight:550;line-height:1.65;padding:12px 18px;margin:12px 0 22px;text-wrap:pretty;break-after:avoid}
 .finding mark{background:#ffe9a1;color:#16354a;font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone}
@@ -224,7 +224,7 @@ figcaption{margin-top:10px;font-size:15px}
 #junction-stats .twoways svg{width:100%;display:block;height:auto;align-self:end}
 #junction-stats .twoways .unit{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:12px 0 8px;color:var(--ink)}
 #junction-stats .unit a{white-space:nowrap}
-#s1-1-2 .more-evidence{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;margin-top:18px;font-size:16px}
+#s2-2 .more-evidence{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;margin-top:18px;font-size:16px}
 #junction-cases .casehead time{font-size:16px}
 #junction-cases .city-case>p{font-size:16px}
 #junction-cases .city-case>p a{color:inherit;text-decoration-color:#a2bccb}
@@ -247,7 +247,7 @@ figcaption{margin-top:10px;font-size:15px}
 #junction-stats .reported ul{list-style:none;padding:0;margin:6px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:7%;row-gap:3px}
 #junction-stats .reported li{display:flex;justify-content:space-between;gap:6px}
 #junction-stats .reported li b{white-space:nowrap;color:var(--ink)}
-#s1-1-2 .spread{color:var(--blue);font-weight:550;margin:0 0 10px}
+#s2-2 .spread{color:var(--blue);font-weight:550;margin:0 0 10px}
 @media(max-width:980px){#junction-stats .reported{margin-top:10px}}
 </style>
 <link rel="stylesheet" href="system-map/leaflet.css">
@@ -259,6 +259,7 @@ figcaption{margin-top:10px;font-size:15px}
 #junction-cases .tracks .photo img{object-position:center 94%}
 @media(max-width:980px){#junction-cases .city-view{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="vehicle/tech.css">
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-search" viewBox="0 0 20 20"><circle cx="8" cy="8" r="5.7"/><path d="m12 12 5 5"/></symbol></svg>
@@ -267,16 +268,64 @@ figcaption{margin-top:10px;font-size:15px}
 <a class="brand" href="#s1"><svg viewBox="0 0 45 46" width="41" height="42" aria-hidden="true"><g fill="none" stroke-width="2.2"><path d="M3 37C18 37 24 9 40 9" stroke="#3C5488"/><path d="M3 9C18 9 24 37 40 37" stroke="#E64B35"/><path d="M3 23H40" stroke="#202324" stroke-width="1.5"/></g><circle cx="39" cy="9" r="4" fill="#3c5488"/><rect x="35" y="33" width="8" height="8" fill="#e64b35"/><circle cx="22" cy="23" r="3.8" fill="white" stroke="#222" stroke-width="1.7"/></svg><span>混合交通研究</span></a>
 <div class="search"><svg><use href="#i-search"></use></svg><input aria-label="检索章节或关键词" autocomplete="off" id="search" placeholder="检索章节或关键词" type="search"/><kbd>/</kbd></div>
 <nav id="nav" aria-label="研究目录">
-<a class="level0" href="#s1"><span>1</span><span>智能驾驶运行案例</span></a><a class="level1" href="#s1-1"><span>1.1</span><span>智能驾驶的效率与安全问题</span></a>
-<div class="subnav"><a class="level2" href="#s1-1-1"><span>1.1.1</span><span>系统问题及案例</span></a><a class="level2" href="#s1-1-2"><span>1.1.2</span><span>重点区域问题及案例</span></a><a class="level2" href="#s1-1-3"><span>1.1.3</span><span>单车问题及案例</span></a><a class="level2" href="#s1-1-4"><span>1.1.4</span><span>三个关键技术问题</span></a></div>
+<a class="level0" href="#s1"><span>1</span><span>单车智能技术研判</span></a>
+<div class="subnav"><a class="level1" href="#s1-1"><span>1.1</span><span>整车电子电气架构</span></a><a class="level1" href="#s1-2"><span>1.2</span><span>智驾算法演进</span></a><a class="level1" href="#s1-3"><span>1.3</span><span>车载硬件接入位置</span></a><a class="level1" href="#s1-4"><span>1.4</span><span>硬件接入可行性</span></a></div>
+<a class="level0" href="#s2"><span>2</span><span>智能驾驶的效率与安全问题</span></a>
+<div class="subnav"><a class="level1" href="#s2-1"><span>2.1</span><span>系统问题及案例</span></a><a class="level1" href="#s2-2"><span>2.2</span><span>重点区域问题及案例</span></a><a class="level1" href="#s2-3"><span>2.3</span><span>单车问题及案例</span></a><a class="level1" href="#s2-4"><span>2.4</span><span>三个关键技术问题</span></a></div>
 </nav>
 <div id="matches" hidden></div>
 </aside>
 <main>
 <div class="paper">
-<header id="s1" data-index="1　智能驾驶运行案例"><h1><span>第一章</span>智能驾驶运行案例</h1></header>
+<div class="tech">
+<header id="s1" data-index="1　单车智能技术研判"><h1><span>第一章</span>单车智能技术研判</h1><div class="tools"><time>2026.12.24</time><button class="library" data-act="lib"><i data-ico="book"></i>资料索引</button></div></header>
+<section id="s1-1" data-index="1.1　整车电子电气架构" class="report-section"><div class="intro"><h2><span>1.1</span>整车电子电气架构</h2>
+<p class="finding"><strong>主动安全功能可以与驾驶模型共用算力。</strong>无人车主机失效后，停车仍需可用的感知、后备计算、供电和制动通道。</p></div>
+<div class="scenario" id="city-base"><div class="subhead"><p><strong>城市开放道路 · 乘用车 NOA、Robotaxi、无人物流小车</strong>原车校验拟执行动作，后备系统承担故障处置。</p><a href="#yard-base">查看场站车辆 ↓</a></div>
+<figure class="pair" data-title="城市开放道路 · 乘用车 NOA、Robotaxi、无人物流小车 · 原车架构"><div class="figtop"><div class="legend"><b class="line">数据输入</b><b class="line teal">决策及控制</b><b class="line dot">状态反馈</b><b class="line gold">供电</b><b class="line redundant">主备链路</b><b class="partKey">独立安全硬件</b><b class="fnKey">安全功能</b></div><div class="figactions"><button class="bare" data-act="area:bus"><i data-ico="cable"></i>通信接口</button><a href="#city-car">查看硬件接入 ↓</a><button class="fit" data-act="fit" title="放大图表" aria-label="放大城市开放道路 · 乘用车 NOA、Robotaxi、无人物流小车架构图"><i data-ico="expand"></i></button></div></div>
+<div class="scroller"><div class="vehicle" id="original" data-side="C" data-step="1"></div></div>
+<figcaption><span><i data-ico="cursor"></i>悬停查看方案，点击查看模块和接口</span><span>跨车型示意，舱内监测适用于有人驾驶车辆，后备硬件按车型配置。</span></figcaption></figure></div><div class="scenario" id="yard-base"><div class="subhead"><p><strong>封闭、半封闭场站无人牵引车</strong>场站分配作业任务，车辆核对通行许可并自主避障。</p><a href="#city-base">查看城市车辆 ↑</a></div>
+<figure class="pair" data-title="封闭、半封闭场站无人牵引车 · 原车架构"><div class="figtop"><div class="legend"><b class="line">数据输入</b><b class="line teal">决策及控制</b><b class="line dot">状态反馈</b><b class="line gold">供电</b><b class="line redundant">主备链路</b><b class="partKey">独立安全硬件</b><b class="fnKey">安全功能</b></div><div class="figactions"><button class="bare" data-act="platform:6">场站对照</button><a href="#yard-truck">查看硬件接入 ↓</a><button class="fit" data-act="fit" title="放大图表" aria-label="放大封闭、半封闭场站无人牵引车架构图"><i data-ico="expand"></i></button></div></div>
+<div class="scroller"><div class="vehicle" id="yard-base-car" data-side="Y" data-step="1"></div></div>
+<figcaption><span><i data-ico="cursor"></i>悬停查看方案，点击查看模块和接口</span><span>场站牵引车为参考架构，后备单元和供电支路按车型配置。</span></figcaption></figure></div>
+</section>
+<section id="s1-2" data-index="1.2　智驾算法演进" class="report-section"><div class="intro"><h2><span>1.2</span>智驾算法演进</h2>
+<p class="finding"><strong>城区领航辅助正向一段式端到端演进。</strong>主模型联合学习感知、预测和规划，世界模型进一步推演驾驶动作的后果。</p></div>
+<figure data-title="智驾算法演进" class="evoFig"><div class="figtop"><div class="legend"><b class="line">技术迭代</b><b class="line teal">路线融合</b><b class="line proposal">趋势研判</b></div>
+<div class="figactions"><a href="#limitations">能力边界 ↓</a><button class="fit" data-act="fit" title="放大图表" aria-label="放大演进图"><i data-ico="expand"></i></button></div></div>
+<div class="scroller"><div class="evoMap" id="routes"></div></div>
+<figcaption><span><i data-ico="cursor"></i>点击技术名称对比方案，点击标签查看详情</span><span class="researchLegend"><i></i>论文研究</span></figcaption></figure>
+<div class="partTitle" id="limitations"><h3>驾驶算法的能力边界</h3><button data-act="issue:repr" class="bare">分段建模的局限 ↗</button></div>
+<figure><div class="scroller"><table class="faults routeTable" id="faults"><thead><tr><th>技术路线或作业条件</th><th>仍会影响安全和效率的因素</th><th>软件扩展及硬件候选</th></tr></thead><tbody></tbody></table></div>
+<figcaption><span class="tools"><button class="bare" data-act="issue:switch">场站任务切换 ↗</button><button class="bare" data-act="issue:failure">无人车故障处置 ↗</button></span><a class="chapterLink" href="#s1-3">查看三项硬件候选 ↓</a></figcaption></figure></section>
+
+
+<section id="s1-3" data-index="1.3　车载硬件接入位置" class="report-section"><div class="intro"><h2><span>1.3</span>车载硬件接入位置</h2>
+<p class="finding"><strong>选道、动作比选和时效校验可复用原车算力。</strong>硬件增配集中在独立监督、场站通信和作业联锁。</p></div>
+<div class="scenario" id="city-car"><div class="subhead"><p><strong>城市开放道路 · 乘用车 NOA、Robotaxi、无人物流小车</strong>A 独立复核驾驶动作，原车保留控制权。</p><a href="#yard-truck">查看场站车辆 ↓</a></div>
+<figure class="pair" data-title="城市开放道路 · 乘用车 NOA、Robotaxi、无人物流小车 · 硬件接入"><div class="figtop"><div class="legend"><b class="pin grey">原车系统</b><b class="pin">原车软件扩展</b><b class="pin rust">候选硬件</b><b class="line proposal">拟接入路径</b></div><div class="figactions"><button class="bare" data-act="platform:0">车型对照</button><a href="#city-base">对照原车架构 ↑</a><button class="fit" data-act="fit" title="放大图表" aria-label="放大城市开放道路 · 乘用车 NOA、Robotaxi、无人物流小车架构图"><i data-ico="expand"></i></button></div></div>
+<div class="scroller"><div class="vehicle" id="proposed" data-side="C" data-step="3"></div></div>
+<figcaption><span><i data-ico="cursor"></i>点击查看信号路径及增配条件</span><span><button class="bare" data-act="plan:F">后备系统负责故障停车 ↗</button></span></figcaption></figure></div><div class="scenario" id="yard-truck"><div class="subhead"><p><strong>封闭、半封闭场站无人牵引车</strong>B 传递作业任务，C 在设备尚未放行时限制车辆起步。</p><a href="#city-car">查看城市车辆 ↑</a></div>
+<figure class="pair" data-title="封闭、半封闭场站无人牵引车 · 硬件接入"><div class="figtop"><div class="legend"><b class="pin grey">原车系统</b><b class="pin">原车软件扩展</b><b class="pin rust">候选硬件</b><b class="line proposal">拟接入路径</b></div><div class="figactions"><button class="bare" data-act="platform:6">场站对照</button><a href="#yard-base">对照原车架构 ↑</a><button class="fit" data-act="fit" title="放大图表" aria-label="放大封闭、半封闭场站无人牵引车架构图"><i data-ico="expand"></i></button></div></div>
+<div class="scroller"><div class="vehicle" id="yard-vehicle" data-side="Y" data-step="3"></div></div>
+<figcaption><span><i data-ico="cursor"></i>点击查看信号路径及增配条件</span><span>拟接入方案，独立联锁输入和供电须按车型确认。</span></figcaption></figure></div>
+</section>
+<section id="s1-4" data-index="1.4　硬件接入可行性"><div class="intro"><h2><span>1.4</span>硬件接入可行性</h2>
+<p class="finding"><strong>场站车辆可从任务接口接入，通信终端不兼容时再加网关。</strong>独立监督和作业联锁均需整车厂开放安全接口。</p></div>
+<figure><div class="scroller"><table id="matrix"><thead><tr><th>候选硬件</th><th>安装位置</th><th>增配条件</th><th>接口依据及限制</th><th>接入判断</th></tr></thead><tbody></tbody></table></div>
+<figcaption><span><i data-ico="cursor"></i>点击各行查看信号来源、原车替代方案及依据</span><span class="tools"><button class="bare" data-act="platform:0">车型及场站对照</button><button class="bare" data-act="market">合作条件及依据 <i data-ico="next"></i></button></span></figcaption></figure></section>
+
+<footer><span>资料截至 2026 年 12 月 24 日　·　18 份技术专题、两批 NOA 调研及场站案例</span><button data-act="lib">查阅原始材料 <i data-ico="book"></i></button><a href="#s1-1">回到顶部 ↑</a></footer>
+
+<div id="tip" hidden role="tooltip"></div>
+<dialog id="drawer"><div class="rail"><button aria-label="返回" id="back" data-act="back"><i data-ico="prev"></i>返回</button><b id="where"></b><button class="fit" aria-label="关闭详情" data-act="close"><i data-ico="close"></i></button></div><div id="reader"></div></dialog>
+<dialog id="light"><div class="rail"><b id="caption"></b><button data-act="zoom" class="bare">原图尺寸</button><button aria-label="关闭原图" data-act="unzoom" class="fit"><i data-ico="close"></i></button></div><div class="bigimg"></div></dialog>
+<dialog id="wide"><div class="rail"><b></b><button aria-label="退出放大" class="fit" data-act="unfit"><i data-ico="close"></i></button></div><div id="canvas"></div></dialog>
+<script id="catalog" type="application/json"></script>
+</div>
+<header id="s2" data-index="2　智能驾驶的效率与安全问题"><h1><span>第二章</span>智能驾驶的效率与安全问题</h1></header>
 <div class="impact">
-<div id="s1-1" data-index="1.1　智能驾驶的效率与安全问题"><h2><span>1.1</span>智能驾驶的效率与安全问题</h2>
+<div class="overview">
 <svg class="zoom" viewBox="0 0 1080 201" role="img" aria-labelledby="im94title im94desc" xmlns="http://www.w3.org/2000/svg">
 <title id="im94title">智驾问题的三个观察层级</title>
 <desc id="im94desc">从规模化智能驾驶与路网运行，到多车共用道路空间的重点区域，再到单车的驾驶决策。</desc>
@@ -327,8 +376,8 @@ figcaption{margin-top:10px;font-size:15px}
 <g fill="none" stroke="#385f7b" stroke-width="2.8"><path d="M332 122H365L356 114M365 122L356 130M714 122H747L738 114M747 122L738 130"/></g>
 </svg>
 </div>
-<section class="area" id="s1-1-1" data-index="1.1.1　系统问题及案例">
-<h3><span>1.1.1</span>系统问题及案例</h3>
+<section class="area" id="s2-1" data-index="2.1　系统问题及案例">
+<h2><span>2.1</span>系统问题及案例</h2>
 <p class="finding">智驾运营系统<mark>缺乏对异常事件和外部扰动的处理能力</mark>。系统故障或外部突发事件可能同时影响大量车辆，一旦超出应急处置能力，就可能造成大范围服务中断，延缓运营恢复。</p>
 <div class="footprints" id="system-reach">
 <article class="city-case">
@@ -358,8 +407,8 @@ figcaption{margin-top:10px;font-size:15px}
 </div>
 <p class="context"><a href="https://www.markey.senate.gov/remote-assistance-operations-raos-report" title="美国参议员马基办公室对七家企业的调查，2026 年，第 2–3 页" rel="noopener noreferrer" target="_blank">美国参议员办公室调查的 7 家企业</a>均使用远程协助。<a href="https://assets.ctfassets.net/7ijaobx36mtm/7E5uOzS5F7Z1yuFoz27BIc/680a27f89a3aae48977db655a5f45005/Sen._Markey_RA_Letter_Waymo__Response.pdf#page=5" title="Waymo 2026 年 2 月 17 日书面答复，第 1、3、5 页。全球同时在班人数，非停电当日当地排班。" rel="noopener noreferrer" target="_blank">Waymo</a> 披露，全球同时在岗的协助员约 70 人。<a href="https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M599/K038/599038903.PDF#page=4" title="市交通局对 2025 年 12 月 20 日 14 至 24 时的去重记录，第 4 页" rel="noopener noreferrer" target="_blank">旧金山交通局</a>在停电当天 14 至 24 时记录了 42 起无人车相关事件，约四分之一涉及多辆无人车。</p>
 </section>
-<section class="site" data-index="1.1.2　重点区域问题及案例" id="s1-1-2">
-<h3><span>1.1.2</span>重点区域问题及案例</h3>
+<section class="site" data-index="2.2　重点区域问题及案例" id="s2-2">
+<h2><span>2.2</span>重点区域问题及案例</h2>
 <p class="finding">混合交通中，个体最优与区域整体最优并不总是一致。多股车流共用有限的道路空间时，<mark>即使单车决策合理，也可能降低区域通行效率，增加其他交通参与者的安全风险</mark>。</p>
 <div class="proof" id="junction-stats">
 <figure title="深圳客服台账，2026 年 6 至 12 月。两家运营方 76 份工单中筛出 50 份，按每一份描述的最具体影响归类。">
@@ -518,8 +567,8 @@ figcaption{margin-top:10px;font-size:15px}
 </div><div class="more-evidence"><span>旧金山公交延误记录　<a href="https://www.washingtonpost.com/technology/2025/03/13/waymo-robotaxis-parking-tickets/" rel="noopener noreferrer" target="_blank" title="Waymo 阻挡公交或与公交碰撞，累计造成 132 分钟运营时间损失。">2024 年</a> · <a href="https://www.sfmta.com/ar/media/44577/download?inline=#page=7" rel="noopener noreferrer" target="_blank" title="7 起 Waymo 停驶事件阻挡公交，其中一辆公交车延误 41 分钟。">2025 年停电期间</a></span><div class="map-sources">路网底图 © <a href="https://openfreemap.org/" rel="noopener noreferrer" target="_blank">OpenFreeMap</a> · <a href="https://openmaptiles.org/" rel="noopener noreferrer" target="_blank">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" target="_blank">© OpenStreetMap</a></div></div>
 
 </section>
-<section class="driver" id="s1-1-3" data-index="1.1.3　单车问题及案例">
-<h3><span>1.1.3</span>单车问题及案例</h3>
+<section class="driver" id="s2-3" data-index="2.3　单车问题及案例">
+<h2><span>2.3</span>单车问题及案例</h2>
 <p class="finding">智驾系统对交通环境的认知和预测存在偏差，<mark>难以准确判断本车决策引发的连续交互及其后果</mark>，可能延长本车行程时间，增加碰撞风险。</p>
 <div class="proof" id="single-statistics">
 <figure><h4>辅助驾驶事故的失效类型分布</h4>
@@ -600,8 +649,8 @@ figcaption{margin-top:10px;font-size:15px}
 </div>
 
 </section>
-<section class="issues" id="s1-1-4" data-index="1.1.4　三个关键技术问题">
-<h3><span>1.1.4</span>三个关键技术问题</h3>
+<section class="issues" id="s2-4" data-index="2.4　三个关键技术问题">
+<h2><span>2.4</span>三个关键技术问题</h2>
 <table>
 <colgroup><col style="width:12%"><col style="width:46%"><col></colgroup>
 <thead><tr><th scope="col">层面</th><th scope="col">现有技术的局限</th><th scope="col">关键技术问题</th></tr></thead>
@@ -613,6 +662,8 @@ figcaption{margin-top:10px;font-size:15px}
 </table>
 </section>
 </div></div></main>
+<script src="vehicle/catalog.js"></script>
+<script src="vehicle/tech.js"></script>
 <script>(()=>{
  const nav=document.querySelector('#nav'),search=document.querySelector('#search'),matches=document.querySelector('#matches');
  const links=[...nav.querySelectorAll('a')],items=links.map(a=>document.querySelector(a.hash));
@@ -633,7 +684,7 @@ figcaption{margin-top:10px;font-size:15px}
    activate(items[index]);
  }
  function locate(){
-   const previous={'#s9':'#s1','#s9-4':'#s1-1','#s9-4-4':'#s1-1-4'};
+   const previous={"#s1-1-1": "#s2-1", "#s1-1-2": "#s2-2", "#s1-1-3": "#s2-3", "#s1-1-4": "#s2-4", "#architecture": "#s1-1", "#algorithm": "#s1-2", "#integration": "#s1-3", "#feasibility": "#s1-4", "#s9": "#s2", "#s9-4": "#s2", "#s9-4-4": "#s2-4"};
    if(previous[location.hash])history.replaceState(null,'',previous[location.hash]);
    const item=items.find(e=>'#'+e.id===location.hash);
    if(item)item.scrollIntoView();
@@ -659,7 +710,7 @@ figcaption{margin-top:10px;font-size:15px}
  function clear(){search.value='';filter();search.blur()}
  search.addEventListener('input', filter);
  document.addEventListener('keydown',e=>{
-   if(e.isComposing)return;
+   if(e.isComposing || document.querySelector('dialog[open]'))return;
    if(e.key==='Escape')clear();
    if(e.key==='/'&&e.target!==search&&!e.ctrlKey&&!e.metaKey){e.preventDefault();search.focus()}
    if(e.key==='Enter'&&e.target===search)matches.querySelector('a')?.click();
@@ -668,7 +719,7 @@ figcaption{margin-top:10px;font-size:15px}
    const a=e.target.closest('a[href^="#"]');
    if(!a)return;
    if(!matches.hidden)clear();
-   if(a.hash===location.hash){e.preventDefault();locate()}
+   if(links.includes(a)&&a.hash===location.hash){e.preventDefault();locate()}
  });
  window.addEventListener('scroll',follow,{passive:true});
  window.addEventListener('hashchange',locate);
