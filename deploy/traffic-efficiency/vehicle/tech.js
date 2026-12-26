@@ -902,7 +902,7 @@ function renderSafety(side,key){
  const dest=yard&&areasForYard[key]?areasForYard[key]:fields;
  const topic={onboard:'verify',cabin:'city',backup:'verify',reserve:'verify',steer:'action',brake:'action',drive:'action',assist:'verify one',yardAssist:'site',permit:'site'};
  const context=yard&&areasForYard[key]?'<p class="explainSite">场站牵引车采用功能示意。以下车型用作部件参照，具体配置由牵引车底盘和自动驾驶平台决定。</p>':'';
- return '<div class="kindLabel">'+level+'</div>'+box(title,overview)+context+trail([['1.1　相关模块',areaLinks(dest)],['1.2　算法位置',nodeLinks(topic[key])],['1.2　技术问题',issueLinks(why)],['1.3　对应模块',linkPlans(['backup','reserve'].includes(key)?'F':key==='permit'?'C D':yard?(key==='yardAssist'?'T':'C'):['assist','onboard'].includes(key)?'A T':'')]])+
+ return '<div class="kindLabel">'+level+'</div>'+box(title,overview)+context+trail([['1.1.1　相关模块',areaLinks(dest)],['1.1.2　算法位置',nodeLinks(topic[key])],['1.1.2　技术问题',issueLinks(why)],['1.1.3　对应模块',linkPlans(['backup','reserve'].includes(key)?'F':key==='permit'?'C D':yard?(key==='yardAssist'?'T':'C'):['assist','onboard'].includes(key)?'A T':'')]])+
  '<h3>'+(yard?'接口与工程参照':'车型与模块依据')+'</h3>'+items.map(([m,src,t,detail,...rr])=>'<div class="case"><small><b>'+m+'</b>'+src+'</small><h4>'+t+'</h4><p>'+detail+'</p>'+refs(rr)+'</div>').join('');
 }
 
@@ -910,7 +910,7 @@ function renderSafety(side,key){
 function renderArea(id,site=false){
  const k=(site?'Y':'C')+id,[name,s,d,cases]=fieldInfo(k);
  const proposals=Object.keys(plans).filter(x=>ids(plans[x].area).includes(k)).join(' ');
- return box(name,d)+trail([['1.2　模型位置',nodeLinks(fieldMap[k])],['1.2　技术限制',issueLinks(areaLimits[k])],['1.3　对应模块',linkPlans(proposals)]])+'<h3>'+(site?'接口与技术参照':'厂商方案及接口依据')+'</h3>'+cases.map(([maker,src,t,detail,...rr])=>'<div class="case"><small><b>'+maker+'</b>'+src+'</small><h4>'+t+'</h4><p>'+detail+'</p>'+refs(rr)+'</div>').join('')
+ return box(name,d)+trail([['1.1.2　模型位置',nodeLinks(fieldMap[k])],['1.1.2　技术限制',issueLinks(areaLimits[k])],['1.1.3　对应模块',linkPlans(proposals)]])+'<h3>'+(site?'接口与技术参照':'厂商方案及接口依据')+'</h3>'+cases.map(([maker,src,t,detail,...rr])=>'<div class="case"><small><b>'+maker+'</b>'+src+'</small><h4>'+t+'</h4><p>'+detail+'</p>'+refs(rr)+'</div>').join('')
 }
 function renderNode(k,index){
  if(!techRoutes[k])return renderPriorNode(k);
@@ -926,7 +926,7 @@ function renderNode(k,index){
  }).join('');
  let top='<div class="techPanel"><h2>'+name+'</h2>';
  const line='<div class="pGap"><b>技术问题</b><p>'+problem+'</p></div>';
- const next=trail([['1.1　车内位置',areaLinks(fields)],['1.2　问题依据',issueLinks(why)],['1.3　对应模块',linkPlans(ps)]]);
+ const next=trail([['1.1.1　车内位置',areaLinks(fields)],['1.1.2　问题依据',issueLinks(why)],['1.1.3　对应模块',linkPlans(ps)]]);
  const links={mod:'decision',layered:'decision',partial:'state',one:'imitation decision action',choices:'prediction decision',dual:'cognition',vla:'cognition action',world:'imitation reward',foresight:'prediction reward',join:'prediction reward'};
  const extra='<div class="revisit">'+nodeLinks(links[k]||'')+'</div>';
  if(all)return top+'<p class="techIntro">'+summary+'</p>'+line+'<h3>方案对比</h3>'+list+next+extra+'</div>';
@@ -937,13 +937,13 @@ function renderNode(k,index){
 function renderPriorNode(k){
  const [title,who,summary,ex,ls]=legacyGraph[k],iss=ids(ls).map(n=>limits[n]);
  const fields=Object.keys(fieldMap).filter(n=>ids(fieldMap[n]).includes(k)).join(' ')||fromKeys(iss,l=>l.refs);
- return box(title,summary)+trail([['1.1　车内位置',areaLinks(fields)],['1.2　技术限制',issueLinks(ls)],['1.3　对应模块',linkPlans(fromKeys(iss,l=>l.plans))]])+
+ return box(title,summary)+trail([['1.1.1　车内位置',areaLinks(fields)],['1.1.2　技术限制',issueLinks(ls)],['1.1.3　对应模块',linkPlans(fromKeys(iss,l=>l.plans))]])+
  '<h3>持续存在的限制</h3>'+ids(ls).map(n=>'<button class="reason" data-act="issue:'+n+'"><b>'+limits[n].maker+'　↗</b><span>'+limits[n].gap+'</span></button>').join('')+
  '<h3>方案对照及研究依据</h3>'+ids(ex).map(v=>{const [key,desc,author,d,...rr]=examples[v];return '<div class="case"><small><b>'+author+'</b></small><h4>'+key+'</h4><p>'+d+'</p>'+refs(rr)+'</div>'}).join('')
 }
 function renderIssue(k){
  const p=limits[k];
- return box(p.name,p.title)+trail([['1.1　车内位置',areaLinks(p.refs)],['1.2　算法演进',nodeLinks(switchedRoutes[k]||p.nodes.replaceAll(',',' '))],['1.3　对应模块',linkPlans(p.plans)]])+
+ return box(p.name,p.title)+trail([['1.1.1　车内位置',areaLinks(p.refs)],['1.1.2　算法演进',nodeLinks(switchedRoutes[k]||p.nodes.replaceAll(',',' '))],['1.1.3　对应模块',linkPlans(p.plans)]])+
  '<h3>局限产生的原因</h3><p>'+p.reason+'</p><h3>工程判断</h3><p>'+p.decision+'</p><h3>技术依据</h3>'+
  p.cases.map(([m,n,v,...rr])=>'<div class="case"><small><b>'+m+'</b></small><h4>'+n+'</h4><p>'+v+'</p>'+refs(rr)+'</div>').join('')
 }
@@ -963,7 +963,7 @@ function renderPlan(id){
  const head='<div class="kindLabel '+(hw?'':'reused')+'">'+(hw?'候选硬件 · '+v.role:v.kind)+'</div>'+box((hw?id+'　':'')+v.name,v.intro);
  const flow='<h3>'+ (hw?'信号路径':'处理过程') +'</h3>'+v.io.map((s,j)=>'<div class="flow"><b>'+['输入','处理','输出'][j]+'</b><span>'+s+'</span></div>').join('');
  const hook='<div class="sources"><button class="src" data-act="platform:'+(city?0:id==='C'?8:7)+'">'+(city?'车型接口对照':'场站接入对照')+' ↗</button><button class="src" data-act="market">合作条件 ↗</button></div>';
- const links=trail([['1.1　原车模块',areaLinks(v.area)],['1.2　技术问题',issueLinks(v.why)],['关联功能',linkPlans(v.near)],['1.4　接入对照',hook]]);
+ const links=trail([['1.1.1　原车模块',areaLinks(v.area)],['1.1.2　技术问题',issueLinks(v.why)],['关联功能',linkPlans(v.near)],['1.1.4　接入对照',hook]]);
  if(hw)return head+'<div class="mount"><b>'+icon('cable')+' 建议位置</b>'+v.place+'</div><div class="sources">'+pin+'</div>'+flow+'<h3>硬件增配条件</h3><p>'+v.fit+'</p><div class="pGap"><b>接口边界</b><p>'+v.test+'</p></div><h3>集成方式　<span class="lvl g'+v.rank+'">'+v.label+'</span></h3><p>'+v.route+'</p>'+planSources(id)+links;
  return head+'<div class="sources">'+pin+'</div>'+flow+'<h3>接入条件</h3><p>'+v.fit+'</p><h3>验证方法</h3><p>'+v.test+'</p><h3>集成方式</h3><p>'+v.biz+'</p>'+links+planSources(id);
 }
@@ -1030,7 +1030,7 @@ function openPanel(act,past=null){
  off();const [kind,a,b]=act.split(':');
  if(drawer.open&&!past&&!(kind==='book'&&current.startsWith('book:'))&&!(act.startsWith('platform:')&&current.startsWith('platform:')))hist.push({act:current,scroll:reader.scrollTop,q:$('#doc-search')?.value||''});
  current=act;drawer.classList.toggle('docs',kind==='doc'||kind==='book');
- const titles={book:'NOA 证据表与图解',safety:'1.1　'+(a==='Y'?'场站牵引车':'城市道路车辆')+' · 安全系统',area:'1.1　整车电子电气架构',yard:'1.1　场站车辆架构',node:'1.2　驾驶算法',issue:'1.2　'+(limits[a]?.maker||'技术限制'),plan:'1.3 / 1.4　'+(plans[a]?.scope||'')+'　·　'+ (hardKeys.includes(a)?a:'原车功能'),lib:'技术资料　/　25 份文稿 · 188 张原图',platform:'1.4　车型及场站接入研判',market:'1.4　硬件集成的合作条件',doc:'调研原文　/　'+(kind==='doc'?data().docs[a].n:'')};
+ const titles={book:'NOA 证据表与图解',safety:'1.1.1　'+(a==='Y'?'场站牵引车':'城市道路车辆')+' · 安全系统',area:'1.1.1　整车电子电气架构',yard:'1.1.1　场站车辆架构',node:'1.1.2　驾驶算法',issue:'1.1.2　'+(limits[a]?.maker||'技术限制'),plan:'1.1.3 / 1.1.4　'+(plans[a]?.scope||'')+'　·　'+ (hardKeys.includes(a)?a:'原车功能'),lib:'技术资料　/　25 份文稿 · 188 张原图',platform:'1.1.4　车型及场站接入研判',market:'1.1.4　硬件集成的合作条件',doc:'调研原文　/　'+(kind==='doc'?data().docs[a].n:'')};
  $('#where').textContent=titles[kind];$('#back').hidden=!hist.length;
  reader.innerHTML=kind==='book'?appendix(+a,+(b||0)):kind==='safety'?renderSafety(a,b):kind==='issue'?renderIssue(a):kind==='platform'?compare(a):kind==='yard'?renderArea(a,true):kind==='area'?renderArea(a):kind==='node'?renderNode(a,b):kind==='plan'?renderPlan(a):kind==='market'?renderMarket():kind==='lib'?library():renderDoc(a,b);
  if(!drawer.open)drawer.showModal();
@@ -1065,7 +1065,7 @@ chapter.addEventListener('click',e=>{
  if(key==='locate'){
   if(drawer.open)drawer.close();
   if(wide.open)wide.close();
-  const targets=id==='F'?document.querySelectorAll('main #s1-1 .unit[data-act$=":backup"]'):document.querySelectorAll('main .vehicle .unit[data-act="plan:'+id+'"]');
+  const targets=id==='F'?document.querySelectorAll('main #s1-1-1 .unit[data-act$=":backup"]'):document.querySelectorAll('main .vehicle .unit[data-act="plan:'+id+'"]');
   const which=targets[Number(act.split(':')[2])||0];if(!which)return;
   const fig=which.closest('.scenario');
   fig.scrollIntoView({behavior:'instant',block:'start'});which.focus({preventScroll:true});off();
@@ -1073,7 +1073,7 @@ chapter.addEventListener('click',e=>{
  }
  if(key==='fit'){
   const root=btn.closest('section'),fig=btn.closest('figure');
-  $('#wide .rail b').textContent=fig.dataset.title||root.querySelector('h2').innerText;
+  $('#wide .rail b').textContent=fig.dataset.title||root.querySelector('h3').innerText;
   const copy=fig.cloneNode(true);
   copy.querySelectorAll('[id]').forEach(o=>{if(o.tagName.toLowerCase()==='marker')o.id='wide-'+o.id;else o.removeAttribute('id')});
   copy.querySelectorAll('[marker-end],[marker-start]').forEach(p=>{for(const k of ['marker-end','marker-start'])if(p.hasAttribute(k))p.setAttribute(k,p.getAttribute(k).replace('url(#','url(#wide-'))});
